@@ -1,0 +1,22 @@
+{
+  "stage": "P108",
+  "baseline": "P107",
+  "baseline_experiment": "P107-20260923",
+  "created_utc": "2026-09-23T04:25:13.519298+00:00",
+  "hypothesis": "Skip repeated phonetic normalization only if the full string contains ASCII without A-Z or precomposed lowercase Turkish letters çğıöşü. This exact 108-character alphabet is already NFC and phonetic identity. Copy it directly to the required String. Uppercase, circumflex, combining marks and all other Unicode retain the exact original path.",
+  "changed_sources": [
+    "lib.rs",
+    "surface.rs"
+  ],
+  "fixed": [
+    "P107 last_vowel implementation",
+    "Unicode14 normalization and tables",
+    "rules/candidates/search/score/ID/f32",
+    "selected P21",
+    "cache limits and capacity accounting"
+  ],
+  "validation": "Every phonetic output and last_vowel compared against original Unicode expression, all Unicode scalars alone and in context, all prior alphabet pairs, all108x108 identity alphabet pairs, adversarial/random mixtures,2084documents,484fullaudits,raw/budget/edge/work counters,cache,SendSync; closed TEST unused.",
+  "memory_scope": "Owned output String still allocated. Its capacity may change; actual cache capacity/hit/miss statistics must be reported. No persistent cache added.",
+  "timing": "Reuse P107 benchmark protocol;3serial rotated fresh P107/P108/BPE processes,14 first+20warm;84panel first/repeat3pairedprocesses. OS file cache not flushed. No oracle counters in production.",
+  "continuation": "One manual P108 run only; auto continuation disabled, report then await user."
+}

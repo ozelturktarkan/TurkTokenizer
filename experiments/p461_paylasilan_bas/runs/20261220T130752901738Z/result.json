@@ -1,0 +1,1522 @@
+{
+  "phase": "P461",
+  "totals": {
+    "targets": 5,
+    "patterns": 3,
+    "traces": 1220,
+    "conjunctions": 38,
+    "stages": {
+      "hal": {
+        "total": 5,
+        "deferred": 0,
+        "earlier": 2,
+        "proposed": 5,
+        "match": 5,
+        "conflict": 0,
+        "left": 3,
+        "right": 5,
+        "pair": 3,
+        "verb": 0,
+        "triple": 0
+      },
+      "bitisik": {
+        "total": 5,
+        "deferred": 2,
+        "earlier": 2,
+        "proposed": 3,
+        "match": 3,
+        "conflict": 0,
+        "left": 1,
+        "right": 3,
+        "pair": 1,
+        "verb": 3,
+        "triple": 1
+      },
+      "ortak": {
+        "total": 5,
+        "deferred": 0,
+        "earlier": 2,
+        "proposed": 5,
+        "match": 5,
+        "conflict": 0,
+        "left": 3,
+        "right": 5,
+        "pair": 3,
+        "verb": 5,
+        "triple": 3
+      }
+    },
+    "matched_patterns": {
+      "hal": 3,
+      "bitisik": 2,
+      "ortak": 3
+    },
+    "extra": 0,
+    "negative_clear": true,
+    "echo_317": 2
+  },
+  "rows": [
+    {
+      "sid": "2.1.2596",
+      "left": "2.1.2596/9",
+      "conjunction": "2.1.2596/10",
+      "right": "2.1.2596/13",
+      "action": "2.1.2596/14",
+      "raw": "günlükleri veya bir veri kaynağını açın",
+      "positions": [
+        {
+          "position": "2.1.2596/9",
+          "raw": "günlükleri",
+          "source": "[\"günlük\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+          "candidates": 32,
+          "signature": "7d5ae4106308a607a98b87f3dc9f0373ea6090c36c5613a02adcfd3b271d1acb"
+        },
+        {
+          "position": "2.1.2596/10",
+          "raw": "veya",
+          "source": "[\"veya\",\"CONJ\",[],\"CONJ\"]",
+          "candidates": 1,
+          "signature": "7d5ae4106308a607a98b87f3dc9f0373ea6090c36c5613a02adcfd3b271d1acb"
+        },
+        {
+          "position": "2.1.2596/13",
+          "raw": "kaynağını",
+          "source": "[\"kaynak\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+          "candidates": 2,
+          "signature": "7d5ae4106308a607a98b87f3dc9f0373ea6090c36c5613a02adcfd3b271d1acb"
+        },
+        {
+          "position": "2.1.2596/14",
+          "raw": "açın",
+          "source": "[\"aç\",\"VERB\",[[\"TAM_IMP\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+          "candidates": 5,
+          "signature": "7d5ae4106308a607a98b87f3dc9f0373ea6090c36c5613a02adcfd3b271d1acb"
+        }
+      ],
+      "prior_317": "[\"günlük\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "relation": {
+        "position": "2.1.2596/10",
+        "left": "2.1.2596/9",
+        "right": "2.1.2596/13",
+        "prefix": [
+          "2.1.2596/11",
+          "2.1.2596/12"
+        ],
+        "shared_cases": [
+          "CASE_ACC"
+        ],
+        "case": "CASE_ACC",
+        "role": "belirtili_nesne",
+        "action": {
+          "position": "2.1.2596/14",
+          "keys": [
+            "[\"aç\",\"VERB\",[[\"TAM_IMP\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]"
+          ],
+          "gap": []
+        },
+        "left_keys": [
+          "[\"günlük\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+        ],
+        "right_keys": [
+          "[\"kaynak\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+          "[\"kaynak\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+        ],
+        "signals": [
+          "esgudum_siniri",
+          "ortak_bas_kaniti"
+        ],
+        "branch": "K18.2",
+        "modes": {
+          "hal": true,
+          "bitisik": true,
+          "ortak": true
+        },
+        "echo": [
+          {
+            "conjunction": "2.1.2596/18",
+            "keys": [
+              "[\"günlük\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+            ]
+          }
+        ],
+        "reason": "ortak_eylem",
+        "applied": false
+      },
+      "reference_case": "CASE_ACC",
+      "scores": {
+        "hal": {
+          "proposed": true,
+          "match": true,
+          "conflict": false,
+          "left": false,
+          "right": true,
+          "pair": false,
+          "verb": false,
+          "triple": false,
+          "earlier": true
+        },
+        "bitisik": {
+          "proposed": true,
+          "match": true,
+          "conflict": false,
+          "left": false,
+          "right": true,
+          "pair": false,
+          "verb": true,
+          "triple": false,
+          "earlier": true
+        },
+        "ortak": {
+          "proposed": true,
+          "match": true,
+          "conflict": false,
+          "left": false,
+          "right": true,
+          "pair": false,
+          "verb": true,
+          "triple": false,
+          "earlier": true
+        }
+      },
+      "echo_317": true,
+      "applied": false
+    },
+    {
+      "sid": "2.1.2596",
+      "left": "2.1.2596/17",
+      "conjunction": "2.1.2596/18",
+      "right": "2.1.2596/20",
+      "action": "2.1.2596/24",
+      "raw": "günlüklerden veya veri kaynağından Performans İzleyicisi görünümüne ekleyin",
+      "positions": [
+        {
+          "position": "2.1.2596/17",
+          "raw": "günlüklerden",
+          "source": "[\"günlük\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+          "candidates": 12,
+          "signature": "7d5ae4106308a607a98b87f3dc9f0373ea6090c36c5613a02adcfd3b271d1acb"
+        },
+        {
+          "position": "2.1.2596/18",
+          "raw": "veya",
+          "source": "[\"veya\",\"CONJ\",[],\"CONJ\"]",
+          "candidates": 1,
+          "signature": "7d5ae4106308a607a98b87f3dc9f0373ea6090c36c5613a02adcfd3b271d1acb"
+        },
+        {
+          "position": "2.1.2596/20",
+          "raw": "kaynağından",
+          "source": "[\"kaynak\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+          "candidates": 2,
+          "signature": "7d5ae4106308a607a98b87f3dc9f0373ea6090c36c5613a02adcfd3b271d1acb"
+        },
+        {
+          "position": "2.1.2596/24",
+          "raw": "ekleyin",
+          "source": "[\"ekle\",\"VERB\",[[\"TAM_IMP\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+          "candidates": 3,
+          "signature": "7d5ae4106308a607a98b87f3dc9f0373ea6090c36c5613a02adcfd3b271d1acb"
+        }
+      ],
+      "prior_317": null,
+      "relation": {
+        "position": "2.1.2596/18",
+        "left": "2.1.2596/17",
+        "right": "2.1.2596/20",
+        "prefix": [
+          "2.1.2596/19"
+        ],
+        "shared_cases": [
+          "CASE_ABL"
+        ],
+        "case": "CASE_ABL",
+        "role": "kaynak",
+        "action": {
+          "position": "2.1.2596/24",
+          "keys": [
+            "[\"ekle\",\"VERB\",[[\"TAM_IMP\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]"
+          ],
+          "gap": [
+            "2.1.2596/21",
+            "2.1.2596/22",
+            "2.1.2596/23"
+          ]
+        },
+        "left_keys": [
+          "[\"günlük\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]"
+        ],
+        "right_keys": [
+          "[\"kaynak\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+          "[\"kaynak\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]"
+        ],
+        "signals": [
+          "esgudum_siniri",
+          "ortak_bas_kaniti"
+        ],
+        "branch": "K18.2",
+        "modes": {
+          "hal": true,
+          "bitisik": false,
+          "ortak": true
+        },
+        "echo": [],
+        "reason": "ortak_eylem",
+        "applied": false
+      },
+      "reference_case": "CASE_ABL",
+      "scores": {
+        "hal": {
+          "proposed": true,
+          "match": true,
+          "conflict": false,
+          "left": true,
+          "right": true,
+          "pair": true,
+          "verb": false,
+          "triple": false,
+          "earlier": null
+        },
+        "bitisik": {
+          "proposed": false,
+          "match": false,
+          "conflict": false,
+          "left": false,
+          "right": false,
+          "pair": false,
+          "verb": false,
+          "triple": false,
+          "earlier": null
+        },
+        "ortak": {
+          "proposed": true,
+          "match": true,
+          "conflict": false,
+          "left": true,
+          "right": true,
+          "pair": true,
+          "verb": true,
+          "triple": true,
+          "earlier": null
+        }
+      },
+      "echo_317": null,
+      "applied": false
+    },
+    {
+      "sid": "2.1.5605",
+      "left": "2.1.5605/9",
+      "conjunction": "2.1.5605/10",
+      "right": "2.1.5605/13",
+      "action": "2.1.5605/14",
+      "raw": "günlükleri veya bir veri kaynağını açın",
+      "positions": [
+        {
+          "position": "2.1.5605/9",
+          "raw": "günlükleri",
+          "source": "[\"günlük\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+          "candidates": 32,
+          "signature": "dd42946c17c6eeee20b1469469c523e14a534e726a5965b7ba9b8a755a0fbffd"
+        },
+        {
+          "position": "2.1.5605/10",
+          "raw": "veya",
+          "source": "[\"veya\",\"CONJ\",[],\"CONJ\"]",
+          "candidates": 1,
+          "signature": "dd42946c17c6eeee20b1469469c523e14a534e726a5965b7ba9b8a755a0fbffd"
+        },
+        {
+          "position": "2.1.5605/13",
+          "raw": "kaynağını",
+          "source": "[\"kaynak\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+          "candidates": 2,
+          "signature": "dd42946c17c6eeee20b1469469c523e14a534e726a5965b7ba9b8a755a0fbffd"
+        },
+        {
+          "position": "2.1.5605/14",
+          "raw": "açın",
+          "source": "[\"aç\",\"VERB\",[[\"TAM_IMP\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+          "candidates": 5,
+          "signature": "dd42946c17c6eeee20b1469469c523e14a534e726a5965b7ba9b8a755a0fbffd"
+        }
+      ],
+      "prior_317": "[\"günlük\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "relation": {
+        "position": "2.1.5605/10",
+        "left": "2.1.5605/9",
+        "right": "2.1.5605/13",
+        "prefix": [
+          "2.1.5605/11",
+          "2.1.5605/12"
+        ],
+        "shared_cases": [
+          "CASE_ACC"
+        ],
+        "case": "CASE_ACC",
+        "role": "belirtili_nesne",
+        "action": {
+          "position": "2.1.5605/14",
+          "keys": [
+            "[\"aç\",\"VERB\",[[\"TAM_IMP\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]"
+          ],
+          "gap": []
+        },
+        "left_keys": [
+          "[\"günlük\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+        ],
+        "right_keys": [
+          "[\"kaynak\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+          "[\"kaynak\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+        ],
+        "signals": [
+          "esgudum_siniri",
+          "ortak_bas_kaniti"
+        ],
+        "branch": "K18.2",
+        "modes": {
+          "hal": true,
+          "bitisik": true,
+          "ortak": true
+        },
+        "echo": [
+          {
+            "conjunction": "2.1.5605/18",
+            "keys": [
+              "[\"günlük\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+            ]
+          }
+        ],
+        "reason": "ortak_eylem",
+        "applied": false
+      },
+      "reference_case": "CASE_ACC",
+      "scores": {
+        "hal": {
+          "proposed": true,
+          "match": true,
+          "conflict": false,
+          "left": false,
+          "right": true,
+          "pair": false,
+          "verb": false,
+          "triple": false,
+          "earlier": true
+        },
+        "bitisik": {
+          "proposed": true,
+          "match": true,
+          "conflict": false,
+          "left": false,
+          "right": true,
+          "pair": false,
+          "verb": true,
+          "triple": false,
+          "earlier": true
+        },
+        "ortak": {
+          "proposed": true,
+          "match": true,
+          "conflict": false,
+          "left": false,
+          "right": true,
+          "pair": false,
+          "verb": true,
+          "triple": false,
+          "earlier": true
+        }
+      },
+      "echo_317": true,
+      "applied": false
+    },
+    {
+      "sid": "2.1.5605",
+      "left": "2.1.5605/17",
+      "conjunction": "2.1.5605/18",
+      "right": "2.1.5605/20",
+      "action": "2.1.5605/24",
+      "raw": "günlüklerden veya veri kaynağından Performans İzleyicisi görünümüne ekleyin",
+      "positions": [
+        {
+          "position": "2.1.5605/17",
+          "raw": "günlüklerden",
+          "source": "[\"günlük\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+          "candidates": 12,
+          "signature": "dd42946c17c6eeee20b1469469c523e14a534e726a5965b7ba9b8a755a0fbffd"
+        },
+        {
+          "position": "2.1.5605/18",
+          "raw": "veya",
+          "source": "[\"veya\",\"CONJ\",[],\"CONJ\"]",
+          "candidates": 1,
+          "signature": "dd42946c17c6eeee20b1469469c523e14a534e726a5965b7ba9b8a755a0fbffd"
+        },
+        {
+          "position": "2.1.5605/20",
+          "raw": "kaynağından",
+          "source": "[\"kaynak\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+          "candidates": 2,
+          "signature": "dd42946c17c6eeee20b1469469c523e14a534e726a5965b7ba9b8a755a0fbffd"
+        },
+        {
+          "position": "2.1.5605/24",
+          "raw": "ekleyin",
+          "source": "[\"ekle\",\"VERB\",[[\"TAM_IMP\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+          "candidates": 3,
+          "signature": "dd42946c17c6eeee20b1469469c523e14a534e726a5965b7ba9b8a755a0fbffd"
+        }
+      ],
+      "prior_317": null,
+      "relation": {
+        "position": "2.1.5605/18",
+        "left": "2.1.5605/17",
+        "right": "2.1.5605/20",
+        "prefix": [
+          "2.1.5605/19"
+        ],
+        "shared_cases": [
+          "CASE_ABL"
+        ],
+        "case": "CASE_ABL",
+        "role": "kaynak",
+        "action": {
+          "position": "2.1.5605/24",
+          "keys": [
+            "[\"ekle\",\"VERB\",[[\"TAM_IMP\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]"
+          ],
+          "gap": [
+            "2.1.5605/21",
+            "2.1.5605/22",
+            "2.1.5605/23"
+          ]
+        },
+        "left_keys": [
+          "[\"günlük\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]"
+        ],
+        "right_keys": [
+          "[\"kaynak\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+          "[\"kaynak\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]"
+        ],
+        "signals": [
+          "esgudum_siniri",
+          "ortak_bas_kaniti"
+        ],
+        "branch": "K18.2",
+        "modes": {
+          "hal": true,
+          "bitisik": false,
+          "ortak": true
+        },
+        "echo": [],
+        "reason": "ortak_eylem",
+        "applied": false
+      },
+      "reference_case": "CASE_ABL",
+      "scores": {
+        "hal": {
+          "proposed": true,
+          "match": true,
+          "conflict": false,
+          "left": true,
+          "right": true,
+          "pair": true,
+          "verb": false,
+          "triple": false,
+          "earlier": null
+        },
+        "bitisik": {
+          "proposed": false,
+          "match": false,
+          "conflict": false,
+          "left": false,
+          "right": false,
+          "pair": false,
+          "verb": false,
+          "triple": false,
+          "earlier": null
+        },
+        "ortak": {
+          "proposed": true,
+          "match": true,
+          "conflict": false,
+          "left": true,
+          "right": true,
+          "pair": true,
+          "verb": true,
+          "triple": true,
+          "earlier": null
+        }
+      },
+      "echo_317": null,
+      "applied": false
+    },
+    {
+      "sid": "2.1.5662",
+      "left": "2.1.5662/17",
+      "conjunction": "2.1.5662/18",
+      "right": "2.1.5662/20",
+      "action": "2.1.5662/21",
+      "raw": "dosyalarını veya günlük verilerini görüntüleyebilirsiniz",
+      "positions": [
+        {
+          "position": "2.1.5662/17",
+          "raw": "dosyalarını",
+          "source": "[\"dosya\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+          "candidates": 12,
+          "signature": "e48dcaf2ee3d19fd3930656f6c2c834bf81314f9aa9baf1d3aec482fd929b3ab"
+        },
+        {
+          "position": "2.1.5662/18",
+          "raw": "veya",
+          "source": "[\"veya\",\"CONJ\",[],\"CONJ\"]",
+          "candidates": 1,
+          "signature": "e48dcaf2ee3d19fd3930656f6c2c834bf81314f9aa9baf1d3aec482fd929b3ab"
+        },
+        {
+          "position": "2.1.5662/20",
+          "raw": "verilerini",
+          "source": "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+          "candidates": 8,
+          "signature": "e48dcaf2ee3d19fd3930656f6c2c834bf81314f9aa9baf1d3aec482fd929b3ab"
+        },
+        {
+          "position": "2.1.5662/21",
+          "raw": "görüntüleyebilirsiniz",
+          "source": "[\"görüntüle\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+          "candidates": 21,
+          "signature": "e48dcaf2ee3d19fd3930656f6c2c834bf81314f9aa9baf1d3aec482fd929b3ab"
+        }
+      ],
+      "prior_317": null,
+      "relation": {
+        "position": "2.1.5662/18",
+        "left": "2.1.5662/17",
+        "right": "2.1.5662/20",
+        "prefix": [
+          "2.1.5662/19"
+        ],
+        "shared_cases": [
+          "CASE_ACC"
+        ],
+        "case": "CASE_ACC",
+        "role": "belirtili_nesne",
+        "action": {
+          "position": "2.1.5662/21",
+          "keys": [
+            "[\"görüntüle\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]"
+          ],
+          "gap": []
+        },
+        "left_keys": [
+          "[\"dosya\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+          "[\"dosya\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+          "[\"dosya\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+          "[\"dosya\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+        ],
+        "right_keys": [
+          "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+          "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+          "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+          "[\"veri\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+        ],
+        "signals": [
+          "esgudum_siniri",
+          "ortak_bas_kaniti"
+        ],
+        "branch": "K18.2",
+        "modes": {
+          "hal": true,
+          "bitisik": true,
+          "ortak": true
+        },
+        "echo": [],
+        "reason": "ortak_eylem",
+        "applied": false
+      },
+      "reference_case": "CASE_ACC",
+      "scores": {
+        "hal": {
+          "proposed": true,
+          "match": true,
+          "conflict": false,
+          "left": true,
+          "right": true,
+          "pair": true,
+          "verb": false,
+          "triple": false,
+          "earlier": null
+        },
+        "bitisik": {
+          "proposed": true,
+          "match": true,
+          "conflict": false,
+          "left": true,
+          "right": true,
+          "pair": true,
+          "verb": true,
+          "triple": true,
+          "earlier": null
+        },
+        "ortak": {
+          "proposed": true,
+          "match": true,
+          "conflict": false,
+          "left": true,
+          "right": true,
+          "pair": true,
+          "verb": true,
+          "triple": true,
+          "earlier": null
+        }
+      },
+      "echo_317": null,
+      "applied": false
+    }
+  ],
+  "checks": [
+    "İlişki dalı",
+    "Adaylar değişmez",
+    "Ortak baş",
+    "Belirtme",
+    "Bitişik",
+    "Ayrılma",
+    "Ve",
+    "Yahut",
+    "Bağlaç yolu yok",
+    "Bağlaç dışı",
+    "Sol komşu yok",
+    "Sağ komşu yok",
+    "Yalnız hâl",
+    "Yalın iyelik",
+    "Hâl uyuşmazlığı",
+    "İki ortak hâl",
+    "İyelik ve belirtme adayı",
+    "Sıra bağımsız",
+    "Farklı yollardan hâl toplama",
+    "Yanlış dış tür",
+    "Geçişsiz yüklem",
+    "Edilgen yüklem",
+    "İlk eylem aşılamaz",
+    "Eylemden sonra ve",
+    "İki ayrı eylem",
+    "Zarf fiil sınırı",
+    "Ayrılma ve geçişsiz",
+    "Belirleyici ve ad",
+    "Niteleyici",
+    "Çok uzun ön alan",
+    "Yeni bağlaç",
+    "Noktalama",
+    "Sol arama eksik",
+    "Sağ arama eksik",
+    "Baş araması eksik",
+    "Sol grup değişimi",
+    "Eylem grup değişimi",
+    "Ayrı adres",
+    "Yönelmeli hedef",
+    "Ara öbek izi",
+    "Yönelme yok",
+    "Yönelmeden sonra başka ad",
+    "Dördüncü ara sözcük",
+    "İkinci nesne",
+    "İkinci ayrılma",
+    "Aradaki zarf fiil",
+    "Ara engel",
+    "Yönelme belirtme için yetmez",
+    "İki komut",
+    "Çoğul ve iki hâl",
+    "İkinci komutun görevini koru",
+    "Kök farkı",
+    "Tamlanan farkı",
+    "Komut sınırı kapalı",
+    "Bağlam tanığı şart değil"
+  ],
+  "comparison": {
+    "stages": {
+      "hal": {
+        "total": 5,
+        "deferred": 0,
+        "earlier": 2,
+        "proposed": 5,
+        "match": 5,
+        "conflict": 0,
+        "left": 3,
+        "right": 5,
+        "pair": 3,
+        "verb": 0,
+        "triple": 0
+      },
+      "bitisik": {
+        "total": 5,
+        "deferred": 2,
+        "earlier": 2,
+        "proposed": 3,
+        "match": 3,
+        "conflict": 0,
+        "left": 1,
+        "right": 3,
+        "pair": 1,
+        "verb": 3,
+        "triple": 1
+      },
+      "ortak": {
+        "total": 5,
+        "deferred": 0,
+        "earlier": 2,
+        "proposed": 5,
+        "match": 5,
+        "conflict": 0,
+        "left": 3,
+        "right": 5,
+        "pair": 3,
+        "verb": 5,
+        "triple": 3
+      }
+    },
+    "patterns": {
+      "günlükleri veya bir veri kaynağını açın": {
+        "positions": [
+          "2.1.2596/10",
+          "2.1.5605/10"
+        ],
+        "stages": {
+          "hal": {
+            "total": 2,
+            "deferred": 0,
+            "earlier": 2,
+            "proposed": 2,
+            "match": 2,
+            "conflict": 0,
+            "left": 0,
+            "right": 2,
+            "pair": 0,
+            "verb": 0,
+            "triple": 0
+          },
+          "bitisik": {
+            "total": 2,
+            "deferred": 0,
+            "earlier": 2,
+            "proposed": 2,
+            "match": 2,
+            "conflict": 0,
+            "left": 0,
+            "right": 2,
+            "pair": 0,
+            "verb": 2,
+            "triple": 0
+          },
+          "ortak": {
+            "total": 2,
+            "deferred": 0,
+            "earlier": 2,
+            "proposed": 2,
+            "match": 2,
+            "conflict": 0,
+            "left": 0,
+            "right": 2,
+            "pair": 0,
+            "verb": 2,
+            "triple": 0
+          }
+        }
+      },
+      "günlüklerden veya veri kaynağından Performans İzleyicisi görünümüne ekleyin": {
+        "positions": [
+          "2.1.2596/18",
+          "2.1.5605/18"
+        ],
+        "stages": {
+          "hal": {
+            "total": 2,
+            "deferred": 0,
+            "earlier": 0,
+            "proposed": 2,
+            "match": 2,
+            "conflict": 0,
+            "left": 2,
+            "right": 2,
+            "pair": 2,
+            "verb": 0,
+            "triple": 0
+          },
+          "bitisik": {
+            "total": 2,
+            "deferred": 2,
+            "earlier": 0,
+            "proposed": 0,
+            "match": 0,
+            "conflict": 0,
+            "left": 0,
+            "right": 0,
+            "pair": 0,
+            "verb": 0,
+            "triple": 0
+          },
+          "ortak": {
+            "total": 2,
+            "deferred": 0,
+            "earlier": 0,
+            "proposed": 2,
+            "match": 2,
+            "conflict": 0,
+            "left": 2,
+            "right": 2,
+            "pair": 2,
+            "verb": 2,
+            "triple": 2
+          }
+        }
+      },
+      "dosyalarını veya günlük verilerini görüntüleyebilirsiniz": {
+        "positions": [
+          "2.1.5662/18"
+        ],
+        "stages": {
+          "hal": {
+            "total": 1,
+            "deferred": 0,
+            "earlier": 0,
+            "proposed": 1,
+            "match": 1,
+            "conflict": 0,
+            "left": 1,
+            "right": 1,
+            "pair": 1,
+            "verb": 0,
+            "triple": 0
+          },
+          "bitisik": {
+            "total": 1,
+            "deferred": 0,
+            "earlier": 0,
+            "proposed": 1,
+            "match": 1,
+            "conflict": 0,
+            "left": 1,
+            "right": 1,
+            "pair": 1,
+            "verb": 1,
+            "triple": 1
+          },
+          "ortak": {
+            "total": 1,
+            "deferred": 0,
+            "earlier": 0,
+            "proposed": 1,
+            "match": 1,
+            "conflict": 0,
+            "left": 1,
+            "right": 1,
+            "pair": 1,
+            "verb": 1,
+            "triple": 1
+          }
+        }
+      }
+    },
+    "matched_patterns": {
+      "hal": 3,
+      "bitisik": 2,
+      "ortak": 3
+    },
+    "by_case": {
+      "CASE_ACC": {
+        "hal": {
+          "total": 3,
+          "deferred": 0,
+          "earlier": 2,
+          "proposed": 3,
+          "match": 3,
+          "conflict": 0,
+          "left": 1,
+          "right": 3,
+          "pair": 1,
+          "verb": 0,
+          "triple": 0
+        },
+        "bitisik": {
+          "total": 3,
+          "deferred": 0,
+          "earlier": 2,
+          "proposed": 3,
+          "match": 3,
+          "conflict": 0,
+          "left": 1,
+          "right": 3,
+          "pair": 1,
+          "verb": 3,
+          "triple": 1
+        },
+        "ortak": {
+          "total": 3,
+          "deferred": 0,
+          "earlier": 2,
+          "proposed": 3,
+          "match": 3,
+          "conflict": 0,
+          "left": 1,
+          "right": 3,
+          "pair": 1,
+          "verb": 3,
+          "triple": 1
+        }
+      },
+      "CASE_ABL": {
+        "hal": {
+          "total": 2,
+          "deferred": 0,
+          "earlier": 0,
+          "proposed": 2,
+          "match": 2,
+          "conflict": 0,
+          "left": 2,
+          "right": 2,
+          "pair": 2,
+          "verb": 0,
+          "triple": 0
+        },
+        "bitisik": {
+          "total": 2,
+          "deferred": 2,
+          "earlier": 0,
+          "proposed": 0,
+          "match": 0,
+          "conflict": 0,
+          "left": 0,
+          "right": 0,
+          "pair": 0,
+          "verb": 0,
+          "triple": 0
+        },
+        "ortak": {
+          "total": 2,
+          "deferred": 0,
+          "earlier": 0,
+          "proposed": 2,
+          "match": 2,
+          "conflict": 0,
+          "left": 2,
+          "right": 2,
+          "pair": 2,
+          "verb": 2,
+          "triple": 2
+        }
+      }
+    },
+    "echo_317": [
+      "2.1.2596/10",
+      "2.1.5605/10"
+    ],
+    "extra_reasons": {
+      "sol_hal_yok": 9,
+      "ayri_eylem": 20,
+      "eylem_uyumsuz": 2,
+      "sag_oge": 1
+    },
+    "newly_linked": [
+      "2.1.2596/18",
+      "2.1.5605/18"
+    ],
+    "applied": false
+  },
+  "controls": {
+    "checks": [
+      "İlişki dalı",
+      "Adaylar değişmez",
+      "Ortak baş",
+      "Belirtme",
+      "Bitişik",
+      "Ayrılma",
+      "Ve",
+      "Yahut",
+      "Bağlaç yolu yok",
+      "Bağlaç dışı",
+      "Sol komşu yok",
+      "Sağ komşu yok",
+      "Yalnız hâl",
+      "Yalın iyelik",
+      "Hâl uyuşmazlığı",
+      "İki ortak hâl",
+      "İyelik ve belirtme adayı",
+      "Sıra bağımsız",
+      "Farklı yollardan hâl toplama",
+      "Yanlış dış tür",
+      "Geçişsiz yüklem",
+      "Edilgen yüklem",
+      "İlk eylem aşılamaz",
+      "Eylemden sonra ve",
+      "İki ayrı eylem",
+      "Zarf fiil sınırı",
+      "Ayrılma ve geçişsiz",
+      "Belirleyici ve ad",
+      "Niteleyici",
+      "Çok uzun ön alan",
+      "Yeni bağlaç",
+      "Noktalama",
+      "Sol arama eksik",
+      "Sağ arama eksik",
+      "Baş araması eksik",
+      "Sol grup değişimi",
+      "Eylem grup değişimi",
+      "Ayrı adres",
+      "Yönelmeli hedef",
+      "Ara öbek izi",
+      "Yönelme yok",
+      "Yönelmeden sonra başka ad",
+      "Dördüncü ara sözcük",
+      "İkinci nesne",
+      "İkinci ayrılma",
+      "Aradaki zarf fiil",
+      "Ara engel",
+      "Yönelme belirtme için yetmez",
+      "İki komut",
+      "Çoğul ve iki hâl",
+      "İkinci komutun görevini koru",
+      "Kök farkı",
+      "Tamlanan farkı",
+      "Komut sınırı kapalı",
+      "Bağlam tanığı şart değil"
+    ],
+    "previous": {
+      "prior": {
+        "retained": 1220,
+        "keep_matches": [
+          "2.1.5620/16",
+          "2.1.5623/5",
+          "2.1.5644/4"
+        ],
+        "extras": [
+          "2.1.1808/13",
+          "2.1.2102/1",
+          "2.1.2106/5",
+          "2.1.2107/4",
+          "2.1.2273/1",
+          "2.1.2596/13",
+          "2.1.2596/20",
+          "2.1.2925/7",
+          "2.1.2928/15",
+          "2.1.2953/1",
+          "2.1.5523/4",
+          "2.1.5532/2",
+          "2.1.5538/2",
+          "2.1.5544/13",
+          "2.1.5605/13",
+          "2.1.5605/20",
+          "2.1.6007/16",
+          "2.1.6010/1",
+          "2.1.6011/1",
+          "2.1.6109/9",
+          "2.1.658/1",
+          "2.1.660/1"
+        ],
+        "numeric": {
+          "2.1.5619/5": {
+            "physical": true,
+            "previous": [
+              "[\"dosya\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+              "[\"dosya\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+              "[\"dosya\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+            ],
+            "proposed": []
+          },
+          "2.1.5619/9": {
+            "physical": true,
+            "previous": [
+              "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+              "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+              "[\"veri\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+            ],
+            "proposed": []
+          },
+          "2.1.5620/16": {
+            "physical": true,
+            "previous": [
+              "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+              "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+              "[\"veri\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+            ],
+            "proposed": [
+              "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+              "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+              "[\"veri\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+            ]
+          },
+          "2.1.5623/5": {
+            "physical": true,
+            "previous": [
+              "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+              "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+              "[\"veri\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+            ],
+            "proposed": [
+              "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+              "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+              "[\"veri\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+            ]
+          },
+          "2.1.5644/4": {
+            "physical": true,
+            "previous": [
+              "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+              "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+              "[\"veri\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+            ],
+            "proposed": [
+              "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+              "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+              "[\"veri\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+            ]
+          },
+          "2.1.5662/20": {
+            "physical": true,
+            "previous": [
+              "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+              "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+              "[\"veri\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+            ],
+            "proposed": [
+              "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+              "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+              "[\"veri\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+            ]
+          }
+        },
+        "separate": [
+          {
+            "position": "2.1.379/5",
+            "outer_ok": true,
+            "scope_ok": true,
+            "common": [],
+            "active": false
+          },
+          {
+            "position": "2.1.5662/6",
+            "outer_ok": true,
+            "scope_ok": true,
+            "common": [
+              "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+              "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+              "[\"veri\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]"
+            ],
+            "active": false
+          }
+        ],
+        "genitive": {
+          "scope": "acik_ilgi",
+          "proposal": false
+        },
+        "other_controls": [
+          "2.1.1808/5",
+          "2.1.1818/1",
+          "2.1.1819/4",
+          "2.1.1829/6",
+          "2.1.2003/7",
+          "2.1.2106/7",
+          "2.1.2107/6",
+          "2.1.2273/3",
+          "2.1.2440/6",
+          "2.1.2458/1",
+          "2.1.2607/1",
+          "2.1.2842/7",
+          "2.1.2855/7",
+          "2.1.2857/6",
+          "2.1.2925/1",
+          "2.1.2928/1",
+          "2.1.2928/19",
+          "2.1.2953/3",
+          "2.1.379/1",
+          "2.1.5323/1",
+          "2.1.5387/1",
+          "2.1.5514/6",
+          "2.1.5518/2",
+          "2.1.5523/1",
+          "2.1.5524/1",
+          "2.1.5530/2",
+          "2.1.5532/20",
+          "2.1.5533/2",
+          "2.1.5538/26",
+          "2.1.5541/2",
+          "2.1.5544/11",
+          "2.1.5619/1",
+          "2.1.5620/12",
+          "2.1.5623/1",
+          "2.1.5662/13",
+          "2.1.5663/13",
+          "2.1.5664/13",
+          "2.1.5687/11",
+          "2.1.5849/7",
+          "2.1.6007/18",
+          "2.1.6010/3",
+          "2.1.6011/3",
+          "2.1.6044/1",
+          "2.1.6060/8",
+          "2.1.6079/7",
+          "2.1.6082/6",
+          "2.1.6109/1",
+          "2.1.658/3",
+          "2.1.660/3",
+          "2.1.904/12",
+          "2.1.907/7"
+        ],
+        "non_adj": [
+          "2.1.2107/1",
+          "2.1.2458/6",
+          "2.1.5323/13",
+          "2.1.5541/18",
+          "2.1.5685/4",
+          "2.1.5687/4"
+        ],
+        "boundary": [
+          "2.1.5531/8",
+          "2.1.5537/8"
+        ],
+        "prior_rerun": false,
+        "applied": false,
+        "checks": [
+          "İki dal ayrı konumlarda",
+          "Sıfat ve baş",
+          "İyelikli baş tek başına yetmez",
+          "Sıfat denemesi",
+          "Ad denemesi",
+          "Derece",
+          "Sadece yazım yetersiz",
+          "Türemiş sıfat ile derece",
+          "Ad ve farklı hâl",
+          "Ayrı hâl tanığı dışarıda",
+          "Başka hâlle ad dalı",
+          "Yerel aşamaya sızma",
+          "Sıfat varken yalın ad dayatılamaz",
+          "Eylem rakibi",
+          "Yalnız sıfat",
+          "Yalnız ad",
+          "İlgi tamlayanı",
+          "İkinci kişi başı",
+          "İyeliksiz baş",
+          "Ölçü öbeği",
+          "Kalıp ihtimali",
+          "Tek bir zarf tanığı yetmez",
+          "Çeşitli başlar yetmez",
+          "Geniş karşılaştırma",
+          "İkinci aşamayı ana sayma",
+          "Aynı baş ve derece",
+          "Aynı içerik dışarıda",
+          "Kontrol tanığı kapalı",
+          "Zarf fiili engelle",
+          "Yanlış olarak adayı",
+          "Eşgüdüm",
+          "İki ayrı dayanak",
+          "Diğer eş",
+          "Tanık duyarlılığı",
+          "Bağlaç tek başına yetmez",
+          "Grup sınırı",
+          "Noktalama",
+          "Dış hâl uyumsuz",
+          "Aynı ad tekrarı",
+          "Engelli baş",
+          "Engelli sol",
+          "Eksik aday",
+          "Farklı grup",
+          "Aday sırası",
+          "Fiziksel küme"
+        ]
+      },
+      "prior_rerun": false,
+      "kept": 1220,
+      "checks": [
+        "Sıklık",
+        "Dönem genellemesi",
+        "Yalnız yazım",
+        "Zaman kökü yok",
+        "Yanlış olarak yolu",
+        "Rol anlamı",
+        "Eylem eksik",
+        "Sayı ve olarak",
+        "Sınır",
+        "Eksik arama",
+        "Kontrol engeli",
+        "Noktalama",
+        "Koşut ad",
+        "Ayrılma uyumu",
+        "Ayrı hâller",
+        "İyeliksiz karşı baş",
+        "Çekimsiz ad",
+        "Bağlaç yolu",
+        "Koşut grupta engel",
+        "Sayılan ad",
+        "Etken eylem",
+        "Ayrılma eksik",
+        "Tek ve bir",
+        "Tek eylem yetmez",
+        "Sıklık aktarılamaz",
+        "Koşut ad ve eylem",
+        "Sayılan ad ve eylem",
+        "Sıklık maskesi",
+        "İki bağımsız yapı",
+        "Tüm dış adlar",
+        "Aşamalar",
+        "Tek tanığa duyarlılık",
+        "Metin kopyası",
+        "Koşut cümleleri birlikte çıkar",
+        "Başka köke taşıma",
+        "Aynı cümle",
+        "Aday sırası",
+        "Yalnız ad tanığı yetmez",
+        "Farklı hâl",
+        "Tekrar yeterli değil",
+        "Tür belirsizliği",
+        "Süre sınırı",
+        "Belirleyici ve sayı",
+        "Açık süre",
+        "Süre ve teknik baş",
+        "Tek ölçü adayı",
+        "Karşıt sayılar",
+        "Sayı karşıtı çıkarıldı",
+        "Eşgüdüm",
+        "Eşgüdüm sınırı",
+        "Eşgüdümde hâl",
+        "Eşgüdüm ve sıklık yetmez"
+      ],
+      "applied": false,
+      "preserved_common": [
+        "2.1.2003/9",
+        "2.1.5662/17",
+        "2.1.5662/20",
+        "2.1.6109/4",
+        "2.1.6636/1",
+        "2.1.904/14"
+      ],
+      "prior_pairs": [
+        "2.1.2003/9",
+        "2.1.5662/17",
+        "2.1.5662/20",
+        "2.1.6109/4"
+      ],
+      "prior_extra": [
+        "2.1.2597/15",
+        "2.1.2597/26",
+        "2.1.2925/3",
+        "2.1.5603/1",
+        "2.1.5619/5",
+        "2.1.5644/12",
+        "2.1.5663/15",
+        "2.1.5664/20",
+        "2.1.5664/3"
+      ],
+      "prior_open": [
+        "2.1.395/11",
+        "2.1.5604/5",
+        "2.1.5619/9",
+        "2.1.5663/3"
+      ]
+    },
+    "prior_rerun": false,
+    "applied": false,
+    "retained": 1220,
+    "negative": {
+      "position": "2.1.5619/7",
+      "trace": {
+        "position": "2.1.5619/7",
+        "left": "2.1.5619/6",
+        "right": null,
+        "prefix": [],
+        "shared_cases": [],
+        "case": null,
+        "role": null,
+        "action": null,
+        "left_keys": [],
+        "right_keys": [],
+        "signals": [],
+        "branch": null,
+        "modes": {
+          "hal": false,
+          "bitisik": false,
+          "ortak": false
+        },
+        "echo": [],
+        "reason": "ayri_eylem",
+        "applied": false
+      },
+      "avoided": true
+    },
+    "counted": {
+      "position": "2.1.2597/8",
+      "prior": {
+        "kind": "sayilan_ad",
+        "lemma": "günlük",
+        "span": [
+          "2.1.2597/6",
+          "2.1.2597/7",
+          "2.1.2597/8",
+          "2.1.2597/9"
+        ]
+      },
+      "source": "[\"günlük\",\"ADJ\",[],\"ADJ\"]",
+      "used_as_conjunction": false
+    },
+    "remaining": [
+      "2.1.2107/15",
+      "2.1.2107/20",
+      "2.1.2440/10",
+      "2.1.2464/3",
+      "2.1.2596/15",
+      "2.1.2928/11",
+      "2.1.393/8",
+      "2.1.395/4",
+      "2.1.5323/15",
+      "2.1.5387/7",
+      "2.1.5511/12",
+      "2.1.5511/4",
+      "2.1.5522/5",
+      "2.1.5523/12",
+      "2.1.5531/10",
+      "2.1.5532/10",
+      "2.1.5532/3",
+      "2.1.5534/8",
+      "2.1.5537/10",
+      "2.1.5538/10",
+      "2.1.5538/3",
+      "2.1.5544/3",
+      "2.1.5603/7",
+      "2.1.5605/15",
+      "2.1.5617/17",
+      "2.1.5620/10",
+      "2.1.5620/4",
+      "2.1.5623/7",
+      "2.1.5643/14",
+      "2.1.5663/6",
+      "2.1.5664/6",
+      "2.1.5687/2"
+    ],
+    "unscored": [],
+    "previous_main": [
+      "2.1.2597/15",
+      "2.1.2597/26",
+      "2.1.5603/1",
+      "2.1.5619/5",
+      "2.1.5644/12",
+      "2.1.5662/17",
+      "2.1.5662/20",
+      "2.1.5663/3",
+      "2.1.5663/15",
+      "2.1.5664/3",
+      "2.1.5664/20"
+    ],
+    "previous_comparison": [
+      "2.1.2003/9",
+      "2.1.2925/3",
+      "2.1.395/11",
+      "2.1.5604/5",
+      "2.1.5619/9",
+      "2.1.6109/4",
+      "2.1.6636/1",
+      "2.1.904/14"
+    ]
+  },
+  "agent_draft": true,
+  "role_only": true,
+  "independent_evaluation": false,
+  "relation_gold": false,
+  "applied": false,
+  "training_applied": false,
+  "calibration_applied": false,
+  "production_changed": false,
+  "sealed_test_used": false
+}

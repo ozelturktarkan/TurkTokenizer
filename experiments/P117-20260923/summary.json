@@ -1,0 +1,286 @@
+{
+  "stage": "P117",
+  "status": "COMPLETE",
+  "engineering": "PASS",
+  "created_utc": "2026-09-23T09:20:51.503636+00:00",
+  "cache_limit_bytes": 4194304,
+  "entry_limit": 1024,
+  "timing": {
+    "baseline": {
+      "processes": 6,
+      "first_seconds": 7.092555750044994,
+      "warm_seconds": 6.668186500028241,
+      "ready_seconds": 0.39488864998565987,
+      "init_seconds": 0.754673850024119,
+      "ready_init_first_seconds": 8.248391699977219,
+      "final_native_memory": {
+        "rss_mib": 75.58984375,
+        "peak_rss_mib": 76.505859375,
+        "private_commit_mib": 18.935546875,
+        "peak_private_commit_mib": 19.416015625,
+        "page_faults": 37850.5
+      },
+      "first_native_memory": {
+        "rss_mib": 74.66796875,
+        "peak_rss_mib": 75.09765625,
+        "private_commit_mib": 17.990234375,
+        "peak_private_commit_mib": 18.783203125,
+        "page_faults": 25060.0
+      },
+      "positions": 15940,
+      "serialized_bytes": 77913
+    },
+    "candidate": {
+      "processes": 6,
+      "first_seconds": 7.022643250005785,
+      "warm_seconds": 6.493649950018153,
+      "ready_seconds": 0.39921035000588745,
+      "init_seconds": 0.7527453500661068,
+      "ready_init_first_seconds": 8.18484904995421,
+      "final_native_memory": {
+        "rss_mib": 75.52734375,
+        "peak_rss_mib": 76.69140625,
+        "private_commit_mib": 18.736328125,
+        "peak_private_commit_mib": 19.65234375,
+        "page_faults": 38604.0
+      },
+      "first_native_memory": {
+        "rss_mib": 75.416015625,
+        "peak_rss_mib": 75.552734375,
+        "private_commit_mib": 18.431640625,
+        "peak_private_commit_mib": 18.69921875,
+        "page_faults": 25197.5
+      },
+      "positions": 15940,
+      "serialized_bytes": 77913
+    },
+    "bpe": {
+      "processes": 3,
+      "first_seconds": 0.05155089998152107,
+      "warm_seconds": 0.05239219998475164,
+      "ready_seconds": 0.3987243000883609,
+      "init_seconds": 6.00004568696022e-07,
+      "ready_init_first_seconds": 0.44952710007783026,
+      "final_native_memory": {
+        "rss_mib": 7.33984375,
+        "peak_rss_mib": 7.796875,
+        "private_commit_mib": 4.50390625,
+        "peak_private_commit_mib": 5.140625,
+        "page_faults": 2476
+      },
+      "first_native_memory": {
+        "rss_mib": 6.49609375,
+        "peak_rss_mib": 6.49609375,
+        "private_commit_mib": 3.37890625,
+        "peak_private_commit_mib": 3.3828125,
+        "page_faults": 1712
+      },
+      "positions": 18310,
+      "serialized_bytes": 73240
+    }
+  },
+  "paired_candidate_over_baseline": {
+    "first": {
+      "paired_ratios": [
+        0.9882347696875501,
+        0.9960046944822051,
+        0.9685281109638939,
+        0.9885351003852365,
+        0.9833204504694905,
+        1.0010484626883946
+      ],
+      "geometric_mean_ratio": 0.9875581310795187,
+      "bootstrap95": [
+        0.9788068263034599,
+        0.9951433459266106
+      ],
+      "local_gain": true
+    },
+    "warm": {
+      "paired_ratios": [
+        0.9730197144184651,
+        0.9624903618571554,
+        0.966916868998501,
+        0.9888420726547458,
+        0.9803657009951335,
+        0.9667792371877875
+      ],
+      "geometric_mean_ratio": 0.9730270661138958,
+      "bootstrap95": [
+        0.966406177680705,
+        0.9807211956422109
+      ],
+      "local_gain": true
+    },
+    "ready_init_first": {
+      "paired_ratios": [
+        0.99226745959843,
+        0.9960645883909788,
+        0.9694629423670762,
+        0.9915625818191993,
+        0.9858323185873488,
+        1.0009951127124221
+      ],
+      "geometric_mean_ratio": 0.9893131159486099,
+      "bootstrap95": [
+        0.9803597897486808,
+        0.9963179750394846
+      ],
+      "local_gain": true
+    }
+  },
+  "local_first_and_warm_gain": true,
+  "paired_final_native_memory_delta": {
+    "rss_mib": 0.55078125,
+    "peak_rss_mib": 0.220703125,
+    "private_commit_mib": 0.375,
+    "peak_private_commit_mib": 0.1875,
+    "page_faults": -426.5
+  },
+  "common_suffix_plan_unchanged": {
+    "rows": 876,
+    "predicates": 531,
+    "estimated_reserved_heap_bytes": 58784,
+    "static_cell_bytes": 56,
+    "variant_string_capacity_bytes": 704,
+    "extra_query_bool_elements": 531,
+    "original_output_bool_elements": 876,
+    "estimate_excludes_allocator_overhead": true
+  },
+  "allowed_rules_warm_diagnostic": {
+    "search_plans_created": 5642,
+    "classes_built": 128725,
+    "class_uses": 765230,
+    "source_rows_scanned": 3735299,
+    "pair_elements_built": 162142,
+    "logical_skipped_mids": 27056068,
+    "peak_retained_list_capacity_bytes": 2976,
+    "build_ns": 32278600,
+    "oracle_class_checks": 0,
+    "allowed_pair_visits": 1301854,
+    "primary_stack_estimate_bytes": 880,
+    "pair_element_bytes": 24
+  },
+  "suffix_oracle_cases": 48,
+  "executable_bytes": {
+    "baseline": 1389568,
+    "candidate": 1392640,
+    "profile": 1408512,
+    "baseline_profile": 1404928,
+    "oracle": 1397760,
+    "suffix_oracle": 1390592
+  },
+  "diagnostic_scopes_descriptive_only": {
+    "baseline": {
+      "SEARCH_PREFILTER": {
+        "inclusive_seconds": 0.1401661,
+        "calls": 5642
+      },
+      "SEARCH_API": {
+        "inclusive_seconds": 3.8818142,
+        "calls": 5665
+      },
+      "SEARCH_RULE_LOOP": {
+        "inclusive_seconds": 2.339614,
+        "calls": 179293
+      }
+    },
+    "candidate": {
+      "SEARCH_PREFILTER": {
+        "inclusive_seconds": 0.1419738,
+        "calls": 5642
+      },
+      "SEARCH_API": {
+        "inclusive_seconds": 3.7948209,
+        "calls": 5665
+      },
+      "SEARCH_RULE_LOOP": {
+        "inclusive_seconds": 2.2609456,
+        "calls": 179293
+      }
+    }
+  },
+  "behavior_validation": {
+    "encode_only_wire_checks": 2084,
+    "encode_only_id_checks": 2084,
+    "exact_full_audits": 484,
+    "exact_physical_id_documents": 2084,
+    "exact_wire_documents": 2084,
+    "utf8_roundtrips": 2084,
+    "exact_unfuse_documents": 2084,
+    "full_smoke_analysis_checks": 48,
+    "extra_cache_audits": 56
+  },
+  "mask_oracle": {
+    "status": "PASS",
+    "documents": 2084,
+    "actual_encode_mask_calls": 39642,
+    "actual_encode_row_equalities": 34726392,
+    "all_calls": 40036,
+    "all_row_equalities": 35071536,
+    "direct_raw_checks": 98,
+    "plan_info": [
+      1,
+      1,
+      876,
+      531,
+      58784,
+      56,
+      704
+    ],
+    "actual_encode_allowed_info": [
+      39642,
+      902102,
+      4722039,
+      26287342,
+      1098514,
+      165495829,
+      3264,
+      171538600,
+      902102,
+      7571747,
+      880,
+      24
+    ],
+    "final_allowed_info": [
+      39938,
+      905008,
+      4732585,
+      26373209,
+      1102476,
+      165869106,
+      3744,
+      172194400,
+      905008,
+      7592915,
+      880,
+      24
+    ],
+    "allowed_list_oracle_passed": true,
+    "wire_stream_sha256": "d2359821b61eb0891b9fcb49319e295420028f062caa92081cfee150db36af27",
+    "scope": "Assertions compare unchanged possible() independently for every row on every real mask invocation; direct raw tests normalize in Rust, including inadmissible strings. Not timing data."
+  },
+  "raw_output_stats_cases": 396,
+  "timing_cache_equalities": 24,
+  "diagnostic_work_cache_equalities": 4,
+  "source_scope": {
+    "status": "PASS",
+    "modified_files": [
+      "engine/lib.rs",
+      "engine/search.rs",
+      "main.rs"
+    ],
+    "new_files": [
+      "engine/allowed_rules.rs"
+    ],
+    "all_other_sources_identical": true,
+    "original_possible_preserved": true
+  },
+  "public_default_changed": false,
+  "research_baseline_unchanged": "P107-20260923",
+  "memory_candidate_unchanged": "P111-20260923",
+  "bpe_overall_superiority_demonstrated": false,
+  "closed_test_used": false,
+  "new_independent_accuracy_claim": false,
+  "next_action": "Muhalif review and user report; await direction. No automatic P118."
+}

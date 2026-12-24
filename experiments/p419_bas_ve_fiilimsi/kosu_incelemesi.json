@@ -1,0 +1,1020 @@
+{
+  "phase": "P419",
+  "run": "20261217T191611886176Z",
+  "split": "Ana TRAIN",
+  "agent_draft": true,
+  "independent_evaluation": false,
+  "applied": false,
+  "production_changed": false,
+  "modes": {
+    "P418": {
+      "targets": {
+        "total": 101,
+        "conditional": 5,
+        "supported": 0,
+        "exact": 5,
+        "mismatch": 0,
+        "key_retained": 5,
+        "single_joint": 5,
+        "blocked": 52,
+        "none": 44,
+        "branch_uses": {
+          "K03.1": 5,
+          "K03.2": 5
+        }
+      },
+      "all_active": 8,
+      "outside_count": 3
+    },
+    "R": {
+      "targets": {
+        "total": 101,
+        "conditional": 12,
+        "supported": 0,
+        "exact": 12,
+        "mismatch": 0,
+        "key_retained": 12,
+        "single_joint": 12,
+        "blocked": 45,
+        "none": 44,
+        "branch_uses": {
+          "K03.1": 12,
+          "K03.2": 12
+        }
+      },
+      "all_active": 18,
+      "outside_count": 6
+    },
+    "F": {
+      "targets": {
+        "total": 101,
+        "conditional": 14,
+        "supported": 0,
+        "exact": 14,
+        "mismatch": 0,
+        "key_retained": 14,
+        "single_joint": 14,
+        "blocked": 43,
+        "none": 44,
+        "branch_uses": {
+          "K03.1": 14,
+          "K03.2": 14
+        }
+      },
+      "all_active": 18,
+      "outside_count": 4
+    },
+    "RF": {
+      "targets": {
+        "total": 101,
+        "conditional": 22,
+        "supported": 0,
+        "exact": 22,
+        "mismatch": 0,
+        "key_retained": 22,
+        "single_joint": 22,
+        "blocked": 35,
+        "none": 44,
+        "branch_uses": {
+          "K03.1": 22,
+          "K03.2": 22
+        }
+      },
+      "all_active": 32,
+      "outside_count": 10
+    }
+  },
+  "previous_open_targets": {
+    "hypothesis": 22,
+    "blocked": 29,
+    "none": 4
+  },
+  "target_hypotheses": [
+    {
+      "owner": "1.10.31/0",
+      "head": "1.10.31/2",
+      "phrase": "Evin o bölümü",
+      "active_modes": [
+        "R",
+        "RF"
+      ],
+      "remaining_weak": [
+        "left_alternative",
+        "modifier_alternative",
+        "not_unanimous",
+        "possible_chain",
+        "right_alternative"
+      ],
+      "rivals": [
+        "1.10.31/4"
+      ],
+      "joint_keys": {
+        "owner": [
+          "[\"ev\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]"
+        ],
+        "head": [
+          "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ]
+      }
+    },
+    {
+      "owner": "1.15.138/0",
+      "head": "1.15.138/2",
+      "phrase": "Gövdesinin alt bölümü",
+      "active_modes": [
+        "R",
+        "RF"
+      ],
+      "remaining_weak": [
+        "modifier_alternative",
+        "not_unanimous",
+        "possible_chain",
+        "right_alternative"
+      ],
+      "rivals": [
+        "1.15.138/3"
+      ],
+      "joint_keys": {
+        "owner": [
+          "[\"gövde\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]"
+        ],
+        "head": [
+          "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ]
+      }
+    },
+    {
+      "owner": "1.15.141/4",
+      "head": "1.15.141/6",
+      "phrase": "gövdesinin üst bölümünü",
+      "active_modes": [
+        "P418",
+        "R",
+        "F",
+        "RF"
+      ],
+      "remaining_weak": [
+        "modifier_alternative",
+        "not_unanimous",
+        "possible_chain",
+        "right_alternative"
+      ],
+      "rivals": [],
+      "joint_keys": {
+        "owner": [
+          "[\"gövde\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]"
+        ],
+        "head": [
+          "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+        ]
+      }
+    },
+    {
+      "owner": "2.1.1128/1",
+      "head": "2.1.1128/3",
+      "phrase": "içeriğinin bir bölümünü",
+      "active_modes": [
+        "P418",
+        "R",
+        "F",
+        "RF"
+      ],
+      "remaining_weak": [
+        "modifier_alternative",
+        "not_unanimous",
+        "possible_chain",
+        "right_alternative"
+      ],
+      "rivals": [],
+      "joint_keys": {
+        "owner": [
+          "[\"içerik\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"içerik\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"içerik\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"içerik\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]"
+        ],
+        "head": [
+          "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+        ]
+      }
+    },
+    {
+      "owner": "2.1.1405/2",
+      "head": "2.1.1405/4",
+      "phrase": "bilgilerinin bir kısmı",
+      "active_modes": [
+        "F",
+        "RF"
+      ],
+      "remaining_weak": [
+        "modifier_alternative",
+        "not_unanimous",
+        "possible_chain",
+        "right_alternative"
+      ],
+      "rivals": [],
+      "joint_keys": {
+        "owner": [
+          "[\"bilgi\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"bilgi\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"bilgi\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"bilgi\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]"
+        ],
+        "head": [
+          "[\"kısım\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ]
+      }
+    },
+    {
+      "owner": "2.1.1555/2",
+      "head": "2.1.1555/4",
+      "phrase": "değişkenlerin kesirli kısmı",
+      "active_modes": [
+        "F",
+        "RF"
+      ],
+      "remaining_weak": [
+        "left_alternative",
+        "modifier_alternative",
+        "not_unanimous",
+        "possible_chain",
+        "right_alternative"
+      ],
+      "rivals": [],
+      "joint_keys": {
+        "owner": [
+          "[\"değişken\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"değişken\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]"
+        ],
+        "head": [
+          "[\"kısım\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ]
+      }
+    },
+    {
+      "owner": "2.1.2004/1",
+      "head": "2.1.2004/3",
+      "phrase": "ilkenizin bir bölümü",
+      "active_modes": [
+        "R",
+        "RF"
+      ],
+      "remaining_weak": [
+        "modifier_alternative",
+        "not_unanimous",
+        "possible_chain",
+        "right_alternative"
+      ],
+      "rivals": [
+        "2.1.2004/6"
+      ],
+      "joint_keys": {
+        "owner": [
+          "[\"ilke\",\"NOUN\",[[\"POSS_2_PLUR\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]"
+        ],
+        "head": [
+          "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ]
+      }
+    },
+    {
+      "owner": "2.1.3026/5",
+      "head": "2.1.3026/7",
+      "phrase": "içeriğin bir bölümü",
+      "active_modes": [
+        "R",
+        "RF"
+      ],
+      "remaining_weak": [
+        "left_alternative",
+        "modifier_alternative",
+        "not_unanimous",
+        "possible_chain",
+        "right_alternative"
+      ],
+      "rivals": [
+        "2.1.3026/8"
+      ],
+      "joint_keys": {
+        "owner": [
+          "[\"içerik\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"içerik\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]"
+        ],
+        "head": [
+          "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ]
+      }
+    },
+    {
+      "owner": "2.1.3672/0",
+      "head": "2.1.3672/2",
+      "phrase": "Listenin bir bölümünü",
+      "active_modes": [
+        "P418",
+        "R",
+        "F",
+        "RF"
+      ],
+      "remaining_weak": [
+        "modifier_alternative",
+        "not_unanimous",
+        "possible_chain",
+        "right_alternative"
+      ],
+      "rivals": [],
+      "joint_keys": {
+        "owner": [
+          "[\"liste\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"liste\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]"
+        ],
+        "head": [
+          "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+        ]
+      }
+    },
+    {
+      "owner": "2.1.3760/0",
+      "head": "2.1.3760/2",
+      "phrase": "Sayının kesirli bölümü",
+      "active_modes": [
+        "P418",
+        "R",
+        "F",
+        "RF"
+      ],
+      "remaining_weak": [
+        "left_alternative",
+        "modifier_alternative",
+        "not_unanimous",
+        "possible_chain",
+        "right_alternative"
+      ],
+      "rivals": [],
+      "joint_keys": {
+        "owner": [
+          "[\"say\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"say\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"sayı\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"sayı\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"sayın\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]"
+        ],
+        "head": [
+          "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ]
+      }
+    },
+    {
+      "owner": "2.1.4442/2",
+      "head": "2.1.4442/4",
+      "phrase": "listesinin bir bölümünü",
+      "active_modes": [
+        "R",
+        "RF"
+      ],
+      "remaining_weak": [
+        "modifier_alternative",
+        "not_unanimous",
+        "possible_chain",
+        "right_alternative"
+      ],
+      "rivals": [
+        "2.1.4442/8"
+      ],
+      "joint_keys": {
+        "owner": [
+          "[\"liste\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]"
+        ],
+        "head": [
+          "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+        ]
+      }
+    },
+    {
+      "owner": "2.1.4829/2",
+      "head": "2.1.4829/5",
+      "phrase": "değerin yalnızca bir bölümünü",
+      "active_modes": [
+        "F",
+        "RF"
+      ],
+      "remaining_weak": [
+        "left_alternative",
+        "modifier_alternative",
+        "not_unanimous",
+        "possible_chain",
+        "right_alternative"
+      ],
+      "rivals": [],
+      "joint_keys": {
+        "owner": [
+          "[\"değer\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]"
+        ],
+        "head": [
+          "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+        ]
+      }
+    },
+    {
+      "owner": "2.1.4856/2",
+      "head": "2.1.4856/5",
+      "phrase": "değerin yalnızca bir bölümünü",
+      "active_modes": [
+        "F",
+        "RF"
+      ],
+      "remaining_weak": [
+        "left_alternative",
+        "modifier_alternative",
+        "not_unanimous",
+        "possible_chain",
+        "right_alternative"
+      ],
+      "rivals": [],
+      "joint_keys": {
+        "owner": [
+          "[\"değer\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]"
+        ],
+        "head": [
+          "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+        ]
+      }
+    },
+    {
+      "owner": "2.1.5291/15",
+      "head": "2.1.5291/17",
+      "phrase": "adının bir bölümünü",
+      "active_modes": [
+        "P418",
+        "R",
+        "F",
+        "RF"
+      ],
+      "remaining_weak": [
+        "modifier_alternative",
+        "not_unanimous",
+        "possible_chain",
+        "right_alternative"
+      ],
+      "rivals": [],
+      "joint_keys": {
+        "owner": [
+          "[\"ad\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"ad\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]"
+        ],
+        "head": [
+          "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+        ]
+      }
+    },
+    {
+      "owner": "3.140.90/20",
+      "head": "3.140.90/22",
+      "phrase": "işin hukuki kısmı",
+      "active_modes": [
+        "R",
+        "RF"
+      ],
+      "remaining_weak": [
+        "left_alternative",
+        "modifier_alternative",
+        "not_unanimous",
+        "possible_chain",
+        "right_alternative"
+      ],
+      "rivals": [
+        "3.140.90/23"
+      ],
+      "joint_keys": {
+        "owner": [
+          "[\"iş\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]"
+        ],
+        "head": [
+          "[\"kısım\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ]
+      }
+    },
+    {
+      "owner": "3.171.29/0",
+      "head": "3.171.29/2",
+      "phrase": "Bunun bir bölümü",
+      "active_modes": [
+        "R",
+        "RF"
+      ],
+      "remaining_weak": [
+        "left_alternative",
+        "modifier_alternative",
+        "not_unanimous",
+        "possible_chain",
+        "right_alternative"
+      ],
+      "rivals": [
+        "3.171.29/4"
+      ],
+      "joint_keys": {
+        "owner": [
+          "[\"bu\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"bun\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]"
+        ],
+        "head": [
+          "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ]
+      }
+    },
+    {
+      "owner": "3.350.10/3",
+      "head": "3.350.10/7",
+      "phrase": "satışlarının daha büyük bir bölümünü",
+      "active_modes": [
+        "F",
+        "RF"
+      ],
+      "remaining_weak": [
+        "compound_or_degree",
+        "modifier_alternative",
+        "not_unanimous",
+        "possible_chain",
+        "right_alternative"
+      ],
+      "rivals": [],
+      "joint_keys": {
+        "owner": [
+          "[\"satış\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"satış\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"satış\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"satış\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]"
+        ],
+        "head": [
+          "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+        ]
+      }
+    },
+    {
+      "owner": "3.352.2/0",
+      "head": "3.352.2/2",
+      "phrase": "Bankacıların bir bölümü",
+      "active_modes": [
+        "F",
+        "RF"
+      ],
+      "remaining_weak": [
+        "left_alternative",
+        "modifier_alternative",
+        "not_unanimous",
+        "possible_chain",
+        "right_alternative"
+      ],
+      "rivals": [],
+      "joint_keys": {
+        "owner": [
+          "[\"banka\",\"NOUN\",[[\"N_AGENT\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"banka\",\"PROPN\",[[\"N_AGENT\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]"
+        ],
+        "head": [
+          "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ]
+      }
+    },
+    {
+      "owner": "3.352.6/2",
+      "head": "3.352.6/4",
+      "phrase": "bankacıların bir bölümü",
+      "active_modes": [
+        "RF"
+      ],
+      "remaining_weak": [
+        "left_alternative",
+        "modifier_alternative",
+        "not_unanimous",
+        "possible_chain",
+        "right_alternative"
+      ],
+      "rivals": [
+        "3.352.6/12",
+        "3.352.6/9"
+      ],
+      "joint_keys": {
+        "owner": [
+          "[\"banka\",\"NOUN\",[[\"N_AGENT\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]"
+        ],
+        "head": [
+          "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ]
+      }
+    },
+    {
+      "owner": "3.36.42/0",
+      "head": "3.36.42/2",
+      "phrase": "Mekanın kapalı bölümü",
+      "active_modes": [
+        "F",
+        "RF"
+      ],
+      "remaining_weak": [
+        "left_alternative",
+        "modifier_alternative",
+        "not_unanimous",
+        "possible_chain",
+        "right_alternative"
+      ],
+      "rivals": [],
+      "joint_keys": {
+        "owner": [
+          "[\"mekan\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]"
+        ],
+        "head": [
+          "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ]
+      }
+    },
+    {
+      "owner": "3.52.109/0",
+      "head": "3.52.109/2",
+      "phrase": "Yöneticilerin bir kısmı",
+      "active_modes": [
+        "F",
+        "RF"
+      ],
+      "remaining_weak": [
+        "left_alternative",
+        "modifier_alternative",
+        "not_unanimous",
+        "possible_chain",
+        "right_alternative"
+      ],
+      "rivals": [],
+      "joint_keys": {
+        "owner": [
+          "[\"yönet\",\"VERB\",[[\"V_AGENT\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"yönet\",\"VERB\",[[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]"
+        ],
+        "head": [
+          "[\"kısım\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ]
+      }
+    },
+    {
+      "owner": "3.8.6/1",
+      "head": "3.8.6/3",
+      "phrase": "tabelaların bir kısmı",
+      "active_modes": [
+        "F",
+        "RF"
+      ],
+      "remaining_weak": [
+        "left_alternative",
+        "modifier_alternative",
+        "not_unanimous",
+        "possible_chain",
+        "right_alternative"
+      ],
+      "rivals": [],
+      "joint_keys": {
+        "owner": [
+          "[\"tabela\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]"
+        ],
+        "head": [
+          "[\"kısım\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ]
+      }
+    }
+  ],
+  "outside_hypotheses": [
+    {
+      "owner": "2.1.1541/11",
+      "head": "2.1.1541/12",
+      "phrase": "şeyin değişimini",
+      "active_modes": [
+        "P418",
+        "R",
+        "F",
+        "RF"
+      ],
+      "remaining_weak": [
+        "left_alternative",
+        "not_unanimous",
+        "possible_chain",
+        "right_alternative"
+      ],
+      "rivals": [],
+      "joint_keys": {
+        "owner": [
+          "[\"şey\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]"
+        ],
+        "head": [
+          "[\"değişim\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+        ]
+      },
+      "agent_draft": "plausible",
+      "note": "Herhangi bir şeyin değişimi. Eski P2sg etiketiyle bağlamın ayrışması mümkün.",
+      "sentence": "[Kaynak metin yerel arşivde]",
+      "source_morphology_for_context": [
+        "şey+Noun+A3sg+P2sg+Nom",
+        "değişim+Noun+A3sg+P3sg+Acc"
+      ]
+    },
+    {
+      "owner": "2.1.2004/10",
+      "head": "2.1.2004/11",
+      "phrase": "dizin hizmeti",
+      "active_modes": [
+        "R",
+        "RF"
+      ],
+      "remaining_weak": [
+        "left_alternative",
+        "not_unanimous",
+        "possible_chain",
+        "right_alternative"
+      ],
+      "rivals": [
+        "2.1.2004/13",
+        "2.1.2004/14"
+      ],
+      "joint_keys": {
+        "owner": [
+          "[\"diz\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]"
+        ],
+        "head": [
+          "[\"hizmet\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ]
+      },
+      "agent_draft": "misleading",
+      "note": "Dizin yalın ad. Diz kökünden ilgi okuması yanıltıcı.",
+      "sentence": "[Kaynak metin yerel arşivde]",
+      "source_morphology_for_context": [
+        "dizin+Noun+A3sg+Pnon+Nom",
+        "hizmet+Noun+A3sg+P3sg+Nom"
+      ]
+    },
+    {
+      "owner": "2.1.3413/4",
+      "head": "2.1.3413/6",
+      "phrase": "diskin parlak kaplamasında",
+      "active_modes": [
+        "RF"
+      ],
+      "remaining_weak": [
+        "left_alternative",
+        "not_unanimous",
+        "possible_chain"
+      ],
+      "rivals": [
+        "2.1.3413/11"
+      ],
+      "joint_keys": {
+        "owner": [
+          "[\"disk\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]"
+        ],
+        "head": [
+          "[\"kaplama\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+          "[\"kaplama\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]"
+        ]
+      },
+      "agent_draft": "plausible",
+      "note": "Disk ve iyelikli kaplama. Başın kök türü belirsiz.",
+      "sentence": "[Kaynak metin yerel arşivde]",
+      "source_morphology_for_context": [
+        "disk+Noun+A3sg+Pnon+Gen",
+        "kaplama+Noun+A3sg+P3sg+Loc"
+      ]
+    },
+    {
+      "owner": "2.1.3446/4",
+      "head": "2.1.3446/6",
+      "phrase": "diskin parlak kaplamasında",
+      "active_modes": [
+        "RF"
+      ],
+      "remaining_weak": [
+        "left_alternative",
+        "not_unanimous",
+        "possible_chain"
+      ],
+      "rivals": [
+        "2.1.3446/11"
+      ],
+      "joint_keys": {
+        "owner": [
+          "[\"disk\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]"
+        ],
+        "head": [
+          "[\"kaplama\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+          "[\"kaplama\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]"
+        ]
+      },
+      "agent_draft": "plausible",
+      "note": "2.1.3413/6 ile aynı metin ve konum.",
+      "sentence": "[Kaynak metin yerel arşivde]",
+      "source_morphology_for_context": [
+        "disk+Noun+A3sg+Pnon+Gen",
+        "kaplama+Noun+A3sg+P3sg+Loc"
+      ]
+    },
+    {
+      "owner": "2.1.4349/12",
+      "head": "2.1.4349/13",
+      "phrase": "mürekkebin üzerine",
+      "active_modes": [
+        "F",
+        "RF"
+      ],
+      "remaining_weak": [
+        "left_alternative",
+        "not_unanimous",
+        "possible_chain",
+        "right_alternative"
+      ],
+      "rivals": [],
+      "joint_keys": {
+        "owner": [
+          "[\"mürekkep\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"mürekkep\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]"
+        ],
+        "head": [
+          "[\"üzer\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]"
+        ]
+      },
+      "agent_draft": "plausible",
+      "note": "Mürekkep ile konum bildiren üzerine arasında ilgi bağı.",
+      "sentence": "[Kaynak metin yerel arşivde]",
+      "source_morphology_for_context": [
+        "mürekkep+Noun+A3sg+Pnon+Gen",
+        "üzer+Noun+A3sg+P3sg+Dat"
+      ]
+    },
+    {
+      "owner": "2.1.4997/18",
+      "head": "2.1.4997/19",
+      "phrase": "listesinin altında",
+      "active_modes": [
+        "P418",
+        "R",
+        "F",
+        "RF"
+      ],
+      "remaining_weak": [
+        "not_unanimous",
+        "possible_chain",
+        "right_alternative"
+      ],
+      "rivals": [],
+      "joint_keys": {
+        "owner": [
+          "[\"liste\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]"
+        ],
+        "head": [
+          "[\"alt\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+          "[\"alt\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]"
+        ]
+      },
+      "agent_draft": "plausible",
+      "note": "Liste ile altında yer bildiren ilişki.",
+      "sentence": "[Kaynak metin yerel arşivde]",
+      "source_morphology_for_context": [
+        "liste+Noun+A3sg+P3sg+Gen",
+        "alt+Noun+A3sg+P3sg+Loc"
+      ]
+    },
+    {
+      "owner": "2.1.6122/2",
+      "head": "2.1.6122/3",
+      "phrase": "için diski",
+      "active_modes": [
+        "P418",
+        "R",
+        "F",
+        "RF"
+      ],
+      "remaining_weak": [
+        "left_alternative",
+        "not_unanimous",
+        "possible_chain",
+        "right_alternative"
+      ],
+      "rivals": [],
+      "joint_keys": {
+        "owner": [
+          "[\"iç\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"iç\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]"
+        ],
+        "head": [
+          "[\"disk\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ]
+      },
+      "agent_draft": "misleading",
+      "note": "Daraltmak için amaç öbeği, diski biçimlendirmeye bağlanıyor.",
+      "sentence": "Bölümü daraltmak için diski yeniden biçimlendirmeye gerek yoktur .",
+      "source_morphology_for_context": [
+        "için+Postp+PCNom",
+        "disk+Noun+A3sg+Pnon+Acc"
+      ]
+    },
+    {
+      "owner": "3.148.7/8",
+      "head": "3.148.7/10",
+      "phrase": "benim suç duyurusunda",
+      "active_modes": [
+        "R",
+        "RF"
+      ],
+      "remaining_weak": [
+        "compound_or_degree",
+        "left_alternative",
+        "modifier_alternative",
+        "not_unanimous",
+        "possible_chain"
+      ],
+      "rivals": [
+        "3.148.7/11"
+      ],
+      "joint_keys": {
+        "owner": [
+          "[\"ben\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]"
+        ],
+        "head": [
+          "[\"duyuru\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]"
+        ]
+      },
+      "agent_draft": "misleading",
+      "note": "Benim zamiri birinci kişi bulunmamı ile uyumlu. Suç duyurusu ayrı bir tamlama.",
+      "sentence": "[Kaynak metin yerel arşivde]",
+      "source_morphology_for_context": [
+        "ben+Pron+Pers+A1sg+Pnon+Gen",
+        "duyuru+Noun+A3sg+P3sg+Loc"
+      ]
+    },
+    {
+      "owner": "3.321.36/14",
+      "head": "3.321.36/15",
+      "phrase": "Rakı'nın üreticisi",
+      "active_modes": [
+        "R",
+        "RF"
+      ],
+      "remaining_weak": [
+        "possible_chain"
+      ],
+      "rivals": [
+        "3.321.36/17"
+      ],
+      "joint_keys": {
+        "owner": [
+          "[\"rakı\",\"PROPN\",[[\"CASE_GEN\",\"-\"]],\"PROPN\"]",
+          "[\"rakı\",\"PROPN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"PROPN\"]"
+        ],
+        "head": [
+          "[\"üre\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+          "[\"üre\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+          "[\"üret\",\"VERB\",[[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+          "[\"üret\",\"VERB\",[[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ]
+      },
+      "agent_draft": "plausible",
+      "note": "Yeni Rakı ürün adı olarak ele alınmalı. Yapım yolu açık.",
+      "sentence": "[Kaynak metin yerel arşivde]",
+      "source_morphology_for_context": [
+        "Rakı+Noun+A3sg+Pnon+Prop+Gen",
+        "üre+Verb^DB+Verb+Caus+Pos^DB+Noun+Agt+A3sg+P3sg+Nom"
+      ]
+    },
+    {
+      "owner": "3.352.6/24",
+      "head": "3.352.6/25",
+      "phrase": "işlerin rayına",
+      "active_modes": [
+        "RF"
+      ],
+      "remaining_weak": [
+        "left_alternative",
+        "not_unanimous",
+        "possible_chain",
+        "right_alternative"
+      ],
+      "rivals": [
+        "3.352.6/26"
+      ],
+      "joint_keys": {
+        "owner": [
+          "[\"iş\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]"
+        ],
+        "head": [
+          "[\"ray\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]"
+        ]
+      },
+      "agent_draft": "unresolved",
+      "note": "İşlerin rayına girmesi kalıbında gireceğini de olası baş.",
+      "sentence": "[Kaynak metin yerel arşivde]",
+      "source_morphology_for_context": [
+        "iş+Noun+A3pl+Pnon+Gen",
+        "ray+Noun+A3sg+P3sg+Dat"
+      ]
+    }
+  ],
+  "new_outside_agent_notes": {
+    "misleading": 2,
+    "plausible": 4,
+    "unresolved": 1
+  },
+  "next_phase_proposed": "P420"
+}

@@ -1,0 +1,281 @@
+{
+  "phase": "P447",
+  "preparation": "56245f39aff98421550853cc2d80320a2ac4b2f76f618ab45846e05ef44771d8",
+  "a1_contract_id": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "split": "TRAIN · P446 ve ayrı emir / istek denetimleri · geliştirme",
+  "agent_draft": true,
+  "sealed_test_used": false,
+  "applied": false,
+  "production_changed": false,
+  "training_applied": false,
+  "calibration_applied": false,
+  "source_run": "20261218T184849611481Z",
+  "split_counts": {
+    "modes": {
+      "first": {
+        "groups": {
+          "keep": {
+            "n": 29,
+            "ok": 29,
+            "retained": 29,
+            "source_kept": 15,
+            "source_missing": 0,
+            "unchanged": 29
+          },
+          "miss": {
+            "n": 5,
+            "ok": 0,
+            "retained": 2,
+            "source_kept": 3,
+            "source_missing": 0,
+            "unchanged": 5
+          },
+          "special": {
+            "n": 2,
+            "ok": 2,
+            "retained": 2,
+            "source_kept": 2,
+            "source_missing": 0,
+            "unchanged": 2
+          },
+          "extra": {
+            "n": 3,
+            "ok": 1,
+            "retained": 0,
+            "source_kept": 1,
+            "source_missing": 0,
+            "unchanged": 3
+          },
+          "mood": {
+            "n": 6,
+            "ok": 3,
+            "retained": 0,
+            "source_kept": 5,
+            "source_missing": 1,
+            "unchanged": 6
+          }
+        },
+        "n": 36,
+        "direct": 34,
+        "correct": 29,
+        "distinct": 33,
+        "distinct_correct": 29,
+        "head_evidence": 0,
+        "retained": 33,
+        "source_kept": 20,
+        "unique": 6,
+        "no_link": 0,
+        "recovered": [],
+        "regressed": []
+      },
+      "next": {
+        "groups": {
+          "keep": {
+            "n": 29,
+            "ok": 22,
+            "retained": 29,
+            "source_kept": 21,
+            "source_missing": 0,
+            "unchanged": 22
+          },
+          "miss": {
+            "n": 5,
+            "ok": 5,
+            "retained": 5,
+            "source_kept": 5,
+            "source_missing": 0,
+            "unchanged": 0
+          },
+          "special": {
+            "n": 2,
+            "ok": 2,
+            "retained": 2,
+            "source_kept": 2,
+            "source_missing": 0,
+            "unchanged": 2
+          },
+          "extra": {
+            "n": 3,
+            "ok": 1,
+            "retained": 0,
+            "source_kept": 1,
+            "source_missing": 0,
+            "unchanged": 3
+          },
+          "mood": {
+            "n": 6,
+            "ok": 3,
+            "retained": 0,
+            "source_kept": 5,
+            "source_missing": 1,
+            "unchanged": 6
+          }
+        },
+        "n": 36,
+        "direct": 34,
+        "correct": 27,
+        "distinct": 33,
+        "distinct_correct": 26,
+        "head_evidence": 5,
+        "retained": 36,
+        "source_kept": 28,
+        "unique": 3,
+        "no_link": 0,
+        "recovered": [
+          "N05",
+          "N07",
+          "N21",
+          "N27",
+          "N28"
+        ],
+        "regressed": [
+          "N01",
+          "N03",
+          "N12",
+          "N20",
+          "N25",
+          "N26",
+          "N35"
+        ]
+      },
+      "rank": {
+        "groups": {
+          "keep": {
+            "n": 29,
+            "ok": 29,
+            "retained": 29,
+            "source_kept": 15,
+            "source_missing": 0,
+            "unchanged": 29
+          },
+          "miss": {
+            "n": 5,
+            "ok": 5,
+            "retained": 5,
+            "source_kept": 5,
+            "source_missing": 0,
+            "unchanged": 0
+          },
+          "special": {
+            "n": 2,
+            "ok": 2,
+            "retained": 2,
+            "source_kept": 2,
+            "source_missing": 0,
+            "unchanged": 2
+          },
+          "extra": {
+            "n": 3,
+            "ok": 1,
+            "retained": 0,
+            "source_kept": 1,
+            "source_missing": 0,
+            "unchanged": 3
+          },
+          "mood": {
+            "n": 6,
+            "ok": 6,
+            "retained": 0,
+            "source_kept": 5,
+            "source_missing": 1,
+            "unchanged": 3
+          }
+        },
+        "n": 36,
+        "direct": 34,
+        "correct": 34,
+        "distinct": 33,
+        "distinct_correct": 33,
+        "head_evidence": 5,
+        "retained": 36,
+        "source_kept": 22,
+        "unique": 6,
+        "no_link": 0,
+        "recovered": [
+          "N05",
+          "N07",
+          "N21",
+          "N27",
+          "N28"
+        ],
+        "regressed": []
+      },
+      "joint": {
+        "groups": {
+          "keep": {
+            "n": 29,
+            "ok": 29,
+            "retained": 29,
+            "source_kept": 15,
+            "source_missing": 0,
+            "unchanged": 29
+          },
+          "miss": {
+            "n": 5,
+            "ok": 5,
+            "retained": 5,
+            "source_kept": 5,
+            "source_missing": 0,
+            "unchanged": 0
+          },
+          "special": {
+            "n": 2,
+            "ok": 2,
+            "retained": 2,
+            "source_kept": 2,
+            "source_missing": 0,
+            "unchanged": 2
+          },
+          "extra": {
+            "n": 3,
+            "ok": 3,
+            "retained": 0,
+            "source_kept": 3,
+            "source_missing": 0,
+            "unchanged": 1
+          },
+          "mood": {
+            "n": 6,
+            "ok": 6,
+            "retained": 0,
+            "source_kept": 5,
+            "source_missing": 1,
+            "unchanged": 3
+          }
+        },
+        "n": 36,
+        "direct": 34,
+        "correct": 34,
+        "distinct": 33,
+        "distinct_correct": 33,
+        "head_evidence": 5,
+        "retained": 36,
+        "source_kept": 22,
+        "unique": 6,
+        "no_link": 0,
+        "recovered": [
+          "N05",
+          "N07",
+          "N21",
+          "N27",
+          "N28"
+        ],
+        "regressed": []
+      }
+    },
+    "controls": {
+      "n": 6,
+      "kept": 6
+    }
+  },
+  "finished_utc": "2026-12-18T19:13:30.100784+00:00",
+  "checks": 30,
+  "outputs": {
+    "izler.jsonl": "84685b74f8b62d202b419d9df7e7c31d7f9f4d80ddae9e3b12ea61961d9c8edd",
+    "inceleme.tsv": "f0935c3310a3f951c2734ce9224b59d9709ec1e63d5128772981ff4a8518a011",
+    "karsilastirma.json": "e14af0883942f2dcdd6b6bf4575a19076ab94287fda7a393f99c1568fa9ba734",
+    "kontroller.json": "6ebb3a911ae6bdfc3d2b943d550aae5bcaf7d77e42bb63103d47953ab834106e",
+    "result.json": "48bf19dded9ed91a72e1a8f9e99bd82f0bc5caacc491e5668f595e6878e3d772",
+    "SONUC.md": "77aa5628b522470846b8cf15367725eb88e56ecfb1c899bef342ef80aa02760c"
+  }
+}

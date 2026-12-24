@@ -1,0 +1,271 @@
+{
+  "phase": "P567",
+  "run": "20261223T224504190559Z",
+  "author": "agent_draft",
+  "preparation_sha256": "e811faa9e177bc2ad0808754f00e28e575a5b659dbd9c1546f3a51a5e9e736a8",
+  "receipt_sha256": "bf078d4634cd9274caa696a1211f5420d65ed9222b2f70df6fb71dc3d7eb568a",
+  "rerun": false,
+  "training_applied": false,
+  "calibration_applied": false,
+  "threshold_search": false,
+  "labels_changed": false,
+  "production_changed": false,
+  "applied": false,
+  "independent_result": false,
+  "sealed_test_used": false,
+  "automatic_selection": false,
+  "development_only": true,
+  "source_run": "20261223T222438493711Z",
+  "positions": 28450,
+  "totals": {
+    "P185": {
+      "correct": 21975,
+      "bpe": 4653,
+      "wrong": 415,
+      "split": 110,
+      "unknown": 1297
+    },
+    "p566": {
+      "correct": 22021,
+      "bpe": 4624,
+      "wrong": 398,
+      "split": 110,
+      "unknown": 1297
+    },
+    "p567": {
+      "correct": 22012,
+      "bpe": 4643,
+      "wrong": 388,
+      "split": 110,
+      "unknown": 1297
+    }
+  },
+  "vs_P185": {
+    "wrong-bpe": 27,
+    "bpe-correct": 46,
+    "correct-bpe": 9
+  },
+  "vs_P566": {
+    "wrong-bpe": 10,
+    "correct-bpe": 9
+  },
+  "verified": {
+    "correct": {
+      "n": 22021,
+      "matched": 22012,
+      "by_set": {
+        "DEV": 19554,
+        "P225": 2458
+      }
+    },
+    "gain": {
+      "n": 46,
+      "matched": 46,
+      "by_set": {
+        "DEV": 41,
+        "P225": 5
+      }
+    },
+    "recovery": {
+      "n": 42,
+      "matched": 42,
+      "by_set": {
+        "DEV": 41,
+        "P225": 1
+      }
+    },
+    "veto": {
+      "n": 17,
+      "matched": 17,
+      "by_set": {
+        "DEV": 10,
+        "P225": 7
+      }
+    }
+  },
+  "historical_proposals": {
+    "original": 484,
+    "additional": 5
+  },
+  "panel_unchanged": 515,
+  "groups": {
+    "aday eksik": {
+      "n": 99,
+      "fixed": 1,
+      "alternative": 0,
+      "both": 0,
+      "remaining": 98
+    },
+    "kök": {
+      "n": 76,
+      "fixed": 4,
+      "alternative": 6,
+      "both": 4,
+      "remaining": 72
+    },
+    "kök türü": {
+      "n": 120,
+      "fixed": 4,
+      "alternative": 22,
+      "both": 4,
+      "remaining": 116
+    },
+    "ek zinciri veya son tür": {
+      "n": 103,
+      "fixed": 1,
+      "alternative": 23,
+      "both": 1,
+      "remaining": 102
+    }
+  },
+  "fixed": [
+    "DEV/0.1.7/16:26",
+    "DEV/3.137.6/122:125",
+    "P225/tr-forum:00002048:S031/25:29",
+    "P225/tr-forum:00002151:S008/48:53",
+    "P225/tr-forum:00002354:S001/8:11",
+    "P225/tr-guide:00000332:S010/38:42",
+    "P225/tr-guide:00000421:S027/87:92",
+    "P225/tr-guide:00000421:S027/93:98",
+    "P225/tr-guide:00000614:S011/35:39",
+    "P225/tr-review:00000384:S015/21:25"
+  ],
+  "lost": [
+    "DEV/3.13.7/41:45",
+    "DEV/3.297.65/30:34",
+    "DEV/3.297.65/35:39",
+    "DEV/3.34.34/28:33",
+    "DEV/3.34.34/34:39",
+    "DEV/3.59.18/10:13",
+    "DEV/3.59.18/6:9",
+    "DEV/3.7.5/34:37",
+    "DEV/3.7.5/38:41"
+  ],
+  "matched": [
+    "DEV/3.100.15/209:221",
+    "DEV/3.121.20/0:2",
+    "DEV/3.137.11/61:71",
+    "DEV/3.137.18/31:32",
+    "DEV/3.137.6/122:125",
+    "DEV/3.139.235/0:2",
+    "DEV/3.144.6/51:60",
+    "DEV/3.194.53/40:43",
+    "DEV/3.228.25/48:53",
+    "DEV/3.270.34/111:113",
+    "DEV/3.34.28/52:62",
+    "DEV/3.349.28/29:37",
+    "DEV/3.359.12/30:39",
+    "DEV/3.359.38/23:29",
+    "DEV/3.58.7/146:155",
+    "DEV/3.68.113/27:29",
+    "DEV/3.68.95/7:13",
+    "DEV/3.7.3/52:62",
+    "P225/tr-blog:00000215:S029/21:27",
+    "P225/tr-blog:00000392:S030/32:41",
+    "P225/tr-blog:00000583:S033/25:28",
+    "P225/tr-blog:00000737:S037/67:70",
+    "P225/tr-blog:00000775:S039/92:95",
+    "P225/tr-blog:00000816:S015/55:59",
+    "P225/tr-blog:00000859:S009/54:58",
+    "P225/tr-blog:00000926:S049/21:24",
+    "P225/tr-forum:00000213:S008/24:31",
+    "P225/tr-forum:00000352:S055/85:93",
+    "P225/tr-forum:00000408:S007/49:52",
+    "P225/tr-forum:00000408:S007/6:10",
+    "P225/tr-forum:00000816:S016/82:87",
+    "P225/tr-forum:00001008:S017/62:66",
+    "P225/tr-forum:00001429:S051/0:4",
+    "P225/tr-forum:00002048:S031/25:29",
+    "P225/tr-forum:00002073:S018/37:40",
+    "P225/tr-forum:00002151:S008/48:53",
+    "P225/tr-forum:00002210:S030/42:49",
+    "P225/tr-forum:00002354:S001/8:11",
+    "P225/tr-forum:00002961:S008/0:5",
+    "P225/tr-forum:00003303:S014/8:14",
+    "P225/tr-guide:00000332:S010/38:42",
+    "P225/tr-guide:00000386:S035/24:28",
+    "P225/tr-guide:00000421:S027/87:92",
+    "P225/tr-guide:00000421:S027/93:98",
+    "P225/tr-guide:00000614:S011/35:39",
+    "P225/tr-guide:00000689:S017/0:3",
+    "P225/tr-guide:00000689:S017/4:7",
+    "P225/tr-guide:00000691:S038/24:29",
+    "P225/tr-howto:00000117:S018/15:19",
+    "P225/tr-howto:00000228:S006/33:39",
+    "P225/tr-review:00000384:S015/21:25"
+  ],
+  "overlap": [
+    "DEV/3.137.6/122:125",
+    "P225/tr-forum:00002048:S031/25:29",
+    "P225/tr-forum:00002151:S008/48:53",
+    "P225/tr-forum:00002354:S001/8:11",
+    "P225/tr-guide:00000332:S010/38:42",
+    "P225/tr-guide:00000421:S027/87:92",
+    "P225/tr-guide:00000421:S027/93:98",
+    "P225/tr-guide:00000614:S011/35:39",
+    "P225/tr-review:00000384:S015/21:25"
+  ],
+  "unchanged_wrong_with_match": [
+    "DEV/3.100.15/209:221",
+    "DEV/3.121.20/0:2",
+    "DEV/3.137.11/61:71",
+    "DEV/3.137.18/31:32",
+    "DEV/3.139.235/0:2",
+    "DEV/3.144.6/51:60",
+    "DEV/3.194.53/40:43",
+    "DEV/3.228.25/48:53",
+    "DEV/3.270.34/111:113",
+    "DEV/3.34.28/52:62",
+    "DEV/3.349.28/29:37",
+    "DEV/3.359.12/30:39",
+    "DEV/3.359.38/23:29",
+    "DEV/3.58.7/146:155",
+    "DEV/3.68.113/27:29",
+    "DEV/3.68.95/7:13",
+    "DEV/3.7.3/52:62",
+    "P225/tr-blog:00000215:S029/21:27",
+    "P225/tr-blog:00000392:S030/32:41",
+    "P225/tr-blog:00000583:S033/25:28",
+    "P225/tr-blog:00000737:S037/67:70",
+    "P225/tr-blog:00000775:S039/92:95",
+    "P225/tr-blog:00000816:S015/55:59",
+    "P225/tr-blog:00000859:S009/54:58",
+    "P225/tr-blog:00000926:S049/21:24",
+    "P225/tr-forum:00000213:S008/24:31",
+    "P225/tr-forum:00000352:S055/85:93",
+    "P225/tr-forum:00000408:S007/49:52",
+    "P225/tr-forum:00000408:S007/6:10",
+    "P225/tr-forum:00000816:S016/82:87",
+    "P225/tr-forum:00001008:S017/62:66",
+    "P225/tr-forum:00001429:S051/0:4",
+    "P225/tr-forum:00002073:S018/37:40",
+    "P225/tr-forum:00002210:S030/42:49",
+    "P225/tr-forum:00002961:S008/0:5",
+    "P225/tr-forum:00003303:S014/8:14",
+    "P225/tr-guide:00000386:S035/24:28",
+    "P225/tr-guide:00000689:S017/0:3",
+    "P225/tr-guide:00000689:S017/4:7",
+    "P225/tr-guide:00000691:S038/24:29",
+    "P225/tr-howto:00000117:S018/15:19",
+    "P225/tr-howto:00000228:S006/33:39"
+  ],
+  "risk_if_replacing": 374,
+  "alternatives": {
+    "wrong": 376,
+    "match": 51,
+    "unverified": 2,
+    "unknown": 15
+  },
+  "next_review": {
+    "changed": 19,
+    "controls": 8,
+    "positions": 27,
+    "sentences": 18
+  },
+  "validation": {
+    "sources": 925,
+    "package": 13,
+    "outputs": 22,
+    "checks": 55
+  }
+}

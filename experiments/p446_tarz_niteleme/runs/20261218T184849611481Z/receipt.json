@@ -1,0 +1,501 @@
+{
+  "phase": "P446",
+  "preparation": "62c59ae5909c32013d7696cc777923e42820351f0ec61e0a6d4e1a93d6984ca1",
+  "a1_contract_id": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "split": "TRAIN · P345–348 · P354 bağ denetimi · geliştirme",
+  "agent_draft": true,
+  "sealed_test_used": false,
+  "applied": false,
+  "production_changed": false,
+  "training_applied": false,
+  "calibration_applied": false,
+  "source_run": "20261218T175505612691Z",
+  "split_counts": {
+    "all": 36,
+    "groups": {
+      "local": {
+        "noun": {
+          "n": 29,
+          "positive": 29,
+          "detected": 29,
+          "missing": 0,
+          "correct": 0,
+          "wrong": 8,
+          "no_link": 21,
+          "lost": 8,
+          "retained": 21,
+          "source_kept": 29,
+          "unique": 0,
+          "ambiguous": 0,
+          "linked": 8,
+          "branches": {
+            "K15.2": 0,
+            "K15.3": 8
+          }
+        },
+        "action": {
+          "n": 29,
+          "positive": 29,
+          "detected": 29,
+          "missing": 0,
+          "correct": 24,
+          "wrong": 5,
+          "no_link": 0,
+          "lost": 0,
+          "retained": 29,
+          "source_kept": 1,
+          "unique": 12,
+          "ambiguous": 0,
+          "linked": 29,
+          "branches": {
+            "K15.2": 29,
+            "K15.3": 0
+          }
+        },
+        "joint": {
+          "n": 29,
+          "positive": 29,
+          "detected": 29,
+          "missing": 0,
+          "correct": 24,
+          "wrong": 5,
+          "no_link": 0,
+          "lost": 3,
+          "retained": 26,
+          "source_kept": 13,
+          "unique": 6,
+          "ambiguous": 9,
+          "linked": 29,
+          "branches": {
+            "K15.2": 26,
+            "K15.3": 3
+          }
+        },
+        "context": {
+          "n": 29,
+          "positive": 29,
+          "detected": 29,
+          "missing": 0,
+          "correct": 24,
+          "wrong": 5,
+          "no_link": 0,
+          "lost": 3,
+          "retained": 26,
+          "source_kept": 13,
+          "unique": 6,
+          "ambiguous": 9,
+          "linked": 29,
+          "branches": {
+            "K15.2": 26,
+            "K15.3": 3
+          }
+        }
+      },
+      "previous": {
+        "noun": {
+          "n": 2,
+          "positive": 2,
+          "detected": 2,
+          "missing": 0,
+          "correct": 0,
+          "wrong": 0,
+          "no_link": 2,
+          "lost": 0,
+          "retained": 2,
+          "source_kept": 2,
+          "unique": 0,
+          "ambiguous": 0,
+          "linked": 0,
+          "branches": {
+            "K15.2": 0,
+            "K15.3": 0
+          }
+        },
+        "action": {
+          "n": 2,
+          "positive": 2,
+          "detected": 2,
+          "missing": 0,
+          "correct": 0,
+          "wrong": 0,
+          "no_link": 2,
+          "lost": 0,
+          "retained": 2,
+          "source_kept": 2,
+          "unique": 0,
+          "ambiguous": 0,
+          "linked": 0,
+          "branches": {
+            "K15.2": 0,
+            "K15.3": 0
+          }
+        },
+        "joint": {
+          "n": 2,
+          "positive": 2,
+          "detected": 2,
+          "missing": 0,
+          "correct": 0,
+          "wrong": 0,
+          "no_link": 2,
+          "lost": 0,
+          "retained": 2,
+          "source_kept": 2,
+          "unique": 0,
+          "ambiguous": 0,
+          "linked": 0,
+          "branches": {
+            "K15.2": 0,
+            "K15.3": 0
+          }
+        },
+        "context": {
+          "n": 2,
+          "positive": 2,
+          "detected": 2,
+          "missing": 0,
+          "correct": 2,
+          "wrong": 0,
+          "no_link": 0,
+          "lost": 0,
+          "retained": 2,
+          "source_kept": 2,
+          "unique": 0,
+          "ambiguous": 2,
+          "linked": 2,
+          "branches": {
+            "K15.2": 2,
+            "K15.3": 0
+          }
+        }
+      },
+      "noun": {
+        "noun": {
+          "n": 3,
+          "positive": 3,
+          "detected": 3,
+          "missing": 0,
+          "correct": 3,
+          "wrong": 0,
+          "no_link": 0,
+          "lost": 0,
+          "retained": 3,
+          "source_kept": 3,
+          "unique": 0,
+          "ambiguous": 1,
+          "linked": 3,
+          "branches": {
+            "K15.2": 0,
+            "K15.3": 3
+          }
+        },
+        "action": {
+          "n": 3,
+          "positive": 3,
+          "detected": 3,
+          "missing": 0,
+          "correct": 0,
+          "wrong": 3,
+          "no_link": 0,
+          "lost": 3,
+          "retained": 0,
+          "source_kept": 0,
+          "unique": 0,
+          "ambiguous": 0,
+          "linked": 3,
+          "branches": {
+            "K15.2": 3,
+            "K15.3": 0
+          }
+        },
+        "joint": {
+          "n": 3,
+          "positive": 3,
+          "detected": 3,
+          "missing": 0,
+          "correct": 3,
+          "wrong": 0,
+          "no_link": 0,
+          "lost": 0,
+          "retained": 3,
+          "source_kept": 3,
+          "unique": 0,
+          "ambiguous": 1,
+          "linked": 3,
+          "branches": {
+            "K15.2": 0,
+            "K15.3": 3
+          }
+        },
+        "context": {
+          "n": 3,
+          "positive": 3,
+          "detected": 3,
+          "missing": 0,
+          "correct": 3,
+          "wrong": 0,
+          "no_link": 0,
+          "lost": 0,
+          "retained": 3,
+          "source_kept": 3,
+          "unique": 0,
+          "ambiguous": 1,
+          "linked": 3,
+          "branches": {
+            "K15.2": 0,
+            "K15.3": 3
+          }
+        }
+      },
+      "predicative": {
+        "noun": {
+          "n": 1,
+          "positive": 0,
+          "detected": 1,
+          "missing": 0,
+          "correct": 0,
+          "wrong": 0,
+          "no_link": 0,
+          "lost": 0,
+          "retained": 1,
+          "source_kept": 1,
+          "unique": 0,
+          "ambiguous": 0,
+          "linked": 0,
+          "branches": {
+            "K15.2": 0,
+            "K15.3": 0
+          }
+        },
+        "action": {
+          "n": 1,
+          "positive": 0,
+          "detected": 1,
+          "missing": 0,
+          "correct": 0,
+          "wrong": 0,
+          "no_link": 0,
+          "lost": 1,
+          "retained": 0,
+          "source_kept": 0,
+          "unique": 0,
+          "ambiguous": 0,
+          "linked": 1,
+          "branches": {
+            "K15.2": 1,
+            "K15.3": 0
+          }
+        },
+        "joint": {
+          "n": 1,
+          "positive": 0,
+          "detected": 1,
+          "missing": 0,
+          "correct": 0,
+          "wrong": 0,
+          "no_link": 0,
+          "lost": 0,
+          "retained": 1,
+          "source_kept": 1,
+          "unique": 0,
+          "ambiguous": 1,
+          "linked": 0,
+          "branches": {
+            "K15.2": 0,
+            "K15.3": 0
+          }
+        },
+        "context": {
+          "n": 1,
+          "positive": 0,
+          "detected": 1,
+          "missing": 0,
+          "correct": 0,
+          "wrong": 0,
+          "no_link": 0,
+          "lost": 0,
+          "retained": 1,
+          "source_kept": 1,
+          "unique": 0,
+          "ambiguous": 1,
+          "linked": 0,
+          "branches": {
+            "K15.2": 0,
+            "K15.3": 0
+          }
+        }
+      },
+      "equative": {
+        "noun": {
+          "n": 1,
+          "positive": 0,
+          "detected": 1,
+          "missing": 0,
+          "correct": 0,
+          "wrong": 0,
+          "no_link": 0,
+          "lost": 1,
+          "retained": 0,
+          "source_kept": 0,
+          "unique": 0,
+          "ambiguous": 0,
+          "linked": 1,
+          "branches": {
+            "K15.2": 0,
+            "K15.3": 1
+          }
+        },
+        "action": {
+          "n": 1,
+          "positive": 0,
+          "detected": 1,
+          "missing": 0,
+          "correct": 0,
+          "wrong": 0,
+          "no_link": 0,
+          "lost": 0,
+          "retained": 1,
+          "source_kept": 1,
+          "unique": 0,
+          "ambiguous": 0,
+          "linked": 0,
+          "branches": {
+            "K15.2": 0,
+            "K15.3": 0
+          }
+        },
+        "joint": {
+          "n": 1,
+          "positive": 0,
+          "detected": 1,
+          "missing": 0,
+          "correct": 0,
+          "wrong": 0,
+          "no_link": 0,
+          "lost": 0,
+          "retained": 1,
+          "source_kept": 1,
+          "unique": 0,
+          "ambiguous": 0,
+          "linked": 1,
+          "branches": {
+            "K15.2": 0,
+            "K15.3": 1
+          }
+        },
+        "context": {
+          "n": 1,
+          "positive": 0,
+          "detected": 1,
+          "missing": 0,
+          "correct": 0,
+          "wrong": 0,
+          "no_link": 0,
+          "lost": 0,
+          "retained": 1,
+          "source_kept": 1,
+          "unique": 0,
+          "ambiguous": 0,
+          "linked": 1,
+          "branches": {
+            "K15.2": 0,
+            "K15.3": 1
+          }
+        }
+      }
+    },
+    "modes": {
+      "noun": {
+        "n": 36,
+        "positive": 34,
+        "detected": 36,
+        "missing": 0,
+        "correct": 3,
+        "wrong": 8,
+        "no_link": 23,
+        "lost": 9,
+        "retained": 27,
+        "source_kept": 35,
+        "unique": 0,
+        "ambiguous": 1,
+        "linked": 12,
+        "branches": {
+          "K15.2": 0,
+          "K15.3": 12
+        }
+      },
+      "action": {
+        "n": 36,
+        "positive": 34,
+        "detected": 36,
+        "missing": 0,
+        "correct": 24,
+        "wrong": 8,
+        "no_link": 2,
+        "lost": 4,
+        "retained": 32,
+        "source_kept": 4,
+        "unique": 12,
+        "ambiguous": 0,
+        "linked": 33,
+        "branches": {
+          "K15.2": 33,
+          "K15.3": 0
+        }
+      },
+      "joint": {
+        "n": 36,
+        "positive": 34,
+        "detected": 36,
+        "missing": 0,
+        "correct": 27,
+        "wrong": 5,
+        "no_link": 2,
+        "lost": 3,
+        "retained": 33,
+        "source_kept": 20,
+        "unique": 6,
+        "ambiguous": 11,
+        "linked": 33,
+        "branches": {
+          "K15.2": 26,
+          "K15.3": 7
+        }
+      },
+      "context": {
+        "n": 36,
+        "positive": 34,
+        "detected": 36,
+        "missing": 0,
+        "correct": 29,
+        "wrong": 5,
+        "no_link": 0,
+        "lost": 3,
+        "retained": 33,
+        "source_kept": 20,
+        "unique": 6,
+        "ambiguous": 13,
+        "linked": 35,
+        "branches": {
+          "K15.2": 28,
+          "K15.3": 7
+        }
+      }
+    },
+    "controls": {
+      "n": 6,
+      "kept": 6
+    },
+    "extras": 3
+  },
+  "finished_utc": "2026-12-18T18:49:00.938844+00:00",
+  "checks": 30,
+  "outputs": {
+    "izler.jsonl": "aaa7d415574a94f63e7acede9bd282cd2345d4094cf2a2b2fe25513ad71d9fd5",
+    "inceleme.tsv": "1362ef163d005a450f06d85a19700729f546059d2ed5927b966e4ada5dc7bc37",
+    "karsilastirma.json": "104bbb7b20674042b04a8a856bf45c1431d9a509dd9e181ee9254be6cda93213",
+    "kontroller.json": "c5c3dc36d0b1182aed6c1a61874971e65342c028fd80c04ee494e069bba84d48",
+    "result.json": "d35addd3d3a77c782800f0d8aa4832a5d4707da26e2f84db74745eeeb8802abf",
+    "SONUC.md": "475dc053b11aeace846bba0c2b47a933a7f3107de50c10aeba742470e46bf027"
+  }
+}

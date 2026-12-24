@@ -1,0 +1,69 @@
+{
+  "version": "P63",
+  "created_utc": "2026-09-11T08:40:27.204319+00:00",
+  "hypothesis": {
+    "version": "P63",
+    "hypothesis": "Reconstruct exact P21 records and lookup keys from compact templates, interned byte values and a read-only binary image; never materialize the full codec during inference.",
+    "ids": "All 345127 existing IDs and exact original surface bytes remain unchanged. No new allocation, normalization, morphology or model training.",
+    "baseline": "The P61 early-loader execution used in P62, fresh installed payload process.",
+    "bpe_comparator": "Frozen P56 standard byte-BPE, 26930 tokens; no retraining.",
+    "measurement": "Three fresh serial processes per arm, balanced order; 14 fixed documents plus 28 repeats. Same direct in-process API for every arm, no profiler/audit or forced GC while timing. Actual worker RSS and peak RSS, private commit and initial load reported.",
+    "acceptance": {
+      "all_ids_records_lookup_order_surfaces_metadata_and_regression_exact": true,
+      "final_rss_reduction_min_percent": 15,
+      "cold_encode_regression_max_percent": 10,
+      "warm_encode_regression_max_percent": 20,
+      "load_regression_max_percent": 25,
+      "extra_decode_time_for_28_calls_max_seconds": 0.1
+    },
+    "bpe_memory_is_not_an_acceptance_quota": true,
+    "new_accuracy_claim": false,
+    "stable_release_and_packages_changed": false
+  },
+  "serial_orders": [
+    [
+      "p62",
+      "p63",
+      "bpe"
+    ],
+    [
+      "p63",
+      "bpe",
+      "p62"
+    ],
+    [
+      "bpe",
+      "p62",
+      "p63"
+    ]
+  ],
+  "source_sha256": {
+    "compact_codec_p63.py": "1b0781c4bbc867940e6d6035e306496f931fef2f788c91329ddb041934654dfb",
+    "optimized_p63.py": "084fefb869052faa1d1e24958cb8dd2682874a552157b94b02f859de90bd4cbe",
+    "training_controls/architecture_p63/build_image.py": "32bc98333e30c18f5908650c27778d71e6190b04fd73e891f2ac2e68e1db5a13",
+    "training_controls/architecture_p63/freeze.py": "c7ca65719bf15be06af3e73fd67ac3edb24ac5746b6fcc9ecbd734104b2bc876",
+    "training_controls/architecture_p63/p63_support.py": "a1a3c3a15279b76276170921af60ce4ad60c255eaf20360920997ae09e3170b7",
+    "training_controls/architecture_p63/run.py": "e2f783338ebf6ba20193ef70f16f1da689abc70ae6929ef0a28dc00b916e0048",
+    "training_controls/architecture_p63/tests.py": "14a9fedcbbf323ff7f631d72b3e969ce61612fa7044b358e73a2f0fd9dad0c87",
+    "training_controls/architecture_p63/worker.py": "36cf0e78afefd47618368452259c41ee0bef07b15a3a24bc487ee0d62b318189"
+  },
+  "reference_sha256": {
+    "results_architecture_p62/release-receipt.json": "9144c736adc3eb49276fb0a92d3252d351291ef153aeaf943272f205d8ab7b92",
+    "results_architecture_p63/hypothesis.json": "f6792af51951d1db6cf63bd405757f9dddfa728259291f348a67179dec3a4b53",
+    "models/codec-p63/manifest.json": "34fb1fdda5dce1579a04f57962d71c59f8bcce301c13181320b0ce08ee3530db",
+    "models/codec-p63/image.bin": "727237bdbe01d82e8029444100a68154172a39dab8b4751597cdf7064aacf0f8",
+    "results_architecture_p56/bpe32k.json": "ceaf5a805dca5a7d25a164d025f4dbcdd1b75a8f0891a80bdfed2c0287cc2465",
+    "results_architecture_p56/p55-inputs.json": "24212fe5ad0e5d5024b74a9c72fcf801a02519861e519727c4f3cae1db2acdfa",
+    "releases/p21-stable/lock.json": "99ebf5ca4de9cadbabf7e19ca9d0c74a8eed6f9e2091ffbeec96e958d808abda",
+    "releases/selected.json": "7f607722a709d317274b6f01fcfced4c71c1c842b7c681013475d9809f1aec06",
+    "results_architecture_p59/regression/all-baseline-0.jsonl": "576bcbdc8ceed61f2ea5d383ceefb0b92765b8a8ac049bf98c0995d785f68362",
+    "results_architecture_p59/regression/all-baseline-1.jsonl": "5be1f108c1c8e944fd5edd55ec5f1f6d16e470af2acc1fa40e52d64db963cfea",
+    "results_architecture_p59/regression/all-baseline-2.jsonl": "df3d53506e6ef87f241dc533c64915a2df4fa6823025b530a334feb96fc41f8e",
+    "results_architecture_p59/regression/all-baseline-3.jsonl": "e390459afd4f401aa57818aa54bf57f21aab07bc9e49c3fa353d4d7e6eae1ce4"
+  },
+  "regression_documents": 2084,
+  "independent_accuracy_claim": false,
+  "implementation_detail": "Read-only mmap image and 9 row templates; key/hex reconstructed. Deterministic CRC32 open addressing with full-key equality, never hash-only acceptance. Lookup LRU bounded to 4096 entries and 1 MiB charged storage.",
+  "compatibility": "Public encode/decode/results unchanged. Private codec table views now read-only; each metadata record access returns a fresh dict.",
+  "comparison_scope": "New direct-worker measurements for all arms. P62 old public-API timings are historical, not mixed into these medians."
+}

@@ -1,0 +1,42 @@
+{
+  "parameters": 285353,
+  "fp32_parameter_bytes": 1141412,
+  "profile_train_seconds": [
+    1.4060000000754371,
+    0.0940000000409782,
+    0.0940000000409782,
+    0.0779999999795109,
+    0.06300000008195639,
+    0.062000000034458935,
+    0.0779999999795109,
+    0.062000000034458935
+  ],
+  "profile_eval_seconds": [
+    0.030999999959021807,
+    0.030999999959021807,
+    0.015999999945051968,
+    0.015000000013969839,
+    0.015999999945051968,
+    0.015999999945051968,
+    0.0,
+    0.01600000006146729
+  ],
+  "projected_epoch_seconds_conservative": 86.75500008405652,
+  "planned_epoch_cap": 6,
+  "configured_epoch_cap": 40,
+  "minimum_budget_epochs": 10,
+  "profile_updates_discarded": true,
+  "scope": "TRAIN cost profile only; total watchdog separately includes preparation/A2/DEV",
+  "packing_revision": "R1_BULK_IDENTICAL_ID_TENSORS",
+  "packing_parity": {
+    "passed": true,
+    "rows": 8,
+    "path_occurrences": 2227,
+    "tensors_bitwise_equal": true,
+    "model_class_AST_unchanged": true,
+    "old_tensor_construction_calls": 4462,
+    "new_tensor_construction_calls": 10
+  },
+  "gpu_peak_allocated_mib": 60.810546875,
+  "gpu_peak_reserved_mib": 106.0
+}

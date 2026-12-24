@@ -1,0 +1,485 @@
+{
+  "phase": "P425",
+  "totals": {
+    "n": 1845,
+    "unique": 1821,
+    "sentences": 1736,
+    "contents": 1712,
+    "documents": 249,
+    "roots": 1505
+  },
+  "checks": [
+    "422/finite_is_not_proof",
+    "422/chain_only",
+    "422/short_repeat",
+    "422/shift",
+    "422/optional_note",
+    "422/no_shift",
+    "422/no_skipping",
+    "422/same_lemma",
+    "422/same_case",
+    "422/same_person",
+    "422/no_join",
+    "422/no_bare",
+    "422/no_bridge",
+    "422/alignment",
+    "422/reserved",
+    "422/same_key",
+    "422/prior_block",
+    "422/other",
+    "422/joint",
+    "422/preserve",
+    "423/parallel_acc",
+    "423/positions",
+    "423/finite_third",
+    "423/third_ambiguous",
+    "423/inf_cut",
+    "423/inf_finite",
+    "423/two_inf",
+    "423/no_crossing",
+    "423/immediate_only",
+    "423/stop_first",
+    "423/agreement_only",
+    "423/no_parallel",
+    "423/no_person",
+    "423/multi_person",
+    "423/mixed",
+    "423/multiple_paths",
+    "423/blocked",
+    "423/missing",
+    "423/not_plural",
+    "423/not_acc",
+    "423/local_scope",
+    "424/scope",
+    "424/no_parallel",
+    "424/control",
+    "424/no_cache",
+    "424/supported",
+    "424/diagnostic_only",
+    "424/hypothetical_delta",
+    "424/duplicate",
+    "424/zero",
+    "425/independent",
+    "425/peer_later",
+    "425/peer_rival",
+    "425/same_head",
+    "425/same_owner",
+    "425/case",
+    "425/person",
+    "425/overlap",
+    "425/external_adj",
+    "425/external_dat",
+    "425/distance",
+    "425/hard_boundary",
+    "425/mixed",
+    "425/both",
+    "425/tsv"
+  ],
+  "classes": {
+    "parallel": {
+      "n": 6,
+      "unique": 6,
+      "sentences": 3,
+      "contents": 3,
+      "documents": 2,
+      "roots": 12
+    },
+    "shared_head": {
+      "n": 32,
+      "unique": 31,
+      "sentences": 32,
+      "contents": 31,
+      "documents": 16,
+      "roots": 80
+    },
+    "shared_owner": {
+      "n": 57,
+      "unique": 57,
+      "sentences": 57,
+      "contents": 57,
+      "documents": 26,
+      "roots": 119
+    },
+    "external": {
+      "n": 4,
+      "unique": 4,
+      "sentences": 4,
+      "contents": 4,
+      "documents": 4,
+      "roots": 10
+    },
+    "conflict": {
+      "n": 11,
+      "unique": 11,
+      "sentences": 11,
+      "contents": 11,
+      "documents": 6,
+      "roots": 25
+    },
+    "unknown": {
+      "n": 1735,
+      "unique": 1712,
+      "sentences": 1641,
+      "contents": 1618,
+      "documents": 249,
+      "roots": 1458
+    }
+  },
+  "samples": {
+    "unknown": [
+      {
+        "address": [
+          "0.3.3/20",
+          "0.3.3/21"
+        ],
+        "text": "Gazi , İstanbul ve Ege üniversitelerinin rektörlerini hedef seçti"
+      },
+      {
+        "address": [
+          "0.3.9/11",
+          "0.3.9/12"
+        ],
+        "text": "Başkent , Hacettepe ve Gazi Üniversiteleri Tıp Fakülteleri öğretim üyelerinin imzasıyla dün yapılan yazılı"
+      }
+    ],
+    "shared_owner": [
+      {
+        "address": [
+          "1.3.130/3",
+          "1.3.130/5"
+        ],
+        "text": "Beyaz Diş , efendisinin tatlı sözleri ve okşamaları altında ancak"
+      },
+      {
+        "address": [
+          "1.3.268/0",
+          "1.3.268/1"
+        ],
+        "text": "Efendisinin mülkü ve arazisi müthiş genişti"
+      }
+    ],
+    "shared_head": [
+      {
+        "address": [
+          "1.5.628/14",
+          "1.5.628/15"
+        ],
+        "text": "gömleğini , gömleğinin ve pantolonunun düğmelerini ilikledi ."
+      },
+      {
+        "address": [
+          "1.8.413/9",
+          "1.8.413/10"
+        ],
+        "text": "görmediği , beyninin ve kalbinin derinliklerine gömdüğü küllenmiş düşünceler"
+      }
+    ],
+    "external": [
+      {
+        "address": [
+          "1.7.17/3",
+          "1.7.17/4"
+        ],
+        "text": "İki veya üç paşanın türbesi üstün bir işçilikle"
+      },
+      {
+        "address": [
+          "1.8.386/7",
+          "1.8.386/8"
+        ],
+        "text": "Sefilliğe ve tekdüzeliğe duydukları isyanı dışa yansıtmadıkları için başlarına bir iş gelmemişti"
+      }
+    ],
+    "conflict": [
+      {
+        "address": [
+          "1.13.283/34",
+          "1.13.283/35"
+        ],
+        "text": "[Kaynak metin yerel arşivde]"
+      },
+      {
+        "address": [
+          "2.1.3293/11",
+          "2.1.3293/12"
+        ],
+        "text": "yapıştırmaya çalışıyorsunuz , ancak görünümde hedef hücrenin sağında ve altında gereken sayıda"
+      }
+    ],
+    "parallel": [
+      {
+        "address": [
+          "2.1.1521/13",
+          "2.1.1521/14"
+        ],
+        "text": "; örneğin , ayın başı veya ayın sonu ."
+      },
+      {
+        "address": [
+          "2.1.1521/16",
+          "2.1.1521/17"
+        ],
+        "text": ", ayın başı veya ayın sonu ."
+      }
+    ]
+  },
+  "sides": {
+    "left": 950,
+    "right": 733,
+    "both": 162
+  },
+  "forms": {
+    "ve": 788,
+    "de": 225,
+    "yahut": 2,
+    "eğer": 7,
+    "da": 197,
+    "ki": 23,
+    "değil": 29,
+    "halbuki": 5,
+    "hatta": 13,
+    "yoksa": 14,
+    "yok": 22,
+    "belki": 6,
+    "bile": 45,
+    "ne": 59,
+    "ama": 80,
+    "hem": 8,
+    "oysaki": 1,
+    "veya": 228,
+    "yalnız": 9,
+    "fakat": 14,
+    "çünkü": 36,
+    "ile": 107,
+    "ya": 26,
+    "oysa": 5,
+    "ister": 2,
+    "şayet": 1,
+    "yani": 15,
+    "ancak": 24,
+    "örneğin": 5,
+    "hele": 1,
+    "dahi": 3,
+    "kim": 4,
+    "gerekse": 1,
+    "neyse": 2
+  },
+  "marker_types": {
+    "only": 1295,
+    "mixed": 712
+  },
+  "directions_by_class": {
+    "parallel": {
+      "right": 3,
+      "left": 3
+    },
+    "shared_head": {
+      "left": 32
+    },
+    "shared_owner": {
+      "right": 57
+    },
+    "external": {
+      "left": 2,
+      "right": 2
+    },
+    "conflict": {
+      "both": 11
+    },
+    "unknown": {
+      "left": 913,
+      "right": 671,
+      "both": 151
+    }
+  },
+  "exclusions": {
+    "structure": 1835,
+    "rival": 494,
+    "marker": 688,
+    "two_sides": 162,
+    "later_check": 36,
+    "partner": 3
+  },
+  "earlier_rivals": {
+    "n": 494,
+    "unique": 487,
+    "sentences": 482,
+    "contents": 475,
+    "documents": 161,
+    "roots": 646
+  },
+  "earlier_scope": {
+    "clause": 757,
+    "multiple_heads": 494
+  },
+  "paired_units": 0,
+  "trial": {
+    "tk": {
+      "hypothesis": 1809,
+      "defer": 36
+    },
+    "zed": {
+      "hypothesis": 1825,
+      "defer": 20
+    },
+    "ek": {
+      "hypothesis": 1824,
+      "defer": 21
+    }
+  },
+  "loose": {
+    "n": 1824,
+    "unique": 1800,
+    "sentences": 1716,
+    "contents": 1692,
+    "documents": 248,
+    "roots": 1502
+  },
+  "candidates": {
+    "n": 3,
+    "unique": 3,
+    "sentences": 3,
+    "contents": 3,
+    "documents": 3,
+    "roots": 8
+  },
+  "unanimous": {
+    "n": 0,
+    "unique": 0,
+    "sentences": 0,
+    "contents": 0,
+    "documents": 0,
+    "roots": 0
+  },
+  "candidate_classes": {
+    "external": 3
+  },
+  "local": {
+    "n": 21,
+    "unique": 21,
+    "sentences": 20,
+    "contents": 20,
+    "documents": 17,
+    "roots": 34
+  },
+  "local_candidates": 0,
+  "guards": {
+    "hypothesis": 23,
+    "defer": 1
+  },
+  "anchor": {
+    "addresses": [
+      "2.1.3367/0",
+      "2.1.3367/1"
+    ],
+    "category": "unknown",
+    "trial": {
+      "tk": "defer",
+      "zed": "hypothesis",
+      "ek": "defer",
+      "reasons": [
+        "bare_compound"
+      ],
+      "info": {
+        "chain": [
+          {
+            "index": 2,
+            "candidates": [
+              "[\"erişim\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+            ]
+          }
+        ],
+        "parallel": {
+          "join": 3,
+          "conjunction": "[\"veya\",\"CONJ\",[],\"CONJ\"]",
+          "skipped": [],
+          "bare_position": 4,
+          "bare_key": "[\"nesne\",\"NOUN\",[],\"NOUN\"]",
+          "pairs": [
+            {
+              "left": 2,
+              "right": 5,
+              "signature": [
+                "erişim",
+                "POSS_3_SING",
+                "CASE_ACC"
+              ],
+              "left_key": "[\"erişim\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+              "right_key": "[\"erişim\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+              "bare_to_third": false
+            }
+          ],
+          "shift": false
+        },
+        "finite": false,
+        "unknown_at": [],
+        "signal": "parallel"
+      },
+      "observation": {
+        "spans": {
+          "initial": [
+            0,
+            2
+          ],
+          "continuation": [
+            2,
+            3
+          ],
+          "second": [
+            4,
+            6
+          ]
+        },
+        "witness": [
+          [
+            "[\"dizin\",\"NOUN\",[],\"NOUN\"]",
+            "[\"diz\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"hizmet\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+          ]
+        ],
+        "predicate": {
+          "start": 6,
+          "route": "infinitive",
+          "person": "AGR_2_PLUR",
+          "paths": [
+            {
+              "index": 6,
+              "raw": "denetlemek",
+              "keys": [
+                "[\"denet\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"INF_MAK\",\"NOUN\"]],\"NOUN\"]",
+                "[\"denetle\",\"VERB\",[[\"INF_MAK\",\"NOUN\"]],\"NOUN\"]"
+              ]
+            },
+            {
+              "index": 7,
+              "raw": "isterseniz",
+              "keys": [
+                "[\"iste\",\"VERB\",[[\"PART_AOR\",\"ADJ\"],[\"COP_COND\",\"VERB\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+                "[\"iste\",\"VERB\",[[\"PART_AOR\",\"NOUN\"],[\"COP_COND\",\"VERB\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+                "[\"iste\",\"VERB\",[[\"TAM_AOR\",\"-\"],[\"COP_COND\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+                "[\"ister\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]"
+              ]
+            }
+          ],
+          "reason": "consensus"
+        },
+        "E": true,
+        "K": "conflict",
+        "EK": "split_weaker",
+        "selected": false
+      }
+    },
+    "candidate": false,
+    "excluded": [
+      "structure",
+      "later_check",
+      "rival"
+    ]
+  },
+  "applied": false,
+  "agent_draft": true,
+  "independent_evaluation": false,
+  "training_applied": false,
+  "production_changed": false,
+  "sealed_test_used": false
+}

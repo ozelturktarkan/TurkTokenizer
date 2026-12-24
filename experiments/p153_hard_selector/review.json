@@ -1,0 +1,96 @@
+{
+  "state": "REVIEW_COMPLETE_NO_RERUN",
+  "run": "experiments\\p153_hard_selector\\runs\\20261127T032344254891Z",
+  "decision": "DO_NOT_PROMOTE_P153_SELECTION_AND_CORRECT_ACCEPTANCE_REGRESSED",
+  "verified_preparation_sources": 41,
+  "verified_run_outputs": 11,
+  "verified_p21_locked_files": 166,
+  "counts": {
+    "units": 23119,
+    "p21_selected_correct": 21073,
+    "p21_accepted_correct": 19295,
+    "p21_accepted_mismatch": 174,
+    "p21_accepted_unknown": 3,
+    "p21_accepted": 19472,
+    "p153_selected_correct": 21057,
+    "p153_accepted_correct": 19197,
+    "p153_accepted_mismatch": 171,
+    "p153_accepted_unknown": 3,
+    "p153_accepted": 19371,
+    "known_unreachable_reference": 1203,
+    "unknown_reference": 279,
+    "incomplete_search": 0,
+    "boundary_blocked": 199,
+    "reachable_known": 21637,
+    "selection_gains": 32,
+    "selection_losses": 48,
+    "lost_old_correct_accepts": 151,
+    "gained_correct_accepts": 53,
+    "lost_correct_accepts_with_unchanged_A3_scores": 31
+  },
+  "acceptance_transition_audit": {
+    "removed_wrong_accepts": 14,
+    "added_wrong_accepts": 11,
+    "lost_correct_accept_wrong_new_path": 17,
+    "lost_correct_accept_correct_but_rejected": 134,
+    "lost_correct_accept_unchanged_score": 31
+  },
+  "training": {
+    "hard": {
+      "units": 384,
+      "p21_correct": 381,
+      "p153_correct": 380
+    },
+    "ordinary": {
+      "units": 128,
+      "p21_correct": 128,
+      "p153_correct": 128
+    }
+  },
+  "a2_threshold": 0.8867598125557876,
+  "runtime_checks_passed": {
+    "zero_residual_initialization": true,
+    "all_three_encoders_receive_gradients": true,
+    "checkpoint_score_parity": true,
+    "all_CALIB_DEV_cached_P21_decisions_replayed": true,
+    "document_disjoint_and_exact_context_overlap_audited": true,
+    "live_lossless_and_existing_paths": true,
+    "old_A2_rejected": true,
+    "permutation_batch_parity_local_preserved": true
+  },
+  "measurement_scope": "REUSED_DEV_REFERENCE_AGREEMENT_NOT_INDEPENDENT_HUMAN_GOLD",
+  "diagnosis": "Only three P21-reference disagreements among 384 hard examples; TRAIN mined with the model already fitted on it. No evidence longer training would fix the negative result.",
+  "agent_review_alerts": [
+    {
+      "id": "3.7.57",
+      "unit": 0,
+      "text": "Var mı torbada ?",
+      "old_key": "[\"var\",\"ADJ\",[],\"ADJ\"]",
+      "new_key": "[\"var\",\"PROPN\",[],\"PROPN\"]",
+      "status": "SUSPECT_PROPN_REFERENCE_AGENT_DRAFT_ONLY",
+      "eligible_as_training_label": false
+    },
+    {
+      "id": "3.7.58",
+      "unit": 0,
+      "text": "Var .",
+      "old_key": "[\"var\",\"ADJ\",[],\"ADJ\"]",
+      "new_key": "[\"var\",\"PROPN\",[],\"PROPN\"]",
+      "status": "SUSPECT_PROPN_REFERENCE_AGENT_DRAFT_ONLY",
+      "eligible_as_training_label": false
+    }
+  ],
+  "reference_labels_changed": false,
+  "experiment_rerun": false,
+  "production_changed": false,
+  "next_direction": "Review existing hard TRAIN mismatches and suspicious reference gains before any larger or longer run; consider out-of-fit TRAIN mining only in a separately registered experiment",
+  "sources_sha256": {
+    "experiments/p153_hard_selector/runs/20261127T032344254891Z/receipt.json": "c62ac962ff35fc40b0721b18f84de97ebd232463c67da1a6153a955f22e4bdf9",
+    "experiments/p153_hard_selector/runs/20261127T032344254891Z/result.json": "3c8c13b3280b9eac383fe54ae6259db05457a8bf39cc278c81e76224c7ddf6e8",
+    "experiments/p153_hard_selector/runs/20261127T032344254891Z/comparison.json": "d83d9bf064c1dd7632282223999708e92cb7e21cd434f77e6ec0a9e67f3b962c",
+    "experiments/p153_hard_selector/runs/20261127T032344254891Z/mining.json": "cbac09469b10958a3fed6512581af0f7d040b3cef5888c936fe46c5c6b08a218",
+    "experiments/p153_hard_selector/runs/20261127T032344254891Z/calibration-support.json": "be457bcdbe2f2e3a371ad7d2cb09fccaf7c558e89b143e7ca7ba8a6e686bfdd1",
+    "experiments/p153_hard_selector/runs/20261127T032344254891Z/split-audit.json": "97adc90bdb508746591d69a407d0ed637004339420d65ae8118c29eb4da103f0",
+    "experiments/p153_hard_selector/runs/20261127T032344254891Z/train-sample.json": "4a223769686e91747b8885fe182b097bf815c16e1233cee05cc5d321eaba832d"
+  }
+}

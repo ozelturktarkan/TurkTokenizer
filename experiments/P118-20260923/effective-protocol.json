@@ -1,0 +1,27 @@
+{
+  "stage": "P118",
+  "baseline_experiment": "P117-20260923",
+  "created_utc": "2026-09-23T10:13:27.799392+00:00",
+  "mode": "sampled_diagnostic",
+  "hypothesis": "Search-only 1/128 ordinal-hash sampled apply stages can locate costly stages without changing outputs or exceeding five percent total instrumentation cost.",
+  "scope": "P117 lookup_index+suffix_plan+allowed_rules in both arms. Only cfg rule_sample instrumentation; unchanged rules/candidates/score/IDs/f32/cache and TEST closure. Search-only wrapper in optimized allowed loop; replay/command calls outside sampling.",
+  "sampling": "splitmix64(splitmix64(seed) xor ordinal) low7bits zero; attempt ordinal starts0 perpass. seed=118202600+1009*process_index+31*pass_index, frozen6x4. All stages share same selectedcall. Differentwarmseeds recorded; each process remains statistical unit.",
+  "stages": [
+    "TRANSITION",
+    "ROW_SURFACE",
+    "CHANGED",
+    "TEXT",
+    "PREFIX",
+    "NEXT_OK",
+    "LICENSE_GUARD",
+    "CONTEXT",
+    "LOCAL_CHECK",
+    "STEP_BUILD"
+  ],
+  "accounting": "Eachsample one terminal: transitionNone/transitionEmpty/prefixFalse/nextFalse/licenseFalse/recordFalse/success/Err/aborted. Err stage recorded. RAII closes stage/root; abortion0required. Stagecalls adjusted for rejection andErr; licenseguard counts predicate entries, actuallicensedcall separate. Sumstage_ns<=root_ns; rootresidual includes other engine work, destructors andinstrumentation. Only sampletotal denominator; no adding sampled times tofullSEARCHtree.",
+  "timing": "6fresh baseline/sample pairedprocesses AB/BA;84first+3warm. Bothprimary deep profiler andallowed audit off. BPE3freshprocesses. Hash/stats/sample snapshots/reset outside timer. NoOSflush/nooutlierdelete. Sampledassertions compileonlydiag.",
+  "acceptance": "50000pairedbootstrap seed1182026; ratio sample/baseline upper95<=1.05 BOTHfirstandwarm. Ifnotpassed attributionprovisional; no rerun/retuningtopass. Evenpassingaggregate doesnotboundindividualtiny stage bias. No guessedtimer correction.",
+  "attribution": "Report perprocess sample stage inclusive fractions andreach counts. Robust local leading stage only if same stage ranks1 in all6processwarmaggregates, >=200stagecalls eachprocess and>=5000samples eachprocess. Majority only if >.5 sampletotal everyprocess. Stageweight notunconditionalmean over survivors. No claim unsampled total CPU or global bottleneck fromsmallstage.",
+  "validation": "Preserve2084ID/wire+484audit,raw396/cacheedges/mask/listoracle/suffixoracle. Samplerunit tests selection/reset/earlyNone/Err/closure/nooutsidecapture. Sampletotalattempts match frozen rawsearch attempts; all24sample terminal/tree consistency. Separate deep diagnosticpair confirmsoldworkcounts. ClosedTESTunused.",
+  "continuation": "Latest user explicitly asks diagnose and optimize without quality loss. After P118 review choose one evidence-backed behavior-preserving optimization in a new experiment folder within this turn. Automatic controller staysdisabled; each experiment uses explicit manualpermit andwrapper."
+}

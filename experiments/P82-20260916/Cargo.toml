@@ -1,0 +1,19 @@
+[package]
+name = "turktokenizer-p82"
+version = "0.2.0"
+edition = "2021"
+publish = false
+
+[lib]
+name = "turktokenizer_p82"
+path = "src/lib.rs"
+
+[[bin]]
+name = "turktokenizer"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+panic = "abort"
+codegen-units = 1
+strip = "symbols"

@@ -1,0 +1,123 @@
+{
+  "source": {
+    "P181D": {
+      "correct": 19519,
+      "words": 23478,
+      "bpe": 3691,
+      "wrong": 155,
+      "partial_morph": 2,
+      "split": 110,
+      "unknown": 3
+    },
+    "P184": {
+      "correct": 19522,
+      "words": 23478,
+      "bpe": 3687,
+      "wrong": 156,
+      "partial_morph": 2,
+      "split": 110,
+      "unknown": 3
+    }
+  },
+  "delta": {
+    "correct": 3,
+    "words": 0,
+    "bpe": -4,
+    "wrong": 1,
+    "partial_morph": 0,
+    "split": 0,
+    "unknown": 0
+  },
+  "cohorts": {
+    "supported_poss": {
+      "total": 118,
+      "evidence": 3,
+      "opened": 3,
+      "by_side": {
+        "POSS": {
+          "total": 118,
+          "opened": 3
+        },
+        "ACC": {
+          "total": 0,
+          "opened": 0
+        }
+      }
+    },
+    "suspect": {
+      "total": 53,
+      "evidence": 0,
+      "opened": 0,
+      "by_side": {
+        "POSS": {
+          "total": 46,
+          "opened": 0
+        },
+        "ACC": {
+          "total": 7,
+          "opened": 0
+        }
+      }
+    },
+    "open_reading": {
+      "total": 25,
+      "evidence": 0,
+      "opened": 0,
+      "by_side": {
+        "POSS": {
+          "total": 24,
+          "opened": 0
+        },
+        "ACC": {
+          "total": 1,
+          "opened": 0
+        }
+      }
+    },
+    "supported_acc": {
+      "total": 18,
+      "evidence": 0,
+      "opened": 0,
+      "by_side": {
+        "POSS": {
+          "total": 0,
+          "opened": 0
+        },
+        "ACC": {
+          "total": 18,
+          "opened": 0
+        }
+      }
+    }
+  },
+  "evidence_by_bucket": {
+    "P180_BPE/linked_pair": 4
+  },
+  "train": {
+    "archived": 2266,
+    "other": 729,
+    "linked": 1308
+  },
+  "enabled": [
+    "P180_BPE/linked_pair"
+  ],
+  "calibration": {
+    "P180_BPE/linked_pair": {
+      "correct": 4
+    },
+    "P180_BPE/genitive_at_end": {},
+    "P180_BPE/compound_roles_at_end": {},
+    "P181_PATH_VETO/linked_pair": {},
+    "P181_PATH_VETO/genitive_at_end": {},
+    "P181_PATH_VETO/compound_roles_at_end": {}
+  },
+  "live_checks": 215,
+  "pilot_criterion_met": false,
+  "identities": {
+    "a1": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+    "a3": "P181C:P21:66f32acc629b41b43dbc90b20c92fa09c587fcff06f368c90c9bbebe6173112b:90af1a6da18ec6e570263106f5c5e0d17b7d6bbbd2474511266991d1c76f71c6:294cac0e56c43242fbd0f9faf446f0a87a74d5300ac05a12d2fe540cd6649e81:0fbc653fe42f2689968f9694a69ed149caca489f18bd375d2351c61f749b9ae8:ce380cab054137985c3ec75ba67c2cf0d253d1c162379ee057ce1c12ec7d79b8:540ec3b4348f9fceaeb3e1f7f738ac2974da6d9527da5f017edefa4b77427f41:isaret",
+    "parent_gate": "P181D:8a6a6ced04725ca89fb8c938e6df504f80e652af9eb1bcdb2497d423364cd5ff",
+    "rule": "094a7446ac0d5dd4475b89992003fc8fe2ac68ebdfbabb53f4057c9a22b150f0"
+  },
+  "gate_sha256": "09fcd83d85a181643c27c6c306255d66dd1e88560d93d842b28789e6a20490ee"
+}

@@ -1,0 +1,650 @@
+{
+  "status": "EXPERIMENT_COMPLETE",
+  "arms": {
+    "P2": {
+      "dev": {
+        "strength": 1.0,
+        "legacy": {
+          "aligned": 4056,
+          "gold_projectable": 3973,
+          "candidate_lemma_pos": 3420,
+          "candidate_declared_features": 3376,
+          "preferred_lemma_pos": 3174,
+          "preferred_declared_features": 3045,
+          "legacy_selected": 3637,
+          "legacy_selected_lemma_correct": 3042,
+          "legacy_selected_feature_correct": 2918,
+          "A2_eligible": 3466,
+          "words": 4070,
+          "legacy_selected_lemma_wrong": 595,
+          "legacy_selected_feature_wrong": 719,
+          "preferred_lemma_pos_pct_all_words": 77.98525798525799,
+          "preferred_declared_features_pct_all_words": 74.81572481572482,
+          "unresolved_projection_words": 97,
+          "unaligned_words": 14
+        },
+        "views": {
+          "oracle_view_lemma_pos": 3676,
+          "oracle_view_features": 3597,
+          "predicted_view_lemma_pos": 3350,
+          "predicted_view_features": 3210,
+          "words": 4070
+        },
+        "objective_blocks_verified": 368,
+        "control_reused_verified_P1_decisions": false,
+        "BPE_roundtrips": 293,
+        "artifact_sha256": {
+          "native-words.jsonl.gz": "dc244fc060549ffbc9608818364b70d3100858a09bdd57bfb36882d2480e826d",
+          "outputs.jsonl.gz": "2899878e97bbb1ede608570cdcf66d2c86159409d4927ddec0b2e3e53667062e",
+          "view-words.jsonl.gz": "c8696ae495ff613c0fdaae67858dfa61e421da3c2b762b0a08195015c0b2bea8"
+        },
+        "configuration": {
+          "head_strength": 0.0,
+          "rank_strength": 0.0,
+          "rank_variant": "base_head"
+        },
+        "verified_P2_control_reused": true,
+        "objective_blocks_verified_this_run": 0,
+        "output_path": "V:\\TurkTokenizer\\Yedekler\\A123-E70-P9-OF3\\runs\\a1-large-20260908-v1\\P2-lexical-v1\\policy-imst\\evaluation\\1.00\\dev\\outputs.jsonl.gz"
+      },
+      "calib": {
+        "strength": 1.0,
+        "legacy": {
+          "aligned": 2261,
+          "gold_projectable": 2228,
+          "candidate_lemma_pos": 1954,
+          "candidate_declared_features": 1935,
+          "preferred_lemma_pos": 1751,
+          "preferred_declared_features": 1680,
+          "legacy_selected": 2000,
+          "legacy_selected_lemma_correct": 1633,
+          "legacy_selected_feature_correct": 1563,
+          "A2_eligible": 1887,
+          "words": 2266,
+          "legacy_selected_lemma_wrong": 367,
+          "legacy_selected_feature_wrong": 437,
+          "preferred_lemma_pos_pct_all_words": 77.27272727272727,
+          "preferred_declared_features_pct_all_words": 74.13945278022948,
+          "unresolved_projection_words": 38,
+          "unaligned_words": 5
+        },
+        "views": {
+          "oracle_view_lemma_pos": 2123,
+          "oracle_view_features": 2059,
+          "predicted_view_lemma_pos": 1876,
+          "predicted_view_features": 1756,
+          "words": 2266
+        },
+        "objective_blocks_verified": 539,
+        "control_reused_verified_P1_decisions": false,
+        "BPE_roundtrips": 382,
+        "artifact_sha256": {
+          "native-words.jsonl.gz": "0f60691136c6ebc4be30d9f955889440b7019e2ba7ad4045b1a08aa0e3985bdb",
+          "outputs.jsonl.gz": "3338642ae5c11e4d87d02b5a8c0d673ed4f8fba0ef84c32a1d21fa9f92ceaa16",
+          "view-words.jsonl.gz": "4d347af4df5b0ef40ec0468e3041eb21526da0ea5c45f14d88f8c7e7ecd43024"
+        },
+        "configuration": {
+          "head_strength": 0.0,
+          "rank_strength": 0.0,
+          "rank_variant": "base_head"
+        },
+        "verified_P2_control_reused": true,
+        "objective_blocks_verified_this_run": 0,
+        "output_path": "V:\\TurkTokenizer\\Yedekler\\A123-E70-P9-OF3\\runs\\a1-large-20260908-v1\\P2-lexical-v1\\policy-imst\\evaluation\\1.00\\calib\\outputs.jsonl.gz"
+      }
+    },
+    "H": {
+      "dev": {
+        "configuration": {
+          "head_strength": 1,
+          "rank_strength": 0.0,
+          "rank_variant": "selected_head"
+        },
+        "legacy": {
+          "aligned": 4056,
+          "gold_projectable": 3973,
+          "candidate_lemma_pos": 3420,
+          "candidate_declared_features": 3376,
+          "preferred_lemma_pos": 3174,
+          "preferred_declared_features": 3045,
+          "legacy_selected": 3637,
+          "legacy_selected_lemma_correct": 3042,
+          "legacy_selected_feature_correct": 2918,
+          "A2_eligible": 3466,
+          "words": 4070,
+          "legacy_selected_lemma_wrong": 595,
+          "legacy_selected_feature_wrong": 719,
+          "preferred_lemma_pos_pct_all_words": 77.98525798525799,
+          "preferred_declared_features_pct_all_words": 74.81572481572482,
+          "unresolved_projection_words": 97,
+          "unaligned_words": 14
+        },
+        "views": {
+          "oracle_view_lemma_pos": 3676,
+          "oracle_view_features": 3597,
+          "predicted_view_lemma_pos": 3359,
+          "predicted_view_features": 3212,
+          "words": 4070
+        },
+        "paired": {
+          "preferred_lemma_pos": {
+            "fixed": 0,
+            "regressed": 0
+          },
+          "preferred_declared_features": {
+            "fixed": 0,
+            "regressed": 0
+          },
+          "predicted_view_lemma_pos": {
+            "fixed": 23,
+            "regressed": 14
+          },
+          "predicted_view_features": {
+            "fixed": 16,
+            "regressed": 14
+          }
+        },
+        "changed_native_analysis_ids": 0,
+        "objective_blocks_verified_this_run": 0,
+        "BPE_roundtrips": 293,
+        "output_path": "V:\\TurkTokenizer\\Yedekler\\A123-E70-P9-OF3\\runs\\a1-large-20260908-v1\\P4-two-layer-v1\\evaluation\\H\\dev\\outputs.jsonl.gz",
+        "artifact_sha256": {
+          "native-words.jsonl.gz": "9f81608f04045e91929aa47568e3638d0734a8c4eb51eefcee77924b7433fddb",
+          "outputs.jsonl.gz": "25962b47ee0ab42a91e1d10e2299641659556e1bdd2df6b6d5c00407ce8ebd5a",
+          "view-words.jsonl.gz": "c3e59c0b433c2f081dd5f64370363c6d7bc97194ef76f9dbc1b05bb37fa364e6"
+        },
+        "P2_nonregression": true
+      }
+    },
+    "R_0.25": {
+      "dev": {
+        "configuration": {
+          "head_strength": 0.0,
+          "rank_strength": 0.25,
+          "rank_variant": "base_head"
+        },
+        "legacy": {
+          "aligned": 4056,
+          "gold_projectable": 3973,
+          "candidate_lemma_pos": 3420,
+          "candidate_declared_features": 3376,
+          "preferred_lemma_pos": 3181,
+          "preferred_declared_features": 3058,
+          "legacy_selected": 3618,
+          "legacy_selected_lemma_correct": 3037,
+          "legacy_selected_feature_correct": 2919,
+          "A2_eligible": 3436,
+          "words": 4070,
+          "legacy_selected_lemma_wrong": 581,
+          "legacy_selected_feature_wrong": 699,
+          "preferred_lemma_pos_pct_all_words": 78.15724815724816,
+          "preferred_declared_features_pct_all_words": 75.13513513513513,
+          "unresolved_projection_words": 97,
+          "unaligned_words": 14
+        },
+        "views": {
+          "oracle_view_lemma_pos": 3676,
+          "oracle_view_features": 3597,
+          "predicted_view_lemma_pos": 3366,
+          "predicted_view_features": 3231,
+          "words": 4070
+        },
+        "paired": {
+          "preferred_lemma_pos": {
+            "fixed": 18,
+            "regressed": 11
+          },
+          "preferred_declared_features": {
+            "fixed": 26,
+            "regressed": 13
+          },
+          "predicted_view_lemma_pos": {
+            "fixed": 28,
+            "regressed": 12
+          },
+          "predicted_view_features": {
+            "fixed": 33,
+            "regressed": 12
+          }
+        },
+        "changed_native_analysis_ids": 60,
+        "objective_blocks_verified_this_run": 368,
+        "BPE_roundtrips": 293,
+        "output_path": "V:\\TurkTokenizer\\Yedekler\\A123-E70-P9-OF3\\runs\\a1-large-20260908-v1\\P4-two-layer-v1\\evaluation\\R_0.25\\dev\\outputs.jsonl.gz",
+        "artifact_sha256": {
+          "native-words.jsonl.gz": "68d6ff1f0efd50c632c3d2fce0ea9c68d65a0b3a049c9c3590d3a96d1568bcc5",
+          "outputs.jsonl.gz": "ba73ddff9967ee600c7ad12e563c242e9969a5a8b137c438efe092895edddcac",
+          "view-words.jsonl.gz": "21dde1244b45f846f184f45b57701e14459b2fb2b4236022187799eb753fdc81"
+        },
+        "P2_nonregression": true
+      }
+    },
+    "R_0.50": {
+      "dev": {
+        "configuration": {
+          "head_strength": 0.0,
+          "rank_strength": 0.5,
+          "rank_variant": "base_head"
+        },
+        "legacy": {
+          "aligned": 4056,
+          "gold_projectable": 3973,
+          "candidate_lemma_pos": 3420,
+          "candidate_declared_features": 3376,
+          "preferred_lemma_pos": 3174,
+          "preferred_declared_features": 3053,
+          "legacy_selected": 3612,
+          "legacy_selected_lemma_correct": 3035,
+          "legacy_selected_feature_correct": 2921,
+          "A2_eligible": 3405,
+          "words": 4070,
+          "legacy_selected_lemma_wrong": 577,
+          "legacy_selected_feature_wrong": 691,
+          "preferred_lemma_pos_pct_all_words": 77.98525798525799,
+          "preferred_declared_features_pct_all_words": 75.012285012285,
+          "unresolved_projection_words": 97,
+          "unaligned_words": 14
+        },
+        "views": {
+          "oracle_view_lemma_pos": 3676,
+          "oracle_view_features": 3597,
+          "predicted_view_lemma_pos": 3361,
+          "predicted_view_features": 3231,
+          "words": 4070
+        },
+        "paired": {
+          "preferred_lemma_pos": {
+            "fixed": 34,
+            "regressed": 34
+          },
+          "preferred_declared_features": {
+            "fixed": 45,
+            "regressed": 37
+          },
+          "predicted_view_lemma_pos": {
+            "fixed": 54,
+            "regressed": 43
+          },
+          "predicted_view_features": {
+            "fixed": 61,
+            "regressed": 40
+          }
+        },
+        "changed_native_analysis_ids": 161,
+        "objective_blocks_verified_this_run": 368,
+        "BPE_roundtrips": 293,
+        "output_path": "V:\\TurkTokenizer\\Yedekler\\A123-E70-P9-OF3\\runs\\a1-large-20260908-v1\\P4-two-layer-v1\\evaluation\\R_0.50\\dev\\outputs.jsonl.gz",
+        "artifact_sha256": {
+          "native-words.jsonl.gz": "178dbb84906df58511d0dd836d0cc5005b1f7202b97abac5665a5d55fc787fc9",
+          "outputs.jsonl.gz": "76a71083480760bb69a510fdb7064dd39f07565cc1607c3525b09775c46cfe2d",
+          "view-words.jsonl.gz": "5fd78b9218d3c8e4e95078527b06a5ed8b1c43170f2d1e3879fa370dd847b61c"
+        },
+        "P2_nonregression": true
+      }
+    },
+    "R_1.00": {
+      "dev": {
+        "configuration": {
+          "head_strength": 0.0,
+          "rank_strength": 1,
+          "rank_variant": "base_head"
+        },
+        "legacy": {
+          "aligned": 4056,
+          "gold_projectable": 3973,
+          "candidate_lemma_pos": 3420,
+          "candidate_declared_features": 3376,
+          "preferred_lemma_pos": 3110,
+          "preferred_declared_features": 2989,
+          "legacy_selected": 3553,
+          "legacy_selected_lemma_correct": 2942,
+          "legacy_selected_feature_correct": 2827,
+          "A2_eligible": 3261,
+          "words": 4070,
+          "legacy_selected_lemma_wrong": 611,
+          "legacy_selected_feature_wrong": 726,
+          "preferred_lemma_pos_pct_all_words": 76.41277641277641,
+          "preferred_declared_features_pct_all_words": 73.43980343980344,
+          "unresolved_projection_words": 97,
+          "unaligned_words": 14
+        },
+        "views": {
+          "oracle_view_lemma_pos": 3676,
+          "oracle_view_features": 3597,
+          "predicted_view_lemma_pos": 3317,
+          "predicted_view_features": 3179,
+          "words": 4070
+        },
+        "paired": {
+          "preferred_lemma_pos": {
+            "fixed": 61,
+            "regressed": 125
+          },
+          "preferred_declared_features": {
+            "fixed": 93,
+            "regressed": 149
+          },
+          "predicted_view_lemma_pos": {
+            "fixed": 88,
+            "regressed": 121
+          },
+          "predicted_view_features": {
+            "fixed": 114,
+            "regressed": 145
+          }
+        },
+        "changed_native_analysis_ids": 384,
+        "objective_blocks_verified_this_run": 368,
+        "BPE_roundtrips": 293,
+        "output_path": "V:\\TurkTokenizer\\Yedekler\\A123-E70-P9-OF3\\runs\\a1-large-20260908-v1\\P4-two-layer-v1\\evaluation\\R_1.00\\dev\\outputs.jsonl.gz",
+        "artifact_sha256": {
+          "native-words.jsonl.gz": "c6829e9118ce6db8c236c2d6f5e19a3d072e54b0a1f961f35cee251e8b2cb709",
+          "outputs.jsonl.gz": "7f91adf86178e571f5aa9f16926af1c21979d37e134f87b082cc996a27e1ace5",
+          "view-words.jsonl.gz": "453e054585c0e1e79d3ef9a48b3c3ab1faee1688d8911096b6778cfca47bc502"
+        },
+        "P2_nonregression": false
+      }
+    },
+    "HR_0.25": {
+      "dev": {
+        "configuration": {
+          "head_strength": 1,
+          "rank_strength": 0.25,
+          "rank_variant": "selected_head"
+        },
+        "legacy": {
+          "aligned": 4056,
+          "gold_projectable": 3973,
+          "candidate_lemma_pos": 3420,
+          "candidate_declared_features": 3376,
+          "preferred_lemma_pos": 3185,
+          "preferred_declared_features": 3060,
+          "legacy_selected": 3627,
+          "legacy_selected_lemma_correct": 3036,
+          "legacy_selected_feature_correct": 2918,
+          "A2_eligible": 3446,
+          "words": 4070,
+          "legacy_selected_lemma_wrong": 591,
+          "legacy_selected_feature_wrong": 709,
+          "preferred_lemma_pos_pct_all_words": 78.25552825552826,
+          "preferred_declared_features_pct_all_words": 75.18427518427518,
+          "unresolved_projection_words": 97,
+          "unaligned_words": 14
+        },
+        "views": {
+          "oracle_view_lemma_pos": 3676,
+          "oracle_view_features": 3597,
+          "predicted_view_lemma_pos": 3373,
+          "predicted_view_features": 3228,
+          "words": 4070
+        },
+        "paired": {
+          "preferred_lemma_pos": {
+            "fixed": 24,
+            "regressed": 13
+          },
+          "preferred_declared_features": {
+            "fixed": 30,
+            "regressed": 15
+          },
+          "predicted_view_lemma_pos": {
+            "fixed": 55,
+            "regressed": 32
+          },
+          "predicted_view_features": {
+            "fixed": 49,
+            "regressed": 31
+          }
+        },
+        "changed_native_analysis_ids": 75,
+        "objective_blocks_verified_this_run": 368,
+        "BPE_roundtrips": 293,
+        "output_path": "V:\\TurkTokenizer\\Yedekler\\A123-E70-P9-OF3\\runs\\a1-large-20260908-v1\\P4-two-layer-v1\\evaluation\\HR_0.25\\dev\\outputs.jsonl.gz",
+        "artifact_sha256": {
+          "native-words.jsonl.gz": "15f190ac414218c68eaea648bed93e63f8c573a956b59058206fa07e9b5afa72",
+          "outputs.jsonl.gz": "98e92694d17bca2e22e983b74265cf25e53565194153ecdcb31a9dac78507522",
+          "view-words.jsonl.gz": "368b027564cf652d3cbb2572ededfa72c3f13735067e600ec0929da54a4b3f35"
+        },
+        "P2_nonregression": true
+      },
+      "calib": {
+        "configuration": {
+          "head_strength": 1,
+          "rank_strength": 0.25,
+          "rank_variant": "selected_head"
+        },
+        "legacy": {
+          "aligned": 2261,
+          "gold_projectable": 2228,
+          "candidate_lemma_pos": 1954,
+          "candidate_declared_features": 1935,
+          "preferred_lemma_pos": 1763,
+          "preferred_declared_features": 1692,
+          "legacy_selected": 2001,
+          "legacy_selected_lemma_correct": 1641,
+          "legacy_selected_feature_correct": 1573,
+          "A2_eligible": 1893,
+          "words": 2266,
+          "legacy_selected_lemma_wrong": 360,
+          "legacy_selected_feature_wrong": 428,
+          "preferred_lemma_pos_pct_all_words": 77.80229479258605,
+          "preferred_declared_features_pct_all_words": 74.66902030008826,
+          "unresolved_projection_words": 38,
+          "unaligned_words": 5
+        },
+        "views": {
+          "oracle_view_lemma_pos": 2123,
+          "oracle_view_features": 2059,
+          "predicted_view_lemma_pos": 1897,
+          "predicted_view_features": 1774,
+          "words": 2266
+        },
+        "paired": {
+          "preferred_lemma_pos": {
+            "fixed": 22,
+            "regressed": 10
+          },
+          "preferred_declared_features": {
+            "fixed": 23,
+            "regressed": 11
+          },
+          "predicted_view_lemma_pos": {
+            "fixed": 38,
+            "regressed": 17
+          },
+          "predicted_view_features": {
+            "fixed": 35,
+            "regressed": 17
+          }
+        },
+        "changed_native_analysis_ids": 55,
+        "objective_blocks_verified_this_run": 539,
+        "BPE_roundtrips": 382,
+        "output_path": "V:\\TurkTokenizer\\Yedekler\\A123-E70-P9-OF3\\runs\\a1-large-20260908-v1\\P4-two-layer-v1\\evaluation\\HR_0.25\\calib\\outputs.jsonl.gz",
+        "artifact_sha256": {
+          "native-words.jsonl.gz": "19ab5cf6a114c41934525f4b02d9898b9dd7cc27b71e3d4d4f088f705e200458",
+          "outputs.jsonl.gz": "0b23e390db22413bc7781c8b1e5c9b0e11c13c62b8153a0c47ace1a1d1ca0dd2",
+          "view-words.jsonl.gz": "301fd15cb03a3c9de6a1a8b5f2d32401392974abae8c56a073ce9acc998c7928"
+        },
+        "P2_nonregression": true
+      }
+    },
+    "HR_0.50": {
+      "dev": {
+        "configuration": {
+          "head_strength": 1,
+          "rank_strength": 0.5,
+          "rank_variant": "selected_head"
+        },
+        "legacy": {
+          "aligned": 4056,
+          "gold_projectable": 3973,
+          "candidate_lemma_pos": 3420,
+          "candidate_declared_features": 3376,
+          "preferred_lemma_pos": 3175,
+          "preferred_declared_features": 3054,
+          "legacy_selected": 3626,
+          "legacy_selected_lemma_correct": 3049,
+          "legacy_selected_feature_correct": 2936,
+          "A2_eligible": 3429,
+          "words": 4070,
+          "legacy_selected_lemma_wrong": 577,
+          "legacy_selected_feature_wrong": 690,
+          "preferred_lemma_pos_pct_all_words": 78.00982800982801,
+          "preferred_declared_features_pct_all_words": 75.03685503685503,
+          "unresolved_projection_words": 97,
+          "unaligned_words": 14
+        },
+        "views": {
+          "oracle_view_lemma_pos": 3676,
+          "oracle_view_features": 3597,
+          "predicted_view_lemma_pos": 3370,
+          "predicted_view_features": 3230,
+          "words": 4070
+        },
+        "paired": {
+          "preferred_lemma_pos": {
+            "fixed": 39,
+            "regressed": 38
+          },
+          "preferred_declared_features": {
+            "fixed": 50,
+            "regressed": 41
+          },
+          "predicted_view_lemma_pos": {
+            "fixed": 69,
+            "regressed": 49
+          },
+          "predicted_view_features": {
+            "fixed": 68,
+            "regressed": 48
+          }
+        },
+        "changed_native_analysis_ids": 164,
+        "objective_blocks_verified_this_run": 368,
+        "BPE_roundtrips": 293,
+        "output_path": "V:\\TurkTokenizer\\Yedekler\\A123-E70-P9-OF3\\runs\\a1-large-20260908-v1\\P4-two-layer-v1\\evaluation\\HR_0.50\\dev\\outputs.jsonl.gz",
+        "artifact_sha256": {
+          "native-words.jsonl.gz": "499bf6348f9c19976eb1729168e195e331acf58528e3219101b235cb7619d73e",
+          "outputs.jsonl.gz": "7ab757732b840d7e06a4bf32459217e8e05fde79fddcb1ee7f868dce711657c4",
+          "view-words.jsonl.gz": "c4a1b9515e827eb87fcc0e46cd5fd3d98c384f89bdfd952e68cdc33cb16f69b4"
+        },
+        "P2_nonregression": true
+      }
+    },
+    "HR_1.00": {
+      "dev": {
+        "configuration": {
+          "head_strength": 1,
+          "rank_strength": 1,
+          "rank_variant": "selected_head"
+        },
+        "legacy": {
+          "aligned": 4056,
+          "gold_projectable": 3973,
+          "candidate_lemma_pos": 3420,
+          "candidate_declared_features": 3376,
+          "preferred_lemma_pos": 3113,
+          "preferred_declared_features": 2989,
+          "legacy_selected": 3581,
+          "legacy_selected_lemma_correct": 2963,
+          "legacy_selected_feature_correct": 2846,
+          "A2_eligible": 3292,
+          "words": 4070,
+          "legacy_selected_lemma_wrong": 618,
+          "legacy_selected_feature_wrong": 735,
+          "preferred_lemma_pos_pct_all_words": 76.48648648648648,
+          "preferred_declared_features_pct_all_words": 73.43980343980344,
+          "unresolved_projection_words": 97,
+          "unaligned_words": 14
+        },
+        "views": {
+          "oracle_view_lemma_pos": 3676,
+          "oracle_view_features": 3597,
+          "predicted_view_lemma_pos": 3330,
+          "predicted_view_features": 3182,
+          "words": 4070
+        },
+        "paired": {
+          "preferred_lemma_pos": {
+            "fixed": 68,
+            "regressed": 129
+          },
+          "preferred_declared_features": {
+            "fixed": 102,
+            "regressed": 158
+          },
+          "predicted_view_lemma_pos": {
+            "fixed": 99,
+            "regressed": 119
+          },
+          "predicted_view_features": {
+            "fixed": 122,
+            "regressed": 150
+          }
+        },
+        "changed_native_analysis_ids": 392,
+        "objective_blocks_verified_this_run": 368,
+        "BPE_roundtrips": 293,
+        "output_path": "V:\\TurkTokenizer\\Yedekler\\A123-E70-P9-OF3\\runs\\a1-large-20260908-v1\\P4-two-layer-v1\\evaluation\\HR_1.00\\dev\\outputs.jsonl.gz",
+        "artifact_sha256": {
+          "native-words.jsonl.gz": "14146d746c5c93c6352c9637583a8e6f3703c714a6423c4abc062d0aad54a815",
+          "outputs.jsonl.gz": "4abdf7ff429512125f85be59b6e120b766e65856433741db0286c26141ca2297",
+          "view-words.jsonl.gz": "7bfd59dd0b53f8407579c1a81de8f2f79923c94a1f6f23f717be9e653696b167"
+        },
+        "P2_nonregression": false
+      }
+    }
+  },
+  "configs": {
+    "P2": {
+      "head_strength": 0.0,
+      "rank_strength": 0.0,
+      "rank_variant": "base_head"
+    },
+    "H": {
+      "head_strength": 1,
+      "rank_strength": 0.0,
+      "rank_variant": "selected_head"
+    },
+    "R_0.25": {
+      "head_strength": 0.0,
+      "rank_strength": 0.25,
+      "rank_variant": "base_head"
+    },
+    "R_0.50": {
+      "head_strength": 0.0,
+      "rank_strength": 0.5,
+      "rank_variant": "base_head"
+    },
+    "R_1.00": {
+      "head_strength": 0.0,
+      "rank_strength": 1,
+      "rank_variant": "base_head"
+    },
+    "HR_0.25": {
+      "head_strength": 1,
+      "rank_strength": 0.25,
+      "rank_variant": "selected_head"
+    },
+    "HR_0.50": {
+      "head_strength": 1,
+      "rank_strength": 0.5,
+      "rank_variant": "selected_head"
+    },
+    "HR_1.00": {
+      "head_strength": 1,
+      "rank_strength": 1,
+      "rank_variant": "selected_head"
+    }
+  },
+  "DEV_selected": "HR_0.25",
+  "CALIB_nonregression": true,
+  "retained": "HR_0.25",
+  "model_sha256": "85d183c8050fbee89c321269b17a79375731dc8d2e1e085902d0de69f9a3cc07",
+  "default_promoted": false,
+  "TEST_opened": false,
+  "ordered_candidates_unchanged": true,
+  "BPE_IDs_preserved": 224309,
+  "seconds": 1560.8
+}

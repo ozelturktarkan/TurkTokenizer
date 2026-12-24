@@ -1,0 +1,1741 @@
+{
+  "phase": "P353",
+  "archive_only": true,
+  "agent_draft": true,
+  "development_only": true,
+  "independent_human_review": false,
+  "production_changed": false,
+  "source_changes": 0,
+  "training_applied": false,
+  "a1_contract_id": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "rows": [
+    {
+      "position": "1.15.155/16",
+      "raw": "kıpırdanmaksızın",
+      "group": "kıpırda",
+      "main": true,
+      "target": "1.15.155/16",
+      "source": "kıpırda+Verb^DB+Verb+Pass+Pos^DB+Adverb+WithoutHavingDoneSo",
+      "key": "[\"kıpırda\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"CONV_MADAN\",\"ADV\"]],\"ADV\"]",
+      "source_path": null,
+      "gap": "SAME_ROOT_PATH_GAP",
+      "document": "1.15",
+      "train_line": 6090,
+      "root_comparison": null,
+      "door": false,
+      "eyes": false,
+      "applied": false
+    },
+    {
+      "position": "1.15.609/19",
+      "raw": "kapatmaksızın",
+      "group": "kapa",
+      "main": true,
+      "target": "1.15.609/19",
+      "source": "kapa+Verb^DB+Verb+Caus+Pos^DB+Adverb+WithoutHavingDoneSo",
+      "key": "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"CONV_MADAN\",\"ADV\"]],\"ADV\"]",
+      "source_path": null,
+      "gap": "SAME_ROOT_PATH_GAP",
+      "document": "1.15",
+      "train_line": 6544,
+      "root_comparison": {
+        "position": "1.15.609/19",
+        "raw": "kapatmaksızın",
+        "source_preserving": {
+          "word": "kapatmaksızın",
+          "key": "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"CONV_MAKSIZIN\",\"ADV\"]],\"ADV\"]",
+          "ids": [
+            15023,
+            223015,
+            223356
+          ],
+          "surfaces": [
+            "kapa",
+            "t",
+            "maksızın"
+          ]
+        },
+        "lexical": {
+          "word": "kapatmaksızın",
+          "key": "[\"kapat\",\"VERB\",[[\"CONV_MAKSIZIN\",\"ADV\"]],\"ADV\"]",
+          "ids": [
+            78076,
+            223356
+          ],
+          "surfaces": [
+            "kapat",
+            "maksızın"
+          ]
+        },
+        "both": true,
+        "same_tail": true,
+        "same_surface": true
+      },
+      "door": true,
+      "eyes": false,
+      "applied": false
+    },
+    {
+      "position": "3.322.30/45",
+      "raw": "gözetmeksizin",
+      "group": "gözet ve ayırım",
+      "main": true,
+      "target": "3.322.30/45",
+      "source": "göze+Verb^DB+Verb+Caus+Pos^DB+Adverb+WithoutHavingDoneSo",
+      "key": "[\"göze\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"CONV_MADAN\",\"ADV\"]],\"ADV\"]",
+      "source_path": null,
+      "gap": null,
+      "document": "3.322",
+      "train_line": 26172,
+      "root_comparison": {
+        "position": "3.322.30/45",
+        "raw": "gözetmeksizin",
+        "source_preserving": {
+          "word": "gözetmeksizin",
+          "key": "[\"göze\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"CONV_MAKSIZIN\",\"ADV\"]],\"ADV\"]",
+          "ids": [
+            218625,
+            223015,
+            223359
+          ],
+          "surfaces": [
+            "göze",
+            "t",
+            "meksizin"
+          ]
+        },
+        "lexical": {
+          "word": "gözetmeksizin",
+          "key": "[\"gözet\",\"VERB\",[[\"CONV_MAKSIZIN\",\"ADV\"]],\"ADV\"]",
+          "ids": [
+            218652,
+            223359
+          ],
+          "surfaces": [
+            "gözet",
+            "meksizin"
+          ]
+        },
+        "both": true,
+        "same_tail": true,
+        "same_surface": true
+      },
+      "door": false,
+      "eyes": false,
+      "applied": false
+    },
+    {
+      "position": "1.2.552/10",
+      "raw": "kıpırdamadan",
+      "group": "kıpırda",
+      "main": false,
+      "target": "1.15.155/16",
+      "source": "kıpırda+Verb+Pos^DB+Noun+Inf2+A3sg+Pnon+Abl",
+      "key": "[\"kıpırda\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+      "source_path": {
+        "word": "kıpırdamadan",
+        "key": "[\"kıpırda\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          19139,
+          223150,
+          223515
+        ],
+        "surfaces": [
+          "kıpırda",
+          "ma",
+          "dan"
+        ]
+      },
+      "gap": null,
+      "document": "1.2",
+      "train_line": 1018,
+      "root_comparison": null,
+      "door": false,
+      "eyes": false,
+      "applied": false
+    },
+    {
+      "position": "1.2.814/5",
+      "raw": "kıpırdattı",
+      "group": "kıpırda",
+      "main": false,
+      "target": "1.15.155/16",
+      "source": "kıpırda+Verb^DB+Verb+Caus+Pos+Past+A3sg",
+      "key": "[\"kıpırda\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "source_path": {
+        "word": "kıpırdattı",
+        "key": "[\"kıpırda\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          19139,
+          223015,
+          224161,
+          223729
+        ],
+        "surfaces": [
+          "kıpırda",
+          "t",
+          "tı",
+          ""
+        ]
+      },
+      "gap": null,
+      "document": "1.2",
+      "train_line": 1277,
+      "root_comparison": null,
+      "door": false,
+      "eyes": false,
+      "applied": false
+    },
+    {
+      "position": "1.15.286/1",
+      "raw": "kıpırdamadan",
+      "group": "kıpırda",
+      "main": false,
+      "target": "1.15.155/16",
+      "source": "kıpırda+Verb+Pos^DB+Noun+Inf2+A3sg+Pnon+Abl",
+      "key": "[\"kıpırda\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+      "source_path": {
+        "word": "kıpırdamadan",
+        "key": "[\"kıpırda\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          19139,
+          223150,
+          223515
+        ],
+        "surfaces": [
+          "kıpırda",
+          "ma",
+          "dan"
+        ]
+      },
+      "gap": null,
+      "document": "1.15",
+      "train_line": 6221,
+      "root_comparison": null,
+      "door": false,
+      "eyes": false,
+      "applied": false
+    },
+    {
+      "position": "1.15.463/5",
+      "raw": "kıpırdayabilmesi",
+      "group": "kıpırda",
+      "main": false,
+      "target": "1.15.155/16",
+      "source": "kıpırda+Verb+Pos^DB+Verb+Able^DB+Noun+Inf2+A3sg+P3sg+Nom",
+      "key": "[\"kıpırda\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"VN_MA\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+      "source_path": {
+        "word": "kıpırdayabilmesi",
+        "key": "[\"kıpırda\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"VN_MA\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          19139,
+          224011,
+          223153,
+          224066
+        ],
+        "surfaces": [
+          "kıpırda",
+          "yabil",
+          "me",
+          "si"
+        ]
+      },
+      "gap": null,
+      "document": "1.15",
+      "train_line": 6398,
+      "root_comparison": null,
+      "door": false,
+      "eyes": false,
+      "applied": false
+    },
+    {
+      "position": "1.15.636/0",
+      "raw": "Kıpırdamadan",
+      "group": "kıpırda",
+      "main": false,
+      "target": "1.15.155/16",
+      "source": "kıpırda+Verb+Pos^DB+Noun+Inf2+A3sg+Pnon+Abl",
+      "key": "[\"kıpırda\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+      "source_path": {
+        "word": "Kıpırdamadan",
+        "key": "[\"kıpırda\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          19137,
+          223150,
+          223515
+        ],
+        "surfaces": [
+          "Kıpırda",
+          "ma",
+          "dan"
+        ]
+      },
+      "gap": null,
+      "document": "1.15",
+      "train_line": 6571,
+      "root_comparison": null,
+      "door": false,
+      "eyes": false,
+      "applied": false
+    },
+    {
+      "position": "1.18.117/13",
+      "raw": "kıpırdatamazsınız",
+      "group": "kıpırda",
+      "main": false,
+      "target": "1.15.155/16",
+      "source": "kıpırda+Verb^DB+Verb+Caus^DB+Verb+Able+Neg+Aor+A2pl",
+      "key": "[\"kıpırda\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"TAM_AOR\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+      "source_path": {
+        "word": "kıpırdatamazsınız",
+        "key": "[\"kıpırda\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"TAM_AOR\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+        "ids": [
+          19139,
+          223015,
+          224016,
+          223888,
+          224271,
+          223789
+        ],
+        "surfaces": [
+          "kıpırda",
+          "t",
+          "a",
+          "ma",
+          "z",
+          "sınız"
+        ]
+      },
+      "gap": null,
+      "document": "1.18",
+      "train_line": 7174,
+      "root_comparison": null,
+      "door": false,
+      "eyes": false,
+      "applied": false
+    },
+    {
+      "position": "3.120.5/2",
+      "raw": "kıpırdatmamış",
+      "group": "kıpırda",
+      "main": false,
+      "target": "1.15.155/16",
+      "source": "kıpırda+Verb^DB+Verb+Caus+Neg+Narr+A3sg",
+      "key": "[\"kıpırda\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"TAM_EVID\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "source_path": {
+        "word": "kıpırdatmamış",
+        "key": "[\"kıpırda\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"TAM_EVID\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          19139,
+          223015,
+          223888,
+          224173,
+          223729
+        ],
+        "surfaces": [
+          "kıpırda",
+          "t",
+          "ma",
+          "mış",
+          ""
+        ]
+      },
+      "gap": null,
+      "document": "3.120",
+      "train_line": 18667,
+      "root_comparison": null,
+      "door": false,
+      "eyes": false,
+      "applied": false
+    },
+    {
+      "position": "3.317.31/3",
+      "raw": "kıpırdayamaz",
+      "group": "kıpırda",
+      "main": false,
+      "target": "1.15.155/16",
+      "source": "kıpırda+Verb^DB+Verb+Able+Neg+Aor+A3sg",
+      "key": "[\"kıpırda\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "source_path": {
+        "word": "kıpırdayamaz",
+        "key": "[\"kıpırda\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          19139,
+          224021,
+          223888,
+          224271,
+          223729
+        ],
+        "surfaces": [
+          "kıpırda",
+          "ya",
+          "ma",
+          "z",
+          ""
+        ]
+      },
+      "gap": null,
+      "document": "3.317",
+      "train_line": 26009,
+      "root_comparison": null,
+      "door": false,
+      "eyes": false,
+      "applied": false
+    },
+    {
+      "position": "1.2.518/20",
+      "raw": "kapadı",
+      "group": "kapa",
+      "main": false,
+      "target": "1.15.609/19",
+      "source": "kapa+Verb+Pos+Past+A3sg",
+      "key": "[\"kapa\",\"VERB\",[[\"TAM_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "source_path": {
+        "word": "kapadı",
+        "key": "[\"kapa\",\"VERB\",[[\"TAM_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          15023,
+          224149,
+          223729
+        ],
+        "surfaces": [
+          "kapa",
+          "dı",
+          ""
+        ]
+      },
+      "gap": null,
+      "document": "1.2",
+      "train_line": 984,
+      "root_comparison": null,
+      "door": false,
+      "eyes": true,
+      "applied": false
+    },
+    {
+      "position": "1.8.259/3",
+      "raw": "kapayarak",
+      "group": "kapa",
+      "main": false,
+      "target": "1.15.609/19",
+      "source": "kapa+Verb+Pos^DB+Adverb+ByDoingSo",
+      "key": "[\"kapa\",\"VERB\",[[\"CONV_ARAK\",\"ADV\"]],\"ADV\"]",
+      "source_path": {
+        "word": "kapayarak",
+        "key": "[\"kapa\",\"VERB\",[[\"CONV_ARAK\",\"ADV\"]],\"ADV\"]",
+        "ids": [
+          15023,
+          223296
+        ],
+        "surfaces": [
+          "kapa",
+          "yarak"
+        ]
+      },
+      "gap": null,
+      "document": "1.8",
+      "train_line": 3980,
+      "root_comparison": null,
+      "door": false,
+      "eyes": true,
+      "applied": false
+    },
+    {
+      "position": "1.9.342/14",
+      "raw": "kapattım",
+      "group": "kapa",
+      "main": false,
+      "target": "1.15.609/19",
+      "source": "kapa+Verb^DB+Verb+Caus+Pos+Past+A1sg",
+      "key": "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_PAST\",\"-\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]",
+      "source_path": {
+        "word": "kapattım",
+        "key": "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_PAST\",\"-\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          15023,
+          223015,
+          224161,
+          223806
+        ],
+        "surfaces": [
+          "kapa",
+          "t",
+          "tı",
+          "m"
+        ]
+      },
+      "gap": null,
+      "document": "1.9",
+      "train_line": 4529,
+      "root_comparison": {
+        "position": "1.9.342/14",
+        "raw": "kapattım",
+        "source_preserving": {
+          "word": "kapattım",
+          "key": "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_PAST\",\"-\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]",
+          "ids": [
+            15023,
+            223015,
+            224161,
+            223806
+          ],
+          "surfaces": [
+            "kapa",
+            "t",
+            "tı",
+            "m"
+          ]
+        },
+        "lexical": {
+          "word": "kapattım",
+          "key": "[\"kapat\",\"VERB\",[[\"TAM_PAST\",\"-\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]",
+          "ids": [
+            78076,
+            224161,
+            223806
+          ],
+          "surfaces": [
+            "kapat",
+            "tı",
+            "m"
+          ]
+        },
+        "both": true,
+        "same_tail": true,
+        "same_surface": true
+      },
+      "door": true,
+      "eyes": false,
+      "applied": false
+    },
+    {
+      "position": "1.11.212/2",
+      "raw": "kapadı",
+      "group": "kapa",
+      "main": false,
+      "target": "1.15.609/19",
+      "source": "kapa+Verb+Pos+Past+A3sg",
+      "key": "[\"kapa\",\"VERB\",[[\"TAM_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "source_path": {
+        "word": "kapadı",
+        "key": "[\"kapa\",\"VERB\",[[\"TAM_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          15023,
+          224149,
+          223729
+        ],
+        "surfaces": [
+          "kapa",
+          "dı",
+          ""
+        ]
+      },
+      "gap": null,
+      "document": "1.11",
+      "train_line": 4884,
+      "root_comparison": null,
+      "door": false,
+      "eyes": true,
+      "applied": false
+    },
+    {
+      "position": "1.11.247/2",
+      "raw": "kapadı",
+      "group": "kapa",
+      "main": false,
+      "target": "1.15.609/19",
+      "source": "kapa+Verb+Pos+Past+A3sg",
+      "key": "[\"kapa\",\"VERB\",[[\"TAM_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "source_path": {
+        "word": "kapadı",
+        "key": "[\"kapa\",\"VERB\",[[\"TAM_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          15023,
+          224149,
+          223729
+        ],
+        "surfaces": [
+          "kapa",
+          "dı",
+          ""
+        ]
+      },
+      "gap": null,
+      "document": "1.11",
+      "train_line": 4919,
+      "root_comparison": null,
+      "door": false,
+      "eyes": true,
+      "applied": false
+    },
+    {
+      "position": "1.15.54/5",
+      "raw": "kapattı",
+      "group": "kapa",
+      "main": false,
+      "target": "1.15.609/19",
+      "source": "kapa+Verb^DB+Verb+Caus+Pos+Past+A3sg",
+      "key": "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "source_path": {
+        "word": "kapattı",
+        "key": "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          15023,
+          223015,
+          224161,
+          223729
+        ],
+        "surfaces": [
+          "kapa",
+          "t",
+          "tı",
+          ""
+        ]
+      },
+      "gap": null,
+      "document": "1.15",
+      "train_line": 5989,
+      "root_comparison": {
+        "position": "1.15.54/5",
+        "raw": "kapattı",
+        "source_preserving": {
+          "word": "kapattı",
+          "key": "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "ids": [
+            15023,
+            223015,
+            224161,
+            223729
+          ],
+          "surfaces": [
+            "kapa",
+            "t",
+            "tı",
+            ""
+          ]
+        },
+        "lexical": {
+          "word": "kapattı",
+          "key": "[\"kapat\",\"VERB\",[[\"TAM_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "ids": [
+            78076,
+            224161,
+            223729
+          ],
+          "surfaces": [
+            "kapat",
+            "tı",
+            ""
+          ]
+        },
+        "both": true,
+        "same_tail": true,
+        "same_surface": true
+      },
+      "door": false,
+      "eyes": true,
+      "applied": false
+    },
+    {
+      "position": "1.15.304/1",
+      "raw": "kapandığı",
+      "group": "kapa",
+      "main": false,
+      "target": "1.15.609/19",
+      "source": "kapa+Verb^DB+Verb+Pass+Pos^DB+Adj+PastPart+P3sg",
+      "key": "[\"kapa\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_DIK\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+      "source_path": {
+        "word": "kapandığı",
+        "key": "[\"kapa\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_DIK\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "ids": [
+          15023,
+          223013,
+          223380,
+          224054
+        ],
+        "surfaces": [
+          "kapa",
+          "n",
+          "dığ",
+          "ı"
+        ]
+      },
+      "gap": null,
+      "document": "1.15",
+      "train_line": 6239,
+      "root_comparison": null,
+      "door": false,
+      "eyes": false,
+      "applied": false
+    },
+    {
+      "position": "1.15.351/5",
+      "raw": "kapatıp",
+      "group": "kapa",
+      "main": false,
+      "target": "1.15.609/19",
+      "source": "kapa+Verb^DB+Verb+Caus+Pos^DB+Adverb+AfterDoingSo",
+      "key": "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"CONV_IP\",\"ADV\"]],\"ADV\"]",
+      "source_path": {
+        "word": "kapatıp",
+        "key": "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"CONV_IP\",\"ADV\"]],\"ADV\"]",
+        "ids": [
+          15023,
+          223015,
+          223269
+        ],
+        "surfaces": [
+          "kapa",
+          "t",
+          "ıp"
+        ]
+      },
+      "gap": null,
+      "document": "1.15",
+      "train_line": 6286,
+      "root_comparison": {
+        "position": "1.15.351/5",
+        "raw": "kapatıp",
+        "source_preserving": {
+          "word": "kapatıp",
+          "key": "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"CONV_IP\",\"ADV\"]],\"ADV\"]",
+          "ids": [
+            15023,
+            223015,
+            223269
+          ],
+          "surfaces": [
+            "kapa",
+            "t",
+            "ıp"
+          ]
+        },
+        "lexical": {
+          "word": "kapatıp",
+          "key": "[\"kapat\",\"VERB\",[[\"CONV_IP\",\"ADV\"]],\"ADV\"]",
+          "ids": [
+            78076,
+            223269
+          ],
+          "surfaces": [
+            "kapat",
+            "ıp"
+          ]
+        },
+        "both": true,
+        "same_tail": true,
+        "same_surface": true
+      },
+      "door": false,
+      "eyes": false,
+      "applied": false
+    },
+    {
+      "position": "1.15.407/4",
+      "raw": "kapatır",
+      "group": "kapa",
+      "main": false,
+      "target": "1.15.609/19",
+      "source": "kapa+Verb^DB+Verb+Caus+Pos+Aor+A3sg",
+      "key": "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "source_path": {
+        "word": "kapatır",
+        "key": "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          15023,
+          223015,
+          224236,
+          223729
+        ],
+        "surfaces": [
+          "kapa",
+          "t",
+          "ır",
+          ""
+        ]
+      },
+      "gap": null,
+      "document": "1.15",
+      "train_line": 6342,
+      "root_comparison": {
+        "position": "1.15.407/4",
+        "raw": "kapatır",
+        "source_preserving": {
+          "word": "kapatır",
+          "key": "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "ids": [
+            15023,
+            223015,
+            224236,
+            223729
+          ],
+          "surfaces": [
+            "kapa",
+            "t",
+            "ır",
+            ""
+          ]
+        },
+        "lexical": {
+          "word": "kapatır",
+          "key": "[\"kapat\",\"VERB\",[[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "ids": [
+            78076,
+            224236,
+            223729
+          ],
+          "surfaces": [
+            "kapat",
+            "ır",
+            ""
+          ]
+        },
+        "both": true,
+        "same_tail": true,
+        "same_surface": true
+      },
+      "door": true,
+      "eyes": false,
+      "applied": false
+    },
+    {
+      "position": "1.15.424/18",
+      "raw": "kapamaktan",
+      "group": "kapa",
+      "main": false,
+      "target": "1.15.609/19",
+      "source": "kapa+Verb+Pos^DB+Noun+Inf1+A3sg+Pnon+Abl",
+      "key": "[\"kapa\",\"VERB\",[[\"INF_MAK\",\"NOUN\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+      "source_path": {
+        "word": "kapamaktan",
+        "key": "[\"kapa\",\"VERB\",[[\"INF_MAK\",\"NOUN\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          15023,
+          223144,
+          223521
+        ],
+        "surfaces": [
+          "kapa",
+          "mak",
+          "tan"
+        ]
+      },
+      "gap": null,
+      "document": "1.15",
+      "train_line": 6359,
+      "root_comparison": null,
+      "door": false,
+      "eyes": false,
+      "applied": false
+    },
+    {
+      "position": "1.15.466/3",
+      "raw": "kapatılmasından",
+      "group": "kapa",
+      "main": false,
+      "target": "1.15.609/19",
+      "source": "kapa+Verb^DB+Verb+Caus^DB+Verb+Pass+Pos^DB+Noun+Inf2+A3sg+P3sg+Abl",
+      "key": "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"VN_MA\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+      "source_path": {
+        "word": "kapatılmasından",
+        "key": "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"VN_MA\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          15023,
+          223015,
+          222990,
+          223150,
+          224063,
+          223527
+        ],
+        "surfaces": [
+          "kapa",
+          "t",
+          "ıl",
+          "ma",
+          "sı",
+          "ndan"
+        ]
+      },
+      "gap": null,
+      "document": "1.15",
+      "train_line": 6401,
+      "root_comparison": {
+        "position": "1.15.466/3",
+        "raw": "kapatılmasından",
+        "source_preserving": {
+          "word": "kapatılmasından",
+          "key": "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"VN_MA\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            15023,
+            223015,
+            222990,
+            223150,
+            224063,
+            223527
+          ],
+          "surfaces": [
+            "kapa",
+            "t",
+            "ıl",
+            "ma",
+            "sı",
+            "ndan"
+          ]
+        },
+        "lexical": {
+          "word": "kapatılmasından",
+          "key": "[\"kapat\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"VN_MA\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            78076,
+            222990,
+            223150,
+            224063,
+            223527
+          ],
+          "surfaces": [
+            "kapat",
+            "ıl",
+            "ma",
+            "sı",
+            "ndan"
+          ]
+        },
+        "both": true,
+        "same_tail": true,
+        "same_surface": true
+      },
+      "door": false,
+      "eyes": false,
+      "applied": false
+    },
+    {
+      "position": "1.15.469/13",
+      "raw": "kapanmasıyla",
+      "group": "kapa",
+      "main": false,
+      "target": "1.15.609/19",
+      "source": "kapa+Verb^DB+Verb+Pass+Pos^DB+Noun+Inf2+A3sg+P3sg+Ins",
+      "key": "[\"kapa\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"VN_MA\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_INS\",\"-\"]],\"NOUN\"]",
+      "source_path": {
+        "word": "kapanmasıyla",
+        "key": "[\"kapa\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"VN_MA\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_INS\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          15023,
+          223013,
+          223150,
+          224063,
+          223981
+        ],
+        "surfaces": [
+          "kapa",
+          "n",
+          "ma",
+          "sı",
+          "yla"
+        ]
+      },
+      "gap": null,
+      "document": "1.15",
+      "train_line": 6404,
+      "root_comparison": null,
+      "door": false,
+      "eyes": false,
+      "applied": false
+    },
+    {
+      "position": "1.15.511/31",
+      "raw": "kapattı",
+      "group": "kapa",
+      "main": false,
+      "target": "1.15.609/19",
+      "source": "kapa+Verb^DB+Verb+Caus+Pos+Past+A3sg",
+      "key": "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "source_path": {
+        "word": "kapattı",
+        "key": "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          15023,
+          223015,
+          224161,
+          223729
+        ],
+        "surfaces": [
+          "kapa",
+          "t",
+          "tı",
+          ""
+        ]
+      },
+      "gap": null,
+      "document": "1.15",
+      "train_line": 6446,
+      "root_comparison": {
+        "position": "1.15.511/31",
+        "raw": "kapattı",
+        "source_preserving": {
+          "word": "kapattı",
+          "key": "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "ids": [
+            15023,
+            223015,
+            224161,
+            223729
+          ],
+          "surfaces": [
+            "kapa",
+            "t",
+            "tı",
+            ""
+          ]
+        },
+        "lexical": {
+          "word": "kapattı",
+          "key": "[\"kapat\",\"VERB\",[[\"TAM_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "ids": [
+            78076,
+            224161,
+            223729
+          ],
+          "surfaces": [
+            "kapat",
+            "tı",
+            ""
+          ]
+        },
+        "both": true,
+        "same_tail": true,
+        "same_surface": true
+      },
+      "door": false,
+      "eyes": false,
+      "applied": false
+    },
+    {
+      "position": "1.15.516/9",
+      "raw": "kapanmak",
+      "group": "kapa",
+      "main": false,
+      "target": "1.15.609/19",
+      "source": "kapa+Verb^DB+Verb+Pass+Pos^DB+Noun+Inf1+A3sg+Pnon+Nom",
+      "key": "[\"kapa\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"INF_MAK\",\"NOUN\"]],\"NOUN\"]",
+      "source_path": {
+        "word": "kapanmak",
+        "key": "[\"kapa\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"INF_MAK\",\"NOUN\"]],\"NOUN\"]",
+        "ids": [
+          15023,
+          223013,
+          223144
+        ],
+        "surfaces": [
+          "kapa",
+          "n",
+          "mak"
+        ]
+      },
+      "gap": null,
+      "document": "1.15",
+      "train_line": 6451,
+      "root_comparison": null,
+      "door": false,
+      "eyes": false,
+      "applied": false
+    },
+    {
+      "position": "1.15.561/8",
+      "raw": "kapatırken",
+      "group": "kapa",
+      "main": false,
+      "target": "1.15.609/19",
+      "source": "kapa+Verb^DB+Verb+Caus+Pos+Aor^DB+Adverb+While",
+      "key": "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+      "source_path": {
+        "word": "kapatırken",
+        "key": "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+        "ids": [
+          15023,
+          223015,
+          224236,
+          223366
+        ],
+        "surfaces": [
+          "kapa",
+          "t",
+          "ır",
+          "ken"
+        ]
+      },
+      "gap": null,
+      "document": "1.15",
+      "train_line": 6496,
+      "root_comparison": {
+        "position": "1.15.561/8",
+        "raw": "kapatırken",
+        "source_preserving": {
+          "word": "kapatırken",
+          "key": "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+          "ids": [
+            15023,
+            223015,
+            224236,
+            223366
+          ],
+          "surfaces": [
+            "kapa",
+            "t",
+            "ır",
+            "ken"
+          ]
+        },
+        "lexical": {
+          "word": "kapatırken",
+          "key": "[\"kapat\",\"VERB\",[[\"TAM_AOR\",\"-\"],[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+          "ids": [
+            78076,
+            224236,
+            223366
+          ],
+          "surfaces": [
+            "kapat",
+            "ır",
+            "ken"
+          ]
+        },
+        "both": true,
+        "same_tail": true,
+        "same_surface": true
+      },
+      "door": false,
+      "eyes": false,
+      "applied": false
+    },
+    {
+      "position": "1.15.615/13",
+      "raw": "kapattı",
+      "group": "kapa",
+      "main": false,
+      "target": "1.15.609/19",
+      "source": "kapa+Verb^DB+Verb+Caus+Pos+Past+A3sg",
+      "key": "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "source_path": {
+        "word": "kapattı",
+        "key": "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          15023,
+          223015,
+          224161,
+          223729
+        ],
+        "surfaces": [
+          "kapa",
+          "t",
+          "tı",
+          ""
+        ]
+      },
+      "gap": null,
+      "document": "1.15",
+      "train_line": 6550,
+      "root_comparison": {
+        "position": "1.15.615/13",
+        "raw": "kapattı",
+        "source_preserving": {
+          "word": "kapattı",
+          "key": "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "ids": [
+            15023,
+            223015,
+            224161,
+            223729
+          ],
+          "surfaces": [
+            "kapa",
+            "t",
+            "tı",
+            ""
+          ]
+        },
+        "lexical": {
+          "word": "kapattı",
+          "key": "[\"kapat\",\"VERB\",[[\"TAM_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "ids": [
+            78076,
+            224161,
+            223729
+          ],
+          "surfaces": [
+            "kapat",
+            "tı",
+            ""
+          ]
+        },
+        "both": true,
+        "same_tail": true,
+        "same_surface": true
+      },
+      "door": true,
+      "eyes": false,
+      "applied": false
+    },
+    {
+      "position": "1.17.137/3",
+      "raw": "kapatmak",
+      "group": "kapa",
+      "main": false,
+      "target": "1.15.609/19",
+      "source": "kapa+Verb^DB+Verb+Caus+Pos^DB+Noun+Inf1+A3sg+Pnon+Nom",
+      "key": "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"INF_MAK\",\"NOUN\"]],\"NOUN\"]",
+      "source_path": {
+        "word": "kapatmak",
+        "key": "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"INF_MAK\",\"NOUN\"]],\"NOUN\"]",
+        "ids": [
+          15023,
+          223015,
+          223144
+        ],
+        "surfaces": [
+          "kapa",
+          "t",
+          "mak"
+        ]
+      },
+      "gap": null,
+      "document": "1.17",
+      "train_line": 6738,
+      "root_comparison": {
+        "position": "1.17.137/3",
+        "raw": "kapatmak",
+        "source_preserving": {
+          "word": "kapatmak",
+          "key": "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"INF_MAK\",\"NOUN\"]],\"NOUN\"]",
+          "ids": [
+            15023,
+            223015,
+            223144
+          ],
+          "surfaces": [
+            "kapa",
+            "t",
+            "mak"
+          ]
+        },
+        "lexical": {
+          "word": "kapatmak",
+          "key": "[\"kapat\",\"VERB\",[[\"INF_MAK\",\"NOUN\"]],\"NOUN\"]",
+          "ids": [
+            78076,
+            223144
+          ],
+          "surfaces": [
+            "kapat",
+            "mak"
+          ]
+        },
+        "both": true,
+        "same_tail": true,
+        "same_surface": true
+      },
+      "door": true,
+      "eyes": false,
+      "applied": false
+    },
+    {
+      "position": "3.186.42/10",
+      "raw": "kapatırım",
+      "group": "kapa",
+      "main": false,
+      "target": "1.15.609/19",
+      "source": "kapa+Verb^DB+Verb+Caus+Pos+Aor+A1sg",
+      "key": "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]",
+      "source_path": {
+        "word": "kapatırım",
+        "key": "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          15023,
+          223015,
+          224236,
+          223732
+        ],
+        "surfaces": [
+          "kapa",
+          "t",
+          "ır",
+          "ım"
+        ]
+      },
+      "gap": null,
+      "document": "3.186",
+      "train_line": 21135,
+      "root_comparison": {
+        "position": "3.186.42/10",
+        "raw": "kapatırım",
+        "source_preserving": {
+          "word": "kapatırım",
+          "key": "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]",
+          "ids": [
+            15023,
+            223015,
+            224236,
+            223732
+          ],
+          "surfaces": [
+            "kapa",
+            "t",
+            "ır",
+            "ım"
+          ]
+        },
+        "lexical": {
+          "word": "kapatırım",
+          "key": "[\"kapat\",\"VERB\",[[\"TAM_AOR\",\"-\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]",
+          "ids": [
+            78076,
+            224236,
+            223732
+          ],
+          "surfaces": [
+            "kapat",
+            "ır",
+            "ım"
+          ]
+        },
+        "both": true,
+        "same_tail": true,
+        "same_surface": true
+      },
+      "door": true,
+      "eyes": false,
+      "applied": false
+    },
+    {
+      "position": "3.328.8/9",
+      "raw": "kapattırılan",
+      "group": "kapa",
+      "main": false,
+      "target": "1.15.609/19",
+      "source": "kapa+Verb^DB+Verb+Caus^DB+Verb+Caus^DB+Verb+Pass+Pos^DB+Adj+PresPart",
+      "key": "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"VOICE_CAUS\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+      "source_path": {
+        "word": "kapattırılan",
+        "key": "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"VOICE_CAUS\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          15023,
+          223015,
+          223030,
+          222990,
+          223171
+        ],
+        "surfaces": [
+          "kapa",
+          "t",
+          "tır",
+          "ıl",
+          "an"
+        ]
+      },
+      "gap": null,
+      "document": "3.328",
+      "train_line": 26306,
+      "root_comparison": {
+        "position": "3.328.8/9",
+        "raw": "kapattırılan",
+        "source_preserving": {
+          "word": "kapattırılan",
+          "key": "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"VOICE_CAUS\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+          "ids": [
+            15023,
+            223015,
+            223030,
+            222990,
+            223171
+          ],
+          "surfaces": [
+            "kapa",
+            "t",
+            "tır",
+            "ıl",
+            "an"
+          ]
+        },
+        "lexical": {
+          "word": "kapattırılan",
+          "key": "[\"kapat\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+          "ids": [
+            78076,
+            223030,
+            222990,
+            223171
+          ],
+          "surfaces": [
+            "kapat",
+            "tır",
+            "ıl",
+            "an"
+          ]
+        },
+        "both": true,
+        "same_tail": true,
+        "same_surface": true
+      },
+      "door": false,
+      "eyes": false,
+      "applied": false
+    },
+    {
+      "position": "1.2.751/4",
+      "raw": "gözettiğimi",
+      "group": "gözet ve ayırım",
+      "main": false,
+      "target": "3.322.30/45",
+      "source": "göze+Verb^DB+Verb+Caus+Pos^DB+Noun+PastPart+A3sg+P1sg+Acc",
+      "key": "[\"göze\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"PART_DIK\",\"NOUN\"],[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "source_path": {
+        "word": "gözettiğimi",
+        "key": "[\"göze\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"PART_DIK\",\"NOUN\"],[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          218625,
+          223015,
+          223395,
+          224028,
+          223449
+        ],
+        "surfaces": [
+          "göze",
+          "t",
+          "tiğ",
+          "im",
+          "i"
+        ]
+      },
+      "gap": null,
+      "document": "1.2",
+      "train_line": 1214,
+      "root_comparison": {
+        "position": "1.2.751/4",
+        "raw": "gözettiğimi",
+        "source_preserving": {
+          "word": "gözettiğimi",
+          "key": "[\"göze\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"PART_DIK\",\"NOUN\"],[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            218625,
+            223015,
+            223395,
+            224028,
+            223449
+          ],
+          "surfaces": [
+            "göze",
+            "t",
+            "tiğ",
+            "im",
+            "i"
+          ]
+        },
+        "lexical": {
+          "word": "gözettiğimi",
+          "key": "[\"gözet\",\"VERB\",[[\"PART_DIK\",\"NOUN\"],[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            218652,
+            223395,
+            224028,
+            223449
+          ],
+          "surfaces": [
+            "gözet",
+            "tiğ",
+            "im",
+            "i"
+          ]
+        },
+        "both": true,
+        "same_tail": true,
+        "same_surface": true
+      },
+      "door": false,
+      "eyes": false,
+      "applied": false
+    },
+    {
+      "position": "1.11.89/17",
+      "raw": "gözetmek",
+      "group": "gözet ve ayırım",
+      "main": false,
+      "target": "3.322.30/45",
+      "source": "göze+Verb^DB+Verb+Caus+Pos^DB+Noun+Inf1+A3sg+Pnon+Nom",
+      "key": "[\"göze\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"INF_MAK\",\"NOUN\"]],\"NOUN\"]",
+      "source_path": {
+        "word": "gözetmek",
+        "key": "[\"göze\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"INF_MAK\",\"NOUN\"]],\"NOUN\"]",
+        "ids": [
+          218625,
+          223015,
+          223147
+        ],
+        "surfaces": [
+          "göze",
+          "t",
+          "mek"
+        ]
+      },
+      "gap": null,
+      "document": "1.11",
+      "train_line": 4761,
+      "root_comparison": {
+        "position": "1.11.89/17",
+        "raw": "gözetmek",
+        "source_preserving": {
+          "word": "gözetmek",
+          "key": "[\"göze\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"INF_MAK\",\"NOUN\"]],\"NOUN\"]",
+          "ids": [
+            218625,
+            223015,
+            223147
+          ],
+          "surfaces": [
+            "göze",
+            "t",
+            "mek"
+          ]
+        },
+        "lexical": {
+          "word": "gözetmek",
+          "key": "[\"gözet\",\"VERB\",[[\"INF_MAK\",\"NOUN\"]],\"NOUN\"]",
+          "ids": [
+            218652,
+            223147
+          ],
+          "surfaces": [
+            "gözet",
+            "mek"
+          ]
+        },
+        "both": true,
+        "same_tail": true,
+        "same_surface": true
+      },
+      "door": false,
+      "eyes": false,
+      "applied": false
+    },
+    {
+      "position": "3.283.40/15",
+      "raw": "gözeteceğiz",
+      "group": "gözet ve ayırım",
+      "main": false,
+      "target": "3.322.30/45",
+      "source": "göze+Verb^DB+Verb+Caus+Pos+Fut+A1pl",
+      "key": "[\"göze\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_1_PLUR\",\"-\"]],\"VERB\"]",
+      "source_path": {
+        "word": "gözeteceğiz",
+        "key": "[\"göze\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_1_PLUR\",\"-\"]],\"VERB\"]",
+        "ids": [
+          218625,
+          223015,
+          224221,
+          223766
+        ],
+        "surfaces": [
+          "göze",
+          "t",
+          "eceğ",
+          "iz"
+        ]
+      },
+      "gap": null,
+      "document": "3.283",
+      "train_line": 24480,
+      "root_comparison": {
+        "position": "3.283.40/15",
+        "raw": "gözeteceğiz",
+        "source_preserving": {
+          "word": "gözeteceğiz",
+          "key": "[\"göze\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_1_PLUR\",\"-\"]],\"VERB\"]",
+          "ids": [
+            218625,
+            223015,
+            224221,
+            223766
+          ],
+          "surfaces": [
+            "göze",
+            "t",
+            "eceğ",
+            "iz"
+          ]
+        },
+        "lexical": {
+          "word": "gözeteceğiz",
+          "key": "[\"gözet\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_1_PLUR\",\"-\"]],\"VERB\"]",
+          "ids": [
+            218652,
+            224221,
+            223766
+          ],
+          "surfaces": [
+            "gözet",
+            "eceğ",
+            "iz"
+          ]
+        },
+        "both": true,
+        "same_tail": true,
+        "same_surface": true
+      },
+      "door": false,
+      "eyes": false,
+      "applied": false
+    },
+    {
+      "position": "2.1.5226/10",
+      "raw": "ayrım",
+      "group": "gözet ve ayırım",
+      "main": false,
+      "target": "3.322.30/45",
+      "source": "ayrım+Noun+A3sg+Pnon+Nom",
+      "key": "[\"ayrım\",\"NOUN\",[],\"NOUN\"]",
+      "source_path": {
+        "word": "ayrım",
+        "key": "[\"ayrım\",\"NOUN\",[],\"NOUN\"]",
+        "ids": [
+          42949
+        ],
+        "surfaces": [
+          "ayrım"
+        ]
+      },
+      "gap": null,
+      "document": "2.1",
+      "train_line": 12421,
+      "root_comparison": null,
+      "door": false,
+      "eyes": false,
+      "applied": false
+    },
+    {
+      "position": "3.23.19/1",
+      "raw": "ayrım",
+      "group": "gözet ve ayırım",
+      "main": false,
+      "target": "3.322.30/45",
+      "source": "ayrım+Noun+A3sg+Pnon+Nom",
+      "key": "[\"ayrım\",\"NOUN\",[],\"NOUN\"]",
+      "source_path": {
+        "word": "ayrım",
+        "key": "[\"ayrım\",\"NOUN\",[],\"NOUN\"]",
+        "ids": [
+          42949
+        ],
+        "surfaces": [
+          "ayrım"
+        ]
+      },
+      "gap": null,
+      "document": "3.23",
+      "train_line": 14678,
+      "root_comparison": null,
+      "door": false,
+      "eyes": false,
+      "applied": false
+    },
+    {
+      "position": "3.322.30/44",
+      "raw": "ayırım",
+      "group": "gözet ve ayırım",
+      "main": false,
+      "target": "3.322.30/45",
+      "source": "ayırım+Noun+A3sg+Pnon+Nom",
+      "key": "[\"ayırım\",\"NOUN\",[],\"NOUN\"]",
+      "source_path": {
+        "word": "ayırım",
+        "key": "[\"ayırım\",\"NOUN\",[],\"NOUN\"]",
+        "ids": [
+          83826
+        ],
+        "surfaces": [
+          "ayırım"
+        ]
+      },
+      "gap": null,
+      "document": "3.322",
+      "train_line": 26172,
+      "root_comparison": null,
+      "door": false,
+      "eyes": false,
+      "applied": false
+    }
+  ],
+  "other_positions": [
+    "1.2.552/10",
+    "1.2.814/5",
+    "1.15.286/1",
+    "1.15.463/5",
+    "1.15.636/0",
+    "1.18.117/13",
+    "3.120.5/2",
+    "3.317.31/3",
+    "1.2.518/20",
+    "1.8.259/3",
+    "1.9.342/14",
+    "1.11.212/2",
+    "1.11.247/2",
+    "1.15.54/5",
+    "1.15.304/1",
+    "1.15.351/5",
+    "1.15.407/4",
+    "1.15.424/18",
+    "1.15.466/3",
+    "1.15.469/13",
+    "1.15.511/31",
+    "1.15.516/9",
+    "1.15.561/8",
+    "1.15.615/13",
+    "1.17.137/3",
+    "3.186.42/10",
+    "3.328.8/9",
+    "1.2.751/4",
+    "1.11.89/17",
+    "3.283.40/15",
+    "2.1.5226/10",
+    "3.23.19/1",
+    "3.322.30/44"
+  ],
+  "main": [
+    "1.15.155/16",
+    "1.15.609/19",
+    "3.322.30/45"
+  ],
+  "ud_positions": [
+    "ins_1998@0",
+    "pop_146@60",
+    "ins_556@22",
+    "ins_166@13",
+    "bio_357@50",
+    "bio_262@7",
+    "ins_166@24",
+    "00105133_143@30",
+    "bio_418@15",
+    "bio_880@63",
+    "news_896@66",
+    "news_690@86",
+    "20580000_103@31"
+  ],
+  "same_tail": [
+    "1.9.342/14",
+    "1.15.54/5",
+    "1.15.351/5",
+    "1.15.407/4",
+    "1.15.466/3",
+    "1.15.511/31",
+    "1.15.561/8",
+    "1.15.609/19",
+    "1.15.615/13",
+    "1.17.137/3",
+    "3.186.42/10",
+    "3.328.8/9",
+    "1.2.751/4",
+    "1.11.89/17",
+    "3.283.40/15",
+    "3.322.30/45"
+  ],
+  "independent_controls": false,
+  "applied": false
+}

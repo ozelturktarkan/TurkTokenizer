@@ -1,0 +1,72 @@
+P136 — SF referanslı P0G0 geniş regresyon ve 24 şık pilotu
+25 Kasım 2026 · YALNIZ PLAN · çıkarım ve eğitim başlamadı
+
+1. Amaç ve sabit karar
+P135'te P0G0 ortak 176 kayıtta SF'ye göre 16 cevabı düzeltti, doğru cevap kaybetmedi. Bu sonuçla P0G0'ı daha geniş görülmüş sorularda ve dört odak bağlamının 24 şık düzeninin tamamında sınayacağız. Amaç, kazancın kapsamını ve yeni kayıpları ölçmek; en iyi şıkkı seçerek başarı ilan etmek değildir.
+Aynı mevcut P131 N ağırlıklarıyla yalnız iki girdi görünümü olacak: SF referans, P0G0 aday. Yeni model, yönerge, eğitim, kalibrasyon veya K/U/P0/G0 kolu yok. SF'nin ilk yönerge satırı ve P135'in gösterim dönüşümü birebir sabit.
+Bu klasör yalnız plan, mevcut soru kimliği seçimi, arşiv seçimi ve statik kontrollerdir. Çalışan veri seti, yeni promptlar veya BASLAT.cmd paketi oluşturulmadı. Yeni model/native çağrısı, eğitim adımı ve checkpoint sıfırdır.
+
+2. Kaynak kapsamı: 1.024 farklı şıklı kayıt
+Geniş regresyon 768 kayıt: P132 old_regression içindeki 512 soru/64 aile ve new_assessment içindeki 256 soru/32 aile. İkinci dosyanın adı tarihsel olarak new olsa da artık görülmüş geliştirme verisidir; yeni bağımsız test değildir. Her ailede sekiz kayıt, toplam 96 aile vardır.
+P133'ün 288 sorusunun tamamı bu 768'in içinde. Kamu metinleri, seçenekler ve temel referans etiketleri birebir eşleşti. Eski 160 stres ve 128 kontrol alt grubu raporda ayrıca izlenecek; 288 ek soru veya ek çağrı olarak sayılmayacak.
+Tam şık sıralaması 96 kayıt: P135 A bloğundaki ressam/sahip-yok özne soruları; resim/tahta × iki doğal diziliş × 24 seçenek sırası. Bu 96 kaydın tamamı iki görünümde de çalışacak. P135'te yalnız SF bulunan 80 ek sıralamaya böylece P0G0 da uygulanacak.
+Yerel koruma 160 kayıt: P135'in kalan 48 büyük harf varyantı ve 112 rol/sahiplik koruma sorusu. Bu bölüm, P0G0'ın kalan on hatasını, düzelttiği on altı cevabı ve sahiplik kontrollerini kapsamda tutar. P135'in A/B ortak 16 kaydı 96 şık kaydının içindedir; ikinci kez eklenmez.
+768 + 96 + 160 = 1.024 farklı şıklı kayıt, 412 ana kaynak bağlamı. Geniş regresyon ile yerel 256 arasında kimlik veya tam kamu içeriği çakışması yok. Tam prompt/maske kimlik çakışmaları paket hazırlığında ayrıca ölçülecek; farklı kimlikli teknik tekrarlar bağımsız kanıt sayılmayacak.
+Dört rol/sahiplik grubunda ana kayıt sayıları: sahip-var özne 224; sahip-yok olayında özne 352; sahip-var sorusu 224; sahip-yok sorusu 224. Geniş 768 içinde bu dört grubun her biri 192'şer. Ana toplamda doğru cevap harfleri A/B/C/D için 256'şar dengeli.
+
+3. SF ve P0G0 sözleşmesi
+SF: P135'teki donmuş SF görünümü; olay/alan doğrulanabiliyorsa hesaplanan olayın kırpılmış görünümü, doğrulanamıyorsa mevcut tam-bağlam geri dönüşü.
+P0G0: aynı SF metninde yalnız olay/alan kanıtı satırlarındaki sayısal kaynak konumu parantezleri ve G0_kök=tek/çoklu/uygulanmaz notu gösterilmez. Dönüşüm, P135 scripts/display_views.py içindeki transform(SF,P0G0) ile aynıdır. Native G0 çözümlemesi veya aday kümesi değişmez.
+Her iki görünümde ham cümle, olay kimliği, soru çözümlemesi, istenen rol, alan değeri ve VAR/YOK/BELİRSİZ durumu, soru, seçenek metinleri ve sırası korunur. Gerçek kaynak aralıkları ve bütün aday anahtarları denetim kaydında kalır.
+Açık sahip belirtilmemiş bilgisi özne sorusunda da korunur. Özne VAR olması ile sahibin açıkça belirtilmemesi ayrı durumlardır. UNKNOWN, sahip yokluğuna çevrilmez; Belirtilmedi seçeneği silinmez. Sözlükteki null değerleri ve lisanslı sıfır morfemler değiştirilmez.
+P21'in 345.127 ID'si, kök/ek sözlüğü, kuralları, adayları, korunmuş aralıkları, BPE ve kilidi sabit. P132 çözücü tam kamu bağlamında rol/olay/alanı hesaplar; hedef C kimliği veya doğru cevap üreteçten verilmez. Referans, şık eşlemesi veya D cevabı modele yazılmaz. D yalnız ayrı tanı kaydıdır.
+
+4. Geniş regresyonun değerlendirilmesi
+Birincil karşılaştırma, aynı 768 kayıtta P0G0−SF düzelen/bozulan cevaplarıdır. 512 eski ve 256 görülmüş yeni kaynak ayrı raporlanır. Her bölümde özne/sahip ve sahip-var/yok ayrımı, tam kimlikler ve aile başına değişim gösterilir.
+P133'ün izlenen 288 alt kümesi ve onun dışında kalan 480 soru ayrıca raporlanır. Bu 480 sorunun kayıtlı SF sonucu yok; P132'nin N/R/T skorları SF yerine kullanılmayacak. Böylece hangi davranışın ilk kez SF ile ölçüldüğü açık kalır.
+Mevcut geniş kümede 764 tekil, 4 belirsiz olay eşlemesi var. D tanısı 744 ANSWER, 20 OPTION_AMBIGUOUS, 4 ABSTAIN_ROUTE. Bu 24 kayıt paydadan çıkarılmaz. Tam-bağlam geri dönüşleri ve belirsizlik satırları korunur; sonuçları ayrı dilimde gösterilir. Kaynak/alan belirsizliği otomatik olarak modelin rol hatası sayılmaz.
+Özel izleme: eski dört SF kaybı, dokuz T sahip-var kaybı, S'nin F028 sahip-var kaybı, dört belirsiz eşleme, tüm yirmi D seçenek belirsizliği; P134'ün sekiz SF hatası ve K ek kaybı; P135'in on kalan hatası ve on altı düzeltmesi. Kimlik listeleri izleme-listeleri.json içindedir.
+Açık özne/sahip varken yanlış Belirtilmedi seçimi ve açık sahip yokken kişi uydurulması ayrı sayılır. Sadece toplam doğru sayısının yükselmesi koruma grubundaki kaybı örtmez.
+
+5. Tam 24 seçenek düzeni
+Dört blok: Sildi ressam resmi.; Ressam sildi resmi.; Sildi ressam tahtayı.; Ressam sildi tahtayı. Sorular sırasıyla Resmi kim sildi? ve Tahtayı kim sildi?; kaynak bağlamları ve SF gövdeleri P135'ten aynen alınır.
+Her blokta [ressam, yazar, memur, Belirtilmedi] kümesinin 24 permütasyonu vardır. Ressamın her konumunda Belirtilmedi kalan üç konumun her birinde; diğer iki çeldirici iki sırada da bulunur. 12 geçerli ressam/yokluk yer çifti ×2 çeldirici sırası. Her seçenek her harfte 6 kez görünür; iki seçenek aynı yeri paylaşamaz.
+Her blok ve her görünüm için doğru/24, SF'ye göre düzelen/bozulan kimlikler, 24/24 doğru olup olmama, en kötü düzen, en küçük doğru−Belirtilmedi marjı ve eşitlikler raporlanır. Cevap metninin her düzende aynı olması, hepsinde yanlış Belirtilmedi ise dayanıklılık başarısı sayılmaz.
+4×4 köşegensiz konum tabloları; ressam sabit/yokluk sabit dengeli özetler; iki önemli seçeneğin yeri sabitken yazar/memur takasından oluşan 48 eş iki görünümde karşılaştırılır. En iyi permütasyon seçilmez, sonuçlara göre seçenek metni veya sırası ayarlanmaz.
+Bu bölüm yalnız dört doğal ressam/sahip-yok özne bağlamını kapsar. Bütün sözcük/rol/büyük harf birleşimlerinde şık dayanıklılığı sonucu çıkarılmaz. Buradaki doğal VSO/SVO karşıtı baş harfleri de değiştirir; temiz sıra karşıtları korunan P135 bölümünde ayrı izlenir.
+
+6. Yerel kazançların ve büyük harf karşıtlarının korunması
+P135'in ortak 176 kaydı, 96 sıralama bloğundaki eski 16 döndürme ile 160 yerel koruma kaydının birleşimidir. Aynı fiziksel girdilerde SF 150/176 ve P0G0 166/176 sonuçları teknik arşiv kontrolü olarak yeniden beklenir; bu yerel sonuçlar yeni bağımsız kanıt değildir.
+160 yerel kayıt içinde 48 büyük harf varyantı; 32 sahip-var özne, 16 yazar/sahip-yok özne, 32 sahip-var sorusu, 32 sahip-yok sorusu vardır. P0G0'ın on resim hatası ve doğru komşuları kapsamda kalır.
+P135'teki 32 temiz P0G0 diziliş çifti de bütçe içinde korunur. Ham cümle dışı metin, aktif uzunluk ve soru/şık/cevap konumları eşitliği kontrol edilir; yeni bağımsız diziliş keşfi diye sayılmaz. Büyük harf/token uzunluğu karışımı ve P/G alanlarının kaldırılmasının uzunluk etkisi raporda korunur.
+
+7. Bütçe ve kullanıcıdan başlatma
+Geniş regresyon: 768 ×2 = 1.536 ana çağrı.
+Tam 24 sıralama: 96 ×2 = 192 ana çağrı.
+Yerel koruma: 160 ×2 = 320 ana çağrı.
+Toplam ana: 1.024 ×2 = 2.048 çağrı.
+Aynı 16 DEV sentineli başta ve sonda, iki görünümle: 16 ×2 ×2 =64 çağrı, 32 başlangıç/bitiş çifti.
+İleride toplam kesin bütçe: 2.112 model çağrısı. Eğitim, yeni checkpoint ve otomatik tekrar 0. Şu an yapılan çağrı 0.
+Sıra: 16 başlangıç sentineli ×SF,P0G0; önce 512, sonra 256 regresyon; 96 permütasyon; 160 yerel koruma; aynı 16 bitiş sentineli ×iki görünüm. Her ana kayıtta SF ardından P0G0. Kimlik ve sıra pakette çıktı görülmeden dondurulur.
+Kullanıcı ileride paketi istediğinde BASLAT.cmd ile kendi başlatacağı düzen hazırlanır; pencere başarı/hata sonunda açık kalır. Bu plan koşu başlatma veya otomatik izleme yetkisi değildir.
+
+8. Arşiv ve fiziksel girdi kontrolleri
+Kayıtlı SF ana girdisi 544: P133'ün 288'i +P135'in 256'sı. Kayıtlı P0G0 ana girdisi 176. Ek 16 SF sentineliyle 736 benzersiz kayıtlı fiziksel girdi vardır. Kaynak girişler ve kimlikler arsiv-secimi.json içinde.
+Gelecek koşuda ana arşiv karşılaştırmaları 720; SF sentinellerinin başta/sonda 32 karşılaştırmasıyla toplam 752. P0G0 sentinellerinin eski sonucu yoktur; bunlar aynı koşunun başı/sonu arasında karşılaştırılır. İki görünüm birlikte 32 sentinel çifti verir.
+768 geniş regresyon ve 80 ek permütasyonun P0G0 sonuçları henüz yok. P0G0 için ayrıca 16 yeni sentinel görünümü oluşturulacak. SF'de 480 geniş kayıt henüz arşivlenmiş SF sonucu taşımıyor. Yeni tahmin uydurulmaz veya başka kolun sonucu ödünç alınmaz.
+Mevcut N checkpoint ve parametre kimliği, tokenizer, sürümler, boşluklu etiket ID'leri [362,425,356,422], [1,512] sağ dolgu, gerçek aktif maske, mevcut position_ids kuralı ve son aktif konumdan okuma korunur. BF16 taban/FP32 LoRA, SDPA, TF32 kapalı; paket protokolünde tam kimlikler bulunur.
+Hazırlıkta toplam 2.080 farklı kimlik/görünüm girdisinin tamamı ≤512 olmalı. Bu, fiziksel olarak hepsinin benzersiz olduğu iddiası değildir; tam girdi tekrarları ayrı sayılır. Kesme, satır atma, dolgu sözcüğü, dinamik genişletme, iç maskeli token veya yapay token konumu yoktur.
+736 eski girdinin prompt/token/maske/konum kimliği önceden; gerçek koşuda dört skor, olasılıklar, harf, eşitlik listesi ve şekil arşivle tam karşılaştırılır. Başlangıç/bitiş ağırlık kimliği aynı kalmalı. Teknik sapmada kısmi kayıt korunur; otomatik yeniden deneme yapılmaz.
+
+9. Önceden belirlenen karar dili
+Teknik kontroller geçmeden davranışsal başarı sonucu çıkarılmaz.
+Geniş regresyon ancak 512 ve 256 bölümlerinin her birinde, dört rol/sahiplik grubunda SF'nin doğru cevabından P0G0 yanlışına hiçbir geçiş yoksa kayıpsız diye adlandırılır. Tek bir yeni kayıp bile kimliğiyle gösterilir; net kazançla saklanmaz.
+Sahip-var özne, sahip-var sorusu veya sahip-yok sorusunda yeni kayıp koruma başarısızlığıdır. Diğer özne kayıpları da ayrıca raporlanır. Bu dil, görülen kayıpların önemini açıklar; otomatik yeniden eğitim veya P21 değişikliği başlatmaz.
+Şık dayanıklılığı her blok için ayrı değerlendirilir: yalnız 24/24 doğru blok için tam dayanıklılık denir. Ortalama iyileşme var ama bazı düzenler yanlışsa sınırlı iyileşme olarak raporlanır. SF'nin 24/24 olduğu tahta/SVO grubunda bir kayıp olması ayrıca görünür kalır.
+Teknik geçiş, geniş regresyonda kayıpsızlık, yerel sahiplik korumalarının korunması ve dört şık bloğunda yeni SF kaybı olmaması, ayrı istenecek görülmemiş aile kontrolüne ilerleme sinyalidir. Aksi durumda hangi koşulun neyi bozduğu açıklanır; çıktıdan sonra eşik/yönerge/şık seçimi yapılmaz. Üretim kabulü veya %90 kotası değildir.
+
+10. Yapılan plan kontrolleri ve sonraki hazırlık
+Bu aşamada mevcut kimlik/kapsam örtüşmesi, P133 288'in kamu ve etiket eşitliği, 96 aile/768 kapsamı, 24 permütasyon dengesi, 1.024 kayıt ve 2.112 çağrı aritmetiği, arşiv kapsamı ve tüm izleme listelerinin dahil oluşu doğrulandı. P21 ve kaynak özetleri kontrol edildi.
+Yeni SF/P0G0 promptları oluşturulmadı; tokenizer/512 ve yeni gösterim geri dönüş kontrolleri henüz yapılmadı. Çalışan veri seti/runner yok. Yeni native kanıt beklenmiyor çünkü bütün kaynak kayıtları mevcut; hazırlıkta önce önbellek kimliği ve yeterliliği doğrulanmalı.
+Sonraki açık talep veri/kod hazırlığı olursa ayrı P136 çalışma klasöründe mevcut kayıtlar referans/kamu ayrımıyla alınır; donmuş çözücü/gösterim kullanılır; belirsizlik/yokluk, token/readout, tam arşiv eşitliği, örtüşme, CPU sahte koşu ve başlatıcı kontrolleri yapılır. Değişen preflight çıktısı değişmez girdi makbuzuna yazılmaz.
+Ardından kullanıcıdan başlatılan koşu, sonuç incelemesi ve gerekirse ayrıca istenen görülmemiş aile doğrulaması gelir. Eğitim ayrı kapsamdır. Bütün ana sorular daha önce görülmüştür; bu çalışma yeni bağımsız test veya insan gold değildir. Kapalı TEST açılmaz. Eski planlar, sonuçlar ve P21 değiştirilmez.

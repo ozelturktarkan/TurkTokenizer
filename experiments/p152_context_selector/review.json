@@ -1,0 +1,55 @@
+{
+  "status": "REVIEW_COMPLETE_NO_RERUN",
+  "run": "experiments\\p152_context_selector\\runs\\20261127T025749111353Z",
+  "verified_preparation_sources": 20,
+  "verified_p21_locked_files": 166,
+  "receipt_artifacts_verified": [
+    "preparation",
+    "checkpoint",
+    "result",
+    "sample"
+  ],
+  "checks_passed_in_user_run": [
+    "P21 lock before/after",
+    "unchanged cache targets and complete candidate lists",
+    "zero residual equals P21",
+    "all encoders receive gradients",
+    "finite losses/gradients",
+    "candidate permutation equivariance",
+    "checkpoint/runtime score parity",
+    "local scores unchanged"
+  ],
+  "timing_and_memory": {
+    "elapsed_seconds": 35.25,
+    "data_preparation_seconds": 20.375,
+    "step_seconds_median": 0.08600000001024455,
+    "step_seconds_max": 0.10999999998603016,
+    "measured_training_seconds": 1.3589999999385327,
+    "cuda_peak_allocated_mib": 63.25927734375,
+    "cuda_peak_reserved_mib": 152.0,
+    "projection_same_shape_128_steps_seconds": 11.008000001311302
+  },
+  "warmup_plus_measured_seconds": 2.060999999928754,
+  "cached_p21_argmax_matches_reference": 128,
+  "training_sample_size": 128,
+  "first_batch_loss_reduction": 6.05359673500061e-08,
+  "decision": "Cost and pipeline feasible on measured RTX4070 sample; no demonstrated A3 quality gain; no A2 or production promotion",
+  "interpretation_limits": [
+    "P21 already matches all 128 existing TRAIN reference targets",
+    "nonzero gradients do not establish useful context or suffix-function learning",
+    "no post-training whole-sample accuracy reported",
+    "memory is PyTorch allocator footprint, not total GPU process/device memory",
+    "sample actual context maximum 59 words and candidate maximum 16; bounded sample timings do not describe entire corpus",
+    "128-step projection excludes data preparation, A1, A2 and evaluation"
+  ],
+  "next_direction": "Plan unchanged-label TRAIN hard/low-margin support and document-separated evaluation; new A3 must get its own fitted A2 before acceptance comparisons",
+  "experiment_rerun": false,
+  "production_changed": false,
+  "sources_sha256": {
+    "experiments/p152_context_selector/runs/20261127T025749111353Z/result.json": "751c3e224b6fa7657e68b59bdcd7dcc200604dc24c678b152fd9a7022b475025",
+    "experiments/p152_context_selector/runs/20261127T025749111353Z/receipt.json": "a0399560aaa503c91d1ce5bd60627b7d7b2c4d294faf83568d9028cca0c995f7",
+    "experiments/p152_context_selector/runs/20261127T025749111353Z/environment.json": "eef05dbceb20cc943f9d4a3ba33d3ff45ae5dbf4e178c6e21b7ac3240aa2f4b6",
+    "experiments/p152_context_selector/runs/20261127T025749111353Z/sample.json": "c3397f7f47fcf0fea3efb23124bf136810a0e7eebefaeb1f95f11b97c83b9618",
+    "experiments/p152_context_selector/runs/20261127T025749111353Z/steps.jsonl": "2c3268c358a0cd4d5433ce3d5901be2b5d8b57797dd84caee516a5f5e32977b3"
+  }
+}

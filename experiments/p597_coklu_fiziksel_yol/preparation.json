@@ -1,0 +1,131 @@
+{
+  "phase": "P597",
+  "source_run": "20261224T094433630406Z",
+  "reference_run": "20261224T090719887287Z",
+  "pool_run": "20261224T042554030031Z",
+  "base": "genis",
+  "review": "e383ebb0b567333add7c3415fc753611f1e27714bb43657413227847e7a2ab82",
+  "arms": [
+    "dar",
+    "genis"
+  ],
+  "primary": "dar",
+  "comparison": "genis",
+  "scope": {
+    "positions": 28450,
+    "sentences": 2497,
+    "slots": 28065,
+    "accepted": 23708,
+    "aligned": 23706,
+    "unaligned": 2,
+    "focus": 9,
+    "focus_sentences": 9,
+    "focus_dev": 9,
+    "focus_p225": 0,
+    "candidates": 39,
+    "paths": 49,
+    "ref_paths": 19,
+    "sequences": 48,
+    "other_same_form": 73,
+    "by_group": {
+      "o": [
+        20,
+        25,
+        10
+      ],
+      "Bütün": [
+        8,
+        10,
+        4
+      ],
+      "Açık": [
+        6,
+        8,
+        3
+      ],
+      "Kırmızı": [
+        5,
+        6,
+        2
+      ]
+    },
+    "token_total": 21781,
+    "token_ok": 21680,
+    "all_candidates": 73014,
+    "ambiguous": 16392
+  },
+  "baseline": {
+    "correct": 22255,
+    "wrong": 154,
+    "bpe": 4634,
+    "unknown": 1297,
+    "split": 110
+  },
+  "protections": {
+    "correct": 22255,
+    "token": 21680,
+    "gains": 2,
+    "pending": 6,
+    "prior6": 6,
+    "weak5": 5,
+    "same": 41,
+    "prior9": 9,
+    "prior12": 12,
+    "flagged7": 7,
+    "prior2": 2,
+    "prior19": 19,
+    "prior41": 41,
+    "recovered": 1,
+    "blocks": 27,
+    "history": 489,
+    "suspect": 41,
+    "gaps": 98,
+    "avoided": 8,
+    "same_form_correct": 62
+  },
+  "groups": {
+    "o": 5,
+    "Bütün": 2,
+    "Açık": 1,
+    "Kırmızı": 1
+  },
+  "a1_contract_id": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "models": {
+    "P185": {
+      "a1": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+      "a3": "P181C:P21:66f32acc629b41b43dbc90b20c92fa09c587fcff06f368c90c9bbebe6173112b:90af1a6da18ec6e570263106f5c5e0d17b7d6bbbd2474511266991d1c76f71c6:294cac0e56c43242fbd0f9faf446f0a87a74d5300ac05a12d2fe540cd6649e81:0fbc653fe42f2689968f9694a69ed149caca489f18bd375d2351c61f749b9ae8:ce380cab054137985c3ec75ba67c2cf0d253d1c162379ee057ce1c12ec7d79b8:540ec3b4348f9fceaeb3e1f7f738ac2974da6d9527da5f017edefa4b77427f41:isaret",
+      "a2": "P185:68e221038b5d1375b4b2670d79c2df849fe80a632a2a53e0f7685546869f76ea:P184:09fcd83d85a181643c27c6c306255d66dd1e88560d93d842b28789e6a20490ee"
+    },
+    "A": {
+      "a1": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+      "a2": "P562:A:6e485f6da29417a2b6a7723e028e778368ff116091962ccc578b9f85ac5c45f5",
+      "a3": "P561:A:b568bc0e3f67e06058f10c74c9edacf512f62567a2d1f97e4111013a028d6a4b"
+    },
+    "B": {
+      "a1": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+      "a2": "P562:B:c8648665fad073fb2926bf347896daef8e68e39baf62124a3351111f87f8f4e4",
+      "a3": "P561:B:036479fdce368fc44681e0723fc5fc70269019c200affad47f92f816a56aa4e8"
+    }
+  },
+  "package": {
+    "__init__.py": "c7dc7ffeb18eada61149b733896691c0d074df38b6d10687754b99d75df53bcf",
+    "hazirla.py": "befebc9522c5cf08042e32df227c9d8c89502d89d83b368d1a3fa4284198f9bb",
+    "izler.py": "d6ac262d5fb996a5c8249be9e413cc3241301ca758cc8d70474ba8e7ce79681f",
+    "kural.py": "ad1661f9436db15634e9093ca6ba372b7cef4a3588da5ec062bfd9fdea4c0c24",
+    "kontrol.py": "986cc867e2d6bfe75037a7856f1439ecbbf86c9226639f009962327e369ce7a3",
+    "olcum.py": "bd3a16de8dc0e8e75bcd7c58e63d6f19bb245f627f87829f94cfe713a1229b37",
+    "rapor.py": "25ed2575a9d3e3798867c84684113db6e861050c6f18448dd096d891532b552e",
+    "run.py": "cd99dc7f8ab9680c3187fb18e8a84b6104ba532c5361933204e84171d1d42a8c",
+    "BASLAT.cmd": "7e8e332ce0cb04608f533dfe2a9d64b4cc7404ded3a5fe3d3bc70bada0743722",
+    "README.md": "e698e8e4c804e98d34d6f4c6b3e0871a468c0818b0b1db0b71f45b8acca74ef8"
+  },
+  "runner": "BASLAT.cmd",
+  "experiment_started": false,
+  "training_applied": false,
+  "calibration_applied": false,
+  "production_changed": false,
+  "labels_changed": false,
+  "sealed_test_used": false,
+  "independent_result": false,
+  "shadow_only": true
+}

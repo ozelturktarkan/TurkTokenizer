@@ -1,0 +1,15 @@
+{
+  "stage": "P114",
+  "baseline_experiment": "P113-20260923",
+  "lookup_index_experiment": "P111-20260923",
+  "created_utc": "2026-09-23T07:10:45.055825+00:00",
+  "hypothesis": "At identical unmodified Rust code, 8MiB versus4MiB candidate payload capacity reduces repeated provider work and warm84 wall time at measured native memory cost. No intrinsic search algorithm speedup claimed.",
+  "intervention": "Only existing candidate cache byte limit4,194,304 versus8,388,608. Same1024entry cap, eviction policy, sources, frozen models/search bounds/scores/IDs/f32/index. StableP21 unchanged.",
+  "timing": "6fresh paired processes using identical runtime.exe SHA, alternating4/8 then8/4. Each84first+3warm in original frozen order. Perprocess warmmedian first;6paired geometricmean ratios,50,000 paired bootstrap resamples seed1142026. First RPC and ready+init+first reported separately. Snapshot/reset/hash/memory reads outside timed intervals. OS cache not flushed.",
+  "decision": "Local capacity benefit only if provider-miss count is strictly lower for8MiB in all6 warm process pairs AND warm paired ratio upper95%<1. No preset stopping quota or retuning. First separately classified; memory cost always disclosed. No algorithm or BPE superiority claim. If unchanged/uncertain, do not claim cache improves speed. Miss comparison also uses perprocess median of3warm passes. Preserve every pass; do not assume8MiB warm counts stabilize. A capacity win is not proof compact4MiB can achieve same benefit.",
+  "memory": "Native Rust PID WS, private commit, peakWS afterready/init/first/everywarm. Primary steady delta: pair8minus4 afterthirdwarm; report6deltas and pairedmedian, not differenceofmedians. Payload cap is not measuredRAM. No observer scan, trimming, allocator forcing or Python memory inclusion.",
+  "diagnostics": "Separate3fresh paired profile.exe4/8 processes, first+3warm. Exclude their timings from primary performance. Same counter/tree equations, exactoutputs, and cache/workcounts deterministic percapacity. Phase1vsphase2evictions distinguish directcount from inferred massbalance;1024cap remains active.",
+  "validation": "No compilation: copied P113baseline/profile SHA exact; previousreceipts/model/index frozen. 2084candidate8MiB physicalID/wire/roundtrip versus frozenfixtures and484fullaudits versus same4MiBbinary. Additional cache/edge/context/oversize tests include8MiB; 84referencewirevsP113. Same localRust BPE3fresh processes first+3warm and ID/decode equality with frozenBPE32k.",
+  "scope": "Reused development corpus; no classifier/F1/independent accuracy, no closedTEST. Firstpass starts empty candidatecache but may reuse withinpanel; warm means full84replay, not guaranteedhits. Different misssets forbid treating mean searchcost/miss as intrinsic algorithm speed.",
+  "continuation": "One P114 explicitly authorized. Complete through existingcontroller, Muhalif review and report then await user; no automaticP115."
+}

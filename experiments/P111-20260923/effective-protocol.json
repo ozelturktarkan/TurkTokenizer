@@ -1,0 +1,30 @@
+{
+  "stage": "P111",
+  "baseline": "P108",
+  "baseline_experiment": "P108-20260923",
+  "diagnostic_reference": "P110-20260923",
+  "created_utc": "2026-09-23T05:53:08.490188+00:00",
+  "hypothesis": "An exact fingerprint/offset index only for codec lookup reduces total native resident memory including the new index and improves or preserves encoding speed on the existing 84-text development panel.",
+  "index": {
+    "entries": 342815,
+    "slots": 524288,
+    "bytes_per_slot": 8,
+    "header_bytes": 64,
+    "expected_disk_bytes": 4194368,
+    "layout": "u32 fingerprint + u32 original record byte offset, little endian; empty offset=0, fingerprint0 valid; mmap read-only; full UTF8 key equality before original payload return; mismatch continues linear probing; bounded probes",
+    "hash": "FNV1a64 all UTF8 bytes including NUL, avalanche, fold to u32; fingerprint is only a filter, never identity",
+    "lifecycle": "Offline Rust builder in experiment; original lookup.bin preserved; explicit env path. Production Lookup::open verifies the new index SHA-256 (compiled expected SHA) using existing streaming64KiB integrity function, then checks source count/length. Existing P108 whole-data verification unchanged in both arms. Added index verification time included in init."
+  },
+  "fixed": [
+    "P108 source except codec alias, gated new module and diagnostic-only RPC",
+    "All original frozen table keys/values and 345127 IDs",
+    "Candidate/search/scoring/f32/Unicode/rules/cache policies",
+    "Stable P21 and closed TEST",
+    "P107 retained research baseline; P108 used only for causal one-change A/B"
+  ],
+  "validation": "Every342815 frozen lookup key/payload versus old Table; >=100000 absent/adversarial queries; real fingerprint-negative collisions and forced collisions including fingerprint0/wraparound/full chain; malformed header/offset handling;2084 document ID/wire/roundtrip/unfuse;484 full audit plus smoke/cache checks; BPE IDs versus standard tokenizer on same84 texts.",
+  "timing": "6 fresh processes per arm, all6 permutations of baseline/fast/bpe;84 texts first+3 repeats. Primary time per process=median3 repeats, paired fast/baseline ratios. Same RPC boundary; BPE-only uses same Rust executable and op=bpe, tokenizer lazy morphology not initialized. No OS cache flush; native BPE series is not classifier or full LLM throughput.",
+  "memory": "Separate3 paired fresh baseline/fast processes; snapshots ready/init/first84/repeat84; observer outside target; no decode; report totalWS/privatecommit/privateWS/peakWS, original lookup AND new index resident, allmapped, unresolved mapped. Timing in observer sequence is diagnostic only.",
+  "decision": "Engineering must pass. Memory benefit supported only if all3 paired repeat84 snapshots reliable and totalWS decreases >=1MiB, original lookup + new index resident sum decreases >=1MiB, and privatecommit increases <=1MiB in every pair. Speed: report all6 paired ratios and paired bootstrap95% CI; improved if upper CI<1, regressed if lower CI>1, otherwise unresolved. A result is not unqualified overall improvement if speed or first+init latency regresses. New index disk size included; no general BPE superiority or independent accuracy claim. Time estimator is geometric mean of6 paired process ratios;95% percentile bootstrap over paired processes with50000 resamples, seed1112026. Report median3warm/process, allratios and first+ready+init ratios separately. Bootstrap is descriptive local evidence with6processes, not an independent generalization claim. Before applying1MiB memory reduction thresholds, subtract observed accounting allowance=sum(resident residual+before/after WS drift+one page) from both snapshots in the pair. This is a conservative observed accounting allowance, not a statistical CI. A warm+memory benefit flag makes no claim of preserved first-load latency when first-load result is unresolved.",
+  "continuation": "One user-authorized P111 experiment; review with Muhalif, report then await user; automatic continuation remains disabled."
+}

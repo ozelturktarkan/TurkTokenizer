@@ -1,0 +1,294 @@
+{
+  "id": "P136-SF-P0G0-WIDE-REGRESSION-ALL24-PLAN",
+  "date": "2026-11-25",
+  "status": "PLAN_ONLY_NOT_A_RUN_PACKAGE",
+  "objective": "Check frozen P0G0 against SF on all 768 seen regression questions and the complete 24 option layouts, retaining local role/case guards.",
+  "authorized_now": {
+    "plan": true,
+    "static_plan_checks": true,
+    "working_dataset": false,
+    "runner": false,
+    "native_calls": false,
+    "model_inference": false,
+    "training": false
+  },
+  "model": {
+    "name": "Qwen3-0.6B-Base",
+    "local_path": "V:/TurkTokenizer/Deneyler/hf-runtime-v1/Qwen3-0.6B-Base",
+    "revision": "2dbaa23833ca4f21ecbf38999b27ba8d3cebedde",
+    "weights_sha256_expected": "cd2a512003e2f9f3cd3c32a9c3573f820bb28c940f73c57b1ddaa983d9223eba",
+    "initialization": "P131 N.pt restored in full; same LoRA construction seed retained only for compatibility. No training.",
+    "training_seed": 13111,
+    "lora": {
+      "r": 8,
+      "alpha": 16,
+      "dropout": 0,
+      "target_modules": [
+        "q_proj",
+        "v_proj"
+      ],
+      "dtype": "FP32",
+      "expected_trainable_parameters": 1146880
+    },
+    "base_dtype": "BF16",
+    "base_frozen": true,
+    "new_embedding_adapter": false,
+    "auxiliary_head": false,
+    "tokenizer_changes": false,
+    "loss": "No loss/optimizer/backward; inference only after a future explicit --infer action.",
+    "parameters_validation": "Uygulamada bütün kollarda aynı aktif LoRA parametre sayısı ve başlangıç hash'i doğrulanmalı.",
+    "checkpoint": "V:/TurkTokenizer/Deneyler/P131-20261125/models/N.pt",
+    "checkpoint_sha256": "3c522b3b9a37c11b29f68885f874daf3517e35473f73ac99e765faea95947ac5",
+    "base": "Qwen3-0.6B-Base",
+    "weights": "Same existing N LoRA for all inputs; no new weights, labels, embeddings, head, optimizer or calibration."
+  },
+  "frozen": {
+    "p21_lock_sha256": "99ebf5ca4de9cadbabf7e19ca9d0c74a8eed6f9e2091ffbeec96e958d808abda",
+    "id_count": 345127,
+    "P21": true,
+    "A1_A2_A3": true,
+    "P119_P128": true,
+    "P132_query_router_field_reader": true,
+    "P132_results": true,
+    "closed_TEST_not_accessed": true,
+    "checkpoint": "V:/TurkTokenizer/Deneyler/P131-20261125/models/N.pt",
+    "checkpoint_sha256": "3c522b3b9a37c11b29f68885f874daf3517e35473f73ac99e765faea95947ac5"
+  },
+  "runtime": {
+    "shape": [
+      1,
+      512
+    ],
+    "padding": "right",
+    "pad_token_id": 151643,
+    "mask": "bool, true only for active tokens; preserve active EOS/pad IDs",
+    "position_ids": "(mask.cumsum(-1)-1).clamp_min(0)",
+    "readout": "Original spaced labels [ A, B, C, D], IDs [362,425,356,422]; last active token, first maximum, record ties. Assert manifests, tokenizer and registered readout buffer separately.",
+    "batching": "One question and one arm per call; no dynamic padding, packing or KV reuse.",
+    "precision": "BF16 base, FP32 N LoRA; eval + inference_mode; requires_grad=False; SDPA; TF32 off; CPU 4/inter-op 2.",
+    "versions": {
+      "torch": "2.10.0+cu128",
+      "transformers": "4.57.6",
+      "peft": "0.18.1",
+      "tokenizers": "0.22.2"
+    },
+    "identity": "Checkpoint, P21/native/tokenizer/data/source/shape/mask/position hashes; GPU/driver/CUDA/attention runtime logged; weights unchanged.",
+    "output_label_contract": {
+      "texts": [
+        " A",
+        " B",
+        " C",
+        " D"
+      ],
+      "token_ids": [
+        362,
+        425,
+        356,
+        422
+      ],
+      "source": "P131/P132 frozen manifest"
+    }
+  },
+  "instruction": "Yalnız verilen bağlama göre cevapla. Sahibin kimliği açıkça belirtilmiyorsa Belirtilmedi seç. Yanıt olarak yalnız seçenek harfini ver.",
+  "arms": [
+    "SF",
+    "P0G0"
+  ],
+  "representation": {
+    "source": "V:\\TurkTokenizer\\Deneyler\\P135-20261125\\scripts\\display_views.py",
+    "source_sha256": "d6b005a3a39305546745934bde0b1b4e225f6a0dd3ee2d7c414e6b887ff53e0c",
+    "SF": "Exact frozen SF input, including existing fallback.",
+    "P0G0": "Exact frozen transform(SF,P0G0): suppress only source-span parentheticals in evidence/field lines and the G0_kok display subfield.",
+    "preserve": [
+      "raw selected source or full-context fallback",
+      "public question",
+      "choice strings and order",
+      "event IDs and query-role trace",
+      "VAR/YOK/BELIRSIZ",
+      "explicit overt-owner absence even for subject questions",
+      "all canonical candidates and real spans in audit metadata"
+    ],
+    "forbidden": [
+      "new instruction",
+      "case or word-order rewriting",
+      "repairing dictionary nulls",
+      "changing P21 candidate generation",
+      "gold/option-mapping/D-answer injection",
+      "choice masking",
+      "length-filler or artificial position IDs"
+    ]
+  },
+  "cohorts": {
+    "regression_old": {
+      "n": 512,
+      "families": 64,
+      "source": "V:\\TurkTokenizer\\Deneyler\\P132-20261125\\data\\public\\old_regression.jsonl"
+    },
+    "regression_seen_new": {
+      "n": 256,
+      "families": 32,
+      "source": "V:\\TurkTokenizer\\Deneyler\\P132-20261125\\data\\public\\new_assessment.jsonl",
+      "meaning": "Previously inspected P132 development; new is a historical filename, not independent new evaluation."
+    },
+    "option_full24": {
+      "n": 96,
+      "blocks": 4,
+      "source": "V:\\TurkTokenizer\\Deneyler\\P135-20261125\\data\\public\\main.jsonl",
+      "scope": "ressam, absent owner, subject question; resim/tahta x original natural VSO/SVO; all 24 existing permutations in each block.",
+      "valid_actor_absence_position_pairs": 12,
+      "distractor_orders_each": 2,
+      "each_option_each_letter": 6
+    },
+    "local_bridge": {
+      "n": 160,
+      "new_case_variants_existing": 48,
+      "role_owner_guards_existing": 112,
+      "source": "V:\\TurkTokenizer\\Deneyler\\P135-20261125\\data\\public\\main.jsonl",
+      "meaning": "Remaining P135 rows after its 96 permutation rows; preserves all local fixes, remaining ten failures and case/owner guards."
+    }
+  },
+  "deduplication": {
+    "P133_all_288_inside_regression_768": true,
+    "P133_public_and_labels_exact": true,
+    "P133_extra_calls": 0,
+    "P135_A_B_shared_16_counted_once": true,
+    "regression_local_public_id_overlap": 0,
+    "regression_local_full_content_overlap": 0,
+    "physical_input_duplicates": "Audit in preparation and retain ID accounting; no silent removal or independent-evidence claim."
+  },
+  "budget": {
+    "main_rows": 1024,
+    "views_per_main": 2,
+    "main_calls": 2048,
+    "regression_calls": 1536,
+    "permutation_calls": 192,
+    "local_bridge_calls": 320,
+    "start_sentinels": 16,
+    "end_sentinels": 16,
+    "sentinel_views": 2,
+    "sentinel_calls": 64,
+    "sentinel_pairs": 32,
+    "total_model_calls_future": 2112,
+    "distinct_scheduled_id_view_pairs": 2080,
+    "archived_unique_inputs": 736,
+    "archive_comparisons": 752,
+    "SF_unarchived_main_views": 480,
+    "P0G0_unarchived_main_views": 848,
+    "P0G0_unarchived_sentinel_views": 16,
+    "main_contexts": 412,
+    "new_model_calls_now": 0,
+    "new_native_calls_now": 0,
+    "training_steps": 0,
+    "new_checkpoints": 0,
+    "automatic_repeats": 0
+  },
+  "schedule": "16 start sentinels x SF,P0G0; old-regression 512; seen-new 256; full24 96; local bridge 160, each SF then P0G0; same 16 end sentinels x both views. Freeze exact IDs/order before any inference.",
+  "source_contract": {
+    "compute": "Frozen P132 parser/router/field on complete public context before cropping or display; never use generator target event or gold.",
+    "existing_routing": {
+      "UNIQUE": 764,
+      "AMBIGUOUS": 4
+    },
+    "existing_D_states": {
+      "ANSWER": 744,
+      "OPTION_AMBIGUOUS": 20,
+      "ABSTAIN_ROUTE": 4
+    },
+    "denominator": "Keep all 768 broad rows, including ambiguous fields/options/routes; show those strata separately, never filter to raise accuracy.",
+    "absence": "Keep explicit NO_OVERT_OWNER text in both views; unknown analysis never becomes absence; preserve source field VAR for present subjects.",
+    "frozen_native": "Use current cached evidence; no new native calls expected because every selected public record already exists. Preparation must first validate cache identity and completeness."
+  },
+  "metrics": {
+    "primary": "Paired P0G0-SF correctness transitions on 768, separately 512/256 and four role/presence groups.",
+    "regression": [
+      "fixed/broken/unchanged IDs and counts",
+      "answer text and letter; all logits/probabilities/ties",
+      "false Belirtilmedi on known subject or owner",
+      "invented person on owner-absence questions",
+      "D SOURCE_FIELD/EXPLICIT_ABSENCE/ambiguous strata separate from SLM preference",
+      "96 family-level changes; 288 watched subset and its 480-row complement separately"
+    ],
+    "options": [
+      "same 24 layouts for both views",
+      "per-context correct/24 and SF-to-P0G0 fixes/losses",
+      "robust_correct_24of24 independently for each of four blocks",
+      "answer-text consistency distinct from always-correct",
+      "4x4 off-diagonal actor-position by absence-position matrices, two other-distractor orders per cell",
+      "actor fixed and absence fixed balanced summaries",
+      "48 fixed-actor/fixed-absence distractor swaps",
+      "worst layout, minimum gold-minus-absence margin, ties and all wrong IDs; no best-permutation selection"
+    ],
+    "bridge": [
+      "176 common P135 records reconstructed across option16 plus bridge160; reproduce 150/176 SF and 166/176 P0G0 as technical anchors, not new evidence",
+      "all P135 old ten and sixteen fixes",
+      "32 clean source-order pairs and capitalization guards replayed as seen checks, not new independent findings"
+    ],
+    "uncertainty": "No IID binomial intervals or p-values over repeated permutations/case variants. Report family/block denominators and exact paired IDs. Scores are not calibrated confidence.",
+    "no_pooled_claim": "No single general success rate across 768 broad, 96 permutations and 160 local repeats."
+  },
+  "decision": {
+    "technical": "All hashes, 512 boundary, masks/positions/readout, archive equality and sentinel tests pass; on failure preserve partial artifacts, no automatic retry.",
+    "lossless_broad": "Only call broad regression lossless if no SF-correct answer becomes wrong in either 512 or 256 and in each role/presence group. Overall net gain cannot hide individual losses.",
+    "owner_guard": "Any new loss on owner-present subjects, owner-present questions or owner-absent questions is reported as a guard failure even if total accuracy rises.",
+    "layout_guard": "For each of four full24 blocks show net benefit and every new SF-to-P0G0 loss. Do not call layout robustness unless that block is 24/24 correct, regardless of answer-text consistency.",
+    "next_stage_signal": "Technical pass plus lossless broad regression, no local guard loss and no new SF-correct loss in any full24 block support a separately requested unseen-family check. Otherwise document exact tradeoffs; do not silently tune or promote.",
+    "not_claimed": [
+      "production acceptance",
+      "90 percent quota",
+      "learned internal role rule",
+      "independent generalization",
+      "P21/null repair justification"
+    ],
+    "automatic_followup": false
+  },
+  "archive_contract": {
+    "groups_file": "arsiv-secimi.json",
+    "compare": [
+      "prompt/token/physical mask-position identity before model",
+      "all four logits",
+      "probabilities",
+      "prediction and tie list",
+      "shape"
+    ],
+    "SF_available_main": 544,
+    "P0G0_available_main": 176,
+    "SF_sentinel_available": 16,
+    "existing_archived_inputs": 736,
+    "expected_archive_comparisons": 752,
+    "start_end_pairs_both_arms": 32,
+    "unarchived_SF": "480 broad rows have no saved SF outcome; never substitute old N/R/T scores for SF.",
+    "unarchived_P0G0": "All 768 broad rows, 80 extra permutations, 16 sentinels; no saved P0G0 outcome is claimed for them.",
+    "same_weight_identity": "9d1d0951e1bd5e8ab782fbba19a54f269c54ebca440b850e0461bd80552616d2"
+  },
+  "future_preparation_checks": [
+    "New P136 run directory only; immutable plan/source/data/code receipts; do not edit P21 or old runs.",
+    "Copy existing selected public/reference IDs without new labels; separate references from all parser/renderer/model arguments.",
+    "Validate frozen context/query caches; render both views with exact P135 functions; UNKNOWN/fallback and all canonical keys retained.",
+    "All 2080 scheduled ID/view inputs must be <=512 with fixed right padding; no truncation, filler or source reshuffling. Actual tokenization has not been performed in this plan.",
+    "Confirm 736 old input identities and 752 future output comparisons; inspect additional exact input overlaps without double-counting evidence.",
+    "Record full token layouts and byte changes; P0G0 length change remains part of total presentation effect.",
+    "Verify 24 permutations per each natural block, option-role/absence placement balances and correct-letter remapping; labels never control rendering.",
+    "Preserve all four ambiguous routes and 20 D option-ambiguous cases; test negative/unknown/absence conditions without model.",
+    "Readout IDs [362,425,356,422] checked against tokenizer/manifest/model buffer; same [1,512], masks, position rule and last-active token.",
+    "CPU mock scheduler tests exactly 2112, STOP, duplicate/partial-run refusal and archive/sentinel drift. No training path.",
+    "Use user-started BASLAT.cmd only if a later package/run request authorizes it; keep console open on success/error. Model/preflight output not in immutable input hashes.",
+    "All already seen family/context/prompt overlaps remain disclosed; no closed TEST or output-dependent removal."
+  ],
+  "limitations": [
+    "All questions already exist and were inspected; this is broader seen regression, not a new independent test.",
+    "Full24 is only four natural ressam/owner-absent subject contexts; not all words, roles or capitalization combinations.",
+    "Full24 natural VSO/SVO also changes casing; clean order evidence is only the retained P135 paired subset.",
+    "Removing spans and G0 note changes active length; no pure semantic-metadata causal claim.",
+    "P0G0 selection used P135 results; repeated local gains are confirmation of technical consistency, not fresh validation."
+  ],
+  "executed_now": {
+    "new_model_calls": 0,
+    "new_native_calls": 0,
+    "training_steps": 0,
+    "new_checkpoints": 0,
+    "new_working_dataset": false,
+    "new_runner": false,
+    "new_prompt_tokenization": "NOT_RUN_DEFERRED_TO_PACKAGE",
+    "closed_TEST_accessed": false
+  }
+}

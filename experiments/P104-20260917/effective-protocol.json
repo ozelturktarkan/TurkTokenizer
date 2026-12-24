@@ -1,0 +1,33 @@
+{
+  "stage": "P104",
+  "baseline": "P103",
+  "diagnostic_basis": "P101",
+  "created_utc": "2026-09-17T00:45:16.439783+00:00",
+  "hypothesis": "Compare frozen static Lit predicates with dynamic context Val by borrowing their data, avoiding repeated literal String/List allocations. Do not alter the rule table, constraints, evaluation order, search limits or candidate/score/ID/f32 contracts.",
+  "changed_sources": [
+    "lib.rs",
+    "rule_context.rs",
+    "rule_literal.rs"
+  ],
+  "fixed": [
+    "entire rule_data.rs and rule_values.rs",
+    "all search/transition/context generation/ranking/gate/runtime/json/feature/numeric sources except one context test call",
+    "weights/physical IDs/wire/default P21",
+    "4MiB/1024 cache budget"
+  ],
+  "validation": {
+    "literal_oracle": "Separate cfg build compares every real predicate result and error kind/text with unchanged allocating implementation; self-check crosses every frozen literal and synthetic literals with every Val kind, nested lists, duplicates, missing keys, unknown operations and all five operators.",
+    "documents": 2084,
+    "raws": 86,
+    "budgets": 288,
+    "candidates": 86,
+    "full_edge_analyses": 32,
+    "full_audits": 484,
+    "cache": true,
+    "send_sync": true,
+    "closed_test": false
+  },
+  "timing": "Same rotating serial 3 fresh processes/arm P103/P104/BPE, first+20warm matched classifier; early3/last6;84first/repeat3processes P103/P104; no OS cache flush. Oracle timings excluded.",
+  "allocation_scope": "No new persistent caches or normalized rule table. Existing static rule literals are read by reference; rule definitions, data and default release unchanged.",
+  "continuation": "controller.py run; actual exit queues next same-thread action once"
+}

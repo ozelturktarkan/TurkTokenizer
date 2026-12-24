@@ -1,0 +1,1282 @@
+{
+  "phase": "P577",
+  "run": "20261224T040956009675Z",
+  "source_run": "20261224T034641029021Z",
+  "author": "Codex",
+  "preparation_sha256": "1af8ee5b4c3054d2046708c632de8d49702c747a70adb09399c5f2125bf8166e",
+  "receipt_sha256": "8a881727a59d5dba2d75b9dd3215d75d5ac5cda5bf3ce16506a3420dd3127778",
+  "review_utc": "2026-12-24T04:14:09.670083+00:00",
+  "rerun": false,
+  "training_applied": false,
+  "calibration_applied": false,
+  "production_changed": false,
+  "labels_changed": false,
+  "sealed_test_used": false,
+  "independent_result": false,
+  "shadow_only": true,
+  "positions": 28450,
+  "arms": {
+    "ek": {
+      "totals": {
+        "correct": 22056,
+        "bpe": 4634,
+        "wrong": 353,
+        "split": 110,
+        "unknown": 1297
+      },
+      "kept": {
+        "correct": 22049,
+        "blocks": 27,
+        "history": 489,
+        "prior28": 28,
+        "prevented5": 5,
+        "other248": 248,
+        "gaps": 98,
+        "old46": 46,
+        "recovered42": 42,
+        "same_ids": 89
+      },
+      "panels": {
+        "DEV": {
+          "gains": 2,
+          "losses": 0
+        },
+        "P225": {
+          "gains": 5,
+          "losses": 0
+        }
+      },
+      "solved": 35,
+      "remaining": 7,
+      "gains": 7,
+      "losses": 0,
+      "other_wrong": 0,
+      "other": 0,
+      "outside": 0,
+      "cross": 0,
+      "target_gains": 7,
+      "repeat_kept": 4,
+      "all_repeat_kept": 10,
+      "preservation": true
+    },
+    "ikileme": {
+      "totals": {
+        "correct": 22049,
+        "bpe": 4634,
+        "wrong": 360,
+        "split": 110,
+        "unknown": 1297
+      },
+      "kept": {
+        "correct": 22047,
+        "blocks": 27,
+        "history": 489,
+        "prior28": 28,
+        "prevented5": 5,
+        "other248": 248,
+        "gaps": 98,
+        "old46": 46,
+        "recovered42": 42,
+        "same_ids": 89
+      },
+      "panels": {
+        "DEV": {
+          "gains": 0,
+          "losses": 2
+        },
+        "P225": {
+          "gains": 2,
+          "losses": 0
+        }
+      },
+      "solved": 30,
+      "remaining": 12,
+      "gains": 2,
+      "losses": 2,
+      "other_wrong": 0,
+      "other": 0,
+      "outside": 0,
+      "cross": 0,
+      "target_gains": 0,
+      "repeat_kept": 0,
+      "all_repeat_kept": 6,
+      "preservation": false
+    }
+  },
+  "base": "P576 yapisal",
+  "arm_recommended": "ek",
+  "historical": {
+    "original_correct": 484,
+    "additional_bpe": 5
+  },
+  "checks": 78,
+  "gains": {
+    "ek": [
+      "DEV/3.139.235/0:2",
+      "DEV/3.359.38/23:29",
+      "P225/tr-forum:00001008:S017/62:66",
+      "P225/tr-forum:00001429:S051/0:4",
+      "P225/tr-forum:00002961:S008/0:5",
+      "P225/tr-guide:00000691:S038/24:29",
+      "P225/tr-howto:00000117:S018/15:19"
+    ],
+    "ikileme": [
+      "P225/tr-guide:00000689:S017/0:3",
+      "P225/tr-guide:00000689:S017/4:7"
+    ]
+  },
+  "losses": {
+    "ek": [],
+    "ikileme": [
+      "DEV/3.86.38/58:61",
+      "DEV/3.86.38/62:65"
+    ]
+  },
+  "phrases": [
+    {
+      "phrase_id": "DEV/3.246.6/58-65",
+      "panel": "DEV",
+      "role": "sıklık bildiren zarf öbeği",
+      "link": "sıfat-fiil",
+      "head": "vurguladıkları",
+      "reference": "[\"sık\",\"ADJ\",[],\"ADJ\"]",
+      "target": "",
+      "addresses": [
+        "DEV/3.246.6/58:61",
+        "DEV/3.246.6/62:65"
+      ],
+      "yapisal_correct": 2,
+      "ek_correct": 2,
+      "ikileme_correct": 2
+    },
+    {
+      "phrase_id": "DEV/3.59.18/6-13",
+      "panel": "DEV",
+      "role": "sıklık bildiren zarf öbeği",
+      "link": "çekimli fiil",
+      "head": "kullanırım",
+      "reference": "[\"sık\",\"ADJ\",[],\"ADJ\"]",
+      "target": "",
+      "addresses": [
+        "DEV/3.59.18/6:9",
+        "DEV/3.59.18/10:13"
+      ],
+      "yapisal_correct": 2,
+      "ek_correct": 2,
+      "ikileme_correct": 2
+    },
+    {
+      "phrase_id": "DEV/3.7.27/11-18",
+      "panel": "DEV",
+      "role": "sıklık bildiren zarf öbeği",
+      "link": "çekimli fiil",
+      "head": "söylüyormuş",
+      "reference": "[\"sık\",\"ADJ\",[],\"ADJ\"]",
+      "target": "",
+      "addresses": [
+        "DEV/3.7.27/11:14",
+        "DEV/3.7.27/15:18"
+      ],
+      "yapisal_correct": 2,
+      "ek_correct": 2,
+      "ikileme_correct": 2
+    },
+    {
+      "phrase_id": "DEV/3.86.38/58-65",
+      "panel": "DEV",
+      "role": "sıklık bildiren zarf öbeği",
+      "link": "sıfat-fiil",
+      "head": "tekrarladıkları",
+      "reference": "[\"sık\",\"ADJ\",[],\"ADJ\"]",
+      "target": "ikileme",
+      "addresses": [
+        "DEV/3.86.38/58:61",
+        "DEV/3.86.38/62:65"
+      ],
+      "yapisal_correct": 2,
+      "ek_correct": 2,
+      "ikileme_correct": 0
+    },
+    {
+      "phrase_id": "P225/tr-guide:00000689:S017/0-7",
+      "panel": "P225",
+      "role": "sıklık bildiren zarf öbeği",
+      "link": "sıfat-fiil",
+      "head": "geçiren",
+      "reference": "[\"sık\",\"ADV\",[],\"ADV\"]",
+      "target": "ikileme",
+      "addresses": [
+        "P225/tr-guide:00000689:S017/0:3",
+        "P225/tr-guide:00000689:S017/4:7"
+      ],
+      "yapisal_correct": 0,
+      "ek_correct": 0,
+      "ikileme_correct": 2
+    }
+  ],
+  "remaining_wrong": {
+    "yeni seçim kanıtı gerekli": 248,
+    "diğer eksik": 76,
+    "parçacık": 22,
+    "doğrulanmış rakip": 7
+  },
+  "remaining_alternatives": [
+    {
+      "address": "DEV/3.100.15/209:221",
+      "raw": "gerektirdiği",
+      "group": "ek zinciri veya son tür",
+      "family": "ek zinciri veya son tür",
+      "same_ids": "True"
+    },
+    {
+      "address": "DEV/3.137.11/61:71",
+      "raw": "kaydettiği",
+      "group": "ek zinciri veya son tür",
+      "family": "ek zinciri veya son tür",
+      "same_ids": "True"
+    },
+    {
+      "address": "DEV/3.137.18/31:32",
+      "raw": "o",
+      "group": "kök türü",
+      "family": "PRON → DET",
+      "same_ids": "False"
+    },
+    {
+      "address": "DEV/3.7.3/52:62",
+      "raw": "numaraları",
+      "group": "ek zinciri veya son tür",
+      "family": "ek zinciri veya son tür",
+      "same_ids": "False"
+    },
+    {
+      "address": "P225/tr-blog:00000583:S033/25:28",
+      "raw": "ile",
+      "group": "kök türü",
+      "family": "ADP → CONJ",
+      "same_ids": "False"
+    },
+    {
+      "address": "P225/tr-guide:00000689:S017/0:3",
+      "raw": "Sık",
+      "group": "kök türü",
+      "family": "ADJ → ADV",
+      "same_ids": "False"
+    },
+    {
+      "address": "P225/tr-guide:00000689:S017/4:7",
+      "raw": "sık",
+      "group": "kök türü",
+      "family": "ADJ → ADV",
+      "same_ids": "False"
+    }
+  ],
+  "remaining_248_order": [
+    "kök",
+    "kök türü",
+    "son tür",
+    "ek zinciri"
+  ],
+  "remaining_248_counts": {
+    "kök türü": 98,
+    "ek zinciri": 59,
+    "kök": 70,
+    "son tür": 21
+  },
+  "remaining_248": [
+    {
+      "address": "DEV/0.1.10/30:34",
+      "group": "kök türü"
+    },
+    {
+      "address": "DEV/3.100.3/202:211",
+      "group": "ek zinciri"
+    },
+    {
+      "address": "DEV/3.121.13/206:215",
+      "group": "son tür"
+    },
+    {
+      "address": "DEV/3.121.30/76:86",
+      "group": "kök türü"
+    },
+    {
+      "address": "DEV/3.124.41/181:193",
+      "group": "ek zinciri"
+    },
+    {
+      "address": "DEV/3.13.14/74:86",
+      "group": "ek zinciri"
+    },
+    {
+      "address": "DEV/3.13.17/0:2",
+      "group": "kök türü"
+    },
+    {
+      "address": "DEV/3.13.5/225:230",
+      "group": "kök"
+    },
+    {
+      "address": "DEV/3.13.9/146:151",
+      "group": "kök"
+    },
+    {
+      "address": "DEV/3.137.38/22:23",
+      "group": "kök türü"
+    },
+    {
+      "address": "DEV/3.137.53/257:258",
+      "group": "kök türü"
+    },
+    {
+      "address": "DEV/3.137.54/66:74",
+      "group": "ek zinciri"
+    },
+    {
+      "address": "DEV/3.137.56/214:220",
+      "group": "ek zinciri"
+    },
+    {
+      "address": "DEV/3.137.71/0:4",
+      "group": "kök türü"
+    },
+    {
+      "address": "DEV/3.137.72/51:57",
+      "group": "kök"
+    },
+    {
+      "address": "DEV/3.137.8/327:328",
+      "group": "kök türü"
+    },
+    {
+      "address": "DEV/3.139.160/15:23",
+      "group": "kök"
+    },
+    {
+      "address": "DEV/3.139.173/56:61",
+      "group": "kök"
+    },
+    {
+      "address": "DEV/3.139.209/12:17",
+      "group": "kök türü"
+    },
+    {
+      "address": "DEV/3.139.256/76:81",
+      "group": "kök türü"
+    },
+    {
+      "address": "DEV/3.139.258/5:10",
+      "group": "kök türü"
+    },
+    {
+      "address": "DEV/3.139.280/21:29",
+      "group": "kök türü"
+    },
+    {
+      "address": "DEV/3.139.30/8:12",
+      "group": "kök"
+    },
+    {
+      "address": "DEV/3.144.56/25:27",
+      "group": "kök türü"
+    },
+    {
+      "address": "DEV/3.170.19/149:162",
+      "group": "ek zinciri"
+    },
+    {
+      "address": "DEV/3.175.14/186:195",
+      "group": "ek zinciri"
+    },
+    {
+      "address": "DEV/3.175.22/175:181",
+      "group": "ek zinciri"
+    },
+    {
+      "address": "DEV/3.194.12/96:105",
+      "group": "kök"
+    },
+    {
+      "address": "DEV/3.194.30/37:45",
+      "group": "ek zinciri"
+    },
+    {
+      "address": "DEV/3.194.32/124:135",
+      "group": "ek zinciri"
+    },
+    {
+      "address": "DEV/3.206.4/0:5",
+      "group": "kök"
+    },
+    {
+      "address": "DEV/3.240.20/115:117",
+      "group": "kök türü"
+    },
+    {
+      "address": "DEV/3.240.22/29:30",
+      "group": "kök türü"
+    },
+    {
+      "address": "DEV/3.240.50/6:16",
+      "group": "kök türü"
+    },
+    {
+      "address": "DEV/3.240.59/39:41",
+      "group": "kök türü"
+    },
+    {
+      "address": "DEV/3.246.4/73:81",
+      "group": "kök"
+    },
+    {
+      "address": "DEV/3.248.37/10:18",
+      "group": "kök"
+    },
+    {
+      "address": "DEV/3.248.74/23:35",
+      "group": "ek zinciri"
+    },
+    {
+      "address": "DEV/3.248.74/352:358",
+      "group": "son tür"
+    },
+    {
+      "address": "DEV/3.248.75/274:282",
+      "group": "ek zinciri"
+    },
+    {
+      "address": "DEV/3.252.2/79:91",
+      "group": "kök"
+    },
+    {
+      "address": "DEV/3.252.20/126:138",
+      "group": "kök"
+    },
+    {
+      "address": "DEV/3.260.5/18:29",
+      "group": "ek zinciri"
+    },
+    {
+      "address": "DEV/3.260.5/42:54",
+      "group": "son tür"
+    },
+    {
+      "address": "DEV/3.270.37/4:9",
+      "group": "kök türü"
+    },
+    {
+      "address": "DEV/3.270.4/25:35",
+      "group": "kök"
+    },
+    {
+      "address": "DEV/3.270.43/56:63",
+      "group": "son tür"
+    },
+    {
+      "address": "DEV/3.291.11/62:66",
+      "group": "kök"
+    },
+    {
+      "address": "DEV/3.297.34/12:17",
+      "group": "ek zinciri"
+    },
+    {
+      "address": "DEV/3.320.5/127:134",
+      "group": "ek zinciri"
+    },
+    {
+      "address": "DEV/3.34.20/226:230",
+      "group": "ek zinciri"
+    },
+    {
+      "address": "DEV/3.34.43/15:20",
+      "group": "kök türü"
+    },
+    {
+      "address": "DEV/3.349.30/69:77",
+      "group": "ek zinciri"
+    },
+    {
+      "address": "DEV/3.351.15/25:36",
+      "group": "son tür"
+    },
+    {
+      "address": "DEV/3.351.16/31:46",
+      "group": "son tür"
+    },
+    {
+      "address": "DEV/3.351.9/88:98",
+      "group": "son tür"
+    },
+    {
+      "address": "DEV/3.359.22/82:87",
+      "group": "kök"
+    },
+    {
+      "address": "DEV/3.359.28/413:420",
+      "group": "kök türü"
+    },
+    {
+      "address": "DEV/3.359.7/71:80",
+      "group": "kök türü"
+    },
+    {
+      "address": "DEV/3.58.2/127:136",
+      "group": "son tür"
+    },
+    {
+      "address": "DEV/3.58.20/47:55",
+      "group": "ek zinciri"
+    },
+    {
+      "address": "DEV/3.58.22/34:39",
+      "group": "kök"
+    },
+    {
+      "address": "DEV/3.58.46/134:146",
+      "group": "kök"
+    },
+    {
+      "address": "DEV/3.58.51/113:122",
+      "group": "kök"
+    },
+    {
+      "address": "DEV/3.58.59/82:88",
+      "group": "kök"
+    },
+    {
+      "address": "DEV/3.59.12/26:28",
+      "group": "kök türü"
+    },
+    {
+      "address": "DEV/3.59.8/55:59",
+      "group": "kök"
+    },
+    {
+      "address": "DEV/3.68.1/73:79",
+      "group": "ek zinciri"
+    },
+    {
+      "address": "DEV/3.68.100/0:2",
+      "group": "kök türü"
+    },
+    {
+      "address": "DEV/3.68.31/29:37",
+      "group": "son tür"
+    },
+    {
+      "address": "DEV/3.68.32/18:23",
+      "group": "kök türü"
+    },
+    {
+      "address": "DEV/3.68.65/35:36",
+      "group": "kök türü"
+    },
+    {
+      "address": "DEV/3.68.93/77:82",
+      "group": "kök türü"
+    },
+    {
+      "address": "DEV/3.7.2/99:106",
+      "group": "ek zinciri"
+    },
+    {
+      "address": "DEV/3.7.3/13:23",
+      "group": "kök türü"
+    },
+    {
+      "address": "DEV/3.7.35/6:13",
+      "group": "son tür"
+    },
+    {
+      "address": "DEV/3.86.20/28:39",
+      "group": "kök"
+    },
+    {
+      "address": "DEV/3.96.26/81:84",
+      "group": "kök türü"
+    },
+    {
+      "address": "DEV/3.96.6/88:95",
+      "group": "kök"
+    },
+    {
+      "address": "DEV/3.96.7/51:54",
+      "group": "kök türü"
+    },
+    {
+      "address": "DEV/3.99.16/145:162",
+      "group": "ek zinciri"
+    },
+    {
+      "address": "DEV/3.99.31/74:83",
+      "group": "ek zinciri"
+    },
+    {
+      "address": "DEV/3.99.36/108:113",
+      "group": "kök türü"
+    },
+    {
+      "address": "DEV/3.99.5/138:145",
+      "group": "son tür"
+    },
+    {
+      "address": "P225/tr-blog:00000057:S006/29:31",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-blog:00000192:S021/46:48",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-blog:00000380:S034/84:89",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-blog:00000387:S020/35:41",
+      "group": "ek zinciri"
+    },
+    {
+      "address": "P225/tr-blog:00000398:S054/10:15",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-blog:00000410:S011/79:85",
+      "group": "ek zinciri"
+    },
+    {
+      "address": "P225/tr-blog:00000449:S012/10:20",
+      "group": "kök"
+    },
+    {
+      "address": "P225/tr-blog:00000449:S012/21:29",
+      "group": "ek zinciri"
+    },
+    {
+      "address": "P225/tr-blog:00000449:S012/43:55",
+      "group": "ek zinciri"
+    },
+    {
+      "address": "P225/tr-blog:00000454:S001/13:18",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-blog:00000477:S024/3:5",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-blog:00000499:S049/20:24",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-blog:00000539:S032/63:72",
+      "group": "ek zinciri"
+    },
+    {
+      "address": "P225/tr-blog:00000561:S020/16:19",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-blog:00000567:S021/26:30",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-blog:00000623:S042/60:71",
+      "group": "kök"
+    },
+    {
+      "address": "P225/tr-blog:00000625:S011/35:43",
+      "group": "ek zinciri"
+    },
+    {
+      "address": "P225/tr-blog:00000625:S011/47:60",
+      "group": "kök"
+    },
+    {
+      "address": "P225/tr-blog:00000646:S006/4:9",
+      "group": "kök"
+    },
+    {
+      "address": "P225/tr-blog:00000701:S017/6:13",
+      "group": "kök"
+    },
+    {
+      "address": "P225/tr-blog:00000738:S035/46:50",
+      "group": "ek zinciri"
+    },
+    {
+      "address": "P225/tr-blog:00000775:S039/0:5",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-blog:00000775:S039/127:136",
+      "group": "kök"
+    },
+    {
+      "address": "P225/tr-blog:00000788:S021/81:87",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-blog:00000801:S055/23:28",
+      "group": "kök"
+    },
+    {
+      "address": "P225/tr-blog:00000801:S055/44:51",
+      "group": "son tür"
+    },
+    {
+      "address": "P225/tr-blog:00000816:S015/74:79",
+      "group": "kök"
+    },
+    {
+      "address": "P225/tr-blog:00000817:S022/0:5",
+      "group": "kök"
+    },
+    {
+      "address": "P225/tr-blog:00000817:S022/41:43",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-blog:00000817:S022/70:72",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-blog:00000841:S012/63:65",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-blog:00000856:S012/44:58",
+      "group": "ek zinciri"
+    },
+    {
+      "address": "P225/tr-blog:00000859:S009/22:24",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-blog:00000901:S005/33:40",
+      "group": "ek zinciri"
+    },
+    {
+      "address": "P225/tr-blog:00000911:S032/44:53",
+      "group": "ek zinciri"
+    },
+    {
+      "address": "P225/tr-forum:00000045:S089/29:36",
+      "group": "kök"
+    },
+    {
+      "address": "P225/tr-forum:00000072:S003/29:37",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-forum:00000111:S022/0:6",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-forum:00000149:S014/22:28",
+      "group": "ek zinciri"
+    },
+    {
+      "address": "P225/tr-forum:00000158:S017/32:41",
+      "group": "ek zinciri"
+    },
+    {
+      "address": "P225/tr-forum:00000222:S023/16:21",
+      "group": "kök"
+    },
+    {
+      "address": "P225/tr-forum:00000352:S055/0:5",
+      "group": "kök"
+    },
+    {
+      "address": "P225/tr-forum:00000360:S003/24:28",
+      "group": "kök"
+    },
+    {
+      "address": "P225/tr-forum:00000367:S012/108:113",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-forum:00000435:S021/0:5",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-forum:00000475:S021/37:40",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-forum:00000475:S021/58:71",
+      "group": "kök"
+    },
+    {
+      "address": "P225/tr-forum:00000539:S014/0:6",
+      "group": "kök"
+    },
+    {
+      "address": "P225/tr-forum:00000699:S023/35:40",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-forum:00000710:S002/40:46",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-forum:00000717:S009/32:41",
+      "group": "ek zinciri"
+    },
+    {
+      "address": "P225/tr-forum:00000736:S042/24:33",
+      "group": "ek zinciri"
+    },
+    {
+      "address": "P225/tr-forum:00000816:S016/7:11",
+      "group": "kök"
+    },
+    {
+      "address": "P225/tr-forum:00000826:S037/90:96",
+      "group": "ek zinciri"
+    },
+    {
+      "address": "P225/tr-forum:00000870:S035/8:13",
+      "group": "kök"
+    },
+    {
+      "address": "P225/tr-forum:00000896:S022/16:19",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-forum:00000896:S022/41:53",
+      "group": "ek zinciri"
+    },
+    {
+      "address": "P225/tr-forum:00000915:S031/11:16",
+      "group": "kök"
+    },
+    {
+      "address": "P225/tr-forum:00000915:S031/29:34",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-forum:00000915:S031/35:40",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-forum:00001073:S040/0:2",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-forum:00001111:S023/29:34",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-forum:00001139:S032/34:40",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-forum:00001254:S015/48:51",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-forum:00001330:S017/34:41",
+      "group": "kök"
+    },
+    {
+      "address": "P225/tr-forum:00001406:S033/17:28",
+      "group": "ek zinciri"
+    },
+    {
+      "address": "P225/tr-forum:00001431:S011/70:75",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-forum:00001459:S049/31:40",
+      "group": "kök"
+    },
+    {
+      "address": "P225/tr-forum:00001505:S057/58:65",
+      "group": "kök"
+    },
+    {
+      "address": "P225/tr-forum:00001556:S007/22:24",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-forum:00001623:S015/20:25",
+      "group": "ek zinciri"
+    },
+    {
+      "address": "P225/tr-forum:00001713:S030/21:28",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-forum:00001751:S004/69:76",
+      "group": "kök"
+    },
+    {
+      "address": "P225/tr-forum:00001882:S020/11:16",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-forum:00001931:S006/92:98",
+      "group": "ek zinciri"
+    },
+    {
+      "address": "P225/tr-forum:00002007:S048/16:21",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-forum:00002019:S004/10:15",
+      "group": "kök"
+    },
+    {
+      "address": "P225/tr-forum:00002030:S006/41:50",
+      "group": "ek zinciri"
+    },
+    {
+      "address": "P225/tr-forum:00002056:S040/20:23",
+      "group": "ek zinciri"
+    },
+    {
+      "address": "P225/tr-forum:00002073:S018/134:142",
+      "group": "kök"
+    },
+    {
+      "address": "P225/tr-forum:00002073:S018/22:27",
+      "group": "kök"
+    },
+    {
+      "address": "P225/tr-forum:00002092:S018/28:34",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-forum:00002108:S056/40:46",
+      "group": "kök"
+    },
+    {
+      "address": "P225/tr-forum:00002145:S040/19:25",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-forum:00002151:S008/13:17",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-forum:00002151:S008/9:12",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-forum:00002181:S030/6:13",
+      "group": "son tür"
+    },
+    {
+      "address": "P225/tr-forum:00002206:S036/39:44",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-forum:00002210:S030/27:41",
+      "group": "son tür"
+    },
+    {
+      "address": "P225/tr-forum:00002231:S060/25:30",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-forum:00002330:S004/24:33",
+      "group": "ek zinciri"
+    },
+    {
+      "address": "P225/tr-forum:00002406:S038/21:30",
+      "group": "kök"
+    },
+    {
+      "address": "P225/tr-forum:00002406:S038/31:36",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-forum:00002406:S038/4:8",
+      "group": "kök"
+    },
+    {
+      "address": "P225/tr-forum:00002431:S021/17:24",
+      "group": "kök"
+    },
+    {
+      "address": "P225/tr-forum:00002433:S033/18:25",
+      "group": "kök"
+    },
+    {
+      "address": "P225/tr-forum:00002433:S033/57:64",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-forum:00002479:S008/14:19",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-forum:00002591:S013/45:52",
+      "group": "ek zinciri"
+    },
+    {
+      "address": "P225/tr-forum:00002627:S001/39:44",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-forum:00002663:S071/105:113",
+      "group": "ek zinciri"
+    },
+    {
+      "address": "P225/tr-forum:00002668:S035/49:54",
+      "group": "kök"
+    },
+    {
+      "address": "P225/tr-forum:00002668:S035/55:64",
+      "group": "kök"
+    },
+    {
+      "address": "P225/tr-forum:00002726:S011/28:34",
+      "group": "ek zinciri"
+    },
+    {
+      "address": "P225/tr-forum:00002739:S012/40:44",
+      "group": "kök"
+    },
+    {
+      "address": "P225/tr-forum:00002744:S010/58:65",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-forum:00002816:S011/25:31",
+      "group": "ek zinciri"
+    },
+    {
+      "address": "P225/tr-forum:00002901:S030/20:27",
+      "group": "kök"
+    },
+    {
+      "address": "P225/tr-forum:00002901:S030/37:39",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-forum:00002908:S018/22:30",
+      "group": "ek zinciri"
+    },
+    {
+      "address": "P225/tr-forum:00002908:S018/53:60",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-forum:00003056:S022/17:24",
+      "group": "son tür"
+    },
+    {
+      "address": "P225/tr-forum:00003285:S048/34:39",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-guide:00000016:S004/14:21",
+      "group": "kök"
+    },
+    {
+      "address": "P225/tr-guide:00000051:S014/46:53",
+      "group": "son tür"
+    },
+    {
+      "address": "P225/tr-guide:00000092:S017/18:23",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-guide:00000096:S020/56:65",
+      "group": "kök"
+    },
+    {
+      "address": "P225/tr-guide:00000128:S064/13:21",
+      "group": "ek zinciri"
+    },
+    {
+      "address": "P225/tr-guide:00000129:S037/15:19",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-guide:00000129:S037/6:9",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-guide:00000154:S012/44:54",
+      "group": "kök"
+    },
+    {
+      "address": "P225/tr-guide:00000182:S018/19:22",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-guide:00000224:S031/79:88",
+      "group": "son tür"
+    },
+    {
+      "address": "P225/tr-guide:00000227:S037/57:61",
+      "group": "kök"
+    },
+    {
+      "address": "P225/tr-guide:00000237:S041/40:47",
+      "group": "kök"
+    },
+    {
+      "address": "P225/tr-guide:00000263:S014/60:66",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-guide:00000264:S024/0:7",
+      "group": "kök"
+    },
+    {
+      "address": "P225/tr-guide:00000303:S006/9:14",
+      "group": "ek zinciri"
+    },
+    {
+      "address": "P225/tr-guide:00000364:S003/21:26",
+      "group": "ek zinciri"
+    },
+    {
+      "address": "P225/tr-guide:00000386:S035/18:23",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-guide:00000441:S070/85:96",
+      "group": "ek zinciri"
+    },
+    {
+      "address": "P225/tr-guide:00000464:S011/115:120",
+      "group": "son tür"
+    },
+    {
+      "address": "P225/tr-guide:00000528:S016/8:11",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-guide:00000557:S007/13:24",
+      "group": "son tür"
+    },
+    {
+      "address": "P225/tr-guide:00000579:S035/21:23",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-guide:00000633:S012/44:52",
+      "group": "kök"
+    },
+    {
+      "address": "P225/tr-guide:00000634:S003/25:28",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-guide:00000689:S017/22:29",
+      "group": "kök"
+    },
+    {
+      "address": "P225/tr-guide:00000691:S038/55:60",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-guide:00000709:S033/29:37",
+      "group": "kök"
+    },
+    {
+      "address": "P225/tr-guide:00000716:S019/13:17",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-howto:00000009:S006/24:30",
+      "group": "ek zinciri"
+    },
+    {
+      "address": "P225/tr-howto:00000065:S038/26:32",
+      "group": "ek zinciri"
+    },
+    {
+      "address": "P225/tr-howto:00000232:S008/25:27",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-howto:00000232:S008/28:32",
+      "group": "ek zinciri"
+    },
+    {
+      "address": "P225/tr-howto:00000232:S008/46:48",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-howto:00000280:S043/31:38",
+      "group": "kök"
+    },
+    {
+      "address": "P225/tr-howto:00000293:S006/5:8",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-howto:00000294:S006/81:90",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-howto:00000302:S017/41:47",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-howto:00000322:S027/18:25",
+      "group": "son tür"
+    },
+    {
+      "address": "P225/tr-review:00000041:S001/67:69",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-review:00000081:S005/14:18",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-review:00000081:S005/19:27",
+      "group": "kök"
+    },
+    {
+      "address": "P225/tr-review:00000105:S015/0:3",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-review:00000281:S007/71:76",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-review:00000281:S007/87:94",
+      "group": "ek zinciri"
+    },
+    {
+      "address": "P225/tr-review:00000327:S012/61:70",
+      "group": "kök"
+    },
+    {
+      "address": "P225/tr-review:00000329:S019/62:67",
+      "group": "kök"
+    },
+    {
+      "address": "P225/tr-review:00000329:S019/8:12",
+      "group": "kök türü"
+    },
+    {
+      "address": "P225/tr-review:00000351:S006/108:120",
+      "group": "ek zinciri"
+    },
+    {
+      "address": "P225/tr-review:00000381:S002/29:35",
+      "group": "son tür"
+    },
+    {
+      "address": "P225/tr-review:00000446:S016/45:52",
+      "group": "kök"
+    },
+    {
+      "address": "P225/tr-review:00000448:S045/39:45",
+      "group": "ek zinciri"
+    }
+  ],
+  "applied": false,
+  "github_release_modified": false
+}

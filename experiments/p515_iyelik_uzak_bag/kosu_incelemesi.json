@@ -1,0 +1,462 @@
+{
+  "phase": "P515",
+  "run": "20261221T225239468930Z",
+  "source_run": "20261221T223605852768Z",
+  "a1_contract_id": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "agent_draft": true,
+  "independent_evaluation": false,
+  "rerun": false,
+  "applied": false,
+  "training_applied": false,
+  "production_changed": false,
+  "calibration_applied": false,
+  "model_scored": false,
+  "labels_changed": false,
+  "sealed_test_used": false,
+  "new_queries": 0,
+  "checks": 62,
+  "totals": {
+    "traced": 19252,
+    "main": 143,
+    "risks": 8,
+    "deferred": 126,
+    "protected": 9,
+    "kept": 9,
+    "comparison": 16726,
+    "outside": 140,
+    "outside_protected": 9,
+    "original_matches": 1805,
+    "paired_matches": 1627,
+    "recovered": 1,
+    "reverse": 0,
+    "new_outside": 0,
+    "new": 1,
+    "new_on_matched": 0,
+    "conflicts": 0,
+    "changed_choices": 0
+  },
+  "groups": {
+    "second": {
+      "n": 143,
+      "previous": {
+        "second": 9,
+        "third": 8,
+        "deferred": 126,
+        "agreement": 9,
+        "mismatch": 8
+      },
+      "loose": {
+        "second": 10,
+        "third": 8,
+        "deferred": 125,
+        "agreement": 10,
+        "mismatch": 8
+      },
+      "combined": {
+        "second": 10,
+        "third": 8,
+        "deferred": 125,
+        "agreement": 10,
+        "mismatch": 8
+      },
+      "raw_signals": 1,
+      "conflicts": 0,
+      "new": 1
+    },
+    "third": {
+      "n": 16726,
+      "previous": {
+        "second": 0,
+        "third": 1775,
+        "deferred": 14951,
+        "agreement": 1775,
+        "mismatch": 0
+      },
+      "loose": {
+        "second": 10,
+        "third": 1775,
+        "deferred": 14941,
+        "agreement": 1775,
+        "mismatch": 10
+      },
+      "combined": {
+        "second": 0,
+        "third": 1775,
+        "deferred": 14951,
+        "agreement": 1775,
+        "mismatch": 0
+      },
+      "raw_signals": 0,
+      "conflicts": 0,
+      "new": 0
+    },
+    "deferred": {
+      "n": 126,
+      "previous": {
+        "second": 0,
+        "third": 0,
+        "deferred": 126,
+        "agreement": 0,
+        "mismatch": 0
+      },
+      "loose": {
+        "second": 1,
+        "third": 0,
+        "deferred": 125,
+        "agreement": 1,
+        "mismatch": 0
+      },
+      "combined": {
+        "second": 1,
+        "third": 0,
+        "deferred": 125,
+        "agreement": 1,
+        "mismatch": 0
+      },
+      "raw_signals": 1,
+      "conflicts": 0,
+      "new": 1
+    },
+    "paired_matches": {
+      "n": 1627,
+      "previous": {
+        "second": 0,
+        "third": 165,
+        "deferred": 1462,
+        "agreement": 165,
+        "mismatch": 0
+      },
+      "loose": {
+        "second": 6,
+        "third": 165,
+        "deferred": 1456,
+        "agreement": 165,
+        "mismatch": 6
+      },
+      "combined": {
+        "second": 0,
+        "third": 165,
+        "deferred": 1462,
+        "agreement": 165,
+        "mismatch": 0
+      },
+      "raw_signals": 0,
+      "conflicts": 0,
+      "new": 0
+    },
+    "clean_second": {
+      "n": 134,
+      "previous": {
+        "second": 9,
+        "third": 8,
+        "deferred": 117,
+        "agreement": 9,
+        "mismatch": 8
+      },
+      "loose": {
+        "second": 10,
+        "third": 8,
+        "deferred": 116,
+        "agreement": 10,
+        "mismatch": 8
+      },
+      "combined": {
+        "second": 10,
+        "third": 8,
+        "deferred": 116,
+        "agreement": 10,
+        "mismatch": 8
+      },
+      "raw_signals": 1,
+      "conflicts": 0,
+      "new": 1
+    },
+    "clean_third": {
+      "n": 15872,
+      "previous": {
+        "second": 0,
+        "third": 1697,
+        "deferred": 14175,
+        "agreement": 1697,
+        "mismatch": 0
+      },
+      "loose": {
+        "second": 10,
+        "third": 1697,
+        "deferred": 14165,
+        "agreement": 1697,
+        "mismatch": 10
+      },
+      "combined": {
+        "second": 0,
+        "third": 1697,
+        "deferred": 14175,
+        "agreement": 1697,
+        "mismatch": 0
+      },
+      "raw_signals": 0,
+      "conflicts": 0,
+      "new": 0
+    }
+  },
+  "diagnostics": {
+    "risk": {
+      "ilgi adayı": 1,
+      "iç iyelik ve dış ilgi": 4,
+      "kesmeli özel ad ve ilgi": 2,
+      "özel ad dizisi adayı": 1
+    },
+    "deferred": {
+      "mastar ve fiilimsi": 1,
+      "açık tamlayan yok · ad": 33,
+      "açık tamlayan yok · karma": 33,
+      "açık tamlayan yok · fiilimsi": 44,
+      "ilgi adayı": 3,
+      "yalnız yüklem kişisi": 9,
+      "iç iyelik ve dış ilgi": 1,
+      "açık tamlayan yok · diğer": 2
+    },
+    "deferred_head": {
+      "fiilimsi": 51,
+      "ad": 37,
+      "karma": 36,
+      "diğer": 2
+    },
+    "deferred_right": {
+      "başka yüklem": 45,
+      "belirsiz": 72,
+      "ikinci tekil rakibi": 7,
+      "ikinci tekil": 2
+    },
+    "outside": {}
+  },
+  "metadata": {
+    "sources": 3620,
+    "package": 16,
+    "outputs": 12
+  },
+  "remote": {
+    "loose": [
+      "1.1.203/4",
+      "1.1.270/10",
+      "1.1.381/3",
+      "1.9.97/3",
+      "1.9.252/14",
+      "1.18.92/6",
+      "3.50.74/2",
+      "3.50.75/5",
+      "3.138.43/7",
+      "3.138.89/9",
+      "3.152.70/2"
+    ],
+    "added": [
+      "1.1.381/3"
+    ],
+    "blocked": [
+      "1.1.203/4",
+      "1.1.270/10",
+      "1.9.97/3",
+      "1.9.252/14",
+      "1.18.92/6",
+      "3.50.74/2",
+      "3.50.75/5",
+      "3.138.43/7",
+      "3.138.89/9",
+      "3.152.70/2"
+    ],
+    "blocked_matched": [
+      "1.18.92/6",
+      "3.50.74/2",
+      "3.50.75/5",
+      "3.138.43/7",
+      "3.138.89/9",
+      "3.152.70/2"
+    ],
+    "reasons": {
+      "rakip tamlayan veya baş": 3,
+      "karma veya farklı baş": 5,
+      "araya yüklem girdi": 1,
+      "ara ad rakibi": 1
+    },
+    "review": {
+      "1.1.203/4": "daha yakın baş veya sınır",
+      "1.1.270/10": "ikinci tekili incele",
+      "1.9.97/3": "ikinci tekili incele",
+      "1.9.252/14": "daha yakın baş veya sınır",
+      "1.18.92/6": "daha yakın baş veya sınır",
+      "3.50.74/2": "ikinci tekili incele",
+      "3.50.75/5": "daha yakın baş veya sınır",
+      "3.138.43/7": "ikinci tekili incele",
+      "3.138.89/9": "daha yakın baş veya sınır",
+      "3.152.70/2": "daha yakın baş veya sınır"
+    }
+  },
+  "review": {
+    "mismatch": [
+      "1.2.975/26",
+      "2.1.728/2",
+      "2.1.2470/5",
+      "3.92.2/2",
+      "3.92.24/2",
+      "3.208.19/29",
+      "3.268.30/5",
+      "3.298.5/7"
+    ],
+    "left_genitive": [
+      "1.2.975/26",
+      "2.1.728/2",
+      "2.1.2470/5",
+      "3.92.2/2",
+      "3.92.24/2",
+      "3.208.19/29",
+      "3.298.5/7"
+    ],
+    "protected": [
+      "1.5.422/3",
+      "1.9.245/8",
+      "1.13.224/17",
+      "3.110.15/12",
+      "3.138.89/5",
+      "3.152.70/1",
+      "3.198.99/6",
+      "3.198.100/9",
+      "3.357.12/24"
+    ],
+    "outside_protected": [
+      "3.11.8/2",
+      "3.109.49/5",
+      "3.174.12/16",
+      "3.189.32/2",
+      "3.232.12/2",
+      "3.263.6/4",
+      "3.271.6/8",
+      "3.303.15/8",
+      "3.347.24/3"
+    ],
+    "paired_matches": {
+      "": 1462,
+      "POSS_3_SING": 165
+    }
+  },
+  "remaining": {
+    "n": 125,
+    "forms": 76,
+    "documents": 66,
+    "heads": {
+      "ad": 37,
+      "karma": 36,
+      "fiilimsi": 50,
+      "diğer": 2
+    },
+    "reasons": {
+      "açık tamlayan yok · ad": 33,
+      "açık tamlayan yok · karma": 33,
+      "açık tamlayan yok · fiilimsi": 44,
+      "ilgi adayı": 3,
+      "yalnız yüklem kişisi": 9,
+      "iç iyelik ve dış ilgi": 1,
+      "açık tamlayan yok · diğer": 2
+    },
+    "right": {
+      "başka yüklem": 44,
+      "": 72,
+      "ikinci tekil rakibi": 7,
+      "ikinci tekil": 2
+    },
+    "local": [
+      "1.5.401/1",
+      "2.1.2105/13",
+      "2.1.5855/5",
+      "3.79.46/4"
+    ],
+    "empty_left": [
+      "2.1.3743/2",
+      "2.1.3744/2",
+      "3.27.16/4",
+      "3.199.32/12"
+    ]
+  },
+  "predicate": {
+    "second": [
+      "1.9.254/20",
+      "1.13.99/16"
+    ],
+    "third": [
+      "1.1.233/1",
+      "1.5.509/1",
+      "1.6.614/9",
+      "1.9.45/1",
+      "1.9.117/9",
+      "1.9.184/5",
+      "1.9.410/1",
+      "1.11.55/3",
+      "1.13.74/8",
+      "1.13.237/8",
+      "1.13.290/9",
+      "1.17.431/4",
+      "2.1.90/5",
+      "2.1.1220/0",
+      "2.1.3747/7",
+      "2.1.3792/1",
+      "2.1.4064/10",
+      "2.1.4292/1",
+      "2.1.4298/4",
+      "2.1.4448/5",
+      "2.1.4458/20",
+      "2.1.4611/4",
+      "2.1.4788/3",
+      "2.1.4847/3",
+      "2.1.4873/5",
+      "2.1.4873/6",
+      "2.1.4874/5",
+      "2.1.4874/6",
+      "2.1.5015/2",
+      "2.1.5153/16",
+      "2.1.5817/12",
+      "3.5.66/2",
+      "3.23.8/7",
+      "3.52.43/1",
+      "3.101.90/1",
+      "3.102.54/6",
+      "3.113.59/5",
+      "3.113.59/6",
+      "3.131.60/8",
+      "3.133.69/4",
+      "3.133.89/5",
+      "3.134.148/6",
+      "3.148.73/9",
+      "3.205.9/8",
+      "3.210.9/3",
+      "3.222.49/6",
+      "3.223.36/4",
+      "3.223.36/11",
+      "3.253.22/4",
+      "3.268.9/12",
+      "3.268.12/5",
+      "3.268.14/5",
+      "3.268.16/23",
+      "3.268.18/12",
+      "3.268.19/20",
+      "3.268.20/15"
+    ],
+    "third_matched": [
+      "3.131.60/8",
+      "3.268.9/12",
+      "3.268.12/5",
+      "3.268.14/5",
+      "3.268.16/23",
+      "3.268.18/12",
+      "3.268.19/20",
+      "3.268.20/15"
+    ],
+    "surname": {
+      "3.268.9/12": "Dur+Noun+Prop+A3sg+Pnon+Nom",
+      "3.268.12/5": "Dur+Noun+Prop+A3sg+Pnon+Nom",
+      "3.268.14/5": "Dur+Noun+Prop+A3sg+Pnon+Nom",
+      "3.268.16/23": "Dur+Noun+Prop+A3sg+Pnon+Nom",
+      "3.268.18/12": "dur+Verb+Pos+Imp+A2sg",
+      "3.268.19/20": "Dur+Noun+Prop+A3sg+Pnon+Nom",
+      "3.268.20/15": "Dur+Noun+Prop+A3sg+Pnon+Nom"
+    }
+  }
+}

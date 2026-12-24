@@ -1,0 +1,680 @@
+{
+  "stage": "P114",
+  "status": "COMPLETE",
+  "engineering": "PASS",
+  "created_utc": "2026-09-23T07:28:53.085312+00:00",
+  "hypothesis": "At identical unmodified Rust code, 8MiB versus4MiB candidate payload capacity reduces repeated provider work and warm84 wall time at measured native memory cost. No intrinsic search algorithm speedup claimed.",
+  "identical_executable": true,
+  "only_cache_byte_limit_changed": true,
+  "entry_limit_unchanged": 1024,
+  "local_capacity_benefit_supported": false,
+  "warm_speed": {
+    "paired_ratios": [
+      0.9616263286183422,
+      0.9714127968411722,
+      0.9872330446804302,
+      1.0955867891043929,
+      0.9163021610725816,
+      0.973551084841414
+    ],
+    "geometric_mean_ratio": 0.9828313824833389,
+    "bootstrap95": [
+      0.9459987796001011,
+      1.0323895782589032
+    ],
+    "classification": "unresolved"
+  },
+  "first_speed": {
+    "paired_ratios": [
+      0.9763311913445346,
+      0.9682281896259003,
+      0.9635851462443419,
+      0.7602518604205855,
+      1.009794059765235,
+      0.9799281094539757
+    ],
+    "geometric_mean_ratio": 0.9389480919669234,
+    "bootstrap95": [
+      0.8601859115018972,
+      0.9897839662990565
+    ],
+    "classification": "improved"
+  },
+  "first_with_load": {
+    "paired_ratios": [
+      0.9802267198464676,
+      0.9739595547910044,
+      0.9698244964652406,
+      0.7885449561959347,
+      1.009558426387937,
+      0.982743471073163
+    ],
+    "geometric_mean_ratio": 0.9476757814266352,
+    "bootstrap95": [
+      0.8779906102957128,
+      0.9919562020953399
+    ],
+    "classification": "improved"
+  },
+  "timing": {
+    "4": {
+      "processes": 6,
+      "first_seconds": 6.972825700067915,
+      "warm_seconds": 6.361842049984261,
+      "init_seconds": 0.7468637000420131,
+      "first_with_ready_init_seconds": 8.118182750127744,
+      "warm_provider_misses": 5665.0,
+      "warm_cache_hits": 2761.0,
+      "positions": 15940,
+      "serialized_bytes": 77913,
+      "native_rss_mib": 76.23046875,
+      "native_private_commit_mib": 19.40234375,
+      "native_peak_rss_mib": 76.55078125,
+      "final_entries": 604.0,
+      "final_payload_bytes": 4137293.0
+    },
+    "8": {
+      "processes": 6,
+      "first_seconds": 6.7473949999548495,
+      "warm_seconds": 6.198298649978824,
+      "init_seconds": 0.7478871500352398,
+      "first_with_ready_init_seconds": 7.898695949988905,
+      "warm_provider_misses": 5266.0,
+      "warm_cache_hits": 3160.0,
+      "positions": 15940,
+      "serialized_bytes": 77913,
+      "native_rss_mib": 79.65234375,
+      "native_private_commit_mib": 22.81640625,
+      "native_peak_rss_mib": 80.578125,
+      "final_entries": 1024.0,
+      "final_payload_bytes": 7590767.0
+    },
+    "bpe": {
+      "processes": 3,
+      "first_seconds": 0.04764680005609989,
+      "warm_seconds": 0.04936890001408756,
+      "init_seconds": 8.00006091594696e-07,
+      "first_with_ready_init_seconds": 0.4424847000045702,
+      "warm_provider_misses": null,
+      "warm_cache_hits": null,
+      "positions": 18310,
+      "serialized_bytes": 73240,
+      "native_rss_mib": 7.2734375,
+      "native_private_commit_mib": 4.4296875,
+      "native_peak_rss_mib": 7.86328125,
+      "final_entries": null,
+      "final_payload_bytes": null
+    }
+  },
+  "miss_pairs": [
+    {
+      "run": 0,
+      "four": 5665,
+      "eight": 5266,
+      "delta": -399,
+      "ratio": 0.9295675198587819
+    },
+    {
+      "run": 1,
+      "four": 5665,
+      "eight": 5266,
+      "delta": -399,
+      "ratio": 0.9295675198587819
+    },
+    {
+      "run": 2,
+      "four": 5665,
+      "eight": 5266,
+      "delta": -399,
+      "ratio": 0.9295675198587819
+    },
+    {
+      "run": 3,
+      "four": 5665,
+      "eight": 5266,
+      "delta": -399,
+      "ratio": 0.9295675198587819
+    },
+    {
+      "run": 4,
+      "four": 5665,
+      "eight": 5266,
+      "delta": -399,
+      "ratio": 0.9295675198587819
+    },
+    {
+      "run": 5,
+      "four": 5665,
+      "eight": 5266,
+      "delta": -399,
+      "ratio": 0.9295675198587819
+    }
+  ],
+  "miss_lower_all_pairs": true,
+  "memory_pairs": [
+    {
+      "run": 0,
+      "delta_mib_eight_minus_four": {
+        "rss_mib": 1.60546875,
+        "private_commit_mib": 1.05078125,
+        "peak_rss_mib": 3.91015625,
+        "peak_private_commit_mib": 3.68359375
+      }
+    },
+    {
+      "run": 1,
+      "delta_mib_eight_minus_four": {
+        "rss_mib": 5.06640625,
+        "private_commit_mib": 5.15234375,
+        "peak_rss_mib": 4.38671875,
+        "peak_private_commit_mib": 4.65234375
+      }
+    },
+    {
+      "run": 2,
+      "delta_mib_eight_minus_four": {
+        "rss_mib": 3.68359375,
+        "private_commit_mib": 4.00390625,
+        "peak_rss_mib": 3.84765625,
+        "peak_private_commit_mib": 4.015625
+      }
+    },
+    {
+      "run": 3,
+      "delta_mib_eight_minus_four": {
+        "rss_mib": 4.4765625,
+        "private_commit_mib": 4.734375,
+        "peak_rss_mib": 4.3359375,
+        "peak_private_commit_mib": 4.25390625
+      }
+    },
+    {
+      "run": 4,
+      "delta_mib_eight_minus_four": {
+        "rss_mib": 2.58203125,
+        "private_commit_mib": 2.3671875,
+        "peak_rss_mib": 3.77734375,
+        "peak_private_commit_mib": 3.92578125
+      }
+    },
+    {
+      "run": 5,
+      "delta_mib_eight_minus_four": {
+        "rss_mib": 4.0390625,
+        "private_commit_mib": 3.96484375,
+        "peak_rss_mib": 4.0390625,
+        "peak_private_commit_mib": 3.96484375
+      }
+    }
+  ],
+  "memory_paired_median_delta_mib": {
+    "rss_mib": 3.861328125,
+    "private_commit_mib": 3.984375,
+    "peak_rss_mib": 3.974609375,
+    "peak_private_commit_mib": 3.990234375
+  },
+  "diagnostics": {
+    "4": {
+      "processes": [
+        {
+          "run": 0,
+          "warm_counters": {
+            "cache_evictions": 3220,
+            "cache_insertions": 5665,
+            "final_paths": 19795,
+            "hypotheses_before_filter": 20893,
+            "native_analyses": 17288,
+            "oversize_skips": 0,
+            "prepared_fast_hits": 2761,
+            "provider_misses": 5665,
+            "replay_allowed_entries": 0,
+            "replay_analyses": 20031,
+            "replay_expansions": 0,
+            "replay_replay_steps": 41947,
+            "replay_rule_attempts": 41947,
+            "replay_rule_passes": 40806,
+            "replay_seed_entries": 0,
+            "replay_visited": 0,
+            "search_allowed_entries": 25900,
+            "search_analyses": 17288,
+            "search_expansions": 179293,
+            "search_replay_steps": 0,
+            "search_rule_attempts": 1301854,
+            "search_rule_passes": 153625,
+            "search_seed_entries": 53063,
+            "search_visited": 179293,
+            "serialized_hits": 0
+          },
+          "perpass_provider_misses": [
+            5704,
+            5665,
+            5665,
+            5665
+          ],
+          "evictions": [
+            {
+              "label": "first84",
+              "phase1_direct": 2890,
+              "total_inferred": 5100,
+              "phase2_inferred": 2210
+            },
+            {
+              "label": "repeat1",
+              "phase1_direct": 3220,
+              "total_inferred": 5665,
+              "phase2_inferred": 2445
+            },
+            {
+              "label": "repeat2",
+              "phase1_direct": 3220,
+              "total_inferred": 5665,
+              "phase2_inferred": 2445
+            },
+            {
+              "label": "repeat3",
+              "phase1_direct": 3220,
+              "total_inferred": 5665,
+              "phase2_inferred": 2445
+            }
+          ]
+        },
+        {
+          "run": 1,
+          "warm_counters": {
+            "cache_evictions": 3220,
+            "cache_insertions": 5665,
+            "final_paths": 19795,
+            "hypotheses_before_filter": 20893,
+            "native_analyses": 17288,
+            "oversize_skips": 0,
+            "prepared_fast_hits": 2761,
+            "provider_misses": 5665,
+            "replay_allowed_entries": 0,
+            "replay_analyses": 20031,
+            "replay_expansions": 0,
+            "replay_replay_steps": 41947,
+            "replay_rule_attempts": 41947,
+            "replay_rule_passes": 40806,
+            "replay_seed_entries": 0,
+            "replay_visited": 0,
+            "search_allowed_entries": 25900,
+            "search_analyses": 17288,
+            "search_expansions": 179293,
+            "search_replay_steps": 0,
+            "search_rule_attempts": 1301854,
+            "search_rule_passes": 153625,
+            "search_seed_entries": 53063,
+            "search_visited": 179293,
+            "serialized_hits": 0
+          },
+          "perpass_provider_misses": [
+            5704,
+            5665,
+            5665,
+            5665
+          ],
+          "evictions": [
+            {
+              "label": "first84",
+              "phase1_direct": 2890,
+              "total_inferred": 5100,
+              "phase2_inferred": 2210
+            },
+            {
+              "label": "repeat1",
+              "phase1_direct": 3220,
+              "total_inferred": 5665,
+              "phase2_inferred": 2445
+            },
+            {
+              "label": "repeat2",
+              "phase1_direct": 3220,
+              "total_inferred": 5665,
+              "phase2_inferred": 2445
+            },
+            {
+              "label": "repeat3",
+              "phase1_direct": 3220,
+              "total_inferred": 5665,
+              "phase2_inferred": 2445
+            }
+          ]
+        },
+        {
+          "run": 2,
+          "warm_counters": {
+            "cache_evictions": 3220,
+            "cache_insertions": 5665,
+            "final_paths": 19795,
+            "hypotheses_before_filter": 20893,
+            "native_analyses": 17288,
+            "oversize_skips": 0,
+            "prepared_fast_hits": 2761,
+            "provider_misses": 5665,
+            "replay_allowed_entries": 0,
+            "replay_analyses": 20031,
+            "replay_expansions": 0,
+            "replay_replay_steps": 41947,
+            "replay_rule_attempts": 41947,
+            "replay_rule_passes": 40806,
+            "replay_seed_entries": 0,
+            "replay_visited": 0,
+            "search_allowed_entries": 25900,
+            "search_analyses": 17288,
+            "search_expansions": 179293,
+            "search_replay_steps": 0,
+            "search_rule_attempts": 1301854,
+            "search_rule_passes": 153625,
+            "search_seed_entries": 53063,
+            "search_visited": 179293,
+            "serialized_hits": 0
+          },
+          "perpass_provider_misses": [
+            5704,
+            5665,
+            5665,
+            5665
+          ],
+          "evictions": [
+            {
+              "label": "first84",
+              "phase1_direct": 2890,
+              "total_inferred": 5100,
+              "phase2_inferred": 2210
+            },
+            {
+              "label": "repeat1",
+              "phase1_direct": 3220,
+              "total_inferred": 5665,
+              "phase2_inferred": 2445
+            },
+            {
+              "label": "repeat2",
+              "phase1_direct": 3220,
+              "total_inferred": 5665,
+              "phase2_inferred": 2445
+            },
+            {
+              "label": "repeat3",
+              "phase1_direct": 3220,
+              "total_inferred": 5665,
+              "phase2_inferred": 2445
+            }
+          ]
+        }
+      ],
+      "warm_counters_process_median": {
+        "cache_evictions": 3220,
+        "cache_insertions": 5665,
+        "final_paths": 19795,
+        "hypotheses_before_filter": 20893,
+        "native_analyses": 17288,
+        "oversize_skips": 0,
+        "prepared_fast_hits": 2761,
+        "provider_misses": 5665,
+        "replay_allowed_entries": 0,
+        "replay_analyses": 20031,
+        "replay_expansions": 0,
+        "replay_replay_steps": 41947,
+        "replay_rule_attempts": 41947,
+        "replay_rule_passes": 40806,
+        "replay_seed_entries": 0,
+        "replay_visited": 0,
+        "search_allowed_entries": 25900,
+        "search_analyses": 17288,
+        "search_expansions": 179293,
+        "search_replay_steps": 0,
+        "search_rule_attempts": 1301854,
+        "search_rule_passes": 153625,
+        "search_seed_entries": 53063,
+        "search_visited": 179293,
+        "serialized_hits": 0
+      }
+    },
+    "8": {
+      "processes": [
+        {
+          "run": 0,
+          "warm_counters": {
+            "cache_evictions": 5266,
+            "cache_insertions": 5266,
+            "final_paths": 18458,
+            "hypotheses_before_filter": 19531,
+            "native_analyses": 16036,
+            "oversize_skips": 0,
+            "prepared_fast_hits": 3160,
+            "provider_misses": 5266,
+            "replay_allowed_entries": 0,
+            "replay_analyses": 18690,
+            "replay_expansions": 0,
+            "replay_replay_steps": 40166,
+            "replay_rule_attempts": 40166,
+            "replay_rule_passes": 39063,
+            "replay_seed_entries": 0,
+            "replay_visited": 0,
+            "search_allowed_entries": 24020,
+            "search_analyses": 16036,
+            "search_expansions": 169750,
+            "search_replay_steps": 0,
+            "search_rule_attempts": 1243195,
+            "search_rule_passes": 145976,
+            "search_seed_entries": 49239,
+            "search_visited": 169750,
+            "serialized_hits": 0
+          },
+          "perpass_provider_misses": [
+            5355,
+            5266,
+            5266,
+            5266
+          ],
+          "evictions": [
+            {
+              "label": "first84",
+              "phase1_direct": 4331,
+              "total_inferred": 4331,
+              "phase2_inferred": 0
+            },
+            {
+              "label": "repeat1",
+              "phase1_direct": 5266,
+              "total_inferred": 5266,
+              "phase2_inferred": 0
+            },
+            {
+              "label": "repeat2",
+              "phase1_direct": 5266,
+              "total_inferred": 5266,
+              "phase2_inferred": 0
+            },
+            {
+              "label": "repeat3",
+              "phase1_direct": 5266,
+              "total_inferred": 5266,
+              "phase2_inferred": 0
+            }
+          ]
+        },
+        {
+          "run": 1,
+          "warm_counters": {
+            "cache_evictions": 5266,
+            "cache_insertions": 5266,
+            "final_paths": 18458,
+            "hypotheses_before_filter": 19531,
+            "native_analyses": 16036,
+            "oversize_skips": 0,
+            "prepared_fast_hits": 3160,
+            "provider_misses": 5266,
+            "replay_allowed_entries": 0,
+            "replay_analyses": 18690,
+            "replay_expansions": 0,
+            "replay_replay_steps": 40166,
+            "replay_rule_attempts": 40166,
+            "replay_rule_passes": 39063,
+            "replay_seed_entries": 0,
+            "replay_visited": 0,
+            "search_allowed_entries": 24020,
+            "search_analyses": 16036,
+            "search_expansions": 169750,
+            "search_replay_steps": 0,
+            "search_rule_attempts": 1243195,
+            "search_rule_passes": 145976,
+            "search_seed_entries": 49239,
+            "search_visited": 169750,
+            "serialized_hits": 0
+          },
+          "perpass_provider_misses": [
+            5355,
+            5266,
+            5266,
+            5266
+          ],
+          "evictions": [
+            {
+              "label": "first84",
+              "phase1_direct": 4331,
+              "total_inferred": 4331,
+              "phase2_inferred": 0
+            },
+            {
+              "label": "repeat1",
+              "phase1_direct": 5266,
+              "total_inferred": 5266,
+              "phase2_inferred": 0
+            },
+            {
+              "label": "repeat2",
+              "phase1_direct": 5266,
+              "total_inferred": 5266,
+              "phase2_inferred": 0
+            },
+            {
+              "label": "repeat3",
+              "phase1_direct": 5266,
+              "total_inferred": 5266,
+              "phase2_inferred": 0
+            }
+          ]
+        },
+        {
+          "run": 2,
+          "warm_counters": {
+            "cache_evictions": 5266,
+            "cache_insertions": 5266,
+            "final_paths": 18458,
+            "hypotheses_before_filter": 19531,
+            "native_analyses": 16036,
+            "oversize_skips": 0,
+            "prepared_fast_hits": 3160,
+            "provider_misses": 5266,
+            "replay_allowed_entries": 0,
+            "replay_analyses": 18690,
+            "replay_expansions": 0,
+            "replay_replay_steps": 40166,
+            "replay_rule_attempts": 40166,
+            "replay_rule_passes": 39063,
+            "replay_seed_entries": 0,
+            "replay_visited": 0,
+            "search_allowed_entries": 24020,
+            "search_analyses": 16036,
+            "search_expansions": 169750,
+            "search_replay_steps": 0,
+            "search_rule_attempts": 1243195,
+            "search_rule_passes": 145976,
+            "search_seed_entries": 49239,
+            "search_visited": 169750,
+            "serialized_hits": 0
+          },
+          "perpass_provider_misses": [
+            5355,
+            5266,
+            5266,
+            5266
+          ],
+          "evictions": [
+            {
+              "label": "first84",
+              "phase1_direct": 4331,
+              "total_inferred": 4331,
+              "phase2_inferred": 0
+            },
+            {
+              "label": "repeat1",
+              "phase1_direct": 5266,
+              "total_inferred": 5266,
+              "phase2_inferred": 0
+            },
+            {
+              "label": "repeat2",
+              "phase1_direct": 5266,
+              "total_inferred": 5266,
+              "phase2_inferred": 0
+            },
+            {
+              "label": "repeat3",
+              "phase1_direct": 5266,
+              "total_inferred": 5266,
+              "phase2_inferred": 0
+            }
+          ]
+        }
+      ],
+      "warm_counters_process_median": {
+        "cache_evictions": 5266,
+        "cache_insertions": 5266,
+        "final_paths": 18458,
+        "hypotheses_before_filter": 19531,
+        "native_analyses": 16036,
+        "oversize_skips": 0,
+        "prepared_fast_hits": 3160,
+        "provider_misses": 5266,
+        "replay_allowed_entries": 0,
+        "replay_analyses": 18690,
+        "replay_expansions": 0,
+        "replay_replay_steps": 40166,
+        "replay_rule_attempts": 40166,
+        "replay_rule_passes": 39063,
+        "replay_seed_entries": 0,
+        "replay_visited": 0,
+        "search_allowed_entries": 24020,
+        "search_analyses": 16036,
+        "search_expansions": 169750,
+        "search_replay_steps": 0,
+        "search_rule_attempts": 1243195,
+        "search_rule_passes": 145976,
+        "search_seed_entries": 49239,
+        "search_visited": 169750,
+        "serialized_hits": 0
+      }
+    }
+  },
+  "diagnostic_profile_checks": 24,
+  "behavior_validation": {
+    "encode_only_wire_checks": 2084,
+    "encode_only_id_checks": 2084,
+    "exact_full_audits": 484,
+    "exact_physical_id_documents": 2084,
+    "exact_wire_documents": 2084,
+    "utf8_roundtrips": 2084,
+    "exact_unfuse_documents": 2084,
+    "full_smoke_analysis_checks": 48,
+    "extra_cache_audits": 56
+  },
+  "cache_validation": {
+    "exact_cross_context_audits": 518,
+    "clear_then_audit": 7,
+    "entry_limit_id_checks": 1100,
+    "eight_mib_entry_limit_id_checks": 1100
+  },
+  "public_default_changed": false,
+  "search_algorithm_changed": false,
+  "intrinsic_search_speedup_demonstrated": false,
+  "compact_four_mib_benefit_demonstrated": false,
+  "research_baseline_unchanged": "P107-20260923",
+  "memory_candidate_unchanged": "P111-20260923",
+  "bpe_overall_superiority_demonstrated": false,
+  "closed_test_used": false,
+  "new_independent_accuracy_claim": false,
+  "next_action": "Review P114 with Muhalif/user; await direction. No automatic P115."
+}

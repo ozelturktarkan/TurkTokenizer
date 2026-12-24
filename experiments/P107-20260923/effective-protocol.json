@@ -1,0 +1,13 @@
+{
+  "stage": "P107",
+  "baseline": "P106",
+  "created_utc": "2026-09-23T03:36:23.151106+00:00",
+  "hypothesis": "Allocation-free last_vowel scan restricted to ASCII and precomposed Turkish letters. Entire string must be accepted; all other Unicode uses the original normalization and scan. No changes to public phonetic, Unicode14 data, rules, candidates, scores, IDs or f32.",
+  "changed_sources": [
+    "lib.rs",
+    "surface.rs"
+  ],
+  "validation": "Every Unicode scalar alone and between Turkish letters; every accepted alphabet pair; combining marks, Greek sigma, Hangul, randomized mixtures. Diagnostic binary checks every last_vowel call against the original expression on 2084 frozen documents and raw/budget/edge gold; regular 484 full audits, cache, SendSync, probabilities. TEST closed.",
+  "timing": "3 fresh serial rotated P106/P107/BPE processes, 14 first+20 warm. 84 panel first/repeat 3 paired processes. Original scripts and timing boundaries reused; OS cache not flushed; no retraining.",
+  "continuation": "One explicitly authorized experiment only. Completion controller enabled=false; exact manual_experiment allowlist grants this run only; dispatch disabled. Report and await user."
+}

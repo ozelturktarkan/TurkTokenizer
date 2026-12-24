@@ -1,0 +1,275 @@
+{
+  "stage": "P90",
+  "status": "COMPLETE",
+  "engineering": "DIAGNOSTIC_PASS",
+  "created_utc": "2026-09-16T22:02:07.626758+00:00",
+  "control": {
+    "status": "PASS",
+    "results": {
+      "p88_original": {
+        "warm_rpc": 0.08909930000663735,
+        "warm_phases": [
+          0.0008805,
+          0.01614,
+          0.0509242,
+          0.0076893,
+          0.0023593
+        ],
+        "cold_rpc": 1.9249268000130542,
+        "processes": 3,
+        "warm_samples": 9
+      },
+      "p88_rebuilt": {
+        "warm_rpc": 0.08778000000165775,
+        "warm_phases": [
+          0.000858,
+          0.0160165,
+          0.0503203,
+          0.0078728,
+          0.002303
+        ],
+        "cold_rpc": 1.9266075000050478,
+        "processes": 3,
+        "warm_samples": 9
+      },
+      "p89": {
+        "warm_rpc": 0.11358290002681315,
+        "warm_phases": [
+          0.0011963,
+          0.0209094,
+          0.0660637,
+          0.0102899,
+          0.0030099
+        ],
+        "cold_rpc": 0.6368769000109751,
+        "processes": 3,
+        "warm_samples": 9
+      }
+    },
+    "interpretation": "Rebuilt P88 uses P90 documented rustc flags; this control measures a discrepancy, does not identify its cause by itself."
+  },
+  "steady": {
+    "status": "PASS",
+    "results": {
+      "p88_default": {
+        "early_warm": 0.08658780000405386,
+        "steady_warm": 0.08341974999348167,
+        "steady_phases": [
+          0.0007983,
+          0.0154628,
+          0.04828885,
+          0.0072913000000000006,
+          0.00219885
+        ],
+        "affinity": [
+          {
+            "allowed_mask": 65535,
+            "system_mask": 65535,
+            "fixed_mask": null
+          },
+          {
+            "allowed_mask": 65535,
+            "system_mask": 65535,
+            "fixed_mask": null
+          },
+          {
+            "allowed_mask": 65535,
+            "system_mask": 65535,
+            "fixed_mask": null
+          }
+        ]
+      },
+      "p89_default": {
+        "early_warm": 0.11225969999213703,
+        "steady_warm": 0.08430965000297874,
+        "steady_phases": [
+          0.0008003999999999999,
+          0.01554105,
+          0.04880935,
+          0.00715075,
+          0.00214395
+        ],
+        "affinity": [
+          {
+            "allowed_mask": 65535,
+            "system_mask": 65535,
+            "fixed_mask": null
+          },
+          {
+            "allowed_mask": 65535,
+            "system_mask": 65535,
+            "fixed_mask": null
+          },
+          {
+            "allowed_mask": 65535,
+            "system_mask": 65535,
+            "fixed_mask": null
+          }
+        ]
+      },
+      "p88_fixed": {
+        "early_warm": 0.11155349999899045,
+        "steady_warm": 0.11070909998670686,
+        "steady_phases": [
+          0.00112995,
+          0.020926800000000002,
+          0.0651901,
+          0.009977699999999999,
+          0.0030068
+        ],
+        "affinity": [
+          {
+            "allowed_mask": 65535,
+            "system_mask": 65535,
+            "fixed_mask": 1
+          },
+          {
+            "allowed_mask": 65535,
+            "system_mask": 65535,
+            "fixed_mask": 1
+          },
+          {
+            "allowed_mask": 65535,
+            "system_mask": 65535,
+            "fixed_mask": 1
+          }
+        ]
+      },
+      "p89_fixed": {
+        "early_warm": 0.11024030001135543,
+        "steady_warm": 0.11020335000648629,
+        "steady_phases": [
+          0.00114395,
+          0.020864300000000002,
+          0.06504090000000001,
+          0.009827800000000001,
+          0.0028958
+        ],
+        "affinity": [
+          {
+            "allowed_mask": 65535,
+            "system_mask": 65535,
+            "fixed_mask": 1
+          },
+          {
+            "allowed_mask": 65535,
+            "system_mask": 65535,
+            "fixed_mask": 1
+          },
+          {
+            "allowed_mask": 65535,
+            "system_mask": 65535,
+            "fixed_mask": 1
+          }
+        ]
+      }
+    },
+    "note": "Additional diagnosis for systematic warm difference; native child affinity only. Does not change user-wide power settings or previous benchmark results."
+  },
+  "profile_last_warm": [
+    {
+      "calls": 519,
+      "name": "candidate_cache_parse",
+      "seconds": 0.0204892
+    },
+    {
+      "calls": 0,
+      "name": "candidate_provider",
+      "seconds": 0.0
+    },
+    {
+      "calls": 0,
+      "name": "candidate_serialization",
+      "seconds": 0.0
+    },
+    {
+      "calls": 519,
+      "name": "candidate_build",
+      "seconds": 0.0257296
+    },
+    {
+      "calls": 1482,
+      "name": "codec_encodable",
+      "seconds": 0.0084168
+    },
+    {
+      "calls": 519,
+      "name": "ranking",
+      "seconds": 0.0351893
+    },
+    {
+      "calls": 519,
+      "name": "context_prepare",
+      "seconds": 0.0124555
+    },
+    {
+      "calls": 2326,
+      "name": "canonical_path_parse",
+      "seconds": 0.0019431
+    },
+    {
+      "calls": 1439,
+      "name": "feature_extract",
+      "seconds": 0.0162493
+    },
+    {
+      "calls": 1439,
+      "name": "descriptor_build",
+      "seconds": 0.0050499
+    },
+    {
+      "calls": 1439,
+      "name": "local_crc",
+      "seconds": 0.0017346
+    },
+    {
+      "calls": 1439,
+      "name": "context_crc",
+      "seconds": 0.0040663
+    },
+    {
+      "calls": 1439,
+      "name": "feature_sort_unique",
+      "seconds": 0.0042356
+    },
+    {
+      "calls": 1439,
+      "name": "weight_lookup_sum",
+      "seconds": 0.000887
+    },
+    {
+      "calls": 449,
+      "name": "competition_evidence",
+      "seconds": 0.0022914
+    },
+    {
+      "calls": 519,
+      "name": "gate",
+      "seconds": 0.0081283
+    },
+    {
+      "calls": 356,
+      "name": "encode_path",
+      "seconds": 0.0017213
+    },
+    {
+      "calls": 370,
+      "name": "decode",
+      "seconds": 0.000424
+    },
+    {
+      "calls": 793,
+      "name": "physical_bpe",
+      "seconds": 0.0008536
+    }
+  ],
+  "public_default_changed": false,
+  "production_binary_changed": false,
+  "bpe_overall_superiority_demonstrated": false,
+  "new_independent_accuracy_claim": false,
+  "closed_test_used": false,
+  "next_experiment_status": "WAITING_FOR_EXPLICIT_USER_SCOPE_APPROVAL",
+  "review_rejections": 2,
+  "automation_status": "PAUSED",
+  "interpretation": "P88 rebuild matches original. P89 early warm gap disappears with sustained repeats and on same fixed CPU. Exact scheduler/power/allocator cause not identified. Original P89 short-window result retained."
+}

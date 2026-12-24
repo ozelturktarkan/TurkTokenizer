@@ -1,0 +1,6459 @@
+{
+  "phase": "P381",
+  "archive_only": true,
+  "agent_draft": true,
+  "development_only": true,
+  "independent_human_review": false,
+  "production_changed": false,
+  "source_changes": 0,
+  "training_applied": false,
+  "a1_contract_id": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "groups": {
+    "bolumunu": [
+      "1.8.27/6",
+      "1.15.137/5",
+      "1.15.141/6",
+      "2.1.1128/3",
+      "2.1.3672/2",
+      "2.1.3768/8",
+      "2.1.4349/4",
+      "2.1.4442/4",
+      "2.1.4829/5",
+      "2.1.4856/5",
+      "2.1.4866/5",
+      "2.1.4890/12",
+      "2.1.5291/17",
+      "2.1.5579/5",
+      "2.1.5663/18",
+      "2.1.5977/5",
+      "3.25.70/20",
+      "3.93.40/11",
+      "3.135.68/7",
+      "3.146.18/11",
+      "3.158.18/14",
+      "3.171.36/4",
+      "3.267.25/31",
+      "3.321.36/35",
+      "3.350.10/7",
+      "3.350.10/15"
+    ],
+    "long_bir": [
+      "2.1.1128/3",
+      "2.1.3672/2",
+      "2.1.4349/4",
+      "2.1.4442/4",
+      "2.1.4829/5",
+      "2.1.4856/5",
+      "2.1.5291/17",
+      "2.1.5579/5",
+      "2.1.5663/18",
+      "3.158.18/14",
+      "3.350.10/7",
+      "3.350.10/15"
+    ],
+    "long_gen": [
+      "2.1.1128/3",
+      "2.1.3672/2",
+      "2.1.4349/4",
+      "2.1.4442/4",
+      "2.1.5291/17",
+      "3.158.18/14"
+    ],
+    "focus": [
+      "1.8.27/6",
+      "3.93.40/11",
+      "3.146.18/11",
+      "3.267.25/31"
+    ],
+    "doc": [
+      "2.1.1128/3",
+      "2.1.3672/2",
+      "2.1.3768/8",
+      "2.1.4349/4",
+      "2.1.4442/4",
+      "2.1.4829/5",
+      "2.1.4856/5",
+      "2.1.4866/5",
+      "2.1.4890/12",
+      "2.1.5291/17",
+      "2.1.5579/5",
+      "2.1.5663/18",
+      "2.1.5977/5"
+    ],
+    "control": [
+      "3.350.10/7",
+      "3.350.10/15"
+    ],
+    "other": [
+      "1.15.137/5",
+      "1.15.141/6",
+      "2.1.3768/8",
+      "2.1.4829/5",
+      "2.1.4856/5",
+      "2.1.4866/5",
+      "2.1.4890/12",
+      "2.1.5579/5",
+      "2.1.5663/18",
+      "2.1.5977/5",
+      "3.25.70/20",
+      "3.135.68/7",
+      "3.158.18/14",
+      "3.171.36/4",
+      "3.321.36/35",
+      "3.350.10/7",
+      "3.350.10/15"
+    ],
+    "prior": [
+      "2.1.1128/3",
+      "2.1.3672/2",
+      "2.1.4349/4",
+      "2.1.4442/4",
+      "2.1.5291/17"
+    ],
+    "important": [
+      "3.93.40/11"
+    ],
+    "big": [
+      "1.8.27/6",
+      "3.146.18/11",
+      "3.267.25/31"
+    ],
+    "p2": [
+      "3.93.40/11"
+    ],
+    "p3": [
+      "1.8.27/6",
+      "1.15.137/5",
+      "1.15.141/6",
+      "2.1.1128/3",
+      "2.1.3672/2",
+      "2.1.3768/8",
+      "2.1.4349/4",
+      "2.1.4442/4",
+      "2.1.4829/5",
+      "2.1.4856/5",
+      "2.1.4866/5",
+      "2.1.4890/12",
+      "2.1.5291/17",
+      "2.1.5579/5",
+      "2.1.5663/18",
+      "2.1.5977/5",
+      "3.25.70/20",
+      "3.135.68/7",
+      "3.146.18/11",
+      "3.158.18/14",
+      "3.171.36/4",
+      "3.267.25/31",
+      "3.321.36/35",
+      "3.350.10/7",
+      "3.350.10/15"
+    ],
+    "purpose": [
+      "2.1.1128/3",
+      "2.1.4349/4",
+      "2.1.4442/4"
+    ],
+    "infinitive": [
+      "1.15.137/5",
+      "2.1.1128/3",
+      "2.1.3672/2",
+      "2.1.4349/4",
+      "2.1.4442/4"
+    ],
+    "adverb": [
+      "2.1.5291/17"
+    ]
+  },
+  "criteria": {
+    "bolumunu": "Türkçe küçük harfle bölümünü",
+    "long_bir": "Bir bölümünü bitişik sözcük dizisi",
+    "long_gen": "İlgi ekli sözcük + bir + bölümünü",
+    "focus": "Hemen solda önemli veya büyük bulunan bölümünü",
+    "doc": "2.1 belgesinde bölümünü",
+    "other": "P380 ve P381 hedefleri dışında kalan bölümünü konumları",
+    "p2": "Bölümünü için kaynakta P2sg",
+    "p3": "Bölümünü için kaynakta P3sg",
+    "purpose": "Bölümünü, ardından -mak/-mek ile biten sözcük ve için",
+    "infinitive": "Bölümünü ardından P15 içinde Inf1 içeren etiket",
+    "adverb": "Bölümünü ardından P15 etiketinde +Adv içeren sözcük",
+    "prior": "2.1 belgesinde hemen solda kaynakta +Gen işaretli sözcük ve bir bulunan bölümünü",
+    "control": "Hemen önce daha büyük bir dizisi bulunan bölümünü",
+    "important": "Önemli bölümünü",
+    "big": "Büyük bölümünü"
+  },
+  "prior_targets": [
+    "2.1.1128/3",
+    "2.1.3672/2",
+    "2.1.4349/4",
+    "2.1.4442/4",
+    "2.1.5291/17"
+  ],
+  "accusative_objects": [
+    "1.8.27/6",
+    "3.93.40/11",
+    "3.146.18/11",
+    "3.267.25/31"
+  ],
+  "possessive_heads": [
+    "1.8.27/6",
+    "3.93.40/11",
+    "3.146.18/11",
+    "3.267.25/31"
+  ],
+  "contextual_readings": [
+    "3.93.40/2",
+    "3.267.25/39",
+    "3.267.25/42"
+  ],
+  "gap_types": {
+    "ROOT_POS_GAP": [
+      "3.93.40/1"
+    ]
+  },
+  "context_notes": [
+    {
+      "position": "1.8.27/0",
+      "raw": "Romanlarından",
+      "source": "roman+Noun+A3pl+P3sg+Abl",
+      "source_candidates": [
+        "Roman+Noun+Prop+A3pl+P3sg+Abl",
+        "roman+Noun+A3pl+P2sg+Abl",
+        "roman+Noun+A3pl+P3pl+Abl",
+        "roman+Noun+A3pl+P3sg+Abl",
+        "roman+Noun+A3sg+P3pl+Abl"
+      ],
+      "source_line": 47917,
+      "gap_line": null,
+      "gap": null,
+      "paths": [
+        {
+          "word": "Romanlarından",
+          "key": "[\"roman\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            47094,
+            224123,
+            223527
+          ],
+          "surfaces": [
+            "Roman",
+            "ları",
+            "ndan"
+          ]
+        },
+        {
+          "word": "Romanlarından",
+          "key": "[\"roman\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            47094,
+            222970,
+            224041,
+            223515
+          ],
+          "surfaces": [
+            "Roman",
+            "lar",
+            "ın",
+            "dan"
+          ]
+        },
+        {
+          "word": "Romanlarından",
+          "key": "[\"roman\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            47094,
+            222970,
+            224134,
+            223527
+          ],
+          "surfaces": [
+            "Roman",
+            "lar",
+            "ı",
+            "ndan"
+          ]
+        },
+        {
+          "word": "Romanlarından",
+          "key": "[\"roman\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            47094,
+            222970,
+            224054,
+            223527
+          ],
+          "surfaces": [
+            "Roman",
+            "lar",
+            "ı",
+            "ndan"
+          ]
+        },
+        {
+          "word": "Romanlarından",
+          "key": "[\"roman\",\"PROPN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"PROPN\"]",
+          "ids": [
+            101513,
+            222970,
+            224054,
+            223527
+          ],
+          "surfaces": [
+            "Roman",
+            "lar",
+            "ı",
+            "ndan"
+          ]
+        },
+        {
+          "word": "Romanlarından",
+          "key": "[\"roman\",\"PROPN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ABL\",\"-\"]],\"PROPN\"]",
+          "ids": [
+            101513,
+            222970,
+            224134,
+            223527
+          ],
+          "surfaces": [
+            "Roman",
+            "lar",
+            "ı",
+            "ndan"
+          ]
+        },
+        {
+          "word": "Romanlarından",
+          "key": "[\"roman\",\"PROPN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"PROPN\"]",
+          "ids": [
+            316896,
+            222970,
+            224041,
+            223515
+          ],
+          "surfaces": [
+            "Roman",
+            "lar",
+            "ın",
+            "dan"
+          ]
+        },
+        {
+          "word": "Romanlarından",
+          "key": "[\"roman\",\"PROPN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"PROPN\"]",
+          "ids": [
+            316896,
+            222970,
+            224054,
+            223527
+          ],
+          "surfaces": [
+            "Roman",
+            "lar",
+            "ı",
+            "ndan"
+          ]
+        },
+        {
+          "word": "Romanlarından",
+          "key": "[\"roman\",\"PROPN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ABL\",\"-\"]],\"PROPN\"]",
+          "ids": [
+            316896,
+            222970,
+            224134,
+            223527
+          ],
+          "surfaces": [
+            "Roman",
+            "lar",
+            "ı",
+            "ndan"
+          ]
+        },
+        {
+          "word": "Romanlarından",
+          "key": "[\"roman\",\"PROPN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"PROPN\"]",
+          "ids": [
+            101513,
+            222970,
+            224041,
+            223515
+          ],
+          "surfaces": [
+            "Roman",
+            "lar",
+            "ın",
+            "dan"
+          ]
+        },
+        {
+          "word": "Romanlarından",
+          "key": "[\"roman\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            316896,
+            223566,
+            223260,
+            224041,
+            223515
+          ],
+          "surfaces": [
+            "Roman",
+            "la",
+            "r",
+            "ın",
+            "dan"
+          ]
+        },
+        {
+          "word": "Romanlarından",
+          "key": "[\"roman\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            316896,
+            223566,
+            223260,
+            224041,
+            223515
+          ],
+          "surfaces": [
+            "Roman",
+            "la",
+            "r",
+            "ın",
+            "dan"
+          ]
+        },
+        {
+          "word": "Romanlarından",
+          "key": "[\"roman\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            47094,
+            223566,
+            223260,
+            224054,
+            223527
+          ],
+          "surfaces": [
+            "Roman",
+            "la",
+            "r",
+            "ı",
+            "ndan"
+          ]
+        },
+        {
+          "word": "Romanlarından",
+          "key": "[\"roman\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            47094,
+            223566,
+            223260,
+            224054,
+            223527
+          ],
+          "surfaces": [
+            "Roman",
+            "la",
+            "r",
+            "ı",
+            "ndan"
+          ]
+        },
+        {
+          "word": "Romanlarından",
+          "key": "[\"roman\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            316896,
+            223566,
+            223260,
+            224054,
+            223527
+          ],
+          "surfaces": [
+            "Roman",
+            "la",
+            "r",
+            "ı",
+            "ndan"
+          ]
+        },
+        {
+          "word": "Romanlarından",
+          "key": "[\"roman\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            316896,
+            223566,
+            223260,
+            224054,
+            223527
+          ],
+          "surfaces": [
+            "Roman",
+            "la",
+            "r",
+            "ı",
+            "ndan"
+          ]
+        },
+        {
+          "word": "Romanlarından",
+          "key": "[\"roman\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            47094,
+            223566,
+            223260,
+            224041,
+            223515
+          ],
+          "surfaces": [
+            "Roman",
+            "la",
+            "r",
+            "ın",
+            "dan"
+          ]
+        },
+        {
+          "word": "Romanlarından",
+          "key": "[\"roman\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            47094,
+            223566,
+            223260,
+            224041,
+            223515
+          ],
+          "surfaces": [
+            "Roman",
+            "la",
+            "r",
+            "ın",
+            "dan"
+          ]
+        },
+        {
+          "word": "Romanlarından",
+          "key": "[\"roman\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            101513,
+            223566,
+            223260,
+            224054,
+            223527
+          ],
+          "surfaces": [
+            "Roman",
+            "la",
+            "r",
+            "ı",
+            "ndan"
+          ]
+        },
+        {
+          "word": "Romanlarından",
+          "key": "[\"roman\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            101513,
+            223566,
+            223260,
+            224054,
+            223527
+          ],
+          "surfaces": [
+            "Roman",
+            "la",
+            "r",
+            "ı",
+            "ndan"
+          ]
+        },
+        {
+          "word": "Romanlarından",
+          "key": "[\"roman\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            101513,
+            223566,
+            223260,
+            224041,
+            223515
+          ],
+          "surfaces": [
+            "Roman",
+            "la",
+            "r",
+            "ın",
+            "dan"
+          ]
+        },
+        {
+          "word": "Romanlarından",
+          "key": "[\"roman\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            101513,
+            223566,
+            223260,
+            224041,
+            223515
+          ],
+          "surfaces": [
+            "Roman",
+            "la",
+            "r",
+            "ın",
+            "dan"
+          ]
+        }
+      ],
+      "contextual_role": "Kazancı niteleyen sıfat-fiil öbeği",
+      "contextual_path": null,
+      "contextual_label_index": null,
+      "source_key": "[\"roman\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+      "source_key_present": true,
+      "search_complete": true,
+      "target": false,
+      "selector_error_counted": false,
+      "applied": false
+    },
+    {
+      "position": "1.8.27/1",
+      "raw": "ve",
+      "source": "ve+Conj",
+      "source_candidates": [
+        "ve+Conj"
+      ],
+      "source_line": 47918,
+      "gap_line": null,
+      "gap": null,
+      "paths": [
+        {
+          "word": "ve",
+          "key": "[\"ve\",\"CONJ\",[],\"CONJ\"]",
+          "ids": [
+            68052
+          ],
+          "surfaces": [
+            "ve"
+          ]
+        }
+      ],
+      "contextual_role": "Kazancı niteleyen sıfat-fiil öbeği",
+      "contextual_path": null,
+      "contextual_label_index": null,
+      "source_key": "[\"ve\",\"CONJ\",[],\"CONJ\"]",
+      "source_key_present": true,
+      "search_complete": true,
+      "target": false,
+      "selector_error_counted": false,
+      "applied": false
+    },
+    {
+      "position": "1.8.27/2",
+      "raw": "oyunlarından",
+      "source": "oyun+Noun+A3pl+P3sg+Abl",
+      "source_candidates": [
+        "oyun+Noun+A3pl+P2sg+Abl",
+        "oyun+Noun+A3pl+P3pl+Abl",
+        "oyun+Noun+A3pl+P3sg+Abl",
+        "oyun+Noun+A3sg+P3pl+Abl"
+      ],
+      "source_line": 47919,
+      "gap_line": null,
+      "gap": null,
+      "paths": [
+        {
+          "word": "oyunlarından",
+          "key": "[\"oyun\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            39889,
+            224123,
+            223527
+          ],
+          "surfaces": [
+            "oyun",
+            "ları",
+            "ndan"
+          ]
+        },
+        {
+          "word": "oyunlarından",
+          "key": "[\"oyun\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            39889,
+            222970,
+            224054,
+            223527
+          ],
+          "surfaces": [
+            "oyun",
+            "lar",
+            "ı",
+            "ndan"
+          ]
+        },
+        {
+          "word": "oyunlarından",
+          "key": "[\"oyun\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            39889,
+            222970,
+            224041,
+            223515
+          ],
+          "surfaces": [
+            "oyun",
+            "lar",
+            "ın",
+            "dan"
+          ]
+        },
+        {
+          "word": "oyunlarından",
+          "key": "[\"oyun\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            39889,
+            222970,
+            224134,
+            223527
+          ],
+          "surfaces": [
+            "oyun",
+            "lar",
+            "ı",
+            "ndan"
+          ]
+        },
+        {
+          "word": "oyunlarından",
+          "key": "[\"oyun\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            39889,
+            223566,
+            223260,
+            224054,
+            223527
+          ],
+          "surfaces": [
+            "oyun",
+            "la",
+            "r",
+            "ı",
+            "ndan"
+          ]
+        },
+        {
+          "word": "oyunlarından",
+          "key": "[\"oyun\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            39889,
+            223566,
+            223260,
+            224054,
+            223527
+          ],
+          "surfaces": [
+            "oyun",
+            "la",
+            "r",
+            "ı",
+            "ndan"
+          ]
+        },
+        {
+          "word": "oyunlarından",
+          "key": "[\"oyun\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            39889,
+            223566,
+            223260,
+            224041,
+            223515
+          ],
+          "surfaces": [
+            "oyun",
+            "la",
+            "r",
+            "ın",
+            "dan"
+          ]
+        },
+        {
+          "word": "oyunlarından",
+          "key": "[\"oyun\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            39889,
+            223566,
+            223260,
+            224041,
+            223515
+          ],
+          "surfaces": [
+            "oyun",
+            "la",
+            "r",
+            "ın",
+            "dan"
+          ]
+        }
+      ],
+      "contextual_role": "Kazancı niteleyen sıfat-fiil öbeği",
+      "contextual_path": null,
+      "contextual_label_index": null,
+      "source_key": "[\"oyun\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+      "source_key_present": true,
+      "search_complete": true,
+      "target": false,
+      "selector_error_counted": false,
+      "applied": false
+    },
+    {
+      "position": "1.8.27/3",
+      "raw": "gelen",
+      "source": "gel+Verb+Pos^DB+Adj+PresPart",
+      "source_candidates": [
+        "gel+Verb+Pos^DB+Adj+PresPart",
+        "gele+Noun+A3sg+P2sg+Nom"
+      ],
+      "source_line": 47920,
+      "gap_line": null,
+      "gap": null,
+      "paths": [
+        {
+          "word": "gelen",
+          "key": "[\"gelen\",\"ADJ\",[],\"ADJ\"]",
+          "ids": [
+            82491
+          ],
+          "surfaces": [
+            "gelen"
+          ]
+        },
+        {
+          "word": "gelen",
+          "key": "[\"gele\",\"NOUN\",[[\"POSS_2_SING\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            216852,
+            224052
+          ],
+          "surfaces": [
+            "gele",
+            "n"
+          ]
+        },
+        {
+          "word": "gelen",
+          "key": "[\"gel\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+          "ids": [
+            216957,
+            223174
+          ],
+          "surfaces": [
+            "gel",
+            "en"
+          ]
+        },
+        {
+          "word": "gelen",
+          "key": "[\"gel\",\"VERB\",[[\"PART_AN\",\"NOUN\"]],\"NOUN\"]",
+          "ids": [
+            216957,
+            223174
+          ],
+          "surfaces": [
+            "gel",
+            "en"
+          ]
+        },
+        {
+          "word": "gelen",
+          "key": "[\"ge\",\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"TAM_IMP\",\"-\"],[\"AGR_2_SING\",\"-\"]],\"VERB\"]",
+          "ids": [
+            216648,
+            223575,
+            224146,
+            223829
+          ],
+          "surfaces": [
+            "ge",
+            "len",
+            "",
+            ""
+          ]
+        },
+        {
+          "word": "gelen",
+          "key": "[\"ge\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"TAM_IMP\",\"-\"],[\"AGR_2_SING\",\"-\"]],\"VERB\"]",
+          "ids": [
+            216648,
+            223569,
+            223013,
+            224146,
+            223829
+          ],
+          "surfaces": [
+            "ge",
+            "le",
+            "n",
+            "",
+            ""
+          ]
+        }
+      ],
+      "contextual_role": "Kazancı niteleyen sıfat-fiil öbeği",
+      "contextual_path": null,
+      "contextual_label_index": null,
+      "source_key": "[\"gel\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+      "source_key_present": true,
+      "search_complete": true,
+      "target": false,
+      "selector_error_counted": false,
+      "applied": false
+    },
+    {
+      "position": "1.8.27/4",
+      "raw": "kazancının",
+      "source": "kazanç+Noun+A3sg+P3sg+Gen",
+      "source_candidates": [
+        "kaz+Verb+Pos^DB+Adj+PresPart^DB+Noun+Agt+A3sg+P2sg+Gen",
+        "kaz+Verb+Pos^DB+Adj+PresPart^DB+Noun+Agt+A3sg+Pnon+Gen",
+        "kazanç+Noun+A3sg+P2sg+Gen",
+        "kazanç+Noun+A3sg+P3sg+Gen"
+      ],
+      "source_line": 47921,
+      "gap_line": null,
+      "gap": null,
+      "paths": [
+        {
+          "word": "kazancının",
+          "key": "[\"kazanç\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            17644,
+            224054,
+            223545
+          ],
+          "surfaces": [
+            "kazanc",
+            "ı",
+            "nın"
+          ]
+        },
+        {
+          "word": "kazancının",
+          "key": "[\"kazanç\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            17644,
+            224041,
+            223533
+          ],
+          "surfaces": [
+            "kazanc",
+            "ın",
+            "ın"
+          ]
+        },
+        {
+          "word": "kazancının",
+          "key": "[\"kazan\",\"NOUN\",[[\"N_AGENT\",\"NOUN\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            17639,
+            223608,
+            223545
+          ],
+          "surfaces": [
+            "kazan",
+            "cı",
+            "nın"
+          ]
+        },
+        {
+          "word": "kazancının",
+          "key": "[\"kazan\",\"NOUN\",[[\"N_AGENT\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            17639,
+            223608,
+            224052,
+            223533
+          ],
+          "surfaces": [
+            "kazan",
+            "cı",
+            "n",
+            "ın"
+          ]
+        },
+        {
+          "word": "kazancının",
+          "key": "[\"kaz\",\"VERB\",[[\"PART_AN\",\"NOUN\"],[\"N_AGENT\",\"NOUN\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            17771,
+            223171,
+            223608,
+            223545
+          ],
+          "surfaces": [
+            "kaz",
+            "an",
+            "cı",
+            "nın"
+          ]
+        },
+        {
+          "word": "kazancının",
+          "key": "[\"kaz\",\"VERB\",[[\"PART_AN\",\"NOUN\"],[\"N_AGENT\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            17771,
+            223171,
+            223608,
+            224052,
+            223533
+          ],
+          "surfaces": [
+            "kaz",
+            "an",
+            "cı",
+            "n",
+            "ın"
+          ]
+        }
+      ],
+      "contextual_role": "Bütünün ilgi ekli başı",
+      "contextual_path": null,
+      "contextual_label_index": null,
+      "source_key": "[\"kazanç\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+      "source_key_present": true,
+      "search_complete": true,
+      "target": false,
+      "selector_error_counted": false,
+      "applied": false
+    },
+    {
+      "position": "1.8.27/5",
+      "raw": "büyük",
+      "source": "büyük+Adj",
+      "source_candidates": [
+        "büyük+Adj"
+      ],
+      "source_line": 47922,
+      "gap_line": null,
+      "gap": null,
+      "paths": [
+        {
+          "word": "büyük",
+          "key": "[\"büyük\",\"ADJ\",[],\"ADJ\"]",
+          "ids": [
+            113768
+          ],
+          "surfaces": [
+            "büyük"
+          ]
+        },
+        {
+          "word": "büyük",
+          "key": "[\"büyük\",\"NOUN\",[],\"NOUN\"]",
+          "ids": [
+            76458
+          ],
+          "surfaces": [
+            "büyük"
+          ]
+        }
+      ],
+      "contextual_role": "Bölümü niteleyen sıfat",
+      "contextual_path": null,
+      "contextual_label_index": null,
+      "source_key": "[\"büyük\",\"ADJ\",[],\"ADJ\"]",
+      "source_key_present": true,
+      "search_complete": true,
+      "target": false,
+      "selector_error_counted": false,
+      "applied": false
+    },
+    {
+      "position": "1.8.27/7",
+      "raw": "partiye",
+      "source": "parti+Noun+A3sg+Pnon+Dat",
+      "source_candidates": [
+        "parti+Noun+A3sg+Pnon+Dat"
+      ],
+      "source_line": 47924,
+      "gap_line": null,
+      "gap": null,
+      "paths": [
+        {
+          "word": "partiye",
+          "key": "[\"parti\",\"NOUN\",[[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            41845,
+            223488
+          ],
+          "surfaces": [
+            "parti",
+            "ye"
+          ]
+        }
+      ],
+      "contextual_role": "Alıcı",
+      "contextual_path": null,
+      "contextual_label_index": null,
+      "source_key": "[\"parti\",\"NOUN\",[[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+      "source_key_present": true,
+      "search_complete": true,
+      "target": false,
+      "selector_error_counted": false,
+      "applied": false
+    },
+    {
+      "position": "1.8.27/8",
+      "raw": "bağışladı",
+      "source": "bağışla+Verb+Pos+Past+A3sg",
+      "source_candidates": [
+        "bağışla+Verb+Pos+Past+A3sg"
+      ],
+      "source_line": 47925,
+      "gap_line": null,
+      "gap": null,
+      "paths": [
+        {
+          "word": "bağışladı",
+          "key": "[\"bağışla\",\"VERB\",[[\"TAM_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "ids": [
+            49018,
+            224149,
+            223729
+          ],
+          "surfaces": [
+            "bağışla",
+            "dı",
+            ""
+          ]
+        },
+        {
+          "word": "bağışladı",
+          "key": "[\"bağış\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"TAM_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "ids": [
+            48892,
+            223566,
+            224149,
+            223729
+          ],
+          "surfaces": [
+            "bağış",
+            "la",
+            "dı",
+            ""
+          ]
+        }
+      ],
+      "contextual_role": "Nesneyi alan eylem",
+      "contextual_path": null,
+      "contextual_label_index": null,
+      "source_key": "[\"bağışla\",\"VERB\",[[\"TAM_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "source_key_present": true,
+      "search_complete": true,
+      "target": false,
+      "selector_error_counted": false,
+      "applied": false
+    },
+    {
+      "position": "3.93.40/1",
+      "raw": "Rumların",
+      "source": "rum+Noun+A3pl+Pnon+Gen",
+      "source_candidates": [
+        "rum+Noun+A3pl+P2sg+Nom",
+        "rum+Noun+A3pl+Pnon+Gen"
+      ],
+      "source_line": 295565,
+      "gap_line": 4632,
+      "gap": "ROOT_POS_GAP",
+      "paths": [
+        {
+          "word": "Rumların",
+          "key": "[\"rum\",\"PROPN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_GEN\",\"-\"]],\"PROPN\"]",
+          "ids": [
+            101549,
+            222970,
+            223533
+          ],
+          "surfaces": [
+            "Rum",
+            "lar",
+            "ın"
+          ]
+        },
+        {
+          "word": "Rumların",
+          "key": "[\"rum\",\"PROPN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"]],\"PROPN\"]",
+          "ids": [
+            101549,
+            222970,
+            224041
+          ],
+          "surfaces": [
+            "Rum",
+            "lar",
+            "ın"
+          ]
+        },
+        {
+          "word": "Rumların",
+          "key": "[\"rum\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            101549,
+            223566,
+            223260,
+            224041
+          ],
+          "surfaces": [
+            "Rum",
+            "la",
+            "r",
+            "ın"
+          ]
+        },
+        {
+          "word": "Rumların",
+          "key": "[\"rum\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_2_SING\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            101549,
+            223566,
+            223260,
+            224041
+          ],
+          "surfaces": [
+            "Rum",
+            "la",
+            "r",
+            "ın"
+          ]
+        },
+        {
+          "word": "Rumların",
+          "key": "[\"rum\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            101549,
+            223566,
+            223260,
+            223533
+          ],
+          "surfaces": [
+            "Rum",
+            "la",
+            "r",
+            "ın"
+          ]
+        },
+        {
+          "word": "Rumların",
+          "key": "[\"rum\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            101549,
+            223566,
+            223260,
+            223533
+          ],
+          "surfaces": [
+            "Rum",
+            "la",
+            "r",
+            "ın"
+          ]
+        }
+      ],
+      "contextual_role": "Kaynakta ad, P21 kökü özel ad. Bölümün tamlayanı değil.",
+      "contextual_path": null,
+      "contextual_label_index": null,
+      "source_key": "[\"rum\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+      "source_key_present": false,
+      "search_complete": true,
+      "target": false,
+      "selector_error_counted": false,
+      "applied": false
+    },
+    {
+      "position": "3.93.40/2",
+      "raw": "göçüyle",
+      "source": "göçü+Noun+A3sg+Pnon+Ins",
+      "source_candidates": [
+        "göç+Noun+A3sg+P3sg+Ins",
+        "göçü+Noun+A3sg+Pnon+Ins"
+      ],
+      "source_line": 295566,
+      "gap_line": null,
+      "gap": null,
+      "paths": [
+        {
+          "word": "göçüyle",
+          "key": "[\"göçü\",\"NOUN\",[[\"CASE_INS\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            218088,
+            223984
+          ],
+          "surfaces": [
+            "göçü",
+            "yle"
+          ]
+        },
+        {
+          "word": "göçüyle",
+          "key": "[\"göç\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_INS\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            218055,
+            224060,
+            223984
+          ],
+          "surfaces": [
+            "göç",
+            "ü",
+            "yle"
+          ]
+        }
+      ],
+      "contextual_role": "Rumların göçü ile",
+      "contextual_path": {
+        "word": "göçüyle",
+        "key": "[\"göç\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_INS\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          218055,
+          224060,
+          223984
+        ],
+        "surfaces": [
+          "göç",
+          "ü",
+          "yle"
+        ]
+      },
+      "contextual_label_index": 610405,
+      "source_key": "[\"göçü\",\"NOUN\",[[\"CASE_INS\",\"-\"]],\"NOUN\"]",
+      "source_key_present": true,
+      "search_complete": true,
+      "target": false,
+      "selector_error_counted": false,
+      "applied": false
+    },
+    {
+      "position": "3.93.40/3",
+      "raw": "birlikte",
+      "source": "birlikte+Postp+PCIns",
+      "source_candidates": [
+        "birlik+Noun+A3sg+Pnon+Loc",
+        "birlikte+Adverb",
+        "birlikte+Postp+PCIns"
+      ],
+      "source_line": 295567,
+      "gap_line": null,
+      "gap": null,
+      "paths": [
+        {
+          "word": "birlikte",
+          "key": "[\"birlikte\",\"ADP\",[],\"ADP\"]",
+          "ids": [
+            93951
+          ],
+          "surfaces": [
+            "birlikte"
+          ]
+        },
+        {
+          "word": "birlikte",
+          "key": "[\"birlikte\",\"ADV\",[],\"ADV\"]",
+          "ids": [
+            74905
+          ],
+          "surfaces": [
+            "birlikte"
+          ]
+        },
+        {
+          "word": "birlikte",
+          "key": "[\"birlik\",\"NOUN\",[[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            93911,
+            223506
+          ],
+          "surfaces": [
+            "birlik",
+            "te"
+          ]
+        },
+        {
+          "word": "birlikte",
+          "key": "[\"birlik\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            78690,
+            223506
+          ],
+          "surfaces": [
+            "birlik",
+            "te"
+          ]
+        },
+        {
+          "word": "birlikte",
+          "key": "[\"bir\",\"ADJ\",[[\"A_NESS\",\"NOUN\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            92391,
+            223954,
+            223506
+          ],
+          "surfaces": [
+            "bir",
+            "lik",
+            "te"
+          ]
+        }
+      ],
+      "contextual_role": "Göçle ilgili ayrı öbek",
+      "contextual_path": null,
+      "contextual_label_index": null,
+      "source_key": "[\"birlikte\",\"ADP\",[],\"ADP\"]",
+      "source_key_present": true,
+      "search_complete": true,
+      "target": false,
+      "selector_error_counted": false,
+      "applied": false
+    },
+    {
+      "position": "3.93.40/4",
+      "raw": "Türkiye",
+      "source": "Türkiye+Noun+Prop+A3sg+Pnon+Nom",
+      "source_candidates": [
+        "Türkiye+Noun+Prop+A3sg+Pnon+Nom",
+        "türki+Adj^DB+Noun+Zero+A3sg+Pnon+Dat"
+      ],
+      "source_line": 295568,
+      "gap_line": null,
+      "gap": null,
+      "paths": [
+        {
+          "word": "Türkiye",
+          "key": "[\"türkiye\",\"PROPN\",[],\"PROPN\"]",
+          "ids": [
+            102482
+          ],
+          "surfaces": [
+            "Türkiye"
+          ]
+        },
+        {
+          "word": "Türkiye",
+          "key": "[\"türki\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            102473,
+            223488
+          ],
+          "surfaces": [
+            "Türki",
+            "ye"
+          ]
+        }
+      ],
+      "contextual_role": "Özne",
+      "contextual_path": null,
+      "contextual_label_index": null,
+      "source_key": "[\"türkiye\",\"PROPN\",[],\"PROPN\"]",
+      "source_key_present": true,
+      "search_complete": true,
+      "target": false,
+      "selector_error_counted": false,
+      "applied": false
+    },
+    {
+      "position": "3.93.40/5",
+      "raw": "yetişmiş",
+      "source": "yetiş+Verb+Pos^DB+Adj+NarrPart",
+      "source_candidates": [
+        "yet+Verb+Pos^DB+Noun+Inf3+A3sg+Pnon+Nom^DB+Verb+Zero+Narr+A3sg",
+        "yetiş+Verb+Pos+Narr+A3sg",
+        "yetiş+Verb+Pos^DB+Adj+NarrPart"
+      ],
+      "source_line": 295569,
+      "gap_line": null,
+      "gap": null,
+      "paths": [
+        {
+          "word": "yetişmiş",
+          "key": "[\"yetiş\",\"VERB\",[[\"TAM_EVID\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "ids": [
+            71405,
+            224176,
+            223729
+          ],
+          "surfaces": [
+            "yetiş",
+            "miş",
+            ""
+          ]
+        },
+        {
+          "word": "yetişmiş",
+          "key": "[\"yetiş\",\"VERB\",[[\"PART_MIS\",\"ADJ\"]],\"ADJ\"]",
+          "ids": [
+            71405,
+            223234
+          ],
+          "surfaces": [
+            "yetiş",
+            "miş"
+          ]
+        },
+        {
+          "word": "yetişmiş",
+          "key": "[\"yetiş\",\"VERB\",[[\"PART_MIS\",\"NOUN\"]],\"NOUN\"]",
+          "ids": [
+            71405,
+            223234
+          ],
+          "surfaces": [
+            "yetiş",
+            "miş"
+          ]
+        },
+        {
+          "word": "yetişmiş",
+          "key": "[\"yet\",\"VERB\",[[\"VN_IS\",\"NOUN\"],[\"COP_EVID\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "ids": [
+            71429,
+            223157,
+            222895,
+            223729
+          ],
+          "surfaces": [
+            "yet",
+            "iş",
+            "miş",
+            ""
+          ]
+        },
+        {
+          "word": "yetişmiş",
+          "key": "[\"ye\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"VN_IS\",\"NOUN\"],[\"COP_EVID\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "ids": [
+            71071,
+            223015,
+            223157,
+            222895,
+            223729
+          ],
+          "surfaces": [
+            "ye",
+            "t",
+            "iş",
+            "miş",
+            ""
+          ]
+        }
+      ],
+      "contextual_role": "İlk tamlayan",
+      "contextual_path": null,
+      "contextual_label_index": null,
+      "source_key": "[\"yetiş\",\"VERB\",[[\"PART_MIS\",\"ADJ\"]],\"ADJ\"]",
+      "source_key_present": true,
+      "search_complete": true,
+      "target": false,
+      "selector_error_counted": false,
+      "applied": false
+    },
+    {
+      "position": "3.93.40/6",
+      "raw": "insan",
+      "source": "insan+Noun+A3sg+Pnon+Nom",
+      "source_candidates": [
+        "insan+Noun+A3sg+Pnon+Nom"
+      ],
+      "source_line": 295570,
+      "gap_line": null,
+      "gap": null,
+      "paths": [
+        {
+          "word": "insan",
+          "key": "[\"insan\",\"ADJ\",[],\"ADJ\"]",
+          "ids": [
+            10953
+          ],
+          "surfaces": [
+            "insan"
+          ]
+        },
+        {
+          "word": "insan",
+          "key": "[\"insan\",\"NOUN\",[],\"NOUN\"]",
+          "ids": [
+            10950
+          ],
+          "surfaces": [
+            "insan"
+          ]
+        }
+      ],
+      "contextual_role": "İlk tamlayan",
+      "contextual_path": null,
+      "contextual_label_index": null,
+      "source_key": "[\"insan\",\"NOUN\",[],\"NOUN\"]",
+      "source_key_present": true,
+      "search_complete": true,
+      "target": false,
+      "selector_error_counted": false,
+      "applied": false
+    },
+    {
+      "position": "3.93.40/7",
+      "raw": "gücünün",
+      "source": "güç+Noun+A3sg+P3sg+Gen",
+      "source_candidates": [
+        "güç+Adj^DB+Noun+Zero+A3sg+P2sg+Gen",
+        "güç+Adj^DB+Noun+Zero+A3sg+P3sg+Gen",
+        "güç+Noun+A3sg+P2sg+Gen",
+        "güç+Noun+A3sg+P3sg+Gen"
+      ],
+      "source_line": 295571,
+      "gap_line": null,
+      "gap": null,
+      "paths": [
+        {
+          "word": "gücünün",
+          "key": "[\"güç\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            219083,
+            224050,
+            223542
+          ],
+          "surfaces": [
+            "güc",
+            "ün",
+            "ün"
+          ]
+        },
+        {
+          "word": "gücünün",
+          "key": "[\"güç\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            219083,
+            224060,
+            223554
+          ],
+          "surfaces": [
+            "güc",
+            "ü",
+            "nün"
+          ]
+        }
+      ],
+      "contextual_role": "Ortak başa bağlanan iki tamlayandan biri",
+      "contextual_path": null,
+      "contextual_label_index": null,
+      "source_key": "[\"güç\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+      "source_key_present": true,
+      "search_complete": true,
+      "target": false,
+      "selector_error_counted": false,
+      "applied": false
+    },
+    {
+      "position": "3.93.40/8",
+      "raw": "ve",
+      "source": "ve+Conj",
+      "source_candidates": [
+        "ve+Conj"
+      ],
+      "source_line": 295572,
+      "gap_line": null,
+      "gap": null,
+      "paths": [
+        {
+          "word": "ve",
+          "key": "[\"ve\",\"CONJ\",[],\"CONJ\"]",
+          "ids": [
+            68052
+          ],
+          "surfaces": [
+            "ve"
+          ]
+        }
+      ],
+      "contextual_role": "Bağlaç",
+      "contextual_path": null,
+      "contextual_label_index": null,
+      "source_key": "[\"ve\",\"CONJ\",[],\"CONJ\"]",
+      "source_key_present": true,
+      "search_complete": true,
+      "target": false,
+      "selector_error_counted": false,
+      "applied": false
+    },
+    {
+      "position": "3.93.40/9",
+      "raw": "sermayesinin",
+      "source": "sermaye+Noun+A3sg+P3sg+Gen",
+      "source_candidates": [
+        "sermaye+Noun+A3sg+P3sg+Gen"
+      ],
+      "source_line": 295573,
+      "gap_line": null,
+      "gap": null,
+      "paths": [
+        {
+          "word": "sermayesinin",
+          "key": "[\"sermaye\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            51055,
+            224066,
+            223548
+          ],
+          "surfaces": [
+            "sermaye",
+            "si",
+            "nin"
+          ]
+        }
+      ],
+      "contextual_role": "Ortak başa bağlanan iki tamlayandan biri",
+      "contextual_path": null,
+      "contextual_label_index": null,
+      "source_key": "[\"sermaye\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+      "source_key_present": true,
+      "search_complete": true,
+      "target": false,
+      "selector_error_counted": false,
+      "applied": false
+    },
+    {
+      "position": "3.93.40/10",
+      "raw": "önemli",
+      "source": "önem+Noun+A3sg+Pnon+Nom^DB+Adj+With",
+      "source_candidates": [
+        "önem+Noun+A3sg+Pnon+Nom^DB+Adj+With"
+      ],
+      "source_line": 295574,
+      "gap_line": null,
+      "gap": null,
+      "paths": [
+        {
+          "word": "önemli",
+          "key": "[\"önem\",\"NOUN\",[[\"WITH\",\"ADJ\"]],\"ADJ\"]",
+          "ids": [
+            40366,
+            223650
+          ],
+          "surfaces": [
+            "önem",
+            "li"
+          ]
+        },
+        {
+          "word": "önemli",
+          "key": "[\"önem\",\"NOUN\",[[\"WITH\",\"ADV\"]],\"ADV\"]",
+          "ids": [
+            40366,
+            223650
+          ],
+          "surfaces": [
+            "önem",
+            "li"
+          ]
+        }
+      ],
+      "contextual_role": "Bölümü niteleyen sıfat",
+      "contextual_path": null,
+      "contextual_label_index": null,
+      "source_key": "[\"önem\",\"NOUN\",[[\"WITH\",\"ADJ\"]],\"ADJ\"]",
+      "source_key_present": true,
+      "search_complete": true,
+      "target": false,
+      "selector_error_counted": false,
+      "applied": false
+    },
+    {
+      "position": "3.93.40/12",
+      "raw": "kaybetmişti",
+      "source": "kaybet+Verb+Pos+Narr+Past+A3sg",
+      "source_candidates": [
+        "kaybet+Verb+Pos+Narr+Past+A3sg",
+        "kaybet+Verb+Pos^DB+Adj+NarrPart^DB+Verb+Zero+Past+A3sg"
+      ],
+      "source_line": 295576,
+      "gap_line": null,
+      "gap": null,
+      "paths": [
+        {
+          "word": "kaybetmişti",
+          "key": "[\"kaybet\",\"VERB\",[[\"TAM_EVID\",\"-\"],[\"COP_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "ids": [
+            17285,
+            224176,
+            222874,
+            223729
+          ],
+          "surfaces": [
+            "kaybet",
+            "miş",
+            "ti",
+            ""
+          ]
+        },
+        {
+          "word": "kaybetmişti",
+          "key": "[\"kaybet\",\"VERB\",[[\"PART_MIS\",\"ADJ\"],[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "ids": [
+            17285,
+            223234,
+            222874,
+            223729
+          ],
+          "surfaces": [
+            "kaybet",
+            "miş",
+            "ti",
+            ""
+          ]
+        },
+        {
+          "word": "kaybetmişti",
+          "key": "[\"kaybet\",\"VERB\",[[\"PART_MIS\",\"NOUN\"],[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "ids": [
+            17285,
+            223234,
+            222874,
+            223729
+          ],
+          "surfaces": [
+            "kaybet",
+            "miş",
+            "ti",
+            ""
+          ]
+        },
+        {
+          "word": "kaybetmişti",
+          "key": "[\"kaybet\",\"VERB\",[[\"PART_MIS\",\"ADJ\"],[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "ids": [
+            17285,
+            223234,
+            222874,
+            223729
+          ],
+          "surfaces": [
+            "kaybet",
+            "miş",
+            "ti",
+            ""
+          ]
+        },
+        {
+          "word": "kaybetmişti",
+          "key": "[\"kaybet\",\"VERB\",[[\"PART_MIS\",\"NOUN\"],[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "ids": [
+            17285,
+            223234,
+            222874,
+            223729
+          ],
+          "surfaces": [
+            "kaybet",
+            "miş",
+            "ti",
+            ""
+          ]
+        }
+      ],
+      "contextual_role": "Nesneyi alan eylem",
+      "contextual_path": null,
+      "contextual_label_index": null,
+      "source_key": "[\"kaybet\",\"VERB\",[[\"TAM_EVID\",\"-\"],[\"COP_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "source_key_present": true,
+      "search_complete": true,
+      "target": false,
+      "selector_error_counted": false,
+      "applied": false
+    },
+    {
+      "position": "3.146.18/5",
+      "raw": "mülteci",
+      "source": "mülteci+Noun+A3sg+Pnon+Nom",
+      "source_candidates": [
+        "mülteci+Noun+A3sg+Pnon+Nom"
+      ],
+      "source_line": 355925,
+      "gap_line": null,
+      "gap": null,
+      "paths": [
+        {
+          "word": "mülteci",
+          "key": "[\"mülteci\",\"NOUN\",[],\"NOUN\"]",
+          "ids": [
+            34580
+          ],
+          "surfaces": [
+            "mülteci"
+          ]
+        }
+      ],
+      "contextual_role": "Gönderimde bulunulan sayı ve grup",
+      "contextual_path": null,
+      "contextual_label_index": null,
+      "source_key": "[\"mülteci\",\"NOUN\",[],\"NOUN\"]",
+      "source_key_present": true,
+      "search_complete": true,
+      "target": false,
+      "selector_error_counted": false,
+      "applied": false
+    },
+    {
+      "position": "3.146.18/6",
+      "raw": "var",
+      "source": "var+Adj",
+      "source_candidates": [
+        "var+Adj",
+        "var+Verb+Pos+Imp+A2sg"
+      ],
+      "source_line": 355926,
+      "gap_line": null,
+      "gap": null,
+      "paths": [
+        {
+          "word": "var",
+          "key": "[\"var\",\"ADJ\",[],\"ADJ\"]",
+          "ids": [
+            67743
+          ],
+          "surfaces": [
+            "var"
+          ]
+        },
+        {
+          "word": "var",
+          "key": "[\"var\",\"NOUN\",[],\"NOUN\"]",
+          "ids": [
+            77461
+          ],
+          "surfaces": [
+            "var"
+          ]
+        },
+        {
+          "word": "var",
+          "key": "[\"var\",\"VERB\",[[\"TAM_IMP\",\"-\"],[\"AGR_2_SING\",\"-\"]],\"VERB\"]",
+          "ids": [
+            67848,
+            224146,
+            223829
+          ],
+          "surfaces": [
+            "var",
+            "",
+            ""
+          ]
+        }
+      ],
+      "contextual_role": "Varlık bildiren yüklem",
+      "contextual_path": null,
+      "contextual_label_index": null,
+      "source_key": "[\"var\",\"ADJ\",[],\"ADJ\"]",
+      "source_key_present": true,
+      "search_complete": true,
+      "target": false,
+      "selector_error_counted": false,
+      "applied": false
+    },
+    {
+      "position": "3.146.18/8",
+      "raw": "bu",
+      "source": "bu+Det",
+      "source_candidates": [
+        "bu+Det",
+        "bu+Pron+Demons+A3sg+Pnon+Nom"
+      ],
+      "source_line": 355928,
+      "gap_line": null,
+      "gap": null,
+      "paths": [
+        {
+          "word": "bu",
+          "key": "[\"bu\",\"DET\",[],\"DET\"]",
+          "ids": [
+            106512
+          ],
+          "surfaces": [
+            "bu"
+          ]
+        },
+        {
+          "word": "bu",
+          "key": "[\"bu\",\"PRON\",[],\"PRON\"]",
+          "ids": [
+            106547
+          ],
+          "surfaces": [
+            "bu"
+          ]
+        }
+      ],
+      "contextual_role": "İlgi ekli tamlayan",
+      "contextual_path": null,
+      "contextual_label_index": null,
+      "source_key": "[\"bu\",\"DET\",[],\"DET\"]",
+      "source_key_present": true,
+      "search_complete": true,
+      "target": false,
+      "selector_error_counted": false,
+      "applied": false
+    },
+    {
+      "position": "3.146.18/9",
+      "raw": "sayının",
+      "source": "sayı+Noun+A3sg+Pnon+Gen",
+      "source_candidates": [
+        "sayı+Noun+A3sg+P2sg+Gen",
+        "sayı+Noun+A3sg+Pnon+Gen",
+        "sayın+Adj^DB+Noun+Zero+A3sg+P2sg+Nom",
+        "sayın+Adj^DB+Noun+Zero+A3sg+Pnon+Gen"
+      ],
+      "source_line": 355929,
+      "gap_line": null,
+      "gap": null,
+      "paths": [
+        {
+          "word": "sayının",
+          "key": "[\"sayı\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            49774,
+            223545
+          ],
+          "surfaces": [
+            "sayı",
+            "nın"
+          ]
+        },
+        {
+          "word": "sayının",
+          "key": "[\"sayın\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            49807,
+            224041
+          ],
+          "surfaces": [
+            "sayın",
+            "ın"
+          ]
+        },
+        {
+          "word": "sayının",
+          "key": "[\"sayın\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            49807,
+            223533
+          ],
+          "surfaces": [
+            "sayın",
+            "ın"
+          ]
+        },
+        {
+          "word": "sayının",
+          "key": "[\"say\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            49723,
+            224041,
+            223533
+          ],
+          "surfaces": [
+            "say",
+            "ın",
+            "ın"
+          ]
+        },
+        {
+          "word": "sayının",
+          "key": "[\"say\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            49723,
+            224054,
+            223545
+          ],
+          "surfaces": [
+            "say",
+            "ı",
+            "nın"
+          ]
+        },
+        {
+          "word": "sayının",
+          "key": "[\"sayı\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            49774,
+            224052,
+            223533
+          ],
+          "surfaces": [
+            "sayı",
+            "n",
+            "ın"
+          ]
+        }
+      ],
+      "contextual_role": "Bütünün ilgi ekli başı",
+      "contextual_path": null,
+      "contextual_label_index": null,
+      "source_key": "[\"sayı\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+      "source_key_present": true,
+      "search_complete": true,
+      "target": false,
+      "selector_error_counted": false,
+      "applied": false
+    },
+    {
+      "position": "3.146.18/10",
+      "raw": "büyük",
+      "source": "büyük+Adj",
+      "source_candidates": [
+        "büyük+Adj"
+      ],
+      "source_line": 355930,
+      "gap_line": null,
+      "gap": null,
+      "paths": [
+        {
+          "word": "büyük",
+          "key": "[\"büyük\",\"ADJ\",[],\"ADJ\"]",
+          "ids": [
+            113768
+          ],
+          "surfaces": [
+            "büyük"
+          ]
+        },
+        {
+          "word": "büyük",
+          "key": "[\"büyük\",\"NOUN\",[],\"NOUN\"]",
+          "ids": [
+            76458
+          ],
+          "surfaces": [
+            "büyük"
+          ]
+        }
+      ],
+      "contextual_role": "Bölümü niteleyen sıfat",
+      "contextual_path": null,
+      "contextual_label_index": null,
+      "source_key": "[\"büyük\",\"ADJ\",[],\"ADJ\"]",
+      "source_key_present": true,
+      "search_complete": true,
+      "target": false,
+      "selector_error_counted": false,
+      "applied": false
+    },
+    {
+      "position": "3.146.18/12",
+      "raw": "çocuklarla",
+      "source": "çocuk+Noun+A3pl+Pnon+Ins",
+      "source_candidates": [
+        "çocuk+Noun+A3pl+Pnon+Ins"
+      ],
+      "source_line": 355932,
+      "gap_line": null,
+      "gap": null,
+      "paths": [
+        {
+          "word": "çocuklarla",
+          "key": "[\"çocuk\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"CASE_INS\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            153187,
+            222970,
+            223975
+          ],
+          "surfaces": [
+            "çocuk",
+            "lar",
+            "la"
+          ]
+        },
+        {
+          "word": "çocuklarla",
+          "key": "[\"çocuk\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_INS\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            75948,
+            222970,
+            223975
+          ],
+          "surfaces": [
+            "çocuk",
+            "lar",
+            "la"
+          ]
+        },
+        {
+          "word": "çocuklarla",
+          "key": "[\"çocuk\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_INS\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            75948,
+            223566,
+            223260,
+            223975
+          ],
+          "surfaces": [
+            "çocuk",
+            "la",
+            "r",
+            "la"
+          ]
+        },
+        {
+          "word": "çocuklarla",
+          "key": "[\"çocuk\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"CASE_INS\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            75948,
+            223566,
+            223260,
+            223975
+          ],
+          "surfaces": [
+            "çocuk",
+            "la",
+            "r",
+            "la"
+          ]
+        },
+        {
+          "word": "çocuklarla",
+          "key": "[\"çocuk\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_INS\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            153187,
+            223927,
+            223260,
+            223975
+          ],
+          "surfaces": [
+            "çocuk",
+            "la",
+            "r",
+            "la"
+          ]
+        },
+        {
+          "word": "çocuklarla",
+          "key": "[\"çocuk\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"CASE_INS\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            153187,
+            223927,
+            223260,
+            223975
+          ],
+          "surfaces": [
+            "çocuk",
+            "la",
+            "r",
+            "la"
+          ]
+        },
+        {
+          "word": "çocuklarla",
+          "key": "[\"çocuk\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"TAM_IMP\",\"-\"],[\"AGR_2_SING\",\"-\"]],\"VERB\"]",
+          "ids": [
+            75948,
+            223566,
+            223260,
+            223566,
+            224146,
+            223829
+          ],
+          "surfaces": [
+            "çocuk",
+            "la",
+            "r",
+            "la",
+            "",
+            ""
+          ]
+        },
+        {
+          "word": "çocuklarla",
+          "key": "[\"çocuk\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"A_MAKE\",\"VERB\"],[\"TAM_IMP\",\"-\"],[\"AGR_2_SING\",\"-\"]],\"VERB\"]",
+          "ids": [
+            75948,
+            223566,
+            223260,
+            223927,
+            224146,
+            223829
+          ],
+          "surfaces": [
+            "çocuk",
+            "la",
+            "r",
+            "la",
+            "",
+            ""
+          ]
+        },
+        {
+          "word": "çocuklarla",
+          "key": "[\"çocuk\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"A_MAKE\",\"VERB\"],[\"TAM_IMP\",\"-\"],[\"AGR_2_SING\",\"-\"]],\"VERB\"]",
+          "ids": [
+            153187,
+            223927,
+            223260,
+            223927,
+            224146,
+            223829
+          ],
+          "surfaces": [
+            "çocuk",
+            "la",
+            "r",
+            "la",
+            "",
+            ""
+          ]
+        },
+        {
+          "word": "çocuklarla",
+          "key": "[\"çocuk\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"TAM_IMP\",\"-\"],[\"AGR_2_SING\",\"-\"]],\"VERB\"]",
+          "ids": [
+            153187,
+            223927,
+            223260,
+            223566,
+            224146,
+            223829
+          ],
+          "surfaces": [
+            "çocuk",
+            "la",
+            "r",
+            "la",
+            "",
+            ""
+          ]
+        }
+      ],
+      "contextual_role": "Özne",
+      "contextual_path": null,
+      "contextual_label_index": null,
+      "source_key": "[\"çocuk\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_INS\",\"-\"]],\"NOUN\"]",
+      "source_key_present": true,
+      "search_complete": true,
+      "target": false,
+      "selector_error_counted": false,
+      "applied": false
+    },
+    {
+      "position": "3.146.18/13",
+      "raw": "kadınlar",
+      "source": "kadın+Noun+A3pl+Pnon+Nom",
+      "source_candidates": [
+        "kadın+Noun+A3pl+Pnon+Nom",
+        "kadın+Noun+A3sg+Pnon+Nom^DB+Verb+Zero+Pres+A3pl"
+      ],
+      "source_line": 355933,
+      "gap_line": null,
+      "gap": null,
+      "paths": [
+        {
+          "word": "kadınlar",
+          "key": "[\"kadın\",\"NOUN\",[[\"NUMBER_PL\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            13502,
+            222970
+          ],
+          "surfaces": [
+            "kadın",
+            "lar"
+          ]
+        },
+        {
+          "word": "kadınlar",
+          "key": "[\"kadın\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            13505,
+            222970
+          ],
+          "surfaces": [
+            "kadın",
+            "lar"
+          ]
+        },
+        {
+          "word": "kadınlar",
+          "key": "[\"kadın\",\"ADJ\",[[\"COP_PRESENT\",\"VERB\"],[\"AGR_3_PLUR\",\"-\"]],\"VERB\"]",
+          "ids": [
+            13505,
+            222856,
+            223801
+          ],
+          "surfaces": [
+            "kadın",
+            "",
+            "lar"
+          ]
+        },
+        {
+          "word": "kadınlar",
+          "key": "[\"kadın\",\"NOUN\",[[\"COP_PRESENT\",\"VERB\"],[\"AGR_3_PLUR\",\"-\"]],\"VERB\"]",
+          "ids": [
+            13502,
+            222856,
+            223801
+          ],
+          "surfaces": [
+            "kadın",
+            "",
+            "lar"
+          ]
+        },
+        {
+          "word": "kadınlar",
+          "key": "[\"kadı\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"COP_PRESENT\",\"VERB\"],[\"AGR_3_PLUR\",\"-\"]],\"VERB\"]",
+          "ids": [
+            13499,
+            224052,
+            222856,
+            223801
+          ],
+          "surfaces": [
+            "kadı",
+            "n",
+            "",
+            "lar"
+          ]
+        },
+        {
+          "word": "kadınlar",
+          "key": "[\"kadın\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "ids": [
+            13502,
+            223566,
+            224247,
+            223729
+          ],
+          "surfaces": [
+            "kadın",
+            "la",
+            "r",
+            ""
+          ]
+        },
+        {
+          "word": "kadınlar",
+          "key": "[\"kadın\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "ids": [
+            13505,
+            223927,
+            224247,
+            223729
+          ],
+          "surfaces": [
+            "kadın",
+            "la",
+            "r",
+            ""
+          ]
+        },
+        {
+          "word": "kadınlar",
+          "key": "[\"kadın\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"]],\"ADJ\"]",
+          "ids": [
+            13502,
+            223566,
+            223260
+          ],
+          "surfaces": [
+            "kadın",
+            "la",
+            "r"
+          ]
+        },
+        {
+          "word": "kadınlar",
+          "key": "[\"kadın\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"]],\"ADJ\"]",
+          "ids": [
+            13505,
+            223927,
+            223260
+          ],
+          "surfaces": [
+            "kadın",
+            "la",
+            "r"
+          ]
+        },
+        {
+          "word": "kadınlar",
+          "key": "[\"kadın\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"]],\"NOUN\"]",
+          "ids": [
+            13505,
+            223927,
+            223260
+          ],
+          "surfaces": [
+            "kadın",
+            "la",
+            "r"
+          ]
+        },
+        {
+          "word": "kadınlar",
+          "key": "[\"kadın\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"]],\"NOUN\"]",
+          "ids": [
+            13502,
+            223566,
+            223260
+          ],
+          "surfaces": [
+            "kadın",
+            "la",
+            "r"
+          ]
+        }
+      ],
+      "contextual_role": "Özne",
+      "contextual_path": null,
+      "contextual_label_index": null,
+      "source_key": "[\"kadın\",\"NOUN\",[[\"NUMBER_PL\",\"-\"]],\"NOUN\"]",
+      "source_key_present": true,
+      "search_complete": true,
+      "target": false,
+      "selector_error_counted": false,
+      "applied": false
+    },
+    {
+      "position": "3.146.18/14",
+      "raw": "oluşturuyor",
+      "source": "oluş+Verb^DB+Verb+Caus+Pos+Prog1+A3sg",
+      "source_candidates": [
+        "oluş+Verb^DB+Verb+Caus+Pos+Prog1+A3sg"
+      ],
+      "source_line": 355934,
+      "gap_line": null,
+      "gap": null,
+      "paths": [
+        {
+          "word": "oluşturuyor",
+          "key": "[\"oluş\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_PROG1\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "ids": [
+            38698,
+            223036,
+            224191,
+            223729
+          ],
+          "surfaces": [
+            "oluş",
+            "tur",
+            "uyor",
+            ""
+          ]
+        }
+      ],
+      "contextual_role": "Nesneyi alan eylem",
+      "contextual_path": null,
+      "contextual_label_index": null,
+      "source_key": "[\"oluş\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_PROG1\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "source_key_present": true,
+      "search_complete": true,
+      "target": false,
+      "selector_error_counted": false,
+      "applied": false
+    },
+    {
+      "position": "3.267.25/3",
+      "raw": "mahallenin",
+      "source": "mahalle+Noun+A3sg+Pnon+Gen",
+      "source_candidates": [
+        "mahalle+Noun+A3sg+P2sg+Gen",
+        "mahalle+Noun+A3sg+Pnon+Gen"
+      ],
+      "source_line": 450140,
+      "gap_line": null,
+      "gap": null,
+      "paths": [
+        {
+          "word": "mahallenin",
+          "key": "[\"mahalle\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            27092,
+            223548
+          ],
+          "surfaces": [
+            "mahalle",
+            "nin"
+          ]
+        },
+        {
+          "word": "mahallenin",
+          "key": "[\"mahalle\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            27092,
+            224052,
+            223534
+          ],
+          "surfaces": [
+            "mahalle",
+            "n",
+            "in"
+          ]
+        },
+        {
+          "word": "mahallenin",
+          "key": "[\"mahal\",\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"TAM_IMP\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+          "ids": [
+            27088,
+            223575,
+            224146,
+            223845
+          ],
+          "surfaces": [
+            "mahal",
+            "len",
+            "",
+            "in"
+          ]
+        },
+        {
+          "word": "mahallenin",
+          "key": "[\"mahal\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"TAM_IMP\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+          "ids": [
+            27088,
+            223569,
+            223013,
+            224146,
+            223845
+          ],
+          "surfaces": [
+            "mahal",
+            "le",
+            "n",
+            "",
+            "in"
+          ]
+        }
+      ],
+      "contextual_role": "Koşul",
+      "contextual_path": null,
+      "contextual_label_index": null,
+      "source_key": "[\"mahalle\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+      "source_key_present": true,
+      "search_complete": true,
+      "target": false,
+      "selector_error_counted": false,
+      "applied": false
+    },
+    {
+      "position": "3.267.25/5",
+      "raw": "köyün",
+      "source": "köy+Noun+A3sg+Pnon+Gen",
+      "source_candidates": [
+        "köy+Noun+A3sg+P2sg+Nom",
+        "köy+Noun+A3sg+Pnon+Gen"
+      ],
+      "source_line": 450142,
+      "gap_line": null,
+      "gap": null,
+      "paths": [
+        {
+          "word": "köyün",
+          "key": "[\"köy\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            23018,
+            223542
+          ],
+          "surfaces": [
+            "köy",
+            "ün"
+          ]
+        },
+        {
+          "word": "köyün",
+          "key": "[\"köy\",\"NOUN\",[[\"POSS_2_SING\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            23018,
+            224050
+          ],
+          "surfaces": [
+            "köy",
+            "ün"
+          ]
+        }
+      ],
+      "contextual_role": "Koşul",
+      "contextual_path": null,
+      "contextual_label_index": null,
+      "source_key": "[\"köy\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+      "source_key_present": true,
+      "search_complete": true,
+      "target": false,
+      "selector_error_counted": false,
+      "applied": false
+    },
+    {
+      "position": "3.267.25/17",
+      "raw": "mahalle",
+      "source": "mahalle+Noun+A3sg+Pnon+Nom",
+      "source_candidates": [
+        "mahal+Noun+A3sg+Pnon+Ins",
+        "mahalle+Noun+A3sg+Pnon+Nom"
+      ],
+      "source_line": 450154,
+      "gap_line": null,
+      "gap": null,
+      "paths": [
+        {
+          "word": "mahalle",
+          "key": "[\"mahalle\",\"NOUN\",[],\"NOUN\"]",
+          "ids": [
+            27092
+          ],
+          "surfaces": [
+            "mahalle"
+          ]
+        },
+        {
+          "word": "mahalle",
+          "key": "[\"mahal\",\"NOUN\",[[\"CASE_INS\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            27088,
+            223978
+          ],
+          "surfaces": [
+            "mahal",
+            "le"
+          ]
+        },
+        {
+          "word": "mahalle",
+          "key": "[\"mahal\",\"NOUN\",[[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            27089,
+            223482
+          ],
+          "surfaces": [
+            "mahall",
+            "e"
+          ]
+        },
+        {
+          "word": "mahalle",
+          "key": "[\"mahal\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"TAM_IMP\",\"-\"],[\"AGR_2_SING\",\"-\"]],\"VERB\"]",
+          "ids": [
+            27088,
+            223569,
+            224146,
+            223829
+          ],
+          "surfaces": [
+            "mahal",
+            "le",
+            "",
+            ""
+          ]
+        }
+      ],
+      "contextual_role": "Ana yargının öznesi",
+      "contextual_path": null,
+      "contextual_label_index": null,
+      "source_key": "[\"mahalle\",\"NOUN\",[],\"NOUN\"]",
+      "source_key_present": true,
+      "search_complete": true,
+      "target": false,
+      "selector_error_counted": false,
+      "applied": false
+    },
+    {
+      "position": "3.267.25/19",
+      "raw": "köye",
+      "source": "köy+Noun+A3sg+Pnon+Dat",
+      "source_candidates": [
+        "köy+Noun+A3sg+Pnon+Dat"
+      ],
+      "source_line": 450156,
+      "gap_line": null,
+      "gap": null,
+      "paths": [
+        {
+          "word": "köye",
+          "key": "[\"köy\",\"NOUN\",[[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            23018,
+            223482
+          ],
+          "surfaces": [
+            "köy",
+            "e"
+          ]
+        }
+      ],
+      "contextual_role": "Ana yargının öznesi",
+      "contextual_path": null,
+      "contextual_label_index": null,
+      "source_key": "[\"köy\",\"NOUN\",[[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+      "source_key_present": true,
+      "search_complete": true,
+      "target": false,
+      "selector_error_counted": false,
+      "applied": false
+    },
+    {
+      "position": "3.267.25/22",
+      "raw": "işlemi",
+      "source": "işlem+Noun+A3sg+P3sg+Nom",
+      "source_candidates": [
+        "işlem+Noun+A3sg+P3sg+Nom",
+        "işlem+Noun+A3sg+Pnon+Acc"
+      ],
+      "source_line": 450159,
+      "gap_line": null,
+      "gap": null,
+      "paths": [
+        {
+          "word": "işlemi",
+          "key": "[\"işlem\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            12186,
+            224055
+          ],
+          "surfaces": [
+            "işlem",
+            "i"
+          ]
+        },
+        {
+          "word": "işlemi",
+          "key": "[\"işlem\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            12186,
+            223449
+          ],
+          "surfaces": [
+            "işlem",
+            "i"
+          ]
+        }
+      ],
+      "contextual_role": "Ana yargının öznesi",
+      "contextual_path": null,
+      "contextual_label_index": null,
+      "source_key": "[\"işlem\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+      "source_key_present": true,
+      "search_complete": true,
+      "target": false,
+      "selector_error_counted": false,
+      "applied": false
+    },
+    {
+      "position": "3.267.25/24",
+      "raw": "mahalle",
+      "source": "mahalle+Noun+A3sg+Pnon+Nom",
+      "source_candidates": [
+        "mahal+Noun+A3sg+Pnon+Ins",
+        "mahalle+Noun+A3sg+Pnon+Nom"
+      ],
+      "source_line": 450161,
+      "gap_line": null,
+      "gap": null,
+      "paths": [
+        {
+          "word": "mahalle",
+          "key": "[\"mahalle\",\"NOUN\",[],\"NOUN\"]",
+          "ids": [
+            27092
+          ],
+          "surfaces": [
+            "mahalle"
+          ]
+        },
+        {
+          "word": "mahalle",
+          "key": "[\"mahal\",\"NOUN\",[[\"CASE_INS\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            27088,
+            223978
+          ],
+          "surfaces": [
+            "mahal",
+            "le"
+          ]
+        },
+        {
+          "word": "mahalle",
+          "key": "[\"mahal\",\"NOUN\",[[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            27089,
+            223482
+          ],
+          "surfaces": [
+            "mahall",
+            "e"
+          ]
+        },
+        {
+          "word": "mahalle",
+          "key": "[\"mahal\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"TAM_IMP\",\"-\"],[\"AGR_2_SING\",\"-\"]],\"VERB\"]",
+          "ids": [
+            27088,
+            223569,
+            224146,
+            223829
+          ],
+          "surfaces": [
+            "mahal",
+            "le",
+            "",
+            ""
+          ]
+        }
+      ],
+      "contextual_role": "Seçenekli tamlayan",
+      "contextual_path": null,
+      "contextual_label_index": null,
+      "source_key": "[\"mahalle\",\"NOUN\",[],\"NOUN\"]",
+      "source_key_present": true,
+      "search_complete": true,
+      "target": false,
+      "selector_error_counted": false,
+      "applied": false
+    },
+    {
+      "position": "3.267.25/25",
+      "raw": "veya",
+      "source": "veya+Conj",
+      "source_candidates": [
+        "veya+Conj"
+      ],
+      "source_line": 450162,
+      "gap_line": null,
+      "gap": null,
+      "paths": [
+        {
+          "word": "veya",
+          "key": "[\"veya\",\"CONJ\",[],\"CONJ\"]",
+          "ids": [
+            68442
+          ],
+          "surfaces": [
+            "veya"
+          ]
+        }
+      ],
+      "contextual_role": "Seçenekli tamlayan",
+      "contextual_path": null,
+      "contextual_label_index": null,
+      "source_key": "[\"veya\",\"CONJ\",[],\"CONJ\"]",
+      "source_key_present": true,
+      "search_complete": true,
+      "target": false,
+      "selector_error_counted": false,
+      "applied": false
+    },
+    {
+      "position": "3.267.25/26",
+      "raw": "köyün",
+      "source": "köy+Noun+A3sg+Pnon+Gen",
+      "source_candidates": [
+        "köy+Noun+A3sg+P2sg+Nom",
+        "köy+Noun+A3sg+Pnon+Gen"
+      ],
+      "source_line": 450163,
+      "gap_line": null,
+      "gap": null,
+      "paths": [
+        {
+          "word": "köyün",
+          "key": "[\"köy\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            23018,
+            223542
+          ],
+          "surfaces": [
+            "köy",
+            "ün"
+          ]
+        },
+        {
+          "word": "köyün",
+          "key": "[\"köy\",\"NOUN\",[[\"POSS_2_SING\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            23018,
+            224050
+          ],
+          "surfaces": [
+            "köy",
+            "ün"
+          ]
+        }
+      ],
+      "contextual_role": "Bütünün ilgi ekli başı",
+      "contextual_path": null,
+      "contextual_label_index": null,
+      "source_key": "[\"köy\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+      "source_key_present": true,
+      "search_complete": true,
+      "target": false,
+      "selector_error_counted": false,
+      "applied": false
+    },
+    {
+      "position": "3.267.25/27",
+      "raw": "alan",
+      "source": "alan+Noun+A3sg+Pnon+Nom",
+      "source_candidates": [
+        "al+Verb+Pos^DB+Adj+PresPart",
+        "ala+Adj^DB+Noun+Zero+A3sg+P2sg+Nom",
+        "ala+Noun+A3sg+P2sg+Nom",
+        "alan+Noun+A3sg+Pnon+Nom"
+      ],
+      "source_line": 450164,
+      "gap_line": null,
+      "gap": null,
+      "paths": [
+        {
+          "word": "alan",
+          "key": "[\"alan\",\"NOUN\",[],\"NOUN\"]",
+          "ids": [
+            210432
+          ],
+          "surfaces": [
+            "alan"
+          ]
+        },
+        {
+          "word": "alan",
+          "key": "[\"ala\",\"NOUN\",[[\"POSS_2_SING\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            204843,
+            224052
+          ],
+          "surfaces": [
+            "ala",
+            "n"
+          ]
+        },
+        {
+          "word": "alan",
+          "key": "[\"ala\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            205176,
+            224052
+          ],
+          "surfaces": [
+            "ala",
+            "n"
+          ]
+        },
+        {
+          "word": "alan",
+          "key": "[\"al\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+          "ids": [
+            216243,
+            223171
+          ],
+          "surfaces": [
+            "al",
+            "an"
+          ]
+        },
+        {
+          "word": "alan",
+          "key": "[\"al\",\"VERB\",[[\"PART_AN\",\"NOUN\"]],\"NOUN\"]",
+          "ids": [
+            216243,
+            223171
+          ],
+          "surfaces": [
+            "al",
+            "an"
+          ]
+        }
+      ],
+      "contextual_role": "Ölçü",
+      "contextual_path": null,
+      "contextual_label_index": null,
+      "source_key": "[\"alan\",\"NOUN\",[],\"NOUN\"]",
+      "source_key_present": true,
+      "search_complete": true,
+      "target": false,
+      "selector_error_counted": false,
+      "applied": false
+    },
+    {
+      "position": "3.267.25/28",
+      "raw": "itibariyle",
+      "source": "itibari+Noun+A3sg+Pnon+Ins",
+      "source_candidates": [
+        "itibari+Noun+A3sg+Pnon+Ins"
+      ],
+      "source_line": 450165,
+      "gap_line": null,
+      "gap": null,
+      "paths": [
+        {
+          "word": "itibariyle",
+          "key": "[\"itibari\",\"NOUN\",[[\"CASE_INS\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            233642,
+            223984
+          ],
+          "surfaces": [
+            "itibari",
+            "yle"
+          ]
+        }
+      ],
+      "contextual_role": "Ölçü",
+      "contextual_path": null,
+      "contextual_label_index": null,
+      "source_key": "[\"itibari\",\"NOUN\",[[\"CASE_INS\",\"-\"]],\"NOUN\"]",
+      "source_key_present": true,
+      "search_complete": true,
+      "target": false,
+      "selector_error_counted": false,
+      "applied": false
+    },
+    {
+      "position": "3.267.25/29",
+      "raw": "daha",
+      "source": "daha+Adverb",
+      "source_candidates": [
+        "daha+Adverb",
+        "daha+Noun+A3sg+Pnon+Nom"
+      ],
+      "source_line": 450166,
+      "gap_line": null,
+      "gap": null,
+      "paths": [
+        {
+          "word": "daha",
+          "key": "[\"daha\",\"ADV\",[],\"ADV\"]",
+          "ids": [
+            158615
+          ],
+          "surfaces": [
+            "daha"
+          ]
+        },
+        {
+          "word": "daha",
+          "key": "[\"daha\",\"NOUN\",[],\"NOUN\"]",
+          "ids": [
+            158651
+          ],
+          "surfaces": [
+            "daha"
+          ]
+        }
+      ],
+      "contextual_role": "Karşılaştırma ve nesnenin başı",
+      "contextual_path": null,
+      "contextual_label_index": null,
+      "source_key": "[\"daha\",\"ADV\",[],\"ADV\"]",
+      "source_key_present": true,
+      "search_complete": true,
+      "target": false,
+      "selector_error_counted": false,
+      "applied": false
+    },
+    {
+      "position": "3.267.25/30",
+      "raw": "büyük",
+      "source": "büyük+Adj",
+      "source_candidates": [
+        "büyük+Adj"
+      ],
+      "source_line": 450167,
+      "gap_line": null,
+      "gap": null,
+      "paths": [
+        {
+          "word": "büyük",
+          "key": "[\"büyük\",\"ADJ\",[],\"ADJ\"]",
+          "ids": [
+            113768
+          ],
+          "surfaces": [
+            "büyük"
+          ]
+        },
+        {
+          "word": "büyük",
+          "key": "[\"büyük\",\"NOUN\",[],\"NOUN\"]",
+          "ids": [
+            76458
+          ],
+          "surfaces": [
+            "büyük"
+          ]
+        }
+      ],
+      "contextual_role": "Bölümü niteleyen sıfat",
+      "contextual_path": null,
+      "contextual_label_index": null,
+      "source_key": "[\"büyük\",\"ADJ\",[],\"ADJ\"]",
+      "source_key_present": true,
+      "search_complete": true,
+      "target": false,
+      "selector_error_counted": false,
+      "applied": false
+    },
+    {
+      "position": "3.267.25/32",
+      "raw": "yetki",
+      "source": "yetki+Noun+A3sg+Pnon+Nom",
+      "source_candidates": [
+        "yetki+Noun+A3sg+Pnon+Nom"
+      ],
+      "source_line": 450169,
+      "gap_line": null,
+      "gap": null,
+      "paths": [
+        {
+          "word": "yetki",
+          "key": "[\"yetki\",\"NOUN\",[],\"NOUN\"]",
+          "ids": [
+            71414
+          ],
+          "surfaces": [
+            "yetki"
+          ]
+        }
+      ],
+      "contextual_role": "Yer",
+      "contextual_path": null,
+      "contextual_label_index": null,
+      "source_key": "[\"yetki\",\"NOUN\",[],\"NOUN\"]",
+      "source_key_present": true,
+      "search_complete": true,
+      "target": false,
+      "selector_error_counted": false,
+      "applied": false
+    },
+    {
+      "position": "3.267.25/33",
+      "raw": "alanı",
+      "source": "alan+Noun+A3sg+P3sg+Nom",
+      "source_candidates": [
+        "al+Verb+Pos^DB+Adj+PresPart^DB+Noun+Zero+A3sg+P3sg+Nom",
+        "al+Verb+Pos^DB+Adj+PresPart^DB+Noun+Zero+A3sg+Pnon+Acc",
+        "ala+Adj^DB+Noun+Zero+A3sg+P2sg+Acc",
+        "ala+Noun+A3sg+P2sg+Acc",
+        "alan+Noun+A3sg+P3sg+Nom",
+        "alan+Noun+A3sg+Pnon+Acc"
+      ],
+      "source_line": 450170,
+      "gap_line": null,
+      "gap": null,
+      "paths": [
+        {
+          "word": "alanı",
+          "key": "[\"alan\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            210432,
+            224054
+          ],
+          "surfaces": [
+            "alan",
+            "ı"
+          ]
+        },
+        {
+          "word": "alanı",
+          "key": "[\"alan\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            210432,
+            223448
+          ],
+          "surfaces": [
+            "alan",
+            "ı"
+          ]
+        },
+        {
+          "word": "alanı",
+          "key": "[\"ala\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            205176,
+            224052,
+            223448
+          ],
+          "surfaces": [
+            "ala",
+            "n",
+            "ı"
+          ]
+        },
+        {
+          "word": "alanı",
+          "key": "[\"ala\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            204843,
+            224052,
+            223448
+          ],
+          "surfaces": [
+            "ala",
+            "n",
+            "ı"
+          ]
+        },
+        {
+          "word": "alanı",
+          "key": "[\"al\",\"VERB\",[[\"PART_AN\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            216243,
+            223171,
+            223448
+          ],
+          "surfaces": [
+            "al",
+            "an",
+            "ı"
+          ]
+        },
+        {
+          "word": "alanı",
+          "key": "[\"al\",\"VERB\",[[\"PART_AN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            216243,
+            223171,
+            223448
+          ],
+          "surfaces": [
+            "al",
+            "an",
+            "ı"
+          ]
+        },
+        {
+          "word": "alanı",
+          "key": "[\"al\",\"VERB\",[[\"PART_AN\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            216243,
+            223171,
+            224054
+          ],
+          "surfaces": [
+            "al",
+            "an",
+            "ı"
+          ]
+        },
+        {
+          "word": "alanı",
+          "key": "[\"al\",\"VERB\",[[\"PART_AN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            216243,
+            223171,
+            224054
+          ],
+          "surfaces": [
+            "al",
+            "an",
+            "ı"
+          ]
+        }
+      ],
+      "contextual_role": "Yer",
+      "contextual_path": null,
+      "contextual_label_index": null,
+      "source_key": "[\"alan\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+      "source_key_present": true,
+      "search_complete": true,
+      "target": false,
+      "selector_error_counted": false,
+      "applied": false
+    },
+    {
+      "position": "3.267.25/34",
+      "raw": "içerisinde",
+      "source": "içeri+Noun+A3sg+P3sg+Loc",
+      "source_candidates": [
+        "içeri+Noun+A3sg+P3sg+Loc"
+      ],
+      "source_line": 450171,
+      "gap_line": null,
+      "gap": null,
+      "paths": [
+        {
+          "word": "içerisinde",
+          "key": "[\"içeri\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            9084,
+            224066,
+            223512
+          ],
+          "surfaces": [
+            "içeri",
+            "si",
+            "nde"
+          ]
+        },
+        {
+          "word": "içerisinde",
+          "key": "[\"içeri\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            76658,
+            224066,
+            223512
+          ],
+          "surfaces": [
+            "içeri",
+            "si",
+            "nde"
+          ]
+        }
+      ],
+      "contextual_role": "Yer",
+      "contextual_path": null,
+      "contextual_label_index": null,
+      "source_key": "[\"içeri\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+      "source_key_present": true,
+      "search_complete": true,
+      "target": false,
+      "selector_error_counted": false,
+      "applied": false
+    },
+    {
+      "position": "3.267.25/35",
+      "raw": "bulunduran",
+      "source": "bulun+Verb^DB+Verb+Caus+Pos^DB+Adj+PresPart",
+      "source_candidates": [
+        "bulun+Verb^DB+Verb+Caus+Pos^DB+Adj+PresPart"
+      ],
+      "source_line": 450172,
+      "gap_line": null,
+      "gap": null,
+      "paths": [
+        {
+          "word": "bulunduran",
+          "key": "[\"bulundur\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+          "ids": [
+            78175,
+            223171
+          ],
+          "surfaces": [
+            "bulundur",
+            "an"
+          ]
+        },
+        {
+          "word": "bulunduran",
+          "key": "[\"bulundur\",\"VERB\",[[\"PART_AN\",\"NOUN\"]],\"NOUN\"]",
+          "ids": [
+            78175,
+            223171
+          ],
+          "surfaces": [
+            "bulundur",
+            "an"
+          ]
+        },
+        {
+          "word": "bulunduran",
+          "key": "[\"bulun\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+          "ids": [
+            108702,
+            223024,
+            223171
+          ],
+          "surfaces": [
+            "bulun",
+            "dur",
+            "an"
+          ]
+        },
+        {
+          "word": "bulunduran",
+          "key": "[\"bulun\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"PART_AN\",\"NOUN\"]],\"NOUN\"]",
+          "ids": [
+            108702,
+            223024,
+            223171
+          ],
+          "surfaces": [
+            "bulun",
+            "dur",
+            "an"
+          ]
+        }
+      ],
+      "contextual_role": "Nesneyi alan eylem",
+      "contextual_path": null,
+      "contextual_label_index": null,
+      "source_key": "[\"bulun\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+      "source_key_present": true,
+      "search_complete": true,
+      "target": false,
+      "selector_error_counted": false,
+      "applied": false
+    },
+    {
+      "position": "3.267.25/36",
+      "raw": "belediyenin",
+      "source": "belediye+Noun+A3sg+Pnon+Gen",
+      "source_candidates": [
+        "belediye+Noun+A3sg+P2sg+Gen",
+        "belediye+Noun+A3sg+Pnon+Gen"
+      ],
+      "source_line": 450173,
+      "gap_line": null,
+      "gap": null,
+      "paths": [
+        {
+          "word": "belediyenin",
+          "key": "[\"belediye\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            75277,
+            223548
+          ],
+          "surfaces": [
+            "belediye",
+            "nin"
+          ]
+        },
+        {
+          "word": "belediyenin",
+          "key": "[\"belediye\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            75277,
+            224052,
+            223534
+          ],
+          "surfaces": [
+            "belediye",
+            "n",
+            "in"
+          ]
+        }
+      ],
+      "contextual_role": "Nitelenen belediye",
+      "contextual_path": null,
+      "contextual_label_index": null,
+      "source_key": "[\"belediye\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+      "source_key_present": true,
+      "search_complete": true,
+      "target": false,
+      "selector_error_counted": false,
+      "applied": false
+    },
+    {
+      "position": "3.267.25/38",
+      "raw": "işlerine",
+      "source": "iş+Noun+A3pl+P3sg+Dat",
+      "source_candidates": [
+        "iş+Noun+A3pl+P2sg+Dat",
+        "iş+Noun+A3pl+P3pl+Dat",
+        "iş+Noun+A3pl+P3sg+Dat",
+        "iş+Noun+A3sg+P3pl+Dat",
+        "işle+Verb+Pos^DB+Adj+AorPart^DB+Noun+Zero+A3sg+P2sg+Dat",
+        "işle+Verb+Pos^DB+Adj+AorPart^DB+Noun+Zero+A3sg+P3sg+Dat"
+      ],
+      "source_line": 450175,
+      "gap_line": null,
+      "gap": null,
+      "paths": [
+        {
+          "word": "işlerine",
+          "key": "[\"iş\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            12096,
+            224126,
+            223494
+          ],
+          "surfaces": [
+            "iş",
+            "leri",
+            "ne"
+          ]
+        },
+        {
+          "word": "işlerine",
+          "key": "[\"iş\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            12096,
+            222967,
+            224042,
+            223482
+          ],
+          "surfaces": [
+            "iş",
+            "ler",
+            "in",
+            "e"
+          ]
+        },
+        {
+          "word": "işlerine",
+          "key": "[\"iş\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            12096,
+            222967,
+            224055,
+            223494
+          ],
+          "surfaces": [
+            "iş",
+            "ler",
+            "i",
+            "ne"
+          ]
+        },
+        {
+          "word": "işlerine",
+          "key": "[\"iş\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            12096,
+            222967,
+            224135,
+            223494
+          ],
+          "surfaces": [
+            "iş",
+            "ler",
+            "i",
+            "ne"
+          ]
+        },
+        {
+          "word": "işlerine",
+          "key": "[\"işle\",\"VERB\",[[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            12196,
+            223260,
+            224055,
+            223494
+          ],
+          "surfaces": [
+            "işle",
+            "r",
+            "i",
+            "ne"
+          ]
+        },
+        {
+          "word": "işlerine",
+          "key": "[\"işle\",\"VERB\",[[\"PART_AOR\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            12196,
+            223260,
+            224055,
+            223494
+          ],
+          "surfaces": [
+            "işle",
+            "r",
+            "i",
+            "ne"
+          ]
+        },
+        {
+          "word": "işlerine",
+          "key": "[\"işle\",\"VERB\",[[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            12196,
+            223260,
+            224042,
+            223482
+          ],
+          "surfaces": [
+            "işle",
+            "r",
+            "in",
+            "e"
+          ]
+        },
+        {
+          "word": "işlerine",
+          "key": "[\"işle\",\"VERB\",[[\"PART_AOR\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            12196,
+            223260,
+            224042,
+            223482
+          ],
+          "surfaces": [
+            "işle",
+            "r",
+            "in",
+            "e"
+          ]
+        },
+        {
+          "word": "işlerine",
+          "key": "[\"iş\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            12096,
+            223569,
+            223260,
+            224055,
+            223494
+          ],
+          "surfaces": [
+            "iş",
+            "le",
+            "r",
+            "i",
+            "ne"
+          ]
+        },
+        {
+          "word": "işlerine",
+          "key": "[\"iş\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            12096,
+            223569,
+            223260,
+            224055,
+            223494
+          ],
+          "surfaces": [
+            "iş",
+            "le",
+            "r",
+            "i",
+            "ne"
+          ]
+        },
+        {
+          "word": "işlerine",
+          "key": "[\"iş\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            12096,
+            223569,
+            223260,
+            224042,
+            223482
+          ],
+          "surfaces": [
+            "iş",
+            "le",
+            "r",
+            "in",
+            "e"
+          ]
+        },
+        {
+          "word": "işlerine",
+          "key": "[\"iş\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+          "ids": [
+            12096,
+            223569,
+            223260,
+            224042,
+            223482
+          ],
+          "surfaces": [
+            "iş",
+            "le",
+            "r",
+            "in",
+            "e"
+          ]
+        }
+      ],
+      "contextual_role": "Komisyonu niteleyen öbek",
+      "contextual_path": null,
+      "contextual_label_index": null,
+      "source_key": "[\"iş\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+      "source_key_present": true,
+      "search_complete": true,
+      "target": false,
+      "selector_error_counted": false,
+      "applied": false
+    },
+    {
+      "position": "3.267.25/39",
+      "raw": "bakan",
+      "source": "bakan+Noun+A3sg+Pnon+Nom",
+      "source_candidates": [
+        "bak+Verb+Pos^DB+Adj+PresPart",
+        "bakan+Noun+A3sg+Pnon+Nom"
+      ],
+      "source_line": 450176,
+      "gap_line": null,
+      "gap": null,
+      "paths": [
+        {
+          "word": "bakan",
+          "key": "[\"bakan\",\"NOUN\",[],\"NOUN\"]",
+          "ids": [
+            50998
+          ],
+          "surfaces": [
+            "bakan"
+          ]
+        },
+        {
+          "word": "bakan",
+          "key": "[\"bak\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+          "ids": [
+            52221,
+            223171
+          ],
+          "surfaces": [
+            "bak",
+            "an"
+          ]
+        },
+        {
+          "word": "bakan",
+          "key": "[\"bak\",\"VERB\",[[\"PART_AN\",\"NOUN\"]],\"NOUN\"]",
+          "ids": [
+            52221,
+            223171
+          ],
+          "surfaces": [
+            "bak",
+            "an"
+          ]
+        }
+      ],
+      "contextual_role": "Komisyonu niteleyen sıfat-fiil",
+      "contextual_path": {
+        "word": "bakan",
+        "key": "[\"bak\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          52221,
+          223171
+        ],
+        "surfaces": [
+          "bak",
+          "an"
+        ]
+      },
+      "contextual_label_index": 817500,
+      "source_key": "[\"bakan\",\"NOUN\",[],\"NOUN\"]",
+      "source_key_present": true,
+      "search_complete": true,
+      "target": false,
+      "selector_error_counted": false,
+      "applied": false
+    },
+    {
+      "position": "3.267.25/40",
+      "raw": "komisyon",
+      "source": "komisyon+Noun+A3sg+Pnon+Nom",
+      "source_candidates": [
+        "komisyon+Noun+A3sg+Pnon+Nom"
+      ],
+      "source_line": 450177,
+      "gap_line": null,
+      "gap": null,
+      "paths": [
+        {
+          "word": "komisyon",
+          "key": "[\"komisyon\",\"NOUN\",[],\"NOUN\"]",
+          "ids": [
+            21416
+          ],
+          "surfaces": [
+            "komisyon"
+          ]
+        }
+      ],
+      "contextual_role": "İşi yapanı bildiren öbek",
+      "contextual_path": null,
+      "contextual_label_index": null,
+      "source_key": "[\"komisyon\",\"NOUN\",[],\"NOUN\"]",
+      "source_key_present": true,
+      "search_complete": true,
+      "target": false,
+      "selector_error_counted": false,
+      "applied": false
+    },
+    {
+      "position": "3.267.25/42",
+      "raw": "yapılacak",
+      "source": "yap+Verb^DB+Verb+Pass+Pos^DB+Adj+FutPart+Pnon",
+      "source_candidates": [
+        "yap+Verb^DB+Verb+Pass+Pos+Fut+A3sg",
+        "yap+Verb^DB+Verb+Pass+Pos^DB+Adj+FutPart+Pnon"
+      ],
+      "source_line": 450179,
+      "gap_line": null,
+      "gap": null,
+      "paths": [
+        {
+          "word": "yapılacak",
+          "key": "[\"yap\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "ids": [
+            70014,
+            222990,
+            224206,
+            223729
+          ],
+          "surfaces": [
+            "yap",
+            "ıl",
+            "acak",
+            ""
+          ]
+        },
+        {
+          "word": "yapılacak",
+          "key": "[\"yap\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+          "ids": [
+            70014,
+            222990,
+            223207
+          ],
+          "surfaces": [
+            "yap",
+            "ıl",
+            "acak"
+          ]
+        },
+        {
+          "word": "yapılacak",
+          "key": "[\"yap\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+          "ids": [
+            70014,
+            222990,
+            223207
+          ],
+          "surfaces": [
+            "yap",
+            "ıl",
+            "acak"
+          ]
+        }
+      ],
+      "contextual_role": "Ana cümlenin çekimli yüklemi",
+      "contextual_path": {
+        "word": "yapılacak",
+        "key": "[\"yap\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          70014,
+          222990,
+          224206,
+          223729
+        ],
+        "surfaces": [
+          "yap",
+          "ıl",
+          "acak",
+          ""
+        ]
+      },
+      "contextual_label_index": 817508,
+      "source_key": "[\"yap\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+      "source_key_present": true,
+      "search_complete": true,
+      "target": false,
+      "selector_error_counted": false,
+      "applied": false
+    }
+  ],
+  "p23_context": [],
+  "near_pair": [],
+  "duplicate_pair": [],
+  "comparison_only": [
+    "1.8.27/0",
+    "1.8.27/1",
+    "1.8.27/2",
+    "1.8.27/3",
+    "1.8.27/4",
+    "1.8.27/5",
+    "1.8.27/7",
+    "1.8.27/8",
+    "3.93.40/1",
+    "3.93.40/2",
+    "3.93.40/3",
+    "3.93.40/4",
+    "3.93.40/5",
+    "3.93.40/6",
+    "3.93.40/7",
+    "3.93.40/8",
+    "3.93.40/9",
+    "3.93.40/10",
+    "3.93.40/12",
+    "3.146.18/5",
+    "3.146.18/6",
+    "3.146.18/8",
+    "3.146.18/9",
+    "3.146.18/10",
+    "3.146.18/12",
+    "3.146.18/13",
+    "3.146.18/14",
+    "3.267.25/3",
+    "3.267.25/5",
+    "3.267.25/17",
+    "3.267.25/19",
+    "3.267.25/22",
+    "3.267.25/24",
+    "3.267.25/25",
+    "3.267.25/26",
+    "3.267.25/27",
+    "3.267.25/28",
+    "3.267.25/29",
+    "3.267.25/30",
+    "3.267.25/32",
+    "3.267.25/33",
+    "3.267.25/34",
+    "3.267.25/35",
+    "3.267.25/36",
+    "3.267.25/38",
+    "3.267.25/39",
+    "3.267.25/40",
+    "3.267.25/42",
+    "2.1.1128/3",
+    "2.1.3672/2",
+    "2.1.4349/4",
+    "2.1.4442/4",
+    "2.1.5291/17",
+    "1.15.137/5",
+    "1.15.141/6",
+    "2.1.3768/8",
+    "2.1.4829/5",
+    "2.1.4856/5",
+    "2.1.4866/5",
+    "2.1.4890/12",
+    "2.1.5579/5",
+    "2.1.5663/18",
+    "2.1.5977/5",
+    "3.25.70/20",
+    "3.135.68/7",
+    "3.158.18/14",
+    "3.171.36/4",
+    "3.321.36/35",
+    "3.350.10/7",
+    "3.350.10/15",
+    "3.350.10/3",
+    "3.350.10/4",
+    "3.350.10/5",
+    "3.350.10/6",
+    "3.350.10/11",
+    "3.350.10/12",
+    "3.350.10/13",
+    "3.350.10/14"
+  ],
+  "rows": [
+    {
+      "position": "1.8.27/6",
+      "raw": "bölümünü",
+      "groups": [
+        "bolumunu",
+        "focus",
+        "big",
+        "p3"
+      ],
+      "excerpt": "gelen kazancının büyük bölümünü partiye bağışladı .",
+      "p15": "bölüm+Noun+A3sg+P3sg+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümünü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          224060,
+          223478
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü",
+          "nü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölüm\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": true
+    },
+    {
+      "position": "3.93.40/11",
+      "raw": "bölümünü",
+      "groups": [
+        "bolumunu",
+        "focus",
+        "important",
+        "p2"
+      ],
+      "excerpt": "ve sermayesinin önemli bölümünü kaybetmişti .",
+      "p15": "bölüm+Noun+A3sg+P2sg+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümünü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          224050,
+          223454
+        ],
+        "surfaces": [
+          "bölüm",
+          "ün",
+          "ü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölüm\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": true
+    },
+    {
+      "position": "3.146.18/11",
+      "raw": "bölümünü",
+      "groups": [
+        "bolumunu",
+        "focus",
+        "big",
+        "p3"
+      ],
+      "excerpt": "bu sayının büyük bölümünü çocuklarla kadınlar oluşturuyor",
+      "p15": "bölüm+Noun+A3sg+P3sg+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümünü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          224060,
+          223478
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü",
+          "nü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölüm\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": true
+    },
+    {
+      "position": "3.267.25/31",
+      "raw": "bölümünü",
+      "groups": [
+        "bolumunu",
+        "focus",
+        "big",
+        "p3"
+      ],
+      "excerpt": "itibariyle daha büyük bölümünü yetki alanı içerisinde",
+      "p15": "bölüm+Noun+A3sg+P3sg+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümünü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          224060,
+          223478
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü",
+          "nü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölüm\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": true
+    },
+    {
+      "position": "1.8.27/0",
+      "raw": "Romanlarından",
+      "groups": [],
+      "excerpt": "Romanlarından ve oyunlarından gelen",
+      "p15": "roman+Noun+A3pl+P3sg+Abl",
+      "origin": "metadata",
+      "source_path": {
+        "word": "Romanlarından",
+        "key": "[\"roman\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          47094,
+          222970,
+          224054,
+          223527
+        ],
+        "surfaces": [
+          "Roman",
+          "lar",
+          "ı",
+          "ndan"
+        ]
+      },
+      "candidate_keys": [
+        "[\"roman\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+        "[\"roman\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+        "[\"roman\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+        "[\"roman\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+        "[\"roman\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+        "[\"roman\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+        "[\"roman\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+        "[\"roman\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+        "[\"roman\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+        "[\"roman\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+        "[\"roman\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+        "[\"roman\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+        "[\"roman\",\"PROPN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"PROPN\"]",
+        "[\"roman\",\"PROPN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ABL\",\"-\"]],\"PROPN\"]",
+        "[\"roman\",\"PROPN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"PROPN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "1.8.27/1",
+      "raw": "ve",
+      "groups": [],
+      "excerpt": "Romanlarından ve oyunlarından gelen kazancının",
+      "p15": "ve+Conj",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "ve",
+        "key": "[\"ve\",\"CONJ\",[],\"CONJ\"]",
+        "ids": [
+          68052
+        ],
+        "surfaces": [
+          "ve"
+        ]
+      },
+      "candidate_keys": [
+        "[\"ve\",\"CONJ\",[],\"CONJ\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "1.8.27/2",
+      "raw": "oyunlarından",
+      "groups": [],
+      "excerpt": "Romanlarından ve oyunlarından gelen kazancının büyük",
+      "p15": "oyun+Noun+A3pl+P3sg+Abl",
+      "origin": "metadata",
+      "source_path": {
+        "word": "oyunlarından",
+        "key": "[\"oyun\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          39889,
+          222970,
+          224054,
+          223527
+        ],
+        "surfaces": [
+          "oyun",
+          "lar",
+          "ı",
+          "ndan"
+        ]
+      },
+      "candidate_keys": [
+        "[\"oyun\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+        "[\"oyun\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+        "[\"oyun\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+        "[\"oyun\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+        "[\"oyun\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+        "[\"oyun\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+        "[\"oyun\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+        "[\"oyun\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "1.8.27/3",
+      "raw": "gelen",
+      "groups": [],
+      "excerpt": "Romanlarından ve oyunlarından gelen kazancının büyük bölümünü",
+      "p15": "gel+Verb+Pos^DB+Adj+PresPart",
+      "origin": "metadata",
+      "source_path": {
+        "word": "gelen",
+        "key": "[\"gel\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          216957,
+          223174
+        ],
+        "surfaces": [
+          "gel",
+          "en"
+        ]
+      },
+      "candidate_keys": [
+        "[\"ge\",\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"TAM_IMP\",\"-\"],[\"AGR_2_SING\",\"-\"]],\"VERB\"]",
+        "[\"ge\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"TAM_IMP\",\"-\"],[\"AGR_2_SING\",\"-\"]],\"VERB\"]",
+        "[\"gel\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "[\"gel\",\"VERB\",[[\"PART_AN\",\"NOUN\"]],\"NOUN\"]",
+        "[\"gele\",\"NOUN\",[[\"POSS_2_SING\",\"-\"]],\"NOUN\"]",
+        "[\"gelen\",\"ADJ\",[],\"ADJ\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "1.8.27/4",
+      "raw": "kazancının",
+      "groups": [],
+      "excerpt": "ve oyunlarından gelen kazancının büyük bölümünü partiye",
+      "p15": "kazanç+Noun+A3sg+P3sg+Gen",
+      "origin": "metadata",
+      "source_path": {
+        "word": "kazancının",
+        "key": "[\"kazanç\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          17644,
+          224054,
+          223545
+        ],
+        "surfaces": [
+          "kazanc",
+          "ı",
+          "nın"
+        ]
+      },
+      "candidate_keys": [
+        "[\"kaz\",\"VERB\",[[\"PART_AN\",\"NOUN\"],[\"N_AGENT\",\"NOUN\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"kaz\",\"VERB\",[[\"PART_AN\",\"NOUN\"],[\"N_AGENT\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"kazan\",\"NOUN\",[[\"N_AGENT\",\"NOUN\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"kazan\",\"NOUN\",[[\"N_AGENT\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"kazanç\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"kazanç\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "1.8.27/5",
+      "raw": "büyük",
+      "groups": [],
+      "excerpt": "oyunlarından gelen kazancının büyük bölümünü partiye bağışladı",
+      "p15": "büyük+Adj",
+      "origin": "metadata",
+      "source_path": {
+        "word": "büyük",
+        "key": "[\"büyük\",\"ADJ\",[],\"ADJ\"]",
+        "ids": [
+          113768
+        ],
+        "surfaces": [
+          "büyük"
+        ]
+      },
+      "candidate_keys": [
+        "[\"büyük\",\"ADJ\",[],\"ADJ\"]",
+        "[\"büyük\",\"NOUN\",[],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "1.8.27/7",
+      "raw": "partiye",
+      "groups": [],
+      "excerpt": "kazancının büyük bölümünü partiye bağışladı .",
+      "p15": "parti+Noun+A3sg+Pnon+Dat",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "partiye",
+        "key": "[\"parti\",\"NOUN\",[[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          41845,
+          223488
+        ],
+        "surfaces": [
+          "parti",
+          "ye"
+        ]
+      },
+      "candidate_keys": [
+        "[\"parti\",\"NOUN\",[[\"CASE_DAT\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "1.8.27/8",
+      "raw": "bağışladı",
+      "groups": [],
+      "excerpt": "büyük bölümünü partiye bağışladı .",
+      "p15": "bağışla+Verb+Pos+Past+A3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bağışladı",
+        "key": "[\"bağışla\",\"VERB\",[[\"TAM_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          49018,
+          224149,
+          223729
+        ],
+        "surfaces": [
+          "bağışla",
+          "dı",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"bağış\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"TAM_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"bağışla\",\"VERB\",[[\"TAM_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.93.40/1",
+      "raw": "Rumların",
+      "groups": [],
+      "excerpt": "Çünkü Rumların göçüyle birlikte Türkiye",
+      "p15": "rum+Noun+A3pl+Pnon+Gen",
+      "origin": "gap",
+      "source_path": null,
+      "candidate_keys": [
+        "[\"rum\",\"PROPN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_GEN\",\"-\"]],\"PROPN\"]",
+        "[\"rum\",\"PROPN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"]],\"PROPN\"]",
+        "[\"rum\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"]],\"NOUN\"]",
+        "[\"rum\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_2_SING\",\"-\"]],\"NOUN\"]",
+        "[\"rum\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"rum\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": "ROOT_POS_GAP",
+      "focus": false
+    },
+    {
+      "position": "3.93.40/2",
+      "raw": "göçüyle",
+      "groups": [],
+      "excerpt": "Çünkü Rumların göçüyle birlikte Türkiye yetişmiş",
+      "p15": "göçü+Noun+A3sg+Pnon+Ins",
+      "origin": "metadata",
+      "source_path": {
+        "word": "göçüyle",
+        "key": "[\"göçü\",\"NOUN\",[[\"CASE_INS\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          218088,
+          223984
+        ],
+        "surfaces": [
+          "göçü",
+          "yle"
+        ]
+      },
+      "candidate_keys": [
+        "[\"göç\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_INS\",\"-\"]],\"NOUN\"]",
+        "[\"göçü\",\"NOUN\",[[\"CASE_INS\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.93.40/3",
+      "raw": "birlikte",
+      "groups": [],
+      "excerpt": "Çünkü Rumların göçüyle birlikte Türkiye yetişmiş insan",
+      "p15": "birlikte+Postp+PCIns",
+      "origin": "metadata",
+      "source_path": {
+        "word": "birlikte",
+        "key": "[\"birlikte\",\"ADP\",[],\"ADP\"]",
+        "ids": [
+          93951
+        ],
+        "surfaces": [
+          "birlikte"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bir\",\"ADJ\",[[\"A_NESS\",\"NOUN\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+        "[\"birlik\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+        "[\"birlik\",\"NOUN\",[[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+        "[\"birlikte\",\"ADP\",[],\"ADP\"]",
+        "[\"birlikte\",\"ADV\",[],\"ADV\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.93.40/4",
+      "raw": "Türkiye",
+      "groups": [],
+      "excerpt": "Rumların göçüyle birlikte Türkiye yetişmiş insan gücünün",
+      "p15": "Türkiye+Noun+Prop+A3sg+Pnon+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "Türkiye",
+        "key": "[\"türkiye\",\"PROPN\",[],\"PROPN\"]",
+        "ids": [
+          102482
+        ],
+        "surfaces": [
+          "Türkiye"
+        ]
+      },
+      "candidate_keys": [
+        "[\"türki\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+        "[\"türkiye\",\"PROPN\",[],\"PROPN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.93.40/5",
+      "raw": "yetişmiş",
+      "groups": [],
+      "excerpt": "göçüyle birlikte Türkiye yetişmiş insan gücünün ve",
+      "p15": "yetiş+Verb+Pos^DB+Adj+NarrPart",
+      "origin": "metadata",
+      "source_path": {
+        "word": "yetişmiş",
+        "key": "[\"yetiş\",\"VERB\",[[\"PART_MIS\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          71405,
+          223234
+        ],
+        "surfaces": [
+          "yetiş",
+          "miş"
+        ]
+      },
+      "candidate_keys": [
+        "[\"ye\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"VN_IS\",\"NOUN\"],[\"COP_EVID\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"yet\",\"VERB\",[[\"VN_IS\",\"NOUN\"],[\"COP_EVID\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"yetiş\",\"VERB\",[[\"PART_MIS\",\"ADJ\"]],\"ADJ\"]",
+        "[\"yetiş\",\"VERB\",[[\"PART_MIS\",\"NOUN\"]],\"NOUN\"]",
+        "[\"yetiş\",\"VERB\",[[\"TAM_EVID\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.93.40/6",
+      "raw": "insan",
+      "groups": [],
+      "excerpt": "birlikte Türkiye yetişmiş insan gücünün ve sermayesinin",
+      "p15": "insan+Noun+A3sg+Pnon+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "insan",
+        "key": "[\"insan\",\"NOUN\",[],\"NOUN\"]",
+        "ids": [
+          10950
+        ],
+        "surfaces": [
+          "insan"
+        ]
+      },
+      "candidate_keys": [
+        "[\"insan\",\"ADJ\",[],\"ADJ\"]",
+        "[\"insan\",\"NOUN\",[],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.93.40/7",
+      "raw": "gücünün",
+      "groups": [],
+      "excerpt": "Türkiye yetişmiş insan gücünün ve sermayesinin önemli",
+      "p15": "güç+Noun+A3sg+P3sg+Gen",
+      "origin": "metadata",
+      "source_path": {
+        "word": "gücünün",
+        "key": "[\"güç\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          219083,
+          224060,
+          223554
+        ],
+        "surfaces": [
+          "güc",
+          "ü",
+          "nün"
+        ]
+      },
+      "candidate_keys": [
+        "[\"güç\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"güç\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.93.40/8",
+      "raw": "ve",
+      "groups": [],
+      "excerpt": "yetişmiş insan gücünün ve sermayesinin önemli bölümünü",
+      "p15": "ve+Conj",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "ve",
+        "key": "[\"ve\",\"CONJ\",[],\"CONJ\"]",
+        "ids": [
+          68052
+        ],
+        "surfaces": [
+          "ve"
+        ]
+      },
+      "candidate_keys": [
+        "[\"ve\",\"CONJ\",[],\"CONJ\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.93.40/9",
+      "raw": "sermayesinin",
+      "groups": [],
+      "excerpt": "insan gücünün ve sermayesinin önemli bölümünü kaybetmişti",
+      "p15": "sermaye+Noun+A3sg+P3sg+Gen",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "sermayesinin",
+        "key": "[\"sermaye\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          51055,
+          224066,
+          223548
+        ],
+        "surfaces": [
+          "sermaye",
+          "si",
+          "nin"
+        ]
+      },
+      "candidate_keys": [
+        "[\"sermaye\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.93.40/10",
+      "raw": "önemli",
+      "groups": [],
+      "excerpt": "gücünün ve sermayesinin önemli bölümünü kaybetmişti .",
+      "p15": "önem+Noun+A3sg+Pnon+Nom^DB+Adj+With",
+      "origin": "metadata",
+      "source_path": {
+        "word": "önemli",
+        "key": "[\"önem\",\"NOUN\",[[\"WITH\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          40366,
+          223650
+        ],
+        "surfaces": [
+          "önem",
+          "li"
+        ]
+      },
+      "candidate_keys": [
+        "[\"önem\",\"NOUN\",[[\"WITH\",\"ADJ\"]],\"ADJ\"]",
+        "[\"önem\",\"NOUN\",[[\"WITH\",\"ADV\"]],\"ADV\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.93.40/12",
+      "raw": "kaybetmişti",
+      "groups": [],
+      "excerpt": "sermayesinin önemli bölümünü kaybetmişti .",
+      "p15": "kaybet+Verb+Pos+Narr+Past+A3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "kaybetmişti",
+        "key": "[\"kaybet\",\"VERB\",[[\"TAM_EVID\",\"-\"],[\"COP_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          17285,
+          224176,
+          222874,
+          223729
+        ],
+        "surfaces": [
+          "kaybet",
+          "miş",
+          "ti",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"kaybet\",\"VERB\",[[\"PART_MIS\",\"ADJ\"],[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"kaybet\",\"VERB\",[[\"PART_MIS\",\"NOUN\"],[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"kaybet\",\"VERB\",[[\"TAM_EVID\",\"-\"],[\"COP_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.146.18/5",
+      "raw": "mülteci",
+      "groups": [],
+      "excerpt": "üzerinde 31 milyon mülteci var ve bu",
+      "p15": "mülteci+Noun+A3sg+Pnon+Nom",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "mülteci",
+        "key": "[\"mülteci\",\"NOUN\",[],\"NOUN\"]",
+        "ids": [
+          34580
+        ],
+        "surfaces": [
+          "mülteci"
+        ]
+      },
+      "candidate_keys": [
+        "[\"mülteci\",\"NOUN\",[],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.146.18/6",
+      "raw": "var",
+      "groups": [],
+      "excerpt": "31 milyon mülteci var ve bu sayının",
+      "p15": "var+Adj",
+      "origin": "metadata",
+      "source_path": {
+        "word": "var",
+        "key": "[\"var\",\"ADJ\",[],\"ADJ\"]",
+        "ids": [
+          67743
+        ],
+        "surfaces": [
+          "var"
+        ]
+      },
+      "candidate_keys": [
+        "[\"var\",\"ADJ\",[],\"ADJ\"]",
+        "[\"var\",\"NOUN\",[],\"NOUN\"]",
+        "[\"var\",\"VERB\",[[\"TAM_IMP\",\"-\"],[\"AGR_2_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.146.18/8",
+      "raw": "bu",
+      "groups": [],
+      "excerpt": "mülteci var ve bu sayının büyük bölümünü",
+      "p15": "bu+Det",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bu",
+        "key": "[\"bu\",\"DET\",[],\"DET\"]",
+        "ids": [
+          106512
+        ],
+        "surfaces": [
+          "bu"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bu\",\"DET\",[],\"DET\"]",
+        "[\"bu\",\"PRON\",[],\"PRON\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.146.18/9",
+      "raw": "sayının",
+      "groups": [],
+      "excerpt": "var ve bu sayının büyük bölümünü çocuklarla",
+      "p15": "sayı+Noun+A3sg+Pnon+Gen",
+      "origin": "metadata",
+      "source_path": {
+        "word": "sayının",
+        "key": "[\"sayı\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          49774,
+          223545
+        ],
+        "surfaces": [
+          "sayı",
+          "nın"
+        ]
+      },
+      "candidate_keys": [
+        "[\"say\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"say\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"sayı\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"sayı\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"sayın\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"sayın\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.146.18/10",
+      "raw": "büyük",
+      "groups": [],
+      "excerpt": "ve bu sayının büyük bölümünü çocuklarla kadınlar",
+      "p15": "büyük+Adj",
+      "origin": "metadata",
+      "source_path": {
+        "word": "büyük",
+        "key": "[\"büyük\",\"ADJ\",[],\"ADJ\"]",
+        "ids": [
+          113768
+        ],
+        "surfaces": [
+          "büyük"
+        ]
+      },
+      "candidate_keys": [
+        "[\"büyük\",\"ADJ\",[],\"ADJ\"]",
+        "[\"büyük\",\"NOUN\",[],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.146.18/12",
+      "raw": "çocuklarla",
+      "groups": [],
+      "excerpt": "sayının büyük bölümünü çocuklarla kadınlar oluşturuyor .",
+      "p15": "çocuk+Noun+A3pl+Pnon+Ins",
+      "origin": "metadata",
+      "source_path": {
+        "word": "çocuklarla",
+        "key": "[\"çocuk\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_INS\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          75948,
+          222970,
+          223975
+        ],
+        "surfaces": [
+          "çocuk",
+          "lar",
+          "la"
+        ]
+      },
+      "candidate_keys": [
+        "[\"çocuk\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"A_MAKE\",\"VERB\"],[\"TAM_IMP\",\"-\"],[\"AGR_2_SING\",\"-\"]],\"VERB\"]",
+        "[\"çocuk\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_INS\",\"-\"]],\"NOUN\"]",
+        "[\"çocuk\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"CASE_INS\",\"-\"]],\"NOUN\"]",
+        "[\"çocuk\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"TAM_IMP\",\"-\"],[\"AGR_2_SING\",\"-\"]],\"VERB\"]",
+        "[\"çocuk\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"CASE_INS\",\"-\"]],\"NOUN\"]",
+        "[\"çocuk\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"A_MAKE\",\"VERB\"],[\"TAM_IMP\",\"-\"],[\"AGR_2_SING\",\"-\"]],\"VERB\"]",
+        "[\"çocuk\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_INS\",\"-\"]],\"NOUN\"]",
+        "[\"çocuk\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"CASE_INS\",\"-\"]],\"NOUN\"]",
+        "[\"çocuk\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"TAM_IMP\",\"-\"],[\"AGR_2_SING\",\"-\"]],\"VERB\"]",
+        "[\"çocuk\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_INS\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.146.18/13",
+      "raw": "kadınlar",
+      "groups": [],
+      "excerpt": "büyük bölümünü çocuklarla kadınlar oluşturuyor .",
+      "p15": "kadın+Noun+A3pl+Pnon+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "kadınlar",
+        "key": "[\"kadın\",\"NOUN\",[[\"NUMBER_PL\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          13502,
+          222970
+        ],
+        "surfaces": [
+          "kadın",
+          "lar"
+        ]
+      },
+      "candidate_keys": [
+        "[\"kadı\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"COP_PRESENT\",\"VERB\"],[\"AGR_3_PLUR\",\"-\"]],\"VERB\"]",
+        "[\"kadın\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"]],\"ADJ\"]",
+        "[\"kadın\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"]],\"NOUN\"]",
+        "[\"kadın\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"kadın\",\"ADJ\",[[\"COP_PRESENT\",\"VERB\"],[\"AGR_3_PLUR\",\"-\"]],\"VERB\"]",
+        "[\"kadın\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"]],\"NOUN\"]",
+        "[\"kadın\",\"NOUN\",[[\"COP_PRESENT\",\"VERB\"],[\"AGR_3_PLUR\",\"-\"]],\"VERB\"]",
+        "[\"kadın\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"]],\"ADJ\"]",
+        "[\"kadın\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"]],\"NOUN\"]",
+        "[\"kadın\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"kadın\",\"NOUN\",[[\"NUMBER_PL\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.146.18/14",
+      "raw": "oluşturuyor",
+      "groups": [],
+      "excerpt": "bölümünü çocuklarla kadınlar oluşturuyor .",
+      "p15": "oluş+Verb^DB+Verb+Caus+Pos+Prog1+A3sg",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "oluşturuyor",
+        "key": "[\"oluş\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_PROG1\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          38698,
+          223036,
+          224191,
+          223729
+        ],
+        "surfaces": [
+          "oluş",
+          "tur",
+          "uyor",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"oluş\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_PROG1\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.267.25/3",
+      "raw": "mahallenin",
+      "groups": [],
+      "excerpt": "6 - Bir mahallenin veya köyün birden",
+      "p15": "mahalle+Noun+A3sg+Pnon+Gen",
+      "origin": "metadata",
+      "source_path": {
+        "word": "mahallenin",
+        "key": "[\"mahalle\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          27092,
+          223548
+        ],
+        "surfaces": [
+          "mahalle",
+          "nin"
+        ]
+      },
+      "candidate_keys": [
+        "[\"mahal\",\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"TAM_IMP\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+        "[\"mahal\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"TAM_IMP\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+        "[\"mahalle\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"mahalle\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.267.25/5",
+      "raw": "köyün",
+      "groups": [],
+      "excerpt": "Bir mahallenin veya köyün birden fazla belediyenin",
+      "p15": "köy+Noun+A3sg+Pnon+Gen",
+      "origin": "metadata",
+      "source_path": {
+        "word": "köyün",
+        "key": "[\"köy\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          23018,
+          223542
+        ],
+        "surfaces": [
+          "köy",
+          "ün"
+        ]
+      },
+      "candidate_keys": [
+        "[\"köy\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"köy\",\"NOUN\",[[\"POSS_2_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.267.25/17",
+      "raw": "mahalle",
+      "groups": [],
+      "excerpt": "halinde , bu mahalle veya köye ait",
+      "p15": "mahalle+Noun+A3sg+Pnon+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "mahalle",
+        "key": "[\"mahalle\",\"NOUN\",[],\"NOUN\"]",
+        "ids": [
+          27092
+        ],
+        "surfaces": [
+          "mahalle"
+        ]
+      },
+      "candidate_keys": [
+        "[\"mahal\",\"NOUN\",[[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+        "[\"mahal\",\"NOUN\",[[\"CASE_INS\",\"-\"]],\"NOUN\"]",
+        "[\"mahal\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"TAM_IMP\",\"-\"],[\"AGR_2_SING\",\"-\"]],\"VERB\"]",
+        "[\"mahalle\",\"NOUN\",[],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.267.25/19",
+      "raw": "köye",
+      "groups": [],
+      "excerpt": "bu mahalle veya köye ait takdir işlemi",
+      "p15": "köy+Noun+A3sg+Pnon+Dat",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "köye",
+        "key": "[\"köy\",\"NOUN\",[[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          23018,
+          223482
+        ],
+        "surfaces": [
+          "köy",
+          "e"
+        ]
+      },
+      "candidate_keys": [
+        "[\"köy\",\"NOUN\",[[\"CASE_DAT\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.267.25/22",
+      "raw": "işlemi",
+      "groups": [],
+      "excerpt": "köye ait takdir işlemi , mahalle veya",
+      "p15": "işlem+Noun+A3sg+P3sg+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "işlemi",
+        "key": "[\"işlem\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          12186,
+          224055
+        ],
+        "surfaces": [
+          "işlem",
+          "i"
+        ]
+      },
+      "candidate_keys": [
+        "[\"işlem\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"işlem\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.267.25/24",
+      "raw": "mahalle",
+      "groups": [],
+      "excerpt": "takdir işlemi , mahalle veya köyün alan",
+      "p15": "mahalle+Noun+A3sg+Pnon+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "mahalle",
+        "key": "[\"mahalle\",\"NOUN\",[],\"NOUN\"]",
+        "ids": [
+          27092
+        ],
+        "surfaces": [
+          "mahalle"
+        ]
+      },
+      "candidate_keys": [
+        "[\"mahal\",\"NOUN\",[[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+        "[\"mahal\",\"NOUN\",[[\"CASE_INS\",\"-\"]],\"NOUN\"]",
+        "[\"mahal\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"TAM_IMP\",\"-\"],[\"AGR_2_SING\",\"-\"]],\"VERB\"]",
+        "[\"mahalle\",\"NOUN\",[],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.267.25/25",
+      "raw": "veya",
+      "groups": [],
+      "excerpt": "işlemi , mahalle veya köyün alan itibariyle",
+      "p15": "veya+Conj",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "veya",
+        "key": "[\"veya\",\"CONJ\",[],\"CONJ\"]",
+        "ids": [
+          68442
+        ],
+        "surfaces": [
+          "veya"
+        ]
+      },
+      "candidate_keys": [
+        "[\"veya\",\"CONJ\",[],\"CONJ\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.267.25/26",
+      "raw": "köyün",
+      "groups": [],
+      "excerpt": ", mahalle veya köyün alan itibariyle daha",
+      "p15": "köy+Noun+A3sg+Pnon+Gen",
+      "origin": "metadata",
+      "source_path": {
+        "word": "köyün",
+        "key": "[\"köy\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          23018,
+          223542
+        ],
+        "surfaces": [
+          "köy",
+          "ün"
+        ]
+      },
+      "candidate_keys": [
+        "[\"köy\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"köy\",\"NOUN\",[[\"POSS_2_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.267.25/27",
+      "raw": "alan",
+      "groups": [],
+      "excerpt": "mahalle veya köyün alan itibariyle daha büyük",
+      "p15": "alan+Noun+A3sg+Pnon+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "alan",
+        "key": "[\"alan\",\"NOUN\",[],\"NOUN\"]",
+        "ids": [
+          210432
+        ],
+        "surfaces": [
+          "alan"
+        ]
+      },
+      "candidate_keys": [
+        "[\"al\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "[\"al\",\"VERB\",[[\"PART_AN\",\"NOUN\"]],\"NOUN\"]",
+        "[\"ala\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"]],\"NOUN\"]",
+        "[\"ala\",\"NOUN\",[[\"POSS_2_SING\",\"-\"]],\"NOUN\"]",
+        "[\"alan\",\"NOUN\",[],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.267.25/28",
+      "raw": "itibariyle",
+      "groups": [],
+      "excerpt": "veya köyün alan itibariyle daha büyük bölümünü",
+      "p15": "itibari+Noun+A3sg+Pnon+Ins",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "itibariyle",
+        "key": "[\"itibari\",\"NOUN\",[[\"CASE_INS\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          233642,
+          223984
+        ],
+        "surfaces": [
+          "itibari",
+          "yle"
+        ]
+      },
+      "candidate_keys": [
+        "[\"itibari\",\"NOUN\",[[\"CASE_INS\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.267.25/29",
+      "raw": "daha",
+      "groups": [],
+      "excerpt": "köyün alan itibariyle daha büyük bölümünü yetki",
+      "p15": "daha+Adverb",
+      "origin": "metadata",
+      "source_path": {
+        "word": "daha",
+        "key": "[\"daha\",\"ADV\",[],\"ADV\"]",
+        "ids": [
+          158615
+        ],
+        "surfaces": [
+          "daha"
+        ]
+      },
+      "candidate_keys": [
+        "[\"daha\",\"ADV\",[],\"ADV\"]",
+        "[\"daha\",\"NOUN\",[],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.267.25/30",
+      "raw": "büyük",
+      "groups": [],
+      "excerpt": "alan itibariyle daha büyük bölümünü yetki alanı",
+      "p15": "büyük+Adj",
+      "origin": "metadata",
+      "source_path": {
+        "word": "büyük",
+        "key": "[\"büyük\",\"ADJ\",[],\"ADJ\"]",
+        "ids": [
+          113768
+        ],
+        "surfaces": [
+          "büyük"
+        ]
+      },
+      "candidate_keys": [
+        "[\"büyük\",\"ADJ\",[],\"ADJ\"]",
+        "[\"büyük\",\"NOUN\",[],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.267.25/32",
+      "raw": "yetki",
+      "groups": [],
+      "excerpt": "daha büyük bölümünü yetki alanı içerisinde bulunduran",
+      "p15": "yetki+Noun+A3sg+Pnon+Nom",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "yetki",
+        "key": "[\"yetki\",\"NOUN\",[],\"NOUN\"]",
+        "ids": [
+          71414
+        ],
+        "surfaces": [
+          "yetki"
+        ]
+      },
+      "candidate_keys": [
+        "[\"yetki\",\"NOUN\",[],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.267.25/33",
+      "raw": "alanı",
+      "groups": [],
+      "excerpt": "büyük bölümünü yetki alanı içerisinde bulunduran belediyenin",
+      "p15": "alan+Noun+A3sg+P3sg+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "alanı",
+        "key": "[\"alan\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          210432,
+          224054
+        ],
+        "surfaces": [
+          "alan",
+          "ı"
+        ]
+      },
+      "candidate_keys": [
+        "[\"al\",\"VERB\",[[\"PART_AN\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"al\",\"VERB\",[[\"PART_AN\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"al\",\"VERB\",[[\"PART_AN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"al\",\"VERB\",[[\"PART_AN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"ala\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"ala\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"alan\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"alan\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.267.25/34",
+      "raw": "içerisinde",
+      "groups": [],
+      "excerpt": "bölümünü yetki alanı içerisinde bulunduran belediyenin takdir",
+      "p15": "içeri+Noun+A3sg+P3sg+Loc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "içerisinde",
+        "key": "[\"içeri\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          76658,
+          224066,
+          223512
+        ],
+        "surfaces": [
+          "içeri",
+          "si",
+          "nde"
+        ]
+      },
+      "candidate_keys": [
+        "[\"içeri\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+        "[\"içeri\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.267.25/35",
+      "raw": "bulunduran",
+      "groups": [],
+      "excerpt": "yetki alanı içerisinde bulunduran belediyenin takdir işlerine",
+      "p15": "bulun+Verb^DB+Verb+Caus+Pos^DB+Adj+PresPart",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bulunduran",
+        "key": "[\"bulun\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          108702,
+          223024,
+          223171
+        ],
+        "surfaces": [
+          "bulun",
+          "dur",
+          "an"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bulun\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "[\"bulun\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"PART_AN\",\"NOUN\"]],\"NOUN\"]",
+        "[\"bulundur\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "[\"bulundur\",\"VERB\",[[\"PART_AN\",\"NOUN\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.267.25/36",
+      "raw": "belediyenin",
+      "groups": [],
+      "excerpt": "alanı içerisinde bulunduran belediyenin takdir işlerine bakan",
+      "p15": "belediye+Noun+A3sg+Pnon+Gen",
+      "origin": "metadata",
+      "source_path": {
+        "word": "belediyenin",
+        "key": "[\"belediye\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          75277,
+          223548
+        ],
+        "surfaces": [
+          "belediye",
+          "nin"
+        ]
+      },
+      "candidate_keys": [
+        "[\"belediye\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"belediye\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.267.25/38",
+      "raw": "işlerine",
+      "groups": [],
+      "excerpt": "bulunduran belediyenin takdir işlerine bakan komisyon tarafından",
+      "p15": "iş+Noun+A3pl+P3sg+Dat",
+      "origin": "metadata",
+      "source_path": {
+        "word": "işlerine",
+        "key": "[\"iş\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          12096,
+          222967,
+          224055,
+          223494
+        ],
+        "surfaces": [
+          "iş",
+          "ler",
+          "i",
+          "ne"
+        ]
+      },
+      "candidate_keys": [
+        "[\"iş\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+        "[\"iş\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+        "[\"iş\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+        "[\"iş\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+        "[\"iş\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+        "[\"iş\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+        "[\"iş\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+        "[\"iş\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+        "[\"işle\",\"VERB\",[[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+        "[\"işle\",\"VERB\",[[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+        "[\"işle\",\"VERB\",[[\"PART_AOR\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+        "[\"işle\",\"VERB\",[[\"PART_AOR\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.267.25/39",
+      "raw": "bakan",
+      "groups": [],
+      "excerpt": "belediyenin takdir işlerine bakan komisyon tarafından yapılacak",
+      "p15": "bakan+Noun+A3sg+Pnon+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bakan",
+        "key": "[\"bakan\",\"NOUN\",[],\"NOUN\"]",
+        "ids": [
+          50998
+        ],
+        "surfaces": [
+          "bakan"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bak\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "[\"bak\",\"VERB\",[[\"PART_AN\",\"NOUN\"]],\"NOUN\"]",
+        "[\"bakan\",\"NOUN\",[],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.267.25/40",
+      "raw": "komisyon",
+      "groups": [],
+      "excerpt": "takdir işlerine bakan komisyon tarafından yapılacak .",
+      "p15": "komisyon+Noun+A3sg+Pnon+Nom",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "komisyon",
+        "key": "[\"komisyon\",\"NOUN\",[],\"NOUN\"]",
+        "ids": [
+          21416
+        ],
+        "surfaces": [
+          "komisyon"
+        ]
+      },
+      "candidate_keys": [
+        "[\"komisyon\",\"NOUN\",[],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.267.25/42",
+      "raw": "yapılacak",
+      "groups": [],
+      "excerpt": "bakan komisyon tarafından yapılacak .",
+      "p15": "yap+Verb^DB+Verb+Pass+Pos^DB+Adj+FutPart+Pnon",
+      "origin": "metadata",
+      "source_path": {
+        "word": "yapılacak",
+        "key": "[\"yap\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          70014,
+          222990,
+          223207
+        ],
+        "surfaces": [
+          "yap",
+          "ıl",
+          "acak"
+        ]
+      },
+      "candidate_keys": [
+        "[\"yap\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"yap\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"yap\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.1128/3",
+      "raw": "bölümünü",
+      "groups": [
+        "bolumunu",
+        "long_bir",
+        "long_gen",
+        "doc",
+        "prior",
+        "p3",
+        "purpose",
+        "infinitive"
+      ],
+      "excerpt": "Hücre içeriğinin bir bölümünü değiştirmek için hücreyi",
+      "p15": "bölüm+Noun+A3sg+P3sg+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümünü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          224060,
+          223478
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü",
+          "nü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölüm\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.3672/2",
+      "raw": "bölümünü",
+      "groups": [
+        "bolumunu",
+        "long_bir",
+        "long_gen",
+        "doc",
+        "prior",
+        "p3",
+        "infinitive"
+      ],
+      "excerpt": "Listenin bir bölümünü sıralamak isterseniz ,",
+      "p15": "bölüm+Noun+A3sg+P3sg+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümünü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          224060,
+          223478
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü",
+          "nü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölüm\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.4349/4",
+      "raw": "bölümünü",
+      "groups": [
+        "bolumunu",
+        "long_bir",
+        "long_gen",
+        "doc",
+        "prior",
+        "p3",
+        "purpose",
+        "infinitive"
+      ],
+      "excerpt": "mürekkep vuruşunun bir bölümünü silmek için ,",
+      "p15": "bölüm+Noun+A3sg+P3sg+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümünü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          224060,
+          223478
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü",
+          "nü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölüm\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.4442/4",
+      "raw": "bölümünü",
+      "groups": [
+        "bolumunu",
+        "long_bir",
+        "long_gen",
+        "doc",
+        "prior",
+        "p3",
+        "purpose",
+        "infinitive"
+      ],
+      "excerpt": "Tablo listesinin bir bölümünü kopyalamak için istediğiniz",
+      "p15": "bölüm+Noun+A3sg+P3sg+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümünü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          224060,
+          223478
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü",
+          "nü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölüm\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.5291/17",
+      "raw": "bölümünü",
+      "groups": [
+        "bolumunu",
+        "long_bir",
+        "long_gen",
+        "doc",
+        "prior",
+        "p3",
+        "adverb"
+      ],
+      "excerpt": "kutusuna adının bir bölümünü yazarak arama yapabilirsiniz",
+      "p15": "bölüm+Noun+A3sg+P3sg+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümünü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          224060,
+          223478
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü",
+          "nü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölüm\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "1.15.137/5",
+      "raw": "bölümünü",
+      "groups": [
+        "bolumunu",
+        "other",
+        "p3",
+        "infinitive"
+      ],
+      "excerpt": "önce gövdesinin aşağı bölümünü oynatmak istedi ,",
+      "p15": "bölüm+Noun+A3sg+P3sg+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümünü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          224060,
+          223478
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü",
+          "nü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölüm\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "1.15.141/6",
+      "raw": "bölümünü",
+      "groups": [
+        "bolumunu",
+        "other",
+        "p3"
+      ],
+      "excerpt": "önce gövdesinin üst bölümünü yataktan çıkarmayı denedi",
+      "p15": "bölüm+Noun+A3sg+P3sg+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümünü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          224060,
+          223478
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü",
+          "nü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölüm\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.3768/8",
+      "raw": "bölümünü",
+      "groups": [
+        "bolumunu",
+        "doc",
+        "other",
+        "p3"
+      ],
+      "excerpt": "formülün önce hesaplanacak bölümünü ayraç içine alın",
+      "p15": "bölüm+Noun+A3sg+P3sg+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümünü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          224060,
+          223478
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü",
+          "nü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölüm\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.4829/5",
+      "raw": "bölümünü",
+      "groups": [
+        "bolumunu",
+        "long_bir",
+        "doc",
+        "other",
+        "p3"
+      ],
+      "excerpt": "değerin yalnızca bir bölümünü seçseniz bile ,",
+      "p15": "bölüm+Noun+A3sg+P3sg+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümünü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          224060,
+          223478
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü",
+          "nü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölüm\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.4856/5",
+      "raw": "bölümünü",
+      "groups": [
+        "bolumunu",
+        "long_bir",
+        "doc",
+        "other",
+        "p3"
+      ],
+      "excerpt": "değerin yalnızca bir bölümünü seçseniz bile ,",
+      "p15": "bölüm+Noun+A3sg+P3sg+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümünü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          224060,
+          223478
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü",
+          "nü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölüm\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.4866/5",
+      "raw": "bölümünü",
+      "groups": [
+        "bolumunu",
+        "doc",
+        "other",
+        "p3"
+      ],
+      "excerpt": "sayfasının yazdırmak istediğiniz bölümünü kaydırın .",
+      "p15": "bölüm+Noun+A3sg+P3sg+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümünü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          224060,
+          223478
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü",
+          "nü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölüm\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.4890/12",
+      "raw": "bölümünü",
+      "groups": [
+        "bolumunu",
+        "doc",
+        "other",
+        "p3"
+      ],
+      "excerpt": "metnini izleyen diğer bölümünü göstermez .",
+      "p15": "bölüm+Noun+A3sg+P3sg+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümünü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          224060,
+          223478
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü",
+          "nü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölüm\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.5579/5",
+      "raw": "bölümünü",
+      "groups": [
+        "bolumunu",
+        "long_bir",
+        "doc",
+        "other",
+        "p3"
+      ],
+      "excerpt": "tümünü veya bir bölümünü uzaktan vermek için",
+      "p15": "bölüm+Noun+A3sg+P3sg+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümünü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          224060,
+          223478
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü",
+          "nü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölüm\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.5663/18",
+      "raw": "bölümünü",
+      "groups": [
+        "bolumunu",
+        "long_bir",
+        "doc",
+        "other",
+        "p3"
+      ],
+      "excerpt": "dosyasının yalnızca bir bölümünü görüntüleyebilirsiniz .",
+      "p15": "bölüm+Noun+A3sg+P3sg+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümünü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          224060,
+          223478
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü",
+          "nü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölüm\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.5977/5",
+      "raw": "bölümünü",
+      "groups": [
+        "bolumunu",
+        "doc",
+        "other",
+        "p3"
+      ],
+      "excerpt": "için Belirli Filtreler bölümünü sıralayabilir veya Ana",
+      "p15": "bölüm+Noun+A3sg+P3sg+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümünü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          224060,
+          223478
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü",
+          "nü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölüm\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.25.70/20",
+      "raw": "bölümünü",
+      "groups": [
+        "bolumunu",
+        "other",
+        "p3"
+      ],
+      "excerpt": "su kursunun ikinci bölümünü deprem günü tamamlamayı",
+      "p15": "bölüm+Noun+A3sg+P3sg+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümünü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          224060,
+          223478
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü",
+          "nü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölüm\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.135.68/7",
+      "raw": "bölümünü",
+      "groups": [
+        "bolumunu",
+        "other",
+        "p3"
+      ],
+      "excerpt": "ve İdari Bilimler bölümünü kazandı .",
+      "p15": "bölüm+Noun+A3sg+P3sg+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümünü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          224060,
+          223478
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü",
+          "nü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölüm\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.158.18/14",
+      "raw": "bölümünü",
+      "groups": [
+        "bolumunu",
+        "long_bir",
+        "long_gen",
+        "other",
+        "p3"
+      ],
+      "excerpt": "döviz depolarının bir bölümünü bozmaları nedeniyle ,",
+      "p15": "bölüm+Noun+A3sg+P3sg+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümünü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          224060,
+          223478
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü",
+          "nü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölüm\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.171.36/4",
+      "raw": "bölümünü",
+      "groups": [
+        "bolumunu",
+        "other",
+        "p3"
+      ],
+      "excerpt": "asıl bizi ilgilendiren bölümünü söylemeyi unuttum .",
+      "p15": "bölüm+Noun+A3sg+P3sg+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümünü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          224060,
+          223478
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü",
+          "nü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölüm\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.321.36/35",
+      "raw": "bölümünü",
+      "groups": [
+        "bolumunu",
+        "other",
+        "p3"
+      ],
+      "excerpt": "aldığı Tekel'in içki bölümünü İngiliz içki devi",
+      "p15": "bölüm+Noun+A3sg+P3sg+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümünü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          224060,
+          223478
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü",
+          "nü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölüm\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.350.10/7",
+      "raw": "bölümünü",
+      "groups": [
+        "bolumunu",
+        "long_bir",
+        "control",
+        "other",
+        "p3"
+      ],
+      "excerpt": "daha büyük bir bölümünü vadeli satmakta ,",
+      "p15": "bölüm+Noun+A3sg+P3sg+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümünü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          224060,
+          223478
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü",
+          "nü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölüm\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.350.10/15",
+      "raw": "bölümünü",
+      "groups": [
+        "bolumunu",
+        "long_bir",
+        "control",
+        "other",
+        "p3"
+      ],
+      "excerpt": "daha büyük bir bölümünü de vadeli yapmaktadırlar",
+      "p15": "bölüm+Noun+A3sg+P3sg+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümünü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          224060,
+          223478
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü",
+          "nü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölüm\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.350.10/3",
+      "raw": "satışlarının",
+      "groups": [],
+      "excerpt": "Yani , şirketler satışlarının daha büyük bir",
+      "p15": "sat+Verb+Pos^DB+Noun+Inf3+A3pl+P3sg+Gen",
+      "origin": "metadata",
+      "source_path": {
+        "word": "satışlarının",
+        "key": "[\"sat\",\"VERB\",[[\"VN_IS\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          49558,
+          223156,
+          222970,
+          224054,
+          223545
+        ],
+        "surfaces": [
+          "sat",
+          "ış",
+          "lar",
+          "ı",
+          "nın"
+        ]
+      },
+      "candidate_keys": [
+        "[\"sat\",\"VERB\",[[\"VN_IS\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"sat\",\"VERB\",[[\"VN_IS\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"sat\",\"VERB\",[[\"VN_IS\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"sat\",\"VERB\",[[\"VN_IS\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"sat\",\"VERB\",[[\"VN_IS\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"sat\",\"VERB\",[[\"VN_IS\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"sat\",\"VERB\",[[\"VN_IS\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"sat\",\"VERB\",[[\"VN_IS\",\"NOUN\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"satış\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"satış\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"satış\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"satış\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"satış\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"satış\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"satış\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"satış\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.350.10/4",
+      "raw": "daha",
+      "groups": [],
+      "excerpt": ", şirketler satışlarının daha büyük bir bölümünü",
+      "p15": "daha+Adverb",
+      "origin": "metadata",
+      "source_path": {
+        "word": "daha",
+        "key": "[\"daha\",\"ADV\",[],\"ADV\"]",
+        "ids": [
+          158615
+        ],
+        "surfaces": [
+          "daha"
+        ]
+      },
+      "candidate_keys": [
+        "[\"daha\",\"ADV\",[],\"ADV\"]",
+        "[\"daha\",\"NOUN\",[],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.350.10/5",
+      "raw": "büyük",
+      "groups": [],
+      "excerpt": "şirketler satışlarının daha büyük bir bölümünü vadeli",
+      "p15": "büyük+Adj",
+      "origin": "metadata",
+      "source_path": {
+        "word": "büyük",
+        "key": "[\"büyük\",\"ADJ\",[],\"ADJ\"]",
+        "ids": [
+          113768
+        ],
+        "surfaces": [
+          "büyük"
+        ]
+      },
+      "candidate_keys": [
+        "[\"büyük\",\"ADJ\",[],\"ADJ\"]",
+        "[\"büyük\",\"NOUN\",[],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.350.10/6",
+      "raw": "bir",
+      "groups": [],
+      "excerpt": "satışlarının daha büyük bir bölümünü vadeli satmakta",
+      "p15": "bir+Det",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bir",
+        "key": "[\"bir\",\"DET\",[],\"DET\"]",
+        "ids": [
+          92466
+        ],
+        "surfaces": [
+          "bir"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bir\",\"ADJ\",[],\"ADJ\"]",
+        "[\"bir\",\"ADV\",[],\"ADV\"]",
+        "[\"bir\",\"DET\",[],\"DET\"]",
+        "[\"bir\",\"NUM\",[],\"NUM\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.350.10/11",
+      "raw": "alımlarının",
+      "groups": [],
+      "excerpt": "vadeli satmakta , alımlarının daha büyük bir",
+      "p15": "alım+Noun+A3pl+P3sg+Gen",
+      "origin": "metadata",
+      "source_path": {
+        "word": "alımlarının",
+        "key": "[\"alım\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          213930,
+          222970,
+          224054,
+          223545
+        ],
+        "surfaces": [
+          "alım",
+          "lar",
+          "ı",
+          "nın"
+        ]
+      },
+      "candidate_keys": [
+        "[\"al\",\"VERB\",[[\"VN_IM\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"al\",\"VERB\",[[\"VN_IM\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"al\",\"VERB\",[[\"VN_IM\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"al\",\"VERB\",[[\"VN_IM\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"al\",\"VERB\",[[\"VN_IM\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"al\",\"VERB\",[[\"VN_IM\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"al\",\"VERB\",[[\"VN_IM\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"al\",\"VERB\",[[\"VN_IM\",\"NOUN\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"alım\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"alım\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"alım\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"alım\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"alım\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"alım\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"alım\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"alım\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"alımla\",\"VERB\",[[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"alımla\",\"VERB\",[[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"alımla\",\"VERB\",[[\"PART_AOR\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"alımla\",\"VERB\",[[\"PART_AOR\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.350.10/12",
+      "raw": "daha",
+      "groups": [],
+      "excerpt": "satmakta , alımlarının daha büyük bir bölümünü",
+      "p15": "daha+Adverb",
+      "origin": "metadata",
+      "source_path": {
+        "word": "daha",
+        "key": "[\"daha\",\"ADV\",[],\"ADV\"]",
+        "ids": [
+          158615
+        ],
+        "surfaces": [
+          "daha"
+        ]
+      },
+      "candidate_keys": [
+        "[\"daha\",\"ADV\",[],\"ADV\"]",
+        "[\"daha\",\"NOUN\",[],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.350.10/13",
+      "raw": "büyük",
+      "groups": [],
+      "excerpt": ", alımlarının daha büyük bir bölümünü de",
+      "p15": "büyük+Adj",
+      "origin": "metadata",
+      "source_path": {
+        "word": "büyük",
+        "key": "[\"büyük\",\"ADJ\",[],\"ADJ\"]",
+        "ids": [
+          113768
+        ],
+        "surfaces": [
+          "büyük"
+        ]
+      },
+      "candidate_keys": [
+        "[\"büyük\",\"ADJ\",[],\"ADJ\"]",
+        "[\"büyük\",\"NOUN\",[],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.350.10/14",
+      "raw": "bir",
+      "groups": [],
+      "excerpt": "alımlarının daha büyük bir bölümünü de vadeli",
+      "p15": "bir+Det",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bir",
+        "key": "[\"bir\",\"DET\",[],\"DET\"]",
+        "ids": [
+          92466
+        ],
+        "surfaces": [
+          "bir"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bir\",\"ADJ\",[],\"ADJ\"]",
+        "[\"bir\",\"ADV\",[],\"ADV\"]",
+        "[\"bir\",\"DET\",[],\"DET\"]",
+        "[\"bir\",\"NUM\",[],\"NUM\"]"
+      ],
+      "gap": null,
+      "focus": false
+    }
+  ],
+  "independent": false,
+  "applied": false
+}

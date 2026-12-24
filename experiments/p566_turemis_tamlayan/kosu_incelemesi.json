@@ -1,0 +1,232 @@
+{
+  "phase": "P566",
+  "run": "20261223T222438493711Z",
+  "author": "agent_draft",
+  "preparation_sha256": "0eb159afeb21cb6cb0e4afa2ae36f38bc2d2eb7bfd187691bb05bb8999d18e58",
+  "receipt_sha256": "733f1b802544e31c8a6031b915b7524bcdb9cab179e8be02230462e4d822ff10",
+  "rerun": false,
+  "training_applied": false,
+  "calibration_applied": false,
+  "threshold_search": false,
+  "labels_changed": false,
+  "production_changed": false,
+  "applied": false,
+  "independent_result": false,
+  "sealed_test_used": false,
+  "automatic_selection": false,
+  "development_only": true,
+  "source_run": "20261223T220850004382Z",
+  "positions": 28450,
+  "totals": {
+    "P185": {
+      "correct": 21975,
+      "bpe": 4653,
+      "wrong": 415,
+      "split": 110,
+      "unknown": 1297
+    },
+    "p565": {
+      "correct": 22021,
+      "bpe": 4623,
+      "wrong": 399,
+      "split": 110,
+      "unknown": 1297
+    },
+    "p566": {
+      "correct": 22021,
+      "bpe": 4624,
+      "wrong": 398,
+      "split": 110,
+      "unknown": 1297
+    }
+  },
+  "vs_P185": {
+    "wrong-bpe": 17,
+    "bpe-correct": 46
+  },
+  "vs_P565": {
+    "wrong-bpe": 1
+  },
+  "target": {
+    "address": "DEV/3.139.193/80:91",
+    "panel": "DEV",
+    "document": "3.139",
+    "raw": "yarışmasına",
+    "cohort": "dative",
+    "context": "rekli : '' Kızımız büyüyünce güzellik [yarışmasına] girecek ve Türkiye güzeli olacak '' derle",
+    "previous": "added_wrong",
+    "subset": "",
+    "p185": "[\"yarış\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+    "a1": "absent",
+    "reference": "[\"yarışma\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+    "expected_ids": "",
+    "shadow": "[\"yarış\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+    "shadow_hit": "False",
+    "reason": "türemiş tamlayan ve bağımsız ad kanıtı",
+    "prior_reason": "önceki kabul ve bağlam uyumlu",
+    "left": "güzellik",
+    "left_key": "[\"güzel\",\"ADJ\",[[\"A_NESS\",\"NOUN\"]],\"NOUN\"]",
+    "derived": "True",
+    "owner": "False",
+    "stem": "yarışma",
+    "noun_count": "2",
+    "observed": "0",
+    "P185_state": "bpe",
+    "P185_root": "",
+    "P185_route": "BPE",
+    "P185_ids": "[1074,267,278,656]",
+    "P185_right_bpe": "False",
+    "p565_state": "wrong",
+    "p565_root": "",
+    "p565_route": "MORPH",
+    "p565_ids": "[70248,223150,224063,223491]",
+    "p565_right_bpe": "False",
+    "p566_state": "bpe",
+    "p566_root": "",
+    "p566_route": "BPE",
+    "p566_ids": "[1074,267,278,656]",
+    "p566_right_bpe": "False",
+    "changed": "True"
+  },
+  "verified": {
+    "correct": {
+      "n": 22021,
+      "matched": 22021,
+      "by_set": {
+        "DEV": 19563,
+        "P225": 2458
+      }
+    },
+    "gain": {
+      "n": 46,
+      "matched": 46,
+      "by_set": {
+        "DEV": 41,
+        "P225": 5
+      }
+    },
+    "recovery": {
+      "n": 42,
+      "matched": 42,
+      "by_set": {
+        "DEV": 41,
+        "P225": 1
+      }
+    },
+    "veto": {
+      "n": 17,
+      "matched": 17,
+      "by_set": {
+        "DEV": 10,
+        "P225": 7
+      }
+    }
+  },
+  "historical_proposals": {
+    "original": 484,
+    "additional": 5
+  },
+  "panel_unchanged": 515,
+  "groups": {
+    "dative": {
+      "correct": 28,
+      "bpe": 4
+    },
+    "other_third": {
+      "bpe": 42,
+      "wrong": 4,
+      "correct": 201,
+      "unknown": 5
+    },
+    "other": {
+      "correct": 332,
+      "bpe": 119,
+      "wrong": 3,
+      "unknown": 14
+    }
+  },
+  "vn_ma": {
+    "correct": 561,
+    "bpe": 165,
+    "wrong": 7,
+    "unknown": 19
+  },
+  "eligible": [
+    {
+      "address": "DEV/3.139.193/80:91",
+      "raw": "yarışmasına",
+      "p565_state": "wrong",
+      "p566_state": "bpe"
+    },
+    {
+      "address": "DEV/3.144.21/99:110",
+      "raw": "konuşmamaya",
+      "p565_state": "correct",
+      "p566_state": "correct"
+    },
+    {
+      "address": "DEV/3.292.39/56:68",
+      "raw": "korkmamasını",
+      "p565_state": "correct",
+      "p566_state": "correct"
+    },
+    {
+      "address": "P225/tr-forum:00002007:S048/4:12",
+      "raw": "öğrenmen",
+      "p565_state": "correct",
+      "p566_state": "correct"
+    },
+    {
+      "address": "P225/tr-forum:00002223:S026/75:80",
+      "raw": "alman",
+      "p565_state": "correct",
+      "p566_state": "correct"
+    }
+  ],
+  "vn_remaining": [
+    "DEV/0.1.7/16:26",
+    "DEV/3.139.240/33:42",
+    "DEV/3.58.20/47:55",
+    "P225/tr-forum:00002151:S008/48:53",
+    "P225/tr-forum:00002591:S013/25:36",
+    "P225/tr-guide:00000484:S002/43:53",
+    "P225/tr-guide:00000633:S012/44:52"
+  ],
+  "remaining_by_group": {
+    "kök türü": 120,
+    "aday eksik": 99,
+    "ek zinciri veya son tür": 103,
+    "kök": 76
+  },
+  "same_proposed_key": 397,
+  "different_proposed_keys": [
+    {
+      "group": "kök",
+      "address": "P225/tr-guide:00000691:S038/24:29",
+      "panel": "P225",
+      "document": "tr-guide:00000691",
+      "raw": "ister",
+      "a1": "present",
+      "cohort": "",
+      "subset": "open",
+      "reference": "[\"ister\",\"CONJ\",[],\"CONJ\"]",
+      "p185": "[\"iste\",\"VERB\",[[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "p566_ids": "[11716,224247,223729]",
+      "same_key": false,
+      "A_choice": "[\"ister\",\"CONJ\",[],\"CONJ\"]",
+      "A_proposal_match": "True",
+      "A_state": "bpe",
+      "A_reason": "P562_BELOW_THRESHOLD",
+      "B_choice": "[\"iste\",\"VERB\",[[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "B_proposal_match": "False",
+      "B_state": "bpe",
+      "B_reason": "P562_BELOW_THRESHOLD"
+    }
+  ],
+  "validation": {
+    "sources": 885,
+    "package": 13,
+    "outputs": 18,
+    "checks": 47
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "source": {
+    "P21": {
+      "words": 23478,
+      "correct": 19293,
+      "bpe": 3898,
+      "wrong": 174,
+      "split": 110,
+      "partial_morph": 2,
+      "unknown": 3
+    },
+    "P180": {
+      "words": 23478,
+      "correct": 19517,
+      "bpe": 3688,
+      "wrong": 160,
+      "split": 110,
+      "partial_morph": 2,
+      "unknown": 3
+    }
+  },
+  "units": {
+    "P21": {
+      "correct": 19295,
+      "wrong": 174,
+      "unknown": 3
+    },
+    "P180": {
+      "correct": 19519,
+      "wrong": 160,
+      "unknown": 3
+    }
+  },
+  "funnel": {
+    "dogru_yol_kabul": 19293,
+    "dogru_yol_ret": 1778,
+    "EXACT_NON_MORPH_ret": 450,
+    "aday_eksik_ret": 1162,
+    "aday_eksik_kabul": 41,
+    "secim_uyusmaz_kabul": 133,
+    "secim_uyusmaz_ret": 430,
+    "referans_belirsiz_ret": 78,
+    "SPLIT_SOURCE_TOKEN_ret": 110,
+    "referans_belirsiz_kabul": 3
+  },
+  "paired": {
+    "correct_eklenen": 377,
+    "wrong_eklenen": 24,
+    "wrong_kalkan": 38,
+    "correct_kalkan": 153
+  },
+  "accepted_mismatch_kinds": {
+    "kök/başlangıç türü": 122,
+    "ek zinciri/son tür": 52
+  },
+  "train": {
+    "examples": 30709,
+    "documents": 51,
+    "base_agreement": 0.9420365365202383
+  },
+  "fit_examples": 15604,
+  "calibration": {
+    "P21": {
+      "unit_correct": 9770,
+      "source_correct": 9760,
+      "unit_wrong": 80,
+      "source_wrong": 80,
+      "unit_unknown": 2,
+      "source_unknown": 2
+    },
+    "P180_source_correct": 9880,
+    "eligible": 11110
+  },
+  "production_selected": false
+}

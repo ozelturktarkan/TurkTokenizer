@@ -1,0 +1,256 @@
+{
+  "phase": "P575",
+  "run": "20261224T033436020763Z",
+  "source_run": "20261224T032430654959Z",
+  "author": "Codex",
+  "preparation_sha256": "9072e7f64ee00b344842b024547a348f7d5852de5288c5b8848e71882760c0a9",
+  "receipt_sha256": "5592af30c18cadb6cf4c1c202e9055172d49d5b9c1afa971603187cf322b4656",
+  "review_utc": "2026-12-24T03:37:12.462047+00:00",
+  "rerun": false,
+  "training_applied": false,
+  "calibration_applied": false,
+  "production_changed": false,
+  "labels_changed": false,
+  "sealed_test_used": false,
+  "independent_result": false,
+  "shadow_only": true,
+  "positions": 28450,
+  "arms": {
+    "temkinli": {
+      "gains": 5,
+      "losses": 0,
+      "spared": 5,
+      "solved": 20,
+      "kept": {
+        "correct": 22036,
+        "blocks": 27,
+        "history": 489,
+        "prior15": 15,
+        "old46": 46,
+        "recovered42": 42,
+        "gaps": 98
+      },
+      "totals": {
+        "correct": 22041,
+        "bpe": 4634,
+        "wrong": 368,
+        "split": 110,
+        "unknown": 1297
+      },
+      "panels": {
+        "DEV": {
+          "gains": 3,
+          "losses": 0
+        },
+        "P225": {
+          "gains": 2,
+          "losses": 0
+        }
+      },
+      "preservation": true
+    },
+    "baglam": {
+      "gains": 7,
+      "losses": 0,
+      "spared": 5,
+      "solved": 22,
+      "kept": {
+        "correct": 22036,
+        "blocks": 27,
+        "history": 489,
+        "prior15": 15,
+        "old46": 46,
+        "recovered42": 42,
+        "gaps": 98
+      },
+      "totals": {
+        "correct": 22043,
+        "bpe": 4634,
+        "wrong": 366,
+        "split": 110,
+        "unknown": 1297
+      },
+      "panels": {
+        "DEV": {
+          "gains": 4,
+          "losses": 0
+        },
+        "P225": {
+          "gains": 3,
+          "losses": 0
+        }
+      },
+      "preservation": true
+    }
+  },
+  "base": "P574 iyelik",
+  "historical": {
+    "original_correct": 484,
+    "additional_bpe": 5
+  },
+  "checks": 32,
+  "additional_gains": [
+    "DEV/3.121.20/0:2",
+    "DEV/3.194.53/40:43",
+    "DEV/3.270.34/111:113",
+    "DEV/3.68.113/27:29",
+    "P225/tr-blog:00000775:S039/92:95",
+    "P225/tr-blog:00000926:S049/21:24",
+    "P225/tr-forum:00000213:S008/24:31"
+  ],
+  "prevented_losses": [
+    "DEV/3.34.79/192:195",
+    "DEV/3.351.26/13:18",
+    "DEV/3.68.75/40:45",
+    "DEV/3.86.37/29:34",
+    "DEV/3.96.20/33:36"
+  ],
+  "extra_vs_cautious": [
+    "DEV/3.194.53/40:43",
+    "P225/tr-blog:00000926:S049/21:24"
+  ],
+  "arm_recommended": "baglam",
+  "remaining_wrong": {
+    "yeni seçim kanıtı gerekli": 248,
+    "doğrulanmış rakip": 20,
+    "diğer eksik": 76,
+    "parçacık": 22
+  },
+  "remaining_alternatives": [
+    {
+      "address": "DEV/3.100.15/209:221",
+      "raw": "gerektirdiği",
+      "group": "ek zinciri veya son tür",
+      "family": "ek zinciri veya son tür"
+    },
+    {
+      "address": "DEV/3.137.11/61:71",
+      "raw": "kaydettiği",
+      "group": "ek zinciri veya son tür",
+      "family": "ek zinciri veya son tür"
+    },
+    {
+      "address": "DEV/3.137.18/31:32",
+      "raw": "o",
+      "group": "kök türü",
+      "family": "PRON → DET"
+    },
+    {
+      "address": "DEV/3.139.235/0:2",
+      "raw": "Bu",
+      "group": "kök türü",
+      "family": "DET → PRON"
+    },
+    {
+      "address": "DEV/3.359.38/23:29",
+      "raw": "şekeri",
+      "group": "ek zinciri veya son tür",
+      "family": "ek zinciri veya son tür"
+    },
+    {
+      "address": "DEV/3.7.3/52:62",
+      "raw": "numaraları",
+      "group": "ek zinciri veya son tür",
+      "family": "ek zinciri veya son tür"
+    },
+    {
+      "address": "P225/tr-blog:00000392:S030/32:41",
+      "raw": "topluluğu",
+      "group": "ek zinciri veya son tür",
+      "family": "ek zinciri veya son tür"
+    },
+    {
+      "address": "P225/tr-blog:00000583:S033/25:28",
+      "raw": "ile",
+      "group": "kök türü",
+      "family": "ADP → CONJ"
+    },
+    {
+      "address": "P225/tr-blog:00000737:S037/67:70",
+      "raw": "hoş",
+      "group": "kök türü",
+      "family": "ADJ → ADV"
+    },
+    {
+      "address": "P225/tr-forum:00000408:S007/6:10",
+      "raw": "yeni",
+      "group": "kök türü",
+      "family": "ADJ → ADV"
+    },
+    {
+      "address": "P225/tr-forum:00000408:S007/49:52",
+      "raw": "geç",
+      "group": "kök türü",
+      "family": "ADJ → ADV"
+    },
+    {
+      "address": "P225/tr-forum:00001008:S017/62:66",
+      "raw": "hızı",
+      "group": "ek zinciri veya son tür",
+      "family": "ek zinciri veya son tür"
+    },
+    {
+      "address": "P225/tr-forum:00001429:S051/0:4",
+      "raw": "Yeni",
+      "group": "kök türü",
+      "family": "ADJ → ADV"
+    },
+    {
+      "address": "P225/tr-forum:00002073:S018/37:40",
+      "raw": "hoş",
+      "group": "kök türü",
+      "family": "ADJ → ADV"
+    },
+    {
+      "address": "P225/tr-forum:00002961:S008/0:5",
+      "raw": "Böyle",
+      "group": "kök türü",
+      "family": "ADJ → ADV"
+    },
+    {
+      "address": "P225/tr-guide:00000386:S035/24:28",
+      "raw": "yolu",
+      "group": "ek zinciri veya son tür",
+      "family": "ek zinciri veya son tür"
+    },
+    {
+      "address": "P225/tr-guide:00000689:S017/0:3",
+      "raw": "Sık",
+      "group": "kök türü",
+      "family": "ADJ → ADV"
+    },
+    {
+      "address": "P225/tr-guide:00000689:S017/4:7",
+      "raw": "sık",
+      "group": "kök türü",
+      "family": "ADJ → ADV"
+    },
+    {
+      "address": "P225/tr-guide:00000691:S038/24:29",
+      "raw": "ister",
+      "group": "kök",
+      "family": "kök"
+    },
+    {
+      "address": "P225/tr-howto:00000117:S018/15:19",
+      "raw": "kötü",
+      "group": "kök türü",
+      "family": "ADJ → ADV"
+    }
+  ],
+  "remaining_groups": {
+    "ek zinciri veya son tür": 7,
+    "kök türü": 12,
+    "kök": 1
+  },
+  "remaining_families": {
+    "ek zinciri veya son tür": 7,
+    "PRON → DET": 1,
+    "DET → PRON": 1,
+    "ADP → CONJ": 1,
+    "ADJ → ADV": 9,
+    "kök": 1
+  },
+  "applied": false,
+  "github_release_modified": false
+}

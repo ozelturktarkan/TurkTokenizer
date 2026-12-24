@@ -1,0 +1,30 @@
+{
+  "stage": "P102",
+  "baseline": "P100",
+  "diagnostic_basis": "P101",
+  "created_utc": "2026-09-17T00:17:43.989352+00:00",
+  "hypothesis": "Bulk-copy unescaped UTF8 spans in JSON string parser, stopping at ASCII quote/backslash/control, to remove repeated char decoding and String growth. Original escape/surrogate/error and serializer semantics remain unchanged.",
+  "changed_sources": [
+    "json.rs"
+  ],
+  "fixed": [
+    "candidate/rule/ranker/gate/runtime/features/numeric/f32weights source",
+    "JSON serializer and number/container/escape/surrogate paths",
+    "physical IDs/wire/P21",
+    "4MiB/1024 budget"
+  ],
+  "validation": {
+    "valid_json": 7062,
+    "compact_spaced_comparisons": 14124,
+    "roundtrips": 14124,
+    "invalid_json": 270,
+    "documents": 2084,
+    "full_audits": 484,
+    "cache": true,
+    "send_sync": true,
+    "closed_test": false
+  },
+  "timing": "Same rotating serial3freshprocesses/arm first+20warm early3/last6;P100/P102/BPE same classifier;84first/repeat3processes;all cache/memory data retained;no OS cache flush.",
+  "allocation_scope": "Parsed String capacities may change. Existing retained-cache capacity accounting remains untouched; report whether cache counters/payload stay equal. Do not infer whole-system memory from synthetic capacities.",
+  "continuation": "controller.py run; actual exit queues next same-thread action once"
+}

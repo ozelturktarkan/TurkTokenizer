@@ -1,0 +1,480 @@
+{
+  "phase": "P520",
+  "run": "20261222T003228266107Z",
+  "source_run": "20261222T000614371671Z",
+  "rerun": false,
+  "agent_draft": true,
+  "independent_evaluation": false,
+  "applied": false,
+  "production_changed": false,
+  "training_applied": false,
+  "calibration_applied": false,
+  "model_scored": false,
+  "labels_changed": false,
+  "sealed_test_used": false,
+  "new_queries": 0,
+  "checks": 33,
+  "totals": {
+    "sentences": 27512,
+    "tokens": 364498,
+    "eligible": 295907,
+    "present": 287389,
+    "empty": 263971,
+    "traced": 19252,
+    "paired": 16869,
+    "protected": 1834,
+    "records": 31936,
+    "linked": 13108,
+    "shared": 423,
+    "gap": 8050,
+    "outside": 468,
+    "panel": 2339,
+    "adverbs": 41,
+    "matched_panel": 257,
+    "changes": 13166,
+    "branches": 18,
+    "stages": 6,
+    "configs": 6,
+    "outside_mask": 1,
+    "excluded": 807
+  },
+  "groups": [
+    {
+      "mode": "A",
+      "active": 42,
+      "single": 42,
+      "multi": 0,
+      "conflict": 0,
+      "silent": 295865,
+      "present": 42,
+      "hit": 41,
+      "single_hit": 41,
+      "wrong_single": 1,
+      "gap": 0,
+      "outside": 0,
+      "selector": 5,
+      "corrected": 0,
+      "harmed": 0,
+      "gain": 0,
+      "loss": 0,
+      "new_wrong": 0,
+      "fixed_wrong": 0,
+      "decision": "temel"
+    },
+    {
+      "mode": "B",
+      "active": 89,
+      "single": 89,
+      "multi": 0,
+      "conflict": 0,
+      "silent": 295818,
+      "present": 89,
+      "hit": 58,
+      "single_hit": 58,
+      "wrong_single": 31,
+      "gap": 0,
+      "outside": 0,
+      "selector": 14,
+      "corrected": 0,
+      "harmed": 4,
+      "gain": 17,
+      "loss": 0,
+      "new_wrong": 31,
+      "fixed_wrong": 1,
+      "decision": "gerileme"
+    },
+    {
+      "mode": "C",
+      "active": 49,
+      "single": 49,
+      "multi": 0,
+      "conflict": 40,
+      "silent": 295818,
+      "present": 49,
+      "hit": 37,
+      "single_hit": 37,
+      "wrong_single": 12,
+      "gap": 0,
+      "outside": 0,
+      "selector": 7,
+      "corrected": 0,
+      "harmed": 2,
+      "gain": 6,
+      "loss": 10,
+      "new_wrong": 12,
+      "fixed_wrong": 1,
+      "decision": "gerileme"
+    },
+    {
+      "mode": "D",
+      "active": 5456,
+      "single": 2990,
+      "multi": 2466,
+      "conflict": 40,
+      "silent": 290411,
+      "present": 5383,
+      "hit": 3736,
+      "single_hit": 2231,
+      "wrong_single": 715,
+      "gap": 70,
+      "outside": 3,
+      "selector": 305,
+      "corrected": 3,
+      "harmed": 74,
+      "gain": 2200,
+      "loss": 10,
+      "new_wrong": 715,
+      "fixed_wrong": 1,
+      "decision": "gerileme"
+    },
+    {
+      "mode": "E",
+      "active": 13097,
+      "single": 8485,
+      "multi": 4612,
+      "conflict": 100,
+      "silent": 282710,
+      "present": 12992,
+      "hit": 8980,
+      "single_hit": 5877,
+      "wrong_single": 2538,
+      "gap": 102,
+      "outside": 3,
+      "selector": 870,
+      "corrected": 14,
+      "harmed": 246,
+      "gain": 5846,
+      "loss": 10,
+      "new_wrong": 2538,
+      "fixed_wrong": 1,
+      "decision": "gerileme"
+    },
+    {
+      "mode": "F",
+      "active": 5439,
+      "single": 2973,
+      "multi": 2466,
+      "conflict": 10,
+      "silent": 290458,
+      "present": 5366,
+      "hit": 3730,
+      "single_hit": 2225,
+      "wrong_single": 704,
+      "gap": 70,
+      "outside": 3,
+      "selector": 302,
+      "corrected": 3,
+      "harmed": 72,
+      "gain": 2194,
+      "loss": 10,
+      "new_wrong": 703,
+      "fixed_wrong": 0,
+      "decision": "gerileme"
+    }
+  ],
+  "protection": [
+    {
+      "mode": "A",
+      "persons": 1834,
+      "person_loss": 0,
+      "adverbs": 41,
+      "adv_loss": 0,
+      "old_panel": 257,
+      "old_risk": 0
+    },
+    {
+      "mode": "B",
+      "persons": 1834,
+      "person_loss": 19,
+      "adverbs": 41,
+      "adv_loss": 0,
+      "old_panel": 257,
+      "old_risk": 4
+    },
+    {
+      "mode": "C",
+      "persons": 1834,
+      "person_loss": 0,
+      "adverbs": 41,
+      "adv_loss": 10,
+      "old_panel": 257,
+      "old_risk": 2
+    },
+    {
+      "mode": "D",
+      "persons": 1834,
+      "person_loss": 0,
+      "adverbs": 41,
+      "adv_loss": 10,
+      "old_panel": 257,
+      "old_risk": 2
+    },
+    {
+      "mode": "E",
+      "persons": 1834,
+      "person_loss": 0,
+      "adverbs": 41,
+      "adv_loss": 10,
+      "old_panel": 257,
+      "old_risk": 2
+    },
+    {
+      "mode": "F",
+      "persons": 1834,
+      "person_loss": 0,
+      "adverbs": 41,
+      "adv_loss": 10,
+      "old_panel": 257,
+      "old_risk": 0
+    }
+  ],
+  "persons": [
+    {
+      "stage": "P514",
+      "right": 1784,
+      "wrong": 8,
+      "silent": 15077,
+      "second_to_third": 8
+    },
+    {
+      "stage": "P515",
+      "right": 1785,
+      "wrong": 8,
+      "silent": 15076,
+      "second_to_third": 8
+    },
+    {
+      "stage": "P516",
+      "right": 1786,
+      "wrong": 8,
+      "silent": 15075,
+      "second_to_third": 8
+    },
+    {
+      "stage": "P517",
+      "right": 1834,
+      "wrong": 8,
+      "silent": 15027,
+      "second_to_third": 8
+    }
+  ],
+  "speed": {
+    "full": 0.33449730003485456,
+    "delta": 0.06791489999159239,
+    "index": 0.02790909999748692,
+    "shared": 42.461727700021584,
+    "first": 0.050321799993980676,
+    "saving": 0.23867330004577525,
+    "total_full": 42.84654680005042,
+    "total_delta": 42.607873500004644,
+    "scan_wall": 44.623789100005524,
+    "scoring": 14.822404499980621
+  },
+  "decision_speedup_including_index": 3.4907465778195017,
+  "saved_percent": 0.5570420906020235,
+  "steps": [
+    {
+      "start": "A",
+      "end": "B",
+      "all": 295907,
+      "revisit": 48,
+      "changed": 48,
+      "full_s": 0.050096800026949495,
+      "delta_s": 0.0016280999989248812,
+      "different": 0,
+      "full_samples": [
+        0.050096800026949495,
+        0.050114699988625944,
+        0.04985470001702197
+      ],
+      "delta_samples": [
+        0.0011643999896477908,
+        0.0016280999989248812,
+        0.0016515000024810433
+      ]
+    },
+    {
+      "start": "B",
+      "end": "C",
+      "all": 295907,
+      "revisit": 60,
+      "changed": 40,
+      "full_s": 0.050392999983159825,
+      "delta_s": 0.001727399998344481,
+      "different": 0,
+      "full_samples": [
+        0.04997570000705309,
+        0.050392999983159825,
+        0.0506724999868311
+      ],
+      "delta_samples": [
+        0.0017430000007152557,
+        0.0017096000083256513,
+        0.001727399998344481
+      ]
+    },
+    {
+      "start": "C",
+      "end": "D",
+      "all": 295907,
+      "revisit": 13108,
+      "changed": 5407,
+      "full_s": 0.061002900009043515,
+      "delta_s": 0.016086699994048104,
+      "different": 0,
+      "full_samples": [
+        0.06006550000165589,
+        0.06253989998367615,
+        0.061002900009043515
+      ],
+      "delta_samples": [
+        0.015397200011648238,
+        0.016086699994048104,
+        0.016642000002320856
+      ]
+    },
+    {
+      "start": "D",
+      "end": "E",
+      "all": 295907,
+      "revisit": 13108,
+      "changed": 7739,
+      "full_s": 0.06311479999567382,
+      "delta_s": 0.020099099987419322,
+      "different": 0,
+      "full_samples": [
+        0.06368530000327155,
+        0.06178760001785122,
+        0.06311479999567382
+      ],
+      "delta_samples": [
+        0.020099099987419322,
+        0.019592299999203533,
+        0.022232099989196286
+      ]
+    },
+    {
+      "start": "E",
+      "end": "F",
+      "all": 295907,
+      "revisit": 13156,
+      "changed": 7787,
+      "full_s": 0.05959170000278391,
+      "delta_s": 0.017573699995409697,
+      "different": 0,
+      "full_samples": [
+        0.056731399992713705,
+        0.06103469998924993,
+        0.05959170000278391
+      ],
+      "delta_samples": [
+        0.01815699998405762,
+        0.017573699995409697,
+        0.01752299998770468
+      ]
+    },
+    {
+      "start": "F",
+      "end": "A",
+      "all": 295907,
+      "revisit": 13148,
+      "changed": 5417,
+      "full_s": 0.050298100017243996,
+      "delta_s": 0.010799900017445907,
+      "different": 0,
+      "full_samples": [
+        0.05030519998399541,
+        0.049870099988766015,
+        0.050298100017243996
+      ],
+      "delta_samples": [
+        0.01180680000106804,
+        0.010598599998047575,
+        0.010799900017445907
+      ]
+    }
+  ],
+  "returned_to_start": true,
+  "total_revisited": 52628,
+  "total_full_positions": 1775442,
+  "votes_and_specialist_path": 0,
+  "person_and_vote": 20,
+  "conflicts": {
+    "total": 100,
+    "branch_disagreement": {
+      "iki oyda da yok": 37,
+      "K02.2": 4,
+      "K04.2": 3,
+      "K16.2": 2,
+      "K13.3": 1,
+      "aday eksik": 1,
+      "K15.2": 1
+    },
+    "adverb_veto": {
+      "eski kişi": 19,
+      "ek doğru": 11,
+      "yerel doğru": 10
+    },
+    "noun_with_case": {
+      "altını": 7,
+      "tekini": 1,
+      "üstünü": 1,
+      "bağını": 1,
+      "evini": 1
+    }
+  },
+  "posthoc": true,
+  "exclusive_four_branches": [
+    {
+      "branch": "K02.2",
+      "linked_only": 7409,
+      "single": 4431,
+      "right": 3554,
+      "wrong": 865,
+      "excluded": 12,
+      "improvable": 0,
+      "at_risk": 90
+    },
+    {
+      "branch": "K16.2",
+      "linked_only": 1195,
+      "single": 1043,
+      "right": 478,
+      "wrong": 562,
+      "excluded": 3,
+      "improvable": 9,
+      "at_risk": 52
+    },
+    {
+      "branch": "K15.3",
+      "linked_only": 1370,
+      "single": 448,
+      "right": 35,
+      "wrong": 397,
+      "excluded": 16,
+      "improvable": 0,
+      "at_risk": 52
+    },
+    {
+      "branch": "K04.2",
+      "linked_only": 1639,
+      "single": 1345,
+      "right": 971,
+      "wrong": 368,
+      "excluded": 6,
+      "improvable": 2,
+      "at_risk": 26
+    }
+  ],
+  "exclusive_four_totals": {
+    "linked_only": 11613,
+    "single": 7267,
+    "right": 5038,
+    "wrong": 2192,
+    "excluded": 37,
+    "improvable": 11,
+    "at_risk": 220
+  },
+  "recommended_for_followup": "diagnostics_only",
+  "automatic_replacement": false
+}

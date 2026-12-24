@@ -1,0 +1,261 @@
+{
+  "verdict": "Hedef ID yayımlandı · değişen örneklerde doğrudan CALIB desteği eksik",
+  "dev": {
+    "P21": {
+      "units": 23119,
+      "selected_correct": 21073,
+      "accepted_correct": 19295,
+      "wrong": 174,
+      "unknown": 3,
+      "scoped": 566,
+      "scoped_selected_correct": 512,
+      "scoped_accepted_wrong": 4,
+      "ID_resolved": 537,
+      "ID_unresolved": 29,
+      "accepted_ID_only_correct": 408,
+      "accepted_ID_and_path_correct": 408,
+      "accepted_ID_mismatch": 4,
+      "POSS_3_SING_denominator": 432,
+      "POSS_3_SING_accepted_ID_and_path_correct": 339,
+      "CASE_ACC_denominator": 105,
+      "CASE_ACC_accepted_ID_and_path_correct": 69
+    },
+    "P179": {
+      "units": 23119,
+      "selected_correct": 20982,
+      "accepted_correct": 19196,
+      "wrong": 176,
+      "unknown": 3,
+      "scoped": 566,
+      "scoped_selected_correct": 421,
+      "scoped_accepted_wrong": 6,
+      "ID_resolved": 537,
+      "ID_unresolved": 29,
+      "accepted_ID_only_correct": 309,
+      "accepted_ID_and_path_correct": 309,
+      "accepted_ID_mismatch": 5,
+      "POSS_3_SING_denominator": 432,
+      "POSS_3_SING_accepted_ID_and_path_correct": 305,
+      "CASE_ACC_denominator": 105,
+      "CASE_ACC_accepted_ID_and_path_correct": 4
+    },
+    "paired_vs_P21": {
+      "new_wrong": 5,
+      "removed_wrong": 3,
+      "IDs_gained": 21,
+      "IDs_lost": 120
+    },
+    "P178": {
+      "units": 23119,
+      "selected_correct": 20981,
+      "accepted_correct": 19195,
+      "wrong": 176,
+      "unknown": 3,
+      "scoped": 566,
+      "scoped_selected_correct": 420,
+      "scoped_accepted_wrong": 6,
+      "ID_resolved": 537,
+      "ID_unresolved": 29,
+      "accepted_ID_only_correct": 308,
+      "accepted_ID_and_path_correct": 308,
+      "accepted_ID_mismatch": 5,
+      "POSS_3_SING_denominator": 432,
+      "POSS_3_SING_accepted_ID_and_path_correct": 305,
+      "CASE_ACC_denominator": 105,
+      "CASE_ACC_accepted_ID_and_path_correct": 3
+    }
+  },
+  "vs_P178": {
+    "wrong_gained": 0,
+    "wrong_lost": 0,
+    "unknown_gained": 0,
+    "unknown_lost": 0,
+    "strict_id_gained": 1,
+    "strict_id_lost": 0,
+    "selection_loss": 0
+  },
+  "review_loss": 0,
+  "focus": {
+    "id": "3.228.16",
+    "unit": 12,
+    "text": "[Kaynak metin yerel arşivde]",
+    "raw": "mercimeği",
+    "reading": "CASE_ACC",
+    "source_key": "[\"mercimek\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+    "proof": {
+      "kind": "simple",
+      "modifier": "haşlanmış",
+      "predicate": "ilave edip",
+      "head": "mercimeği",
+      "root": "mercimek",
+      "keys": [
+        "[\"mercimek\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"mercimek\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "before": [
+        0.7802025348484285,
+        1.400485810611626
+      ],
+      "after": [
+        1.61300522592611,
+        0.5676831195339445
+      ],
+      "changed": true
+    },
+    "P21": {
+      "key": "[\"mercimek\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+      "accepted": false,
+      "score": 0.6981274373113228,
+      "emitted_id": null,
+      "wrong": false,
+      "unknown": false,
+      "strict_id": false
+    },
+    "P178": {
+      "key": "[\"mercimek\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+      "accepted": false,
+      "score": 0.741570960971057,
+      "emitted_id": null,
+      "wrong": false,
+      "unknown": false,
+      "strict_id": false
+    },
+    "P179": {
+      "key": "[\"mercimek\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "accepted": true,
+      "score": 0.9973866207727587,
+      "emitted_id": 223449,
+      "wrong": false,
+      "unknown": false,
+      "strict_id": true
+    },
+    "P21_side_ok": false,
+    "P178_side_ok": false,
+    "P179_side_ok": true,
+    "expected_key": "[\"mercimek\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+    "expected_id": 223449,
+    "P21_path_ok": false,
+    "P21_emits_expected": false,
+    "P178_path_ok": false,
+    "P178_emits_expected": false,
+    "P179_path_ok": true,
+    "P179_emits_expected": true
+  },
+  "compound": {
+    "id": "3.228.12",
+    "unit": 106,
+    "text": "[Kaynak metin yerel arşivde]",
+    "raw": "suyu",
+    "reading": "POSS_3_SING",
+    "source_key": "[\"su\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+    "proof": {
+      "kind": "compound",
+      "modifier": "tavuk",
+      "predicate": "kullanabilirsiniz",
+      "head": "suyu",
+      "root": "su",
+      "keys": [
+        "[\"su\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"su\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "before": [
+        0.5183965723395594,
+        1.6622917731204951
+      ],
+      "after": [
+        0.5183965723395594,
+        1.6622917731204951
+      ],
+      "changed": false
+    },
+    "P21": {
+      "key": "[\"su\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "accepted": true,
+      "score": 0.9941550322115114,
+      "emitted_id": 223463,
+      "wrong": false,
+      "unknown": false,
+      "strict_id": true
+    },
+    "P178": {
+      "key": "[\"su\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+      "accepted": false,
+      "score": 0.0007269062749126287,
+      "emitted_id": null,
+      "wrong": false,
+      "unknown": false,
+      "strict_id": false
+    },
+    "P179": {
+      "key": "[\"su\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+      "accepted": false,
+      "score": 0.0007269062749126287,
+      "emitted_id": null,
+      "wrong": false,
+      "unknown": false,
+      "strict_id": false
+    },
+    "P21_side_ok": false,
+    "P178_side_ok": true,
+    "P179_side_ok": true,
+    "expected_key": "[\"su\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+    "expected_id": 224952,
+    "P21_path_ok": false,
+    "P21_emits_expected": false,
+    "P178_path_ok": true,
+    "P178_emits_expected": false,
+    "P179_path_ok": true,
+    "P179_emits_expected": false
+  },
+  "calibration": {
+    "fit_units": 323,
+    "threshold_units": 279,
+    "threshold_eligible": 279,
+    "wrong_budget": 3,
+    "unknown_budget": 0
+  },
+  "rule_support": {
+    "fit": {
+      "changed": 0,
+      "eligible_labelled_changed": 0,
+      "compound": 0
+    },
+    "threshold": {
+      "changed": 0,
+      "eligible_labelled_changed": 0,
+      "compound": 0
+    }
+  },
+  "threshold": 0.9352612494552034,
+  "threshold_P179": {
+    "units": 11349,
+    "selected_correct": 10526,
+    "accepted_correct": 9717,
+    "wrong": 80,
+    "unknown": 2,
+    "scoped": 279,
+    "scoped_selected_correct": 226,
+    "scoped_accepted_wrong": 3,
+    "ID_resolved": 274,
+    "ID_unresolved": 5,
+    "accepted_ID_only_correct": 169,
+    "accepted_ID_and_path_correct": 169,
+    "accepted_ID_mismatch": 3,
+    "POSS_3_SING_denominator": 228,
+    "POSS_3_SING_accepted_ID_and_path_correct": 165,
+    "CASE_ACC_denominator": 46,
+    "CASE_ACC_accepted_ID_and_path_correct": 4
+  },
+  "a1": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "a3": "P179:49f76edae110bb00608310760a8673de6f3771b96742c511d22bded08445fbf4:926b4a356b9fd4a2c4ba7cbb0a16bf1b421be7afe86d16a40c04743054f160da:eefd1cfa0d77fb4249e4a1df68caa9a9020b2d525708eacc3d822cc6d506b45f:P176:4ec2ea7e3587f624d9d43cf8845a904f0161429e9d35f4796499ba513b2e07c5:P21:66f32acc629b41b43dbc90b20c92fa09c587fcff06f368c90c9bbebe6173112b:90af1a6da18ec6e570263106f5c5e0d17b7d6bbbd2474511266991d1c76f71c6",
+  "a2": "P176-A2:cc593779ef118ff8f71bba7f88a674597762259b6a5f6738676db53653de17fe:P21:02e65a7ae28936a491796a497b97ce9e61178ed4aa82b71572a3c483cc6e87f8",
+  "parent_a3": "P176:4ec2ea7e3587f624d9d43cf8845a904f0161429e9d35f4796499ba513b2e07c5:P21:66f32acc629b41b43dbc90b20c92fa09c587fcff06f368c90c9bbebe6173112b:90af1a6da18ec6e570263106f5c5e0d17b7d6bbbd2474511266991d1c76f71c6",
+  "adjustment": {
+    "CASE_ACC": 0.8328026910776817,
+    "POSS_3_SING": -0.8328026910776816
+  },
+  "historical_outside_scope": 104,
+  "production_changed": false,
+  "state": "COMPLETE",
+  "elapsed_seconds": 406.47
+}

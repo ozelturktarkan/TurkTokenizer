@@ -1,73 +1,111 @@
 # TürkTokenizer
 
-BPE sistemler tamamen İngilizce düşünülerek yapıldığından özellikle küçük modellerde Türkçenin kök+ek yapısını çok fazla buduyor ve bu yüzden Türkçe gibi eklemeli dillerde Küçük dil modelleri (SLM)'lerde kök+ek yapısı budandığı için İngilizce kadar iyi bir başarım gösteremiyor. Bu yüzden Türk biçem biliminde, Türk sözcükleri yapay zekanın anlayacağı Türk sözcük bölümleyici (tokenizer) yaratma ihtiyacı ortaya çıktı. Bundan dolayı 2015 yılında kaleme aldığım Bilim Dili TÜRKÇE.pdf [Bilim Dili Türkçe](docs/Bilim-Dili-Turkce-Tarkan-Ozel.pdf) makalemi tarihi çıkış noktası olarak aldım ve güncel akademik makalelerle TürkTokenizer projesine uyarladım [Gelişim öyküsü](docs/GELISIM.md).
+**Türkçe için morfolojik çözümleme ve kayıpsız tokenleştirme.** TürkTokenizer metni kök ve ek adaylarına ayırır, bağlamdan bir çözümleme seçer ve güvenle kabul edemediği bölümlerde BPE kullanır. Kimlik dizisinin tamamından boşlukları ve noktalama işaretleriyle birlikte özgün metni geri oluşturabilirsiniz.
 
-Bu ihtiyacı karşılamak için UPOS/LAS/UAS/Macro F1 ve Seçim Skoru gibi metrikleri içeren akademik yolla bu sorunu çözmeye çalıştım. Ancak bu yapıyı, 
+**[Windows x64 için Rust RC2’yi indir](https://github.com/ozelturktarkan/TurkTokenizer/releases/download/v0.2.0-rc.2/TurkTokenizer-v0.2.0-rc.2-windows-x64-rust.zip)** · [SHA-256](https://github.com/ozelturktarkan/TurkTokenizer/releases/download/v0.2.0-rc.2/TurkTokenizer-v0.2.0-rc.2-windows-x64-rust.zip.sha256) · [Sürüm notları](https://github.com/ozelturktarkan/TurkTokenizer/releases/tag/v0.2.0-rc.2) · [P1–P609 deney dizini](experiments/README.md)
 
-%88.19 Bağlantı Başarımı (UAS = Hangi kelimenin hangi kelimeye bağlı olduğunu, yani cümlenin iskeletini/oklarını çizme), 
+## İlk kullanım
 
-%76.46 Bağlamlı Bağlantı Doğruluk Oranı (LAS = Hem bağlantıyı doğru kurup hem de o bağlantının ne anlama geldiğini, yani bağlamını çözme),
+**v0.2.0-rc.2** Windows x64 için taşınabilir bir ön sürümdür. Program çevrimdışı çalışır. Python veya Rust derleyicisi kurmanız gerekmez.
 
-%92.34 Etiketleme hassasiyeti (UPOS = Kelimelerin türünü/kimliğini belirleme),
+1. Yukarıdaki Rust ZIP’ini ve SHA-256 dosyasını aynı klasöre indirin. PowerShell’de `Get-FileHash .\TurkTokenizer-v0.2.0-rc.2-windows-x64-rust.zip -Algorithm SHA256` ile hesapladığınız özeti karşılaştırın.
+2. ZIP’in tamamını çıkarın. `bin`, `data` ve `models` klasörlerini birlikte tutun. **DEMO.cmd** dosyasına çift tıklayarak kurulumu doğrulayın ve ilk örneği çalıştırın.
+3. Kendi metninizi incelemek için `DEMO.cmd` dosyasının bulunduğu klasörde PowerShell açın.
 
-şeklinde üretim seviyesi ile sota seviyesi arasına girecek bir model yaratmayı başarsam da, (v6.1 R4-P2 yani TürkTokenizer'in 6.1 sürümünün 4. düzeltme 2 faz yapısına kadar tarafsız deney sonuçlarını ayrıntılı olarak şuradan inceleyebilirsiniz). Her ne kadar gelecek vaat etse de bu yapı yanlış yazımlarda ve kurala uymayan yazımlarda çok kırılgan olacağından ve Türkçe sonsuz işlem kapasitesine sahip bulunduğundan kök+ek1+ek2 yerine kök:clE001+ksE004 şeklinde, Türkçedeki tüm ekleri sınıflandırıp numaralandırarak ve kaçırdığım yerleri sıradan BPE sisteme paslayan hibrit bir köklü bir mimari değişikliğe gittim. Buradaki Türkçe'deki ekleri sınıflandırmama örnek verdiğim yapıyı anlamak için ASCII sisteminde baş harf ve baş harften sonraki ilk sessiz harf olarak düşünün. clE001 diyorsak örneğin (cl = Çoğul, E = Eki) 001 ise örnek veriyorum -ler eki. Baş harf ile baş harften sonra ilk sessiz harfi etiketlerken almamın mantığına gelirsek sadece baş harfi alıp Zaman Ekine zE dediğimde, Zarf ekindeki zE ile çakıştığı içindi. Baş harften sonraki ilk sessiz harfi de alarak Zaman Eki için zmE, Zarf eki için zrE yaparak sorunu çözdüm. Ekleri E şeklinde büyük harf göstermemin sebebi ise bir Ekin bitip başka bir Ekin başladığını belirtmek içindi. Bu şekilde Türkçe için 43 ek sınıfı ve 876 adette sınıflandırılmış Türkçe ek sözlüğü 752 üretime açık kayıt oluşturdum. Araştırmacılar mantığı kavramak için sınıflandırılmış ek sözlüğüne dosyalardaki [**eksozlugu.md**](eksozlugu.md) kısmından ulaşabilirsiniz. Yüzey varyantları, sıfır biçimler, süreçler ve kurallar da dahildir. Örneğin `clE0001=ler`, `clE0002=lar`; ikisinin morfem kimliği `NUMBER_PL`'dir. Kısa insan okunur kayıt ID'si, morfem kimliği ve modele verilen sayısal token ID'si farklı kavramlardır. P21 toplam 345.127 ID sözleşmesini korur.
+```powershell
+[Console]::OutputEncoding = [System.Text.UTF8Encoding]::new($false)
+$exe = ".\bin\turktokenizer.exe"
+& $exe --version
+& $exe --verify
 
-Sınıf etiketlerinde Türkçe adlardan türetilen kısaltmalar kullanılır; her kayıt bir ek değildir, `R` ve `K` etiketli sınıflar da bulunur. Sıra numarası dilbilimsel öncelik veya ağırlık değildir. Makine okunur kayıtlar [registry/](registry/) altındadır.
+$metin = "Çocuklar sessizce geldiler."
+$kod = & $exe encode $metin | ConvertFrom-Json
+$kod.ids
 
-Şu an bu kural tabanlı YÖNT eklenmiş sistem Türkçe sözcüklerde doğru bölümleme yaparak statik soru-cevap testlerinde %98.91 oranda başarım sağlıyor ve Türkçe olmayan veya Türkçe olsa da kurala uymayan sözcükleri ise bir diğer güvenlik katmanı olarak mimarimiz için özelleştirilmiş BPE katmanına paslıyor. Ayrıntılı değerlendirme için 129. faz deney sonuçlarına P129'a bakabilirsiniz. Qwen3-0.6B-Base modeli ve aynı BPE girdisi; 4 koşul × 3 eğitim tohumu. 7.200 eğitim sorusu; 4.800 değerlendirme sorusu üzerinden bu deney gerçekleştirilmiştir. Test etmeniz için Google'nin Gemma 4 12B modeline TürkTokenizer'i ekleyip Q5_K_M, Q6_K_M, Q8_0 BF16 ve MLX 4bit 8bit olarak sıkıştırıp ilerleyen zamanlarda paylaşacağım. Şu an bu sunucu kiralayıp yapacak bütçem yok. Elbette bu değerler yeterli araştırma bütçesi, akademik destek sağlanırsa daha da arttırılabilir ancak şu an için elimizde bunu yapmak için yeterli bütçe, araştırma kredisi ve büyük sunucu çiftlikleri yok maalesef. Elimizden geldiğince TürkTokenizer'in 2015 yılında kaleme aldığım Bilim Dili TÜRKÇE makalesiyle tarihsel çıkış noktasını, mimariyi geliştirirken neyi neden yaptığımızı ve mantığını anlattığım noktaları, nerede başarılıyız ve neresi geliştirilebilir diye dürüst şekilde böyle detaylıca anlatmamın sebebi, benden çok daha teknik bilgiye ve ekibe, üniversite araştırma bütçelerine, yüzlerce H100 sunucu ortamlarına erişme imkanına sahip kişilere bu süreci kavratıp, onların benden sonra da projeyi devam ettirebilmesi içindir. Biz temel iskeleti oluşturarak Türk yapay zeka topluluğunun gelişmesi ve sanayi devrimini kaçırmamızdan bile daha büyük etkileri olacak bu çağda ileri gidebilmemiz için ufakta olsa bir destek sundum. Türk diline uygun bilgisayar dili yazılmadıkça kodlama ve yabancı sözcük kısımlarımda başarım artışı sağlamasa da, bu Türk sözcük bölümleyiciyle Türkçe girdinin modelin doğru anlaması ve doğru şekilde çıktı üretmesi özellikle sıkıştırma "quantize" edilmiş modellerde Türkçenin kök+ek yapısı budanıyor, bu bölümleyici bu budamanın önüne geçerek Türk dilinde 12B bir modelden yaklaşık 27B civarında başarım almanızı, daha az kaynak tüketip daha çok önbellek kullanmanızı sağlıyor. Böylece KDM/SLM denilen Küçük Dil Modellerinden BDM/LLM Büyük Dil Modellerine kadar Türkçede daha doğru bağlamla başarım artışı alınıyor ve MoE/VLM modellerde de yüksek verim alınıp yardımcı asistan ve sohbetlerde daha az halüsinasyon, otonom sistemlerinden sensörlerinin kullanıcıya aktarılmasında Türkçe daha doğru aktarım gibi gibi temel katmanda Türkçe için geliştirilmiş böyle bir mimari bir çok işe yarıyor. Bu yüzden kendi Türk yapay zeka modelimizi yapacaksak önce bu tarz sağlam bir bölümleyici (tokenizer) katmanından başlamalıyız.
+$ids = ConvertTo-Json -InputObject @($kod.ids) -Compress
+$geri = & $exe decode $ids | ConvertFrom-Json
+$geri.text -ceq $metin
 
-Benim düşünceme göre dünya üzerinde 3 ana dil grubu var. Bunlar 1- Büklümlü diller (hint-avrupa/arapça) bunların kendi bölümleyicileri var. Sıradan BPE mimarisi zaten o kullanılıyor. 2- Eklemeli diller (Türk dilleri Ural/Altay) bu kısımda büyük bir açık var. 3- Sembolik diller (çince/vietnamca) bunlarda 1 sembol = 1 belirteç (token) olduğu için Kimi K3 gibi modellerde zaten kullanılıyor. Kuzenlerimiz ne yapmış diye baktığımda Türkçe Zemberek & Morfessor, Fince Omorfi + Morpho-BPE, Japonca SudachiPy / MeCab, Korece Mecab-ko ve Kakao/Naver gibi yaklaşımlarla oluşturulmuş sözcük bölümleyicileri var ama bir kaç iyi fikir verseler de hiçbiri istediğimiz sonucu üretemediğinden kendi mimari motorumuzu sınıflandırılıp numaralandırılmış ek sistemiyle yarattık. Bağlamı daha kolay bulup cümlenin öğelerini çıkartmak içinde hiçbir akademik makalede doğru düzgün bulunmayan tamamen Türk eğitim sisteminin bir sonucu olarak dershanelerin türettiği YÖNT (Yüklem, Özne, Nesne, Tümleç) formülü, FISTIKÇI ŞAHAP ve Y,Ş,S,N gibi kestirme formülleri kendimizde türetip A1-A2-A3 katmanlarına uyarlayarak sorunu çözdük. Buradaki mantığı açmam gerekirse YÖK'ün rezil eğitim sistemi yüzünden Türkleri yarış atı gibi şıklarla dolu test kutucuklarına mahkum edip her soru için neredeyse 1 dakikadan az zaman veriyorlar. Büyük paragraflı Türkçe sınavlarda ise soruyu okuyup anlamak ve karar vermek için yeterli zaman olmadığından dershaneler bu tür kestirme formüller geliştirip öğrencilerine onlarca dakikadan kurtaran yaratıcı formüller türetmek zorunda kalıyorlar. Matematik formülü gibi doğru yazılmış Türkçe bir metne bunları verdiğinde de öğeleri çıkartmak kolaylaşmış oluyor. Gazetecilikteki 5N1K (Ne-Neyi-Nerede-Ne zaman-Nasıl-Kim) kuralı soruları gibi kurallara da göz atarak A1 (Ek-Tümleç Uyumu Kestirmesi soruları) A2-A3 (Vurgu ve Temel Söz Dizimi Kestirmesi, Çekim Eki ve Şahıs Uyumu Kestirmesi ve Bağlaç ve Edat Öbekleri Kestirmesi) gibi pek çok deney yaptık ve en sağlıklı sonuçla A1-A2-A3 katmanını 21. fazda P21'de dondurduk. Ve güncel deneyleri P129 fazına kadar çıkarttık. Bu arada RTV (Radyo-Televizyonda) konuşma zamanını kağıt üzerinde sayarken 2 sözcük = 1 saniye şeklinde hesaplarız ve oldukça tutarlı sonuç verir. Mühendislerin alan dışı olduğu için böyle teknik ayrıntılar gözünden kaçabilir diye yazıdan metne bir yapay zeka ses modeli oluşturacağınız zaman bunu da dikkate alarak bir algoritma yazabilirsiniz. Okuduğunuz için teşekkür ederim, umarım Türk yapay zeka topluluğuna az da olsa bir katkımız olur. Özellikle Türkçe ve diğer Türk kardeşlerimizin ve (Macarca/Moğolca/Tunguzca/Korece/Japonca/Fince) kuzenlerimizin bu eksikliğini gidermek için bir temel olur. TürkTokenizer'in bu mimari yapısı kullanılarak TuranTokenizer adıyla tüm bu Türk Ural/Altay hattı kapsanarak bu ihtiyaç giderilebilir.
-
-## Hızlı başlangıç — Release
-
-1. GitHub **Releases** bölümündeki `TurkTokenizer-0.1.0rc1-windows-x64-research.zip` dosyasını indirip tamamen açın. Kaynak ZIP'i büyük çalışma verilerini içermez.
-2. **Python olmadan:** `DEMO_RUST.cmd` çalıştırın. Çıktı `output/native-demo.json` olur. `RUST.cmd < examples/native-request.jsonl` ile UTF-8 JSONL akışı da kullanılabilir.
-3. **İsteğe bağlı Python sarmalayıcı**, Python 3.11+ ile release kökünde:
-
-```cmd
-python -m pip install --no-deps wheels\turktokenizer_native-0.1.0rc1-py3-none-any.whl
-set "TURKTOKENIZER_RUNTIME=%CD%"
-python -m turktokenizer_native --text "Çocuk öğretmenin kitabını okudu."
+$analiz = & $exe analyze $metin | ConvertFrom-Json
+$analiz.spans | Select-Object start,end,kind,route,chosen,ids
 ```
 
-```python
-from turktokenizer_native import NativeTokenizer
+Geri çözüm karşılaştırması `True` döndürmelidir. `route` alanında `MORPH` kabul edilen morfolojik yolu, `BPE` ise bayt tabanlı kodlamayı gösterir. BPE satırında da bir çözümleme önerisi bulunabilir. Geri çözmek için tüm `ids` değerlerini sırayla saklayın.
 
-with NativeTokenizer(r"C:\TurkTokenizer-0.1.0rc1-windows-x64-research") as tokenizer:
-    text = "Çocuk öğretmenin kitabını okudu."
-    ids = tokenizer.encode(text)
-    assert tokenizer.decode(ids) == text
-    result = tokenizer.analyze(text)
-    print(result["binding"]["conditional_role_answer"])
-```
+Toplu işlemlerde `bin\turktokenizer.exe serve` aynı sürece satır başına bir JSON isteği alır. [Komutlar, JSON örnekleri ve derleme](experiments/p607_bagimsiz_rust_rc2/rc2/README.md) · [RC2 Rust kaynakları](experiments/p607_bagimsiz_rust_rc2/rc2/native/src/engine/)
 
-`analyze_sentence()` yalnız P21 uyumlu temel sonucu, `analyze()` buna ek olarak YÖNT ve aday izini verir. Sarmalayıcı model ağırlıklarını Python'a yüklemez; ayrı Rust sürecine JSONL gönderir. Python kullanılırsa Python sürecinin kendi bellek maliyeti vardır. `bpe()` tarihsel küçük BPE karşılaştırmasıdır; Qwen tokenizer'ı değildir.
+## Bağlam neden önemli?
 
-Qwen tabanlı P129 gösterimi ve bağımlılık kurulumu: [P129 kullanım](docs/P129-KULLANIM.md). Qwen BPE ID'leri TürkTokenizer ID'leriyle doğrudan değiştirilemez; adaptör ve uyumlu eğitim gerekir. Wheel PyPI'ye yayımlanmış değildir. Güncel hazır binary Windows x64 içindir; Linux/macOS/MLX desteği vaat edilmez.
+“Evin o **bölümü**” ifadesinde son ek iyeliği gösterir. “Bu **bölümü** seçin” cümlesinde aynı yazılış belirtili nesne görevindedir. [P370](experiments/p370_evin_o_bolumu_archive/SONUC.md) ve [P398](experiments/p398_bolumu_kismi_sentez_archive/SONUC.md) bu ayrım için tamlayan, niteleyici ve yüklem bağlantılarını inceler.
 
-## YÖNT kapsamı
+| Katman | Görevi |
+|---|---|
+| A1 · Aday üretimi | Olası kökleri, ek sıralarını ve bunlara karşılık gelen kimlik dizilerini üretir. |
+| A3 · Bağlamsal seçim | Mevcut adayları bağlam içinde puanlar. |
+| A2 · Kabul | Seçilen yolun yeterince güvenilir olup olmadığını değerlendirir. |
+| BPE · Geri dönüş | Morfolojik yolla kabul edilmeyen aralıkları geri çözülebilir biçimde kodlar. |
 
-Örnek cümlede `Çocuk→okudu:özne`, `kitabını→okudu:nesne`, `öğretmenin→kitabını:sahip` bağlantıları aranır. Desteklenen G0: olumlu/etken basit geçmiş, açık yalın özne, belirtme durumunda nesne, isteğe bağlı ilgi/iyelik bağı; üç veya dört sözcüklü tek cümle. Bütçe veya aday araması tamamlanmazsa uzlaşı verilmez. Olumsuzluk, edilgenlik, genel yan cümle/tümleç kapsamı ve gerçek niyetin doğruluğu garanti edilmez. Temel motorun seçimi yan katman tarafından değiştirilmez.
+RC2, üç seçici ve bunlara ait kabul kararlarını 21 bağlam adımıyla birleştirir. P21’den gelen **345.127 kimlik** korunur. Bağlam kararı değiştiğinde aynı metnin token dizisi de değişebilir. Verinizi üretirken sürüm bilgisini kaydedin.
 
-## Kaynak, doğrulama ve katkı
+## RC1’den RC2’ye ne değişti?
 
-`native/src/engine` donmuş P119 kaynakları; `native/src/binding.rs` P128; yeni CLI yalnız decode işlemini dışarı açar. `native/build.ps1` motoru derler. Python paketi `src/turktokenizer_native` altındadır. Araştırma matematiği: [formüller ve sorular](docs/MATEMATIK_FORMULLERI_VE_ARASTIRMA_SORULARI.md). Release'e `python tools/verify_package.py` ile bütünlük kontrolü uygulanabilir.
+Aynı 1.985 DEV cümlesi ve 512 P225 web cümlesinde **238 ek kabul referansla eşleşti**. Önceki 22.021 doğru kabul korundu. Yanlış kabul sayısı 388’den 150’ye indi.
 
-Anlamlı katkılar: yanlış aday/yanlış seçim örneklerini ayrıştırmak, morfem bilgisini aday tutarlılığını koruyarak modele taşımak, çekimserliği ölçmek ve BPE'nin tavana ulaşmadığı bağımsız değerlendirmeler tasarlamak. [CONTRIBUTING.md](CONTRIBUTING.md). Yeni bir örneğin doğru çalışması genel kalite kanıtı değildir.
+| 28.450 konum | Doğru kabul | Yanlış kabul | Etiketi belirsiz kabul | BPE | Bölünmüş |
+|---|---:|---:|---:|---:|---:|
+| [P185](experiments/p571_ortak_motor/SONUC.md) | 21.975 | 415 | 1.297 | 4.653 | 110 |
+| [RC1 · P571](experiments/p571_ortak_motor/SONUC.md) | 22.021 | 388 | 1.297 | 4.634 | 110 |
+| [RC2 · P607](experiments/p607_bagimsiz_rust_rc2/SONUC.md) | **22.259** | **150** | 1.297 | 4.634 | 110 |
 
-## Lisans ve atıf
+- **Kabul edilen ve etiketi belirli konumlarda** 22.259 / 22.409 çözümleme referansla eşleşti (%99,33). BPE’ye dönen 4.634 konum bu oranın dışında kalır.
+- **Tek bir referans dizisiyle ölçülebilen konumlarda** 21.680 / 21.781 token dizisi eşleşti (%99,54). Morfolojik kararın düzelmesi her zaman kimlik dizisini değiştirmez.
+- **Temiz kurulumda** aynı Windows makinesinde yeni bir dizine çıkarılan paket, P606 Rust motoruyla 2.497 cümlenin tamamında aynı kararları ve aynı sırada 99.675 kimliği üretti.
 
-**TürkTokenizer'e ait özgün kod ve sarmalayıcı Apache-2.0 ile açık kaynak olarak sunulur. Kurucu / Mimar: Tarkan Özel.** [LICENSE](LICENSE), [NOTICE](NOTICE), [AUTHORS.md](AUTHORS.md).
+DEV ve P225 geliştirme sırasında tekrar kullanıldı. Bu tablo aynı verideki değişimi ve paket tutarlılığını ölçer. [Kalan 150 uyuşmazlık](experiments/p600_genel_kapanis/SONUC.md) · [Ham metin denetimi](experiments/p601_canli_genis/SONUC.md)
 
-Üçüncü taraf kaynaklar ve araştırma model/veri varlıkları kendi bildirimlerini korur. Kaynak geçmişinde CC BY-SA ve **CC BY-NC-SA** materyal de vardır; araştırma paketinin tamamını sınırsız ticari kullanımlı tek bir Apache-2.0 eser gibi sunmuyoruz. Hiçbir ticari beklenti istemeden tamamı açık kaynak Türk milletine hizmete hazır, Türk araştırmacılara yol haritasıdır. Yol bazlı kapsam: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). 
+## BPE ile karşılaştırmalar
 
-İletişim: **turktokenizer@cizgiturk.com** · https://www.cizgiturk.com
-ozelturktarkanim@gmail.com
+Soru deneyinde **yüksek doğruluk**, metnin devamını tahmin ederken **düşük bit/bayt** daha iyidir. Tablodaki iki görev farklı BPE tabanları kullanır.
 
-Bu proje yapay zekâ destekli yazılım ve deney tasarımıyla geliştirilmiştir. Amaç, Türkçe doğal dil işleme topluluğunun inceleyip geliştirebileceği, sonuçlarını dürüstçe paylaşan bir temel sağlamaktır.
+<!-- P609 comparison results pending -->
+| Deney | Ölçüm | TürkTokenizer katkılı kol | Sade BPE | Fark |
+|---|---|---:|---:|---:|
+| [P129](experiments/P129-20260924/SONUC_OZETI.md) | Qwen3, dağılım dışı soru doğruluğu | %98,9074 | %99,5926 | −0,6852 yüzde puan |
+| [P200](experiments/p200_fresh_docs/SONUC.md) | P185, 512 haberde bit/bayt | 3,7931 | 3,8219 | %0,753 daha düşük kayıp |
+| [P609](experiments/p609_rust_bpe/README.md) | RC2 destekli Qwen3, soru doğruluğu | Devam ediyor | — | — |
+| [P609](experiments/p609_rust_bpe/README.md) | RC2 token dizileri, 512 haberde bit/bayt | Devam ediyor | — | — |
+<!-- End P609 comparison -->
 
-## Önceki sürümler ve araştırma arşivi
+P129’da iki kol aynı Qwen BPE girdilerini kullandı. Morfoloji ve YÖNT ilişkileri eklenen kol, üç tohumda da sade kolun gerisinde kaldı. 3.600 sentetik soru üç tohumda değerlendirildi. [P129 değerlendirmesi](docs/DEGERLENDIRME-P129.md)
 
-[Eski main ve diğer araştırma dalları](ARSIV.md) korunmuştur. Güncel kaynaklar bu `main` dalındadır. Çalışma modeli/verileri ayrı araştırma release varlığıdır. Gaspralının dediği gibi DİLDE, İŞTE, FİKİRDE BİRLİK.  Var olun. Esen kalın
+P200’de aynı metin başlangıçlarının P185 ve düz BPE dizileri karşılaştırıldı. Üç tohumdaki bit/bayt farkının %95 belge aralığı −0,0362 ile −0,0212 arasındaydı. %0,753 bu deneydeki **göreli kayıp azalmasıdır**. P609 tamamlandığında RC2 sonuçları aynı iki görev için ayrı raporlanacak.
 
-Tarkan Özel. -TürkTokenizer kurucu mimar-
+## Deney arşivi
+
+[**P1–P609 dizini**](experiments/README.md) her aşamanın raporuna, koduna ve mevcut ölçüm kayıtlarına bağlantı verir. [Makine tarafından okunabilir dizin](experiments/index.json) dosya yollarını aşamaya göre listeler. P numaraları arasında tasarım kararları, incelemeler ve durdurulan denemeler de bulunur.
+
+| Araştırma konusu | Başlangıç noktası |
+|---|---|
+| Aday motoru ve sabit sözlük | [P1–P23](experiments/README.md#p1) |
+| İlk Rust çekirdeği ve YÖNT | [P69–P119](experiments/README.md#p69) · [P128 uygulama notu](docs/YONT-P128-UYGULAMA-NOTU.md) |
+| Morfolojik desenler | [P416 · 1.315 kart ve 62 dal](experiments/p416_ortak_morfolojik_kurallar_archive/KURALLAR.md) · [P417 · bağlam işaretleri](experiments/p417_baglam_isaretleri_archive/ISARETLER.md) |
+| Model eğitimi ve güven kapısı | [P561 · A3](experiments/p561_iki_a3_9_3/SONUC.md) · [P562 · A2](experiments/p562_iki_a2_kalibrasyon/SONUC.md) |
+| RC2’ye geçiş | [P574–P609](experiments/README.md#p574) · [P608 yayını](experiments/p608_github_rust_rc2/SONUC.md) |
+
+Özgün koşuların veri dosyaları, model ağırlıkları ve yerel ortamları arşivin parçası değildir. Uygulamayı çalıştırmak için sürüm sayfasındaki **Windows x64 Rust ZIP** dosyasını kullanın. Depo kökündeki [native](native/) ve [Python sarmalayıcısı](src/turktokenizer_native/) tarihsel araştırma sürümüne aittir. [P129 kullanım kılavuzu](docs/P129-KULLANIM.md) · [Eski araştırma dalları](ARSIV.md)
+
+## Projenin kökeni ve katkı
+
+TürkTokenizer’in çıkış noktası Tarkan Özel’in 2015 tarihli [Bilim Dili Türkçe](docs/Bilim-Dili-Turkce-Tarkan-Ozel.pdf) çalışmasıdır. Projenin amacı, Türkçenin kök ve ek yapısını dil modellerinde nasıl kullanabileceğimizi açık deneylerle araştırmaktır.
+
+[Gelişim öyküsü](docs/GELISIM.md) · [Ek sözlüğü](eksozlugu.md) · [Formüller ve araştırma soruları](docs/MATEMATIK_FORMULLERI_VE_ARASTIRMA_SORULARI.md) · [Önceki proje yazısı](https://github.com/ozelturktarkan/TurkTokenizer/blob/8e5ffc8affffe284e6a4f23a4d64ad797692b304/README.md)
+
+Bir hata bildirirken örnek cümleyi, beklediğiniz çözümlemeyi, programın çıktısını ve sürüm bilgisini paylaşın. Lütfen örneklerden kişisel bilgileri çıkarın. [Katkı kılavuzu](CONTRIBUTING.md)
+
+**Kurucu ve mimar · Tarkan Özel**
+
+[İletişim](mailto:turktokenizer@cizgiturk.com) · [CizgiTürk](https://www.cizgiturk.com)
+
+Özgün kod ve sarmalayıcı [Apache-2.0](LICENSE) ile paylaşılır. Üçüncü taraf veri ve model varlıkları kendi koşullarına tabidir. Kaynak geçmişinde CC BY-SA ve CC BY-NC-SA kapsamında materyaller de bulunur. [Yazarlar](AUTHORS.md) · [Bildirimler](NOTICE) · [Üçüncü taraf kaynakları](THIRD_PARTY_NOTICES.md)
+
+Bu proje yapay zekâ destekli yazılım ve deney tasarımıyla geliştirilmiştir.

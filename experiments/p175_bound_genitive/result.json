@@ -1,0 +1,106 @@
+{
+  "focus_acc": true,
+  "focus_route": "BPE",
+  "focus_margin": 0.00419202446937561,
+  "focus_gate": {
+    "accepted": false,
+    "reason": "P21_LOW_PATH_CONFIDENCE",
+    "risk_score": 0.3838243868740822,
+    "calibrated_probability": null,
+    "threshold": 0.8818065520447349,
+    "score_target": "SEMI_AUTOMATIC_CANONICAL_FUNCTIONAL_PATH_AGREEMENT",
+    "p175_branch": "P175_FIT"
+  },
+  "focus_link": {
+    "owner": 0,
+    "head": 3,
+    "words": [
+      "Aracın",
+      "sorumluluğunu"
+    ],
+    "p21_neighbour_paths": {
+      "0": "[\"araç\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+      "1": "[\"tüm\",\"DET\",[],\"DET\"]",
+      "2": "[\"teknik\",\"ADJ\",[],\"ADJ\"]",
+      "3": "[\"sorum\",\"NOUN\",[[\"WITH\",\"ADJ\"],[\"A_NESS\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "4": "[\"al\",\"VERB\",[[\"CONV_IP\",\"ADV\"]],\"ADV\"]",
+      "6": "[\"araç\",\"NOUN\",[[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+      "9": "[\"bul\",\"VERB\",[[\"INF_MAK\",\"NOUN\"]],\"NOUN\"]",
+      "7": "[\"yanlış\",\"ADJ\",[],\"ADJ\"]"
+    },
+    "removed_weights": {
+      "[\"git\",\"VERB\",[[\"PART_AN\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]": -0.4941302239894867,
+      "[\"git\",\"VERB\",[[\"PART_AN\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": 0.18024200201034546,
+      "[\"git\",\"VERB\",[[\"PART_AN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]": -0.4941302239894867,
+      "[\"git\",\"VERB\",[[\"PART_AN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": 0.18024200201034546
+    }
+  },
+  "all_controls": {
+    "1.13.104": true,
+    "news_1748": true,
+    "news_1913": true,
+    "3.159.24": true,
+    "3.89.22": true,
+    "news_482": true,
+    "3.253.28": true,
+    "ins_34": true,
+    "1.13.333": true
+  },
+  "calib": {
+    "units": 27336,
+    "p21_selected_correct": 25234,
+    "p21_accepted_correct": 23172,
+    "p21_accepted_mismatch": 206,
+    "p21_accepted_unknown": 5,
+    "p175_selected_correct": 25234,
+    "p175_accepted_correct": 23172,
+    "p175_accepted_mismatch": 206,
+    "p175_accepted_unknown": 5,
+    "changed_scores": 0,
+    "selection_losses": 0,
+    "lost_correct_accepts": 0,
+    "added_wrong_accepts": 0,
+    "gained_correct_accepts": 0
+  },
+  "dev": {
+    "units": 23119,
+    "p21_selected_correct": 21073,
+    "p21_accepted_correct": 19295,
+    "p21_accepted_mismatch": 174,
+    "p21_accepted_unknown": 3,
+    "p175_selected_correct": 21073,
+    "p175_accepted_correct": 19295,
+    "p175_accepted_mismatch": 174,
+    "p175_accepted_unknown": 3,
+    "changed_scores": 0,
+    "selection_losses": 0,
+    "lost_correct_accepts": 0,
+    "added_wrong_accepts": 0,
+    "gained_correct_accepts": 0
+  },
+  "calibration_support": {
+    "fit": {
+      "units": 15987,
+      "changed": 0,
+      "eligible_changed": 0
+    },
+    "threshold": {
+      "units": 11349,
+      "changed": 0,
+      "eligible_changed": 0
+    }
+  },
+  "threshold": 0.8818065520447349,
+  "fit_a2_id": "P175-fit:a3fcb00c252510ebd2744e0825afee6134a91556bcae9256b14657405601d5c0",
+  "a2_id": "P175:a6ec289bc48ba4fa80af8b12c75794f6c8b1402f7293b168df9559e794d94cea",
+  "a3_id": "P175:99a01368534ee1fbc9c7974b205594219fd2457bda7efaeb0cdb1a9aa9b62e0f:P21:66f32acc629b41b43dbc90b20c92fa09c587fcff06f368c90c9bbebe6173112b:90af1a6da18ec6e570263106f5c5e0d17b7d6bbbd2474511266991d1c76f71c6",
+  "a1_contract_id": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "sealed_test_read": false,
+  "production_changed": false,
+  "review_sha256": "415d84c0978972b43979b4e31573bd6a54014d588cbb60b24b2222bf43959bd9",
+  "document_and_exact_context_disjoint": true,
+  "state": "COMPLETE",
+  "verdict": "A3 DÜZELTTİ · A2 ÇEKİMSER",
+  "elapsed_seconds": 82.67200000002049,
+  "run": "C:/TurkTokenizer\\experiments\\p175_bound_genitive\\runs\\20261129T095917260839Z"
+}

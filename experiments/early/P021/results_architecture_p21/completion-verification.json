@@ -1,0 +1,103 @@
+{
+  "status": "PASS",
+  "tests": 12,
+  "parent_receipts_verified": {
+    "early": {
+      "9": {
+        "receipt_sha256": "e4562832a0abbdf2d975f5d4c0e05c552efadc75e32db6f6ba2b60c3667cc370",
+        "hashes_verified": 55
+      },
+      "10": {
+        "receipt_sha256": "2a38ee5b892b14816f4f97f8f4feebd6fc4017ed50732da93555916c7ca779f5",
+        "hashes_verified": 58
+      },
+      "10g": {
+        "receipt_sha256": "81b8fecc93185167d3fac7e19d8dfdccb84e4342df53a12d22213b68bd0567d4",
+        "hashes_verified": 27
+      },
+      "11": {
+        "receipt_sha256": "c2cad20436a0d522b0cde4d994cdf2c0d3f9516835e593c1dd95af58d784afc1",
+        "hashes_verified": 63
+      },
+      "11s": {
+        "receipt_sha256": "c61e2f81cf97dc7b626e4624cdc5557b4b05e98116993a5a26ef4cc7a70d264f",
+        "hashes_verified": 20
+      }
+    },
+    "12": {
+      "receipt_sha256": "864839562b3bb71617295e21bed7dfd8cd9b582fee2ea52d992ea7ab7214c131",
+      "hashes_verified": 55
+    },
+    "13": {
+      "receipt_sha256": "961974ae5e697935e45df7bd56573c6d0f7b22776cc364f3c2458651d87c36a0",
+      "hashes_verified": 43
+    },
+    "13w": {
+      "receipt_sha256": "77963561ce1ff7c0121513e4205b1fbcefa1b580e9da27dbbaee3894e33289f6",
+      "hashes_verified": 29
+    },
+    "14": {
+      "receipt_sha256": "2b391df2ca1f4a8b85473cb8ec4a3989a68be43259aba5ff77da4a2ce779ac57",
+      "hashes_verified": 55
+    },
+    "15": {
+      "receipt_sha256": "fef06b432d1535467ea867bd49eeb2840ed7ee2fa981017399c88e15bbbdf351",
+      "hashes_verified": 45
+    },
+    "16": {
+      "receipt_sha256": "6c9470fb62dae06006603e8e7b04fd9831833ad12434ddd273d8f3f742f0ba7c",
+      "hashes_verified": 76
+    },
+    "17": {
+      "receipt_sha256": "884137fa701bc2daba7cd7f06835362c166081a6010e86b7a376f3a625860292",
+      "hashes_verified": 73
+    },
+    "18": {
+      "receipt_sha256": "6d511a62f395d2fda489cb900c3d984730eb75a07ed2499c8bcd857cf6118524",
+      "hashes_verified": 64
+    },
+    "19": {
+      "receipt_sha256": "011ec3ce3723080d913eca168a2ad3c8713b4b92562eac035f835af07f917511",
+      "hashes_verified": 73
+    },
+    "20": {
+      "receipt_sha256": "e6e022eec4a2648f7a377dcaf8b3ab6c79277febf5d9708e443016aac2f0e84b",
+      "hashes_verified": 74
+    }
+  },
+  "model_and_gate_retrained": true,
+  "source_reference_unchanged": true,
+  "old_ID_prefix_unchanged": true,
+  "runtime_verification": {
+    "status": "PASS",
+    "DEV_sentences": 1985,
+    "DEV_units": 23119,
+    "extra_raw_texts": 76,
+    "fresh_A1_cache_comparisons": 744,
+    "all_345095_IDs_unchanged": true,
+    "vocabulary_size": 345127,
+    "all_bytes_roundtrip": true,
+    "boundary_refusal_MORPH_ID_leaks": 0,
+    "rejected_MORPH_ID_leaks": 0,
+    "source_projection_runtime_mismatches": 0,
+    "P6_selected_still_loads": true
+  },
+  "source_labels_rewritten": false,
+  "logs_sha256": {
+    "audit.log": "1dd4d57567ee7be5801e171a532ae2cf3d5f27e9773e2055cb44607fea2925b8",
+    "cache.log": "f09801d5fe03fd640014e62001edefe51e52ee034deb1808a023953e2bdbb5af",
+    "calibrate-full.log": "193e09b90baf0c76bb19cab6db4532af0aa6be8abf0a0700b03c383538986d23",
+    "calibrate-inner.log": "b15878f023a906bd9b280e20fa856fa5d462eabc39881415c00c761482c018a9",
+    "context_diagnostics-full.log": "da245c631eb12f4ef30844b03d30baf20cfca5fd81e2ff7a0d14db204e18440b",
+    "context_diagnostics-inner.log": "7bdfbc321c1d863d72a3e67e972c64be1c086c930e454fc9784269f13878d63d",
+    "evaluate-calib.log": "88d0a82525eaa591530aae9bd5453e7151620b5f05a3c944a27c5209102fef92",
+    "evaluate-dev.log": "968bbd2db7dc9e1c69c760cef9f7816bccb74219d67f80d1b54c840dcff77c24",
+    "evaluate-inner.log": "5667b4a00141d9195dffc9bb0591c87f0331b287e6808830ab4ba4127154992e",
+    "family_evaluation.log": "ab4c2d266c69f7b06c3643fbd0243afc4805d0cf0f38d7ecd5f54a8226af0645",
+    "native_train-full.log": "b583b68b005704289756f8503b1f913bccd895c173bfb91747dec325fc269269",
+    "native_train-inner.log": "a79cc46eca6125a129d213f10b8a4560511bd5f0d5b47187d44e7719946e904e",
+    "prepare.log": "cebce3692a51e087a11bd61bb6afc9d9327074e67c70d780b9cb25f5afa389ef",
+    "unit-tests.log": "49d42cb590ac2abf9665849d7fb7ed6179e006391e1c70a3eb0d8afab752583d",
+    "verify_runtime.log": "6d6182da71f68aa2f6a9f1b2cfaa408e1e322e2f3ee187875cebb32feb1689ff"
+  }
+}

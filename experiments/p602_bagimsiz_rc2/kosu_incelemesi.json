@@ -1,0 +1,191 @@
+{
+  "phase": "P602",
+  "run": "20261224T165231977800Z",
+  "author": "Codex",
+  "preparation_sha256": "322f3730aba39cd5c960195628f673a857632486a8eee0d79620fcd267259773",
+  "receipt_sha256": "0c8db18ecacf67981cc7ac01b89fa883cf99b34dd583c3cdc7afcc52dd68784b",
+  "review_utc": "2026-12-24T17:25:48.306806+00:00",
+  "rerun": false,
+  "report_recovered": false,
+  "stable": "P21",
+  "training_applied": false,
+  "calibration_applied": false,
+  "threshold_search": false,
+  "production_changed": false,
+  "labels_changed": false,
+  "sealed_test_used": false,
+  "independent_result": false,
+  "published": false,
+  "development_only": true,
+  "source_run": "20261224T161924778211Z",
+  "source_receipt_sha256": "7c2a822b7bd6cc899610aa1de3fa9ec3d9d773e5abba8283a6fd03831698a438",
+  "release": "v0.2.0-rc.2",
+  "archive": "TurkTokenizer-P601-0.2.0rc2-win64.zip",
+  "sha256": "d253d26271b877ba1f6b3d6bc9b5836e3f0b2bfd9101000441fa6bb7eaff2d55",
+  "archive_bytes": 89348464,
+  "sha256_file": "TurkTokenizer-P601-0.2.0rc2-win64.zip.sha256",
+  "sha256_file_hash": "f459bde4a26851fe83aa50fcb303c74ac79f0f45e9cdb6d1a93d62a73c8c5132",
+  "wheel": "turktokenizer_p601-0.2.0rc2-cp311-cp311-win_amd64.whl",
+  "wheel_sha256": "5f8b4783a7e501bf7a1a4501388b2cea42d730a28d0c075c514ec6a15832f083",
+  "batches": 51,
+  "totals": {
+    "reused": 0,
+    "positions": 28450,
+    "same_positions": 28450,
+    "matched": 2497,
+    "same_unaligned": 2,
+    "sentences": 2497,
+    "units": 65129,
+    "tokens": 99675,
+    "expected_tokens": 99675,
+    "same_tokens": 99675,
+    "DEV": 1985,
+    "DEV_positions": 23478,
+    "P225": 512,
+    "P225_positions": 4972
+  },
+  "reused": 0,
+  "exact": true,
+  "guards": {
+    "correct": {
+      "expected": 22259,
+      "matched": 22259
+    },
+    "original": {
+      "expected": 22021,
+      "matched": 22021
+    },
+    "token": {
+      "expected": 21680,
+      "matched": 21680
+    },
+    "original_token": {
+      "expected": 21458,
+      "matched": 21458
+    },
+    "prior4": {
+      "expected": 4,
+      "matched": 4
+    },
+    "gains": {
+      "expected": 238,
+      "matched": 238
+    },
+    "history": {
+      "expected": 489,
+      "matched": 489
+    },
+    "blocks": {
+      "expected": 27,
+      "matched": 27
+    },
+    "same_ids": {
+      "expected": 12,
+      "matched": 12
+    },
+    "token_gains": {
+      "expected": 222,
+      "matched": 222
+    },
+    "remaining": {
+      "expected": 150,
+      "matched": 150
+    }
+  },
+  "installation": {
+    "versions": {
+      "turktokenizer-p601": "0.2.0rc2",
+      "numpy": "1.26.4",
+      "scipy": "1.14.1"
+    },
+    "engine": {
+      "a1": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+      "a3": "P181C:P21:66f32acc629b41b43dbc90b20c92fa09c587fcff06f368c90c9bbebe6173112b:90af1a6da18ec6e570263106f5c5e0d17b7d6bbbd2474511266991d1c76f71c6:294cac0e56c43242fbd0f9faf446f0a87a74d5300ac05a12d2fe540cd6649e81:0fbc653fe42f2689968f9694a69ed149caca489f18bd375d2351c61f749b9ae8:ce380cab054137985c3ec75ba67c2cf0d253d1c162379ee057ce1c12ec7d79b8:540ec3b4348f9fceaeb3e1f7f738ac2974da6d9527da5f017edefa4b77427f41:isaret",
+      "a2": "P571:f7caaf5ecaa45e4edff2e1f54da763abe119bff441da0d11adc4d680b86d2eb4",
+      "selector": "P601:P597-GENIS:79e4665ff48059199af47c7cf106f3b4de56dd7c4f81eeecf12bb6e5d63163a3",
+      "rule_gate": "P601:RULE:99a2838456f0a747b7b4d88a49d0f8555aa3d369c4dcf312da96e63e27cb8423"
+    },
+    "models": {
+      "P185": {
+        "a1": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+        "a3": "P181C:P21:66f32acc629b41b43dbc90b20c92fa09c587fcff06f368c90c9bbebe6173112b:90af1a6da18ec6e570263106f5c5e0d17b7d6bbbd2474511266991d1c76f71c6:294cac0e56c43242fbd0f9faf446f0a87a74d5300ac05a12d2fe540cd6649e81:0fbc653fe42f2689968f9694a69ed149caca489f18bd375d2351c61f749b9ae8:ce380cab054137985c3ec75ba67c2cf0d253d1c162379ee057ce1c12ec7d79b8:540ec3b4348f9fceaeb3e1f7f738ac2974da6d9527da5f017edefa4b77427f41:isaret",
+        "a2": "P185:68e221038b5d1375b4b2670d79c2df849fe80a632a2a53e0f7685546869f76ea:P184:09fcd83d85a181643c27c6c306255d66dd1e88560d93d842b28789e6a20490ee"
+      },
+      "A": {
+        "a1": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+        "a2": "P562:A:6e485f6da29417a2b6a7723e028e778368ff116091962ccc578b9f85ac5c45f5",
+        "a3": "P561:A:b568bc0e3f67e06058f10c74c9edacf512f62567a2d1f97e4111013a028d6a4b"
+      },
+      "B": {
+        "a1": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+        "a2": "P562:B:c8648665fad073fb2926bf347896daef8e68e39baf62124a3351111f87f8f4e4",
+        "a3": "P561:B:036479fdce368fc44681e0723fc5fc70269019c200affad47f92f816a56aa4e8"
+      }
+    },
+    "smoke": 10,
+    "load_seconds": 28.68352690001484,
+    "isolated": true,
+    "python": "3.11.9",
+    "cli_match": true,
+    "cli_version": "0.2.0rc2"
+  },
+  "comparison": {
+    "positions": 28450,
+    "matched": 28450,
+    "token_count": 99675,
+    "matched_token_count": 99675,
+    "correct": 22259,
+    "evaluated": 22409,
+    "wrong": 150,
+    "correct_token": 21680,
+    "evaluated_token": 21781,
+    "accepted": 23706,
+    "unaligned": 2,
+    "blocks": 27,
+    "history": 489,
+    "gains": 238,
+    "bpe": 4634,
+    "split": 110,
+    "unknown": 1297,
+    "losses": 0,
+    "token_losses": 0
+  },
+  "by_panel": {
+    "DEV": {
+      "sentences": 1985,
+      "positions": 23478,
+      "units": 54610,
+      "tokens": 82750,
+      "gains": 60,
+      "correct": 19623,
+      "correct_token": 19042,
+      "wrong": 83
+    },
+    "P225": {
+      "sentences": 512,
+      "positions": 4972,
+      "units": 10519,
+      "tokens": 16925,
+      "gains": 178,
+      "correct": 2636,
+      "correct_token": 2638,
+      "wrong": 67
+    }
+  },
+  "outputs_verified": 10,
+  "archive_entries_verified": 17,
+  "wheel_entries_verified": 373,
+  "core_files": 358,
+  "independent_install_repeated": false,
+  "labels_rescored": false,
+  "release_ready": true,
+  "proposed_p603": {
+    "release": "v0.2.0-rc.2",
+    "prerelease": true,
+    "assets": [
+      "TurkTokenizer-P601-0.2.0rc2-win64.zip",
+      "TurkTokenizer-P601-0.2.0rc2-win64.zip.sha256"
+    ],
+    "started": false
+  }
+}

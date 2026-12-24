@@ -1,0 +1,67 @@
+{
+  "phase": "P604",
+  "runner": "user",
+  "scope": "P563_DEV_P225_RUST_THREE_ARMS",
+  "package": {
+    "__init__.py": "7c8e8b9d9fd0a5e6ccdc1f9ab1def4f80cdba83afd5ae402c8172a81fd4f4075",
+    "BASLAT.cmd": "8cd26bc51bf4c7063b4b202854d95095bb104c4a8224a4d1d2db1f3d0e72ee4f",
+    "hazirla.py": "bc21de41ec223611ea3ff9ea1e091ca60fb4ca0bb4ebb3e00fda6666bb28cc77",
+    "karsilastir.py": "b4fb001ef5d9958c40feff5310df82b574b1988751db20c057b55135f755bf65",
+    "rapor.py": "1787e28dd1e39589e97722c1ce242144f1341b63b271079a4ba87ff82d3e2cad",
+    "run.py": "e4af1c92a02ffee151b317f1c524f1536fa7fe1ec1dee1d2f12b324ac1568aed",
+    "rust/columns.rs": "7e9642ece3532c5a8e70638db2faa4440707d408653764f3d9e490afec04f6c6",
+    "rust/controls.rs": "52306aa7ddb175af0569a8a085f7a2fc7c776006022a02fcdb2c9e283bd47f9b",
+    "rust/entry.rs": "cb553973ade5651cda78192a85ef178d59446ce914f0900c3f5a65426f6451dc",
+    "rust/p185.rs": "015b6f1dbc97493fc86858e6e63690a41b982846be5912dd2bbf140fe918edc0",
+    "rust/three.rs": "dd2fa7928dab2f5d116a4c6c5046733cbbcf5d86f1a5e2f0a03094ba226b96ae"
+  },
+  "sources": {
+    "kaynaklar.json": "f048c275b4ce45b5ead5b352cba93b1460864083bf6b7303abeef15af68508dd",
+    "aktarim.json": "1fcad95001265f86dfc0865c0e4cb9b4f7e9f5d8f08b1fdcfa06e59735d887a7"
+  },
+  "arms": [
+    "P185",
+    "A",
+    "B"
+  ],
+  "models": {
+    "P185": {
+      "a1": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+      "a3": "P181C:P21:66f32acc629b41b43dbc90b20c92fa09c587fcff06f368c90c9bbebe6173112b:90af1a6da18ec6e570263106f5c5e0d17b7d6bbbd2474511266991d1c76f71c6:294cac0e56c43242fbd0f9faf446f0a87a74d5300ac05a12d2fe540cd6649e81:0fbc653fe42f2689968f9694a69ed149caca489f18bd375d2351c61f749b9ae8:ce380cab054137985c3ec75ba67c2cf0d253d1c162379ee057ce1c12ec7d79b8:540ec3b4348f9fceaeb3e1f7f738ac2974da6d9527da5f017edefa4b77427f41:isaret",
+      "a2": "P185:68e221038b5d1375b4b2670d79c2df849fe80a632a2a53e0f7685546869f76ea:P184:09fcd83d85a181643c27c6c306255d66dd1e88560d93d842b28789e6a20490ee"
+    },
+    "A": {
+      "a1": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+      "a2": "P562:A:6e485f6da29417a2b6a7723e028e778368ff116091962ccc578b9f85ac5c45f5",
+      "a3": "P561:A:b568bc0e3f67e06058f10c74c9edacf512f62567a2d1f97e4111013a028d6a4b"
+    },
+    "B": {
+      "a1": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+      "a2": "P562:B:c8648665fad073fb2926bf347896daef8e68e39baf62124a3351111f87f8f4e4",
+      "a3": "P561:B:036479fdce368fc44681e0723fc5fc70269019c200affad47f92f816a56aa4e8"
+    }
+  },
+  "a1_contract_id": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "panels": {
+    "DEV": 1985,
+    "P225": 512
+  },
+  "positions": 28450,
+  "checks": {
+    "python_syntax": true,
+    "python_import": true,
+    "rust_metadata": true,
+    "compiled_executable": false,
+    "engine_executed": false,
+    "reference_batches_per_arm": 51
+  },
+  "experiment_started": false,
+  "training_applied": false,
+  "calibration_applied": false,
+  "thresholds_changed": false,
+  "sealed_test_used": false,
+  "independent_result": false,
+  "production_changed": false,
+  "rust_transfer_complete": false,
+  "published": false
+}

@@ -1,0 +1,98 @@
+{
+  "stage": "P84",
+  "created_utc": "2026-09-16T18:57:13.970373+00:00",
+  "objective": "Preserve selected P82 morphology while replacing fallback runs with frozen standard BPE, then fold exactly one ASCII space into an explicit root flag.",
+  "arms": {
+    "strong": "P83 ordered suffix composition plus frozen 26930-vocabulary standard BPE on contiguous nonmorphological runs",
+    "space": "strong plus one preceding ASCII space stored as root prefix flag and a shared learned 24-dimensional vector",
+    "bpe": "Frozen P83 standard-BPE baseline, same seed/data/model/budget; reuse stored predictions and reload models",
+    "structured": "Frozen P83 structured-template baseline; same reuse rules"
+  },
+  "train": 1600,
+  "evaluation": 400,
+  "evaluation_status": "Repeatedly used development/evaluation comments, film-disjoint from training; not new independent generalization evidence",
+  "closed_test_used": false,
+  "seeds": [
+    8301,
+    8302,
+    8303
+  ],
+  "classifier": {
+    "dimension": 24,
+    "hash_buckets": 8192,
+    "suffix_semantic_rows": 753,
+    "attention_heads": 1,
+    "batch": 16,
+    "learning_rate": 0.003,
+    "optimizer": "Adam",
+    "gradient_clip": 5,
+    "full_sequence": true,
+    "prefix_extra_parameters": 24
+  },
+  "conditions": {
+    "fixed": "1000 updates; unequal arithmetic",
+    "primary": "Greatest complete-batch schedule prefix under the same seed-specific P83 matrix MAC budget; approximately 59.4 billion each; no early stopping"
+  },
+  "accounting": "MAC estimate includes padded attention/projections/backprop and local suffix recurrence. Excludes embeddings, scatter, prefix additions, softmax, nonlinearities, Adam and tokenization. Report actual wall times separately; equal MAC is not equal total compute.",
+  "frozen_observations_before_quality": {
+    "status": "PASS",
+    "groups": {
+      "panel": {
+        "documents": 84,
+        "bpe_positions": 18310,
+        "p82_positions": 33173,
+        "strong_positions": 25307,
+        "strong_wire_bytes": 99209,
+        "strong_prefix_flags": 0,
+        "space_positions": 19346,
+        "space_wire_bytes": 81326,
+        "space_prefix_flags": 5961
+      },
+      "train": {
+        "documents": 1600,
+        "bpe_positions": 66241,
+        "p82_positions": 158189,
+        "strong_positions": 114465,
+        "strong_wire_bytes": 485910,
+        "strong_prefix_flags": 0,
+        "space_positions": 79698,
+        "space_wire_bytes": 381442,
+        "space_prefix_flags": 34767
+      },
+      "evaluation": {
+        "documents": 400,
+        "bpe_positions": 16957,
+        "p82_positions": 37191,
+        "strong_positions": 27458,
+        "strong_wire_bytes": 115093,
+        "strong_prefix_flags": 0,
+        "space_positions": 19429,
+        "space_wire_bytes": 90978,
+        "space_prefix_flags": 8029
+      }
+    },
+    "documents": 2084,
+    "raw_utf8_roundtrip": true,
+    "selected_morph_ids_exact": true,
+    "old_fallback_ids_represented_by_new_bpe": true,
+    "arm_semantics": {
+      "strong": "All consecutive old fallback/layout bytes re-encoded with existing standard BPE; morphology and suffix grouping unchanged.",
+      "space": "strong plus at most one immediate ASCII space folded into following root with explicit model-visible flag."
+    }
+  },
+  "quality_statistics": "Three-seed mean macro-F1; paired movie-cluster percentile bootstrap with 2000 replicates. Primary space-minus-bpe; secondary space-minus-strong and space-minus-P83. Reused evaluation and multiple comparisons limit conclusions.",
+  "invariants": [
+    "Raw UTF8 lossless",
+    "Selected ROOT/AFFIX physical IDs unchanged",
+    "P21 lock and P81/P82/P83 releases unchanged",
+    "Original fallback ID sequence intentionally replaced",
+    "Namespace tags and root prefix flag serialized and read by classifier"
+  ],
+  "caveats": [
+    "Custom structured input, not a drop-in flat-ID LLM tokenizer",
+    "Hashed embedding capacity and collision counts differ by representation",
+    "Small classifier, no generative LLM/perplexity/KV-cache results",
+    "No hyperparameter or threshold selection on evaluation",
+    "No retraining baseline or duplicating historical models on low-space V disk"
+  ]
+}

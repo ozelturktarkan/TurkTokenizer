@@ -1,0 +1,204 @@
+{
+  "stage": "P130",
+  "status": "COMPLETE",
+  "engineering": "PASS",
+  "at": "2026-10-15T06:55:09.107094+00:00",
+  "accuracy": {
+    "plain": {
+      "iid": {
+        "accuracy": 0.9994444444444445,
+        "errors": 2,
+        "predictions": 3600,
+        "mean_nll": 0.0030443006659293145
+      },
+      "lexical": {
+        "accuracy": 0.9933333333333333,
+        "errors": 24,
+        "predictions": 3600,
+        "mean_nll": 0.037727273621512424
+      },
+      "order": {
+        "accuracy": 0.9994444444444445,
+        "errors": 2,
+        "predictions": 3600,
+        "mean_nll": 0.0008430086275999492
+      },
+      "composition": {
+        "accuracy": 0.995,
+        "errors": 18,
+        "predictions": 3600,
+        "mean_nll": 0.026177274801460055
+      },
+      "ood": {
+        "accuracy": 0.9959259259259259,
+        "errors": 44,
+        "predictions": 10800,
+        "mean_nll": 0.02158251901685748
+      },
+      "roles": {
+        "subject": 0.9975,
+        "object": 1.0,
+        "owner": 0.9902777777777778
+      }
+    },
+    "graph": {
+      "iid": {
+        "accuracy": 0.9997222222222222,
+        "errors": 1,
+        "predictions": 3600,
+        "mean_nll": 0.00046268088499275587
+      },
+      "lexical": {
+        "accuracy": 0.9936111111111111,
+        "errors": 23,
+        "predictions": 3600,
+        "mean_nll": 0.03729461438362126
+      },
+      "order": {
+        "accuracy": 1.0,
+        "errors": 0,
+        "predictions": 3600,
+        "mean_nll": 9.170905556948957e-05
+      },
+      "composition": {
+        "accuracy": 0.9941666666666666,
+        "errors": 21,
+        "predictions": 3600,
+        "mean_nll": 0.029355638221512253
+      },
+      "ood": {
+        "accuracy": 0.9959259259259259,
+        "errors": 44,
+        "predictions": 10800,
+        "mean_nll": 0.02224732055356767
+      },
+      "roles": {
+        "subject": 0.9980555555555556,
+        "object": 1.0,
+        "owner": 0.9897222222222222
+      }
+    },
+    "scrambled": {
+      "iid": {
+        "accuracy": 0.9994444444444445,
+        "errors": 2,
+        "predictions": 3600,
+        "mean_nll": 0.005151771274643134
+      },
+      "lexical": {
+        "accuracy": 0.9936111111111111,
+        "errors": 23,
+        "predictions": 3600,
+        "mean_nll": 0.039528119313940666
+      },
+      "order": {
+        "accuracy": 1.0,
+        "errors": 0,
+        "predictions": 3600,
+        "mean_nll": 0.00017357687269702794
+      },
+      "composition": {
+        "accuracy": 0.9938888888888889,
+        "errors": 22,
+        "predictions": 3600,
+        "mean_nll": 0.03249216091306432
+      },
+      "ood": {
+        "accuracy": 0.9958333333333333,
+        "errors": 45,
+        "predictions": 10800,
+        "mean_nll": 0.024064619033234
+      },
+      "roles": {
+        "subject": 0.9975,
+        "object": 1.0,
+        "owner": 0.99
+      }
+    }
+  },
+  "comparisons": {
+    "plain": {
+      "delta": 0.0,
+      "per_seed": [
+        0.0,
+        0.001388888888888889,
+        -0.001388888888888889
+      ],
+      "confidence_level": 0.975,
+      "ci": [
+        -0.0010185185185185184,
+        0.0010185185185185184
+      ],
+      "fixed_and_broken_by_seed": {
+        "12911": {
+          "fixed": 3,
+          "broken": 3
+        },
+        "12923": {
+          "fixed": 9,
+          "broken": 4
+        },
+        "12937": {
+          "fixed": 1,
+          "broken": 6
+        }
+      },
+      "positive_in_all_seeds": false,
+      "positive_ci": false
+    },
+    "scrambled": {
+      "delta": 9.259259259259257e-05,
+      "per_seed": [
+        0.0005555555555555556,
+        0.0002777777777777778,
+        -0.0005555555555555556
+      ],
+      "confidence_level": 0.975,
+      "ci": [
+        -0.0009259259259259259,
+        0.0011111111111111111
+      ],
+      "fixed_and_broken_by_seed": {
+        "12911": {
+          "fixed": 5,
+          "broken": 3
+        },
+        "12923": {
+          "fixed": 4,
+          "broken": 3
+        },
+        "12937": {
+          "fixed": 4,
+          "broken": 6
+        }
+      },
+      "positive_in_all_seeds": false,
+      "positive_ci": false
+    }
+  },
+  "data_scope": "Reused P129 synthetic development/regression data; not an independent new evaluation",
+  "primary_metric": "OOD lexical/order/composition four-choice accuracy, fixed 3 seeds",
+  "bootstrap": "Paired episode-cluster resampling within each OOD split; seeds averaged, not independently resampled; 97.5% intervals for 2 comparisons",
+  "iid_no_loss": true,
+  "development_mechanism_signal_supported": false,
+  "general_turkish_understanding_demonstrated": false,
+  "general_bpe_superiority_demonstrated": false,
+  "closed_test_accessed": false,
+  "additional_training_runs": 6,
+  "timings": {
+    "plain": {
+      "evaluation_seconds": 760.9709843000164,
+      "training_seconds": 0
+    },
+    "graph": {
+      "evaluation_seconds": 797.5311948999297,
+      "training_seconds": 15241.904079
+    },
+    "scrambled": {
+      "evaluation_seconds": 799.5988609998021,
+      "training_seconds": 15247.877749300096
+    }
+  },
+  "historical_p129_graph_ood": 0.9890740740740741,
+  "historical_graph_comparison_is_descriptive_only": true
+}

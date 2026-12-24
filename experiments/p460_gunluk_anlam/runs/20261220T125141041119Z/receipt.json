@@ -1,0 +1,213 @@
+{
+  "phase": "P460",
+  "preparation": "69f0c5d1532b8413b96cfd8e6c3b2abd4aa9df8ee8f1187af95f2a100eea7abd",
+  "a1_contract_id": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "split": "P460 · 11 ana ve 8 karşılaştırma · TRAIN",
+  "agent_draft": true,
+  "sealed_test_used": false,
+  "applied": false,
+  "production_changed": false,
+  "training_applied": false,
+  "calibration_applied": false,
+  "source_run": "20261220T114001970992Z",
+  "resume": {
+    "run": "20261220T123354557353Z",
+    "preparation": "0378b022042221cf20cb53a93c64669082f3bda5808dce32e97d7c02cbfdc52e",
+    "trace_sha256": "de9b711be79e05dbee6bb454e22c8dfe91ea943e770db850da20a9c4dda65677",
+    "traces": 1220,
+    "checks": [
+      "Sıklık",
+      "Dönem genellemesi",
+      "Yalnız yazım",
+      "Zaman kökü yok",
+      "Yanlış olarak yolu",
+      "Rol anlamı",
+      "Eylem eksik",
+      "Sayı ve olarak",
+      "Sınır",
+      "Eksik arama",
+      "Kontrol engeli",
+      "Noktalama",
+      "Koşut ad",
+      "Ayrılma uyumu",
+      "Ayrı hâller",
+      "İyeliksiz karşı baş",
+      "Çekimsiz ad",
+      "Bağlaç yolu",
+      "Koşut grupta engel",
+      "Sayılan ad",
+      "Etken eylem",
+      "Ayrılma eksik",
+      "Tek ve bir",
+      "Tek eylem yetmez",
+      "Sıklık aktarılamaz",
+      "Koşut ad ve eylem",
+      "Sayılan ad ve eylem",
+      "Sıklık maskesi",
+      "İki bağımsız yapı",
+      "Tüm dış adlar",
+      "Aşamalar",
+      "Tek tanığa duyarlılık",
+      "Metin kopyası",
+      "Koşut cümleleri birlikte çıkar",
+      "Başka köke taşıma",
+      "Aynı cümle",
+      "Aday sırası",
+      "Yalnız ad tanığı yetmez",
+      "Farklı hâl",
+      "Tekrar yeterli değil",
+      "Tür belirsizliği",
+      "Süre sınırı",
+      "Belirleyici ve sayı",
+      "Açık süre",
+      "Süre ve teknik baş",
+      "Tek ölçü adayı",
+      "Karşıt sayılar",
+      "Sayı karşıtı çıkarıldı",
+      "Eşgüdüm",
+      "Eşgüdüm sınırı",
+      "Eşgüdümde hâl",
+      "Eşgüdüm ve sıklık yetmez"
+    ],
+    "check_names_source": "kontrol.py",
+    "check_count_source": "run.log",
+    "tests_repeated": false,
+    "scan_repeated": false
+  },
+  "split_counts": {
+    "targets": 19,
+    "main": 11,
+    "comparison": 8,
+    "records": 84,
+    "traces": 1220,
+    "technical": [
+      "2.1.2597/15",
+      "2.1.2597/26",
+      "2.1.5603/1",
+      "2.1.5619/5",
+      "2.1.5644/12",
+      "2.1.5662/17",
+      "2.1.5662/20",
+      "2.1.5663/15",
+      "2.1.5663/3",
+      "2.1.5664/20",
+      "2.1.5664/3"
+    ],
+    "main_stages": {
+      "yerel": {
+        "teknik_kayit": 0,
+        "olcu": 0,
+        "siklik": 0,
+        "ertele": 11,
+        "kapsam_disi": 0
+      },
+      "ortak": {
+        "teknik_kayit": 11,
+        "olcu": 0,
+        "siklik": 0,
+        "ertele": 0,
+        "kapsam_disi": 0
+      },
+      "siklik_haric": {
+        "teknik_kayit": 11,
+        "olcu": 0,
+        "siklik": 0,
+        "ertele": 0,
+        "kapsam_disi": 0
+      },
+      "kosut_haric": {
+        "teknik_kayit": 9,
+        "olcu": 0,
+        "siklik": 0,
+        "ertele": 2,
+        "kapsam_disi": 0
+      },
+      "sayilan_haric": {
+        "teknik_kayit": 11,
+        "olcu": 0,
+        "siklik": 0,
+        "ertele": 0,
+        "kapsam_disi": 0
+      },
+      "adlar_haric": {
+        "teknik_kayit": 0,
+        "olcu": 0,
+        "siklik": 0,
+        "ertele": 11,
+        "kapsam_disi": 0
+      },
+      "esgudum_haric": {
+        "teknik_kayit": 11,
+        "olcu": 0,
+        "siklik": 0,
+        "ertele": 0,
+        "kapsam_disi": 0
+      }
+    },
+    "other_stages": {
+      "yerel": {
+        "teknik_kayit": 0,
+        "olcu": 1,
+        "siklik": 0,
+        "ertele": 0,
+        "kapsam_disi": 7
+      },
+      "ortak": {
+        "teknik_kayit": 0,
+        "olcu": 1,
+        "siklik": 0,
+        "ertele": 0,
+        "kapsam_disi": 7
+      },
+      "siklik_haric": {
+        "teknik_kayit": 0,
+        "olcu": 1,
+        "siklik": 0,
+        "ertele": 0,
+        "kapsam_disi": 7
+      },
+      "kosut_haric": {
+        "teknik_kayit": 0,
+        "olcu": 1,
+        "siklik": 0,
+        "ertele": 0,
+        "kapsam_disi": 7
+      },
+      "sayilan_haric": {
+        "teknik_kayit": 0,
+        "olcu": 1,
+        "siklik": 0,
+        "ertele": 0,
+        "kapsam_disi": 7
+      },
+      "adlar_haric": {
+        "teknik_kayit": 0,
+        "olcu": 1,
+        "siklik": 0,
+        "ertele": 0,
+        "kapsam_disi": 7
+      },
+      "esgudum_haric": {
+        "teknik_kayit": 0,
+        "olcu": 1,
+        "siklik": 0,
+        "ertele": 0,
+        "kapsam_disi": 7
+      }
+    },
+    "sensitive": 2,
+    "prior_common": 6,
+    "protected_extras": 22,
+    "outer": 2
+  },
+  "finished_utc": "2026-12-20T12:51:44.671906+00:00",
+  "checks": 52,
+  "outputs": {
+    "izler.jsonl": "de9b711be79e05dbee6bb454e22c8dfe91ea943e770db850da20a9c4dda65677",
+    "inceleme.tsv": "d55cee84c810012412cc0b467812515a5fcd11b01c55f96d1e9e3c0aa61dd51b",
+    "karsilastirma.json": "985d72e8095875b490f77f0d7324043a7cd13ec7a2e8b8da50b725817d101a05",
+    "kontroller.json": "e71ff35c2b6d70dd3455e4e2c51319aef6a1e47c68afb8a98d4f7f1732707dd7",
+    "result.json": "ad8390f82f00213af8936e9c98a9e61519d9dd358893ac05c1bd07c97409a1e1",
+    "SONUC.md": "ece83a53c5976874b40413cd70f5311063701c2497561d36522841e84fa40139"
+  }
+}

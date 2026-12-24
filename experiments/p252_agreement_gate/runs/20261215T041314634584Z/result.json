@@ -1,0 +1,624 @@
+{
+  "phase": "P252",
+  "baseline": "P251",
+  "development_only": true,
+  "production_selected": false,
+  "layers": {
+    "a1": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+    "router": "P251:38d2ff5d013e57cfce6a129567adf0653e98fcf139ea77ae2394da1ff7536416",
+    "P185": {
+      "a3": "P181C:P21:66f32acc629b41b43dbc90b20c92fa09c587fcff06f368c90c9bbebe6173112b:90af1a6da18ec6e570263106f5c5e0d17b7d6bbbd2474511266991d1c76f71c6:294cac0e56c43242fbd0f9faf446f0a87a74d5300ac05a12d2fe540cd6649e81:0fbc653fe42f2689968f9694a69ed149caca489f18bd375d2351c61f749b9ae8:ce380cab054137985c3ec75ba67c2cf0d253d1c162379ee057ce1c12ec7d79b8:540ec3b4348f9fceaeb3e1f7f738ac2974da6d9527da5f017edefa4b77427f41:isaret",
+      "a2": "P185:68e221038b5d1375b4b2670d79c2df849fe80a632a2a53e0f7685546869f76ea:P184:09fcd83d85a181643c27c6c306255d66dd1e88560d93d842b28789e6a20490ee"
+    },
+    "P249": {
+      "a3": "P249:P248:P247:P245:P242:P240:P181C:P21:66f32acc629b41b43dbc90b20c92fa09c587fcff06f368c90c9bbebe6173112b:90af1a6da18ec6e570263106f5c5e0d17b7d6bbbd2474511266991d1c76f71c6:294cac0e56c43242fbd0f9faf446f0a87a74d5300ac05a12d2fe540cd6649e81:0fbc653fe42f2689968f9694a69ed149caca489f18bd375d2351c61f749b9ae8:ce380cab054137985c3ec75ba67c2cf0d253d1c162379ee057ce1c12ec7d79b8:540ec3b4348f9fceaeb3e1f7f738ac2974da6d9527da5f017edefa4b77427f41:isaret:76d95298c67a71af126416bec31552462e94d195c395918d9a0ed527ee0b6351:P240-A2:7fe733194bfde6703443a468a0766f3e3d6bece148dc8a844e71c3ff7e2c8693:5d0aeba55b7c62410c1bb77db0182212a2173b5e60b41bcb5e127c8324907f70:03e89fb6924caf9448a1f4e9c7fe8f8bb4e1a4c561f06997541f49a8ebf37cd3:0d2f1f3970f52cb09e89bac04e8c422e554d1271e96f76103b7bf736c934d26d:7d7393d8e33e51d8cdba2035ca1d4ff80a00a8a913b8c4c482062cc8f7479f8a:2d529271f4e5a00e6b1ebe6a0249dd352a3792b42bf0149194b1f774366b271e:P248-A2:0837b47f4fac81905000372b6284633ad549a11a2e57733f9ebae5cc5e98dac0:f51042990b577ac41e0d6a72d31467bccd15a61dbd547c4d5178fa116d8b287a",
+      "a2": "P249-A2:275e9efaec390c3f75c7ad6073220d3c60a6d9e8a482d70d5493673a35ed36f9"
+    },
+    "P252": {
+      "a3": "P181C:P21:66f32acc629b41b43dbc90b20c92fa09c587fcff06f368c90c9bbebe6173112b:90af1a6da18ec6e570263106f5c5e0d17b7d6bbbd2474511266991d1c76f71c6:294cac0e56c43242fbd0f9faf446f0a87a74d5300ac05a12d2fe540cd6649e81:0fbc653fe42f2689968f9694a69ed149caca489f18bd375d2351c61f749b9ae8:ce380cab054137985c3ec75ba67c2cf0d253d1c162379ee057ce1c12ec7d79b8:540ec3b4348f9fceaeb3e1f7f738ac2974da6d9527da5f017edefa4b77427f41:isaret",
+      "a2": "P252-A2:e50c1e8761566b83d3fdd445faadabaaa69cec201456446484ddbc7c448a3a50"
+    }
+  },
+  "p251_receipt": "4c1d49dfefa4a62092b7b70742100612e57e56d7df0c9bda85157786c2138a3d",
+  "fit_receipt": "a35c13c6e72e8faf2bef613fcaa22791618fcfa18031648039f42804d6767087",
+  "train": {
+    "rows": 30709,
+    "documents": 51,
+    "excluded": 0
+  },
+  "selection": {
+    "stats": {
+      "fit": {
+        "total": 167,
+        "documents": 22,
+        "counts": {
+          "correct": 143,
+          "wrong": 24
+        },
+        "opened": 5,
+        "opened_documents": 4,
+        "accepted": {
+          "correct": 5
+        }
+      },
+      "threshold": {
+        "total": 123,
+        "documents": 16,
+        "counts": {
+          "correct": 106,
+          "wrong": 17
+        },
+        "opened": 1,
+        "opened_documents": 1,
+        "accepted": {
+          "correct": 1
+        }
+      }
+    },
+    "first_unsafe": 0.952131545313193,
+    "reason": "verified_prefix"
+  },
+  "threshold": 0.9605652477075246,
+  "counts": {
+    "P185": {
+      "words": 23478,
+      "correct": 19522,
+      "wrong": 155,
+      "unknown": 3,
+      "bpe": 3688,
+      "split": 110,
+      "partial_morph": 2
+    },
+    "P249": {
+      "words": 23478,
+      "correct": 19280,
+      "wrong": 182,
+      "unknown": 3,
+      "bpe": 3903,
+      "split": 110,
+      "partial_morph": 3
+    },
+    "P251": {
+      "words": 23478,
+      "correct": 19522,
+      "wrong": 155,
+      "unknown": 3,
+      "bpe": 3688,
+      "split": 110,
+      "partial_morph": 3
+    },
+    "P252": {
+      "words": 23478,
+      "correct": 19522,
+      "wrong": 159,
+      "unknown": 3,
+      "bpe": 3684,
+      "split": 110,
+      "partial_morph": 3
+    }
+  },
+  "transitions": {
+    "P185": {
+      "correct->correct": 19522,
+      "bpe->bpe": 3684,
+      "wrong->wrong": 155,
+      "split->split": 110,
+      "bpe->wrong": 4,
+      "unknown->unknown": 3
+    },
+    "P249": {
+      "correct->correct": 19086,
+      "bpe->correct": 436,
+      "bpe->bpe": 3441,
+      "wrong->wrong": 133,
+      "bpe->wrong": 26,
+      "correct->bpe": 194,
+      "wrong->bpe": 49,
+      "split->split": 110,
+      "unknown->unknown": 3
+    },
+    "P251": {
+      "correct->correct": 19522,
+      "bpe->bpe": 3684,
+      "wrong->wrong": 155,
+      "split->split": 110,
+      "bpe->wrong": 4,
+      "unknown->unknown": 3
+    }
+  },
+  "cohorts": {
+    "lost_436": {
+      "correct": 436
+    },
+    "removed_wrong_26": {
+      "wrong": 26
+    },
+    "gained_194": {
+      "bpe": 194
+    },
+    "new_wrong_53": {
+      "bpe": 49,
+      "wrong": 4
+    }
+  },
+  "tested": {
+    "lost_436": 0,
+    "removed_wrong_26": 0,
+    "gained_194": 193,
+    "new_wrong_53": 53
+  },
+  "panels": {
+    "P185": {
+      "total": 4,
+      "p251_match": 4,
+      "matched": 4,
+      "regressed": 0,
+      "restored": 0,
+      "changed": 0
+    },
+    "P185/veto": {
+      "total": 1,
+      "p251_match": 1,
+      "matched": 1,
+      "regressed": 0,
+      "restored": 0,
+      "changed": 0
+    },
+    "P185/gain": {
+      "total": 3,
+      "p251_match": 3,
+      "matched": 3,
+      "regressed": 0,
+      "restored": 0,
+      "changed": 0
+    },
+    "P241": {
+      "total": 44,
+      "p251_match": 44,
+      "matched": 44,
+      "regressed": 0,
+      "restored": 0,
+      "changed": 0
+    },
+    "P241/train": {
+      "total": 40,
+      "p251_match": 40,
+      "matched": 40,
+      "regressed": 0,
+      "restored": 0,
+      "changed": 0
+    },
+    "P241/fit_documents": {
+      "total": 4,
+      "p251_match": 4,
+      "matched": 4,
+      "regressed": 0,
+      "restored": 0,
+      "changed": 0
+    },
+    "P243": {
+      "total": 18,
+      "p251_match": 17,
+      "matched": 17,
+      "regressed": 0,
+      "restored": 0,
+      "changed": 0
+    },
+    "P243/unlinked": {
+      "total": 2,
+      "p251_match": 1,
+      "matched": 1,
+      "regressed": 0,
+      "restored": 0,
+      "changed": 0
+    },
+    "P243/target": {
+      "total": 4,
+      "p251_match": 4,
+      "matched": 4,
+      "regressed": 0,
+      "restored": 0,
+      "changed": 0
+    },
+    "P243/manner": {
+      "total": 6,
+      "p251_match": 6,
+      "matched": 6,
+      "regressed": 0,
+      "restored": 0,
+      "changed": 0
+    },
+    "P243/income": {
+      "total": 6,
+      "p251_match": 6,
+      "matched": 6,
+      "regressed": 0,
+      "restored": 0,
+      "changed": 0
+    },
+    "P244": {
+      "total": 16,
+      "p251_match": 4,
+      "matched": 4,
+      "regressed": 0,
+      "restored": 0,
+      "changed": 0,
+      "physical": 16,
+      "full_sentence": 4
+    },
+    "P244/second_gate_rejection": {
+      "total": 1,
+      "p251_match": 1,
+      "matched": 1,
+      "regressed": 0,
+      "restored": 0,
+      "changed": 0,
+      "physical": 1,
+      "full_sentence": 1
+    },
+    "P244/confirmed": {
+      "total": 6,
+      "p251_match": 2,
+      "matched": 2,
+      "regressed": 0,
+      "restored": 0,
+      "changed": 0,
+      "physical": 6,
+      "full_sentence": 2
+    },
+    "P244/broader_pos_match": {
+      "total": 1,
+      "p251_match": 0,
+      "matched": 0,
+      "regressed": 0,
+      "restored": 0,
+      "changed": 0,
+      "physical": 1,
+      "full_sentence": 0
+    },
+    "P244/reference_path_differs": {
+      "total": 3,
+      "p251_match": 1,
+      "matched": 1,
+      "regressed": 0,
+      "restored": 0,
+      "changed": 0,
+      "physical": 3,
+      "full_sentence": 1
+    },
+    "P244/source_alignment_problem": {
+      "total": 1,
+      "p251_match": 0,
+      "matched": 0,
+      "regressed": 0,
+      "restored": 0,
+      "changed": 0,
+      "physical": 1,
+      "full_sentence": 0
+    },
+    "P244/multiple_commas_and_reference_differs": {
+      "total": 1,
+      "p251_match": 0,
+      "matched": 0,
+      "regressed": 0,
+      "restored": 0,
+      "changed": 0,
+      "physical": 1,
+      "full_sentence": 0
+    },
+    "P244/no_proposal": {
+      "total": 2,
+      "p251_match": 0,
+      "matched": 0,
+      "regressed": 0,
+      "restored": 0,
+      "changed": 0,
+      "physical": 2,
+      "full_sentence": 0
+    },
+    "P244/chandrika": {
+      "total": 1,
+      "p251_match": 0,
+      "matched": 0,
+      "regressed": 0,
+      "restored": 0,
+      "changed": 0,
+      "physical": 1,
+      "full_sentence": 0
+    },
+    "P249": {
+      "total": 59,
+      "p251_match": 53,
+      "matched": 53,
+      "regressed": 0,
+      "restored": 0,
+      "changed": 0,
+      "emitted": 16,
+      "conflicts": 2
+    },
+    "P249/target": {
+      "total": 16,
+      "p251_match": 16,
+      "matched": 16,
+      "regressed": 0,
+      "restored": 0,
+      "changed": 0,
+      "emitted": 16,
+      "conflicts": 2
+    },
+    "P246": {
+      "total": 378,
+      "p251_match": 362,
+      "matched": 362,
+      "regressed": 0,
+      "restored": 0,
+      "changed": 0,
+      "unexpected": 0,
+      "new_adj": 16,
+      "lost_adj": 0
+    },
+    "P246/panel_doc": {
+      "total": 40,
+      "p251_match": 24,
+      "matched": 24,
+      "regressed": 0,
+      "restored": 0,
+      "changed": 0,
+      "unexpected": 0,
+      "new_adj": 16,
+      "lost_adj": 0
+    },
+    "P249/control": {
+      "total": 43,
+      "p251_match": 37,
+      "matched": 37,
+      "regressed": 0,
+      "restored": 0,
+      "changed": 0
+    },
+    "P246/other_doc": {
+      "total": 296,
+      "p251_match": 296,
+      "matched": 296,
+      "regressed": 0,
+      "restored": 0,
+      "changed": 0,
+      "unexpected": 0,
+      "new_adj": 0,
+      "lost_adj": 0
+    },
+    "P246/training_doc": {
+      "total": 42,
+      "p251_match": 42,
+      "matched": 42,
+      "regressed": 0,
+      "restored": 0,
+      "changed": 0,
+      "unexpected": 0,
+      "new_adj": 0,
+      "lost_adj": 0
+    },
+    "draft": {
+      "total": 20,
+      "p251_match": 20,
+      "matched": 20,
+      "regressed": 0,
+      "restored": 0,
+      "changed": 0
+    },
+    "draft/positive": {
+      "total": 8,
+      "p251_match": 8,
+      "matched": 8,
+      "regressed": 0,
+      "restored": 0,
+      "changed": 0
+    },
+    "draft/negative": {
+      "total": 12,
+      "p251_match": 12,
+      "matched": 12,
+      "regressed": 0,
+      "restored": 0,
+      "changed": 0
+    }
+  },
+  "by_document": {
+    "0.1": {
+      "words": 282,
+      "correct_delta": 0,
+      "wrong_delta": 0
+    },
+    "3.7": {
+      "words": 672,
+      "correct_delta": 0,
+      "wrong_delta": 0
+    },
+    "3.13": {
+      "words": 312,
+      "correct_delta": 0,
+      "wrong_delta": 0
+    },
+    "3.34": {
+      "words": 1147,
+      "correct_delta": 0,
+      "wrong_delta": 0
+    },
+    "3.58": {
+      "words": 730,
+      "correct_delta": 0,
+      "wrong_delta": 0
+    },
+    "3.59": {
+      "words": 295,
+      "correct_delta": 0,
+      "wrong_delta": 0
+    },
+    "3.68": {
+      "words": 951,
+      "correct_delta": 0,
+      "wrong_delta": 0
+    },
+    "3.76": {
+      "words": 245,
+      "correct_delta": 0,
+      "wrong_delta": 0
+    },
+    "3.86": {
+      "words": 703,
+      "correct_delta": 0,
+      "wrong_delta": 1
+    },
+    "3.96": {
+      "words": 676,
+      "correct_delta": 0,
+      "wrong_delta": 0
+    },
+    "3.99": {
+      "words": 933,
+      "correct_delta": 0,
+      "wrong_delta": 0
+    },
+    "3.100": {
+      "words": 654,
+      "correct_delta": 0,
+      "wrong_delta": 0
+    },
+    "3.121": {
+      "words": 519,
+      "correct_delta": 0,
+      "wrong_delta": 0
+    },
+    "3.124": {
+      "words": 580,
+      "correct_delta": 0,
+      "wrong_delta": 0
+    },
+    "3.137": {
+      "words": 1372,
+      "correct_delta": 0,
+      "wrong_delta": 0
+    },
+    "3.139": {
+      "words": 1874,
+      "correct_delta": 0,
+      "wrong_delta": 1
+    },
+    "3.144": {
+      "words": 946,
+      "correct_delta": 0,
+      "wrong_delta": 0
+    },
+    "3.170": {
+      "words": 626,
+      "correct_delta": 0,
+      "wrong_delta": 1
+    },
+    "3.172": {
+      "words": 826,
+      "correct_delta": 0,
+      "wrong_delta": 0
+    },
+    "3.175": {
+      "words": 568,
+      "correct_delta": 0,
+      "wrong_delta": 0
+    },
+    "3.194": {
+      "words": 957,
+      "correct_delta": 0,
+      "wrong_delta": 1
+    },
+    "3.206": {
+      "words": 285,
+      "correct_delta": 0,
+      "wrong_delta": 0
+    },
+    "3.228": {
+      "words": 607,
+      "correct_delta": 0,
+      "wrong_delta": 0
+    },
+    "3.359": {
+      "words": 568,
+      "correct_delta": 0,
+      "wrong_delta": 0
+    },
+    "3.240": {
+      "words": 592,
+      "correct_delta": 0,
+      "wrong_delta": 0
+    },
+    "3.246": {
+      "words": 422,
+      "correct_delta": 0,
+      "wrong_delta": 0
+    },
+    "3.248": {
+      "words": 1086,
+      "correct_delta": 0,
+      "wrong_delta": 0
+    },
+    "3.252": {
+      "words": 436,
+      "correct_delta": 0,
+      "wrong_delta": 0
+    },
+    "3.260": {
+      "words": 394,
+      "correct_delta": 0,
+      "wrong_delta": 0
+    },
+    "3.270": {
+      "words": 598,
+      "correct_delta": 0,
+      "wrong_delta": 0
+    },
+    "3.291": {
+      "words": 384,
+      "correct_delta": 0,
+      "wrong_delta": 0
+    },
+    "3.292": {
+      "words": 409,
+      "correct_delta": 0,
+      "wrong_delta": 0
+    },
+    "3.297": {
+      "words": 679,
+      "correct_delta": 0,
+      "wrong_delta": 0
+    },
+    "3.320": {
+      "words": 152,
+      "correct_delta": 0,
+      "wrong_delta": 0
+    },
+    "3.349": {
+      "words": 527,
+      "correct_delta": 0,
+      "wrong_delta": 0
+    },
+    "3.351": {
+      "words": 471,
+      "correct_delta": 0,
+      "wrong_delta": 0
+    }
+  },
+  "new_wrong_a1": {
+    "present": 4
+  },
+  "cache": {
+    "cached_texts": 1469,
+    "cached_words": 15292,
+    "live_texts": 1010,
+    "live_words": 8186,
+    "dev_trials": 245,
+    "dev_physical": 4,
+    "checks_trials": 56,
+    "checks_physical": 0
+  },
+  "opened": {
+    "wrong": 4
+  }
+}

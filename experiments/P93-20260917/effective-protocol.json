@@ -1,0 +1,32 @@
+{
+  "stage": "P93",
+  "created_utc": "2026-09-16T22:49:03.120202+00:00",
+  "baseline": "P92",
+  "hypothesis": "Normalize/capitalize words and BAG CRC prefixes once per raw text group per request; reuse for each position. No persistent context or decision cache.",
+  "changed_sources": [
+    "features.rs",
+    "ranking.rs",
+    "runtime.rs"
+  ],
+  "fixed": [
+    "A1 candidate search and rules",
+    "A2 gate",
+    "all candidate semantics, sorting and f32 arithmetic",
+    "physical IDs, frozen weights and vocabulary",
+    "selected P21"
+  ],
+  "validation": [
+    "5037 frozen P87 feature CRC/error cases exercising new group path",
+    "2084 encode-only physical IDs and wire equality",
+    "2084 full IDs/wire/roundtrip/unfuse",
+    "484 full candidate/scores/gate audits",
+    "48 smoke",
+    "444 repeated contexts and cache budgets",
+    "1024 entry eviction",
+    "Send+Sync"
+  ],
+  "timing": "3 fresh processes per arm; first+20 warm, early first3 and steady last6 reported separately; 84 panel first/repeat 3 processes. Serial, rotated 14-text arms. Reused development fixtures, no closed TEST or independent accuracy claim.",
+  "memory": "4MiB candidate cache unchanged; group Vec/string transient allocations measured as process RSS/private; not claimed to fit cache payload",
+  "user_scope_approval": "V:\\TurkTokenizer\\Deneyler\\P91-20260917\\scope-approval.json",
+  "success_claim": false
+}

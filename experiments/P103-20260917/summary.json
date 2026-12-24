@@ -1,0 +1,230 @@
+{
+  "node_oracle": {
+    "status": "PASS",
+    "counts": {
+      "wire_documents": 2084,
+      "baseline_raws": 86,
+      "baseline_budgets": 288,
+      "baseline_candidates": 86,
+      "baseline_full_edge_audits": 32,
+      "oracle_raws": 86,
+      "oracle_budgets": 288,
+      "oracle_candidates": 86,
+      "oracle_full_edge_audits": 32,
+      "fast_raws": 86,
+      "fast_budgets": 288,
+      "fast_candidates": 86,
+      "fast_full_edge_audits": 32
+    },
+    "node_fields": 12,
+    "corpus_checks": {
+      "total": 1468061,
+      "reused": 1319772,
+      "grew": 850519,
+      "shrank": 326968
+    },
+    "edges": [
+      {
+        "arm": "baseline",
+        "node_checks": null,
+        "work_sha256": "e8f6f9ac57e60b7fb5264ab6c8bf4512323b6ec4e3a989e030f6cb5faef4073b"
+      },
+      {
+        "arm": "oracle",
+        "node_checks": [
+          10415,
+          9580,
+          6033,
+          2555
+        ],
+        "work_sha256": "e8f6f9ac57e60b7fb5264ab6c8bf4512323b6ec4e3a989e030f6cb5faef4073b"
+      },
+      {
+        "arm": "fast",
+        "node_checks": null,
+        "work_sha256": "e8f6f9ac57e60b7fb5264ab6c8bf4512323b6ec4e3a989e030f6cb5faef4073b"
+      }
+    ],
+    "elapsed_seconds": 78.87131300001056,
+    "fixture_sha256": "a45ab1a71e187282d54a2620add880412809e058cdf3d84ceb0675e08d4f011a",
+    "scope": "Separate cfg build asserts all twelve Node fields equal unmodified State::node for every call; production output and full raw/search work counters are baseline-exact. Old frozen P21 digests and full analyses remain exact. No oracle timing used in benchmark."
+  },
+  "continuation_mode": "experiment_completion",
+  "stage": "P103",
+  "baseline_stage": "P102",
+  "status": "COMPLETE",
+  "engineering": "PASS",
+  "created_utc": "2026-09-17T00:42:44.701790+00:00",
+  "validation": {
+    "encode_only_wire_checks": 2084,
+    "encode_only_id_checks": 2084,
+    "exact_full_audits": 484,
+    "exact_physical_id_documents": 2084,
+    "exact_wire_documents": 2084,
+    "utf8_roundtrips": 2084,
+    "exact_unfuse_documents": 2084,
+    "full_smoke_analysis_checks": 48,
+    "extra_cache_audits": 56
+  },
+  "cache_validation": {
+    "exact_cross_context_audits": 444,
+    "clear_then_audit": 6,
+    "entry_limit_id_checks": 1100
+  },
+  "source_changes": [
+    "lib.rs",
+    "search.rs",
+    "search_state.rs"
+  ],
+  "benchmark": {
+    "baseline": {
+      "early_warm_total_seconds": 0.04666950000682846,
+      "steady_warm_total_seconds": 0.046401399988099,
+      "steady_encoding_seconds": 0.03579014996648766,
+      "first_encoding_seconds": 1.275895400031004,
+      "first_with_load_seconds": 1.720363999978872,
+      "native_rss_mib": 39.390625,
+      "native_private_commit_mib": 11.0703125,
+      "host_rss_mib": 34.0234375,
+      "host_private_commit_mib": 55.923828125,
+      "early_samples": 9,
+      "steady_samples": 18,
+      "processes": 3,
+      "positions": 755,
+      "wire_bytes": 3850,
+      "steady_range_seconds": [
+        0.04563609999604523,
+        0.04726319998735562
+      ],
+      "final_cache": {
+        "entries": 382,
+        "hits": 10517,
+        "misses": 382,
+        "payload_bytes": 2023097,
+        "payload_limit": 4194304,
+        "prepared_entries": 382,
+        "prepared_hits": 10517,
+        "prepared_misses": 382,
+        "prepared_payload_bytes": 858250,
+        "serialized_bytes": 1140790
+      }
+    },
+    "fast": {
+      "early_warm_total_seconds": 0.046906899980967864,
+      "steady_warm_total_seconds": 0.04642910000984557,
+      "steady_encoding_seconds": 0.03578675004246179,
+      "first_encoding_seconds": 1.2318976999667939,
+      "first_with_load_seconds": 1.6711101999972016,
+      "native_rss_mib": 39.42578125,
+      "native_private_commit_mib": 11.1328125,
+      "host_rss_mib": 34.05078125,
+      "host_private_commit_mib": 56.29296875,
+      "early_samples": 9,
+      "steady_samples": 18,
+      "processes": 3,
+      "positions": 755,
+      "wire_bytes": 3850,
+      "steady_range_seconds": [
+        0.045872699993196875,
+        0.04725699999835342
+      ],
+      "final_cache": {
+        "entries": 382,
+        "hits": 10517,
+        "misses": 382,
+        "payload_bytes": 2023097,
+        "payload_limit": 4194304,
+        "prepared_entries": 382,
+        "prepared_hits": 10517,
+        "prepared_misses": 382,
+        "prepared_payload_bytes": 858250,
+        "serialized_bytes": 1140790
+      }
+    },
+    "bpe": {
+      "early_warm_total_seconds": 0.008209999999962747,
+      "steady_warm_total_seconds": 0.008008599994354881,
+      "steady_encoding_seconds": 0.0023107000306481495,
+      "first_encoding_seconds": 0.004041800042614341,
+      "first_with_load_seconds": 0.14137090000440367,
+      "native_rss_mib": null,
+      "native_private_commit_mib": null,
+      "host_rss_mib": 40.69921875,
+      "host_private_commit_mib": 61.25,
+      "early_samples": 9,
+      "steady_samples": 18,
+      "processes": 3,
+      "positions": 798,
+      "wire_bytes": 3192,
+      "steady_range_seconds": [
+        0.007769100018776953,
+        0.00858880000305362
+      ],
+      "final_cache": null
+    }
+  },
+  "panel": {
+    "baseline": {
+      "first_seconds": 10.80538350000279,
+      "repeat_seconds": 10.670892099995399,
+      "rss_mib": 77.74609375,
+      "private_commit_mib": 18.703125,
+      "repeat_cache_misses": 5665,
+      "repeat_cache_hits": 2761,
+      "positions": 15940,
+      "wire_bytes": 77913,
+      "final_cache": {
+        "entries": 604,
+        "hits": 5483,
+        "misses": 11369,
+        "payload_bytes": 4137293,
+        "payload_limit": 4194304,
+        "prepared_entries": 604,
+        "prepared_hits": 5483,
+        "prepared_misses": 11369,
+        "prepared_payload_bytes": 1798119,
+        "serialized_bytes": 2300345
+      }
+    },
+    "fast": {
+      "first_seconds": 10.568863599997712,
+      "repeat_seconds": 10.486939099995652,
+      "rss_mib": 77.7578125,
+      "private_commit_mib": 18.37890625,
+      "repeat_cache_misses": 5665,
+      "repeat_cache_hits": 2761,
+      "positions": 15940,
+      "wire_bytes": 77913,
+      "final_cache": {
+        "entries": 604,
+        "hits": 5483,
+        "misses": 11369,
+        "payload_bytes": 4137293,
+        "payload_limit": 4194304,
+        "prepared_entries": 604,
+        "prepared_hits": 5483,
+        "prepared_misses": 11369,
+        "prepared_payload_bytes": 1798119,
+        "serialized_bytes": 2300345
+      }
+    }
+  },
+  "steady_speedup_vs_baseline": 0.9994033909392882,
+  "panel_repeat_speedup_vs_baseline": 1.0175411526896179,
+  "steady_time_ratio_vs_bpe": 5.797405294629849,
+  "public_default_changed": false,
+  "all_f32_arithmetic_unchanged": true,
+  "rule_ranker_gate_runtime_numeric_source_unchanged": true,
+  "per_call_node_scratch": true,
+  "all_twelve_node_values_exact": true,
+  "raw_search_work_counters_exact": true,
+  "json_source_unchanged": true,
+  "allocation_capacities_may_change": true,
+  "bpe_overall_superiority_demonstrated": false,
+  "new_independent_accuracy_claim": false,
+  "closed_test_used": false,
+  "next_hypothesis": "Assess P103 exact Node reuse and contemporaneous P102/BPE cold/warm/panel/memory tradeoff. Retain only if measured benefit justifies scratch complexity. If useful, investigate the larger remaining rule expansion/transition cost one hypothesis at a time; P101 nested times are diagnostic, not additive. Keep P102 as fallback, frozen candidate/score/ID/f32 contracts and closed TEST. Continue through completion controller.",
+  "candidate_cache_statistics_equal": true,
+  "cache_comparisons": 69,
+  "diagnostic_basis": "P101"
+}

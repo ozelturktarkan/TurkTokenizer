@@ -1,0 +1,3342 @@
+{
+  "phase": "P369",
+  "archive_only": true,
+  "agent_draft": true,
+  "development_only": true,
+  "independent_human_review": false,
+  "production_changed": false,
+  "source_changes": 0,
+  "training_applied": false,
+  "a1_contract_id": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "groups": {
+    "bolum": [
+      "1.10.31/2",
+      "1.15.137/23",
+      "1.15.138/2",
+      "1.17.38/1",
+      "2.1.93/3",
+      "2.1.470/11",
+      "2.1.1195/3",
+      "2.1.1195/6",
+      "2.1.1197/1",
+      "2.1.1541/24",
+      "2.1.1855/14",
+      "2.1.2004/3",
+      "2.1.2939/21",
+      "2.1.3026/7",
+      "2.1.3760/2",
+      "2.1.3762/8",
+      "2.1.4139/10",
+      "2.1.4196/6",
+      "2.1.4364/6",
+      "2.1.4926/12",
+      "2.1.4997/12",
+      "2.1.4998/3",
+      "2.1.6120/23",
+      "2.1.6121/1",
+      "2.1.6122/0",
+      "2.1.6123/25",
+      "2.1.6124/1",
+      "2.1.6125/0",
+      "2.1.6126/14",
+      "2.1.6133/23",
+      "2.1.6135/1",
+      "2.1.6136/0",
+      "3.11.16/5",
+      "3.14.1/25",
+      "3.23.10/6",
+      "3.35.25/18",
+      "3.35.26/1",
+      "3.36.13/3",
+      "3.36.42/2",
+      "3.70.35/7",
+      "3.95.5/24",
+      "3.97.36/15",
+      "3.129.23/16",
+      "3.131.11/5",
+      "3.149.21/4",
+      "3.171.27/8",
+      "3.171.29/2",
+      "3.171.30/4",
+      "3.232.13/4",
+      "3.287.30/3",
+      "3.316.34/11",
+      "3.352.2/2",
+      "3.352.6/4"
+    ],
+    "bir": [
+      "2.1.1855/14",
+      "2.1.2004/3",
+      "2.1.2939/21",
+      "2.1.3026/7",
+      "2.1.4139/10",
+      "2.1.4926/12",
+      "2.1.6121/1",
+      "2.1.6124/1",
+      "2.1.6135/1",
+      "3.70.35/7",
+      "3.171.27/8",
+      "3.171.29/2",
+      "3.171.30/4",
+      "3.232.13/4",
+      "3.352.2/2",
+      "3.352.6/4"
+    ],
+    "partitive": [
+      "2.1.1855/14",
+      "2.1.2004/3",
+      "2.1.3026/7",
+      "2.1.4139/10",
+      "3.171.29/2",
+      "3.232.13/4",
+      "3.352.2/2",
+      "3.352.6/4"
+    ],
+    "other": [
+      "2.1.2939/21",
+      "2.1.4926/12",
+      "2.1.6121/1",
+      "2.1.6124/1",
+      "2.1.6135/1",
+      "3.70.35/7",
+      "3.171.27/8",
+      "3.171.30/4"
+    ],
+    "shrink": [
+      "2.1.6120/23",
+      "2.1.6122/0",
+      "2.1.6123/25",
+      "2.1.6125/0",
+      "2.1.6126/14",
+      "2.1.6133/23",
+      "2.1.6136/0"
+    ],
+    "disk": [
+      "2.1.6120/23",
+      "2.1.6121/1",
+      "2.1.6122/0",
+      "2.1.6123/25",
+      "2.1.6124/1",
+      "2.1.6125/0",
+      "2.1.6126/14",
+      "2.1.6133/23",
+      "2.1.6135/1",
+      "2.1.6136/0"
+    ],
+    "prior_disk": [
+      "2.1.6121/1",
+      "2.1.6124/1",
+      "2.1.6135/1"
+    ],
+    "focus": [
+      "2.1.1195/3",
+      "2.1.1195/6",
+      "2.1.1197/1"
+    ],
+    "bare": [
+      "2.1.1196/7"
+    ],
+    "coordination": [
+      "2.1.517/8",
+      "2.1.518/12",
+      "2.1.1195/3",
+      "2.1.1196/7",
+      "2.1.1197/1",
+      "2.1.6140/7"
+    ],
+    "compound": [
+      "2.1.473/4",
+      "2.1.508/4",
+      "2.1.1195/3",
+      "2.1.1195/6"
+    ],
+    "demonstrative": [
+      "1.10.31/2",
+      "1.15.137/23",
+      "2.1.1197/1",
+      "3.129.23/16"
+    ],
+    "control": [
+      "1.10.31/2",
+      "1.15.137/23",
+      "3.129.23/16"
+    ]
+  },
+  "criteria": {
+    "bolum": "Türkçe küçük harfle bölümü",
+    "bir": "Önünde bir olan bölümü, Türkçe küçük harfle",
+    "partitive": "bir grubundan iki önceki etiket +Gen ile bitiyor",
+    "other": "bir grubunda iki önce +Gen koşulunu karşılamayanlar, cümle başı dahil",
+    "shrink": "2.1.6120–2.1.6136 arasında hemen öncesinde bir bulunmayan bölümü veya Bölümü",
+    "disk": "2.1.6120–2.1.6136 arasında bölümü ve Bölümü",
+    "prior_disk": "disk grubunda hemen önce bir var",
+    "focus": "2.1.1195 ve 2.1.1197 cümlelerindeki bölümü konumları",
+    "bare": "bölüm veya sürücü dizisinin ilk sözcüğü",
+    "coordination": "bölüm ile başlayan yazımın hemen sağında veya",
+    "compound": "bölüm ile başlayan yazımın hemen solunda sistem veya önyükleme",
+    "demonstrative": "bölümü yazımının hemen solunda o, bu veya şu",
+    "control": "demonstrative grubundaki P369 dışı üç adres"
+  },
+  "prior_targets": [
+    "2.1.1855/14",
+    "2.1.2004/3",
+    "2.1.2939/21",
+    "2.1.3026/7",
+    "2.1.4139/10",
+    "2.1.4926/12",
+    "2.1.6121/1",
+    "2.1.6124/1",
+    "2.1.6135/1",
+    "3.70.35/7",
+    "3.171.27/8",
+    "3.171.29/2",
+    "3.171.30/4",
+    "3.232.13/4",
+    "3.352.2/2",
+    "3.352.6/4",
+    "2.1.6120/23",
+    "2.1.6122/0",
+    "2.1.6123/25",
+    "2.1.6125/0",
+    "2.1.6126/14",
+    "2.1.6133/23",
+    "2.1.6136/0"
+  ],
+  "compound_controls": [
+    "2.1.473/4",
+    "2.1.508/4",
+    "2.1.1195/3",
+    "2.1.1195/6"
+  ],
+  "coordination_controls": [
+    "2.1.517/8",
+    "2.1.518/12",
+    "2.1.1195/3",
+    "2.1.1196/7",
+    "2.1.1197/1",
+    "2.1.6140/7"
+  ],
+  "unmarked_pair": [
+    "2.1.1196/7",
+    "2.1.1196/8",
+    "2.1.1196/9"
+  ],
+  "demonstrative": [
+    "1.10.31/2",
+    "1.15.137/23",
+    "2.1.1197/1",
+    "3.129.23/16"
+  ],
+  "near_pair": [],
+  "duplicate_pair": [],
+  "comparison_only": [
+    "2.1.1195/0",
+    "2.1.1195/1",
+    "2.1.1195/2",
+    "2.1.1195/4",
+    "2.1.1195/5",
+    "2.1.1195/7",
+    "2.1.1195/8",
+    "2.1.1195/9",
+    "2.1.1195/10",
+    "2.1.1195/11",
+    "2.1.1197/0",
+    "2.1.1197/2",
+    "2.1.1197/3",
+    "2.1.1197/4",
+    "2.1.1197/5",
+    "2.1.1197/6",
+    "2.1.1197/7",
+    "2.1.1197/8",
+    "2.1.1197/9",
+    "2.1.1197/11",
+    "2.1.1197/12",
+    "2.1.1197/13",
+    "2.1.1196/0",
+    "2.1.1196/1",
+    "2.1.1196/2",
+    "2.1.1196/3",
+    "2.1.1196/5",
+    "2.1.1196/6",
+    "2.1.1196/7",
+    "2.1.1196/8",
+    "2.1.1196/9",
+    "2.1.1196/10",
+    "2.1.1196/11",
+    "1.10.31/2",
+    "1.15.137/23",
+    "1.15.138/2",
+    "1.17.38/1",
+    "2.1.93/3",
+    "2.1.470/11",
+    "2.1.1541/24",
+    "2.1.1855/14",
+    "2.1.2004/3",
+    "2.1.2939/21",
+    "2.1.3026/7",
+    "2.1.3760/2",
+    "2.1.3762/8",
+    "2.1.4139/10",
+    "2.1.4196/6",
+    "2.1.4364/6",
+    "2.1.4926/12",
+    "2.1.4997/12",
+    "2.1.4998/3",
+    "2.1.6120/23",
+    "2.1.6121/1",
+    "2.1.6122/0",
+    "2.1.6123/25",
+    "2.1.6124/1",
+    "2.1.6125/0",
+    "2.1.6126/14",
+    "2.1.6133/23",
+    "2.1.6135/1",
+    "2.1.6136/0",
+    "3.11.16/5",
+    "3.14.1/25",
+    "3.23.10/6",
+    "3.35.25/18",
+    "3.35.26/1",
+    "3.36.13/3",
+    "3.36.42/2",
+    "3.70.35/7",
+    "3.95.5/24",
+    "3.97.36/15",
+    "3.129.23/16",
+    "3.131.11/5",
+    "3.149.21/4",
+    "3.171.27/8",
+    "3.171.29/2",
+    "3.171.30/4",
+    "3.232.13/4",
+    "3.287.30/3",
+    "3.316.34/11",
+    "3.352.2/2",
+    "3.352.6/4",
+    "2.1.473/4",
+    "2.1.508/4",
+    "2.1.517/8",
+    "2.1.518/12",
+    "2.1.6140/7",
+    "2.1.517/9",
+    "2.1.518/13",
+    "2.1.6140/8",
+    "2.1.473/3",
+    "2.1.508/3",
+    "1.10.31/1",
+    "1.15.137/22",
+    "3.129.23/15",
+    "1.10.31/3",
+    "1.15.137/24",
+    "3.129.23/17"
+  ],
+  "rows": [
+    {
+      "position": "2.1.1195/3",
+      "raw": "bölümü",
+      "groups": [
+        "bolum",
+        "focus",
+        "coordination",
+        "compound"
+      ],
+      "excerpt": "Sürücü bir sistem bölümü veya önyükleme bölümü",
+      "p15": "bölüm+Noun+A3sg+Pnon+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          223454
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölü\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": true
+    },
+    {
+      "position": "2.1.1195/6",
+      "raw": "bölümü",
+      "groups": [
+        "bolum",
+        "focus",
+        "compound"
+      ],
+      "excerpt": "bölümü veya önyükleme bölümü ise o sürücünün",
+      "p15": "bölüm+Noun+A3sg+Pnon+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          223454
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölü\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": true
+    },
+    {
+      "position": "2.1.1197/1",
+      "raw": "bölümü",
+      "groups": [
+        "bolum",
+        "focus",
+        "coordination",
+        "demonstrative"
+      ],
+      "excerpt": "O bölümü veya sürücüyü kullanan",
+      "p15": "bölüm+Noun+A3sg+Pnon+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          223454
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölü\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": true
+    },
+    {
+      "position": "2.1.1195/0",
+      "raw": "Sürücü",
+      "groups": [],
+      "excerpt": "Sürücü bir sistem bölümü",
+      "p15": "sürücü+Noun+A3sg+Pnon+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "Sürücü",
+        "key": "[\"sürücü\",\"NOUN\",[],\"NOUN\"]",
+        "ids": [
+          55613
+        ],
+        "surfaces": [
+          "Sürücü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"sür\",\"VERB\",[[\"V_AGENT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"sür\",\"VERB\",[[\"V_INHERENT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"sür\",\"VERB\",[[\"V_INHERENT\",\"ADV\"]],\"ADV\"]",
+        "[\"sürü\",\"NOUN\",[[\"N_AGENT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"sürü\",\"PROPN\",[[\"N_AGENT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"sürücü\",\"NOUN\",[],\"NOUN\"]",
+        "[\"sürücü\",\"PROPN\",[],\"PROPN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.1195/1",
+      "raw": "bir",
+      "groups": [],
+      "excerpt": "Sürücü bir sistem bölümü veya",
+      "p15": "bir+Det",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bir",
+        "key": "[\"bir\",\"DET\",[],\"DET\"]",
+        "ids": [
+          92466
+        ],
+        "surfaces": [
+          "bir"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bir\",\"ADJ\",[],\"ADJ\"]",
+        "[\"bir\",\"ADV\",[],\"ADV\"]",
+        "[\"bir\",\"DET\",[],\"DET\"]",
+        "[\"bir\",\"NUM\",[],\"NUM\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.1195/2",
+      "raw": "sistem",
+      "groups": [],
+      "excerpt": "Sürücü bir sistem bölümü veya önyükleme",
+      "p15": "sistem+Noun+A3sg+Pnon+Nom",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "sistem",
+        "key": "[\"sistem\",\"NOUN\",[],\"NOUN\"]",
+        "ids": [
+          52896
+        ],
+        "surfaces": [
+          "sistem"
+        ]
+      },
+      "candidate_keys": [
+        "[\"sistem\",\"NOUN\",[],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.1195/4",
+      "raw": "veya",
+      "groups": [],
+      "excerpt": "bir sistem bölümü veya önyükleme bölümü ise",
+      "p15": "veya+Conj",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "veya",
+        "key": "[\"veya\",\"CONJ\",[],\"CONJ\"]",
+        "ids": [
+          68442
+        ],
+        "surfaces": [
+          "veya"
+        ]
+      },
+      "candidate_keys": [
+        "[\"veya\",\"CONJ\",[],\"CONJ\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.1195/5",
+      "raw": "önyükleme",
+      "groups": [],
+      "excerpt": "sistem bölümü veya önyükleme bölümü ise o",
+      "p15": "önyükle+Verb+Pos^DB+Noun+Inf2+A3sg+Pnon+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "önyükleme",
+        "key": "[\"önyükle\",\"VERB\",[[\"VN_MA\",\"NOUN\"]],\"NOUN\"]",
+        "ids": [
+          91710,
+          223153
+        ],
+        "surfaces": [
+          "önyükle",
+          "me"
+        ]
+      },
+      "candidate_keys": [
+        "[\"önyükle\",\"VERB\",[[\"POLARITY_NEG\",\"-\"],[\"TAM_IMP\",\"-\"],[\"AGR_2_SING\",\"-\"]],\"VERB\"]",
+        "[\"önyükle\",\"VERB\",[[\"VN_MA\",\"NOUN\"]],\"NOUN\"]",
+        "[\"önyükleme\",\"NOUN\",[],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.1195/7",
+      "raw": "ise",
+      "groups": [],
+      "excerpt": "veya önyükleme bölümü ise o sürücünün harfini",
+      "p15": "i+Verb+Pos+Cond+A3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "ise",
+        "key": "[\"i\",\"VERB\",[[\"TAM_COND\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          74472,
+          224259,
+          223729
+        ],
+        "surfaces": [
+          "i",
+          "se",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"i\",\"VERB\",[[\"TAM_COND\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"is\",\"NOUN\",[[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+        "[\"ise\",\"ADV\",[],\"ADV\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.1195/8",
+      "raw": "o",
+      "groups": [],
+      "excerpt": "önyükleme bölümü ise o sürücünün harfini değiştiremezsiniz",
+      "p15": "o+Det",
+      "origin": "metadata",
+      "source_path": {
+        "word": "o",
+        "key": "[\"o\",\"DET\",[],\"DET\"]",
+        "ids": [
+          38107
+        ],
+        "surfaces": [
+          "o"
+        ]
+      },
+      "candidate_keys": [
+        "[\"o\",\"ADJ\",[],\"ADJ\"]",
+        "[\"o\",\"DET\",[],\"DET\"]",
+        "[\"o\",\"INTJ\",[],\"INTJ\"]",
+        "[\"o\",\"PRON\",[],\"PRON\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.1195/9",
+      "raw": "sürücünün",
+      "groups": [],
+      "excerpt": "bölümü ise o sürücünün harfini değiştiremezsiniz .",
+      "p15": "sürücü+Noun+A3sg+Pnon+Gen",
+      "origin": "metadata",
+      "source_path": {
+        "word": "sürücünün",
+        "key": "[\"sürücü\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          55614,
+          223554
+        ],
+        "surfaces": [
+          "sürücü",
+          "nün"
+        ]
+      },
+      "candidate_keys": [
+        "[\"sür\",\"VERB\",[[\"V_AGENT\",\"NOUN\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"sür\",\"VERB\",[[\"V_AGENT\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"sür\",\"VERB\",[[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"sür\",\"VERB\",[[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"sürü\",\"NOUN\",[[\"N_AGENT\",\"NOUN\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"sürü\",\"NOUN\",[[\"N_AGENT\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"sürücü\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"sürücü\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.1195/10",
+      "raw": "harfini",
+      "groups": [],
+      "excerpt": "ise o sürücünün harfini değiştiremezsiniz .",
+      "p15": "harf+Noun+A3sg+P3sg+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "harfini",
+        "key": "[\"harf\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          220950,
+          224055,
+          223472
+        ],
+        "surfaces": [
+          "harf",
+          "i",
+          "ni"
+        ]
+      },
+      "candidate_keys": [
+        "[\"harf\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"harf\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.1195/11",
+      "raw": "değiştiremezsiniz",
+      "groups": [],
+      "excerpt": "o sürücünün harfini değiştiremezsiniz .",
+      "p15": "değiş+Verb^DB+Verb+Caus^DB+Verb+Able+Neg+Aor+A2pl",
+      "origin": "metadata",
+      "source_path": {
+        "word": "değiştiremezsiniz",
+        "key": "[\"değiş\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"TAM_AOR\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+        "ids": [
+          168827,
+          223033,
+          224018,
+          223891,
+          224271,
+          223792
+        ],
+        "surfaces": [
+          "değiş",
+          "tir",
+          "e",
+          "me",
+          "z",
+          "siniz"
+        ]
+      },
+      "candidate_keys": [
+        "[\"değiş\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_AOR\",\"ADJ\"],[\"COP_PRESENT\",\"VERB\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+        "[\"değiş\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_AOR\",\"ADJ\"],[\"SIMILAR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_PLUR\",\"-\"]],\"NOUN\"]",
+        "[\"değiş\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_AOR\",\"ADJ\"],[\"SIMILAR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"COP_PRESENT\",\"VERB\"],[\"AGR_1_PLUR\",\"-\"]],\"VERB\"]",
+        "[\"değiş\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_AOR\",\"NOUN\"],[\"COP_PRESENT\",\"VERB\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+        "[\"değiş\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_AOR\",\"NOUN\"],[\"SIMILAR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_PLUR\",\"-\"]],\"NOUN\"]",
+        "[\"değiş\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_AOR\",\"NOUN\"],[\"SIMILAR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"COP_PRESENT\",\"VERB\"],[\"AGR_1_PLUR\",\"-\"]],\"VERB\"]",
+        "[\"değiş\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"TAM_AOR\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.1197/0",
+      "raw": "O",
+      "groups": [],
+      "excerpt": "O bölümü veya sürücüyü",
+      "p15": "o+Det",
+      "origin": "metadata",
+      "source_path": {
+        "word": "O",
+        "key": "[\"o\",\"DET\",[],\"DET\"]",
+        "ids": [
+          38106
+        ],
+        "surfaces": [
+          "O"
+        ]
+      },
+      "candidate_keys": [
+        "[\"o\",\"ADJ\",[],\"ADJ\"]",
+        "[\"o\",\"DET\",[],\"DET\"]",
+        "[\"o\",\"INTJ\",[],\"INTJ\"]",
+        "[\"o\",\"PRON\",[],\"PRON\"]",
+        "[\"o\",\"PROPN\",[],\"PROPN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.1197/2",
+      "raw": "veya",
+      "groups": [],
+      "excerpt": "O bölümü veya sürücüyü kullanan tüm",
+      "p15": "veya+Conj",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "veya",
+        "key": "[\"veya\",\"CONJ\",[],\"CONJ\"]",
+        "ids": [
+          68442
+        ],
+        "surfaces": [
+          "veya"
+        ]
+      },
+      "candidate_keys": [
+        "[\"veya\",\"CONJ\",[],\"CONJ\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.1197/3",
+      "raw": "sürücüyü",
+      "groups": [],
+      "excerpt": "O bölümü veya sürücüyü kullanan tüm programları",
+      "p15": "sürücü+Noun+A3sg+Pnon+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "sürücüyü",
+        "key": "[\"sürücü\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          55614,
+          223466
+        ],
+        "surfaces": [
+          "sürücü",
+          "yü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"sür\",\"VERB\",[[\"V_AGENT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"sür\",\"VERB\",[[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"sürü\",\"NOUN\",[[\"N_AGENT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"sürücü\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.1197/4",
+      "raw": "kullanan",
+      "groups": [],
+      "excerpt": "bölümü veya sürücüyü kullanan tüm programları veya",
+      "p15": "kullan+Verb+Pos^DB+Adj+PresPart",
+      "origin": "metadata",
+      "source_path": {
+        "word": "kullanan",
+        "key": "[\"kullan\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          23600,
+          223171
+        ],
+        "surfaces": [
+          "kullan",
+          "an"
+        ]
+      },
+      "candidate_keys": [
+        "[\"kul\",\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "[\"kul\",\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"PART_AN\",\"NOUN\"]],\"NOUN\"]",
+        "[\"kul\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "[\"kul\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_AN\",\"NOUN\"]],\"NOUN\"]",
+        "[\"kullan\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "[\"kullan\",\"VERB\",[[\"PART_AN\",\"NOUN\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.1197/5",
+      "raw": "tüm",
+      "groups": [],
+      "excerpt": "veya sürücüyü kullanan tüm programları veya pencereleri",
+      "p15": "tüm+Det",
+      "origin": "metadata",
+      "source_path": {
+        "word": "tüm",
+        "key": "[\"tüm\",\"DET\",[],\"DET\"]",
+        "ids": [
+          65493
+        ],
+        "surfaces": [
+          "tüm"
+        ]
+      },
+      "candidate_keys": [
+        "[\"tüm\",\"ADJ\",[],\"ADJ\"]",
+        "[\"tüm\",\"DET\",[],\"DET\"]",
+        "[\"tüm\",\"NOUN\",[],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.1197/6",
+      "raw": "programları",
+      "groups": [],
+      "excerpt": "sürücüyü kullanan tüm programları veya pencereleri kapatın",
+      "p15": "program+Noun+A3pl+Pnon+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "programları",
+        "key": "[\"program\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          44986,
+          222970,
+          223448
+        ],
+        "surfaces": [
+          "program",
+          "lar",
+          "ı"
+        ]
+      },
+      "candidate_keys": [
+        "[\"program\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"program\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"program\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"program\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"program\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"program\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]",
+        "[\"program\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"program\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]",
+        "[\"programla\",\"VERB\",[[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"programla\",\"VERB\",[[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"programla\",\"VERB\",[[\"PART_AOR\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"programla\",\"VERB\",[[\"PART_AOR\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.1197/7",
+      "raw": "veya",
+      "groups": [],
+      "excerpt": "kullanan tüm programları veya pencereleri kapatın ,",
+      "p15": "veya+Conj",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "veya",
+        "key": "[\"veya\",\"CONJ\",[],\"CONJ\"]",
+        "ids": [
+          68442
+        ],
+        "surfaces": [
+          "veya"
+        ]
+      },
+      "candidate_keys": [
+        "[\"veya\",\"CONJ\",[],\"CONJ\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.1197/8",
+      "raw": "pencereleri",
+      "groups": [],
+      "excerpt": "tüm programları veya pencereleri kapatın , ardından",
+      "p15": "pencere+Noun+A3pl+Pnon+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "pencereleri",
+        "key": "[\"pencere\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          42646,
+          222967,
+          223449
+        ],
+        "surfaces": [
+          "pencere",
+          "ler",
+          "i"
+        ]
+      },
+      "candidate_keys": [
+        "[\"pencere\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"pencere\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"pencere\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"pencere\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"pencere\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"pencere\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]",
+        "[\"pencere\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"pencere\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.1197/9",
+      "raw": "kapatın",
+      "groups": [],
+      "excerpt": "programları veya pencereleri kapatın , ardından tekrar",
+      "p15": "kapa+Verb^DB+Verb+Caus+Pos+Imp+A2pl",
+      "origin": "metadata",
+      "source_path": {
+        "word": "kapatın",
+        "key": "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_IMP\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+        "ids": [
+          15023,
+          223015,
+          224146,
+          223844
+        ],
+        "surfaces": [
+          "kapa",
+          "t",
+          "",
+          "ın"
+        ]
+      },
+      "candidate_keys": [
+        "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_IMP\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+        "[\"kapat\",\"VERB\",[[\"TAM_IMP\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.1197/11",
+      "raw": "ardından",
+      "groups": [],
+      "excerpt": "pencereleri kapatın , ardından tekrar deneyin .",
+      "p15": "ardından+Adverb",
+      "origin": "metadata",
+      "source_path": {
+        "word": "ardından",
+        "key": "[\"ardından\",\"ADV\",[],\"ADV\"]",
+        "ids": [
+          74860
+        ],
+        "surfaces": [
+          "ardından"
+        ]
+      },
+      "candidate_keys": [
+        "[\"ardından\",\"ADV\",[],\"ADV\"]",
+        "[\"art\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+        "[\"art\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+        "[\"art\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+        "[\"art\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.1197/12",
+      "raw": "tekrar",
+      "groups": [],
+      "excerpt": "kapatın , ardından tekrar deneyin .",
+      "p15": "tekrar+Adverb",
+      "origin": "metadata",
+      "source_path": {
+        "word": "tekrar",
+        "key": "[\"tekrar\",\"ADV\",[],\"ADV\"]",
+        "ids": [
+          60957
+        ],
+        "surfaces": [
+          "tekrar"
+        ]
+      },
+      "candidate_keys": [
+        "[\"tekrar\",\"ADV\",[],\"ADV\"]",
+        "[\"tekrar\",\"NOUN\",[],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.1197/13",
+      "raw": "deneyin",
+      "groups": [],
+      "excerpt": ", ardından tekrar deneyin .",
+      "p15": "dene+Verb+Pos+Imp+A2pl",
+      "origin": "metadata",
+      "source_path": {
+        "word": "deneyin",
+        "key": "[\"dene\",\"VERB\",[[\"TAM_IMP\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+        "ids": [
+          172770,
+          224146,
+          223859
+        ],
+        "surfaces": [
+          "dene",
+          "",
+          "yin"
+        ]
+      },
+      "candidate_keys": [
+        "[\"dene\",\"VERB\",[[\"TAM_IMP\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+        "[\"dene\",\"VERB\",[[\"VN_AY\",\"NOUN\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"dene\",\"VERB\",[[\"VN_AY\",\"NOUN\"],[\"POSS_2_SING\",\"-\"]],\"NOUN\"]",
+        "[\"deney\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"deney\",\"NOUN\",[[\"POSS_2_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.1196/0",
+      "raw": "Bir",
+      "groups": [],
+      "excerpt": "Bir hata iletisi alırsanız",
+      "p15": "bir+Det",
+      "origin": "metadata",
+      "source_path": {
+        "word": "Bir",
+        "key": "[\"bir\",\"DET\",[],\"DET\"]",
+        "ids": [
+          92464
+        ],
+        "surfaces": [
+          "Bir"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bir\",\"ADJ\",[],\"ADJ\"]",
+        "[\"bir\",\"ADV\",[],\"ADV\"]",
+        "[\"bir\",\"DET\",[],\"DET\"]",
+        "[\"bir\",\"NUM\",[],\"NUM\"]",
+        "[\"bir\",\"PROPN\",[],\"PROPN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.1196/1",
+      "raw": "hata",
+      "groups": [],
+      "excerpt": "Bir hata iletisi alırsanız ,",
+      "p15": "hata+Noun+A3sg+Pnon+Nom",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "hata",
+        "key": "[\"hata\",\"NOUN\",[],\"NOUN\"]",
+        "ids": [
+          221436
+        ],
+        "surfaces": [
+          "hata"
+        ]
+      },
+      "candidate_keys": [
+        "[\"hata\",\"NOUN\",[],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.1196/2",
+      "raw": "iletisi",
+      "groups": [],
+      "excerpt": "Bir hata iletisi alırsanız , değiştirmeye",
+      "p15": "ileti+Noun+A3sg+P3sg+Nom",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "iletisi",
+        "key": "[\"ileti\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          9987,
+          224066
+        ],
+        "surfaces": [
+          "ileti",
+          "si"
+        ]
+      },
+      "candidate_keys": [
+        "[\"ileti\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.1196/3",
+      "raw": "alırsanız",
+      "groups": [],
+      "excerpt": "Bir hata iletisi alırsanız , değiştirmeye çalıştığınız",
+      "p15": "al+Verb+Pos+Aor+Cond+A2pl",
+      "origin": "metadata",
+      "source_path": {
+        "word": "alırsanız",
+        "key": "[\"al\",\"VERB\",[[\"TAM_AOR\",\"-\"],[\"COP_COND\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+        "ids": [
+          216243,
+          224236,
+          222913,
+          223813
+        ],
+        "surfaces": [
+          "al",
+          "ır",
+          "sa",
+          "nız"
+        ]
+      },
+      "candidate_keys": [
+        "[\"al\",\"VERB\",[[\"PART_AOR\",\"ADJ\"],[\"COP_COND\",\"VERB\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+        "[\"al\",\"VERB\",[[\"PART_AOR\",\"NOUN\"],[\"COP_COND\",\"VERB\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+        "[\"al\",\"VERB\",[[\"TAM_AOR\",\"-\"],[\"COP_COND\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.1196/5",
+      "raw": "değiştirmeye",
+      "groups": [],
+      "excerpt": "iletisi alırsanız , değiştirmeye çalıştığınız bölüm veya",
+      "p15": "değiş+Verb^DB+Verb+Caus+Pos^DB+Noun+Inf2+A3sg+Pnon+Dat",
+      "origin": "metadata",
+      "source_path": {
+        "word": "değiştirmeye",
+        "key": "[\"değiş\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"VN_MA\",\"NOUN\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          168827,
+          223033,
+          223153,
+          223488
+        ],
+        "surfaces": [
+          "değiş",
+          "tir",
+          "me",
+          "ye"
+        ]
+      },
+      "candidate_keys": [
+        "[\"değiş\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"TAM_OPT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"değiş\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"VN_MA\",\"NOUN\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.1196/6",
+      "raw": "çalıştığınız",
+      "groups": [],
+      "excerpt": "alırsanız , değiştirmeye çalıştığınız bölüm veya sürücü",
+      "p15": "çalış+Verb+Pos^DB+Noun+PastPart+A3sg+P2pl+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "çalıştığınız",
+        "key": "[\"çalış\",\"VERB\",[[\"PART_DIK\",\"NOUN\"],[\"POSS_2_PLUR\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          134117,
+          223392,
+          224099
+        ],
+        "surfaces": [
+          "çalış",
+          "tığ",
+          "ınız"
+        ]
+      },
+      "candidate_keys": [
+        "[\"çalış\",\"VERB\",[[\"PART_DIK\",\"ADJ\"],[\"POSS_2_PLUR\",\"-\"]],\"ADJ\"]",
+        "[\"çalış\",\"VERB\",[[\"PART_DIK\",\"ADJ\"],[\"POSS_2_SING\",\"-\"],[\"COP_PRESENT\",\"VERB\"],[\"AGR_1_PLUR\",\"-\"]],\"VERB\"]",
+        "[\"çalış\",\"VERB\",[[\"PART_DIK\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_GEN\",\"-\"],[\"COP_PRESENT\",\"VERB\"],[\"AGR_1_PLUR\",\"-\"]],\"VERB\"]",
+        "[\"çalış\",\"VERB\",[[\"PART_DIK\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_PLUR\",\"-\"]],\"NOUN\"]",
+        "[\"çalış\",\"VERB\",[[\"PART_DIK\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"COP_PRESENT\",\"VERB\"],[\"AGR_1_PLUR\",\"-\"]],\"VERB\"]",
+        "[\"çalış\",\"VERB\",[[\"PART_DIK\",\"NOUN\"],[\"CASE_GEN\",\"-\"],[\"COP_PRESENT\",\"VERB\"],[\"AGR_1_PLUR\",\"-\"]],\"VERB\"]",
+        "[\"çalış\",\"VERB\",[[\"PART_DIK\",\"NOUN\"],[\"POSS_2_PLUR\",\"-\"]],\"NOUN\"]",
+        "[\"çalış\",\"VERB\",[[\"PART_DIK\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"COP_PRESENT\",\"VERB\"],[\"AGR_1_PLUR\",\"-\"]],\"VERB\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.1196/7",
+      "raw": "bölüm",
+      "groups": [
+        "bare",
+        "coordination"
+      ],
+      "excerpt": ", değiştirmeye çalıştığınız bölüm veya sürücü kullanımda",
+      "p15": "bölüm+Noun+A3sg+Pnon+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölüm",
+        "key": "[\"bölüm\",\"NOUN\",[],\"NOUN\"]",
+        "ids": [
+          104664
+        ],
+        "surfaces": [
+          "bölüm"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölü\",\"NOUN\",[[\"POSS_1_SING\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.1196/8",
+      "raw": "veya",
+      "groups": [],
+      "excerpt": "değiştirmeye çalıştığınız bölüm veya sürücü kullanımda olabilir",
+      "p15": "veya+Conj",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "veya",
+        "key": "[\"veya\",\"CONJ\",[],\"CONJ\"]",
+        "ids": [
+          68442
+        ],
+        "surfaces": [
+          "veya"
+        ]
+      },
+      "candidate_keys": [
+        "[\"veya\",\"CONJ\",[],\"CONJ\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.1196/9",
+      "raw": "sürücü",
+      "groups": [],
+      "excerpt": "çalıştığınız bölüm veya sürücü kullanımda olabilir .",
+      "p15": "sürücü+Noun+A3sg+Pnon+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "sürücü",
+        "key": "[\"sürücü\",\"NOUN\",[],\"NOUN\"]",
+        "ids": [
+          55614
+        ],
+        "surfaces": [
+          "sürücü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"sür\",\"VERB\",[[\"V_AGENT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"sür\",\"VERB\",[[\"V_INHERENT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"sür\",\"VERB\",[[\"V_INHERENT\",\"ADV\"]],\"ADV\"]",
+        "[\"sürü\",\"NOUN\",[[\"N_AGENT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"sürücü\",\"NOUN\",[],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.1196/10",
+      "raw": "kullanımda",
+      "groups": [],
+      "excerpt": "bölüm veya sürücü kullanımda olabilir .",
+      "p15": "kullanım+Noun+A3sg+Pnon+Loc",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "kullanımda",
+        "key": "[\"kullanım\",\"NOUN\",[[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          23597,
+          223497
+        ],
+        "surfaces": [
+          "kullanım",
+          "da"
+        ]
+      },
+      "candidate_keys": [
+        "[\"kullanım\",\"NOUN\",[[\"CASE_LOC\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.1196/11",
+      "raw": "olabilir",
+      "groups": [],
+      "excerpt": "veya sürücü kullanımda olabilir .",
+      "p15": "ol+Verb+Pos^DB+Verb+Able+Aor+A3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "olabilir",
+        "key": "[\"ol\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          38665,
+          224005,
+          224237,
+          223729
+        ],
+        "surfaces": [
+          "ol",
+          "abil",
+          "ir",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"ol\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_AOR\",\"ADJ\"]],\"ADJ\"]",
+        "[\"ol\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_AOR\",\"NOUN\"]],\"NOUN\"]",
+        "[\"ol\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "1.10.31/2",
+      "raw": "bölümü",
+      "groups": [
+        "bolum",
+        "demonstrative",
+        "control"
+      ],
+      "excerpt": "Evin o bölümü kimsenin uğradığı bir",
+      "p15": "bölüm+Noun+A3sg+Pnon+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          223454
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölü\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "1.15.137/23",
+      "raw": "bölümü",
+      "groups": [
+        "bolum",
+        "demonstrative",
+        "control"
+      ],
+      "excerpt": "dürüst kestiremediği bu bölümü hareketlendirmenin imkansız derecede",
+      "p15": "bölüm+Noun+A3sg+Pnon+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          223454
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölü\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "1.15.138/2",
+      "raw": "bölümü",
+      "groups": [
+        "bolum"
+      ],
+      "excerpt": "Gövdesinin alt bölümü yerinden oynamıyordu .",
+      "p15": "bölüm+Noun+A3sg+Pnon+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          223454
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölü\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "1.17.38/1",
+      "raw": "bölümü",
+      "groups": [
+        "bolum"
+      ],
+      "excerpt": "İlk bölümü 1865'te çıkan Harp",
+      "p15": "bölüm+Noun+A3sg+Pnon+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          223454
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölü\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.93/3",
+      "raw": "bölümü",
+      "groups": [
+        "bolum"
+      ],
+      "excerpt": "Aşağı inin ve bölümü genişletmek için Klasörler",
+      "p15": "bölüm+Noun+A3sg+Pnon+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          223454
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölü\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.470/11",
+      "raw": "bölümü",
+      "groups": [
+        "bolum"
+      ],
+      "excerpt": "bulunması ve odaklanılan bölümü izlemesi ( bölüme",
+      "p15": "bölüm+Noun+A3sg+Pnon+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          223454
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölü\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.1541/24",
+      "raw": "bölümü",
+      "groups": [
+        "bolum"
+      ],
+      "excerpt": "seyrederek geçirdikleri gün bölümü .",
+      "p15": "bölüm+Noun+A3sg+Pnon+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          223454
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölü\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.1855/14",
+      "raw": "bölümü",
+      "groups": [
+        "bolum",
+        "bir",
+        "partitive"
+      ],
+      "excerpt": "bilgisayar belleğinin bir bölümü .",
+      "p15": "bölüm+Noun+A3sg+Pnon+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          223454
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölü\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.2004/3",
+      "raw": "bölümü",
+      "groups": [
+        "bolum",
+        "bir",
+        "partitive"
+      ],
+      "excerpt": "Denetim ilkenizin bir bölümü olarak nesnelere erişimi",
+      "p15": "bölüm+Noun+A3sg+Pnon+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          223454
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölü\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.2939/21",
+      "raw": "bölümü",
+      "groups": [
+        "bolum",
+        "bir",
+        "other"
+      ],
+      "excerpt": "içeren herhangi bir bölümü silemezsiniz .",
+      "p15": "bölüm+Noun+A3sg+Pnon+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          223454
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölü\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.3026/7",
+      "raw": "bölümü",
+      "groups": [
+        "bolum",
+        "bir",
+        "partitive"
+      ],
+      "excerpt": "alan içeriğin bir bölümü bazı diller için",
+      "p15": "bölüm+Noun+A3sg+Pnon+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          223454
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölü\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.3760/2",
+      "raw": "bölümü",
+      "groups": [
+        "bolum"
+      ],
+      "excerpt": "Sayının kesirli bölümü saattir .",
+      "p15": "bölüm+Noun+A3sg+Pnon+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          223454
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölü\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.3762/8",
+      "raw": "bölümü",
+      "groups": [
+        "bolum"
+      ],
+      "excerpt": "ve tam sayı bölümü yoksa , yalnızca",
+      "p15": "bölüm+Noun+A3sg+Pnon+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          223454
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölü\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.4139/10",
+      "raw": "bölümü",
+      "groups": [
+        "bolum",
+        "bir",
+        "partitive"
+      ],
+      "excerpt": "Ekran İpucu'nun bir bölümü olarak gösterir .",
+      "p15": "bölüm+Noun+A3sg+Pnon+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          223454
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölü\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.4196/6",
+      "raw": "bölümü",
+      "groups": [
+        "bolum"
+      ],
+      "excerpt": "veri alanlarını içeren bölümü .",
+      "p15": "bölüm+Noun+A3sg+Pnon+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          223454
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölü\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.4364/6",
+      "raw": "bölümü",
+      "groups": [
+        "bolum"
+      ],
+      "excerpt": "ayrıntı alanlarını içeren bölümü .",
+      "p15": "bölüm+Noun+A3sg+Pnon+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          223454
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölü\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.4926/12",
+      "raw": "bölümü",
+      "groups": [
+        "bolum",
+        "bir",
+        "other"
+      ],
+      "excerpt": "için varolan bir bölümü küçülterek veya silerek",
+      "p15": "bölüm+Noun+A3sg+Pnon+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          223454
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölü\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.4997/12",
+      "raw": "bölümü",
+      "groups": [
+        "bolum"
+      ],
+      "excerpt": "alan eklemek istediğiniz bölümü seçin ( bölümler",
+      "p15": "bölüm+Noun+A3sg+Pnon+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          223454
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölü\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.4998/3",
+      "raw": "bölümü",
+      "groups": [
+        "bolum"
+      ],
+      "excerpt": "Alanı koymak istediğiniz bölümü seçerken Ekle kullanılamaz",
+      "p15": "bölüm+Noun+A3sg+Pnon+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          223454
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölü\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.6120/23",
+      "raw": "bölümü",
+      "groups": [
+        "bolum",
+        "shrink",
+        "disk"
+      ],
+      "excerpt": "oluşturmak üzere varolan bölümü birimin sonundan daraltabilirsiniz",
+      "p15": "bölüm+Noun+A3sg+Pnon+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          223454
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölü\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.6121/1",
+      "raw": "bölümü",
+      "groups": [
+        "bolum",
+        "bir",
+        "other",
+        "disk",
+        "prior_disk"
+      ],
+      "excerpt": "Bir bölümü daralttığınızda , yeni",
+      "p15": "bölüm+Noun+A3sg+Pnon+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          223454
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölü\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.6122/0",
+      "raw": "Bölümü",
+      "groups": [
+        "bolum",
+        "shrink",
+        "disk"
+      ],
+      "excerpt": "Bölümü daraltmak için diski",
+      "p15": "bölüm+Noun+A3sg+Pnon+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "Bölümü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104663,
+          223454
+        ],
+        "surfaces": [
+          "Bölüm",
+          "ü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölü\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.6123/25",
+      "raw": "bölümü",
+      "groups": [
+        "bolum",
+        "shrink",
+        "disk"
+      ],
+      "excerpt": "bölümse ) , bölümü daraltma işlemi verilere",
+      "p15": "bölüm+Noun+A3sg+Pnon+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          223454
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölü\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.6124/1",
+      "raw": "bölümü",
+      "groups": [
+        "bolum",
+        "bir",
+        "other",
+        "disk",
+        "prior_disk"
+      ],
+      "excerpt": "Bir bölümü daralttığınızda , taşınamayan",
+      "p15": "bölüm+Noun+A3sg+Pnon+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          223454
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölü\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.6125/0",
+      "raw": "Bölümü",
+      "groups": [
+        "bolum",
+        "shrink",
+        "disk"
+      ],
+      "excerpt": "Bölümü daha fazla daraltmanız",
+      "p15": "bölüm+Noun+A3sg+Pnon+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "Bölümü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104663,
+          223454
+        ],
+        "surfaces": [
+          "Bölüm",
+          "ü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölü\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.6126/14",
+      "raw": "bölümü",
+      "groups": [
+        "bolum",
+        "shrink",
+        "disk"
+      ],
+      "excerpt": "çok fazlaysa , bölümü daraltamazsınız .",
+      "p15": "bölüm+Noun+A3sg+Pnon+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          223454
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölü\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.6133/23",
+      "raw": "bölümü",
+      "groups": [
+        "bolum",
+        "shrink",
+        "disk"
+      ],
+      "excerpt": "oluşturmak üzere varolan bölümü birimin sonundan daraltabilirsiniz",
+      "p15": "bölüm+Noun+A3sg+Pnon+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          223454
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölü\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.6135/1",
+      "raw": "bölümü",
+      "groups": [
+        "bolum",
+        "bir",
+        "other",
+        "disk",
+        "prior_disk"
+      ],
+      "excerpt": "Bir bölümü daralttığınızda , taşınamayan",
+      "p15": "bölüm+Noun+A3sg+Pnon+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          223454
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölü\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.6136/0",
+      "raw": "Bölümü",
+      "groups": [
+        "bolum",
+        "shrink",
+        "disk"
+      ],
+      "excerpt": "Bölümü daha fazla daraltmanız",
+      "p15": "bölüm+Noun+A3sg+Pnon+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "Bölümü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104663,
+          223454
+        ],
+        "surfaces": [
+          "Bölüm",
+          "ü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölü\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.11.16/5",
+      "raw": "bölümü",
+      "groups": [
+        "bolum"
+      ],
+      "excerpt": "200 milyon dolarlık bölümü \" soft loan",
+      "p15": "bölüm+Noun+A3sg+Pnon+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          223454
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölü\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.14.1/25",
+      "raw": "bölümü",
+      "groups": [
+        "bolum"
+      ],
+      "excerpt": "Lisesi'ne girerek Fen bölümü öğretmeni Nurettin Yaman",
+      "p15": "bölüm+Noun+A3sg+Pnon+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          223454
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölü\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.23.10/6",
+      "raw": "Bölümü",
+      "groups": [
+        "bolum"
+      ],
+      "excerpt": "Dili ve Edebiyatı Bölümü Başkanı Prof. Talat",
+      "p15": "bölüm+Noun+A3sg+Pnon+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "Bölümü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104663,
+          223454
+        ],
+        "surfaces": [
+          "Bölüm",
+          "ü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölü\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.35.25/18",
+      "raw": "bölümü",
+      "groups": [
+        "bolum"
+      ],
+      "excerpt": "Forest adlı iki bölümü bulunuyor .",
+      "p15": "bölüm+Noun+A3sg+Pnon+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          223454
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölü\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.35.26/1",
+      "raw": "bölümü",
+      "groups": [
+        "bolum"
+      ],
+      "excerpt": "Predetor bölümü iki milyon litre",
+      "p15": "bölüm+Noun+A3sg+Pnon+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          223454
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölü\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.36.13/3",
+      "raw": "bölümü",
+      "groups": [
+        "bolum"
+      ],
+      "excerpt": "52 odalık apart bölümü var .",
+      "p15": "bölüm+Noun+A3sg+Pnon+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          223454
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölü\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.36.42/2",
+      "raw": "bölümü",
+      "groups": [
+        "bolum"
+      ],
+      "excerpt": "Mekanın kapalı bölümü 80 kişilik .",
+      "p15": "bölüm+Noun+A3sg+Pnon+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          223454
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölü\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.70.35/7",
+      "raw": "bölümü",
+      "groups": [
+        "bolum",
+        "bir",
+        "other"
+      ],
+      "excerpt": "Güzellikleri şiirinden bir bölümü buraya zevkle alıyorum",
+      "p15": "bölüm+Noun+A3sg+Pnon+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          223454
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölü\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.95.5/24",
+      "raw": "bölümü",
+      "groups": [
+        "bolum"
+      ],
+      "excerpt": "Planlama ve görev bölümü Eylemin gerçekleştirilmesi :",
+      "p15": "bölüm+Noun+A3sg+Pnon+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          223454
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölü\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.97.36/15",
+      "raw": "bölümü",
+      "groups": [
+        "bolum"
+      ],
+      "excerpt": "\" sonuç \" bölümü de özetle şöyle",
+      "p15": "bölüm+Noun+A3sg+Pnon+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          223454
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölü\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.129.23/16",
+      "raw": "bölümü",
+      "groups": [
+        "bolum",
+        "demonstrative",
+        "control"
+      ],
+      "excerpt": "gerek , bu bölümü iç sayfalarında gizleyerek",
+      "p15": "bölüm+Noun+A3sg+Pnon+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          223454
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölü\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.131.11/5",
+      "raw": "bölümü",
+      "groups": [
+        "bolum"
+      ],
+      "excerpt": "yaş aldıkça deli bölümü azalıyor , akıllanıyorsunuz",
+      "p15": "bölüm+Noun+A3sg+Pnon+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          223454
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölü\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.149.21/4",
+      "raw": "bölümü",
+      "groups": [
+        "bolum"
+      ],
+      "excerpt": "ayrı bir fileli bölümü bulunan çantalar en",
+      "p15": "bölüm+Noun+A3sg+Pnon+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          223454
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölü\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.171.27/8",
+      "raw": "bölümü",
+      "groups": [
+        "bolum",
+        "bir",
+        "other"
+      ],
+      "excerpt": "hatırı sayılır bir bölümü açıklanamayan sebeplerle havaya",
+      "p15": "bölüm+Noun+A3sg+Pnon+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          223454
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölü\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.171.29/2",
+      "raw": "bölümü",
+      "groups": [
+        "bolum",
+        "bir",
+        "partitive"
+      ],
+      "excerpt": "Bunun bir bölümü hırsızlık olaylarından kaynaklanıyor",
+      "p15": "bölüm+Noun+A3sg+Pnon+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          223454
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölü\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.171.30/4",
+      "raw": "bölümü",
+      "groups": [
+        "bolum",
+        "bir",
+        "other"
+      ],
+      "excerpt": "asıl büyük bir bölümü kasiyer ve barkod",
+      "p15": "bölüm+Noun+A3sg+Pnon+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          223454
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölü\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.232.13/4",
+      "raw": "bölümü",
+      "groups": [
+        "bolum",
+        "bir",
+        "partitive"
+      ],
+      "excerpt": ", gördüklerimizin bir bölümü .",
+      "p15": "bölüm+Noun+A3sg+Pnon+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          223454
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölü\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.287.30/3",
+      "raw": "Bölümü",
+      "groups": [
+        "bolum"
+      ],
+      "excerpt": "Boğaziçi Üniversitesi Psikoloji Bölümü mezunu olan Sungur",
+      "p15": "bölüm+Noun+A3sg+Pnon+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "Bölümü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104663,
+          223454
+        ],
+        "surfaces": [
+          "Bölüm",
+          "ü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölü\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.316.34/11",
+      "raw": "bölümü",
+      "groups": [
+        "bolum"
+      ],
+      "excerpt": "fiyatlı ürünleri bulacağınız bölümü ezbere bilirsiniz. b.",
+      "p15": "bölüm+Noun+A3sg+Pnon+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          223454
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölü\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.352.2/2",
+      "raw": "bölümü",
+      "groups": [
+        "bolum",
+        "bir",
+        "partitive"
+      ],
+      "excerpt": "Bankacıların bir bölümü , IMF çapasının",
+      "p15": "bölüm+Noun+A3sg+Pnon+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          223454
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölü\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.352.6/4",
+      "raw": "bölümü",
+      "groups": [
+        "bolum",
+        "bir",
+        "partitive"
+      ],
+      "excerpt": "düşünen bankacıların bir bölümü gelecek yıl kesilecek",
+      "p15": "bölüm+Noun+A3sg+Pnon+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümü",
+        "key": "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          223454
+        ],
+        "surfaces": [
+          "bölüm",
+          "ü"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölü\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.473/4",
+      "raw": "bölümlerini",
+      "groups": [
+        "compound"
+      ],
+      "excerpt": "sistemi veya önyükleme bölümlerini genişletemezsiniz .",
+      "p15": "bölüm+Noun+A3pl+P3sg+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümlerini",
+        "key": "[\"bölüm\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          222967,
+          224055,
+          223472
+        ],
+        "surfaces": [
+          "bölüm",
+          "ler",
+          "i",
+          "ni"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölüm\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölümle\",\"VERB\",[[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölümle\",\"VERB\",[[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölümle\",\"VERB\",[[\"PART_AOR\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölümle\",\"VERB\",[[\"PART_AOR\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.508/4",
+      "raw": "bölümleri",
+      "groups": [
+        "compound"
+      ],
+      "excerpt": "önyükleme veya sistem bölümleri içermiyorsa , birimi",
+      "p15": "bölüm+Noun+A3pl+Pnon+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümleri",
+        "key": "[\"bölüm\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          222967,
+          223449
+        ],
+        "surfaces": [
+          "bölüm",
+          "ler",
+          "i"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölüm\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]",
+        "[\"bölümle\",\"VERB\",[[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölümle\",\"VERB\",[[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"bölümle\",\"VERB\",[[\"PART_AOR\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölümle\",\"VERB\",[[\"PART_AOR\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.517/8",
+      "raw": "bölümler",
+      "groups": [
+        "coordination"
+      ],
+      "excerpt": "birimler ( birincil bölümler veya mantıksal sürücüler",
+      "p15": "bölüm+Noun+A3pl+Pnon+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümler",
+        "key": "[\"bölüm\",\"NOUN\",[[\"NUMBER_PL\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          222967
+        ],
+        "surfaces": [
+          "bölüm",
+          "ler"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölü\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"COP_PRESENT\",\"VERB\"],[\"AGR_3_PLUR\",\"-\"]],\"VERB\"]",
+        "[\"bölüm\",\"NOUN\",[[\"COP_PRESENT\",\"VERB\"],[\"AGR_3_PLUR\",\"-\"]],\"VERB\"]",
+        "[\"bölüm\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"]],\"ADJ\"]",
+        "[\"bölüm\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"bölüm\",\"NOUN\",[[\"NUMBER_PL\",\"-\"]],\"NOUN\"]",
+        "[\"bölümle\",\"VERB\",[[\"PART_AOR\",\"ADJ\"]],\"ADJ\"]",
+        "[\"bölümle\",\"VERB\",[[\"PART_AOR\",\"NOUN\"]],\"NOUN\"]",
+        "[\"bölümle\",\"VERB\",[[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.518/12",
+      "raw": "bölümleri",
+      "groups": [
+        "coordination"
+      ],
+      "excerpt": "olan tüm disk bölümleri veya mantıksal sürücüler",
+      "p15": "bölüm+Noun+A3pl+Pnon+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümleri",
+        "key": "[\"bölüm\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          222967,
+          223449
+        ],
+        "surfaces": [
+          "bölüm",
+          "ler",
+          "i"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölüm\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]",
+        "[\"bölümle\",\"VERB\",[[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölümle\",\"VERB\",[[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"bölümle\",\"VERB\",[[\"PART_AOR\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölümle\",\"VERB\",[[\"PART_AOR\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.6140/7",
+      "raw": "bölümleri",
+      "groups": [
+        "coordination"
+      ],
+      "excerpt": "bölümleri , genişletilmiş bölümleri veya mantıksal sürücüleri",
+      "p15": "bölüm+Noun+A3pl+Pnon+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bölümleri",
+        "key": "[\"bölüm\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          104664,
+          222967,
+          223449
+        ],
+        "surfaces": [
+          "bölüm",
+          "ler",
+          "i"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bölüm\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"bölüm\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]",
+        "[\"bölümle\",\"VERB\",[[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölümle\",\"VERB\",[[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"bölümle\",\"VERB\",[[\"PART_AOR\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bölümle\",\"VERB\",[[\"PART_AOR\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.517/9",
+      "raw": "veya",
+      "groups": [],
+      "excerpt": "( birincil bölümler veya mantıksal sürücüler )",
+      "p15": "veya+Conj",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "veya",
+        "key": "[\"veya\",\"CONJ\",[],\"CONJ\"]",
+        "ids": [
+          68442
+        ],
+        "surfaces": [
+          "veya"
+        ]
+      },
+      "candidate_keys": [
+        "[\"veya\",\"CONJ\",[],\"CONJ\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.518/13",
+      "raw": "veya",
+      "groups": [],
+      "excerpt": "tüm disk bölümleri veya mantıksal sürücüler dinamik",
+      "p15": "veya+Conj",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "veya",
+        "key": "[\"veya\",\"CONJ\",[],\"CONJ\"]",
+        "ids": [
+          68442
+        ],
+        "surfaces": [
+          "veya"
+        ]
+      },
+      "candidate_keys": [
+        "[\"veya\",\"CONJ\",[],\"CONJ\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.6140/8",
+      "raw": "veya",
+      "groups": [],
+      "excerpt": ", genişletilmiş bölümleri veya mantıksal sürücüleri içeren",
+      "p15": "veya+Conj",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "veya",
+        "key": "[\"veya\",\"CONJ\",[],\"CONJ\"]",
+        "ids": [
+          68442
+        ],
+        "surfaces": [
+          "veya"
+        ]
+      },
+      "candidate_keys": [
+        "[\"veya\",\"CONJ\",[],\"CONJ\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.473/3",
+      "raw": "önyükleme",
+      "groups": [],
+      "excerpt": "Geçerli sistemi veya önyükleme bölümlerini genişletemezsiniz .",
+      "p15": "önyükle+Verb+Pos^DB+Noun+Inf2+A3sg+Pnon+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "önyükleme",
+        "key": "[\"önyükle\",\"VERB\",[[\"VN_MA\",\"NOUN\"]],\"NOUN\"]",
+        "ids": [
+          91710,
+          223153
+        ],
+        "surfaces": [
+          "önyükle",
+          "me"
+        ]
+      },
+      "candidate_keys": [
+        "[\"önyükle\",\"VERB\",[[\"POLARITY_NEG\",\"-\"],[\"TAM_IMP\",\"-\"],[\"AGR_2_SING\",\"-\"]],\"VERB\"]",
+        "[\"önyükle\",\"VERB\",[[\"VN_MA\",\"NOUN\"]],\"NOUN\"]",
+        "[\"önyükleme\",\"NOUN\",[],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.508/3",
+      "raw": "sistem",
+      "groups": [],
+      "excerpt": "Disk önyükleme veya sistem bölümleri içermiyorsa ,",
+      "p15": "sistem+Noun+A3sg+Pnon+Nom",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "sistem",
+        "key": "[\"sistem\",\"NOUN\",[],\"NOUN\"]",
+        "ids": [
+          52896
+        ],
+        "surfaces": [
+          "sistem"
+        ]
+      },
+      "candidate_keys": [
+        "[\"sistem\",\"NOUN\",[],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "1.10.31/1",
+      "raw": "o",
+      "groups": [],
+      "excerpt": "Evin o bölümü kimsenin uğradığı",
+      "p15": "o+Det",
+      "origin": "metadata",
+      "source_path": {
+        "word": "o",
+        "key": "[\"o\",\"DET\",[],\"DET\"]",
+        "ids": [
+          38107
+        ],
+        "surfaces": [
+          "o"
+        ]
+      },
+      "candidate_keys": [
+        "[\"o\",\"ADJ\",[],\"ADJ\"]",
+        "[\"o\",\"DET\",[],\"DET\"]",
+        "[\"o\",\"INTJ\",[],\"INTJ\"]",
+        "[\"o\",\"PRON\",[],\"PRON\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "1.15.137/22",
+      "raw": "bu",
+      "groups": [],
+      "excerpt": "doğru dürüst kestiremediği bu bölümü hareketlendirmenin imkansız",
+      "p15": "bu+Det",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bu",
+        "key": "[\"bu\",\"DET\",[],\"DET\"]",
+        "ids": [
+          106512
+        ],
+        "surfaces": [
+          "bu"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bu\",\"DET\",[],\"DET\"]",
+        "[\"bu\",\"PRON\",[],\"PRON\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.129.23/15",
+      "raw": "bu",
+      "groups": [],
+      "excerpt": "olsa gerek , bu bölümü iç sayfalarında",
+      "p15": "bu+Det",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bu",
+        "key": "[\"bu\",\"DET\",[],\"DET\"]",
+        "ids": [
+          106512
+        ],
+        "surfaces": [
+          "bu"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bu\",\"DET\",[],\"DET\"]",
+        "[\"bu\",\"PRON\",[],\"PRON\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "1.10.31/3",
+      "raw": "kimsenin",
+      "groups": [],
+      "excerpt": "Evin o bölümü kimsenin uğradığı bir yer",
+      "p15": "kimse+Noun+A3sg+Pnon+Gen",
+      "origin": "metadata",
+      "source_path": {
+        "word": "kimsenin",
+        "key": "[\"kimse\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          20324,
+          223548
+        ],
+        "surfaces": [
+          "kimse",
+          "nin"
+        ]
+      },
+      "candidate_keys": [
+        "[\"kimse\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"kimse\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"kimse\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+        "[\"kimse\",\"PRON\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"PRON\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "1.15.137/24",
+      "raw": "hareketlendirmenin",
+      "groups": [],
+      "excerpt": "kestiremediği bu bölümü hareketlendirmenin imkansız derecede zor",
+      "p15": "hareket+Noun+A3sg+Pnon+Nom^DB+Verb+Acquire^DB+Verb+Caus+Pos^DB+Noun+Inf2+A3sg+Pnon+Gen",
+      "origin": "metadata",
+      "source_path": {
+        "word": "hareketlendirmenin",
+        "key": "[\"hareket\",\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"VOICE_CAUS\",\"VERB\"],[\"VN_MA\",\"NOUN\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          220941,
+          223575,
+          223021,
+          223153,
+          223548
+        ],
+        "surfaces": [
+          "hareket",
+          "len",
+          "dir",
+          "me",
+          "nin"
+        ]
+      },
+      "candidate_keys": [
+        "[\"hareket\",\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"VOICE_CAUS\",\"VERB\"],[\"VN_MA\",\"NOUN\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"hareket\",\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"VOICE_CAUS\",\"VERB\"],[\"VN_MA\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"hareketlen\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"VN_MA\",\"NOUN\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"hareketlen\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"VN_MA\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.129.23/17",
+      "raw": "iç",
+      "groups": [],
+      "excerpt": ", bu bölümü iç sayfalarında gizleyerek vermeyi",
+      "p15": "iç+Adj",
+      "origin": "metadata",
+      "source_path": {
+        "word": "iç",
+        "key": "[\"iç\",\"ADJ\",[],\"ADJ\"]",
+        "ids": [
+          9072
+        ],
+        "surfaces": [
+          "iç"
+        ]
+      },
+      "candidate_keys": [
+        "[\"iç\",\"ADJ\",[],\"ADJ\"]",
+        "[\"iç\",\"NOUN\",[],\"NOUN\"]",
+        "[\"iç\",\"VERB\",[[\"TAM_IMP\",\"-\"],[\"AGR_2_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "gap": null,
+      "focus": false
+    }
+  ],
+  "independent": false,
+  "applied": false
+}

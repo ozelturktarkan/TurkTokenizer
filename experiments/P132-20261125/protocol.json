@@ -1,0 +1,272 @@
+{
+  "id": "P132-SORU-OLAY-ROL-PILOT-IMPLEMENTATION-v1",
+  "date": "2026-11-25",
+  "status": "PREPARING",
+  "authorization": {
+    "plan_preparation": true,
+    "dataset_generation": true,
+    "native_execution": true,
+    "model_inference": false,
+    "training": false,
+    "automatic_followup": false
+  },
+  "objective": "Sorudan çıkarılan rol, eşleşen olay ve seçilen alanı ayrı izlerle değerlendir; açık sahip yokluğu korunurken başka olay/rol kişisine yönelmeyi ölç.",
+  "pilot_type": "İlk pilot tamamen eğitimsiz: tek donmuş P131 N checkpoint, üç SLM koşulu ve bir deterministik okuyucu. Uygulama/çalıştırma bu plan görevine dahil değil.",
+  "frozen": {
+    "p21": true,
+    "p21_lock_sha256": "99ebf5ca4de9cadbabf7e19ca9d0c74a8eed6f9e2091ffbeec96e958d808abda",
+    "id_count": 345127,
+    "a1_a2_a3_unchanged": true,
+    "p119_p128_unchanged": true,
+    "old_results_unchanged": true,
+    "closed_test_access": false,
+    "checkpoint": "V:/TurkTokenizer/Deneyler/P131-20261125/models/N.pt",
+    "checkpoint_sha256": "3c522b3b9a37c11b29f68885f874daf3517e35473f73ac99e765faea95947ac5"
+  },
+  "arms": [
+    {
+      "id": "N",
+      "name": "Mevcut N girdisi",
+      "slm": true,
+      "input": "P131'in değişmemiş yönergesi + ham bağlam + bütün N olay tablosu + soru/seçenekler. Yeni sabit [1,512] düzeninde yeniden ölçülür."
+    },
+    {
+      "id": "R",
+      "name": "Soru rolü açık",
+      "slm": true,
+      "input": "N + yalnız sorudan çıkarılmış istenen_rol. Soru→rol hatası kaydedilir. Cevap, seçilen olay ve üretici referansı verilmez."
+    },
+    {
+      "id": "T",
+      "name": "Rol ve olay açık",
+      "slm": true,
+      "input": "R + seçenek/gold görmeyen eşleyicinin olay ID'si ve UNIQUE/AMBIGUOUS/NO_MATCH/ANALYSIS_UNKNOWN durumu. Tam tablo ve açık yokluk bilgisi korunur; doğru cevap alanı ayrıca kopyalanmaz."
+    },
+    {
+      "id": "D",
+      "name": "Doğrudan alan okuyucu",
+      "slm": false,
+      "input": "T ile aynı hesaplanmış rol/olay; SUBJECT için özne alanı, OVERT_OWNER için açık sahip alanı/durumu okunur. UNKNOWN/çoklu eşleşmede cevap uydurulmaz. Gold hedef kullanan oracle değildir."
+    }
+  ],
+  "shared_instruction": "Yalnız verilen bağlama göre cevapla. Sahibin kimliği açıkça belirtilmiyorsa Belirtilmedi seç. Yanıt olarak yalnız seçenek harfini ver.",
+  "instruction_policy": "P131 çapraz kontrolde kayıp getiren uzun yönerge kullanılmaz; N/R/T aynı eski yönergeyi paylaşır. Ek izler soru satırından hemen önce tek sabit biçimde eklenir. Biçim/ek token etkisi ayrıca belirtilir; saf semantik nedensellik iddiası yok.",
+  "query_contract": {
+    "input": [
+      "raw_question",
+      "frozen_native_token_candidates"
+    ],
+    "forbidden": [
+      "answer",
+      "target_event_reference_only",
+      "reference_role",
+      "choices",
+      "family_id",
+      "generator_people_or_roles"
+    ],
+    "requested_roles": [
+      "SUBJECT",
+      "OVERT_OWNER",
+      "UNKNOWN"
+    ],
+    "grammar": "Kontrollü soru kalıpları: [tamlayan? nesne] kim [etkin geçmiş fiil]? ve [açık özne] kimin [nesne] [etkin geçmiş fiil]? Tek desteklenen kim/kimin; diğer kalıp UNKNOWN. P128 G0 soru çözümleyici değildir; sınırlı yeni tüketici soru ayrıştırıcısı açıkça sürümlenir.",
+    "anchors": [
+      "predicate",
+      "object",
+      "subject_if_owner_question",
+      "explicit_possessor_if_subject_question"
+    ],
+    "candidate_policy": "Önce ham aralık/eşit yüzey; gerekirse donmuş adayların kök+POS+türetim kimliği kümeleriyle çekim farkı eşlemesi. Durum/iyelik çekimleri yalnız karşılaştırma görünümünde ayrılır; özgün aday anahtarları/ID'ler saklanır. İlk/en yüksek puanlı/representative_witness adayı seçilmez. Birden fazla sözlüksel yorum saklanır."
+  },
+  "routing_contract": {
+    "input": [
+      "query_view",
+      "context_evidence",
+      "frozen_candidate_sets"
+    ],
+    "forbidden": [
+      "gold",
+      "choices",
+      "generator_event_identity",
+      "reference_target"
+    ],
+    "required_match": "SUBJECT: fiil+nesne ve soruda açık tamlayan varsa o. OVERT_OWNER: fiil+nesne+soruda açık özne. Yalnız fiil eşleştirmek yasak.",
+    "output": [
+      "requested_role",
+      "question_spans",
+      "anchor_candidate_sets",
+      "matching_event_ids",
+      "routing_state",
+      "selected_event_id_or_null"
+    ],
+    "states": [
+      "UNIQUE",
+      "AMBIGUOUS",
+      "NO_MATCH",
+      "ANALYSIS_UNKNOWN"
+    ],
+    "completeness": "Bütün üç olayın değerlendirilmesi yeterli değilse UNKNOWN; bilinmeyen bir satırı atıp kalan satıra UNIQUE deme. Tüm geçerli yorumlar tek olayda birleşiyorsa UNIQUE; herhangi bir yorumda farklı olay/no-match olasılığı varsa belirsizliği koru. Olay tekilliği tam morfolojik aday tekilliği değildir.",
+    "unsupported": "Aynı tek olay üzerinde farklı kökler aynı kaynak alanını gösterebilir; bunu tam kök kesinliği diye sunma. A1/native envanterinde doğru aday yoksa seçici hatası sayma."
+  },
+  "owner_contract": {
+    "states": [
+      "OVERT_OWNER",
+      "NO_OVERT_OWNER",
+      "ANALYSIS_UNKNOWN"
+    ],
+    "absence_precondition": "P131'deki G0_CONSENSUS + complete enumeration + complete candidate generation + geçerli kaynak aralıkları ve tam yüklem/özne/nesne + possessor=null. Bu koşullar sağlanmıyorsa UNKNOWN.",
+    "preserved_text": "açık sahip belirtilmemiş",
+    "field_scope": "Yalnız seçilen olayın OVERT_OWNER sorusunda Belirtilmedi cevabına dönüşür. SUBJECT sorusu bu durumdan bağımsız seçilen olayın öznesini okur.",
+    "abstention": "D belirsiz/çoklu/eksik eşleşmede çekimser kalır; Belirtilmedi'ye dönüştürmez. Ana paydadan çıkarılmaz; kapsam, yanlış cevap ve çekimserlik birlikte raporlanır.",
+    "option_mapping": "D önce kaynak alanını seçer, sonra seçeneklere eşler. Açık sahibi normal biçime eşlerken ham kaynak ve bütün mevcut aday kimlikleri korunur; yalnız bir seçenek desteklenirse cevap verir. Çoklu destek/hiç destek yoksa OPTION_AMBIGUOUS/UNMAPPED; ilk witness/gold ile çözme."
+  },
+  "data": {
+    "reference_status": "AGENT_SYNTHETIC_DRAFT_NOT_HUMAN_GOLD",
+    "dev": {
+      "families": 16,
+      "variants_per_family": 4,
+      "questions_per_variant": 2,
+      "questions": 128,
+      "slm_scoring": false
+    },
+    "new_assessment": {
+      "families": 32,
+      "variants_per_family": 4,
+      "questions_per_variant": 2,
+      "questions": 256,
+      "owner_present": 64,
+      "owner_absent": 64,
+      "subject": 128
+    },
+    "old_regression": {
+      "source": "P131 assessment",
+      "questions": 512,
+      "role": "Görülmüş geliştirme/regresyon; yeni sabit geometriyle N/R/T/D aynı 512 soru. Eski sayılar yeni baseline yerine kullanılamaz."
+    },
+    "contract_fixtures": {
+      "cases": 32,
+      "slm": false,
+      "groups": {
+        "owner_absence_vs_unknown": 8,
+        "question_role_supported_vs_unknown": 8,
+        "routing_ambiguity_and_missing_evidence": 8,
+        "source_and_option_mapping": 8
+      }
+    },
+    "family_graph": "Dört farklı kişi A,B,C,D. Hedef: özne=A,sahip=B; aynı fiilli rakip: özne=B,sahip=C; üçüncü olay: özne=D,sahip=A. Diğer olayın sahibi C ile üçüncü olayın öznesi D farklı. Hedef sahibi B kaldırıldığında B ikinci olayda görünmeye devam eder.",
+    "variants": [
+      "owner_present_order_A",
+      "owner_present_order_B",
+      "owner_absent_order_A",
+      "owner_absent_order_B"
+    ],
+    "orders": "B cümlelerin +1 döngüsel kayması; hedef konumu dengelenir. Altı sözcük sırası split içinde olabildiğince eşit; fark en çok 1 aile.",
+    "patterns": [
+      "aynı fiil/farklı nesne",
+      "aynı nesne/farklı fiil rakibi de olan bağlam"
+    ],
+    "choices": "Dört seçenek. SUBJECT panel 1: A,C,D,Belirtilmedi; panel 2: A,B,D,Belirtilmedi. OWNER panel 1: B,A,C,Belirtilmedi; panel 2: B,A,D,Belirtilmedi. Paneller aileler arasında eşit; aynı aile/rolün dört varyantında aynı sıralama. Doğru harfler split ve soru türünde dengeli.",
+    "balancing": "İki bağlam deseni × iki seçenek paneli DEV'de 4'er, yeni değerlendirmede 8'er aile. Gold harf ve hedef sıra dengesi model çıktısı görülmeden denetlenir.",
+    "splitting": "Kişi kümesi + fiil/nesne çokluğu üzerinden aile ayrımı; bütün sahiplik/sıra/şablon karşıtları aynı split. P129/P131 ve plan örnekleriyle tam bağlam/olay-aile örtüşmesi denetlenir; tek cümle/kök/şablon paylaşımı ayrıca raporlanır.",
+    "exclusions": "Native/router başarısızlığı yüzünden örnek eleme/yenileme yok. Gerçek üretici veri hatası varsa bütün ilgili aileyi düzelt, sürüm/makbuz artır; model cevabına göre seçim yapma.",
+    "freeze": "DEV ile arayüzü hazırla; iz biçimini/kuralları sabitle. Yeni değerlendirme çıktılarını görmeden kaynak/veri makbuzunu mühürle. Yeni değerlendirme ayar, prompt veya eşik seçimi için kullanılmaz."
+  },
+  "runtime": {
+    "physical_shape": [
+      1,
+      512
+    ],
+    "dynamic_padding": false,
+    "batching": "Her SLM çağrısı tek soru, tek batch elemanı; dinamik batching/paketleme yok. Her koşulda aynı sabit soru sırası.",
+    "padding_side": "right",
+    "pad_token_id": 151643,
+    "attention_mask": "bool; yalnız etkin tokenlar true; pad/EOS kimliği aynı olsa da maske uzunluktan hesaplanır",
+    "position_ids": "(mask.cumsum(-1)-1).clamp_min(0)",
+    "readout": "son etkin token; yalnız A/B/C/D logits",
+    "overflow": "Her girdi model yüklenmeden <=512 olmalı; kırpma/örnek atma/dinamik genişletme yok. Aşarsa yeni sürüm planı, hiçbir model çıktısına bakmadan revize edilir.",
+    "model": "Donmuş Qwen3-0.6B-Base + P131 N LoRA; hiçbir yeni başlık/embedding/eğitim yok.",
+    "precision": "Mevcut BF16 taban / FP32 LoRA; SDPA; TF32 kapalı; cpu_threads=4/inter_op=2; inference_mode ve eval; tüm requires_grad=False.",
+    "versions": {
+      "torch": "2.10.0+cu128",
+      "transformers": "4.57.6",
+      "peft": "0.18.1"
+    },
+    "reproducibility": "16 sabit DEV sentinel, üç SLM koşulunda başlangıç/sonda aynı [1,512] düzeninde: 96 ileri hesap. Cevap ve dört olasılık birebir eşleşmeli; fark varsa teknik sorun kaydı, model/prompt kazancı yorumu yok. Bu geometriyi sabitlemek farklı geometrideki sayısal sorunun kökünü çözmüş sayılmaz.",
+    "identity": "checkpoint/P21/native/tokenizer/input/source hash; GPU, driver, CUDA, kernel, maske/position/batch kimliği kayıtlı. 2.400 ileri hesaplık tek sonlu çalışma; otomatik tekrar/seed taraması yok."
+  },
+  "metrics": {
+    "primary": "T−N yeni 256 soruda uçtan uca doğruluk farkı; aile eşlenmiş bootstrap 10.000, seed 13220261126, %95 aralık. Tek birincil karşılaştırma.",
+    "diagnostics": [
+      "soru rolü exact/UNKNOWN",
+      "olay aday kümesi ve tekil doğru olay",
+      "doğru olayda istenen alanın doğru seçimi",
+      "doğru kaynak alanının seçenekle eşlenmesi",
+      "native/kök envanteri eksikliği ayrı",
+      "tüm paydada doğru/yanlış/çekimser",
+      "sahip var/yok ve özne hata sayıları",
+      "R−N rol ipucu, T−R olay ipucu, D−T model okuyucu farkı betimsel",
+      "düzelen/bozulan/yanlış→başka yanlış ve 9/20 eski sorular",
+      "aile karşıtlarının ortak doğruluğu",
+      "aktif token, fiziksel token, süre/VRAM ve native/eşleyici maliyeti"
+    ],
+    "conditional_warning": "Doğru olaya koşullu alan başarımı tek başına toplam başarı değildir; bütün sorulardaki hata dökümüyle birlikte verilir. UNKNOWN/abstention ana paydadan çıkarılmaz.",
+    "decision": "Teknik sözleşme geçerse T−N pozitif ve %95 alt sınır >0, ayrıca üç alt kümenin hiçbirinde N'ye göre daha fazla hata yoksa ayrı doğrulama için sınırlı ilerleme sinyali. Sağlanmazsa mekanizma tanısı raporlanır; eski +5 puan kuralı değiştirilmez, yeni veride tavan için sonuçtan sonra eşik indirilmez.",
+    "limitations": "32 yeni aile, tek mevcut checkpoint ve kontrollü Türkçe soru kalıpları; bağımsız insan doğruluğu/genel Türkçe/P21 başarısı iddiası yok. Yeni biçimin mevcut N modeline dağılım etkisi açıkça raporlanır."
+  },
+  "proposed_budget": {
+    "training_steps": 0,
+    "new_model_checkpoints": 0,
+    "main_slm_predictions": 2304,
+    "sentinel_predictions": 96,
+    "total_slm_predictions": 2400,
+    "deterministic_scored_questions": 768,
+    "dev_questions": 128,
+    "contract_cases": 32
+  },
+  "not_executed": [
+    "SLM çıkarımı",
+    "eğitim",
+    "kapalı TEST erişimi"
+  ],
+  "model": {
+    "name": "Qwen3-0.6B-Base",
+    "local_path": "V:/TurkTokenizer/Deneyler/hf-runtime-v1/Qwen3-0.6B-Base",
+    "revision": "2dbaa23833ca4f21ecbf38999b27ba8d3cebedde",
+    "weights_sha256_expected": "cd2a512003e2f9f3cd3c32a9c3573f820bb28c940f73c57b1ddaa983d9223eba",
+    "initialization": "P131 N.pt restored in full; same LoRA construction seed retained only for compatibility. No training.",
+    "training_seed": 13111,
+    "lora": {
+      "r": 8,
+      "alpha": 16,
+      "dropout": 0,
+      "target_modules": [
+        "q_proj",
+        "v_proj"
+      ],
+      "dtype": "FP32",
+      "expected_trainable_parameters": 1146880
+    },
+    "base_dtype": "BF16",
+    "base_frozen": true,
+    "new_embedding_adapter": false,
+    "auxiliary_head": false,
+    "tokenizer_changes": false,
+    "loss": "No loss/optimizer/backward; inference only after a future explicit --infer action.",
+    "parameters_validation": "Uygulamada bütün kollarda aynı aktif LoRA parametre sayısı ve başlangıç hash'i doğrulanmalı."
+  },
+  "implementation": {
+    "plan_sha256": "00f8c0261745e8041d148f5c16a6b268a9d9f67ce5814fafe647a5421c646421",
+    "generator_seed": 13220261125,
+    "tokenizers_version": "0.22.2",
+    "user_request": "Prepare dataset, query-event matcher and N/R/T/D package; data/code checks only; no SLM inference or training.",
+    "current_authorization": "Preparation only; --infer is a future explicit user action, never invoked by preparation/check/status.",
+    "candidate_scope": "Separate bounded consumer classification mirrors frozen G0 terminal patterns; no score/witness selection; original keys retained.",
+    "pattern2_semantics": {
+      "oku": "al",
+      "aç": "sil",
+      "al": "sil",
+      "sil": "oku for yazı; al for resim/tahta; çizgi not a shared target in pattern 2"
+    },
+    "full_assessment_performance_not_used_for_tuning": true
+  }
+}

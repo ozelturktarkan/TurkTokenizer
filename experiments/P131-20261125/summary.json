@@ -1,0 +1,257 @@
+{
+  "status": "COMPLETE",
+  "stage": "P131",
+  "identity": {
+    "sources": {
+      "protocol.json": "b67cd29b37df07790aebb53fdc80a6d633d0e864e4ed0da81d007ef7d575165d",
+      "README.txt": "4df095c248179f5a5bb28b25339aac80f37f432bd814eb046640c6ae8856b054",
+      "BASLAT.cmd": "b16fe3d73eb08ae0e40eb6c91e971e50431855852abba3b9fd8a5c4d5090eeff",
+      "DURDUR.cmd": "2430bd76d5332f7eede1e7e9c5bf30d899a6055ba8ee39e759e4785629937e2a",
+      "external-sources.json": "5bc5bce52384e8cb99a03a456e663abc07b436a6bf4ed49e6ad91f19d0938abe",
+      "scripts/check.py": "8dbaaee4e469a89fc361b4b57e90768f48ac8233fc47770e365ce2fe8af08237",
+      "scripts/common.py": "6244886704c1f103f2c897d89d862a6f8170de3d09f04dc43a34ade4c60ccdcd",
+      "scripts/dataset.py": "854212a5d40c5b3e383732eca269fe8ad4acd61a623dce6edfd5b4911c61613e",
+      "scripts/evidence.py": "fe0021d1ea3444af46540f288c4cbd34ef55f566a6dda03114126bcc3c61f27a",
+      "scripts/model.py": "6af1c2cac4406d556ff72ada4ad679e01d39fea8d8f33c1eed430353681fca2b",
+      "scripts/report.py": "9d61a2468bed358a914228b39b30b60c2829f1c8ede26fbb38a00f41cbfd70ff",
+      "scripts/run.py": "b70b12bedf442f49b32da1177dd61abdafceeafcab298781ff6abf76426c8ae6",
+      "scripts/startup_tests.py": "1d20227879d525a32a1882747d661ee5ab866fac46edaab6ecd96a9875948438",
+      "scripts/worker.py": "497733fa1ce2afa056e346f4027985951ff90516ac63c23692c16f6da1b36f75"
+    },
+    "data_manifest": "ecf97111ad1a334d24c7ae43a17e5de85eb043aaa7a3045a8d633a62863004df",
+    "external": "5bc5bce52384e8cb99a03a456e663abc07b436a6bf4ed49e6ad91f19d0938abe"
+  },
+  "metrics": {
+    "P": {
+      "owner_present": 0.96875,
+      "owner_absent": 0.9765625,
+      "subject": 0.97265625,
+      "macro": 0.97265625,
+      "overall": 0.97265625,
+      "owner_false_person": 0.0234375,
+      "nll": 0.14615593287931272,
+      "errors": {
+        "owner_present": 4,
+        "owner_absent": 3,
+        "subject": 7
+      }
+    },
+    "E": {
+      "owner_present": 0.9765625,
+      "owner_absent": 0.953125,
+      "subject": 0.9765625,
+      "macro": 0.96875,
+      "overall": 0.970703125,
+      "owner_false_person": 0.046875,
+      "nll": 0.14382664940663248,
+      "errors": {
+        "owner_present": 3,
+        "owner_absent": 6,
+        "subject": 6
+      }
+    },
+    "N": {
+      "owner_present": 0.9921875,
+      "owner_absent": 0.9921875,
+      "subject": 0.953125,
+      "macro": 0.9791666666666666,
+      "overall": 0.97265625,
+      "owner_false_person": 0.0078125,
+      "nll": 0.16809463303216243,
+      "errors": {
+        "owner_present": 1,
+        "owner_absent": 1,
+        "subject": 12
+      }
+    },
+    "X": {
+      "owner_present": 0.953125,
+      "owner_absent": 0.984375,
+      "subject": 0.93359375,
+      "macro": 0.95703125,
+      "overall": 0.951171875,
+      "owner_false_person": 0.015625,
+      "nll": 0.34822387582634184,
+      "errors": {
+        "owner_present": 6,
+        "owner_absent": 2,
+        "subject": 17
+      }
+    }
+  },
+  "comparisons": {
+    "N-E_absent": {
+      "delta": 0.0390625,
+      "ci": [
+        0.0,
+        0.09375
+      ],
+      "confidence_level": 0.975,
+      "clusters": 64,
+      "fixed": 5,
+      "broken": 0
+    },
+    "N-X_macro": {
+      "delta": 0.022135416666666664,
+      "ci": [
+        -0.001302083333333334,
+        0.04817708333333333
+      ],
+      "confidence_level": 0.975,
+      "clusters": 64,
+      "fixed": 16,
+      "broken": 5
+    }
+  },
+  "decision": {
+    "rules": {
+      "absence_gain": false,
+      "binding_gain": false,
+      "plain_gain": false,
+      "explicit_owner_guard": true,
+      "subject_guard": true
+    },
+    "advance_signal": false,
+    "plain_ceiling_limited": true,
+    "single_seed_exploratory": true,
+    "automatic_followup": false
+  },
+  "pairs": {
+    "P": {
+      "owner_counterfactual": {
+        "pairs": 128,
+        "joint_correct": 0.953125
+      },
+      "order": {
+        "owner": {
+          "pairs": 128,
+          "joint_correct": 0.9453125,
+          "same_answer": 0.9453125,
+          "same_wrong_answer": 0.0
+        },
+        "subject": {
+          "pairs": 128,
+          "joint_correct": 0.9453125,
+          "same_answer": 0.9453125,
+          "same_wrong_answer": 0.0
+        }
+      }
+    },
+    "E": {
+      "owner_counterfactual": {
+        "pairs": 128,
+        "joint_correct": 0.9453125
+      },
+      "order": {
+        "owner": {
+          "pairs": 128,
+          "joint_correct": 0.9375,
+          "same_answer": 0.9453125,
+          "same_wrong_answer": 0.0078125
+        },
+        "subject": {
+          "pairs": 128,
+          "joint_correct": 0.953125,
+          "same_answer": 0.953125,
+          "same_wrong_answer": 0.0
+        }
+      }
+    },
+    "N": {
+      "owner_counterfactual": {
+        "pairs": 128,
+        "joint_correct": 0.984375
+      },
+      "order": {
+        "owner": {
+          "pairs": 128,
+          "joint_correct": 0.984375,
+          "same_answer": 0.984375,
+          "same_wrong_answer": 0.0
+        },
+        "subject": {
+          "pairs": 128,
+          "joint_correct": 0.9296875,
+          "same_answer": 0.9453125,
+          "same_wrong_answer": 0.015625
+        }
+      }
+    },
+    "X": {
+      "owner_counterfactual": {
+        "pairs": 128,
+        "joint_correct": 0.953125
+      },
+      "order": {
+        "owner": {
+          "pairs": 128,
+          "joint_correct": 0.9453125,
+          "same_answer": 0.953125,
+          "same_wrong_answer": 0.0078125
+        },
+        "subject": {
+          "pairs": 128,
+          "joint_correct": 0.8828125,
+          "same_answer": 0.8984375,
+          "same_wrong_answer": 0.015625
+        }
+      }
+    }
+  },
+  "costs": {
+    "P": {
+      "train_seconds": 452.20477710000705,
+      "eval_seconds": 32.507047899998724,
+      "mean_active_tokens": 122.359375,
+      "microbatch_median_seconds": 0.1142435499932617,
+      "microbatch_p95_seconds": 0.1738082000083523,
+      "accounted_stage_median_seconds": 0.057415575021877885,
+      "accounted_stage_p95_seconds": 0.08730314502754481,
+      "peak_cuda_bytes": 1383514112,
+      "latency_scope": "Recorded preparation (with its cache state) + per-row share of measured microbatch. Not a synchronous fresh-native single-request latency benchmark."
+    },
+    "E": {
+      "train_seconds": 448.10432250000304,
+      "eval_seconds": 34.13953980000224,
+      "mean_active_tokens": 328.46875,
+      "microbatch_median_seconds": 0.1269371499947738,
+      "microbatch_p95_seconds": 0.18379054999968503,
+      "accounted_stage_median_seconds": 0.09243425003660377,
+      "accounted_stage_p95_seconds": 0.277130604996637,
+      "peak_cuda_bytes": 1417913344,
+      "latency_scope": "Recorded preparation (with its cache state) + per-row share of measured microbatch. Not a synchronous fresh-native single-request latency benchmark."
+    },
+    "N": {
+      "train_seconds": 434.4996322999941,
+      "eval_seconds": 34.56968489999417,
+      "mean_active_tokens": 332.46875,
+      "microbatch_median_seconds": 0.1315900000045076,
+      "microbatch_p95_seconds": 0.18136724997020792,
+      "accounted_stage_median_seconds": 0.08979150000959635,
+      "accounted_stage_p95_seconds": 0.2818189849785995,
+      "peak_cuda_bytes": 1417913344,
+      "latency_scope": "Recorded preparation (with its cache state) + per-row share of measured microbatch. Not a synchronous fresh-native single-request latency benchmark."
+    },
+    "X": {
+      "train_seconds": 385.08931320003467,
+      "eval_seconds": 27.439339000033215,
+      "mean_active_tokens": 332.46875,
+      "microbatch_median_seconds": 0.09920314999180846,
+      "microbatch_p95_seconds": 0.1211707500187913,
+      "accounted_stage_median_seconds": 0.06582042505033314,
+      "accounted_stage_p95_seconds": 0.27408467000350345,
+      "peak_cuda_bytes": 1417913344,
+      "latency_scope": "Recorded preparation (with its cache state) + per-row share of measured microbatch. Not a synchronous fresh-native single-request latency benchmark."
+    }
+  },
+  "data_scope": "Agent-authored synthetic development pilot",
+  "native_coverage": {
+    "OVERT_OWNER": 1440,
+    "NO_OVERT_OWNER": 288
+  },
+  "closed_test_accessed": false,
+  "fixed_seed": 13111,
+  "training_runs": 4,
+  "total_optimizer_steps": 384,
+  "automatic_followup": false
+}

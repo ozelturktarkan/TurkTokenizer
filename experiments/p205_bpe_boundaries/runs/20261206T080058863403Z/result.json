@@ -1,0 +1,1202 @@
+{
+  "source": {
+    "correct": 19522,
+    "words": 23478,
+    "partial_morph": 2,
+    "bpe": 3688,
+    "wrong": 155,
+    "split": 110,
+    "unknown": 3
+  },
+  "cohorts": {
+    "morfoloji_disi": 450,
+    "referans_A1_adaylarinda_yok": 1160,
+    "A3_referansi_secti_A2_retti": 1549,
+    "aday_var_A3_secmedi": 451,
+    "referans_belirsiz": 78
+  },
+  "boundary_status": {
+    "non_morph": 450,
+    "disagree": 829,
+    "internal": 969,
+    "no_candidate": 473,
+    "word_edge": 966,
+    "protected": 1
+  },
+  "totals": {
+    "all": {
+      "word": {
+        "P185 BPE": {
+          "rows": 3688,
+          "tokens": 11845,
+          "single": 477,
+          "assessed": 969,
+          "hits": 700,
+          "intact": 224,
+          "roundtrip_fail": 0,
+          "alignment_fail": 0
+        },
+        "NC-32k": {
+          "rows": 3688,
+          "tokens": 8795,
+          "single": 837,
+          "assessed": 969,
+          "hits": 682,
+          "intact": 245,
+          "roundtrip_fail": 0,
+          "alignment_fail": 0
+        },
+        "Gemma + NC": {
+          "rows": 3688,
+          "tokens": 8320,
+          "single": 930,
+          "assessed": 969,
+          "hits": 668,
+          "intact": 261,
+          "roundtrip_fail": 0,
+          "alignment_fail": 0
+        }
+      },
+      "space": {
+        "P185 BPE": {
+          "rows": 3688,
+          "tokens": 15533,
+          "single": 0,
+          "assessed": 969,
+          "hits": 700,
+          "intact": 224,
+          "roundtrip_fail": 0,
+          "alignment_fail": 0
+        },
+        "NC-32k": {
+          "rows": 3688,
+          "tokens": 7128,
+          "single": 1367,
+          "assessed": 969,
+          "hits": 558,
+          "intact": 457,
+          "roundtrip_fail": 0,
+          "alignment_fail": 0
+        },
+        "Gemma + NC": {
+          "rows": 3688,
+          "tokens": 6740,
+          "single": 1504,
+          "assessed": 969,
+          "hits": 555,
+          "intact": 458,
+          "roundtrip_fail": 0,
+          "alignment_fail": 0
+        }
+      }
+    },
+    "morph": {
+      "word": {
+        "P185 BPE": {
+          "rows": 3238,
+          "tokens": 10687,
+          "single": 346,
+          "assessed": 969,
+          "hits": 700,
+          "intact": 224,
+          "roundtrip_fail": 0,
+          "alignment_fail": 0
+        },
+        "NC-32k": {
+          "rows": 3238,
+          "tokens": 8076,
+          "single": 551,
+          "assessed": 969,
+          "hits": 682,
+          "intact": 245,
+          "roundtrip_fail": 0,
+          "alignment_fail": 0
+        },
+        "Gemma + NC": {
+          "rows": 3238,
+          "tokens": 7607,
+          "single": 644,
+          "assessed": 969,
+          "hits": 668,
+          "intact": 261,
+          "roundtrip_fail": 0,
+          "alignment_fail": 0
+        }
+      },
+      "space": {
+        "P185 BPE": {
+          "rows": 3238,
+          "tokens": 13925,
+          "single": 0,
+          "assessed": 969,
+          "hits": 700,
+          "intact": 224,
+          "roundtrip_fail": 0,
+          "alignment_fail": 0
+        },
+        "NC-32k": {
+          "rows": 3238,
+          "tokens": 6410,
+          "single": 1081,
+          "assessed": 969,
+          "hits": 558,
+          "intact": 457,
+          "roundtrip_fail": 0,
+          "alignment_fail": 0
+        },
+        "Gemma + NC": {
+          "rows": 3238,
+          "tokens": 6028,
+          "single": 1218,
+          "assessed": 969,
+          "hits": 555,
+          "intact": 458,
+          "roundtrip_fail": 0,
+          "alignment_fail": 0
+        }
+      }
+    },
+    "eligible": {
+      "word": {
+        "P185 BPE": {
+          "rows": 969,
+          "tokens": 3452,
+          "single": 2,
+          "assessed": 969,
+          "hits": 700,
+          "intact": 224,
+          "roundtrip_fail": 0,
+          "alignment_fail": 0
+        },
+        "NC-32k": {
+          "rows": 969,
+          "tokens": 2741,
+          "single": 6,
+          "assessed": 969,
+          "hits": 682,
+          "intact": 245,
+          "roundtrip_fail": 0,
+          "alignment_fail": 0
+        },
+        "Gemma + NC": {
+          "rows": 969,
+          "tokens": 2663,
+          "single": 8,
+          "assessed": 969,
+          "hits": 668,
+          "intact": 261,
+          "roundtrip_fail": 0,
+          "alignment_fail": 0
+        }
+      },
+      "space": {
+        "P185 BPE": {
+          "rows": 969,
+          "tokens": 4421,
+          "single": 0,
+          "assessed": 969,
+          "hits": 700,
+          "intact": 224,
+          "roundtrip_fail": 0,
+          "alignment_fail": 0
+        },
+        "NC-32k": {
+          "rows": 969,
+          "tokens": 2080,
+          "single": 169,
+          "assessed": 969,
+          "hits": 558,
+          "intact": 457,
+          "roundtrip_fail": 0,
+          "alignment_fail": 0
+        },
+        "Gemma + NC": {
+          "rows": 969,
+          "tokens": 2044,
+          "single": 174,
+          "assessed": 969,
+          "hits": 555,
+          "intact": 458,
+          "roundtrip_fail": 0,
+          "alignment_fail": 0
+        }
+      }
+    },
+    "multi": {
+      "word": {
+        "P185 BPE": {
+          "rows": 855,
+          "tokens": 3041,
+          "single": 2,
+          "assessed": 855,
+          "hits": 611,
+          "intact": 201,
+          "roundtrip_fail": 0,
+          "alignment_fail": 0
+        },
+        "NC-32k": {
+          "rows": 855,
+          "tokens": 2415,
+          "single": 4,
+          "assessed": 855,
+          "hits": 599,
+          "intact": 217,
+          "roundtrip_fail": 0,
+          "alignment_fail": 0
+        },
+        "Gemma + NC": {
+          "rows": 855,
+          "tokens": 2349,
+          "single": 6,
+          "assessed": 855,
+          "hits": 588,
+          "intact": 232,
+          "roundtrip_fail": 0,
+          "alignment_fail": 0
+        }
+      },
+      "space": {
+        "P185 BPE": {
+          "rows": 855,
+          "tokens": 3896,
+          "single": 0,
+          "assessed": 855,
+          "hits": 611,
+          "intact": 201,
+          "roundtrip_fail": 0,
+          "alignment_fail": 0
+        },
+        "NC-32k": {
+          "rows": 855,
+          "tokens": 1827,
+          "single": 150,
+          "assessed": 855,
+          "hits": 484,
+          "intact": 396,
+          "roundtrip_fail": 0,
+          "alignment_fail": 0
+        },
+        "Gemma + NC": {
+          "rows": 855,
+          "tokens": 1796,
+          "single": 155,
+          "assessed": 855,
+          "hits": 482,
+          "intact": 397,
+          "roundtrip_fail": 0,
+          "alignment_fail": 0
+        }
+      }
+    },
+    "unique": {
+      "word": {
+        "P185 BPE": {
+          "rows": 114,
+          "tokens": 411,
+          "single": 0,
+          "assessed": 114,
+          "hits": 89,
+          "intact": 23,
+          "roundtrip_fail": 0,
+          "alignment_fail": 0
+        },
+        "NC-32k": {
+          "rows": 114,
+          "tokens": 326,
+          "single": 2,
+          "assessed": 114,
+          "hits": 83,
+          "intact": 28,
+          "roundtrip_fail": 0,
+          "alignment_fail": 0
+        },
+        "Gemma + NC": {
+          "rows": 114,
+          "tokens": 314,
+          "single": 2,
+          "assessed": 114,
+          "hits": 80,
+          "intact": 29,
+          "roundtrip_fail": 0,
+          "alignment_fail": 0
+        }
+      },
+      "space": {
+        "P185 BPE": {
+          "rows": 114,
+          "tokens": 525,
+          "single": 0,
+          "assessed": 114,
+          "hits": 89,
+          "intact": 23,
+          "roundtrip_fail": 0,
+          "alignment_fail": 0
+        },
+        "NC-32k": {
+          "rows": 114,
+          "tokens": 253,
+          "single": 19,
+          "assessed": 114,
+          "hits": 74,
+          "intact": 61,
+          "roundtrip_fail": 0,
+          "alignment_fail": 0
+        },
+        "Gemma + NC": {
+          "rows": 114,
+          "tokens": 248,
+          "single": 19,
+          "assessed": 114,
+          "hits": 73,
+          "intact": 61,
+          "roundtrip_fail": 0,
+          "alignment_fail": 0
+        }
+      }
+    },
+    "apostrophe": {
+      "word": {
+        "P185 BPE": {
+          "rows": 16,
+          "tokens": 84,
+          "single": 0,
+          "assessed": 16,
+          "hits": 14,
+          "intact": 2,
+          "roundtrip_fail": 0,
+          "alignment_fail": 0
+        },
+        "NC-32k": {
+          "rows": 16,
+          "tokens": 53,
+          "single": 0,
+          "assessed": 16,
+          "hits": 14,
+          "intact": 5,
+          "roundtrip_fail": 0,
+          "alignment_fail": 0
+        },
+        "Gemma + NC": {
+          "rows": 16,
+          "tokens": 50,
+          "single": 0,
+          "assessed": 16,
+          "hits": 14,
+          "intact": 5,
+          "roundtrip_fail": 0,
+          "alignment_fail": 0
+        }
+      },
+      "space": {
+        "P185 BPE": {
+          "rows": 16,
+          "tokens": 100,
+          "single": 0,
+          "assessed": 16,
+          "hits": 14,
+          "intact": 2,
+          "roundtrip_fail": 0,
+          "alignment_fail": 0
+        },
+        "NC-32k": {
+          "rows": 16,
+          "tokens": 46,
+          "single": 0,
+          "assessed": 16,
+          "hits": 13,
+          "intact": 6,
+          "roundtrip_fail": 0,
+          "alignment_fail": 0
+        },
+        "Gemma + NC": {
+          "rows": 16,
+          "tokens": 46,
+          "single": 0,
+          "assessed": 16,
+          "hits": 13,
+          "intact": 6,
+          "roundtrip_fail": 0,
+          "alignment_fail": 0
+        }
+      }
+    }
+  },
+  "controls": [
+    {
+      "word": "Deniz",
+      "pos": "PROPN",
+      "id": "20710000_82",
+      "document": "IMST:20710000",
+      "text": "[Kaynak metin yerel arşivde]",
+      "start": 46,
+      "end": 51,
+      "expected_id": 336762,
+      "P185": {
+        "key": "[\"deniz\",\"NOUN\",[],\"NOUN\"]",
+        "selected_ids": [
+          173286
+        ],
+        "ids": [
+          173286
+        ],
+        "route": "MORPH",
+        "reason": "P181_PAIRED_ACCEPT",
+        "witness": null
+      },
+      "encodings": {
+        "word": {
+          "P185 BPE": {
+            "ids": [
+              76,
+              276,
+              304
+            ],
+            "pieces": [
+              "44",
+              "656e",
+              "697a"
+            ],
+            "roundtrip": true,
+            "aligned": true,
+            "cuts": [
+              1,
+              3
+            ],
+            "kept": null,
+            "intact": null
+          },
+          "NC-32k": {
+            "ids": [
+              10503
+            ],
+            "pieces": [
+              "44656e697a"
+            ],
+            "roundtrip": true,
+            "aligned": true,
+            "cuts": [],
+            "kept": null,
+            "intact": null
+          },
+          "Gemma + NC": {
+            "ids": [
+              220234
+            ],
+            "pieces": [
+              "44656e697a"
+            ],
+            "roundtrip": true,
+            "aligned": true,
+            "cuts": [],
+            "kept": null,
+            "intact": null
+          }
+        },
+        "space": {
+          "P185 BPE": {
+            "ids": [
+              40,
+              76,
+              276,
+              304
+            ],
+            "pieces": [
+              "20",
+              "44",
+              "656e",
+              "697a"
+            ],
+            "roundtrip": true,
+            "aligned": true,
+            "cuts": [
+              1,
+              2,
+              4
+            ],
+            "kept": null,
+            "intact": null
+          },
+          "NC-32k": {
+            "ids": [
+              3469
+            ],
+            "pieces": [
+              "2044656e697a"
+            ],
+            "roundtrip": true,
+            "aligned": true,
+            "cuts": [],
+            "kept": null,
+            "intact": null
+          },
+          "Gemma + NC": {
+            "ids": [
+              138801
+            ],
+            "pieces": [
+              "2044656e697a"
+            ],
+            "roundtrip": true,
+            "aligned": true,
+            "cuts": [],
+            "kept": null,
+            "intact": null
+          }
+        }
+      }
+    },
+    {
+      "word": "Deniz",
+      "pos": "NOUN",
+      "id": "bio_619",
+      "document": "BOUN:all",
+      "text": "Deniz kıyısı karanlık. Kalkıyoruz.",
+      "start": 0,
+      "end": 5,
+      "expected_id": 173286,
+      "P185": {
+        "key": "[\"deniz\",\"NOUN\",[],\"NOUN\"]",
+        "selected_ids": [
+          173286
+        ],
+        "ids": [
+          173286
+        ],
+        "route": "MORPH",
+        "reason": "P181_PAIRED_ACCEPT",
+        "witness": null
+      },
+      "encodings": {
+        "word": {
+          "P185 BPE": {
+            "ids": [
+              76,
+              276,
+              304
+            ],
+            "pieces": [
+              "44",
+              "656e",
+              "697a"
+            ],
+            "roundtrip": true,
+            "aligned": true,
+            "cuts": [
+              1,
+              3
+            ],
+            "kept": null,
+            "intact": null
+          },
+          "NC-32k": {
+            "ids": [
+              10503
+            ],
+            "pieces": [
+              "44656e697a"
+            ],
+            "roundtrip": true,
+            "aligned": true,
+            "cuts": [],
+            "kept": null,
+            "intact": null
+          },
+          "Gemma + NC": {
+            "ids": [
+              220234
+            ],
+            "pieces": [
+              "44656e697a"
+            ],
+            "roundtrip": true,
+            "aligned": true,
+            "cuts": [],
+            "kept": null,
+            "intact": null
+          }
+        },
+        "space": {
+          "P185 BPE": {
+            "ids": [
+              40,
+              76,
+              276,
+              304
+            ],
+            "pieces": [
+              "20",
+              "44",
+              "656e",
+              "697a"
+            ],
+            "roundtrip": true,
+            "aligned": true,
+            "cuts": [
+              1,
+              2,
+              4
+            ],
+            "kept": null,
+            "intact": null
+          },
+          "NC-32k": {
+            "ids": [
+              3469
+            ],
+            "pieces": [
+              "2044656e697a"
+            ],
+            "roundtrip": true,
+            "aligned": true,
+            "cuts": [],
+            "kept": null,
+            "intact": null
+          },
+          "Gemma + NC": {
+            "ids": [
+              138801
+            ],
+            "pieces": [
+              "2044656e697a"
+            ],
+            "roundtrip": true,
+            "aligned": true,
+            "cuts": [],
+            "kept": null,
+            "intact": null
+          }
+        }
+      }
+    },
+    {
+      "word": "İlham",
+      "pos": "PROPN",
+      "id": "news_1867",
+      "document": "BOUN:all",
+      "text": "İlham Gencer ile bir ikili kurarak okul konserleri veriyorlar.",
+      "start": 0,
+      "end": 5,
+      "expected_id": 199750,
+      "P185": {
+        "key": "[\"ilham\",\"NOUN\",[],\"NOUN\"]",
+        "selected_ids": [
+          10043
+        ],
+        "ids": [
+          10043
+        ],
+        "route": "MORPH",
+        "reason": "P181_PAIRED_ACCEPT",
+        "witness": null
+      },
+      "encodings": {
+        "word": {
+          "P185 BPE": {
+            "ids": [
+              1127,
+              312,
+              117
+            ],
+            "pieces": [
+              "c4b06c",
+              "6861",
+              "6d"
+            ],
+            "roundtrip": true,
+            "aligned": true,
+            "cuts": [
+              3,
+              5
+            ],
+            "kept": null,
+            "intact": null
+          },
+          "NC-32k": {
+            "ids": [
+              3221,
+              3825
+            ],
+            "pieces": [
+              "c4b06c",
+              "68616d"
+            ],
+            "roundtrip": true,
+            "aligned": true,
+            "cuts": [
+              3
+            ],
+            "kept": null,
+            "intact": null
+          },
+          "Gemma + NC": {
+            "ids": [
+              215900,
+              3700
+            ],
+            "pieces": [
+              "c4b06c",
+              "68616d"
+            ],
+            "roundtrip": true,
+            "aligned": true,
+            "cuts": [
+              3
+            ],
+            "kept": null,
+            "intact": null
+          }
+        },
+        "space": {
+          "P185 BPE": {
+            "ids": [
+              40,
+              1127,
+              312,
+              117
+            ],
+            "pieces": [
+              "20",
+              "c4b06c",
+              "6861",
+              "6d"
+            ],
+            "roundtrip": true,
+            "aligned": true,
+            "cuts": [
+              1,
+              4,
+              6
+            ],
+            "kept": null,
+            "intact": null
+          },
+          "NC-32k": {
+            "ids": [
+              1336,
+              3825
+            ],
+            "pieces": [
+              "20c4b06c",
+              "68616d"
+            ],
+            "roundtrip": true,
+            "aligned": true,
+            "cuts": [
+              4
+            ],
+            "kept": null,
+            "intact": null
+          },
+          "Gemma + NC": {
+            "ids": [
+              111096,
+              3700
+            ],
+            "pieces": [
+              "20c4b06c",
+              "68616d"
+            ],
+            "roundtrip": true,
+            "aligned": true,
+            "cuts": [
+              4
+            ],
+            "kept": null,
+            "intact": null
+          }
+        }
+      }
+    },
+    {
+      "word": "İlham",
+      "pos": "NOUN",
+      "id": "news_606",
+      "document": "BOUN:all",
+      "text": "İlham eksikliği yüzünden setten kaçan diğer sinemacılar gibi değil.",
+      "start": 0,
+      "end": 5,
+      "expected_id": 10043,
+      "P185": {
+        "key": "[\"ilham\",\"NOUN\",[],\"NOUN\"]",
+        "selected_ids": [
+          10043
+        ],
+        "ids": [
+          10043
+        ],
+        "route": "MORPH",
+        "reason": "P181_PAIRED_ACCEPT",
+        "witness": null
+      },
+      "encodings": {
+        "word": {
+          "P185 BPE": {
+            "ids": [
+              1127,
+              312,
+              117
+            ],
+            "pieces": [
+              "c4b06c",
+              "6861",
+              "6d"
+            ],
+            "roundtrip": true,
+            "aligned": true,
+            "cuts": [
+              3,
+              5
+            ],
+            "kept": null,
+            "intact": null
+          },
+          "NC-32k": {
+            "ids": [
+              3221,
+              3825
+            ],
+            "pieces": [
+              "c4b06c",
+              "68616d"
+            ],
+            "roundtrip": true,
+            "aligned": true,
+            "cuts": [
+              3
+            ],
+            "kept": null,
+            "intact": null
+          },
+          "Gemma + NC": {
+            "ids": [
+              215900,
+              3700
+            ],
+            "pieces": [
+              "c4b06c",
+              "68616d"
+            ],
+            "roundtrip": true,
+            "aligned": true,
+            "cuts": [
+              3
+            ],
+            "kept": null,
+            "intact": null
+          }
+        },
+        "space": {
+          "P185 BPE": {
+            "ids": [
+              40,
+              1127,
+              312,
+              117
+            ],
+            "pieces": [
+              "20",
+              "c4b06c",
+              "6861",
+              "6d"
+            ],
+            "roundtrip": true,
+            "aligned": true,
+            "cuts": [
+              1,
+              4,
+              6
+            ],
+            "kept": null,
+            "intact": null
+          },
+          "NC-32k": {
+            "ids": [
+              1336,
+              3825
+            ],
+            "pieces": [
+              "20c4b06c",
+              "68616d"
+            ],
+            "roundtrip": true,
+            "aligned": true,
+            "cuts": [
+              4
+            ],
+            "kept": null,
+            "intact": null
+          },
+          "Gemma + NC": {
+            "ids": [
+              111096,
+              3700
+            ],
+            "pieces": [
+              "20c4b06c",
+              "68616d"
+            ],
+            "roundtrip": true,
+            "aligned": true,
+            "cuts": [
+              4
+            ],
+            "kept": null,
+            "intact": null
+          }
+        }
+      }
+    },
+    {
+      "word": "Kaya",
+      "pos": "PROPN",
+      "id": "bio_186",
+      "document": "BOUN:all",
+      "text": "Radyomda Ahmet Kaya, \"Olmasaydı sonumuz böyle\" diyor.",
+      "start": 15,
+      "end": 19,
+      "expected_id": 302321,
+      "P185": {
+        "key": "[\"kaya\",\"NOUN\",[],\"NOUN\"]",
+        "selected_ids": [
+          17242
+        ],
+        "ids": [
+          17242
+        ],
+        "route": "MORPH",
+        "reason": "P181_PAIRED_ACCEPT",
+        "witness": null
+      },
+      "encodings": {
+        "word": {
+          "P185 BPE": {
+            "ids": [
+              643,
+              282
+            ],
+            "pieces": [
+              "4b61",
+              "7961"
+            ],
+            "roundtrip": true,
+            "aligned": true,
+            "cuts": [
+              2
+            ],
+            "kept": null,
+            "intact": null
+          },
+          "NC-32k": {
+            "ids": [
+              106,
+              998
+            ],
+            "pieces": [
+              "4b",
+              "617961"
+            ],
+            "roundtrip": true,
+            "aligned": true,
+            "cuts": [
+              1
+            ],
+            "kept": null,
+            "intact": null
+          },
+          "Gemma + NC": {
+            "ids": [
+              236855,
+              4451
+            ],
+            "pieces": [
+              "4b",
+              "617961"
+            ],
+            "roundtrip": true,
+            "aligned": true,
+            "cuts": [
+              1
+            ],
+            "kept": null,
+            "intact": null
+          }
+        },
+        "space": {
+          "P185 BPE": {
+            "ids": [
+              40,
+              643,
+              282
+            ],
+            "pieces": [
+              "20",
+              "4b61",
+              "7961"
+            ],
+            "roundtrip": true,
+            "aligned": true,
+            "cuts": [
+              1,
+              3
+            ],
+            "kept": null,
+            "intact": null
+          },
+          "NC-32k": {
+            "ids": [
+              8123
+            ],
+            "pieces": [
+              "204b617961"
+            ],
+            "roundtrip": true,
+            "aligned": true,
+            "cuts": [],
+            "kept": null,
+            "intact": null
+          },
+          "Gemma + NC": {
+            "ids": [
+              137178
+            ],
+            "pieces": [
+              "204b617961"
+            ],
+            "roundtrip": true,
+            "aligned": true,
+            "cuts": [],
+            "kept": null,
+            "intact": null
+          }
+        }
+      }
+    },
+    {
+      "word": "Kaya",
+      "pos": "NOUN",
+      "id": "ins_1324",
+      "document": "BOUN:all",
+      "text": "Kaya kırlangıçları, yardımlaşma ve dayanışmada çok ileri gitmişlerdir.",
+      "start": 0,
+      "end": 4,
+      "expected_id": 17242,
+      "P185": {
+        "key": "[\"kaya\",\"NOUN\",[],\"NOUN\"]",
+        "selected_ids": [
+          17242
+        ],
+        "ids": [
+          17242
+        ],
+        "route": "MORPH",
+        "reason": "P181_PAIRED_ACCEPT",
+        "witness": null
+      },
+      "encodings": {
+        "word": {
+          "P185 BPE": {
+            "ids": [
+              643,
+              282
+            ],
+            "pieces": [
+              "4b61",
+              "7961"
+            ],
+            "roundtrip": true,
+            "aligned": true,
+            "cuts": [
+              2
+            ],
+            "kept": null,
+            "intact": null
+          },
+          "NC-32k": {
+            "ids": [
+              106,
+              998
+            ],
+            "pieces": [
+              "4b",
+              "617961"
+            ],
+            "roundtrip": true,
+            "aligned": true,
+            "cuts": [
+              1
+            ],
+            "kept": null,
+            "intact": null
+          },
+          "Gemma + NC": {
+            "ids": [
+              236855,
+              4451
+            ],
+            "pieces": [
+              "4b",
+              "617961"
+            ],
+            "roundtrip": true,
+            "aligned": true,
+            "cuts": [
+              1
+            ],
+            "kept": null,
+            "intact": null
+          }
+        },
+        "space": {
+          "P185 BPE": {
+            "ids": [
+              40,
+              643,
+              282
+            ],
+            "pieces": [
+              "20",
+              "4b61",
+              "7961"
+            ],
+            "roundtrip": true,
+            "aligned": true,
+            "cuts": [
+              1,
+              3
+            ],
+            "kept": null,
+            "intact": null
+          },
+          "NC-32k": {
+            "ids": [
+              8123
+            ],
+            "pieces": [
+              "204b617961"
+            ],
+            "roundtrip": true,
+            "aligned": true,
+            "cuts": [],
+            "kept": null,
+            "intact": null
+          },
+          "Gemma + NC": {
+            "ids": [
+              137178
+            ],
+            "pieces": [
+              "204b617961"
+            ],
+            "roundtrip": true,
+            "aligned": true,
+            "cuts": [],
+            "kept": null,
+            "intact": null
+          }
+        }
+      }
+    }
+  ],
+  "tokenizers_version": "0.21.4",
+  "P185_gate": "P185:68e221038b5d1375b4b2670d79c2df849fe80a632a2a53e0f7685546869f76ea:P184:09fcd83d85a181643c27c6c306255d66dd1e88560d93d842b28789e6a20490ee"
+}

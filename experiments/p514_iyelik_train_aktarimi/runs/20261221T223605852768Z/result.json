@@ -1,0 +1,1220 @@
+{
+  "phase": "P514",
+  "source_run": "20261221T221703690943Z-r1",
+  "checks": [
+    "İkinci tekil",
+    "Üçüncü tekil",
+    "Kişi uyumu ayrı",
+    "Çoğul sahip ayrı",
+    "Birinci tekil ayrı",
+    "Birden çok iyelik",
+    "Etiketsiz",
+    "Eş çift",
+    "Sıra bağımsız",
+    "Tek aday",
+    "Ayrı kök",
+    "Ayrı başlangıç",
+    "Ayrı son",
+    "Ayrı hâl",
+    "Ayrı ara tür",
+    "Olay sırası",
+    "Ayrı çoğulluk",
+    "Kökten doğrudan",
+    "Çoğul ad",
+    "Ön zincir",
+    "Görünüm tam yolun yerini alamaz",
+    "Dış hâl gerekli",
+    "Son tür ad",
+    "Sonraki ki",
+    "İki kök karışmaz",
+    "Tam kaynak",
+    "Tek kişi yolu",
+    "Başka tam yol",
+    "Kaynak yolu eksik",
+    "Desteklenmeyen etiket",
+    "Çift zinciri sınırlı",
+    "Senin",
+    "Onun",
+    "Sizin",
+    "Kendi",
+    "Çoğulda ikinci kişi",
+    "İlk sözcük",
+    "Eski kural erteliyor",
+    "Yeni bağlam ekleniyor",
+    "Yüklem eksik",
+    "Zarf rakibi",
+    "Zamir üstün",
+    "İkinci tekil korunur",
+    "Üçüncü tekil korunur",
+    "İkinci tekil paydası",
+    "İkinci tekil ertelemesi",
+    "İkinci tekilden üçüncüye",
+    "Üçüncü tekilden ikinciye",
+    "Tek taraflı grup",
+    "Boş payda",
+    "Oran"
+  ],
+  "totals": {
+    "tokens": 364498,
+    "excluded": 807,
+    "positions": 363691,
+    "comparable": 299252,
+    "paired": 19248,
+    "main": 16869,
+    "clean": 16006,
+    "traced": 19252,
+    "second": 143,
+    "third": 16726,
+    "second_to_third": 8,
+    "third_to_second": 0,
+    "extra": 10,
+    "extra_wrong": 0,
+    "risk_outside": 1,
+    "blocked": 0,
+    "conflicts": 0,
+    "proposals": 32296,
+    "correct": 28877,
+    "protected_pairs": 1627,
+    "protected_conflicts": 0,
+    "changed_choices": 0
+  },
+  "groups": {
+    "all": {
+      "proximity": {
+        "POSS_2_SING": {
+          "n": 143,
+          "second": 9,
+          "third": 12,
+          "abstain": 122,
+          "decided": 21,
+          "correct": 9,
+          "wrong": 12
+        },
+        "POSS_3_SING": {
+          "n": 16726,
+          "second": 0,
+          "third": 2713,
+          "abstain": 14013,
+          "decided": 2713,
+          "correct": 2713,
+          "wrong": 0
+        }
+      },
+      "previous": {
+        "POSS_2_SING": {
+          "n": 143,
+          "second": 9,
+          "third": 8,
+          "abstain": 126,
+          "decided": 17,
+          "correct": 9,
+          "wrong": 8
+        },
+        "POSS_3_SING": {
+          "n": 16726,
+          "second": 0,
+          "third": 1765,
+          "abstain": 14961,
+          "decided": 1765,
+          "correct": 1765,
+          "wrong": 0
+        }
+      },
+      "signal": {
+        "POSS_2_SING": {
+          "n": 143,
+          "second": 0,
+          "third": 0,
+          "abstain": 143,
+          "decided": 0,
+          "correct": 0,
+          "wrong": 0
+        },
+        "POSS_3_SING": {
+          "n": 16726,
+          "second": 0,
+          "third": 33,
+          "abstain": 16693,
+          "decided": 33,
+          "correct": 33,
+          "wrong": 0
+        }
+      },
+      "person": {
+        "POSS_2_SING": {
+          "n": 143,
+          "second": 9,
+          "third": 8,
+          "abstain": 126,
+          "decided": 17,
+          "correct": 9,
+          "wrong": 8
+        },
+        "POSS_3_SING": {
+          "n": 16726,
+          "second": 0,
+          "third": 1775,
+          "abstain": 14951,
+          "decided": 1775,
+          "correct": 1775,
+          "wrong": 0
+        }
+      }
+    },
+    "clean": {
+      "proximity": {
+        "POSS_2_SING": {
+          "n": 134,
+          "second": 9,
+          "third": 12,
+          "abstain": 113,
+          "decided": 21,
+          "correct": 9,
+          "wrong": 12
+        },
+        "POSS_3_SING": {
+          "n": 15872,
+          "second": 0,
+          "third": 2580,
+          "abstain": 13292,
+          "decided": 2580,
+          "correct": 2580,
+          "wrong": 0
+        }
+      },
+      "previous": {
+        "POSS_2_SING": {
+          "n": 134,
+          "second": 9,
+          "third": 8,
+          "abstain": 117,
+          "decided": 17,
+          "correct": 9,
+          "wrong": 8
+        },
+        "POSS_3_SING": {
+          "n": 15872,
+          "second": 0,
+          "third": 1687,
+          "abstain": 14185,
+          "decided": 1687,
+          "correct": 1687,
+          "wrong": 0
+        }
+      },
+      "signal": {
+        "POSS_2_SING": {
+          "n": 134,
+          "second": 0,
+          "third": 0,
+          "abstain": 134,
+          "decided": 0,
+          "correct": 0,
+          "wrong": 0
+        },
+        "POSS_3_SING": {
+          "n": 15872,
+          "second": 0,
+          "third": 32,
+          "abstain": 15840,
+          "decided": 32,
+          "correct": 32,
+          "wrong": 0
+        }
+      },
+      "person": {
+        "POSS_2_SING": {
+          "n": 134,
+          "second": 9,
+          "third": 8,
+          "abstain": 117,
+          "decided": 17,
+          "correct": 9,
+          "wrong": 8
+        },
+        "POSS_3_SING": {
+          "n": 15872,
+          "second": 0,
+          "third": 1697,
+          "abstain": 14175,
+          "decided": 1697,
+          "correct": 1697,
+          "wrong": 0
+        }
+      }
+    },
+    "protected": {
+      "proximity": {
+        "POSS_2_SING": {
+          "n": 4,
+          "second": 0,
+          "third": 0,
+          "abstain": 4,
+          "decided": 0,
+          "correct": 0,
+          "wrong": 0
+        },
+        "POSS_3_SING": {
+          "n": 1623,
+          "second": 0,
+          "third": 262,
+          "abstain": 1361,
+          "decided": 262,
+          "correct": 262,
+          "wrong": 0
+        }
+      },
+      "previous": {
+        "POSS_2_SING": {
+          "n": 4,
+          "second": 0,
+          "third": 0,
+          "abstain": 4,
+          "decided": 0,
+          "correct": 0,
+          "wrong": 0
+        },
+        "POSS_3_SING": {
+          "n": 1623,
+          "second": 0,
+          "third": 165,
+          "abstain": 1458,
+          "decided": 165,
+          "correct": 165,
+          "wrong": 0
+        }
+      },
+      "signal": {
+        "POSS_2_SING": {
+          "n": 4,
+          "second": 0,
+          "third": 0,
+          "abstain": 4,
+          "decided": 0,
+          "correct": 0,
+          "wrong": 0
+        },
+        "POSS_3_SING": {
+          "n": 1623,
+          "second": 0,
+          "third": 1,
+          "abstain": 1622,
+          "decided": 1,
+          "correct": 1,
+          "wrong": 0
+        }
+      },
+      "person": {
+        "POSS_2_SING": {
+          "n": 4,
+          "second": 0,
+          "third": 0,
+          "abstain": 4,
+          "decided": 0,
+          "correct": 0,
+          "wrong": 0
+        },
+        "POSS_3_SING": {
+          "n": 1623,
+          "second": 0,
+          "third": 165,
+          "abstain": 1458,
+          "decided": 165,
+          "correct": 165,
+          "wrong": 0
+        }
+      }
+    },
+    "scope": {
+      "diğer zincir": {
+        "proximity": {
+          "POSS_2_SING": {
+            "n": 68,
+            "second": 1,
+            "third": 2,
+            "abstain": 65,
+            "decided": 3,
+            "correct": 1,
+            "wrong": 2
+          },
+          "POSS_3_SING": {
+            "n": 3235,
+            "second": 0,
+            "third": 306,
+            "abstain": 2929,
+            "decided": 306,
+            "correct": 306,
+            "wrong": 0
+          }
+        },
+        "previous": {
+          "POSS_2_SING": {
+            "n": 68,
+            "second": 1,
+            "third": 1,
+            "abstain": 66,
+            "decided": 2,
+            "correct": 1,
+            "wrong": 1
+          },
+          "POSS_3_SING": {
+            "n": 3235,
+            "second": 0,
+            "third": 234,
+            "abstain": 3001,
+            "decided": 234,
+            "correct": 234,
+            "wrong": 0
+          }
+        },
+        "signal": {
+          "POSS_2_SING": {
+            "n": 68,
+            "second": 0,
+            "third": 0,
+            "abstain": 68,
+            "decided": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "POSS_3_SING": {
+            "n": 3235,
+            "second": 0,
+            "third": 4,
+            "abstain": 3231,
+            "decided": 4,
+            "correct": 4,
+            "wrong": 0
+          }
+        },
+        "person": {
+          "POSS_2_SING": {
+            "n": 68,
+            "second": 1,
+            "third": 1,
+            "abstain": 66,
+            "decided": 2,
+            "correct": 1,
+            "wrong": 1
+          },
+          "POSS_3_SING": {
+            "n": 3235,
+            "second": 0,
+            "third": 235,
+            "abstain": 3000,
+            "decided": 235,
+            "correct": 235,
+            "wrong": 0
+          }
+        }
+      },
+      "doğrudan": {
+        "proximity": {
+          "POSS_2_SING": {
+            "n": 67,
+            "second": 7,
+            "third": 8,
+            "abstain": 52,
+            "decided": 15,
+            "correct": 7,
+            "wrong": 8
+          },
+          "POSS_3_SING": {
+            "n": 10335,
+            "second": 0,
+            "third": 2043,
+            "abstain": 8292,
+            "decided": 2043,
+            "correct": 2043,
+            "wrong": 0
+          }
+        },
+        "previous": {
+          "POSS_2_SING": {
+            "n": 67,
+            "second": 7,
+            "third": 5,
+            "abstain": 55,
+            "decided": 12,
+            "correct": 7,
+            "wrong": 5
+          },
+          "POSS_3_SING": {
+            "n": 10335,
+            "second": 0,
+            "third": 1276,
+            "abstain": 9059,
+            "decided": 1276,
+            "correct": 1276,
+            "wrong": 0
+          }
+        },
+        "signal": {
+          "POSS_2_SING": {
+            "n": 67,
+            "second": 0,
+            "third": 0,
+            "abstain": 67,
+            "decided": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "POSS_3_SING": {
+            "n": 10335,
+            "second": 0,
+            "third": 25,
+            "abstain": 10310,
+            "decided": 25,
+            "correct": 25,
+            "wrong": 0
+          }
+        },
+        "person": {
+          "POSS_2_SING": {
+            "n": 67,
+            "second": 7,
+            "third": 5,
+            "abstain": 55,
+            "decided": 12,
+            "correct": 7,
+            "wrong": 5
+          },
+          "POSS_3_SING": {
+            "n": 10335,
+            "second": 0,
+            "third": 1284,
+            "abstain": 9051,
+            "decided": 1284,
+            "correct": 1284,
+            "wrong": 0
+          }
+        }
+      },
+      "çoğul": {
+        "proximity": {
+          "POSS_2_SING": {
+            "n": 8,
+            "second": 1,
+            "third": 2,
+            "abstain": 5,
+            "decided": 3,
+            "correct": 1,
+            "wrong": 2
+          },
+          "POSS_3_SING": {
+            "n": 3156,
+            "second": 0,
+            "third": 364,
+            "abstain": 2792,
+            "decided": 364,
+            "correct": 364,
+            "wrong": 0
+          }
+        },
+        "previous": {
+          "POSS_2_SING": {
+            "n": 8,
+            "second": 1,
+            "third": 2,
+            "abstain": 5,
+            "decided": 3,
+            "correct": 1,
+            "wrong": 2
+          },
+          "POSS_3_SING": {
+            "n": 3156,
+            "second": 0,
+            "third": 255,
+            "abstain": 2901,
+            "decided": 255,
+            "correct": 255,
+            "wrong": 0
+          }
+        },
+        "signal": {
+          "POSS_2_SING": {
+            "n": 8,
+            "second": 0,
+            "third": 0,
+            "abstain": 8,
+            "decided": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "POSS_3_SING": {
+            "n": 3156,
+            "second": 0,
+            "third": 4,
+            "abstain": 3152,
+            "decided": 4,
+            "correct": 4,
+            "wrong": 0
+          }
+        },
+        "person": {
+          "POSS_2_SING": {
+            "n": 8,
+            "second": 1,
+            "third": 2,
+            "abstain": 5,
+            "decided": 3,
+            "correct": 1,
+            "wrong": 2
+          },
+          "POSS_3_SING": {
+            "n": 3156,
+            "second": 0,
+            "third": 256,
+            "abstain": 2900,
+            "decided": 256,
+            "correct": 256,
+            "wrong": 0
+          }
+        }
+      }
+    },
+    "case": {
+      "CASE_ABL": {
+        "proximity": {
+          "POSS_2_SING": {
+            "n": 35,
+            "second": 1,
+            "third": 3,
+            "abstain": 31,
+            "decided": 4,
+            "correct": 1,
+            "wrong": 3
+          },
+          "POSS_3_SING": {
+            "n": 1496,
+            "second": 0,
+            "third": 199,
+            "abstain": 1297,
+            "decided": 199,
+            "correct": 199,
+            "wrong": 0
+          }
+        },
+        "previous": {
+          "POSS_2_SING": {
+            "n": 35,
+            "second": 1,
+            "third": 2,
+            "abstain": 32,
+            "decided": 3,
+            "correct": 1,
+            "wrong": 2
+          },
+          "POSS_3_SING": {
+            "n": 1496,
+            "second": 0,
+            "third": 142,
+            "abstain": 1354,
+            "decided": 142,
+            "correct": 142,
+            "wrong": 0
+          }
+        },
+        "signal": {
+          "POSS_2_SING": {
+            "n": 35,
+            "second": 0,
+            "third": 0,
+            "abstain": 35,
+            "decided": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "POSS_3_SING": {
+            "n": 1496,
+            "second": 0,
+            "third": 2,
+            "abstain": 1494,
+            "decided": 2,
+            "correct": 2,
+            "wrong": 0
+          }
+        },
+        "person": {
+          "POSS_2_SING": {
+            "n": 35,
+            "second": 1,
+            "third": 2,
+            "abstain": 32,
+            "decided": 3,
+            "correct": 1,
+            "wrong": 2
+          },
+          "POSS_3_SING": {
+            "n": 1496,
+            "second": 0,
+            "third": 142,
+            "abstain": 1354,
+            "decided": 142,
+            "correct": 142,
+            "wrong": 0
+          }
+        }
+      },
+      "CASE_ACC": {
+        "proximity": {
+          "POSS_2_SING": {
+            "n": 53,
+            "second": 3,
+            "third": 8,
+            "abstain": 42,
+            "decided": 11,
+            "correct": 3,
+            "wrong": 8
+          },
+          "POSS_3_SING": {
+            "n": 5759,
+            "second": 0,
+            "third": 914,
+            "abstain": 4845,
+            "decided": 914,
+            "correct": 914,
+            "wrong": 0
+          }
+        },
+        "previous": {
+          "POSS_2_SING": {
+            "n": 53,
+            "second": 3,
+            "third": 6,
+            "abstain": 44,
+            "decided": 9,
+            "correct": 3,
+            "wrong": 6
+          },
+          "POSS_3_SING": {
+            "n": 5759,
+            "second": 0,
+            "third": 724,
+            "abstain": 5035,
+            "decided": 724,
+            "correct": 724,
+            "wrong": 0
+          }
+        },
+        "signal": {
+          "POSS_2_SING": {
+            "n": 53,
+            "second": 0,
+            "third": 0,
+            "abstain": 53,
+            "decided": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "POSS_3_SING": {
+            "n": 5759,
+            "second": 0,
+            "third": 12,
+            "abstain": 5747,
+            "decided": 12,
+            "correct": 12,
+            "wrong": 0
+          }
+        },
+        "person": {
+          "POSS_2_SING": {
+            "n": 53,
+            "second": 3,
+            "third": 6,
+            "abstain": 44,
+            "decided": 9,
+            "correct": 3,
+            "wrong": 6
+          },
+          "POSS_3_SING": {
+            "n": 5759,
+            "second": 0,
+            "third": 725,
+            "abstain": 5034,
+            "decided": 725,
+            "correct": 725,
+            "wrong": 0
+          }
+        }
+      },
+      "CASE_DAT": {
+        "proximity": {
+          "POSS_2_SING": {
+            "n": 11,
+            "second": 2,
+            "third": 0,
+            "abstain": 9,
+            "decided": 2,
+            "correct": 2,
+            "wrong": 0
+          },
+          "POSS_3_SING": {
+            "n": 3340,
+            "second": 0,
+            "third": 707,
+            "abstain": 2633,
+            "decided": 707,
+            "correct": 707,
+            "wrong": 0
+          }
+        },
+        "previous": {
+          "POSS_2_SING": {
+            "n": 11,
+            "second": 2,
+            "third": 0,
+            "abstain": 9,
+            "decided": 2,
+            "correct": 2,
+            "wrong": 0
+          },
+          "POSS_3_SING": {
+            "n": 3340,
+            "second": 0,
+            "third": 404,
+            "abstain": 2936,
+            "decided": 404,
+            "correct": 404,
+            "wrong": 0
+          }
+        },
+        "signal": {
+          "POSS_2_SING": {
+            "n": 11,
+            "second": 0,
+            "third": 0,
+            "abstain": 11,
+            "decided": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "POSS_3_SING": {
+            "n": 3340,
+            "second": 0,
+            "third": 19,
+            "abstain": 3321,
+            "decided": 19,
+            "correct": 19,
+            "wrong": 0
+          }
+        },
+        "person": {
+          "POSS_2_SING": {
+            "n": 11,
+            "second": 2,
+            "third": 0,
+            "abstain": 9,
+            "decided": 2,
+            "correct": 2,
+            "wrong": 0
+          },
+          "POSS_3_SING": {
+            "n": 3340,
+            "second": 0,
+            "third": 413,
+            "abstain": 2927,
+            "decided": 413,
+            "correct": 413,
+            "wrong": 0
+          }
+        }
+      },
+      "CASE_EQU": {
+        "proximity": {
+          "POSS_2_SING": {
+            "n": 5,
+            "second": 0,
+            "third": 0,
+            "abstain": 5,
+            "decided": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "POSS_3_SING": {
+            "n": 21,
+            "second": 0,
+            "third": 2,
+            "abstain": 19,
+            "decided": 2,
+            "correct": 2,
+            "wrong": 0
+          }
+        },
+        "previous": {
+          "POSS_2_SING": {
+            "n": 5,
+            "second": 0,
+            "third": 0,
+            "abstain": 5,
+            "decided": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "POSS_3_SING": {
+            "n": 21,
+            "second": 0,
+            "third": 1,
+            "abstain": 20,
+            "decided": 1,
+            "correct": 1,
+            "wrong": 0
+          }
+        },
+        "signal": {
+          "POSS_2_SING": {
+            "n": 5,
+            "second": 0,
+            "third": 0,
+            "abstain": 5,
+            "decided": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "POSS_3_SING": {
+            "n": 21,
+            "second": 0,
+            "third": 0,
+            "abstain": 21,
+            "decided": 0,
+            "correct": 0,
+            "wrong": 0
+          }
+        },
+        "person": {
+          "POSS_2_SING": {
+            "n": 5,
+            "second": 0,
+            "third": 0,
+            "abstain": 5,
+            "decided": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "POSS_3_SING": {
+            "n": 21,
+            "second": 0,
+            "third": 1,
+            "abstain": 20,
+            "decided": 1,
+            "correct": 1,
+            "wrong": 0
+          }
+        }
+      },
+      "CASE_GEN": {
+        "proximity": {
+          "POSS_2_SING": {
+            "n": 3,
+            "second": 1,
+            "third": 0,
+            "abstain": 2,
+            "decided": 1,
+            "correct": 1,
+            "wrong": 0
+          },
+          "POSS_3_SING": {
+            "n": 1922,
+            "second": 0,
+            "third": 120,
+            "abstain": 1802,
+            "decided": 120,
+            "correct": 120,
+            "wrong": 0
+          }
+        },
+        "previous": {
+          "POSS_2_SING": {
+            "n": 3,
+            "second": 1,
+            "third": 0,
+            "abstain": 2,
+            "decided": 1,
+            "correct": 1,
+            "wrong": 0
+          },
+          "POSS_3_SING": {
+            "n": 1922,
+            "second": 0,
+            "third": 78,
+            "abstain": 1844,
+            "decided": 78,
+            "correct": 78,
+            "wrong": 0
+          }
+        },
+        "signal": {
+          "POSS_2_SING": {
+            "n": 3,
+            "second": 0,
+            "third": 0,
+            "abstain": 3,
+            "decided": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "POSS_3_SING": {
+            "n": 1922,
+            "second": 0,
+            "third": 0,
+            "abstain": 1922,
+            "decided": 0,
+            "correct": 0,
+            "wrong": 0
+          }
+        },
+        "person": {
+          "POSS_2_SING": {
+            "n": 3,
+            "second": 1,
+            "third": 0,
+            "abstain": 2,
+            "decided": 1,
+            "correct": 1,
+            "wrong": 0
+          },
+          "POSS_3_SING": {
+            "n": 1922,
+            "second": 0,
+            "third": 78,
+            "abstain": 1844,
+            "decided": 78,
+            "correct": 78,
+            "wrong": 0
+          }
+        }
+      },
+      "CASE_LOC": {
+        "proximity": {
+          "POSS_2_SING": {
+            "n": 36,
+            "second": 2,
+            "third": 1,
+            "abstain": 33,
+            "decided": 3,
+            "correct": 2,
+            "wrong": 1
+          },
+          "POSS_3_SING": {
+            "n": 4188,
+            "second": 0,
+            "third": 771,
+            "abstain": 3417,
+            "decided": 771,
+            "correct": 771,
+            "wrong": 0
+          }
+        },
+        "previous": {
+          "POSS_2_SING": {
+            "n": 36,
+            "second": 2,
+            "third": 0,
+            "abstain": 34,
+            "decided": 2,
+            "correct": 2,
+            "wrong": 0
+          },
+          "POSS_3_SING": {
+            "n": 4188,
+            "second": 0,
+            "third": 416,
+            "abstain": 3772,
+            "decided": 416,
+            "correct": 416,
+            "wrong": 0
+          }
+        },
+        "signal": {
+          "POSS_2_SING": {
+            "n": 36,
+            "second": 0,
+            "third": 0,
+            "abstain": 36,
+            "decided": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "POSS_3_SING": {
+            "n": 4188,
+            "second": 0,
+            "third": 0,
+            "abstain": 4188,
+            "decided": 0,
+            "correct": 0,
+            "wrong": 0
+          }
+        },
+        "person": {
+          "POSS_2_SING": {
+            "n": 36,
+            "second": 2,
+            "third": 0,
+            "abstain": 34,
+            "decided": 2,
+            "correct": 2,
+            "wrong": 0
+          },
+          "POSS_3_SING": {
+            "n": 4188,
+            "second": 0,
+            "third": 416,
+            "abstain": 3772,
+            "decided": 416,
+            "correct": 416,
+            "wrong": 0
+          }
+        }
+      }
+    },
+    "extra": {
+      "virgülle sıralı aynı hâl": {
+        "POSS_2_SING": {
+          "n": 0,
+          "second": 0,
+          "third": 0,
+          "abstain": 0,
+          "decided": 0,
+          "correct": 0,
+          "wrong": 0
+        },
+        "POSS_3_SING": {
+          "n": 2,
+          "second": 0,
+          "third": 2,
+          "abstain": 0,
+          "decided": 2,
+          "correct": 2,
+          "wrong": 0
+        }
+      },
+      "yönelme, ilgeç ve yüklem": {
+        "POSS_2_SING": {
+          "n": 0,
+          "second": 0,
+          "third": 0,
+          "abstain": 0,
+          "decided": 0,
+          "correct": 0,
+          "wrong": 0
+        },
+        "POSS_3_SING": {
+          "n": 8,
+          "second": 0,
+          "third": 8,
+          "abstain": 0,
+          "decided": 8,
+          "correct": 8,
+          "wrong": 0
+        }
+      }
+    }
+  },
+  "coverage": {
+    "status": {
+      "multiple": 210010,
+      "unique": 77380,
+      "non_word": 58149,
+      "non_morph": 4275,
+      "empty": 4619,
+      "root_gap": 2749,
+      "split": 863,
+      "pos_gap": 4427,
+      "unsupported": 232,
+      "no_label": 861,
+      "path_gap": 874,
+      "boundary": 59
+    },
+    "outside": {
+      "multiple": 209370,
+      "unique": 77346,
+      "non_word": 58149,
+      "non_morph": 4275,
+      "empty": 4619,
+      "root_gap": 2636,
+      "split": 863,
+      "pos_gap": 4408,
+      "unsupported": 232,
+      "no_label": 861,
+      "path_gap": 873,
+      "boundary": 59
+    },
+    "selectors": {
+      "match": 28946,
+      "absent": 1539,
+      "different": 746,
+      "outside": 1154
+    },
+    "filter": {
+      "kalan": 284043,
+      "ortak_cümle": 11152,
+      "tekrar": 4041,
+      "çapraz": 16
+    },
+    "reference": {
+      "POSS_2_SING": {
+        "çift yok": 341,
+        "kaynak yolu eksik": 405,
+        "eş çift": 143,
+        "başka yol": 2,
+        "zincir kapsam dışı": 3,
+        "sınır veya etiket": 1
+      },
+      "POSS_3_SING": {
+        "çift yok": 26232,
+        "zincir kapsam dışı": 1319,
+        "sınır veya etiket": 146,
+        "eş çift": 16726,
+        "kaynak yolu eksik": 1059,
+        "başka yol": 87
+      }
+    },
+    "reference_by_status": {
+      "POSS_2_SING": {
+        "multiple": 423,
+        "empty": 256,
+        "unique": 66,
+        "root_gap": 140,
+        "pos_gap": 9,
+        "split": 1
+      },
+      "POSS_3_SING": {
+        "multiple": 36427,
+        "unique": 7937,
+        "non_morph": 94,
+        "pos_gap": 349,
+        "path_gap": 89,
+        "root_gap": 235,
+        "empty": 386,
+        "split": 6,
+        "unsupported": 46
+      }
+    },
+    "risks": {
+      "eş çift": 8,
+      "kaynak yolu eksik": 1
+    },
+    "extra": {
+      "eş çift": 10,
+      "başka yol": 1
+    },
+    "traces": {
+      "eş çift": 16869,
+      "başka yol": 2093,
+      "zincir kapsam dışı": 136,
+      "kaynak yolu eksik": 150,
+      "sınır veya etiket": 4
+    },
+    "no_pair": 280004,
+    "paired": 19248
+  },
+  "agent_draft": true,
+  "applied": false,
+  "production_changed": false,
+  "training_applied": false,
+  "calibration_applied": false,
+  "sealed_test_used": false,
+  "independent_evaluation": false,
+  "model_scored": false,
+  "labels_changed": false
+}

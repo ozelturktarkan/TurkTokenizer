@@ -1,0 +1,79 @@
+{
+  "id": "P138",
+  "plan": "V:\\TurkTokenizer\\Deneyler\\P138-PLAN-20261126",
+  "model": {
+    "name": "Qwen3-0.6B-Base",
+    "local_path": "V:/TurkTokenizer/Deneyler/hf-runtime-v1/Qwen3-0.6B-Base",
+    "revision": "2dbaa23833ca4f21ecbf38999b27ba8d3cebedde",
+    "weights_sha256_expected": "cd2a512003e2f9f3cd3c32a9c3573f820bb28c940f73c57b1ddaa983d9223eba",
+    "initialization": "P131 N.pt restored in full; same LoRA construction seed retained only for compatibility. No training.",
+    "training_seed": 13111,
+    "lora": {
+      "r": 8,
+      "alpha": 16,
+      "dropout": 0,
+      "target_modules": [
+        "q_proj",
+        "v_proj"
+      ],
+      "dtype": "FP32",
+      "expected_trainable_parameters": 1146880
+    },
+    "base_dtype": "BF16",
+    "base_frozen": true,
+    "new_embedding_adapter": false,
+    "auxiliary_head": false,
+    "tokenizer_changes": false,
+    "loss": "No loss/optimizer/backward; inference only after a future explicit --infer action.",
+    "parameters_validation": "Uygulamada bütün kollarda aynı aktif LoRA parametre sayısı ve başlangıç hash'i doğrulanmalı.",
+    "checkpoint": "V:/TurkTokenizer/Deneyler/P131-20261125/models/N.pt",
+    "checkpoint_sha256": "3c522b3b9a37c11b29f68885f874daf3517e35473f73ac99e765faea95947ac5",
+    "base": "Qwen3-0.6B-Base",
+    "weights": "Same existing N LoRA for all inputs; no new weights, labels, embeddings, head, optimizer or calibration."
+  },
+  "frozen": {
+    "p21_lock_sha256": "99ebf5ca4de9cadbabf7e19ca9d0c74a8eed6f9e2091ffbeec96e958d808abda",
+    "checkpoint": "V:/TurkTokenizer/Deneyler/P131-20261125/models/N.pt",
+    "checkpoint_sha256": "3c522b3b9a37c11b29f68885f874daf3517e35473f73ac99e765faea95947ac5"
+  },
+  "runtime": {
+    "shape": [
+      1,
+      512
+    ],
+    "padding": "right",
+    "pad_token_id": 151643,
+    "mask": "bool, true only for active tokens; preserve active EOS/pad IDs",
+    "position_ids": "(mask.cumsum(-1)-1).clamp_min(0)",
+    "readout": "Original spaced labels [ A, B, C, D], IDs [362,425,356,422]; last active token, first maximum, record ties. Assert manifests, tokenizer and registered readout buffer separately.",
+    "batching": "One question and one arm per call; no dynamic padding, packing or KV reuse.",
+    "precision": "BF16 base, FP32 N LoRA; eval + inference_mode; requires_grad=False; SDPA; TF32 off; CPU 4/inter-op 2.",
+    "versions": {
+      "torch": "2.10.0+cu128",
+      "transformers": "4.57.6",
+      "peft": "0.18.1",
+      "tokenizers": "0.22.2"
+    },
+    "identity": "Checkpoint, P21/native/tokenizer/data/source/shape/mask/position hashes; GPU/driver/CUDA/attention runtime logged; weights unchanged.",
+    "output_label_contract": {
+      "texts": [
+        " A",
+        " B",
+        " C",
+        " D"
+      ],
+      "token_ids": [
+        362,
+        425,
+        356,
+        422
+      ],
+      "source": "P131/P132 frozen manifest"
+    }
+  },
+  "implementation": {
+    "tokenizers_version": "0.22.2"
+  },
+  "schedule": "8 archive controls, then 24 hybrid diagnostics",
+  "training": false
+}

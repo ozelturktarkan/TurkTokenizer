@@ -1,0 +1,98 @@
+{
+  "phase": "P590",
+  "source_run": "20261224T072836897471Z",
+  "reference_run": "20261224T071053730256Z",
+  "pool_run": "20261224T042554030031Z",
+  "base": "genis",
+  "review": "34063b35093507f96362d23b9cdfe91998569201b3bed5f745a1606a26427a1d",
+  "arms": [
+    "dar",
+    "genis"
+  ],
+  "primary": "dar",
+  "comparison": "genis",
+  "scope": {
+    "positions": 28450,
+    "sentences": 2497,
+    "slots": 28065,
+    "accepted": 23708,
+    "aligned": 23706,
+    "unaligned": 2,
+    "focus": 13,
+    "focus_sentences": 13,
+    "focus_dev": 11,
+    "focus_p225": 2,
+    "candidates": 132,
+    "sequences": 78,
+    "shared_rival": 7,
+    "comparison": 2,
+    "comparison_candidates": 6,
+    "all_candidates": 73014,
+    "ambiguous": 16392
+  },
+  "baseline": {
+    "correct": 22224,
+    "wrong": 185,
+    "bpe": 4634,
+    "unknown": 1297,
+    "split": 110
+  },
+  "protections": {
+    "correct": 22224,
+    "gains": 19,
+    "prior41": 41,
+    "recovered": 1,
+    "blocks": 27,
+    "history": 489,
+    "comparison": 2,
+    "remaining": 49,
+    "gaps": 98,
+    "shared": 12,
+    "multiple": 9,
+    "repeats": 4
+  },
+  "groups": {
+    "supported": 2,
+    "deferred": 11,
+    "comparison": 2
+  },
+  "a1_contract_id": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "models": {
+    "P185": {
+      "a1": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+      "a3": "P181C:P21:66f32acc629b41b43dbc90b20c92fa09c587fcff06f368c90c9bbebe6173112b:90af1a6da18ec6e570263106f5c5e0d17b7d6bbbd2474511266991d1c76f71c6:294cac0e56c43242fbd0f9faf446f0a87a74d5300ac05a12d2fe540cd6649e81:0fbc653fe42f2689968f9694a69ed149caca489f18bd375d2351c61f749b9ae8:ce380cab054137985c3ec75ba67c2cf0d253d1c162379ee057ce1c12ec7d79b8:540ec3b4348f9fceaeb3e1f7f738ac2974da6d9527da5f017edefa4b77427f41:isaret",
+      "a2": "P185:68e221038b5d1375b4b2670d79c2df849fe80a632a2a53e0f7685546869f76ea:P184:09fcd83d85a181643c27c6c306255d66dd1e88560d93d842b28789e6a20490ee"
+    },
+    "A": {
+      "a1": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+      "a2": "P562:A:6e485f6da29417a2b6a7723e028e778368ff116091962ccc578b9f85ac5c45f5",
+      "a3": "P561:A:b568bc0e3f67e06058f10c74c9edacf512f62567a2d1f97e4111013a028d6a4b"
+    },
+    "B": {
+      "a1": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+      "a2": "P562:B:c8648665fad073fb2926bf347896daef8e68e39baf62124a3351111f87f8f4e4",
+      "a3": "P561:B:036479fdce368fc44681e0723fc5fc70269019c200affad47f92f816a56aa4e8"
+    }
+  },
+  "package": {
+    "__init__.py": "b616e9efb0acc3709bcfdaf79ff8d1a42a8465ede9fd29aa82448f8c57d675d5",
+    "hazirla.py": "2fa39cedc08e37bcd1fec1663e59f3e1e96ce5e79122a320d18ca77f7853228d",
+    "izler.py": "5502db7cff62c0f4756f1bd36c26624bc02eb482cbd6ab3f68a0f81be4c8366b",
+    "kural.py": "98843e4e22e0a2ef9cd62e4a80050872e1d672955775eda8b4da3b028585eea7",
+    "kontrol.py": "95181e8869d7c292409eeb074c6fb580b8ea02009fbe8da0cdfa173d075b791e",
+    "olcum.py": "f4b32e5b3a132fdc2499714a3799ac42aad69f9e542e9abcc4a6df12adf53b32",
+    "rapor.py": "ca425a16894a06d7127bceee49ec9d1d86b46f5d97c9499aefe885fc7137f414",
+    "run.py": "e10b8012afc7563ad2aad4c0841cd1c934cc361cfc8445433947782b641af0f5",
+    "BASLAT.cmd": "210d17036860c9a7c7f376a40608f46e1f305f300d5f44a6a158f5be43def413",
+    "README.md": "a97820226fa7f8ee0ee6a0dc56b432404304501739a4b806c9ad3d8eebd9ce3a"
+  },
+  "runner": "BASLAT.cmd",
+  "experiment_started": false,
+  "training_applied": false,
+  "calibration_applied": false,
+  "production_changed": false,
+  "labels_changed": false,
+  "sealed_test_used": false,
+  "independent_result": false,
+  "shadow_only": true
+}

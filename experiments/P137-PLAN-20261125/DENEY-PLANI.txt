@@ -1,0 +1,29 @@
+P137 | Ressamın şık yeri ve yazar–memur sırası
+25 Kasım 2026 • Kayıtlı cevaplar için eşlenmiş pilot planı
+
+Amaç ve kapsam
+“Resmi kim sildi?” sorusunda SF ve P0G0 tercihinin iki farklı şık düzenlemesine verdiği tepki ölçülecek. Birincil bağlamlar “Sildi ressam resmi.” (VSO) ve “Ressam sildi resmi.” (SVO). P136’daki tahta örnekleri aynı hesap için ayrı bir karşılaştırma bloğu. Dört blok da daha önce görülmüş. P08, P14 ve P06 planı doğuran örneklerdir. Sonuçları bilinen bu örnekler yeniden keşif veya bağımsız doğrulama sayılmaz.
+
+Kaynak ve bütçe
+P136’daki full24 grubunun tamamı kullanılır. Resim ve tahta için ikişer bağlamda 24’er şık sırası vardır. Her sıranın mevcut P131 N modeliyle, aynı soruda alınmış SF ve P0G0 cevabı vardır. 96 sıra × 2 görünüm = 192 arşiv kaydı. Ana analizdeki resim 48 sıra, karşılaştırmadaki tahta 48 sıra. Yeni model, native çözümleme veya eğitim çağrısı gerekmiyor. Seçim puanlara göre filtrelenmez. Hedef, ek veri üretmek yerine kaydedilmiş deneyin karşıtlarını tam saymaktır.
+
+1. VSO | Ressam hangi harfte?
+Bir çiftin iki ucunda Belirtilmedi aynı harfte ve takasa katılmayan kişi aynı harfte kalır. Ressam kendisinden daha erken harfteki yazar veya memurla bir kez yer değiştirir. Yön her zaman sonraki harften önceki harfedir. Örneğin C→A. Böylece A/B, A/C, A/D, B/C, B/D ve C/D konum çiftleri karşılaştırılır. Her harf çiftinde Belirtilmedi için kalan iki yer × yer değiştiren iki kişi = dört eş vardır. Toplam her nesnede 24 eş, her görünümde aynı 24. Tek bir takas iki seçeneği taşıdığı için dört eşin sonuçları yer değiştiren kişiye ve Belirtilmedi harfine göre de gösterilir.
+
+Öncelikli karşılaştırma resimde C→A. Belirtilmedi D’deyken P08→P02 (ressam/yazar) ve P14→diag:C01:VSO:subject:R0 (ressam/memur) bilinen iki eştir. Belirtilmedi B’deyken diğer iki eş aynı yönü sınar. Altı harf çiftinin hiçbiri sonuca göre elenmez. Ayrıca her harf için altı sırada ressam yanıtının sayısı, katı üstünlük ve eşitlik sayısı verilir.
+
+2. SVO | Yalnız çeldiriciler yer değiştirdiğinde ne oluyor?
+Ressam ve Belirtilmedi harfleri sabittir. Kalan iki harfte yazar ile memur takas edilir. İlk uçta yazar harf sırasında memurdan önce, ikinci uçta memur yazardan önce gelir. Dört ressam harfi × kalan üç Belirtilmedi harfi = her nesne için 12 eş. Her eş o bağlamın iki sırasını tam bir kez kullanır. Öncelikli resim hücresi ressam=B, Belirtilmedi=D. P06→P12 çiftinde yalnız A ve C değişir. Diğer 11 hücre ve tahta ayrı gösterilir. Burada ressam ve Belirtilmedi harfi değişmediği için ölçüm doğrudan iki çeldiricinin sıralanmasına aittir.
+
+Korunan bilgiler ve kabul kontrolleri
+Soru, özgün cümle, büyük harf, üç cümlelik kamu bağlamı, seçilen C3 olayı ve donmuş SF yönergesi eş içinde aynıdır. İstenen rol özne, kaynak özne ressam, öznenin durumu VAR. Olay kanıtındaki “açık sahip belirtilmemiş” ifadesi ve Belirtilmedi seçeneği iki görünümde de zorunludur. Sahip yokluğu öznenin belirsizliği anlamına gelmez. Şıklara kişi eklenmez, sözlük/null değerleri ve P21 adayları aynen kullanılır. P0G0’da P136’nın kayıtlı gösterimi kullanılır. İki görünüm arasındaki aktif uzunluk farkı gösterim karşılaştırmasına dahildir.
+Her takasta, her görünümün kendi içinde tam olarak iki şık satırı farklı olmalıdır. Aktif uzunluk, son aktif konum ve soru/şık/cevap başlıklarının token konumları eşit olmalıdır. Kayıtlı [1,512] sağ dolgu ve boşluklu A/B/C/D okuması korunur. Doğru harf seçenek metninden kontrol edilir. Kaynak ya da konum uyuşmazsa etkilenen kimlik ve neden raporlanır.
+
+Puanlama ve okuma kuralı
+Gelecekteki arşiv analizinde her uç için predictions.jsonl içindeki main kaydı (id, arm) ile alınır. Dört ham logit metinlere yeniden eşlenir. Her iki görünümde ressam ve Belirtilmedi logitlerini, m = logit(ressam) − logit(Belirtilmedi) farkını, dört şık arasındaki kazananı, en yüksek puanı paylaşan tüm şıkları ve resmi seçimi kaydet. İlk en yüksek harf kazanır. SF’nin SVO P06’daki eşitliği ayrı işaretlenir. m tek başına dört şık arasındaki doğru cevabı belirlemez.
+Her eş için d_SF = m_SF(sonra) − m_SF(önce), d_P0G0 aynı yönde hesaplanır. d_P0G0 − d_SF, aynı takasa iki görünümün ne kadar farklı tepki verdiğini ölçer. Eşitlikten galibiyete ve eşitlikten kayba geçişleri belirt. SF→P0G0 düzelme/bozulmalarını aynı sırada, takasın yol açtığı düzelme/bozulmaları aynı görünümde say. Ham skor değişirken seçim sabit kalmışsa bu da kaydedilir.
+VSO’da her harf çifti için dört farkın değerlerini, ortalamasını ve işaretlerini ver. Öncelikli C→A etkisi yalnız bir Belirtilmedi konumunda veya tek takas edilen kişide görülüyorsa kapsamı o koşulla sınırla. SVO’da 12 hücrenin her birini göster. Değişen resmi cevap sayısını, pozitif/sıfır/negatif d sayısını ve ortalama mutlak d değerini görünüm başına ver. Ters yönlü değişimler tek bir ortalamada kaybolmasın. Bir gözlem yalnızca puan farkıyla destekleniyorsa cevap değiştiği söylenmez.
+Rapor resim ve tahta için ayrı kalır. Bilinen üç eş ve kalan eşler işaretlenir. Tahta aynı koşulda örüntünün ikinci bir nesnede görülüp görülmediğini gösterir. VSO ve SVO farklı takasları sınar. Aralarındaki fark saf sözdizimi etkisi olarak yorumlanmaz. 72 eş 72 bağımsız örnek değildir. Yeni ailelere genelleme, en iyi şıkkı seçme ve üretime geçiş kararı bu pilotun kapsamı dışındadır.
+
+Plan dosyaları
+ESLESMELER.json iki uçtaki mevcut kimlikleri, takas harflerini, ressam ve Belirtilmedi konumlarını içerir. 48 VSO ve 24 SVO eşi vardır. Her eş SF ve P0G0’da okunacağından 144 görünüm içi karşılaştırma oluşur. PLAN-KONTROL.json kaynak özetlerini ve statik denetim sayımlarını içerir. Plan hazırlanırken sonuç skorları yeniden analiz edilmedi.

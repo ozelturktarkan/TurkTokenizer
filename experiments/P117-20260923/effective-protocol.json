@@ -1,0 +1,13 @@
+{
+  "stage": "P117",
+  "baseline_experiment": "P116-20260923",
+  "created_utc": "2026-09-23T09:01:39.665556+00:00",
+  "hypothesis": "Per-search lazy per-class allowed (rid,mid) lists avoid repeatedly traversing mask-rejected entries without changing actual rule applications.",
+  "scope": "P116 suffix_plan enabled in BOTH primary arms; only new allowed_rules module and cfg branch in search + registration/diagnostic RPC. Same 4MiB/1024cache, rules/candidates/order/budget/scores/IDs/f32 unchanged. No target-crossing cache.",
+  "implementation": "Per-search stack array of Option<ClassPlan>, class mapping from frozen by_class keys; unknown maps to empty slot. Build only on first actually visited class after unchanged PROPN guard. Immutable mask; original by_class and mids order/multiplicity. Logical skipped count added each actual class use. All per-search allocations released on return. suffix_oracle cfg retains original nested loop, independent new-list oracle checks actual optimized path.",
+  "timing": "6 fresh AB/BA baseline/candidate pairs, original84first+3warm;samecompilerflags. baseline=lookup_index+suffix_plan, candidate adds onlyallowed_rules. Profiler/oracle/audit off inprimary. BPE3freshprocesses. NoOScacheflush, nooutlierdeletion. Lazyclass construction/get/drop remains measured.",
+  "decision": "Primary first84 and warmprocessmedian pairedgeometric candidate/baseline,50000bootstrap seed1172026. local gain only if corresponding upper95<1. ready+init+first separate. Bothfirst+warm mustpasscombined. NooverallBPEclaim, no automaticpromotion.",
+  "validation": "2084ID/wire/roundtrip+484fullaudit,396rawlimits/cacheedges; actualoptimizedpath listorder+skippedoracle perclassbuild over2084encode plusnormalraw;256random masks+allfalse/alltrue+unknownclass/reuse/newsearch/duplicateRID. prefixandmaskP116testsretained. Suffix-oracle original loop smoke separate, notclaimedasnewlooporacle. 24primarycache/filter equality vsbaselineandP116; separate profile/auditpair allworkcounters unchanged.",
+  "memory": "NativePID ready/init/first/final/peak;new lists temporary persearch notmodelcache. Diagnostic-only counters for constructors/classes/uses/scannedrows/pairs/logicalskips/peakretainedlistcapacity/buildtime/oraclechecks. Primarystack structestimate excludes audit heapfield; Veccapacityestimate excludesallocator. Diagnostics descriptive notprimaryperformance.",
+  "continuation": "One P117 authorized by latest user; wrapper run, Muhalif review, report then await user. NoautomaticP118."
+}

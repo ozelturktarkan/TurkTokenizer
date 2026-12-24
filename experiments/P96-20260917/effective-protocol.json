@@ -1,0 +1,22 @@
+{
+  "stage": "P96",
+  "baseline": "P95",
+  "created_utc": "2026-09-16T23:17:19.472211+00:00",
+  "hypothesis": "Eliminate transient descriptor String/Vec construction by incremental CRC over borrowed parts, leaving sorting, features and f32 arithmetic unchanged.",
+  "basis": "P94 14-text steady descriptor construction median4.773ms across1439 candidate extractions; only a diagnostic estimate. No speedup assumed.",
+  "changed_sources": [
+    "features.rs"
+  ],
+  "fixed": [
+    "search/rules/candidates",
+    "ranking/weights/numeric/f32",
+    "gate thresholds/calibration",
+    "runtime cache capacity/admission",
+    "all IDs and output reports",
+    "selectedP21"
+  ],
+  "validation": "5037 P87 frozen Unicode/path/error feature oracle vs P95,466439CRC;2084 encode-only/full/ID/wire/roundtrip;484fullaudits;cache limits/eviction;Send+Sync. No closed TEST or new quality claim.",
+  "timing": "3freshprocesses/arm first+20warm early3andlast6separate;84first/repeat3processes;same model/probabilities, serial. First/steady/nativeRSS/private all recorded.",
+  "continuation": "completion-controller-v1/controller.py run ...; actual child exit and valid receipt queue next reasoning turn in this same thread, no interval.",
+  "user_authorization": "Latest user explicitly requested completion-driven sequential optimization; P91 scope approval remains in force."
+}

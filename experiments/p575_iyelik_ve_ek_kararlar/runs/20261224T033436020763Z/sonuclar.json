@@ -1,0 +1,115 @@
+{
+  "phase": "P575",
+  "preparation": "9072e7f64ee00b344842b024547a348f7d5852de5288c5b8848e71882760c0a9",
+  "source_run": "20261224T032430654959Z",
+  "base": "iyelik",
+  "checks": [
+    "P574 · kişi ve yönelme",
+    "P574 · araç hâlinde koru",
+    "P574 · belirleyici yok",
+    "P574 · yanlış kişi",
+    "P574 · tamlayan",
+    "P574 · edilgen",
+    "P574 · ters yön",
+    "P574 · eksik aday",
+    "P574 · aynı aday",
+    "P574 · soru",
+    "P574 · açık baş",
+    "P574 · sınır",
+    "P574 · iyelik ve açıklama",
+    "P574 · paralel",
+    "P574 · aralık yok",
+    "P574 · bağlam yok",
+    "paralel iyelik",
+    "iyelikte aralık yok",
+    "ortak ad yetmez",
+    "eylem adı tekrarı",
+    "eylem adı ayrılma",
+    "farklı kök",
+    "öbek sınırı",
+    "eksik rakip",
+    "zaman",
+    "edilgen",
+    "sıfat yüklemi",
+    "tamlayan",
+    "sağ bağlam yok",
+    "belirleyici",
+    "iyelik tabanı yeniden değiştirilmez",
+    "yönelme"
+  ],
+  "arms": {
+    "temkinli": {
+      "gains": 5,
+      "losses": 0,
+      "spared": 5,
+      "solved": 20,
+      "kept": {
+        "correct": 22036,
+        "blocks": 27,
+        "history": 489,
+        "prior15": 15,
+        "old46": 46,
+        "recovered42": 42,
+        "gaps": 98
+      },
+      "totals": {
+        "correct": 22041,
+        "bpe": 4634,
+        "wrong": 368,
+        "split": 110,
+        "unknown": 1297
+      },
+      "panels": {
+        "DEV": {
+          "gains": 3,
+          "losses": 0
+        },
+        "P225": {
+          "gains": 2,
+          "losses": 0
+        }
+      },
+      "preservation": true
+    },
+    "baglam": {
+      "gains": 7,
+      "losses": 0,
+      "spared": 5,
+      "solved": 22,
+      "kept": {
+        "correct": 22036,
+        "blocks": 27,
+        "history": 489,
+        "prior15": 15,
+        "old46": 46,
+        "recovered42": 42,
+        "gaps": 98
+      },
+      "totals": {
+        "correct": 22043,
+        "bpe": 4634,
+        "wrong": 366,
+        "split": 110,
+        "unknown": 1297
+      },
+      "panels": {
+        "DEV": {
+          "gains": 4,
+          "losses": 0
+        },
+        "P225": {
+          "gains": 3,
+          "losses": 0
+        }
+      },
+      "preservation": true
+    }
+  },
+  "training_applied": false,
+  "calibration_applied": false,
+  "production_changed": false,
+  "labels_changed": false,
+  "sealed_test_used": false,
+  "independent_result": false,
+  "shadow_only": true
+}

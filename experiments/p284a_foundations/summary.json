@@ -1,0 +1,194 @@
+{
+  "phase": "P284A",
+  "archive_only": true,
+  "development_only": true,
+  "agent_draft": true,
+  "training_applied": false,
+  "production_changed": false,
+  "source_changes": 0,
+  "independent_human_review": false,
+  "a1_contract_id": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "source_phases": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "prior_rows": 14320,
+  "archive_contributions": 5055,
+  "previously_indexed": 56,
+  "new_rows": 4999,
+  "combined": 19319,
+  "overlap_by_dataset": {
+    "İç değerlendirme": 16,
+    "TRAIN sınır": 16,
+    "Tarihçe": 24
+  },
+  "p1_contrasts": {
+    "baseline": 9,
+    "circumflex": 14,
+    "pronunciation": 20,
+    "combined": 25
+  },
+  "p3_p4_probes": 15,
+  "shared_p3_p13": 2,
+  "imst": {
+    "p61_residual": 127,
+    "p61_resolved_calib_by_p7": {
+      "NO_COMPATIBLE_NATIVE_OR_VIEW": 36,
+      "VIEW_MATCH_EXISTS_BUT_NO_NATIVE_MATCH": 12,
+      "CORRECT_NATIVE_ALTERNATIVE_EXISTS": 13
+    },
+    "p7_train": 16402,
+    "p7_hard": 1323,
+    "p7_unseparated": 994,
+    "noun_noun": 322,
+    "p7_dev": {
+      "poss/dev": {
+        "fixed": 4,
+        "regressed": 5,
+        "rows": 12
+      },
+      "case/dev": {
+        "fixed": 6,
+        "regressed": 6,
+        "rows": 16
+      },
+      "person/dev": {
+        "fixed": 0,
+        "regressed": 0,
+        "rows": 0
+      },
+      "combined/dev": {
+        "fixed": 6,
+        "regressed": 6,
+        "rows": 17
+      }
+    },
+    "p7_dev_positions": 18,
+    "p7_calib": {
+      "CHOSEN_CORRECT_BUT_REJECTED": 1594,
+      "NO_COMPATIBLE_NATIVE_OR_VIEW": 77,
+      "CORRECT_NATIVE_ALTERNATIVE_EXISTS": 243,
+      "ACCEPTED_CORRECT_PROXY": 98,
+      "UNALIGNED": 5,
+      "NO_ANALYSIS": 37,
+      "REFERENCE_UNRESOLVED": 38,
+      "VIEW_MATCH_EXISTS_BUT_NO_NATIVE_MATCH": 174
+    },
+    "imst_addresses": 3341
+  },
+  "p8_to_p12": {
+    "archived_sample_sentences": 512,
+    "tokens": 5544,
+    "linked_p8_rows": 587,
+    "unknown": 32,
+    "physical_only": 5,
+    "missing_by_stage": {
+      "P8": 550,
+      "P9": 423,
+      "P10": 366,
+      "P11": 309,
+      "P12": 264
+    },
+    "reachable_by_stage": {
+      "P8": 4962,
+      "P9": 5089,
+      "P10": 5146,
+      "P11": 5203,
+      "P12": 5248
+    },
+    "closed_by_stage": {
+      "P9": 127,
+      "P10": 57,
+      "P11": 57,
+      "P12": 45
+    },
+    "p12_closed_by_template": 31,
+    "p12_closed_by_correction": 14,
+    "p12_remaining": {
+      "ROOT_POS_OR_SOURCE_CONVENTION": 79,
+      "NON_ALPHA_OR_OPAQUE": 77,
+      "ROOT_OR_LEXICALIZATION": 20,
+      "NO_ANALYSIS": 73,
+      "FUNCTIONAL_PATH": 14,
+      "UNSUPPORTED_SOURCE": 1
+    }
+  },
+  "p12": {
+    "label_edits": 16,
+    "unchanged_uncertain": 124,
+    "repaired_target_reachable": 15,
+    "templates": 24,
+    "template_occurrences": 962,
+    "template_p21_contrast_rows": 802,
+    "correction_p21_contrast_rows": 4,
+    "templates_by_id": {
+      "P12-LEX-sanatçı": 34,
+      "P12-LEX-oyuncu": 92,
+      "P12-LEX-demirci": 7,
+      "P12-LEX-toplumsal": 12,
+      "P12-LEX-yönetici": 292,
+      "P12-LEX-müdürlük": 19,
+      "P12-LEX-kayıtsız": 4,
+      "P12-LEX-sahiplik": 11,
+      "P12-LEX-tasarımcı": 45,
+      "P12-LEX-uygulama": 273,
+      "P12-LEX-geleneksel": 20,
+      "P12-LEX-tatilci": 2,
+      "P12-LEX-işletmeci": 22,
+      "P12-LEX-turizmci": 5,
+      "P12-LEX-ipekçi": 6,
+      "P12-LEX-futbolcu": 74,
+      "P12-LEX-bedensel": 8,
+      "P12-LEX-köklü": 5,
+      "P12-LEX-gazetecilik": 9,
+      "P12-LEX-eğitimci": 7,
+      "P12-LEX-güreşçi": 6,
+      "P12-LEX-cumhuriyetçi": 2,
+      "P12-LEX-asılsız": 1,
+      "P12-LEX-fotoğrafçı": 6
+    }
+  },
+  "p13": {
+    "review_to_p14": {
+      "EXACT_CONTEXT_CORRECTION": 19,
+      "UNCHANGED_REVIEW": 1,
+      "EXACT_QUARANTINE": 1
+    },
+    "probe_counts": {
+      "P12": {
+        "selected_correct": 8,
+        "accepted_correct": 7,
+        "accepted_mismatch": 5
+      },
+      "P14": {
+        "selected_correct": 8,
+        "accepted_correct": 7,
+        "accepted_mismatch": 5
+      },
+      "P16": {
+        "selected_correct": 8,
+        "accepted_correct": 7,
+        "accepted_mismatch": 5
+      }
+    },
+    "changed_p12_p16": [
+      "P13-BOUNDARY-01",
+      "P13-BOUNDARY-02"
+    ]
+  },
+  "inherited_cards": 28,
+  "new_cards": 8,
+  "proposal_ids": [],
+  "next_scope": "P285_GERI_VOKAL_POSITION_REVIEW"
+}

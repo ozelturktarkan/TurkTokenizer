@@ -1,0 +1,715 @@
+{
+  "phase": "P562",
+  "run": "20261223T201742946363Z",
+  "author": "agent_draft",
+  "review_utc": "2026-12-23T20:24:32.286629+00:00",
+  "models": {
+    "A": "P562:A:6e485f6da29417a2b6a7723e028e778368ff116091962ccc578b9f85ac5c45f5",
+    "B": "P562:B:c8648665fad073fb2926bf347896daef8e68e39baf62124a3351111f87f8f4e4"
+  },
+  "scorers": {
+    "A": "P561:A:b568bc0e3f67e06058f10c74c9edacf512f62567a2d1f97e4111013a028d6a4b",
+    "B": "P561:B:036479fdce368fc44681e0723fc5fc70269019c200affad47f92f816a56aa4e8"
+  },
+  "metrics": {
+    "A": {
+      "tümü": {
+        "n": 4995,
+        "known": 4989,
+        "eligible": 4992,
+        "blocked": 3,
+        "unknown": 6,
+        "correct_accept": 3480,
+        "wrong_accept": 24,
+        "unknown_accept": 2,
+        "accepted": 3506,
+        "correct_rejected": 1201,
+        "unnecessary": 1198,
+        "blocked_correct": 3,
+        "gap": 180,
+        "gap_accept": 10,
+        "a3_mismatch": 128,
+        "wrong_rejected": 284,
+        "unknown_rejected": 4,
+        "bpe": 1489,
+        "split": 0,
+        "ids": 11675,
+        "multi_bpe": 1296,
+        "documents": 17,
+        "agreement": 0.9931506849315068,
+        "coverage": 0.7019019019019019,
+        "correct_share": 0.6975345760673481
+      },
+      "yeni yazım": {
+        "n": 944,
+        "known": 939,
+        "eligible": 943,
+        "blocked": 1,
+        "unknown": 5,
+        "correct_accept": 275,
+        "wrong_accept": 0,
+        "unknown_accept": 2,
+        "accepted": 277,
+        "correct_rejected": 546,
+        "unnecessary": 545,
+        "blocked_correct": 1,
+        "gap": 66,
+        "gap_accept": 0,
+        "a3_mismatch": 52,
+        "wrong_rejected": 118,
+        "unknown_rejected": 3,
+        "bpe": 667,
+        "split": 0,
+        "ids": 3250,
+        "multi_bpe": 665,
+        "documents": 17,
+        "agreement": 1.0,
+        "coverage": 0.2934322033898305,
+        "correct_share": 0.2928647497337593
+      },
+      "yeni kök ve yazım": {
+        "n": 232,
+        "known": 232,
+        "eligible": 232,
+        "blocked": 0,
+        "unknown": 0,
+        "correct_accept": 47,
+        "wrong_accept": 0,
+        "unknown_accept": 0,
+        "accepted": 47,
+        "correct_rejected": 114,
+        "unnecessary": 114,
+        "blocked_correct": 0,
+        "gap": 57,
+        "gap_accept": 0,
+        "a3_mismatch": 14,
+        "wrong_rejected": 71,
+        "unknown_rejected": 0,
+        "bpe": 185,
+        "split": 0,
+        "ids": 771,
+        "multi_bpe": 183,
+        "documents": 17,
+        "agreement": 1.0,
+        "coverage": 0.2025862068965517,
+        "correct_share": 0.2025862068965517
+      },
+      "P561 ile ortak": {
+        "n": 3344,
+        "known": 3344,
+        "eligible": 3341,
+        "blocked": 3,
+        "unknown": 0,
+        "correct_accept": 2544,
+        "wrong_accept": 14,
+        "unknown_accept": 0,
+        "accepted": 2558,
+        "correct_rejected": 672,
+        "unnecessary": 669,
+        "blocked_correct": 3,
+        "gap": 0,
+        "gap_accept": 0,
+        "a3_mismatch": 128,
+        "wrong_rejected": 114,
+        "unknown_rejected": 0,
+        "bpe": 786,
+        "split": 0,
+        "ids": 7671,
+        "multi_bpe": 723,
+        "documents": 17,
+        "agreement": 0.9945269741985927,
+        "coverage": 0.7649521531100478,
+        "correct_share": 0.7607655502392344
+      },
+      "P561 ortak uyuşmazlık": {
+        "n": 126,
+        "known": 126,
+        "eligible": 126,
+        "blocked": 0,
+        "unknown": 0,
+        "correct_accept": 0,
+        "wrong_accept": 14,
+        "unknown_accept": 0,
+        "accepted": 14,
+        "correct_rejected": 0,
+        "unnecessary": 0,
+        "blocked_correct": 0,
+        "gap": 0,
+        "gap_accept": 0,
+        "a3_mismatch": 126,
+        "wrong_rejected": 112,
+        "unknown_rejected": 0,
+        "bpe": 112,
+        "split": 0,
+        "ids": 356,
+        "multi_bpe": 100,
+        "documents": 17,
+        "agreement": 0.0,
+        "coverage": 0.1111111111111111,
+        "correct_share": 0.0
+      },
+      "P561 ortak doğru": {
+        "n": 3214,
+        "known": 3214,
+        "eligible": 3211,
+        "blocked": 3,
+        "unknown": 0,
+        "correct_accept": 2544,
+        "wrong_accept": 0,
+        "unknown_accept": 0,
+        "accepted": 2544,
+        "correct_rejected": 670,
+        "unnecessary": 667,
+        "blocked_correct": 3,
+        "gap": 0,
+        "gap_accept": 0,
+        "a3_mismatch": 0,
+        "wrong_rejected": 0,
+        "unknown_rejected": 0,
+        "bpe": 670,
+        "split": 0,
+        "ids": 7305,
+        "multi_bpe": 619,
+        "documents": 17,
+        "agreement": 1.0,
+        "coverage": 0.791537025513379,
+        "correct_share": 0.791537025513379
+      },
+      "aday eksiği": {
+        "n": 180,
+        "known": 180,
+        "eligible": 180,
+        "blocked": 0,
+        "unknown": 0,
+        "correct_accept": 0,
+        "wrong_accept": 10,
+        "unknown_accept": 0,
+        "accepted": 10,
+        "correct_rejected": 0,
+        "unnecessary": 0,
+        "blocked_correct": 0,
+        "gap": 180,
+        "gap_accept": 10,
+        "a3_mismatch": 0,
+        "wrong_rejected": 170,
+        "unknown_rejected": 0,
+        "bpe": 170,
+        "split": 0,
+        "ids": 536,
+        "multi_bpe": 147,
+        "documents": 17,
+        "agreement": 0.0,
+        "coverage": 0.05555555555555555,
+        "correct_share": 0.0
+      },
+      "belirsiz etiket": {
+        "n": 6,
+        "known": 0,
+        "eligible": 6,
+        "blocked": 0,
+        "unknown": 6,
+        "correct_accept": 0,
+        "wrong_accept": 0,
+        "unknown_accept": 2,
+        "accepted": 2,
+        "correct_rejected": 0,
+        "unnecessary": 0,
+        "blocked_correct": 0,
+        "gap": 0,
+        "gap_accept": 0,
+        "a3_mismatch": 0,
+        "wrong_rejected": 0,
+        "unknown_rejected": 4,
+        "bpe": 4,
+        "split": 0,
+        "ids": 26,
+        "multi_bpe": 4,
+        "documents": 6,
+        "agreement": null,
+        "coverage": 0.3333333333333333,
+        "correct_share": null
+      }
+    },
+    "B": {
+      "tümü": {
+        "n": 4995,
+        "known": 4989,
+        "eligible": 4992,
+        "blocked": 3,
+        "unknown": 6,
+        "correct_accept": 3468,
+        "wrong_accept": 23,
+        "unknown_accept": 2,
+        "accepted": 3493,
+        "correct_rejected": 1213,
+        "unnecessary": 1210,
+        "blocked_correct": 3,
+        "gap": 180,
+        "gap_accept": 10,
+        "a3_mismatch": 128,
+        "wrong_rejected": 285,
+        "unknown_rejected": 4,
+        "bpe": 1502,
+        "split": 0,
+        "ids": 11687,
+        "multi_bpe": 1299,
+        "documents": 17,
+        "agreement": 0.9934116299054712,
+        "coverage": 0.6992992992992993,
+        "correct_share": 0.6951292844257366
+      },
+      "yeni yazım": {
+        "n": 944,
+        "known": 939,
+        "eligible": 943,
+        "blocked": 1,
+        "unknown": 5,
+        "correct_accept": 280,
+        "wrong_accept": 0,
+        "unknown_accept": 2,
+        "accepted": 282,
+        "correct_rejected": 542,
+        "unnecessary": 541,
+        "blocked_correct": 1,
+        "gap": 66,
+        "gap_accept": 0,
+        "a3_mismatch": 51,
+        "wrong_rejected": 117,
+        "unknown_rejected": 3,
+        "bpe": 662,
+        "split": 0,
+        "ids": 3255,
+        "multi_bpe": 660,
+        "documents": 17,
+        "agreement": 1.0,
+        "coverage": 0.298728813559322,
+        "correct_share": 0.29818956336528224
+      },
+      "yeni kök ve yazım": {
+        "n": 232,
+        "known": 232,
+        "eligible": 232,
+        "blocked": 0,
+        "unknown": 0,
+        "correct_accept": 47,
+        "wrong_accept": 0,
+        "unknown_accept": 0,
+        "accepted": 47,
+        "correct_rejected": 115,
+        "unnecessary": 115,
+        "blocked_correct": 0,
+        "gap": 57,
+        "gap_accept": 0,
+        "a3_mismatch": 13,
+        "wrong_rejected": 70,
+        "unknown_rejected": 0,
+        "bpe": 185,
+        "split": 0,
+        "ids": 773,
+        "multi_bpe": 183,
+        "documents": 17,
+        "agreement": 1.0,
+        "coverage": 0.2025862068965517,
+        "correct_share": 0.2025862068965517
+      },
+      "P561 ile ortak": {
+        "n": 3344,
+        "known": 3344,
+        "eligible": 3341,
+        "blocked": 3,
+        "unknown": 0,
+        "correct_accept": 2536,
+        "wrong_accept": 13,
+        "unknown_accept": 0,
+        "accepted": 2549,
+        "correct_rejected": 680,
+        "unnecessary": 677,
+        "blocked_correct": 3,
+        "gap": 0,
+        "gap_accept": 0,
+        "a3_mismatch": 128,
+        "wrong_rejected": 115,
+        "unknown_rejected": 0,
+        "bpe": 795,
+        "split": 0,
+        "ids": 7681,
+        "multi_bpe": 722,
+        "documents": 17,
+        "agreement": 0.994899960768929,
+        "coverage": 0.7622607655502392,
+        "correct_share": 0.7583732057416268
+      },
+      "P561 ortak uyuşmazlık": {
+        "n": 126,
+        "known": 126,
+        "eligible": 126,
+        "blocked": 0,
+        "unknown": 0,
+        "correct_accept": 0,
+        "wrong_accept": 13,
+        "unknown_accept": 0,
+        "accepted": 13,
+        "correct_rejected": 0,
+        "unnecessary": 0,
+        "blocked_correct": 0,
+        "gap": 0,
+        "gap_accept": 0,
+        "a3_mismatch": 126,
+        "wrong_rejected": 113,
+        "unknown_rejected": 0,
+        "bpe": 113,
+        "split": 0,
+        "ids": 356,
+        "multi_bpe": 100,
+        "documents": 17,
+        "agreement": 0.0,
+        "coverage": 0.10317460317460317,
+        "correct_share": 0.0
+      },
+      "P561 ortak doğru": {
+        "n": 3214,
+        "known": 3214,
+        "eligible": 3211,
+        "blocked": 3,
+        "unknown": 0,
+        "correct_accept": 2536,
+        "wrong_accept": 0,
+        "unknown_accept": 0,
+        "accepted": 2536,
+        "correct_rejected": 678,
+        "unnecessary": 675,
+        "blocked_correct": 3,
+        "gap": 0,
+        "gap_accept": 0,
+        "a3_mismatch": 0,
+        "wrong_rejected": 0,
+        "unknown_rejected": 0,
+        "bpe": 678,
+        "split": 0,
+        "ids": 7315,
+        "multi_bpe": 618,
+        "documents": 17,
+        "agreement": 1.0,
+        "coverage": 0.7890479153702551,
+        "correct_share": 0.7890479153702551
+      },
+      "aday eksiği": {
+        "n": 180,
+        "known": 180,
+        "eligible": 180,
+        "blocked": 0,
+        "unknown": 0,
+        "correct_accept": 0,
+        "wrong_accept": 10,
+        "unknown_accept": 0,
+        "accepted": 10,
+        "correct_rejected": 0,
+        "unnecessary": 0,
+        "blocked_correct": 0,
+        "gap": 180,
+        "gap_accept": 10,
+        "a3_mismatch": 0,
+        "wrong_rejected": 170,
+        "unknown_rejected": 0,
+        "bpe": 170,
+        "split": 0,
+        "ids": 536,
+        "multi_bpe": 147,
+        "documents": 17,
+        "agreement": 0.0,
+        "coverage": 0.05555555555555555,
+        "correct_share": 0.0
+      },
+      "belirsiz etiket": {
+        "n": 6,
+        "known": 0,
+        "eligible": 6,
+        "blocked": 0,
+        "unknown": 6,
+        "correct_accept": 0,
+        "wrong_accept": 0,
+        "unknown_accept": 2,
+        "accepted": 2,
+        "correct_rejected": 0,
+        "unnecessary": 0,
+        "blocked_correct": 0,
+        "gap": 0,
+        "gap_accept": 0,
+        "a3_mismatch": 0,
+        "wrong_rejected": 0,
+        "unknown_rejected": 4,
+        "bpe": 4,
+        "split": 0,
+        "ids": 26,
+        "multi_bpe": 4,
+        "documents": 6,
+        "agreement": null,
+        "coverage": 0.3333333333333333,
+        "correct_share": null
+      }
+    }
+  },
+  "confidence": {
+    "A": {
+      "raw": {
+        "n": 4986,
+        "brier": 0.042619889179059976,
+        "log_loss": 0.14935203238631575,
+        "ece": 0.009680993464205435
+      },
+      "calibrated": {
+        "n": 4986,
+        "brier": 0.042700592410877744,
+        "log_loss": 0.14878892487934903,
+        "ece": 0.008823292881359718
+      }
+    },
+    "B": {
+      "raw": {
+        "n": 4986,
+        "brier": 0.042765693300799046,
+        "log_loss": 0.1497514957199433,
+        "ece": 0.010297193461048794
+      },
+      "calibrated": {
+        "n": 4986,
+        "brier": 0.042843852832744736,
+        "log_loss": 0.1491821324305737,
+        "ece": 0.00897345816691391
+      }
+    }
+  },
+  "transitions": [
+    {
+      "A": "belirsiz kabul",
+      "B": "belirsiz kabul",
+      "n": 2
+    },
+    {
+      "A": "belirsiz ret",
+      "B": "belirsiz ret",
+      "n": 4
+    },
+    {
+      "A": "doğru kabul",
+      "B": "doğru kabul",
+      "n": 3460
+    },
+    {
+      "A": "doğru kabul",
+      "B": "gereksiz ret",
+      "n": 20
+    },
+    {
+      "A": "eksik aday",
+      "B": "eksik aday",
+      "n": 170
+    },
+    {
+      "A": "gereksiz ret",
+      "B": "doğru kabul",
+      "n": 8
+    },
+    {
+      "A": "gereksiz ret",
+      "B": "gereksiz ret",
+      "n": 1188
+    },
+    {
+      "A": "gereksiz ret",
+      "B": "uyuşmazlık reddi",
+      "n": 2
+    },
+    {
+      "A": "sabit koruma doğruyu engelledi",
+      "B": "sabit koruma doğruyu engelledi",
+      "n": 3
+    },
+    {
+      "A": "uyuşmazlık reddi",
+      "B": "gereksiz ret",
+      "n": 2
+    },
+    {
+      "A": "uyuşmazlık reddi",
+      "B": "uyuşmazlık reddi",
+      "n": 112
+    },
+    {
+      "A": "yanlış kabul",
+      "B": "uyuşmazlık reddi",
+      "n": 1
+    },
+    {
+      "A": "yanlış kabul",
+      "B": "yanlış kabul",
+      "n": 23
+    }
+  ],
+  "paired_recorded": {
+    "correct_accept": {
+      "net": -12,
+      "count_interval": [
+        -29.0,
+        2.0
+      ],
+      "per_100_interval": [
+        -0.5065366620804969,
+        0.04558880968655394
+      ],
+      "positive": 1,
+      "negative": 7,
+      "equal": 9
+    },
+    "wrong_accept": {
+      "net": -1,
+      "count_interval": [
+        -3.0,
+        0.0
+      ],
+      "per_100_interval": [
+        -0.05872567534526647,
+        0.0
+      ],
+      "positive": 0,
+      "negative": 1,
+      "equal": 16
+    },
+    "unknown_accept": {
+      "net": 0,
+      "count_interval": [
+        0.0,
+        0.0
+      ],
+      "per_100_interval": [
+        0.0,
+        0.0
+      ],
+      "positive": 0,
+      "negative": 0,
+      "equal": 17
+    },
+    "correct_rejected": {
+      "net": 12,
+      "count_interval": [
+        -1.0,
+        27.0
+      ],
+      "per_100_interval": [
+        -0.029302104740786903,
+        0.4700696295930843
+      ],
+      "positive": 7,
+      "negative": 1,
+      "equal": 9
+    },
+    "unnecessary": {
+      "net": 12,
+      "count_interval": [
+        -1.0,
+        27.0
+      ],
+      "per_100_interval": [
+        -0.029302104740786903,
+        0.4700696295930843
+      ],
+      "positive": 7,
+      "negative": 1,
+      "equal": 9
+    },
+    "bpe": {
+      "net": 13,
+      "count_interval": [
+        -2.0,
+        32.0
+      ],
+      "per_100_interval": [
+        -0.04558880968655405,
+        0.5610532272665922
+      ],
+      "positive": 7,
+      "negative": 1,
+      "equal": 9
+    },
+    "ids": {
+      "net": 12,
+      "count_interval": [
+        1.0,
+        29.0
+      ],
+      "per_100_interval": [
+        0.02083637513860562,
+        0.5198953705318724
+      ],
+      "positive": 4,
+      "negative": 0,
+      "equal": 13
+    }
+  },
+  "thresholds": {
+    "A": {
+      "value": 0.9606343680306926,
+      "n": 4970,
+      "documents": 17,
+      "right": 4932,
+      "wrong": 32,
+      "unknown": 6,
+      "lower": 0.9900368768473536,
+      "eligible": 7050,
+      "pool": 7056
+    },
+    "B": {
+      "value": 0.9630253023322626,
+      "n": 4940,
+      "documents": 17,
+      "right": 4903,
+      "wrong": 31,
+      "unknown": 6,
+      "lower": 0.990205391983619,
+      "eligible": 7050,
+      "pool": 7056
+    }
+  },
+  "changes": {
+    "route_change": 29,
+    "proposal_only": 4,
+    "both_correct_accept": 3460,
+    "both_wrong_accept": 23,
+    "both_unnecessary": 1188,
+    "extra_wrong_A": "3.131.55/8",
+    "extra_wrong_B": null,
+    "wrong_shared_status": {
+      "pos_gap": 8,
+      "multiple": 13,
+      "path_gap": 1,
+      "root_gap": 1
+    }
+  },
+  "p561_projected_only": {
+    "3.117.19/6": "önemli",
+    "3.117.8/12": "iyileşiyor",
+    "3.119.50/4": "para"
+  },
+  "checked": {
+    "package": 14,
+    "sources": 136,
+    "outputs": 20,
+    "recorded_checks": 37,
+    "paired_positions": 4995,
+    "documents": 17,
+    "fit_folds_per_arm": 5
+  },
+  "decision": {
+    "selected": null,
+    "proposal": "P563",
+    "systems": [
+      "P185",
+      "P561-A + P562-A",
+      "P561-B + P562-B"
+    ],
+    "primary": "wrong_and_unknown_accepts",
+    "keep_thresholds": true
+  },
+  "review_only": true,
+  "rerun": false
+}

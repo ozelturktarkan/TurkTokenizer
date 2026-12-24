@@ -1,0 +1,4395 @@
+{
+  "phase": "P363",
+  "archive_only": true,
+  "agent_draft": true,
+  "development_only": true,
+  "independent_human_review": false,
+  "production_changed": false,
+  "source_changes": 0,
+  "training_applied": false,
+  "a1_contract_id": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "groups": {
+    "artacagi": [
+      "3.105.40/5",
+      "3.314.31/17"
+    ],
+    "artacak": [
+      "3.171.11/7",
+      "3.337.45/9",
+      "3.354.16/1"
+    ],
+    "bir": [
+      "1.1.118/5",
+      "1.2.396/23",
+      "2.1.1105/2",
+      "2.1.1848/9",
+      "2.1.3067/14",
+      "2.1.3412/5",
+      "2.1.5876/5",
+      "3.23.5/11",
+      "3.50.49/15",
+      "3.89.15/12",
+      "3.105.40/5",
+      "3.114.17/4",
+      "3.138.83/2",
+      "3.156.21/3",
+      "3.186.18/2",
+      "3.203.58/17"
+    ],
+    "time": [
+      "1.15.588/14",
+      "2.1.1105/2",
+      "2.1.1406/12",
+      "2.1.2538/19",
+      "2.1.3691/7",
+      "2.1.4275/6",
+      "2.1.6477/15",
+      "3.105.40/5",
+      "3.143.100/6",
+      "3.304.59/7",
+      "3.304.179/7"
+    ],
+    "content": [
+      "1.3.166/10",
+      "1.8.160/13",
+      "1.13.448/13",
+      "3.158.25/5",
+      "3.158.26/18",
+      "3.192.11/10",
+      "3.203.52/5",
+      "3.268.27/10",
+      "3.286.8/13",
+      "3.303.9/6",
+      "3.314.31/17",
+      "3.319.53/12",
+      "3.342.28/11",
+      "3.352.4/12"
+    ],
+    "beklenti": [
+      "1.6.379/11",
+      "3.105.40/4",
+      "3.129.19/9",
+      "3.129.21/9",
+      "3.152.85/21",
+      "3.153.22/1",
+      "3.173.18/2",
+      "3.218.46/3",
+      "3.303.9/7",
+      "3.314.14/18",
+      "3.314.24/10",
+      "3.314.31/18",
+      "3.314.32/7",
+      "3.315.3/14",
+      "3.319.12/1",
+      "3.319.12/5",
+      "3.337.13/1",
+      "3.342.1/1",
+      "3.342.1/4",
+      "3.342.1/10",
+      "3.342.15/5",
+      "3.342.28/12",
+      "3.342.29/2",
+      "3.342.31/0",
+      "3.342.36/18",
+      "3.342.37/0",
+      "3.342.40/0",
+      "3.342.42/1",
+      "3.342.46/1",
+      "3.342.50/7",
+      "3.345.8/31",
+      "3.352.4/13"
+    ],
+    "beklentisini": [
+      "3.314.31/18"
+    ],
+    "heads": [
+      "3.303.9/6",
+      "3.314.31/17",
+      "3.342.28/11",
+      "3.352.4/12"
+    ]
+  },
+  "criteria": {
+    "artacagi": "Türkçe küçük harfle artacağı",
+    "artacak": "Türkçe küçük harfle artacak",
+    "beklenti": "Kaynak etiketi beklenti+Noun+ ile başlıyor",
+    "beklentisini": "Türkçe küçük harfle beklentisini",
+    "bir": "Ortak filtreden sonra bir yazımı",
+    "time": "Ortak filtre ardından en çok bir adet isteğe bağlı bir yazımı ve kaynak başlangıcında dönem, gün, yıl, zaman, ay, an veya tarih",
+    "content": "Ortak filtre ardından Noun içeren ve şu köklerden biriyle başlayan kaynak etiketi. haber, iddia, bilgi, düşünce, söylenti, beklenti, endişe, korku, tahmin. Bağ türü belirlenmedi.",
+    "heads": "content içinden hemen sağında beklenti+Noun+ bulunanlar"
+  },
+  "previous_target": "3.337.45/9",
+  "comparison_only": [
+    "3.171.11/7",
+    "3.337.45/9",
+    "3.354.16/1",
+    "3.105.40/0",
+    "3.105.40/1",
+    "3.105.40/2",
+    "3.105.40/3",
+    "3.105.40/4",
+    "3.105.40/6",
+    "3.105.40/7",
+    "3.314.31/0",
+    "3.314.31/1",
+    "3.314.31/2",
+    "3.314.31/3",
+    "3.314.31/4",
+    "3.314.31/5",
+    "3.314.31/6",
+    "3.314.31/11",
+    "3.314.31/12",
+    "3.314.31/16",
+    "3.314.31/18",
+    "3.314.31/19",
+    "3.314.31/20",
+    "3.303.9/6",
+    "3.342.28/11",
+    "3.352.4/12",
+    "1.6.379/11",
+    "3.129.19/9",
+    "3.129.21/9",
+    "3.152.85/21",
+    "3.153.22/1",
+    "3.173.18/2",
+    "3.218.46/3",
+    "3.303.9/7",
+    "3.314.14/18",
+    "3.314.24/10",
+    "3.314.32/7",
+    "3.315.3/14",
+    "3.319.12/1",
+    "3.319.12/5",
+    "3.337.13/1",
+    "3.342.1/1",
+    "3.342.1/4",
+    "3.342.1/10",
+    "3.342.15/5",
+    "3.342.28/12",
+    "3.342.29/2",
+    "3.342.31/0",
+    "3.342.36/18",
+    "3.342.37/0",
+    "3.342.40/0",
+    "3.342.42/1",
+    "3.342.46/1",
+    "3.342.50/7",
+    "3.345.8/31",
+    "3.352.4/13",
+    "1.1.118/5",
+    "1.2.396/23",
+    "2.1.1105/2",
+    "2.1.1848/9",
+    "2.1.3067/14",
+    "2.1.3412/5",
+    "2.1.5876/5",
+    "3.23.5/11",
+    "3.50.49/15",
+    "3.89.15/12",
+    "3.114.17/4",
+    "3.138.83/2",
+    "3.156.21/3",
+    "3.186.18/2",
+    "3.203.58/17",
+    "1.15.588/14",
+    "2.1.1406/12",
+    "2.1.2538/19",
+    "2.1.3691/7",
+    "2.1.4275/6",
+    "2.1.6477/15",
+    "3.143.100/6",
+    "3.304.59/7",
+    "3.304.179/7",
+    "1.3.166/10",
+    "1.8.160/13",
+    "1.13.448/13",
+    "3.158.25/5",
+    "3.158.26/18",
+    "3.192.11/10",
+    "3.203.52/5",
+    "3.268.27/10",
+    "3.286.8/13",
+    "3.319.53/12",
+    "1.3.166/11",
+    "1.8.160/14",
+    "1.13.448/14",
+    "3.158.25/6",
+    "3.158.26/19",
+    "3.192.11/11",
+    "3.203.52/6",
+    "3.268.27/11",
+    "3.286.8/14",
+    "3.319.53/13",
+    "1.15.588/15",
+    "2.1.1105/3",
+    "2.1.1406/13",
+    "2.1.2538/20",
+    "2.1.3691/8",
+    "2.1.4275/7",
+    "2.1.6477/16",
+    "3.143.100/7",
+    "3.304.59/8",
+    "3.304.179/8",
+    "3.303.9/5",
+    "3.342.28/10",
+    "3.352.4/11",
+    "1.1.118/7",
+    "1.2.396/25",
+    "2.1.1105/4",
+    "2.1.1848/11",
+    "2.1.3067/16",
+    "2.1.3412/7",
+    "2.1.5876/7",
+    "3.23.5/13",
+    "3.50.49/17",
+    "3.89.15/14",
+    "3.114.17/6",
+    "3.138.83/4",
+    "3.156.21/5",
+    "3.186.18/4",
+    "3.203.58/19"
+  ],
+  "rows": [
+    {
+      "position": "3.105.40/5",
+      "raw": "artacağı",
+      "groups": [
+        "artacagi",
+        "bir",
+        "time"
+      ],
+      "excerpt": "Eylül dönemi beklentilerinizin artacağı bir dönem .",
+      "p15": "art+Verb+Pos^DB+Adj+FutPart+P3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "artacağı",
+        "key": "[\"art\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "ids": [
+          26456,
+          223219,
+          224054
+        ],
+        "surfaces": [
+          "art",
+          "acağ",
+          "ı"
+        ]
+      },
+      "candidate_keys": [
+        "[\"art\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"art\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"art\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"art\",\"VERB\",[[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"art\",\"VERB\",[[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": true
+    },
+    {
+      "position": "3.314.31/17",
+      "raw": "artacağı",
+      "groups": [
+        "artacagi",
+        "content",
+        "heads"
+      ],
+      "excerpt": "- 9 oranında artacağı beklentisini ifade ediyor",
+      "p15": "art+Verb+Pos^DB+Adj+FutPart+P3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "artacağı",
+        "key": "[\"art\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "ids": [
+          26456,
+          223219,
+          224054
+        ],
+        "surfaces": [
+          "art",
+          "acağ",
+          "ı"
+        ]
+      },
+      "candidate_keys": [
+        "[\"art\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"art\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"art\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"art\",\"VERB\",[[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"art\",\"VERB\",[[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": true
+    },
+    {
+      "position": "3.171.11/7",
+      "raw": "artacak",
+      "groups": [
+        "artacak"
+      ],
+      "excerpt": "girince Metro'da fiyatlar artacak mı ?",
+      "p15": "art+Verb+Pos+Fut+A3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "artacak",
+        "key": "[\"art\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          26456,
+          224206,
+          223729
+        ],
+        "surfaces": [
+          "art",
+          "acak",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"art\",\"VERB\",[[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"art\",\"VERB\",[[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"art\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.337.45/9",
+      "raw": "artacak",
+      "groups": [
+        "artacak"
+      ],
+      "excerpt": "ekonomik kayıplarımız giderek artacak gibi görünmektedir .",
+      "p15": "art+Verb+Pos+Fut+A3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "artacak",
+        "key": "[\"art\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          26456,
+          224206,
+          223729
+        ],
+        "surfaces": [
+          "art",
+          "acak",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"art\",\"VERB\",[[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"art\",\"VERB\",[[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"art\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.354.16/1",
+      "raw": "ARTACAK",
+      "groups": [
+        "artacak"
+      ],
+      "excerpt": "GÜCÜMÜZ ARTACAK Honda Genel Müdür",
+      "p15": "art+Verb+Pos+Fut+A3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "ARTACAK",
+        "key": "[\"art\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          26454,
+          224204,
+          223729
+        ],
+        "surfaces": [
+          "ART",
+          "ACAK",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"art\",\"VERB\",[[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"art\",\"VERB\",[[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"art\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.105.40/0",
+      "raw": "Ağustos",
+      "groups": [],
+      "excerpt": "Ağustos ve Eylül dönemi",
+      "p15": "ağustos+Noun+A3sg+Pnon+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "Ağustos",
+        "key": "[\"ağustos\",\"NOUN\",[],\"NOUN\"]",
+        "ids": [
+          115538
+        ],
+        "surfaces": [
+          "Ağustos"
+        ]
+      },
+      "candidate_keys": [
+        "[\"ağustos\",\"NOUN\",[],\"NOUN\"]",
+        "[\"ağustos\",\"PROPN\",[],\"PROPN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.105.40/1",
+      "raw": "ve",
+      "groups": [],
+      "excerpt": "Ağustos ve Eylül dönemi beklentilerinizin",
+      "p15": "ve+Conj",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "ve",
+        "key": "[\"ve\",\"CONJ\",[],\"CONJ\"]",
+        "ids": [
+          68052
+        ],
+        "surfaces": [
+          "ve"
+        ]
+      },
+      "candidate_keys": [
+        "[\"ve\",\"CONJ\",[],\"CONJ\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.105.40/2",
+      "raw": "Eylül",
+      "groups": [],
+      "excerpt": "Ağustos ve Eylül dönemi beklentilerinizin artacağı",
+      "p15": "eylül+Noun+A3sg+Pnon+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "Eylül",
+        "key": "[\"eylül\",\"NOUN\",[],\"NOUN\"]",
+        "ids": [
+          212606
+        ],
+        "surfaces": [
+          "Eylül"
+        ]
+      },
+      "candidate_keys": [
+        "[\"eylül\",\"NOUN\",[],\"NOUN\"]",
+        "[\"eylül\",\"PROPN\",[],\"PROPN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.105.40/3",
+      "raw": "dönemi",
+      "groups": [],
+      "excerpt": "Ağustos ve Eylül dönemi beklentilerinizin artacağı bir",
+      "p15": "dönem+Noun+A3sg+P3sg+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "dönemi",
+        "key": "[\"dönem\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          194605,
+          224055
+        ],
+        "surfaces": [
+          "dönem",
+          "i"
+        ]
+      },
+      "candidate_keys": [
+        "[\"dönem\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"dönem\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.105.40/4",
+      "raw": "beklentilerinizin",
+      "groups": [
+        "beklenti"
+      ],
+      "excerpt": "ve Eylül dönemi beklentilerinizin artacağı bir dönem",
+      "p15": "beklenti+Noun+A3pl+P2pl+Gen",
+      "origin": "metadata",
+      "source_path": {
+        "word": "beklentilerinizin",
+        "key": "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_2_PLUR\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          74890,
+          222967,
+          224100,
+          223534
+        ],
+        "surfaces": [
+          "beklenti",
+          "ler",
+          "iniz",
+          "in"
+        ]
+      },
+      "candidate_keys": [
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_PLUR\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_2_PLUR\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_2_PLUR\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.105.40/6",
+      "raw": "bir",
+      "groups": [],
+      "excerpt": "dönemi beklentilerinizin artacağı bir dönem .",
+      "p15": "bir+Det",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bir",
+        "key": "[\"bir\",\"DET\",[],\"DET\"]",
+        "ids": [
+          92466
+        ],
+        "surfaces": [
+          "bir"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bir\",\"ADJ\",[],\"ADJ\"]",
+        "[\"bir\",\"ADV\",[],\"ADV\"]",
+        "[\"bir\",\"DET\",[],\"DET\"]",
+        "[\"bir\",\"NUM\",[],\"NUM\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.105.40/7",
+      "raw": "dönem",
+      "groups": [],
+      "excerpt": "beklentilerinizin artacağı bir dönem .",
+      "p15": "dönem+Noun+A3sg+Pnon+Nom",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "dönem",
+        "key": "[\"dönem\",\"NOUN\",[],\"NOUN\"]",
+        "ids": [
+          194605
+        ],
+        "surfaces": [
+          "dönem"
+        ]
+      },
+      "candidate_keys": [
+        "[\"dönem\",\"NOUN\",[],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.314.31/0",
+      "raw": "Bu",
+      "groups": [],
+      "excerpt": "Bu bulgular doların yıl",
+      "p15": "bu+Det",
+      "origin": "metadata",
+      "source_path": {
+        "word": "Bu",
+        "key": "[\"bu\",\"DET\",[],\"DET\"]",
+        "ids": [
+          106511
+        ],
+        "surfaces": [
+          "Bu"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bu\",\"DET\",[],\"DET\"]",
+        "[\"bu\",\"PRON\",[],\"PRON\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.314.31/1",
+      "raw": "bulgular",
+      "groups": [],
+      "excerpt": "Bu bulgular doların yıl sonuna",
+      "p15": "bulgu+Noun+A3pl+Pnon+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bulgular",
+        "key": "[\"bulgu\",\"NOUN\",[[\"NUMBER_PL\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          108387,
+          222970
+        ],
+        "surfaces": [
+          "bulgu",
+          "lar"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bulgu\",\"NOUN\",[[\"COP_PRESENT\",\"VERB\"],[\"AGR_3_PLUR\",\"-\"]],\"VERB\"]",
+        "[\"bulgu\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"]],\"ADJ\"]",
+        "[\"bulgu\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"]],\"NOUN\"]",
+        "[\"bulgu\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"bulgu\",\"NOUN\",[[\"NUMBER_PL\",\"-\"]],\"NOUN\"]",
+        "[\"bulgula\",\"VERB\",[[\"PART_AOR\",\"ADJ\"]],\"ADJ\"]",
+        "[\"bulgula\",\"VERB\",[[\"PART_AOR\",\"NOUN\"]],\"NOUN\"]",
+        "[\"bulgula\",\"VERB\",[[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.314.31/2",
+      "raw": "doların",
+      "groups": [],
+      "excerpt": "Bu bulgular doların yıl sonuna kadar",
+      "p15": "dolar+Noun+A3sg+Pnon+Gen",
+      "origin": "metadata",
+      "source_path": {
+        "word": "doların",
+        "key": "[\"dolar\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          194185,
+          223533
+        ],
+        "surfaces": [
+          "dolar",
+          "ın"
+        ]
+      },
+      "candidate_keys": [
+        "[\"do\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"do\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"]],\"NOUN\"]",
+        "[\"do\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"do\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_2_SING\",\"-\"]],\"NOUN\"]",
+        "[\"do\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"do\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"]],\"NOUN\"]",
+        "[\"dol\",\"VERB\",[[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"dol\",\"VERB\",[[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"]],\"NOUN\"]",
+        "[\"dol\",\"VERB\",[[\"PART_AOR\",\"NOUN\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"dol\",\"VERB\",[[\"PART_AOR\",\"NOUN\"],[\"POSS_2_SING\",\"-\"]],\"NOUN\"]",
+        "[\"dola\",\"VERB\",[[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"dola\",\"VERB\",[[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"]],\"NOUN\"]",
+        "[\"dola\",\"VERB\",[[\"PART_AOR\",\"NOUN\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"dola\",\"VERB\",[[\"PART_AOR\",\"NOUN\"],[\"POSS_2_SING\",\"-\"]],\"NOUN\"]",
+        "[\"dolar\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"dolar\",\"NOUN\",[[\"POSS_2_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.314.31/3",
+      "raw": "yıl",
+      "groups": [],
+      "excerpt": "Bu bulgular doların yıl sonuna kadar yüzde",
+      "p15": "yıl+Noun+A3sg+Pnon+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "yıl",
+        "key": "[\"yıl\",\"NOUN\",[],\"NOUN\"]",
+        "ids": [
+          71522
+        ],
+        "surfaces": [
+          "yıl"
+        ]
+      },
+      "candidate_keys": [
+        "[\"yıl\",\"NOUN\",[],\"NOUN\"]",
+        "[\"yıl\",\"VERB\",[[\"TAM_IMP\",\"-\"],[\"AGR_2_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.314.31/4",
+      "raw": "sonuna",
+      "groups": [],
+      "excerpt": "bulgular doların yıl sonuna kadar yüzde 7",
+      "p15": "son+Noun+A3sg+P3sg+Dat",
+      "origin": "metadata",
+      "source_path": {
+        "word": "sonuna",
+        "key": "[\"son\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          77308,
+          224058,
+          223491
+        ],
+        "surfaces": [
+          "son",
+          "u",
+          "na"
+        ]
+      },
+      "candidate_keys": [
+        "[\"son\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+        "[\"son\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+        "[\"son\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+        "[\"son\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+        "[\"son\",\"NUM\",[[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+        "[\"son\",\"NUM\",[[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.314.31/5",
+      "raw": "kadar",
+      "groups": [],
+      "excerpt": "doların yıl sonuna kadar yüzde 7 -",
+      "p15": "kadar+Postp+PCDat",
+      "origin": "metadata",
+      "source_path": {
+        "word": "kadar",
+        "key": "[\"kadar\",\"ADP\",[],\"ADP\"]",
+        "ids": [
+          13445
+        ],
+        "surfaces": [
+          "kadar"
+        ]
+      },
+      "candidate_keys": [
+        "[\"kadar\",\"ADP\",[],\"ADP\"]",
+        "[\"kadar\",\"NOUN\",[],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.314.31/6",
+      "raw": "yüzde",
+      "groups": [],
+      "excerpt": "yıl sonuna kadar yüzde 7 - 8",
+      "p15": "yüzde+Noun+A3sg+Pnon+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "yüzde",
+        "key": "[\"yüzde\",\"NOUN\",[],\"NOUN\"]",
+        "ids": [
+          72619
+        ],
+        "surfaces": [
+          "yüzde"
+        ]
+      },
+      "candidate_keys": [
+        "[\"yüz\",\"NOUN\",[[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+        "[\"yüz\",\"NUM\",[[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+        "[\"yüzde\",\"NOUN\",[],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.314.31/11",
+      "raw": "Euro'nun",
+      "groups": [],
+      "excerpt": "- 8 , Euro'nun yüzde 8 -",
+      "p15": "Euro+Noun+A3sg+Pnon+Prop+Gen",
+      "origin": "gap",
+      "source_path": null,
+      "candidate_keys": [],
+      "gap": "NO_NATIVE_PATH",
+      "focus": false
+    },
+    {
+      "position": "3.314.31/12",
+      "raw": "yüzde",
+      "groups": [],
+      "excerpt": "8 , Euro'nun yüzde 8 - 9",
+      "p15": "yüzde+Noun+A3sg+Pnon+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "yüzde",
+        "key": "[\"yüzde\",\"NOUN\",[],\"NOUN\"]",
+        "ids": [
+          72619
+        ],
+        "surfaces": [
+          "yüzde"
+        ]
+      },
+      "candidate_keys": [
+        "[\"yüz\",\"NOUN\",[[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+        "[\"yüz\",\"NUM\",[[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+        "[\"yüzde\",\"NOUN\",[],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.314.31/16",
+      "raw": "oranında",
+      "groups": [],
+      "excerpt": "8 - 9 oranında artacağı beklentisini ifade",
+      "p15": "oran+Noun+A3sg+P3sg+Loc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "oranında",
+        "key": "[\"oran\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          39043,
+          224054,
+          223509
+        ],
+        "surfaces": [
+          "oran",
+          "ı",
+          "nda"
+        ]
+      },
+      "candidate_keys": [
+        "[\"oran\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+        "[\"oran\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.314.31/18",
+      "raw": "beklentisini",
+      "groups": [
+        "beklenti",
+        "beklentisini"
+      ],
+      "excerpt": "9 oranında artacağı beklentisini ifade ediyor .",
+      "p15": "beklenti+Noun+A3sg+P3sg+Acc",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "beklentisini",
+        "key": "[\"beklenti\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          74890,
+          224066,
+          223472
+        ],
+        "surfaces": [
+          "beklenti",
+          "si",
+          "ni"
+        ]
+      },
+      "candidate_keys": [
+        "[\"beklenti\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.314.31/19",
+      "raw": "ifade",
+      "groups": [],
+      "excerpt": "oranında artacağı beklentisini ifade ediyor .",
+      "p15": "ifade+Noun+A3sg+Pnon+Nom",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "ifade",
+        "key": "[\"ifade\",\"NOUN\",[],\"NOUN\"]",
+        "ids": [
+          9342
+        ],
+        "surfaces": [
+          "ifade"
+        ]
+      },
+      "candidate_keys": [
+        "[\"ifade\",\"NOUN\",[],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.314.31/20",
+      "raw": "ediyor",
+      "groups": [],
+      "excerpt": "artacağı beklentisini ifade ediyor .",
+      "p15": "et+Verb+Pos+Prog1+A3sg",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "ediyor",
+        "key": "[\"et\",\"VERB\",[[\"TAM_PROG1\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          212228,
+          224186,
+          223729
+        ],
+        "surfaces": [
+          "ed",
+          "iyor",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"et\",\"VERB\",[[\"TAM_PROG1\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.303.9/6",
+      "raw": "karşılanmayacağı",
+      "groups": [
+        "content",
+        "heads"
+      ],
+      "excerpt": ": Duygusal gereksinimlerin karşılanmayacağı beklentisi , kişiyi",
+      "p15": "karşıla+Verb^DB+Verb+Pass+Neg^DB+Noun+FutPart+A3sg+P3sg+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "karşılanmayacağı",
+        "key": "[\"karşıla\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          16238,
+          223013,
+          223888,
+          223225,
+          224054
+        ],
+        "surfaces": [
+          "karşıla",
+          "n",
+          "ma",
+          "yacağ",
+          "ı"
+        ]
+      },
+      "candidate_keys": [
+        "[\"karşı\",\"ADJ\",[[\"A_ACQUIRE\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"karşı\",\"ADJ\",[[\"A_ACQUIRE\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"karşı\",\"ADJ\",[[\"A_ACQUIRE\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"karşı\",\"ADJ\",[[\"A_ACQUIRE\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"karşı\",\"ADJ\",[[\"A_ACQUIRE\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"karşı\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"karşı\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"karşı\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"karşı\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"karşı\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"karşı\",\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"karşı\",\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"karşı\",\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"karşı\",\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"karşı\",\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"karşı\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"karşı\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"karşı\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"karşı\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"karşı\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"karşıla\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"karşıla\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"karşıla\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"karşıla\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"karşıla\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.342.28/11",
+      "raw": "düşürüleceği",
+      "groups": [
+        "content",
+        "heads"
+      ],
+      "excerpt": "toplantısından önce faizlerin düşürüleceği beklentisi dile getirilir",
+      "p15": "düş+Verb^DB+Verb+Caus^DB+Verb+Pass+Pos^DB+Noun+FutPart+A3sg+P3sg+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "düşürüleceği",
+        "key": "[\"düş\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          201778,
+          224460,
+          222999,
+          223222,
+          224055
+        ],
+        "surfaces": [
+          "düş",
+          "ür",
+          "ül",
+          "eceğ",
+          "i"
+        ]
+      },
+      "candidate_keys": [
+        "[\"düş\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"düş\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"düş\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"düş\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"düş\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"düşür\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"düşür\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"düşür\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"düşür\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"düşür\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.352.4/12",
+      "raw": "tamamlanamayacağı",
+      "groups": [
+        "content",
+        "heads"
+      ],
+      "excerpt": "gözden geçirmenin zamanında tamamlanamayacağı beklentisine girdi .",
+      "p15": "tamamla+Verb^DB+Verb+Pass^DB+Verb+Able+Neg^DB+Noun+FutPart+A3sg+P3sg+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "tamamlanamayacağı",
+        "key": "[\"tamamla\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          58929,
+          223013,
+          224016,
+          223888,
+          223225,
+          224054
+        ],
+        "surfaces": [
+          "tamamla",
+          "n",
+          "a",
+          "ma",
+          "yacağ",
+          "ı"
+        ]
+      },
+      "candidate_keys": [
+        "[\"tamam\",\"ADJ\",[[\"A_ACQUIRE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"tamam\",\"ADJ\",[[\"A_ACQUIRE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"tamam\",\"ADJ\",[[\"A_ACQUIRE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"tamam\",\"ADJ\",[[\"A_ACQUIRE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"tamam\",\"ADJ\",[[\"A_ACQUIRE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"tamam\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"tamam\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"tamam\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"tamam\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"tamam\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"tamamla\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"tamamla\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"tamamla\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"tamamla\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"tamamla\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "1.6.379/11",
+      "raw": "beklentisi",
+      "groups": [
+        "beklenti"
+      ],
+      "excerpt": "oradaki yeni oluşumların beklentisi içinde ...",
+      "p15": "beklenti+Noun+A3sg+P3sg+Nom",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "beklentisi",
+        "key": "[\"beklenti\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          74890,
+          224066
+        ],
+        "surfaces": [
+          "beklenti",
+          "si"
+        ]
+      },
+      "candidate_keys": [
+        "[\"beklenti\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.129.19/9",
+      "raw": "beklentisinin",
+      "groups": [
+        "beklenti"
+      ],
+      "excerpt": "kastetmediği , ana beklentisinin Kürtçe olduğu bir",
+      "p15": "beklenti+Noun+A3sg+P3sg+Gen",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "beklentisinin",
+        "key": "[\"beklenti\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          74890,
+          224066,
+          223548
+        ],
+        "surfaces": [
+          "beklenti",
+          "si",
+          "nin"
+        ]
+      },
+      "candidate_keys": [
+        "[\"beklenti\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.129.21/9",
+      "raw": "beklentilerini",
+      "groups": [
+        "beklenti"
+      ],
+      "excerpt": "gazeteler Verheugen'in bu beklentilerini değerlendirmek ve kabullenmek",
+      "p15": "beklenti+Noun+A3pl+P3sg+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "beklentilerini",
+        "key": "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          74890,
+          222967,
+          224055,
+          223472
+        ],
+        "surfaces": [
+          "beklenti",
+          "ler",
+          "i",
+          "ni"
+        ]
+      },
+      "candidate_keys": [
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.152.85/21",
+      "raw": "beklentiler",
+      "groups": [
+        "beklenti"
+      ],
+      "excerpt": "yönelik hedefler , beklentiler , umutların büyük",
+      "p15": "beklenti+Noun+A3pl+Pnon+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "beklentiler",
+        "key": "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          74890,
+          222967
+        ],
+        "surfaces": [
+          "beklenti",
+          "ler"
+        ]
+      },
+      "candidate_keys": [
+        "[\"beklenti\",\"NOUN\",[[\"COP_PRESENT\",\"VERB\"],[\"AGR_3_PLUR\",\"-\"]],\"VERB\"]",
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"]],\"ADJ\"]",
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.153.22/1",
+      "raw": "beklentilerinin",
+      "groups": [
+        "beklenti"
+      ],
+      "excerpt": "Devalüasyon beklentilerinin kırılması ve döviz",
+      "p15": "beklenti+Noun+A3pl+P3sg+Gen",
+      "origin": "metadata",
+      "source_path": {
+        "word": "beklentilerinin",
+        "key": "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          74890,
+          222967,
+          224055,
+          223548
+        ],
+        "surfaces": [
+          "beklenti",
+          "ler",
+          "i",
+          "nin"
+        ]
+      },
+      "candidate_keys": [
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.173.18/2",
+      "raw": "beklentilerinin",
+      "groups": [
+        "beklenti"
+      ],
+      "excerpt": "Programa siyasilerin beklentilerinin ötesinde bir destek",
+      "p15": "beklenti+Noun+A3pl+P3sg+Gen",
+      "origin": "metadata",
+      "source_path": {
+        "word": "beklentilerinin",
+        "key": "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          74890,
+          222967,
+          224055,
+          223548
+        ],
+        "surfaces": [
+          "beklenti",
+          "ler",
+          "i",
+          "nin"
+        ]
+      },
+      "candidate_keys": [
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.218.46/3",
+      "raw": "beklentilerim",
+      "groups": [
+        "beklenti"
+      ],
+      "excerpt": "Her şeyi tüm beklentilerim doğrultusunda buldum .",
+      "p15": "beklenti+Noun+A3pl+P1sg+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "beklentilerim",
+        "key": "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_1_SING\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          74890,
+          222967,
+          224028
+        ],
+        "surfaces": [
+          "beklenti",
+          "ler",
+          "im"
+        ]
+      },
+      "candidate_keys": [
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"COP_PRESENT\",\"VERB\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]",
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_1_SING\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"COP_PRESENT\",\"VERB\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]",
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_1_SING\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]",
+        "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"COP_PRESENT\",\"VERB\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]",
+        "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_1_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.303.9/7",
+      "raw": "beklentisi",
+      "groups": [
+        "beklenti"
+      ],
+      "excerpt": "Duygusal gereksinimlerin karşılanmayacağı beklentisi , kişiyi algıda",
+      "p15": "beklenti+Noun+A3sg+P3sg+Nom",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "beklentisi",
+        "key": "[\"beklenti\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          74890,
+          224066
+        ],
+        "surfaces": [
+          "beklenti",
+          "si"
+        ]
+      },
+      "candidate_keys": [
+        "[\"beklenti\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.314.14/18",
+      "raw": "beklentilerini",
+      "groups": [
+        "beklenti"
+      ],
+      "excerpt": "ve 2006 yılı beklentilerini açıklayan ve yorumlayan",
+      "p15": "beklenti+Noun+A3pl+P3sg+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "beklentilerini",
+        "key": "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          74890,
+          222967,
+          224055,
+          223472
+        ],
+        "surfaces": [
+          "beklenti",
+          "ler",
+          "i",
+          "ni"
+        ]
+      },
+      "candidate_keys": [
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.314.24/10",
+      "raw": "beklentilerine",
+      "groups": [
+        "beklenti"
+      ],
+      "excerpt": "işletmelerin 2006 yılı beklentilerine değinirken de \"",
+      "p15": "beklenti+Noun+A3pl+P3sg+Dat",
+      "origin": "metadata",
+      "source_path": {
+        "word": "beklentilerine",
+        "key": "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          74890,
+          222967,
+          224055,
+          223494
+        ],
+        "surfaces": [
+          "beklenti",
+          "ler",
+          "i",
+          "ne"
+        ]
+      },
+      "candidate_keys": [
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.314.32/7",
+      "raw": "beklentilerinin",
+      "groups": [
+        "beklenti"
+      ],
+      "excerpt": "ile ÜFE TEFE beklentilerinin gerçekleşmesi durumunda YTL",
+      "p15": "beklenti+Noun+A3pl+P3sg+Gen",
+      "origin": "metadata",
+      "source_path": {
+        "word": "beklentilerinin",
+        "key": "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          74890,
+          222967,
+          224055,
+          223548
+        ],
+        "surfaces": [
+          "beklenti",
+          "ler",
+          "i",
+          "nin"
+        ]
+      },
+      "candidate_keys": [
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.315.3/14",
+      "raw": "beklentiye",
+      "groups": [
+        "beklenti"
+      ],
+      "excerpt": "taviz konusunda kimsenin beklentiye girmemesini istedi .",
+      "p15": "beklenti+Noun+A3sg+Pnon+Dat",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "beklentiye",
+        "key": "[\"beklenti\",\"NOUN\",[[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          74890,
+          223488
+        ],
+        "surfaces": [
+          "beklenti",
+          "ye"
+        ]
+      },
+      "candidate_keys": [
+        "[\"beklenti\",\"NOUN\",[[\"CASE_DAT\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.319.12/1",
+      "raw": "beklentileriniz",
+      "groups": [
+        "beklenti"
+      ],
+      "excerpt": "Kendi beklentileriniz kadar yanınızdaki kişinin",
+      "p15": "beklenti+Noun+A3pl+P2pl+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "beklentileriniz",
+        "key": "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_2_PLUR\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          74890,
+          222967,
+          224100
+        ],
+        "surfaces": [
+          "beklenti",
+          "ler",
+          "iniz"
+        ]
+      },
+      "candidate_keys": [
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_GEN\",\"-\"],[\"COP_PRESENT\",\"VERB\"],[\"AGR_1_PLUR\",\"-\"]],\"VERB\"]",
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_PLUR\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"COP_PRESENT\",\"VERB\"],[\"AGR_1_PLUR\",\"-\"]],\"VERB\"]",
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"CASE_GEN\",\"-\"],[\"COP_PRESENT\",\"VERB\"],[\"AGR_1_PLUR\",\"-\"]],\"VERB\"]",
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_2_PLUR\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"COP_PRESENT\",\"VERB\"],[\"AGR_1_PLUR\",\"-\"]],\"VERB\"]",
+        "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_GEN\",\"-\"],[\"COP_PRESENT\",\"VERB\"],[\"AGR_1_PLUR\",\"-\"]],\"VERB\"]",
+        "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_2_PLUR\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"],[\"COP_PRESENT\",\"VERB\"],[\"AGR_1_PLUR\",\"-\"]],\"VERB\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.319.12/5",
+      "raw": "beklentilerini",
+      "groups": [
+        "beklenti"
+      ],
+      "excerpt": "kadar yanınızdaki kişinin beklentilerini de hesaba katın",
+      "p15": "beklenti+Noun+A3pl+P3sg+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "beklentilerini",
+        "key": "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          74890,
+          222967,
+          224055,
+          223472
+        ],
+        "surfaces": [
+          "beklenti",
+          "ler",
+          "i",
+          "ni"
+        ]
+      },
+      "candidate_keys": [
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.337.13/1",
+      "raw": "beklentiyle",
+      "groups": [
+        "beklenti"
+      ],
+      "excerpt": "Bu beklentiyle milyarlarca dolarlık karla",
+      "p15": "beklenti+Noun+A3sg+Pnon+Ins",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "beklentiyle",
+        "key": "[\"beklenti\",\"NOUN\",[[\"CASE_INS\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          74890,
+          223984
+        ],
+        "surfaces": [
+          "beklenti",
+          "yle"
+        ]
+      },
+      "candidate_keys": [
+        "[\"beklenti\",\"NOUN\",[[\"CASE_INS\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.342.1/1",
+      "raw": "beklentiler",
+      "groups": [
+        "beklenti"
+      ],
+      "excerpt": "Yanıltıcı beklentiler Hürriyet Yanıltıcı beklentiler",
+      "p15": "beklenti+Noun+A3pl+Pnon+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "beklentiler",
+        "key": "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          74890,
+          222967
+        ],
+        "surfaces": [
+          "beklenti",
+          "ler"
+        ]
+      },
+      "candidate_keys": [
+        "[\"beklenti\",\"NOUN\",[[\"COP_PRESENT\",\"VERB\"],[\"AGR_3_PLUR\",\"-\"]],\"VERB\"]",
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"]],\"ADJ\"]",
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.342.1/4",
+      "raw": "beklentiler",
+      "groups": [
+        "beklenti"
+      ],
+      "excerpt": "beklentiler Hürriyet Yanıltıcı beklentiler FİNANS piyasalarında genel",
+      "p15": "beklenti+Noun+A3pl+Pnon+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "beklentiler",
+        "key": "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          74890,
+          222967
+        ],
+        "surfaces": [
+          "beklenti",
+          "ler"
+        ]
+      },
+      "candidate_keys": [
+        "[\"beklenti\",\"NOUN\",[[\"COP_PRESENT\",\"VERB\"],[\"AGR_3_PLUR\",\"-\"]],\"VERB\"]",
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"]],\"ADJ\"]",
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.342.1/10",
+      "raw": "beklentilerinin",
+      "groups": [
+        "beklenti"
+      ],
+      "excerpt": "genel eğilim yatırımcıların beklentilerinin kurumların para kazanmaları",
+      "p15": "beklenti+Noun+A3pl+P3pl+Gen",
+      "origin": "metadata",
+      "source_path": {
+        "word": "beklentilerinin",
+        "key": "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          74890,
+          222967,
+          224135,
+          223548
+        ],
+        "surfaces": [
+          "beklenti",
+          "ler",
+          "i",
+          "nin"
+        ]
+      },
+      "candidate_keys": [
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.342.15/5",
+      "raw": "beklentilerinin",
+      "groups": [
+        "beklenti"
+      ],
+      "excerpt": "finans piyasaları yatırımcıların beklentilerinin bozulmamasına çalışıyorlar .",
+      "p15": "beklenti+Noun+A3pl+P3pl+Gen",
+      "origin": "metadata",
+      "source_path": {
+        "word": "beklentilerinin",
+        "key": "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          74890,
+          222967,
+          224135,
+          223548
+        ],
+        "surfaces": [
+          "beklenti",
+          "ler",
+          "i",
+          "nin"
+        ]
+      },
+      "candidate_keys": [
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.342.28/12",
+      "raw": "beklentisi",
+      "groups": [
+        "beklenti"
+      ],
+      "excerpt": "önce faizlerin düşürüleceği beklentisi dile getirilir .",
+      "p15": "beklenti+Noun+A3sg+P3sg+Nom",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "beklentisi",
+        "key": "[\"beklenti\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          74890,
+          224066
+        ],
+        "surfaces": [
+          "beklenti",
+          "si"
+        ]
+      },
+      "candidate_keys": [
+        "[\"beklenti\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.342.29/2",
+      "raw": "beklentinin",
+      "groups": [
+        "beklenti"
+      ],
+      "excerpt": "Bu yönde beklentinin oluşmasının gerçekçi bir",
+      "p15": "beklenti+Noun+A3sg+Pnon+Gen",
+      "origin": "metadata",
+      "source_path": {
+        "word": "beklentinin",
+        "key": "[\"beklenti\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          74890,
+          223548
+        ],
+        "surfaces": [
+          "beklenti",
+          "nin"
+        ]
+      },
+      "candidate_keys": [
+        "[\"beklenti\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.342.31/0",
+      "raw": "Beklentilere",
+      "groups": [
+        "beklenti"
+      ],
+      "excerpt": "Beklentilere göre el oluşturulur",
+      "p15": "beklenti+Noun+A3pl+Pnon+Dat",
+      "origin": "metadata",
+      "source_path": {
+        "word": "Beklentilere",
+        "key": "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          74889,
+          222967,
+          223482
+        ],
+        "surfaces": [
+          "Beklenti",
+          "ler",
+          "e"
+        ]
+      },
+      "candidate_keys": [
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"PROPN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_DAT\",\"-\"]],\"PROPN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.342.36/18",
+      "raw": "beklentisi",
+      "groups": [
+        "beklenti"
+      ],
+      "excerpt": "ara verilebilir \" beklentisi yayılmaya başladı .",
+      "p15": "beklenti+Noun+A3sg+P3sg+Nom",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "beklentisi",
+        "key": "[\"beklenti\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          74890,
+          224066
+        ],
+        "surfaces": [
+          "beklenti",
+          "si"
+        ]
+      },
+      "candidate_keys": [
+        "[\"beklenti\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.342.37/0",
+      "raw": "Beklenti",
+      "groups": [
+        "beklenti"
+      ],
+      "excerpt": "Beklenti hiç gerçekleşmedi .",
+      "p15": "beklenti+Noun+A3sg+Pnon+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "Beklenti",
+        "key": "[\"beklenti\",\"NOUN\",[],\"NOUN\"]",
+        "ids": [
+          74889
+        ],
+        "surfaces": [
+          "Beklenti"
+        ]
+      },
+      "candidate_keys": [
+        "[\"beklenti\",\"NOUN\",[],\"NOUN\"]",
+        "[\"beklenti\",\"PROPN\",[],\"PROPN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.342.40/0",
+      "raw": "Beklentiler",
+      "groups": [
+        "beklenti"
+      ],
+      "excerpt": "Beklentiler elbette bir gün",
+      "p15": "beklenti+Noun+A3pl+Pnon+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "Beklentiler",
+        "key": "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          74889,
+          222967
+        ],
+        "surfaces": [
+          "Beklenti",
+          "ler"
+        ]
+      },
+      "candidate_keys": [
+        "[\"beklenti\",\"NOUN\",[[\"COP_PRESENT\",\"VERB\"],[\"AGR_3_PLUR\",\"-\"]],\"VERB\"]",
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"]],\"ADJ\"]",
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"]],\"ADJ\"]",
+        "[\"beklenti\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"]],\"NOUN\"]",
+        "[\"beklenti\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"beklenti\",\"PROPN\",[[\"NUMBER_PL\",\"-\"]],\"PROPN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.342.42/1",
+      "raw": "BEKLENTİNİ",
+      "groups": [
+        "beklenti"
+      ],
+      "excerpt": "KENDİ BEKLENTİNİ KENDİN YARAT Küçük",
+      "p15": "beklenti+Noun+A3sg+P2sg+Acc",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "BEKLENTİNİ",
+        "key": "[\"beklenti\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          74888,
+          224051,
+          223450
+        ],
+        "surfaces": [
+          "BEKLENTİ",
+          "N",
+          "İ"
+        ]
+      },
+      "candidate_keys": [
+        "[\"beklenti\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.342.46/1",
+      "raw": "beklentiler",
+      "groups": [
+        "beklenti"
+      ],
+      "excerpt": "Yanıltıcı beklentiler yaratma finans piyasalarının",
+      "p15": "beklenti+Noun+A3pl+Pnon+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "beklentiler",
+        "key": "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          74890,
+          222967
+        ],
+        "surfaces": [
+          "beklenti",
+          "ler"
+        ]
+      },
+      "candidate_keys": [
+        "[\"beklenti\",\"NOUN\",[[\"COP_PRESENT\",\"VERB\"],[\"AGR_3_PLUR\",\"-\"]],\"VERB\"]",
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"]],\"ADJ\"]",
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.342.50/7",
+      "raw": "beklentilerini",
+      "groups": [
+        "beklenti"
+      ],
+      "excerpt": "ama herkes kendi beklentilerini aklı yettiği kadar",
+      "p15": "beklenti+Noun+A3pl+P3sg+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "beklentilerini",
+        "key": "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          74890,
+          222967,
+          224055,
+          223472
+        ],
+        "surfaces": [
+          "beklenti",
+          "ler",
+          "i",
+          "ni"
+        ]
+      },
+      "candidate_keys": [
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.345.8/31",
+      "raw": "beklentiler",
+      "groups": [
+        "beklenti"
+      ],
+      "excerpt": "Yılmaz , ancak beklentiler kanalı için bu",
+      "p15": "beklenti+Noun+A3pl+Pnon+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "beklentiler",
+        "key": "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          74890,
+          222967
+        ],
+        "surfaces": [
+          "beklenti",
+          "ler"
+        ]
+      },
+      "candidate_keys": [
+        "[\"beklenti\",\"NOUN\",[[\"COP_PRESENT\",\"VERB\"],[\"AGR_3_PLUR\",\"-\"]],\"VERB\"]",
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"]],\"ADJ\"]",
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"]],\"NOUN\"]",
+        "[\"beklenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"beklenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.352.4/13",
+      "raw": "beklentisine",
+      "groups": [
+        "beklenti"
+      ],
+      "excerpt": "geçirmenin zamanında tamamlanamayacağı beklentisine girdi .",
+      "p15": "beklenti+Noun+A3sg+P3sg+Dat",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "beklentisine",
+        "key": "[\"beklenti\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          74890,
+          224066,
+          223494
+        ],
+        "surfaces": [
+          "beklenti",
+          "si",
+          "ne"
+        ]
+      },
+      "candidate_keys": [
+        "[\"beklenti\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "1.1.118/5",
+      "raw": "yapabileceği",
+      "groups": [
+        "bir"
+      ],
+      "excerpt": "insanın ara sıra yapabileceği bir şey değildir",
+      "p15": "yap+Verb+Pos^DB+Verb+Able^DB+Adj+FutPart+P3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "yapabileceği",
+        "key": "[\"yap\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "ids": [
+          70014,
+          224005,
+          223222,
+          224055
+        ],
+        "surfaces": [
+          "yap",
+          "abil",
+          "eceğ",
+          "i"
+        ]
+      },
+      "candidate_keys": [
+        "[\"yap\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"yap\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"yap\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"yap\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"yap\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "1.2.396/23",
+      "raw": "sayılacağı",
+      "groups": [
+        "bir"
+      ],
+      "excerpt": ", hatta ihtiyar sayılacağı bir çağında sarayın",
+      "p15": "say+Verb^DB+Verb+Pass+Pos^DB+Noun+FutPart+A3sg+P3sg+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "sayılacağı",
+        "key": "[\"say\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          49834,
+          222990,
+          223219,
+          224054
+        ],
+        "surfaces": [
+          "say",
+          "ıl",
+          "acağ",
+          "ı"
+        ]
+      },
+      "candidate_keys": [
+        "[\"say\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"say\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"say\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"say\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"say\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.1105/2",
+      "raw": "tanıyabileceği",
+      "groups": [
+        "bir",
+        "time"
+      ],
+      "excerpt": "Elektronik tablonun tanıyabileceği bir tarih veya",
+      "p15": "tanı+Verb+Pos^DB+Verb+Able^DB+Noun+FutPart+A3sg+P3sg+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "tanıyabileceği",
+        "key": "[\"tanı\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          59091,
+          224011,
+          223222,
+          224055
+        ],
+        "surfaces": [
+          "tanı",
+          "yabil",
+          "eceğ",
+          "i"
+        ]
+      },
+      "candidate_keys": [
+        "[\"tanı\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"tanı\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"tanı\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"tanı\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"tanı\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.1848/9",
+      "raw": "kullanılabileceği",
+      "groups": [
+        "bir"
+      ],
+      "excerpt": "ve almak için kullanılabileceği bir veya daha",
+      "p15": "kullan+Verb^DB+Verb+Pass+Pos^DB+Verb+Able^DB+Noun+FutPart+A3sg+P3sg+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "kullanılabileceği",
+        "key": "[\"kullan\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          23600,
+          222990,
+          224005,
+          223222,
+          224055
+        ],
+        "surfaces": [
+          "kullan",
+          "ıl",
+          "abil",
+          "eceğ",
+          "i"
+        ]
+      },
+      "candidate_keys": [
+        "[\"kul\",\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"kul\",\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"kul\",\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"kul\",\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"kul\",\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"kullan\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"kullan\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"kullan\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"kullan\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"kullan\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.3067/14",
+      "raw": "kullanabileceği",
+      "groups": [
+        "bir"
+      ],
+      "excerpt": "paketini hazırlamak için kullanabileceği bir yordam içermektedir",
+      "p15": "kullan+Verb+Pos^DB+Verb+Able^DB+Adj+FutPart+P3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "kullanabileceği",
+        "key": "[\"kullan\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "ids": [
+          23600,
+          224005,
+          223222,
+          224055
+        ],
+        "surfaces": [
+          "kullan",
+          "abil",
+          "eceğ",
+          "i"
+        ]
+      },
+      "candidate_keys": [
+        "[\"kul\",\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"kul\",\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"kul\",\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"kul\",\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"kul\",\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"kul\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"kul\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"kul\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"kul\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"kul\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"kullan\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"kullan\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"kullan\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"kullan\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"kullan\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.3412/5",
+      "raw": "kullanacağı",
+      "groups": [
+        "bir"
+      ],
+      "excerpt": "yazılımınızı yüklemek için kullanacağı bir dosyaya erişemiyor",
+      "p15": "kullan+Verb+Pos^DB+Adj+FutPart+P3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "kullanacağı",
+        "key": "[\"kullan\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "ids": [
+          23600,
+          223219,
+          224054
+        ],
+        "surfaces": [
+          "kullan",
+          "acağ",
+          "ı"
+        ]
+      },
+      "candidate_keys": [
+        "[\"kul\",\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"kul\",\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"kul\",\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"kul\",\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"kul\",\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"kul\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"kul\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"kul\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"kul\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"kul\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"kullan\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"kullan\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"kullan\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"kullan\",\"VERB\",[[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"kullan\",\"VERB\",[[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.5876/5",
+      "raw": "işleyemeyeceği",
+      "groups": [
+        "bir"
+      ],
+      "excerpt": ", o an işleyemeyeceği bir ileti alırsa",
+      "p15": "işle+Verb^DB+Verb+Able+Neg^DB+Adj+FutPart+P3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "işleyemeyeceği",
+        "key": "[\"işle\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "ids": [
+          12196,
+          224024,
+          223891,
+          223228,
+          224055
+        ],
+        "surfaces": [
+          "işle",
+          "ye",
+          "me",
+          "yeceğ",
+          "i"
+        ]
+      },
+      "candidate_keys": [
+        "[\"iş\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"iş\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"iş\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"iş\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"iş\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"işle\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"işle\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"işle\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"işle\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"işle\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.23.5/11",
+      "raw": "gerçekleştirebileceği",
+      "groups": [
+        "bir"
+      ],
+      "excerpt": "sadece devletin öngörüp gerçekleştirebileceği bir projeydi .",
+      "p15": "gerçek+Adj^DB+Verb+Become^DB+Verb+Caus+Pos^DB+Verb+Able^DB+Noun+FutPart+A3sg+P3sg+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "gerçekleştirebileceği",
+        "key": "[\"gerçek\",\"ADJ\",[[\"A_BECOME\",\"VERB\"],[\"VOICE_CAUS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          217160,
+          223942,
+          223033,
+          224008,
+          223222,
+          224055
+        ],
+        "surfaces": [
+          "gerçek",
+          "leş",
+          "tir",
+          "ebil",
+          "eceğ",
+          "i"
+        ]
+      },
+      "candidate_keys": [
+        "[\"gerçek\",\"ADJ\",[[\"A_BECOME\",\"VERB\"],[\"VOICE_CAUS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"gerçek\",\"ADJ\",[[\"A_BECOME\",\"VERB\"],[\"VOICE_CAUS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"gerçek\",\"ADJ\",[[\"A_BECOME\",\"VERB\"],[\"VOICE_CAUS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"gerçek\",\"ADJ\",[[\"A_BECOME\",\"VERB\"],[\"VOICE_CAUS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"gerçek\",\"ADJ\",[[\"A_BECOME\",\"VERB\"],[\"VOICE_CAUS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"gerçek\",\"NOUN\",[[\"BECOME\",\"VERB\"],[\"VOICE_CAUS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"gerçek\",\"NOUN\",[[\"BECOME\",\"VERB\"],[\"VOICE_CAUS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"gerçek\",\"NOUN\",[[\"BECOME\",\"VERB\"],[\"VOICE_CAUS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"gerçek\",\"NOUN\",[[\"BECOME\",\"VERB\"],[\"VOICE_CAUS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"gerçek\",\"NOUN\",[[\"BECOME\",\"VERB\"],[\"VOICE_CAUS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.50.49/15",
+      "raw": "koyacağı",
+      "groups": [
+        "bir"
+      ],
+      "excerpt": "sonra da yürürlüğe koyacağı bir yeni transfer",
+      "p15": "koy+Verb+Pos^DB+Adj+FutPart+P3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "koyacağı",
+        "key": "[\"koy\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "ids": [
+          22571,
+          223219,
+          224054
+        ],
+        "surfaces": [
+          "koy",
+          "acağ",
+          "ı"
+        ]
+      },
+      "candidate_keys": [
+        "[\"koy\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"koy\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"koy\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"koy\",\"VERB\",[[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"koy\",\"VERB\",[[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"koyacak\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"koyacak\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.89.15/12",
+      "raw": "anlayabileceği",
+      "groups": [
+        "bir"
+      ],
+      "excerpt": "ancak veteriner hekimin anlayabileceği bir şey .",
+      "p15": "anla+Verb+Pos^DB+Verb+Able^DB+Noun+FutPart+A3sg+P3sg+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "anlayabileceği",
+        "key": "[\"anla\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          12001,
+          224011,
+          223222,
+          224055
+        ],
+        "surfaces": [
+          "anla",
+          "yabil",
+          "eceğ",
+          "i"
+        ]
+      },
+      "candidate_keys": [
+        "[\"an\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"an\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"an\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"an\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"an\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"anla\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"anla\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"anla\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"anla\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"anla\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.114.17/4",
+      "raw": "satabileceği",
+      "groups": [
+        "bir"
+      ],
+      "excerpt": ", Yunan kamuoyuna satabileceği bir formülde ısrar",
+      "p15": "sat+Verb+Pos^DB+Verb+Able^DB+Adj+FutPart+P3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "satabileceği",
+        "key": "[\"sat\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "ids": [
+          49558,
+          224005,
+          223222,
+          224055
+        ],
+        "surfaces": [
+          "sat",
+          "abil",
+          "eceğ",
+          "i"
+        ]
+      },
+      "candidate_keys": [
+        "[\"sat\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"sat\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"sat\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"sat\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"sat\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.138.83/2",
+      "raw": "vereceği",
+      "groups": [
+        "bir"
+      ],
+      "excerpt": "Televizyonun bana vereceği bir şey yok",
+      "p15": "ver+Verb+Pos^DB+Noun+FutPart+A3sg+P3sg+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "vereceği",
+        "key": "[\"ver\",\"VERB\",[[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          68352,
+          223222,
+          224055
+        ],
+        "surfaces": [
+          "ver",
+          "eceğ",
+          "i"
+        ]
+      },
+      "candidate_keys": [
+        "[\"ver\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"ver\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"ver\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"ver\",\"VERB\",[[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"ver\",\"VERB\",[[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"verecek\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"verecek\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.156.21/3",
+      "raw": "kazanabileceği",
+      "groups": [
+        "bir"
+      ],
+      "excerpt": "Onun için para kazanabileceği bir altyapının oluşması",
+      "p15": "kazan+Verb+Pos^DB+Verb+Able^DB+Noun+FutPart+A3sg+P3sg+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "kazanabileceği",
+        "key": "[\"kazan\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          17654,
+          224005,
+          223222,
+          224055
+        ],
+        "surfaces": [
+          "kazan",
+          "abil",
+          "eceğ",
+          "i"
+        ]
+      },
+      "candidate_keys": [
+        "[\"kazan\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"kazan\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"kazan\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"kazan\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"kazan\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.186.18/2",
+      "raw": "alabileceği",
+      "groups": [
+        "bir"
+      ],
+      "excerpt": "Ailesinde örnek alabileceği bir sanatçı olmamasına",
+      "p15": "al+Verb+Pos^DB+Verb+Able^DB+Noun+FutPart+A3sg+P3sg+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "alabileceği",
+        "key": "[\"al\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          216243,
+          224005,
+          223222,
+          224055
+        ],
+        "surfaces": [
+          "al",
+          "abil",
+          "eceğ",
+          "i"
+        ]
+      },
+      "candidate_keys": [
+        "[\"al\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"al\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"al\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"al\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"al\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.203.58/17",
+      "raw": "ağırlayabileceği",
+      "groups": [
+        "bir"
+      ],
+      "excerpt": "2 bin kişiyi ağırlayabileceği bir tesis yapmak",
+      "p15": "ağırla+Verb+Pos^DB+Verb+Able^DB+Noun+FutPart+A3sg+P3sg+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "ağırlayabileceği",
+        "key": "[\"ağırla\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          106617,
+          224011,
+          223222,
+          224055
+        ],
+        "surfaces": [
+          "ağırla",
+          "yabil",
+          "eceğ",
+          "i"
+        ]
+      },
+      "candidate_keys": [
+        "[\"ağır\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"ağır\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"ağır\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"ağır\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"ağır\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"ağır\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"ağır\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"ağır\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"ağır\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"ağır\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"ağırla\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"ağırla\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"ağırla\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"ağırla\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"ağırla\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "1.15.588/14",
+      "raw": "kurtulacağı",
+      "groups": [
+        "time"
+      ],
+      "excerpt": "ve bu işten kurtulacağı gün epey yaklaşmış",
+      "p15": "kurtul+Verb+Pos^DB+Noun+FutPart+A3sg+P3sg+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "kurtulacağı",
+        "key": "[\"kurtul\",\"VERB\",[[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          24002,
+          223219,
+          224054
+        ],
+        "surfaces": [
+          "kurtul",
+          "acağ",
+          "ı"
+        ]
+      },
+      "candidate_keys": [
+        "[\"kurtul\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"kurtul\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"kurtul\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"kurtul\",\"VERB\",[[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"kurtul\",\"VERB\",[[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.1406/12",
+      "raw": "olacağı",
+      "groups": [
+        "time"
+      ],
+      "excerpt": ", kartın geçerli olacağı tarihi ve bu",
+      "p15": "ol+Verb+Pos^DB+Adj+FutPart+P3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "olacağı",
+        "key": "[\"ol\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "ids": [
+          38665,
+          223219,
+          224054
+        ],
+        "surfaces": [
+          "ol",
+          "acağ",
+          "ı"
+        ]
+      },
+      "candidate_keys": [
+        "[\"ol\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"ol\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"ol\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"ol\",\"VERB\",[[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"ol\",\"VERB\",[[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.2538/19",
+      "raw": "gelebileceği",
+      "groups": [
+        "time"
+      ],
+      "excerpt": "ve en geç gelebileceği zamanı kestirebilirsiniz .",
+      "p15": "gel+Verb+Pos^DB+Verb+Able^DB+Noun+FutPart+A3sg+P3sg+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "gelebileceği",
+        "key": "[\"gel\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          216957,
+          224008,
+          223222,
+          224055
+        ],
+        "surfaces": [
+          "gel",
+          "ebil",
+          "eceğ",
+          "i"
+        ]
+      },
+      "candidate_keys": [
+        "[\"gel\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"gel\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"gel\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"gel\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"gel\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.3691/7",
+      "raw": "görüntüleneceği",
+      "groups": [
+        "time"
+      ],
+      "excerpt": "doğru okunan dillerde görüntüleneceği zaman , sağdan",
+      "p15": "görüntüle+Verb^DB+Verb+Pass+Pos^DB+Noun+FutPart+A3sg+P3sg+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "görüntüleneceği",
+        "key": "[\"görüntüle\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          218451,
+          223013,
+          223222,
+          224055
+        ],
+        "surfaces": [
+          "görüntüle",
+          "n",
+          "eceğ",
+          "i"
+        ]
+      },
+      "candidate_keys": [
+        "[\"görün\",\"VERB\",[[\"VN_TI\",\"NOUN\"],[\"ACQUIRE\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"görün\",\"VERB\",[[\"VN_TI\",\"NOUN\"],[\"ACQUIRE\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"görün\",\"VERB\",[[\"VN_TI\",\"NOUN\"],[\"ACQUIRE\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"görün\",\"VERB\",[[\"VN_TI\",\"NOUN\"],[\"ACQUIRE\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"görün\",\"VERB\",[[\"VN_TI\",\"NOUN\"],[\"ACQUIRE\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"görün\",\"VERB\",[[\"VN_TI\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"görün\",\"VERB\",[[\"VN_TI\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"görün\",\"VERB\",[[\"VN_TI\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"görün\",\"VERB\",[[\"VN_TI\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"görün\",\"VERB\",[[\"VN_TI\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"görüntü\",\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"görüntü\",\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"görüntü\",\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"görüntü\",\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"görüntü\",\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"görüntü\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"görüntü\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"görüntü\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"görüntü\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"görüntü\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"görüntüle\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"görüntüle\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"görüntüle\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"görüntüle\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"görüntüle\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.4275/6",
+      "raw": "kapatılacağı",
+      "groups": [
+        "time"
+      ],
+      "excerpt": "kaldığı sürede ekranın kapatılacağı zamanı seçebilirsiniz .",
+      "p15": "kapa+Verb^DB+Verb+Caus^DB+Verb+Pass+Pos^DB+Noun+FutPart+A3sg+P3sg+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "kapatılacağı",
+        "key": "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          15023,
+          223015,
+          222990,
+          223219,
+          224054
+        ],
+        "surfaces": [
+          "kapa",
+          "t",
+          "ıl",
+          "acağ",
+          "ı"
+        ]
+      },
+      "candidate_keys": [
+        "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"kapat\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"kapat\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"kapat\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"kapat\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"kapat\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.6477/15",
+      "raw": "isteyeceği",
+      "groups": [
+        "time"
+      ],
+      "excerpt": "işlenmiş olduğunu doğrulamayı isteyeceği zamanlar olabilir .",
+      "p15": "iste+Verb+Pos^DB+Noun+FutPart+A3sg+P3sg+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "isteyeceği",
+        "key": "[\"iste\",\"VERB\",[[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          11716,
+          223228,
+          224055
+        ],
+        "surfaces": [
+          "iste",
+          "yeceğ",
+          "i"
+        ]
+      },
+      "candidate_keys": [
+        "[\"iste\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"iste\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"iste\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"iste\",\"VERB\",[[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"iste\",\"VERB\",[[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.143.100/6",
+      "raw": "kalabileceği",
+      "groups": [
+        "time"
+      ],
+      "excerpt": "yüzde 80'i gebe kalabileceği günleri bilmiyor .",
+      "p15": "kal+Verb+Pos^DB+Verb+Able^DB+Adj+FutPart+P3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "kalabileceği",
+        "key": "[\"kal\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "ids": [
+          14351,
+          224005,
+          223222,
+          224055
+        ],
+        "surfaces": [
+          "kal",
+          "abil",
+          "eceğ",
+          "i"
+        ]
+      },
+      "candidate_keys": [
+        "[\"kal\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"kal\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"kal\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"kal\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"kal\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.304.59/7",
+      "raw": "yollayacağı",
+      "groups": [
+        "time"
+      ],
+      "excerpt": "büyütüp , askere yollayacağı günler gelir .",
+      "p15": "yolla+Verb+Pos^DB+Adj+FutPart+P3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "yollayacağı",
+        "key": "[\"yolla\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "ids": [
+          71972,
+          223225,
+          224054
+        ],
+        "surfaces": [
+          "yolla",
+          "yacağ",
+          "ı"
+        ]
+      },
+      "candidate_keys": [
+        "[\"yol\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"yol\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"yol\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"yol\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"yol\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"yolla\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"yolla\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"yolla\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"yolla\",\"VERB\",[[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"yolla\",\"VERB\",[[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.304.179/7",
+      "raw": "yollayacağı",
+      "groups": [
+        "time"
+      ],
+      "excerpt": "büyütüp , askere yollayacağı günler gelir .",
+      "p15": "yolla+Verb+Pos^DB+Adj+FutPart+P3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "yollayacağı",
+        "key": "[\"yolla\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "ids": [
+          71972,
+          223225,
+          224054
+        ],
+        "surfaces": [
+          "yolla",
+          "yacağ",
+          "ı"
+        ]
+      },
+      "candidate_keys": [
+        "[\"yol\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"yol\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"yol\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"yol\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"yol\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"yolla\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"yolla\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"yolla\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"yolla\",\"VERB\",[[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"yolla\",\"VERB\",[[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "1.3.166/10",
+      "raw": "olabileceği",
+      "groups": [
+        "content"
+      ],
+      "excerpt": "düşmanın pusuya yatmış olabileceği endişesiyle tetikteydi .",
+      "p15": "ol+Verb+Pos^DB+Verb+Able^DB+Noun+FutPart+A3sg+P3sg+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "olabileceği",
+        "key": "[\"ol\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          38665,
+          224005,
+          223222,
+          224055
+        ],
+        "surfaces": [
+          "ol",
+          "abil",
+          "eceğ",
+          "i"
+        ]
+      },
+      "candidate_keys": [
+        "[\"ol\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"ol\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"ol\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"ol\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"ol\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "1.8.160/13",
+      "raw": "bozacağı",
+      "groups": [
+        "content"
+      ],
+      "excerpt": "akışını bu yabancının bozacağı korkusu ve içgüdüsüyle",
+      "p15": "boz+Verb+Pos^DB+Noun+FutPart+A3sg+P3sg+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bozacağı",
+        "key": "[\"boz\",\"VERB\",[[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          103263,
+          223219,
+          224054
+        ],
+        "surfaces": [
+          "boz",
+          "acağ",
+          "ı"
+        ]
+      },
+      "candidate_keys": [
+        "[\"boz\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"boz\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"boz\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"boz\",\"VERB\",[[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"boz\",\"VERB\",[[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "1.13.448/13",
+      "raw": "reddedeceği",
+      "groups": [
+        "content"
+      ],
+      "excerpt": "yüz elli frangı reddedeceği korkusuyla kendini yediği",
+      "p15": "reddet+Verb+Pos^DB+Noun+FutPart+A3sg+P3sg+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "reddedeceği",
+        "key": "[\"reddet\",\"VERB\",[[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          46281,
+          223222,
+          224055
+        ],
+        "surfaces": [
+          "redded",
+          "eceğ",
+          "i"
+        ]
+      },
+      "candidate_keys": [
+        "[\"reddet\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"reddet\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"reddet\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"reddet\",\"VERB\",[[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"reddet\",\"VERB\",[[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.158.25/5",
+      "raw": "artıracağı",
+      "groups": [
+        "content"
+      ],
+      "excerpt": "işlere olan güveni artıracağı tahmin ediliyor .",
+      "p15": "art+Verb^DB+Verb+Caus+Pos^DB+Noun+FutPart+A3sg+P3sg+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "artıracağı",
+        "key": "[\"art\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          26456,
+          224451,
+          223219,
+          224054
+        ],
+        "surfaces": [
+          "art",
+          "ır",
+          "acağ",
+          "ı"
+        ]
+      },
+      "candidate_keys": [
+        "[\"art\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"art\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"art\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"art\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"art\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"artır\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"artır\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"artır\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"artır\",\"VERB\",[[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"artır\",\"VERB\",[[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.158.26/18",
+      "raw": "bekleyeceği",
+      "groups": [
+        "content"
+      ],
+      "excerpt": "haftaki program açıklamasını bekleyeceği tahmin ediliyor .",
+      "p15": "bekle+Verb+Pos^DB+Adj+FutPart+P3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bekleyeceği",
+        "key": "[\"bekle\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "ids": [
+          74856,
+          223228,
+          224055
+        ],
+        "surfaces": [
+          "bekle",
+          "yeceğ",
+          "i"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bek\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"bek\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bek\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"bek\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bek\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"bek\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"bek\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bek\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"bek\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bek\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"bekle\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"bekle\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bekle\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"bekle\",\"VERB\",[[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bekle\",\"VERB\",[[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.192.11/10",
+      "raw": "ulaşacağı",
+      "groups": [
+        "content"
+      ],
+      "excerpt": "3 - 4'lere ulaşacağı tahmin ediliyor .",
+      "p15": "ulaş+Verb+Pos^DB+Adj+FutPart+P3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "ulaşacağı",
+        "key": "[\"ulaş\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "ids": [
+          66093,
+          223219,
+          224054
+        ],
+        "surfaces": [
+          "ulaş",
+          "acağ",
+          "ı"
+        ]
+      },
+      "candidate_keys": [
+        "[\"ulaş\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"ulaş\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"ulaş\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"ulaş\",\"VERB\",[[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"ulaş\",\"VERB\",[[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.203.52/5",
+      "raw": "alınmayacağı",
+      "groups": [
+        "content"
+      ],
+      "excerpt": "açık FENERBAHÇELİLERİN adaya alınmayacağı söylentilerini yalanlayan Mehmet",
+      "p15": "al+Verb^DB+Verb+Pass+Neg^DB+Noun+FutPart+A3sg+P3sg+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "alınmayacağı",
+        "key": "[\"al\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          216243,
+          223002,
+          223888,
+          223225,
+          224054
+        ],
+        "surfaces": [
+          "al",
+          "ın",
+          "ma",
+          "yacağ",
+          "ı"
+        ]
+      },
+      "candidate_keys": [
+        "[\"al\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"al\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"al\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"al\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"al\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"alın\",\"VERB\",[[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"alın\",\"VERB\",[[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"alın\",\"VERB\",[[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"alın\",\"VERB\",[[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"alın\",\"VERB\",[[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.268.27/10",
+      "raw": "toplayamayacağı",
+      "groups": [
+        "content"
+      ],
+      "excerpt": "çıkması üzerine alacağını toplayamayacağı düşüncesiyle harekete geçen",
+      "p15": "topla+Verb^DB+Verb+Able+Neg^DB+Noun+FutPart+A3sg+P3sg+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "toplayamayacağı",
+        "key": "[\"topla\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          64026,
+          224021,
+          223888,
+          223225,
+          224054
+        ],
+        "surfaces": [
+          "topla",
+          "ya",
+          "ma",
+          "yacağ",
+          "ı"
+        ]
+      },
+      "candidate_keys": [
+        "[\"top\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"top\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"top\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"top\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"top\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"top\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"top\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"top\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"top\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"top\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"topla\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"topla\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"topla\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"topla\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"topla\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.286.8/13",
+      "raw": "toplayacağı",
+      "groups": [
+        "content"
+      ],
+      "excerpt": "oyların yüzde 32'sini toplayacağı tahmin ediliyor .",
+      "p15": "topla+Verb+Pos^DB+Adj+FutPart+P3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "toplayacağı",
+        "key": "[\"topla\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "ids": [
+          64026,
+          223225,
+          224054
+        ],
+        "surfaces": [
+          "topla",
+          "yacağ",
+          "ı"
+        ]
+      },
+      "candidate_keys": [
+        "[\"top\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"top\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"top\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"top\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"top\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"top\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"top\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"top\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"top\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"top\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"topla\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"topla\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"topla\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"topla\",\"VERB\",[[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"topla\",\"VERB\",[[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.319.53/12",
+      "raw": "vereceği",
+      "groups": [
+        "content"
+      ],
+      "excerpt": "açıklayın ve rehberin vereceği bilgilere göre ayrılma",
+      "p15": "ver+Verb+Pos^DB+Noun+FutPart+A3sg+P3sg+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "vereceği",
+        "key": "[\"ver\",\"VERB\",[[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          68352,
+          223222,
+          224055
+        ],
+        "surfaces": [
+          "ver",
+          "eceğ",
+          "i"
+        ]
+      },
+      "candidate_keys": [
+        "[\"ver\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+        "[\"ver\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"ver\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"ver\",\"VERB\",[[\"PART_FUT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"ver\",\"VERB\",[[\"PART_FUT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"verecek\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"verecek\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "1.3.166/11",
+      "raw": "endişesiyle",
+      "groups": [],
+      "excerpt": "pusuya yatmış olabileceği endişesiyle tetikteydi .",
+      "p15": "endişe+Noun+A3sg+P3sg+Ins",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "endişesiyle",
+        "key": "[\"endişe\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_INS\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          210804,
+          224066,
+          223984
+        ],
+        "surfaces": [
+          "endişe",
+          "si",
+          "yle"
+        ]
+      },
+      "candidate_keys": [
+        "[\"endişe\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_INS\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "1.8.160/14",
+      "raw": "korkusu",
+      "groups": [],
+      "excerpt": "bu yabancının bozacağı korkusu ve içgüdüsüyle ona",
+      "p15": "korku+Noun+A3sg+P3sg+Nom",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "korkusu",
+        "key": "[\"korku\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          22208,
+          224069
+        ],
+        "surfaces": [
+          "korku",
+          "su"
+        ]
+      },
+      "candidate_keys": [
+        "[\"korku\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "1.13.448/14",
+      "raw": "korkusuyla",
+      "groups": [],
+      "excerpt": "elli frangı reddedeceği korkusuyla kendini yediği halde",
+      "p15": "korku+Noun+A3sg+P3sg+Ins",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "korkusuyla",
+        "key": "[\"korku\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_INS\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          22208,
+          224069,
+          223981
+        ],
+        "surfaces": [
+          "korku",
+          "su",
+          "yla"
+        ]
+      },
+      "candidate_keys": [
+        "[\"korku\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_INS\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.158.25/6",
+      "raw": "tahmin",
+      "groups": [],
+      "excerpt": "olan güveni artıracağı tahmin ediliyor .",
+      "p15": "tahmin+Noun+A3sg+Pnon+Nom",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "tahmin",
+        "key": "[\"tahmin\",\"NOUN\",[],\"NOUN\"]",
+        "ids": [
+          58311
+        ],
+        "surfaces": [
+          "tahmin"
+        ]
+      },
+      "candidate_keys": [
+        "[\"tahmin\",\"NOUN\",[],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.158.26/19",
+      "raw": "tahmin",
+      "groups": [],
+      "excerpt": "program açıklamasını bekleyeceği tahmin ediliyor .",
+      "p15": "tahmin+Noun+A3sg+Pnon+Nom",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "tahmin",
+        "key": "[\"tahmin\",\"NOUN\",[],\"NOUN\"]",
+        "ids": [
+          58311
+        ],
+        "surfaces": [
+          "tahmin"
+        ]
+      },
+      "candidate_keys": [
+        "[\"tahmin\",\"NOUN\",[],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.192.11/11",
+      "raw": "tahmin",
+      "groups": [],
+      "excerpt": "- 4'lere ulaşacağı tahmin ediliyor .",
+      "p15": "tahmin+Noun+A3sg+Pnon+Nom",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "tahmin",
+        "key": "[\"tahmin\",\"NOUN\",[],\"NOUN\"]",
+        "ids": [
+          58311
+        ],
+        "surfaces": [
+          "tahmin"
+        ]
+      },
+      "candidate_keys": [
+        "[\"tahmin\",\"NOUN\",[],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.203.52/6",
+      "raw": "söylentilerini",
+      "groups": [],
+      "excerpt": "FENERBAHÇELİLERİN adaya alınmayacağı söylentilerini yalanlayan Mehmet Koçarslan",
+      "p15": "söylenti+Noun+A3pl+P3sg+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "söylentilerini",
+        "key": "[\"söylenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          54078,
+          222967,
+          224055,
+          223472
+        ],
+        "surfaces": [
+          "söylenti",
+          "ler",
+          "i",
+          "ni"
+        ]
+      },
+      "candidate_keys": [
+        "[\"söylenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"söylenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"söylenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"söylenti\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"söylenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"söylenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"söylenti\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"söylenti\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.268.27/11",
+      "raw": "düşüncesiyle",
+      "groups": [],
+      "excerpt": "üzerine alacağını toplayamayacağı düşüncesiyle harekete geçen TMSF",
+      "p15": "düşünce+Noun+A3sg+P3sg+Ins",
+      "origin": "metadata",
+      "source_path": {
+        "word": "düşüncesiyle",
+        "key": "[\"düşünce\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_INS\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          201949,
+          224066,
+          223984
+        ],
+        "surfaces": [
+          "düşünce",
+          "si",
+          "yle"
+        ]
+      },
+      "candidate_keys": [
+        "[\"düşün\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_INS\",\"-\"]],\"NOUN\"]",
+        "[\"düşün\",\"VERB\",[[\"VN_CA\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_INS\",\"-\"]],\"NOUN\"]",
+        "[\"düşünce\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_INS\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.286.8/14",
+      "raw": "tahmin",
+      "groups": [],
+      "excerpt": "yüzde 32'sini toplayacağı tahmin ediliyor .",
+      "p15": "tahmin+Noun+A3sg+Pnon+Nom",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "tahmin",
+        "key": "[\"tahmin\",\"NOUN\",[],\"NOUN\"]",
+        "ids": [
+          58311
+        ],
+        "surfaces": [
+          "tahmin"
+        ]
+      },
+      "candidate_keys": [
+        "[\"tahmin\",\"NOUN\",[],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.319.53/13",
+      "raw": "bilgilere",
+      "groups": [],
+      "excerpt": "ve rehberin vereceği bilgilere göre ayrılma işlemlerinizi",
+      "p15": "bilgi+Noun+A3pl+Pnon+Dat",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bilgilere",
+        "key": "[\"bilgi\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          89988,
+          222967,
+          223482
+        ],
+        "surfaces": [
+          "bilgi",
+          "ler",
+          "e"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bil\",\"VERB\",[[\"VN_GI\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+        "[\"bil\",\"VERB\",[[\"VN_GI\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+        "[\"bil\",\"VERB\",[[\"VN_GI\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+        "[\"bilgi\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+        "[\"bilgi\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+        "[\"bilgi\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "1.15.588/15",
+      "raw": "gün",
+      "groups": [],
+      "excerpt": "bu işten kurtulacağı gün epey yaklaşmış olurdu",
+      "p15": "gün+Noun+A3sg+Pnon+Nom",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "gün",
+        "key": "[\"gün\",\"NOUN\",[],\"NOUN\"]",
+        "ids": [
+          219378
+        ],
+        "surfaces": [
+          "gün"
+        ]
+      },
+      "candidate_keys": [
+        "[\"gün\",\"NOUN\",[],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.1105/3",
+      "raw": "bir",
+      "groups": [],
+      "excerpt": "Elektronik tablonun tanıyabileceği bir tarih veya saat",
+      "p15": "bir+Det",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bir",
+        "key": "[\"bir\",\"DET\",[],\"DET\"]",
+        "ids": [
+          92466
+        ],
+        "surfaces": [
+          "bir"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bir\",\"ADJ\",[],\"ADJ\"]",
+        "[\"bir\",\"ADV\",[],\"ADV\"]",
+        "[\"bir\",\"DET\",[],\"DET\"]",
+        "[\"bir\",\"NUM\",[],\"NUM\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.1406/13",
+      "raw": "tarihi",
+      "groups": [],
+      "excerpt": "kartın geçerli olacağı tarihi ve bu kartın",
+      "p15": "tarih+Noun+A3sg+P3sg+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "tarihi",
+        "key": "[\"tarih\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          59433,
+          224055
+        ],
+        "surfaces": [
+          "tarih",
+          "i"
+        ]
+      },
+      "candidate_keys": [
+        "[\"tarih\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"tarih\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"tarihi\",\"ADJ\",[],\"ADJ\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.2538/20",
+      "raw": "zamanı",
+      "groups": [],
+      "excerpt": "en geç gelebileceği zamanı kestirebilirsiniz .",
+      "p15": "zaman+Noun+A3sg+Pnon+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "zamanı",
+        "key": "[\"zaman\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          72820,
+          223448
+        ],
+        "surfaces": [
+          "zaman",
+          "ı"
+        ]
+      },
+      "candidate_keys": [
+        "[\"zaman\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"zaman\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.3691/8",
+      "raw": "zaman",
+      "groups": [],
+      "excerpt": "okunan dillerde görüntüleneceği zaman , sağdan sola",
+      "p15": "zaman+Noun+A3sg+Pnon+Nom",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "zaman",
+        "key": "[\"zaman\",\"NOUN\",[],\"NOUN\"]",
+        "ids": [
+          72820
+        ],
+        "surfaces": [
+          "zaman"
+        ]
+      },
+      "candidate_keys": [
+        "[\"zaman\",\"NOUN\",[],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.4275/7",
+      "raw": "zamanı",
+      "groups": [],
+      "excerpt": "sürede ekranın kapatılacağı zamanı seçebilirsiniz .",
+      "p15": "zaman+Noun+A3sg+Pnon+Acc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "zamanı",
+        "key": "[\"zaman\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          72820,
+          223448
+        ],
+        "surfaces": [
+          "zaman",
+          "ı"
+        ]
+      },
+      "candidate_keys": [
+        "[\"zaman\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"zaman\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.6477/16",
+      "raw": "zamanlar",
+      "groups": [],
+      "excerpt": "olduğunu doğrulamayı isteyeceği zamanlar olabilir .",
+      "p15": "zaman+Noun+A3pl+Pnon+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "zamanlar",
+        "key": "[\"zaman\",\"NOUN\",[[\"NUMBER_PL\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          72820,
+          222970
+        ],
+        "surfaces": [
+          "zaman",
+          "lar"
+        ]
+      },
+      "candidate_keys": [
+        "[\"zaman\",\"NOUN\",[[\"COP_PRESENT\",\"VERB\"],[\"AGR_3_PLUR\",\"-\"]],\"VERB\"]",
+        "[\"zaman\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"]],\"ADJ\"]",
+        "[\"zaman\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"]],\"NOUN\"]",
+        "[\"zaman\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"zaman\",\"NOUN\",[[\"NUMBER_PL\",\"-\"]],\"NOUN\"]",
+        "[\"zamanla\",\"VERB\",[[\"PART_AOR\",\"ADJ\"]],\"ADJ\"]",
+        "[\"zamanla\",\"VERB\",[[\"PART_AOR\",\"NOUN\"]],\"NOUN\"]",
+        "[\"zamanla\",\"VERB\",[[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.143.100/7",
+      "raw": "günleri",
+      "groups": [],
+      "excerpt": "80'i gebe kalabileceği günleri bilmiyor .",
+      "p15": "gün+Noun+A3pl+P3sg+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "günleri",
+        "key": "[\"gün\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          219378,
+          222967,
+          224055
+        ],
+        "surfaces": [
+          "gün",
+          "ler",
+          "i"
+        ]
+      },
+      "candidate_keys": [
+        "[\"gün\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"gün\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"gün\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"gün\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"gün\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"gün\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]",
+        "[\"gün\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"gün\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]",
+        "[\"günle\",\"VERB\",[[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"günle\",\"VERB\",[[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"günle\",\"VERB\",[[\"PART_AOR\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"günle\",\"VERB\",[[\"PART_AOR\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.304.59/8",
+      "raw": "günler",
+      "groups": [],
+      "excerpt": ", askere yollayacağı günler gelir .",
+      "p15": "gün+Noun+A3pl+Pnon+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "günler",
+        "key": "[\"gün\",\"NOUN\",[[\"NUMBER_PL\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          219378,
+          222967
+        ],
+        "surfaces": [
+          "gün",
+          "ler"
+        ]
+      },
+      "candidate_keys": [
+        "[\"gün\",\"NOUN\",[[\"COP_PRESENT\",\"VERB\"],[\"AGR_3_PLUR\",\"-\"]],\"VERB\"]",
+        "[\"gün\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"]],\"ADJ\"]",
+        "[\"gün\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"]],\"NOUN\"]",
+        "[\"gün\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"gün\",\"NOUN\",[[\"NUMBER_PL\",\"-\"]],\"NOUN\"]",
+        "[\"günle\",\"VERB\",[[\"PART_AOR\",\"ADJ\"]],\"ADJ\"]",
+        "[\"günle\",\"VERB\",[[\"PART_AOR\",\"NOUN\"]],\"NOUN\"]",
+        "[\"günle\",\"VERB\",[[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.304.179/8",
+      "raw": "günler",
+      "groups": [],
+      "excerpt": ", askere yollayacağı günler gelir .",
+      "p15": "gün+Noun+A3pl+Pnon+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "günler",
+        "key": "[\"gün\",\"NOUN\",[[\"NUMBER_PL\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          219378,
+          222967
+        ],
+        "surfaces": [
+          "gün",
+          "ler"
+        ]
+      },
+      "candidate_keys": [
+        "[\"gün\",\"NOUN\",[[\"COP_PRESENT\",\"VERB\"],[\"AGR_3_PLUR\",\"-\"]],\"VERB\"]",
+        "[\"gün\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"]],\"ADJ\"]",
+        "[\"gün\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"]],\"NOUN\"]",
+        "[\"gün\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"gün\",\"NOUN\",[[\"NUMBER_PL\",\"-\"]],\"NOUN\"]",
+        "[\"günle\",\"VERB\",[[\"PART_AOR\",\"ADJ\"]],\"ADJ\"]",
+        "[\"günle\",\"VERB\",[[\"PART_AOR\",\"NOUN\"]],\"NOUN\"]",
+        "[\"günle\",\"VERB\",[[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.303.9/5",
+      "raw": "gereksinimlerin",
+      "groups": [],
+      "excerpt": "Biçimleri : Duygusal gereksinimlerin karşılanmayacağı beklentisi ,",
+      "p15": "gereksinim+Noun+A3pl+Pnon+Gen",
+      "origin": "metadata",
+      "source_path": {
+        "word": "gereksinimlerin",
+        "key": "[\"gereksinim\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          217263,
+          222967,
+          223534
+        ],
+        "surfaces": [
+          "gereksinim",
+          "ler",
+          "in"
+        ]
+      },
+      "candidate_keys": [
+        "[\"gereksinim\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"gereksinim\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"]],\"NOUN\"]",
+        "[\"gereksinim\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"gereksinim\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_2_SING\",\"-\"]],\"NOUN\"]",
+        "[\"gereksinim\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"gereksinim\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.342.28/10",
+      "raw": "faizlerin",
+      "groups": [],
+      "excerpt": "Kurulu toplantısından önce faizlerin düşürüleceği beklentisi dile",
+      "p15": "faiz+Noun+A3pl+Pnon+Gen",
+      "origin": "metadata",
+      "source_path": {
+        "word": "faizlerin",
+        "key": "[\"faiz\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          212826,
+          222967,
+          223534
+        ],
+        "surfaces": [
+          "faiz",
+          "ler",
+          "in"
+        ]
+      },
+      "candidate_keys": [
+        "[\"faiz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"faiz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"]],\"NOUN\"]",
+        "[\"faiz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"faiz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_2_SING\",\"-\"]],\"NOUN\"]",
+        "[\"faiz\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"faiz\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.352.4/11",
+      "raw": "zamanında",
+      "groups": [],
+      "excerpt": "ıncı gözden geçirmenin zamanında tamamlanamayacağı beklentisine girdi",
+      "p15": "zaman+Noun+A3sg+P3sg+Loc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "zamanında",
+        "key": "[\"zaman\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          72820,
+          224054,
+          223509
+        ],
+        "surfaces": [
+          "zaman",
+          "ı",
+          "nda"
+        ]
+      },
+      "candidate_keys": [
+        "[\"zaman\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+        "[\"zaman\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+        "[\"zamanında\",\"ADV\",[],\"ADV\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "1.1.118/7",
+      "raw": "şey",
+      "groups": [],
+      "excerpt": "sıra yapabileceği bir şey değildir Henry .",
+      "p15": "şey+Noun+A3sg+Pnon+Nom",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "şey",
+        "key": "[\"şey\",\"NOUN\",[],\"NOUN\"]",
+        "ids": [
+          57027
+        ],
+        "surfaces": [
+          "şey"
+        ]
+      },
+      "candidate_keys": [
+        "[\"şey\",\"NOUN\",[],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "1.2.396/25",
+      "raw": "çağında",
+      "groups": [],
+      "excerpt": "ihtiyar sayılacağı bir çağında sarayın namlı dilberlerinden",
+      "p15": "çağ+Noun+A3sg+P3sg+Loc",
+      "origin": "metadata",
+      "source_path": {
+        "word": "çağında",
+        "key": "[\"çağ\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          131171,
+          224054,
+          223509
+        ],
+        "surfaces": [
+          "çağ",
+          "ı",
+          "nda"
+        ]
+      },
+      "candidate_keys": [
+        "[\"çağ\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+        "[\"çağ\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.1105/4",
+      "raw": "tarih",
+      "groups": [],
+      "excerpt": "tablonun tanıyabileceği bir tarih veya saat yazdığınızda",
+      "p15": "tarih+Noun+A3sg+Pnon+Nom",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "tarih",
+        "key": "[\"tarih\",\"NOUN\",[],\"NOUN\"]",
+        "ids": [
+          59433
+        ],
+        "surfaces": [
+          "tarih"
+        ]
+      },
+      "candidate_keys": [
+        "[\"tarih\",\"NOUN\",[],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.1848/11",
+      "raw": "veya",
+      "groups": [],
+      "excerpt": "için kullanılabileceği bir veya daha çok bellek",
+      "p15": "veya+Conj",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "veya",
+        "key": "[\"veya\",\"CONJ\",[],\"CONJ\"]",
+        "ids": [
+          68442
+        ],
+        "surfaces": [
+          "veya"
+        ]
+      },
+      "candidate_keys": [
+        "[\"veya\",\"CONJ\",[],\"CONJ\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.3067/16",
+      "raw": "yordam",
+      "groups": [],
+      "excerpt": "için kullanabileceği bir yordam içermektedir .",
+      "p15": "yordam+Noun+A3sg+Pnon+Nom",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "yordam",
+        "key": "[\"yordam\",\"NOUN\",[],\"NOUN\"]",
+        "ids": [
+          72050
+        ],
+        "surfaces": [
+          "yordam"
+        ]
+      },
+      "candidate_keys": [
+        "[\"yordam\",\"NOUN\",[],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.3412/7",
+      "raw": "dosyaya",
+      "groups": [],
+      "excerpt": "için kullanacağı bir dosyaya erişemiyor .",
+      "p15": "dosya+Noun+A3sg+Pnon+Dat",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "dosyaya",
+        "key": "[\"dosya\",\"NOUN\",[[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          194452,
+          223485
+        ],
+        "surfaces": [
+          "dosya",
+          "ya"
+        ]
+      },
+      "candidate_keys": [
+        "[\"dosya\",\"NOUN\",[[\"CASE_DAT\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "2.1.5876/7",
+      "raw": "ileti",
+      "groups": [],
+      "excerpt": "an işleyemeyeceği bir ileti alırsa , iletiyi",
+      "p15": "ileti+Noun+A3sg+Pnon+Nom",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "ileti",
+        "key": "[\"ileti\",\"NOUN\",[],\"NOUN\"]",
+        "ids": [
+          9987
+        ],
+        "surfaces": [
+          "ileti"
+        ]
+      },
+      "candidate_keys": [
+        "[\"ileti\",\"NOUN\",[],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.23.5/13",
+      "raw": "projeydi",
+      "groups": [],
+      "excerpt": "öngörüp gerçekleştirebileceği bir projeydi .",
+      "p15": "proje+Noun+A3sg+Pnon+Nom^DB+Verb+Zero+Past+A3sg",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "projeydi",
+        "key": "[\"proje\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          44995,
+          222886,
+          223729
+        ],
+        "surfaces": [
+          "proje",
+          "ydi",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"proje\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.50.49/17",
+      "raw": "yeni",
+      "groups": [],
+      "excerpt": "yürürlüğe koyacağı bir yeni transfer yönetmeliği var",
+      "p15": "yeni+Adj",
+      "origin": "metadata",
+      "source_path": {
+        "word": "yeni",
+        "key": "[\"yeni\",\"ADJ\",[],\"ADJ\"]",
+        "ids": [
+          71135
+        ],
+        "surfaces": [
+          "yeni"
+        ]
+      },
+      "candidate_keys": [
+        "[\"yen\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"yen\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"yeni\",\"ADJ\",[],\"ADJ\"]",
+        "[\"yeni\",\"ADV\",[],\"ADV\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.89.15/14",
+      "raw": "şey",
+      "groups": [],
+      "excerpt": "hekimin anlayabileceği bir şey .",
+      "p15": "şey+Noun+A3sg+Pnon+Nom",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "şey",
+        "key": "[\"şey\",\"NOUN\",[],\"NOUN\"]",
+        "ids": [
+          57027
+        ],
+        "surfaces": [
+          "şey"
+        ]
+      },
+      "candidate_keys": [
+        "[\"şey\",\"NOUN\",[],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.114.17/6",
+      "raw": "formülde",
+      "groups": [],
+      "excerpt": "kamuoyuna satabileceği bir formülde ısrar edecek .",
+      "p15": "formül+Noun+A3sg+Pnon+Loc",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "formülde",
+        "key": "[\"formül\",\"NOUN\",[[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          215187,
+          223500
+        ],
+        "surfaces": [
+          "formül",
+          "de"
+        ]
+      },
+      "candidate_keys": [
+        "[\"formül\",\"NOUN\",[[\"CASE_LOC\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.138.83/4",
+      "raw": "şey",
+      "groups": [],
+      "excerpt": "bana vereceği bir şey yok , bir",
+      "p15": "şey+Noun+A3sg+Pnon+Nom",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "şey",
+        "key": "[\"şey\",\"NOUN\",[],\"NOUN\"]",
+        "ids": [
+          57027
+        ],
+        "surfaces": [
+          "şey"
+        ]
+      },
+      "candidate_keys": [
+        "[\"şey\",\"NOUN\",[],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.156.21/5",
+      "raw": "altyapının",
+      "groups": [],
+      "excerpt": "para kazanabileceği bir altyapının oluşması lazım \"",
+      "p15": "altyapı+Noun+A3sg+Pnon+Gen",
+      "origin": "metadata",
+      "source_path": {
+        "word": "altyapının",
+        "key": "[\"altyapı\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          218163,
+          223545
+        ],
+        "surfaces": [
+          "altyapı",
+          "nın"
+        ]
+      },
+      "candidate_keys": [
+        "[\"altyapı\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"altyapı\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.186.18/4",
+      "raw": "sanatçı",
+      "groups": [],
+      "excerpt": "örnek alabileceği bir sanatçı olmamasına karşın üç",
+      "p15": "sanatçı+Noun+A3sg+Pnon+Nom",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "sanatçı",
+        "key": "[\"sanat\",\"NOUN\",[[\"N_AGENT\",\"NOUN\"]],\"NOUN\"]",
+        "ids": [
+          48706,
+          223620
+        ],
+        "surfaces": [
+          "sanat",
+          "çı"
+        ]
+      },
+      "candidate_keys": [
+        "[\"sanat\",\"NOUN\",[[\"N_AGENT\",\"NOUN\"]],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    },
+    {
+      "position": "3.203.58/19",
+      "raw": "tesis",
+      "groups": [],
+      "excerpt": "kişiyi ağırlayabileceği bir tesis yapmak . \"",
+      "p15": "tesis+Noun+A3sg+Pnon+Nom",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "tesis",
+        "key": "[\"tesis\",\"NOUN\",[],\"NOUN\"]",
+        "ids": [
+          62337
+        ],
+        "surfaces": [
+          "tesis"
+        ]
+      },
+      "candidate_keys": [
+        "[\"tesis\",\"NOUN\",[],\"NOUN\"]"
+      ],
+      "gap": null,
+      "focus": false
+    }
+  ],
+  "independent": false,
+  "applied": false
+}

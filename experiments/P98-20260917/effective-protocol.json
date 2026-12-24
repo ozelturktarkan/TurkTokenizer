@@ -1,0 +1,23 @@
+{
+  "stage": "P98",
+  "baseline": "P97",
+  "created_utc": "2026-09-16T23:42:44.298880+00:00",
+  "hypothesis": "Ranking only needs indices. Shared raw generation plus in-place projection and two sort/dedup operations can replace four sort/dedup operations and two temporary index allocations. Full CRC feature API remains exact.",
+  "basis": "P94 diagnostic feature sort/unique inclusive warm4.103ms; P96/P97 removed transient strings but still sort CRC arrays discarded by ranking. No predicted gain assumed.",
+  "changed_sources": [
+    "features.rs",
+    "ranking.rs"
+  ],
+  "fixed": [
+    "raw descriptor/context bytes and CRC generation",
+    "canonical path parsing and candidates",
+    "public full CRC feature API",
+    "sorted local/context bucket IDs and same f32 summation order",
+    "A1/runtime/gate/numeric and f32 weights",
+    "physical IDs and stable P21",
+    "4MiB/1024cache"
+  ],
+  "validation": "5037 cases incl7errors,466439CRC,10060 exact index comparisons;10005 synthetic projection cases incl exact duplicates/modulo collisions/range isolation/empty arrays;2084encode/full/IDs/wire/roundtrip,484full audits,cache/budget/eviction,Send+Sync. Reused regression only, no closed TEST.",
+  "timing": "Same serial rotating 3freshprocesses/arm first+20warm early3/last6, contemporaneous P97 and BPE,84panel first/repeat3processes;same frozen classifier/probabilities;raw memory retained;no OS cache flush.",
+  "continuation": "completion-controller-v1/controller.py run;actual exit queues next same-thread decision once"
+}

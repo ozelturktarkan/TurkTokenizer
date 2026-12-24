@@ -1,0 +1,116 @@
+{
+  "phase": "P599",
+  "loss_run": "20261224T105327384379Z",
+  "source_run": "20261224T100942000651Z",
+  "reference_run": "20261224T094433630406Z",
+  "pool_run": "20261224T042554030031Z",
+  "base": "genis",
+  "review": "e3e58ea2a7644a1d9f5fa2e06abd9bcb0f78c384ec8cb9d27185bb1ab966fa5c",
+  "arms": [
+    "dar",
+    "genis"
+  ],
+  "primary": "dar",
+  "comparison": "genis",
+  "scope": {
+    "positions": 28450,
+    "sentences": 2497,
+    "slots": 28065,
+    "accepted": 23708,
+    "aligned": 23706,
+    "unaligned": 2,
+    "focus": 14,
+    "focus_sentences": 14,
+    "focus_dev": 6,
+    "focus_p225": 8,
+    "candidates": 44,
+    "paths": 44,
+    "ref_paths": 6,
+    "sequences": 44,
+    "contrasts": 10,
+    "by_group": {
+      "loss": 3,
+      "other": 15,
+      "unknown": 26
+    },
+    "focus_token_total": 6,
+    "token_total": 21781,
+    "token_ok": 21680,
+    "all_candidates": 73014,
+    "ambiguous": 16392
+  },
+  "baseline": {
+    "correct": 22259,
+    "wrong": 150,
+    "bpe": 4634,
+    "unknown": 1297,
+    "split": 110
+  },
+  "protections": {
+    "correct": 22259,
+    "token": 21680,
+    "gains": 2,
+    "prior6": 6,
+    "weak5": 5,
+    "same": 41,
+    "prior9": 9,
+    "prior12": 12,
+    "flagged7": 7,
+    "prior2": 2,
+    "prior19": 19,
+    "prior41": 41,
+    "recovered": 1,
+    "blocks": 27,
+    "history": 489,
+    "gaps": 98,
+    "avoided": 8,
+    "same_form_correct": 62,
+    "prior4": 4,
+    "peers": 708,
+    "previous52": 52
+  },
+  "groups": {
+    "loss": 1,
+    "other": 5,
+    "unknown": 8
+  },
+  "a1_contract_id": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "models": {
+    "P185": {
+      "a1": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+      "a3": "P181C:P21:66f32acc629b41b43dbc90b20c92fa09c587fcff06f368c90c9bbebe6173112b:90af1a6da18ec6e570263106f5c5e0d17b7d6bbbd2474511266991d1c76f71c6:294cac0e56c43242fbd0f9faf446f0a87a74d5300ac05a12d2fe540cd6649e81:0fbc653fe42f2689968f9694a69ed149caca489f18bd375d2351c61f749b9ae8:ce380cab054137985c3ec75ba67c2cf0d253d1c162379ee057ce1c12ec7d79b8:540ec3b4348f9fceaeb3e1f7f738ac2974da6d9527da5f017edefa4b77427f41:isaret",
+      "a2": "P185:68e221038b5d1375b4b2670d79c2df849fe80a632a2a53e0f7685546869f76ea:P184:09fcd83d85a181643c27c6c306255d66dd1e88560d93d842b28789e6a20490ee"
+    },
+    "A": {
+      "a1": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+      "a2": "P562:A:6e485f6da29417a2b6a7723e028e778368ff116091962ccc578b9f85ac5c45f5",
+      "a3": "P561:A:b568bc0e3f67e06058f10c74c9edacf512f62567a2d1f97e4111013a028d6a4b"
+    },
+    "B": {
+      "a1": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+      "a2": "P562:B:c8648665fad073fb2926bf347896daef8e68e39baf62124a3351111f87f8f4e4",
+      "a3": "P561:B:036479fdce368fc44681e0723fc5fc70269019c200affad47f92f816a56aa4e8"
+    }
+  },
+  "package": {
+    "__init__.py": "0e971aad31028a5fff3ce9670321ac95b671ce717c6668fabd635b0d2f3cd9c1",
+    "hazirla.py": "4fad62d3a026100f59fba8e54d576f0180c0ec58634841af663174f97a7bcc58",
+    "izler.py": "09207f52f21435649c80336a042dca0811bbe2f01072f2e396806c46413a5be3",
+    "kural.py": "f0a2b1ca00719b91d044e349110a215ef1223883cc7434eea9139328538870c7",
+    "kontrol.py": "44a32957cf548f7ba188030eec539cde2d3fd9a5039fda8e2563890158161158",
+    "olcum.py": "09a8849698be897f8cd4c033f2ace6051c4419085a984310e9135bd24a298933",
+    "rapor.py": "d0d56eff1a0519d6552bb9fe3d54be3c035db54f36c032fba72153b35ec40816",
+    "run.py": "774e771d6c99a7d12dc32bf23fabb143c6b7a5791fbe4ef76fd4191bb807233a",
+    "BASLAT.cmd": "707a3ae715aacf3505906a3e9109b9c018e8cb07b568fd2dec13786ac34ea601",
+    "README.md": "517fba0c64362a2307c45837dc6a230149344c0c4028756a2020004de4514e98"
+  },
+  "runner": "BASLAT.cmd",
+  "experiment_started": false,
+  "training_applied": false,
+  "calibration_applied": false,
+  "production_changed": false,
+  "labels_changed": false,
+  "sealed_test_used": false,
+  "independent_result": false,
+  "shadow_only": true
+}

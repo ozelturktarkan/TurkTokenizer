@@ -1,0 +1,343 @@
+{
+  "id": "P134-SF-ROLE-SCOPE-LEXICAL-CONTRAST-PACKAGE",
+  "date": "2026-11-25",
+  "status": "FROZEN_IMPLEMENTATION_PROTOCOL",
+  "objective": "Separate short role-scope instruction and actor/object/overt-owner-presence contrasts, using frozen SF and the same existing N weights.",
+  "authorization_current": {
+    "plan": true,
+    "working_dataset": true,
+    "runner": true,
+    "native_preparation": true,
+    "agent_model_inference": false,
+    "user_launcher_inference": true,
+    "training": false
+  },
+  "model": {
+    "name": "Qwen3-0.6B-Base",
+    "local_path": "V:/TurkTokenizer/Deneyler/hf-runtime-v1/Qwen3-0.6B-Base",
+    "revision": "2dbaa23833ca4f21ecbf38999b27ba8d3cebedde",
+    "weights_sha256_expected": "cd2a512003e2f9f3cd3c32a9c3573f820bb28c940f73c57b1ddaa983d9223eba",
+    "initialization": "P131 N.pt restored in full; same LoRA construction seed retained only for compatibility. No training.",
+    "training_seed": 13111,
+    "lora": {
+      "r": 8,
+      "alpha": 16,
+      "dropout": 0,
+      "target_modules": [
+        "q_proj",
+        "v_proj"
+      ],
+      "dtype": "FP32",
+      "expected_trainable_parameters": 1146880
+    },
+    "base_dtype": "BF16",
+    "base_frozen": true,
+    "new_embedding_adapter": false,
+    "auxiliary_head": false,
+    "tokenizer_changes": false,
+    "loss": "No loss/optimizer/backward; inference only after a future explicit --infer action.",
+    "parameters_validation": "Uygulamada bütün kollarda aynı aktif LoRA parametre sayısı ve başlangıç hash'i doğrulanmalı.",
+    "checkpoint": "V:/TurkTokenizer/Deneyler/P131-20261125/models/N.pt",
+    "checkpoint_sha256": "3c522b3b9a37c11b29f68885f874daf3517e35473f73ac99e765faea95947ac5",
+    "base": "Qwen3-0.6B-Base",
+    "weights": "Same existing N LoRA for all inputs; no new weights, labels, embeddings, head, optimizer or calibration."
+  },
+  "frozen": {
+    "p21_lock_sha256": "99ebf5ca4de9cadbabf7e19ca9d0c74a8eed6f9e2091ffbeec96e958d808abda",
+    "id_count": 345127,
+    "P21": true,
+    "A1_A2_A3": true,
+    "P119_P128": true,
+    "P132_query_router_field_reader": true,
+    "P132_results": true,
+    "closed_TEST_not_accessed": true,
+    "checkpoint": "V:/TurkTokenizer/Deneyler/P131-20261125/models/N.pt",
+    "checkpoint_sha256": "3c522b3b9a37c11b29f68885f874daf3517e35473f73ac99e765faea95947ac5"
+  },
+  "arms": {
+    "SF": {
+      "instruction": "Yalnız verilen bağlama göre cevapla. Sahibin kimliği açıkça belirtilmiyorsa Belirtilmedi seç. Yanıt olarak yalnız seçenek harfini ver.",
+      "standalone_instruction_tokens": 43,
+      "body": "Exact SF body; replace ONLY the first instruction line.",
+      "purpose": "Unchanged P133-R1 SF reference."
+    },
+    "K": {
+      "instruction": "Yalnız verilen bağlama göre cevapla. Yalnız sahiplik sorusunda, sorulan olayın açık sahibi belirtilmemişse Belirtilmedi seç. Yanıt olarak yalnız seçenek harfini ver.",
+      "standalone_instruction_tokens": 54,
+      "body": "Exact SF body; replace ONLY the first instruction line.",
+      "purpose": "Single predeclared short role-conditioned absence candidate."
+    },
+    "U": {
+      "instruction": "Yalnız verilen bağlama göre cevapla. Sahibin kimliği açıkça belirtilmiyorsa Belirtilmedi seç. Verilen bilgileri dikkate al. Yanıt olarak yalnız seçenek harfini ver.",
+      "standalone_instruction_tokens": 54,
+      "body": "Exact SF body; replace ONLY the first instruction line.",
+      "purpose": "Length/position control retaining unscoped absence plus generic task reminder; not semantically inert."
+    }
+  },
+  "instruction_control": {
+    "K_U_same_length": true,
+    "delta_to_SF": 11,
+    "selection": "Tokenizer length only; no model output.",
+    "interpretation": "K-SF total operational change; U-SF this reminder/length change; K-U equal-length contrast, not pure semantic causality."
+  },
+  "factorial": {
+    "actor": [
+      "ressam",
+      "yazar"
+    ],
+    "object": [
+      "resim",
+      "tahta"
+    ],
+    "overt_owner": [
+      "present",
+      "absent"
+    ],
+    "verb": "sil / sildi",
+    "word_order_blocks": [
+      "VSO",
+      "SVO"
+    ],
+    "question_role": [
+      "subject",
+      "owner"
+    ],
+    "constant_overt_owner": "memur / memurun",
+    "inflection": {
+      "resim": {
+        "absent": "resmi",
+        "present": "resmini"
+      },
+      "tahta": {
+        "absent": "tahtayı",
+        "present": "tahtasını"
+      }
+    },
+    "full_context_distractors": [
+      "[C1] Öğrencinin kitabını doktor okudu.",
+      "[C2] Doktorun bardağını öğrenci aldı."
+    ],
+    "target_source_id": "C3, reference metadata only; NEVER pass as computed route.",
+    "raw_contexts": 16,
+    "semantic_cells": 8,
+    "semantic_questions": 32,
+    "option_rotations": [
+      [
+        "ressam",
+        "yazar",
+        "memur",
+        "Belirtilmedi"
+      ],
+      [
+        "yazar",
+        "memur",
+        "Belirtilmedi",
+        "ressam"
+      ],
+      [
+        "memur",
+        "Belirtilmedi",
+        "ressam",
+        "yazar"
+      ],
+      [
+        "Belirtilmedi",
+        "ressam",
+        "yazar",
+        "memur"
+      ]
+    ],
+    "diagnostic_rows": 128,
+    "diagnostic_categories": {
+      "subject": 64,
+      "owner_present": 32,
+      "owner_absent": 32
+    },
+    "row_order": [
+      "actor:ressam,yazar",
+      "object:resim,tahta",
+      "owner:present,absent",
+      "word_order:VSO,SVO",
+      "role:subject,owner",
+      "rotation:0,1,2,3"
+    ],
+    "matching": "Change one actor/object/presence factor; keep remaining factors, word order, role and option rotation fixed. Every arm sees every cell.",
+    "confounds": "Token/morphology/length/span changes accompany lexical swaps; presence changes genitive, object inflection and subject question. Controlled text contrasts, not pure latent semantics. Two orders and four rotations are blocks, not independent families.",
+    "permutations": "Four cyclic rotations are balancing blocks; no all-24 search or new C-ID axis. Old A/B counterparts remain in regression."
+  },
+  "regression": {
+    "source": "V:\\TurkTokenizer\\Deneyler\\P133-R1-20261125",
+    "selection": "All 288 unchanged P133 rows; ordered IDs in secim-listesi.json.",
+    "stress": 160,
+    "controls": 128,
+    "families": 36,
+    "categories": {
+      "owner_present": 72,
+      "subject": 144,
+      "owner_absent": 72
+    },
+    "archive_N": "Secondary archived comparison on 288 only; no new N input arm or diagnostic N reference claim.",
+    "D": "Frozen deterministic diagnostic, keep correct/wrong/abstain; no answer injection or choice masks."
+  },
+  "field_contract": {
+    "source": "P132 select_field(query, routing, full_context_view), before choices or reference access.",
+    "forbidden": [
+      "gold",
+      "correct_option_letter",
+      "reference_root",
+      "reference_role",
+      "target_event_reference_only",
+      "generator_identity",
+      "family_id",
+      "option_candidate_mapping"
+    ],
+    "source_field": "Raw value and original sentence-local span; VAR. G0_kök=tek means one root+POS+derivation identity within the bounded G0 comparison view, not unique morphology.",
+    "explicit_absence": "Only requested OVERT_OWNER plus verified NO_OVERT_OWNER; value is the literal 'açık sahip belirtilmemiş', not the answer choice Belirtilmedi; no invented token span.",
+    "unknown": "No selected value/source event when routing or field is unknown. Use ÇÖZÜLEMEDİ / BELİRSİZ; do not map to absence.",
+    "ambiguity": "Preserve original canonical keys in metadata. SOURCE_FIELD with multiple G0 lexical identities remains VAR with G0_kök=çoklu; do not force a normalized answer.",
+    "scope": "A SUBJECT field line shows the subject, even when that event's owner is absent; requested field state and owner state are separate.",
+    "templates": {
+      "SOURCE_FIELD": "Alan kanıtı: {özne|açık_sahip}={raw} ({sid}:{start}-{end}); durum=VAR; G0_kök={tek|çoklu}.",
+      "EXPLICIT_ABSENCE": "Alan kanıtı: açık_sahip=açık sahip belirtilmemiş ({sid}); durum=YOK; G0_kök=uygulanmaz.",
+      "UNKNOWN": "Alan kanıtı: {özne|açık_sahip|belirsiz}=ÇÖZÜLEMEDİ; durum=BELİRSİZ; kaynak=—."
+    }
+  },
+  "crop_contract": {
+    "compute_on": "Always full original context; never route again on a cropped view.",
+    "eligible": "Routing UNIQUE AND select_field state SOURCE_FIELD or EXPLICIT_ABSENCE AND valid complete source evidence.",
+    "remove": "Both other raw clauses and their evidence rows, preserving selected original raw text, C ID and source offsets. Never mutate source documents.",
+    "fallback": "On AMBIGUOUS/NO_MATCH/ANALYSIS_UNKNOWN/query UNKNOWN/invalid field, retain full context. S=T byte-for-byte; SF=F byte-for-byte. Do not choose first matching event.",
+    "keep": [
+      "question",
+      "choices",
+      "choice_order",
+      "original_source_ids",
+      "all_candidate_keys_in_metadata",
+      "arm_instruction_fixed_by_protocol; SF uses old instruction exactly"
+    ],
+    "not_done": "No automatic answer correction, output mask, D gate or forced abstention for SLM."
+  },
+  "input_separation": "Frozen P132 query/route/field on full public context before reference or option mapping. Original candidate sets, C IDs and local offsets preserved. P133 valid_source gates cropping. Unknown is not absence; never force generator C3.",
+  "metrics": {
+    "instruction_pairs": [
+      "K-SF",
+      "U-SF",
+      "K-U"
+    ],
+    "per_row": [
+      "correctness",
+      "predicted text/letter",
+      "all four logits/probabilities",
+      "gold-minus-Belirtilmedi margin for subject/owner-present",
+      "gold-minus-best-wrong margin",
+      "length/body/source/mask/position hashes",
+      "query/route/field/fallback",
+      "ties"
+    ],
+    "slices": [
+      "diagnostic and regression separately",
+      "stress and controls",
+      "subject with owner present/absent",
+      "owner-present and owner-absent",
+      "each actor x object x owner x role cell",
+      "both word orders",
+      "each rotation",
+      "four SF errors, nine T owner losses, S control loss, ambiguous routes"
+    ],
+    "factor_edges": "Within each arm and matched other factors: fixed/broken/unchanged for yazar-ressam, tahta-resim, owner-present minus owner-absent. Compare answer texts; owner gold changes across presence.",
+    "lexical_interaction": "In subject/owner-absent: [accuracy(yazar,resim)-accuracy(ressam,resim)]-[accuracy(yazar,tahta)-accuracy(ressam,tahta)], balanced over orders/rotations. Repeat for owner-present subjects. Show each arm and K-SF/K-U change of these gaps.",
+    "absence_interaction": "For each actor/object/role, arm gain in owner-absent minus arm gain in owner-present; disclose cell counts and exact pairs.",
+    "regression_uncertainty": {
+      "method": "paired family bootstrap; all family rows together; cohort x original-source strata; descriptive seen-family variability only",
+      "replicates": 10000,
+      "seed": 13420261125,
+      "interval": "2.5/97.5 percentiles; no population-generalization claim"
+    },
+    "diagnostic_uncertainty": "No IID binomial interval/p-value over 128 repeats. Show 8 cells, 2 word-order blocks, all 32 semantic questions."
+  },
+  "decision": {
+    "technical": "All source/format/readout/sentinel/archive checks pass; preserve partial artifacts on failure, no automatic rerun.",
+    "candidate_to_further_regression": "K fixes >=1 of four old SF errors, breaks none of 284 SF-correct regression rows, and introduces no SF-to-K loss on either new diagnostic owner category. Also disclose diagnostic subject losses; no pooled hidden tradeoff.",
+    "scope_evidence": "Support for role-scope hypothesis only if K beats U in predeclared 32 subject/owner-absent diagnostic rows, with exact cells/old-four behavior disclosed. Equal/better U does not isolate scope.",
+    "limits": "Next-step signal, not production acceptance, 90% quota or proof. Do not switch to U or tune K after outputs. No automatic next experiment.",
+    "later": "Freeze one candidate, separately requested full 768 P132 regression, then overlap-audited unseen families. Training is separate."
+  },
+  "runtime": {
+    "shape": [
+      1,
+      512
+    ],
+    "padding": "right",
+    "pad_token_id": 151643,
+    "mask": "bool, true only for active tokens; preserve active EOS/pad IDs",
+    "position_ids": "(mask.cumsum(-1)-1).clamp_min(0)",
+    "readout": "Original spaced labels [ A, B, C, D], IDs [362,425,356,422]; last active token, first maximum, record ties. Assert manifests, tokenizer and registered readout buffer separately.",
+    "batching": "One question and one arm per call; no dynamic padding, packing or KV reuse.",
+    "precision": "BF16 base, FP32 N LoRA; eval + inference_mode; requires_grad=False; SDPA; TF32 off; CPU 4/inter-op 2.",
+    "versions": {
+      "torch": "2.10.0+cu128",
+      "transformers": "4.57.6",
+      "peft": "0.18.1",
+      "tokenizers": "0.22.2"
+    },
+    "planned_call_order": "16 DEV sentinel IDs x SF,K,U; ordered 288 regression IDs x SF,K,U; diagnostic actor,object,presence,word_order,role,rotation x SF,K,U; same sentinel block.",
+    "checks": "48 start/end pairs exact logits/probabilities/answers/ties/shapes. All 288 SF main outputs must exactly match P133-R1 SF; 16 SF sentinels also compared with R1. Stop and preserve on technical deviation; no automatic retry.",
+    "overflow": "All 1,248 main and 48 distinct sentinel prompts <=512 before model loading. K/U full token counts equal per question. No truncation, dropping, widening or output-dependent revision.",
+    "identity": "Checkpoint, P21/native/tokenizer/data/source/shape/mask/position hashes; GPU/driver/CUDA/attention runtime logged; weights unchanged.",
+    "output_label_contract": {
+      "texts": [
+        " A",
+        " B",
+        " C",
+        " D"
+      ],
+      "token_ids": [
+        362,
+        425,
+        356,
+        422
+      ],
+      "source": "P131/P132 frozen manifest"
+    }
+  },
+  "planned_budget": {
+    "diagnostic_main_calls": 384,
+    "regression_main_calls": 864,
+    "main_calls": 1248,
+    "sentinel_calls": 96,
+    "sentinel_pairs": 48,
+    "total_model_calls": 1344,
+    "training_steps": 0,
+    "new_checkpoints": 0,
+    "automatic_repeats": 0,
+    "native_preparation": "Not executed/authorized now. Later first reuse verified frozen caches; enumerate missing lookups before native execution. No P21 changes."
+  },
+  "future_preparation_checks": [
+    "128 balanced factorial rows; paired edges, role/presence/letter balance; no gold or generator metadata in rendering.",
+    "288 public/reference/source/choice records unchanged; exact ID order, 16 fixed DEV sentinels and watchlists.",
+    "Frozen P132 parser/router/field and P133-R1 SF body; derive new evidence from native candidates, not gold fields.",
+    "Canonical keys/G0 ambiguity retained; SOURCE_FIELD, EXPLICIT_ABSENCE, ANALYSIS_UNKNOWN distinct; invalid source/route retains full context and row.",
+    "Only first line differs; body hashes equal; K/U full token counts equal; all prompts <=512 before model load.",
+    "Label IDs [362,425,356,422], actual buffer, active-EOS mask, right padding/last-active readout checked by CPU fixtures; existing contracts carried forward.",
+    "Measure full context/question/target clause/complete prompt overlap with P129/P131 train-DEV/P132/P133. Flag duplicates; do not count independent; exact input repeats must agree.",
+    "Preparation cannot infer or train; no train command. Mutable preflight output excluded from immutable input hashes.",
+    "Freeze source/data/instruction/code/readout/shape/runtime identities before later explicit inference; new run directory."
+  ],
+  "limitations": [
+    "Known-error-derived agent synthetic diagnostic, not independent evaluation/human gold; closed TEST untouched.",
+    "Four SF failures are two families; 128 repeats are not independent semantic examples.",
+    "One owner, verb, fixed C3 and two lexical pairs cannot establish broad role reasoning/internal mechanism.",
+    "Equal-length U controls body position/padding; generic reminder has semantics and token identities differ.",
+    "Inspected N training had no ressam-resim-sil; base-model pretraining coverage is unknown."
+  ],
+  "executed_now": {
+    "status": "See preparation-receipt.json for completed checks; runtime STATUS.json for later user execution."
+  },
+  "plan_source": "V:\\TurkTokenizer\\Deneyler\\P134-PLAN-20261125\\protocol.json",
+  "implementation": {
+    "tokenizers_version": "0.22.2",
+    "launcher_default": "EXPLICIT_INFER_BY_USER_DOUBLE_CLICK",
+    "no_auto_resume": true,
+    "training_command": false
+  }
+}

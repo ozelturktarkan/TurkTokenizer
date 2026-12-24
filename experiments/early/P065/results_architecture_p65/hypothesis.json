@@ -1,0 +1,12 @@
+{
+  "change": "Share equal immutable lexical strings and attribute sets while the original pinned constructors run. Original Lexeme class, values, index order and all source checks remain.",
+  "acceptance": {
+    "final_rss_mib": -8,
+    "cold_encode_seconds": 10,
+    "warm_encode_seconds": 15,
+    "warm_decode_seconds": 20,
+    "load_seconds": 30
+  },
+  "criteria_semantics": "Maximum percentage change against P64; require at least 8 percent lower final RSS. No additional corpus or label changes.",
+  "scope": "First storage intervention in the largest measured component. This does not implement a new Trie or quantize model weights."
+}

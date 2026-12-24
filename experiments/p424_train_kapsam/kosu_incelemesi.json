@@ -1,0 +1,720 @@
+{
+  "phase": "P424",
+  "run": "20261217T231946693232Z",
+  "rerun": false,
+  "agent_draft": true,
+  "independent_evaluation": false,
+  "applied": false,
+  "totals": {
+    "sentences": 27512,
+    "tokens": 364498,
+    "documents": 271,
+    "unique_contents": 26957,
+    "duplicate_rows": 555,
+    "repeated_contents": 464
+  },
+  "sources": 164,
+  "package": 11,
+  "checks": 50,
+  "previous": 196,
+  "distinct_endpoint_roots": {
+    "p418": {
+      "union": 3982,
+      "overlap": 1563
+    },
+    "rf_open": {
+      "union": 2219,
+      "overlap": 539
+    },
+    "tk_open": {
+      "union": 2184,
+      "overlap": 523
+    },
+    "zed_open": {
+      "union": 2189,
+      "overlap": 531
+    },
+    "ek_open": {
+      "union": 2189,
+      "overlap": 531
+    },
+    "adjacent": {
+      "union": 100,
+      "overlap": 2
+    },
+    "linked": {
+      "union": 100,
+      "overlap": 2
+    },
+    "reviewable": {
+      "union": 44,
+      "overlap": 0
+    },
+    "eligible": {
+      "union": 44,
+      "overlap": 0
+    },
+    "open": {
+      "union": 43,
+      "overlap": 0
+    },
+    "parallel": {
+      "union": 0,
+      "overlap": 0
+    },
+    "person": {
+      "union": 0,
+      "overlap": 0
+    },
+    "changed": {
+      "union": 0,
+      "overlap": 0
+    },
+    "dual": {
+      "union": 39,
+      "overlap": 0
+    },
+    "signal": {
+      "union": 2,
+      "overlap": 0
+    },
+    "signal_blocked": {
+      "union": 2,
+      "overlap": 0
+    },
+    "signal_held": {
+      "union": 0,
+      "overlap": 0
+    },
+    "without_prior": {
+      "union": 98,
+      "overlap": 2
+    },
+    "without_cards": {
+      "union": 90,
+      "overlap": 2
+    },
+    "new_changed": {
+      "union": 0,
+      "overlap": 0
+    },
+    "new_change_no_card": {
+      "union": 0,
+      "overlap": 0
+    }
+  },
+  "states": {
+    "p418": {
+      "hypothesis": 1599,
+      "blocked": 16771,
+      "supported": 6
+    },
+    "rf": {
+      "hypothesis": 3632,
+      "blocked": 14738,
+      "supported": 6
+    },
+    "tk": {
+      "hypothesis": 3503,
+      "blocked": 14738,
+      "defer": 129,
+      "supported": 6
+    },
+    "zed": {
+      "hypothesis": 3526,
+      "blocked": 14738,
+      "defer": 106,
+      "supported": 6
+    },
+    "ek": {
+      "hypothesis": 3526,
+      "blocked": 14738,
+      "defer": 106,
+      "supported": 6
+    }
+  },
+  "stops": {
+    "blocked": 57,
+    "no_parallel": 14,
+    "unavailable": 9,
+    "held": 1
+  },
+  "anchors": {
+    "1.15.172": {
+      "sid": "1.15.172",
+      "i": 3,
+      "found": true,
+      "stop": "no_parallel",
+      "observed": {
+        "E": false,
+        "K": "possible",
+        "EK": "unknown"
+      },
+      "previous": {
+        "E": false,
+        "K": "possible",
+        "EK": "unknown"
+      },
+      "matches": true
+    },
+    "T+": {
+      "sid": "2.1.3367",
+      "i": 0,
+      "found": true,
+      "stop": "blocked",
+      "observed": {
+        "E": true,
+        "K": "conflict",
+        "EK": "split_weaker"
+      },
+      "previous": {
+        "E": true,
+        "K": "conflict",
+        "EK": "split_weaker"
+      },
+      "matches": true
+    },
+    "2.1.2004": {
+      "sid": "2.1.2004",
+      "i": 10,
+      "found": true,
+      "stop": "held",
+      "observed": {
+        "E": true,
+        "K": "unknown",
+        "EK": "unknown"
+      },
+      "previous": {
+        "E": true,
+        "K": "unknown",
+        "EK": "unknown"
+      },
+      "matches": true
+    }
+  },
+  "reasons": {
+    "clause": 10256,
+    "coordination": 5899,
+    "inner_role": 6912,
+    "multiple_heads": 7279,
+    "multiple_owners": 4520,
+    "opaque_gap": 6680,
+    "overlap": 2611,
+    "chain": 1442,
+    "no_keys": 1104,
+    "unaligned": 119,
+    "control": 6
+  },
+  "sole_reason": {
+    "coordination": 1845,
+    "clause": 1508,
+    "multiple_owners": 236,
+    "no_keys": 357,
+    "multiple_heads": 164,
+    "chain": 139,
+    "unaligned": 24,
+    "inner_role": 13,
+    "overlap": 5,
+    "opaque_gap": 16,
+    "control": 5
+  },
+  "coordination_only": {
+    "n": 1845,
+    "unique": 1821,
+    "sentences": 1736,
+    "contents": 1712,
+    "documents": 249,
+    "gen": 958,
+    "heads": 907,
+    "bare": 0,
+    "union": 1505,
+    "local": 21
+  },
+  "reopened": [
+    {
+      "address": [
+        "1.3.169/0",
+        "1.3.169/1"
+      ],
+      "text": "Evin çatısı",
+      "stop": "no_parallel",
+      "history": {
+        "prior_sid": false,
+        "prior_content": false,
+        "old_pair": false,
+        "owner_card": false,
+        "head_card": false
+      },
+      "gen": [
+        "ev"
+      ],
+      "bare": [
+        "evin"
+      ]
+    },
+    {
+      "address": [
+        "1.5.575/3",
+        "1.5.575/4"
+      ],
+      "text": "yarın yarını",
+      "stop": "no_parallel",
+      "history": {
+        "prior_sid": false,
+        "prior_content": false,
+        "old_pair": false,
+        "owner_card": false,
+        "head_card": false
+      },
+      "gen": [
+        "yar"
+      ],
+      "bare": [
+        "yarın"
+      ]
+    },
+    {
+      "address": [
+        "1.8.296/10",
+        "1.8.296/11"
+      ],
+      "text": "boyun bağı",
+      "stop": "no_parallel",
+      "history": {
+        "prior_sid": false,
+        "prior_content": false,
+        "old_pair": false,
+        "owner_card": false,
+        "head_card": false
+      },
+      "gen": [
+        "boy"
+      ],
+      "bare": [
+        "boyun"
+      ]
+    },
+    {
+      "address": [
+        "1.13.247/7",
+        "1.13.247/8"
+      ],
+      "text": "altın tozu",
+      "stop": "no_parallel",
+      "history": {
+        "prior_sid": false,
+        "prior_content": false,
+        "old_pair": false,
+        "owner_card": true,
+        "head_card": true
+      },
+      "gen": [
+        "alt"
+      ],
+      "bare": [
+        "altın"
+      ]
+    },
+    {
+      "address": [
+        "1.15.172/3",
+        "1.15.172/4"
+      ],
+      "text": "evin kapısı",
+      "stop": "no_parallel",
+      "history": {
+        "prior_sid": true,
+        "prior_content": true,
+        "old_pair": false,
+        "owner_card": false,
+        "head_card": false
+      },
+      "gen": [
+        "ev"
+      ],
+      "bare": [
+        "evin"
+      ]
+    },
+    {
+      "address": [
+        "1.17.245/0",
+        "1.17.245/1"
+      ],
+      "text": "Evin hanımı",
+      "stop": "no_parallel",
+      "history": {
+        "prior_sid": false,
+        "prior_content": false,
+        "old_pair": false,
+        "owner_card": false,
+        "head_card": false
+      },
+      "gen": [
+        "ev"
+      ],
+      "bare": [
+        "evin"
+      ]
+    },
+    {
+      "address": [
+        "2.1.911/10",
+        "2.1.911/11"
+      ],
+      "text": "izin girdisi",
+      "stop": "no_parallel",
+      "history": {
+        "prior_sid": false,
+        "prior_content": false,
+        "old_pair": false,
+        "owner_card": false,
+        "head_card": false
+      },
+      "gen": [
+        "iz"
+      ],
+      "bare": [
+        "izin"
+      ]
+    },
+    {
+      "address": [
+        "2.1.1719/6",
+        "2.1.1719/7"
+      ],
+      "text": "izin değişiklikleri",
+      "stop": "unavailable",
+      "history": {
+        "prior_sid": false,
+        "prior_content": false,
+        "old_pair": false,
+        "owner_card": false,
+        "head_card": false
+      },
+      "gen": [
+        "iz"
+      ],
+      "bare": [
+        "izin"
+      ]
+    },
+    {
+      "address": [
+        "2.1.2025/10",
+        "2.1.2025/11"
+      ],
+      "text": "izin girdisi",
+      "stop": "no_parallel",
+      "history": {
+        "prior_sid": false,
+        "prior_content": false,
+        "old_pair": false,
+        "owner_card": false,
+        "head_card": false
+      },
+      "gen": [
+        "iz"
+      ],
+      "bare": [
+        "izin"
+      ]
+    },
+    {
+      "address": [
+        "2.1.2117/9",
+        "2.1.2117/10"
+      ],
+      "text": "dizin yolları",
+      "stop": "unavailable",
+      "history": {
+        "prior_sid": false,
+        "prior_content": false,
+        "old_pair": false,
+        "owner_card": false,
+        "head_card": false
+      },
+      "gen": [
+        "diz"
+      ],
+      "bare": [
+        "dizin"
+      ]
+    },
+    {
+      "address": [
+        "2.1.2476/0",
+        "2.1.2476/1"
+      ],
+      "text": "İzin kodları",
+      "stop": "unavailable",
+      "history": {
+        "prior_sid": false,
+        "prior_content": false,
+        "old_pair": false,
+        "owner_card": false,
+        "head_card": false
+      },
+      "gen": [
+        "iz"
+      ],
+      "bare": [
+        "izin"
+      ]
+    },
+    {
+      "address": [
+        "2.1.4221/13",
+        "2.1.4221/14"
+      ],
+      "text": "oyun üreticileri",
+      "stop": "unavailable",
+      "history": {
+        "prior_sid": false,
+        "prior_content": false,
+        "old_pair": false,
+        "owner_card": false,
+        "head_card": false
+      },
+      "gen": [
+        "oy"
+      ],
+      "bare": [
+        "oyun"
+      ]
+    },
+    {
+      "address": [
+        "2.1.4742/0",
+        "2.1.4742/1"
+      ],
+      "text": "Oyun performansı",
+      "stop": "no_parallel",
+      "history": {
+        "prior_sid": false,
+        "prior_content": false,
+        "old_pair": false,
+        "owner_card": false,
+        "head_card": false
+      },
+      "gen": [
+        "oy"
+      ],
+      "bare": [
+        "oyun"
+      ]
+    },
+    {
+      "address": [
+        "2.1.5250/3",
+        "2.1.5250/4"
+      ],
+      "text": "oyun alanı",
+      "stop": "no_parallel",
+      "history": {
+        "prior_sid": false,
+        "prior_content": false,
+        "old_pair": false,
+        "owner_card": false,
+        "head_card": false
+      },
+      "gen": [
+        "oy"
+      ],
+      "bare": [
+        "oyun"
+      ]
+    },
+    {
+      "address": [
+        "3.11.55/13",
+        "3.11.55/14"
+      ],
+      "text": "beyin fırtınası",
+      "stop": "no_parallel",
+      "history": {
+        "prior_sid": false,
+        "prior_content": false,
+        "old_pair": false,
+        "owner_card": true,
+        "head_card": true
+      },
+      "gen": [
+        "bey"
+      ],
+      "bare": [
+        "beyin"
+      ]
+    },
+    {
+      "address": [
+        "3.52.101/3",
+        "3.52.101/4"
+      ],
+      "text": "yakın arkadaşı",
+      "stop": "no_parallel",
+      "history": {
+        "prior_sid": false,
+        "prior_content": false,
+        "old_pair": false,
+        "owner_card": false,
+        "head_card": false
+      },
+      "gen": [
+        "yak"
+      ],
+      "bare": [
+        "yakın"
+      ]
+    },
+    {
+      "address": [
+        "3.64.10/3",
+        "3.64.10/4"
+      ],
+      "text": "Yayın sponsorluğu",
+      "stop": "unavailable",
+      "history": {
+        "prior_sid": false,
+        "prior_content": false,
+        "old_pair": false,
+        "owner_card": false,
+        "head_card": false
+      },
+      "gen": [
+        "yay"
+      ],
+      "bare": [
+        "yayın"
+      ]
+    },
+    {
+      "address": [
+        "3.74.8/15",
+        "3.74.8/16"
+      ],
+      "text": "oyun alanları",
+      "stop": "unavailable",
+      "history": {
+        "prior_sid": false,
+        "prior_content": false,
+        "old_pair": false,
+        "owner_card": false,
+        "head_card": false
+      },
+      "gen": [
+        "oy"
+      ],
+      "bare": [
+        "oyun"
+      ]
+    },
+    {
+      "address": [
+        "3.157.23/2",
+        "3.157.23/3"
+      ],
+      "text": "basın toplantısı",
+      "stop": "no_parallel",
+      "history": {
+        "prior_sid": false,
+        "prior_content": false,
+        "old_pair": false,
+        "owner_card": false,
+        "head_card": false
+      },
+      "gen": [
+        "bas"
+      ],
+      "bare": [
+        "basın"
+      ]
+    },
+    {
+      "address": [
+        "3.198.8/2",
+        "3.198.8/3"
+      ],
+      "text": "emin olmadığı",
+      "stop": "unavailable",
+      "history": {
+        "prior_sid": false,
+        "prior_content": false,
+        "old_pair": false,
+        "owner_card": false,
+        "head_card": false
+      },
+      "gen": [
+        "em"
+      ],
+      "bare": [
+        "emin"
+      ]
+    },
+    {
+      "address": [
+        "3.199.38/43",
+        "3.199.38/44"
+      ],
+      "text": "ayın etkinlikleri",
+      "stop": "unavailable",
+      "history": {
+        "prior_sid": false,
+        "prior_content": false,
+        "old_pair": false,
+        "owner_card": false,
+        "head_card": false
+      },
+      "gen": [
+        "ay"
+      ],
+      "bare": [
+        "ayın"
+      ]
+    },
+    {
+      "address": [
+        "3.318.15/6",
+        "3.318.15/7"
+      ],
+      "text": "altın fiyatları",
+      "stop": "unavailable",
+      "history": {
+        "prior_sid": false,
+        "prior_content": false,
+        "old_pair": false,
+        "owner_card": true,
+        "head_card": true
+      },
+      "gen": [
+        "alt"
+      ],
+      "bare": [
+        "altın"
+      ]
+    },
+    {
+      "address": [
+        "3.318.16/1",
+        "3.318.16/2"
+      ],
+      "text": "Altın Borsası",
+      "stop": "no_parallel",
+      "history": {
+        "prior_sid": false,
+        "prior_content": false,
+        "old_pair": false,
+        "owner_card": false,
+        "head_card": false
+      },
+      "gen": [
+        "alt"
+      ],
+      "bare": [
+        "altın"
+      ]
+    }
+  ],
+  "outside_history": 19,
+  "changed": []
+}

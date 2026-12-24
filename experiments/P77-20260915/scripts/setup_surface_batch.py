@@ -1,0 +1,17 @@
+from pathlib import Path
+B=Path("V:/TurkTokenizer/Deneyler/P77-20260915")
+p=B/"src/surface.rs";s=p.read_text(encoding="utf8")
+s=s.replace('for(pos,phase)in outputs{let mut next=', 'if ok {for(pos,phase)in outputs{let mut next=')
+s=s.replace('strings_out(w,&classes(&next,&e))?;}\n   }','strings_out(w,&classes(&next,&e))?;}}\n   }')
+p.write_text(s,encoding="utf8")
+p=B/"scripts/p77_support.py";s=p.read_text(encoding="utf8")
+s=s.replace('classes=[[self.text() for _ in range(self.u32())] for _ in outputs]','classes=[[self.text() for _ in range(self.u32())] for _ in outputs] if ok else []')
+s=s.replace('self.calls["classes"]+=len(outputs)','self.calls["classes"]+=len(classes)')
+p.write_text(s,encoding="utf8")
+p=B/"scripts/bridge.py";s=p.read_text(encoding="utf8")
+s=s.replace('return check_initial(es,c.initial(es)) if es else []','return [value for i in range(0,len(es),128) for value in check_initial(es[i:i+128],c.initial(es[i:i+128]))]')
+s=s.replace('for tr,cs in zip(transitions,classes):','assert len(classes)==(len(transitions) if ok else 0)\n  for tr,cs in zip(transitions,classes):')
+p.write_text(s,encoding="utf8")
+import ast
+for q in (B/"scripts").glob("*.py"):ast.parse(q.read_text(encoding="utf8"))
+print("P77 SOURCE SYNTAX PASS")

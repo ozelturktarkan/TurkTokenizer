@@ -1,0 +1,86 @@
+{
+  "status": "PASS",
+  "quality_gain_claimed": false,
+  "tests": 5,
+  "all_345095_IDs_unchanged": true,
+  "source_projection_runtime_mismatches": 0,
+  "full_model_and_gate_exist": true,
+  "old_P6_loads": true,
+  "parent_receipts_verified": {
+    "9": {
+      "receipt_sha256": "e4562832a0abbdf2d975f5d4c0e05c552efadc75e32db6f6ba2b60c3667cc370",
+      "hashes_verified": 55
+    },
+    "10": {
+      "receipt_sha256": "2a38ee5b892b14816f4f97f8f4feebd6fc4017ed50732da93555916c7ca779f5",
+      "hashes_verified": 58
+    },
+    "10g": {
+      "receipt_sha256": "81b8fecc93185167d3fac7e19d8dfdccb84e4342df53a12d22213b68bd0567d4",
+      "hashes_verified": 27
+    },
+    "11": {
+      "receipt_sha256": "c2cad20436a0d522b0cde4d994cdf2c0d3f9516835e593c1dd95af58d784afc1",
+      "hashes_verified": 63
+    },
+    "11s": {
+      "receipt_sha256": "c61e2f81cf97dc7b626e4624cdc5557b4b05e98116993a5a26ef4cc7a70d264f",
+      "hashes_verified": 20
+    },
+    "12": {
+      "receipt_sha256": "864839562b3bb71617295e21bed7dfd8cd9b582fee2ea52d992ea7ab7214c131",
+      "hashes_verified": 55
+    },
+    "13": {
+      "receipt_sha256": "961974ae5e697935e45df7bd56573c6d0f7b22776cc364f3c2458651d87c36a0",
+      "hashes_verified": 43
+    },
+    "13w": {
+      "receipt_sha256": "77963561ce1ff7c0121513e4205b1fbcefa1b580e9da27dbbaee3894e33289f6",
+      "hashes_verified": 29
+    },
+    "14": {
+      "receipt_sha256": "2b391df2ca1f4a8b85473cb8ec4a3989a68be43259aba5ff77da4a2ce779ac57",
+      "hashes_verified": 55
+    },
+    "15": {
+      "receipt_sha256": "fef06b432d1535467ea867bd49eeb2840ed7ee2fa981017399c88e15bbbdf351",
+      "hashes_verified": 45
+    },
+    "16": {
+      "receipt_sha256": "6c9470fb62dae06006603e8e7b04fd9831833ad12434ddd273d8f3f742f0ba7c",
+      "hashes_verified": 76
+    },
+    "17": {
+      "receipt_sha256": "884137fa701bc2daba7cd7f06835362c166081a6010e86b7a376f3a625860292",
+      "hashes_verified": 73
+    },
+    "18": {
+      "receipt_sha256": "6d511a62f395d2fda489cb900c3d984730eb75a07ed2499c8bcd857cf6118524",
+      "hashes_verified": 64
+    }
+  },
+  "logs_sha256": {
+    "audit.log": "b74b650e966faa662e7956215d5536568ec92f4c3fae0d49e84ded310765904e",
+    "calibrate-full.log": "a3f21b7d3439c9eceb6ffefeb9ab123840c8744618c9f3dffc2255278c227abd",
+    "calibrate-inner.log": "7aaba8fc8b46e0943e0c2fb7dfc30225aa0cae715f54f0b446c3222ffc12a08b",
+    "context_diagnostics-full.log": "ab68ca6e15a644e68ee278cfd90bfe5d38c893caf457f54fc19e6510e792b44c",
+    "context_diagnostics-inner.log": "0cc1cff9da39cbd58f3761d3caa3e2be0e2374d33c7cba80727ef1377f57dc76",
+    "evaluate-calib.log": "b30056618f36877d045f29a0cbd807d6242bc3a7887fb194ba5195ae26b7fd80",
+    "evaluate-dev.log": "5aa5a9310801b04aeba0f7793a0be2aa751170ce1c731850bf12a95376689949",
+    "evaluate-inner.log": "bfbd2aff2286c52ce3a11e3ea3f31b6babcd07603e06211521a1666d46e779e3",
+    "native_train-full.log": "e99295aadf79844bab65c4c08f2c780b862586a5de0090c1fc8394869c7383d2",
+    "native_train-inner.log": "5a7c8e0c74c6689c72958834a723600f7beedc43e17a002dae31ddc9278975e0",
+    "population_audit-retry.log": "96ccc08c9206983cc778c9c7dc62784a9a69658e5b28d9a2ab4d66d9de65ebb1",
+    "population_audit.log": "bcf08b099828038dee01f689b1e726f359cc729fc6ea70eec8e54ce1cd79fbce",
+    "prepare.log": "7844c69633bae568e6751ab5aec5bb524f2dd6e39aacb060c163491eaf17c2b9",
+    "training_alignment_audit.log": "e58aa223af3e00519d8d2a145372b5ac85db755e0264f9c4a2b7a909dff00696",
+    "unit-tests.log": "aafc6219bca624ff3d570d5c3296166549c8103ca54b1f55c7f29b539d5d9600",
+    "verify_context.log": "1b414bb79ad2040097021c7f4c01fc3222d7b8f1d09f4a56bef101a7e456a6f9",
+    "verify_runtime.log": "d3c1a908c84074c815659a6a28a3ddf61d229d5b712ac5321c8fd3ef33c203d8"
+  },
+  "report_initial_schema_check": "Historical count schemas normalized: added P19 denominator, omitted zero counters, and old nested route totals. Failed report logs retained; no results changed.",
+  "population_audit_first_failure": "Post-training helper omitted sentences with no morphological units; retained first log and passed full-source retry.",
+  "source_labels_or_models_changed_after_results": false,
+  "sealed_used": false
+}

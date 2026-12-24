@@ -1,0 +1,51 @@
+{
+  "status": "COMPLETE",
+  "at": "2026-11-25T10:39:50.490550+00:00",
+  "user_request": "Run frozen N/R/T/D for 256 new and 512 regression questions; preserve P21; no training.",
+  "files_sha256": {
+    "results/all-768-questions.jsonl": "4b5c3a303a7d12d7b529632b81e911000320531a1a47719752dd422d149c55f3",
+    "results/predictions.jsonl": "7dc16bfaf77f6f6d37ae076132651b6cacd9cf3b3091a5a98b9fc479bb6270c7",
+    "results/runtime-identity.json": "83e6c870bfa545ef8c12342175ebdd5f08c8f6e481c103724db013ff118bfa4c",
+    "results/SONUC.txt": "05009cf6df44c69a814d92a2eba4970b9d54bdee56f0a4648b0cd9b913565e61",
+    "results/summary.json": "cc52037349329092411e830108bbfbceef3f9ba3e1a94af1772d625b82082731",
+    "results/technical.json": "4c2a2b108bfc145dba4e9c425e5ec5aa944f735341bb9b178f62a75147e8223c",
+    "analysis/768-SORU.html": "cb272779ab848a796cad74192eed7e37372026c85d673523b9b0df5efe1b07ce",
+    "analysis/768-SORU.jsonl": "695abed20c8318e5220d58c272794bf2a908740d8742e1ceb7ba21de19a8be60",
+    "analysis/analysis-receipt.json": "589b4d3517411b361ef46d5756fd29e09dcde18ffd63ae42d2912a3b643c852c",
+    "analysis/BULGULAR.txt": "d75c4f6318233e54757eb1b2dc78b8cdc403aca00ff453ac4daed65386bd7378",
+    "analysis/compare.py": "1b829e6a2a9031ae77640b077f8d37aba50e0be457be275f621cbd4a46bcdc6a",
+    "analysis/karsilastirma.json": "4ec27a710dac3b845a3df3e542b9ca205a5868a34d39183b0022469a00646ba0",
+    "analysis/KARSILASTIRMA.txt": "74905c9572edba1865c6f627dfb71bd5af7bb0b7d9d75719b444bdd907299896",
+    "analysis/new_assessment-degisenler.jsonl": "629922f5974331d2404cd9ddb7cae7703c002cf0b7aa3cb4c95b9626685be5e6",
+    "analysis/old_regression-degisenler.jsonl": "1b714dc233661d3c3c575b2b0295f1ec0eef8c91216b2c4ec12d413028b10fb2",
+    "analysis/report-check.json": "4761e3371bce34ebc4a4e5e072da9230cd857011e3cf1b6ebaed6c12b7fcfb9a",
+    "STATUS.json": "c7be0f1492976a8c8e73294db7e7dd74287634bfa9baf745356d620e7de6ae92",
+    "controls/runtime-preflight.json": "b30715b13e023d2043bf465c8ff888c382e369a410d0ea7a4356ac2157f799d9",
+    "controls/ready.json": "06c944d66d63186b609ca55fe3a08479d356665204bd321a87bed623594da4f9",
+    "data/manifest.json": "e25266d1ca9932ad7a6b57ebcff994cfae7ce61cf01201d3f39c668cae98bac2"
+  },
+  "external": {
+    "status": "PASS",
+    "pinned_files": 131,
+    "p21_locked_files": 166,
+    "versions": {
+      "torch": "2.10.0+cu128",
+      "transformers": "4.57.6",
+      "peft": "0.18.1",
+      "tokenizers": "0.22.2"
+    }
+  },
+  "checkpoint_sha256": "3c522b3b9a37c11b29f68885f874daf3517e35473f73ac99e765faea95947ac5",
+  "p21_lock_sha256": "99ebf5ca4de9cadbabf7e19ca9d0c74a8eed6f9e2091ffbeec96e958d808abda",
+  "model_calls": 2400,
+  "main_predictions": 2304,
+  "sentinel_predictions": 96,
+  "deterministic_main_rows": 768,
+  "optimizer_steps": 0,
+  "new_checkpoints": 0,
+  "sentinels": "48 exact pairs PASS",
+  "parameters_unchanged": true,
+  "sealed_package_unchanged": true,
+  "additional_analysis_model_calls": 0,
+  "closed_test_accessed": false
+}

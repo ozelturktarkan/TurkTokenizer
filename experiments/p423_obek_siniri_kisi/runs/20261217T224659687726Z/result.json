@@ -1,0 +1,257 @@
+{
+  "phase": "P423",
+  "source_edges": 201,
+  "probes": 11,
+  "groups": {
+    "blocked": {
+      "ZED": {
+        "blocked": 164
+      },
+      "shadow": {
+        "blocked": 164
+      }
+    },
+    "misleading": {
+      "ZED": {
+        "defer": 3
+      },
+      "shadow": {
+        "defer": 3
+      }
+    },
+    "negative": {
+      "ZED": {
+        "defer": 1
+      },
+      "shadow": {
+        "defer": 1
+      }
+    },
+    "plausible": {
+      "ZED": {
+        "hypothesis": 6
+      },
+      "shadow": {
+        "hypothesis": 6
+      }
+    },
+    "positive": {
+      "ZED": {
+        "hypothesis": 3,
+        "blocked": 1
+      },
+      "shadow": {
+        "hypothesis": 3,
+        "blocked": 1
+      }
+    },
+    "target": {
+      "ZED": {
+        "hypothesis": 22
+      },
+      "shadow": {
+        "hypothesis": 22
+      }
+    },
+    "unresolved": {
+      "ZED": {
+        "defer": 1
+      },
+      "shadow": {
+        "defer": 1
+      }
+    }
+  },
+  "changed": [],
+  "checks": [
+    "parallel_acc",
+    "positions",
+    "finite_third",
+    "third_ambiguous",
+    "inf_cut",
+    "inf_finite",
+    "two_inf",
+    "no_crossing",
+    "immediate_only",
+    "stop_first",
+    "agreement_only",
+    "no_parallel",
+    "no_person",
+    "multi_person",
+    "mixed",
+    "multiple_paths",
+    "blocked",
+    "missing",
+    "not_plural",
+    "not_acc",
+    "local_scope"
+  ],
+  "observations": {
+    "2.1.2004": {
+      "E": true,
+      "K": "unknown",
+      "EK": "unknown",
+      "person": null,
+      "reason": "boundary",
+      "route": "direct"
+    },
+    "A": {
+      "E": false,
+      "K": "possible",
+      "EK": "unknown",
+      "person": "AGR_3_SING",
+      "reason": "consensus",
+      "route": "direct"
+    },
+    "1.15.172": {
+      "E": false,
+      "K": "possible",
+      "EK": "unknown",
+      "person": "AGR_3_SING",
+      "reason": "consensus",
+      "route": "direct"
+    },
+    "2.1.3367": {
+      "E": true,
+      "K": "unknown",
+      "EK": "unknown",
+      "person": null,
+      "reason": "cut",
+      "route": "infinitive"
+    },
+    "X": {
+      "E": false,
+      "K": "possible",
+      "EK": "unknown",
+      "person": "AGR_3_SING",
+      "reason": "consensus",
+      "route": "direct"
+    },
+    "Y": {
+      "E": false,
+      "K": "possible",
+      "EK": "unknown",
+      "person": "AGR_3_SING",
+      "reason": "consensus",
+      "route": "direct"
+    },
+    "W": {
+      "E": true,
+      "K": "possible",
+      "EK": "split_possible",
+      "person": "AGR_3_SING",
+      "reason": "consensus",
+      "route": "direct"
+    },
+    "T+": {
+      "E": true,
+      "K": "conflict",
+      "EK": "split_weaker",
+      "person": "AGR_2_PLUR",
+      "reason": "consensus",
+      "route": "infinitive"
+    },
+    "T3": {
+      "E": true,
+      "K": "possible",
+      "EK": "split_possible",
+      "person": "AGR_3_SING",
+      "reason": "consensus",
+      "route": "infinitive"
+    },
+    "F3": {
+      "E": true,
+      "K": "possible",
+      "EK": "split_possible",
+      "person": "AGR_3_SING",
+      "reason": "consensus",
+      "route": "direct"
+    },
+    "F2": {
+      "E": true,
+      "K": "conflict",
+      "EK": "split_weaker",
+      "person": "AGR_2_PLUR",
+      "reason": "consensus",
+      "route": "direct"
+    },
+    "GEN": {
+      "E": true,
+      "K": "unknown",
+      "EK": "unknown",
+      "person": null,
+      "reason": "nonfinite_or_mixed",
+      "route": "direct"
+    },
+    "TEK": {
+      "E": false,
+      "K": "conflict",
+      "EK": "unknown",
+      "person": "AGR_2_PLUR",
+      "reason": "consensus",
+      "route": "direct"
+    }
+  },
+  "comparisons": [
+    {
+      "first": "2.1.3367",
+      "second": "T+",
+      "differences": [
+        "K",
+        "EK",
+        "person",
+        "reason"
+      ]
+    },
+    {
+      "first": "T+",
+      "second": "W",
+      "differences": [
+        "K",
+        "EK",
+        "person",
+        "route"
+      ]
+    },
+    {
+      "first": "T+",
+      "second": "T3",
+      "differences": [
+        "K",
+        "EK",
+        "person"
+      ]
+    },
+    {
+      "first": "F3",
+      "second": "F2",
+      "differences": [
+        "K",
+        "EK",
+        "person"
+      ]
+    },
+    {
+      "first": "F2",
+      "second": "TEK",
+      "differences": [
+        "E",
+        "EK"
+      ]
+    },
+    {
+      "first": "A",
+      "second": "X",
+      "differences": []
+    }
+  ],
+  "modes": {
+    "E": "parallel_accusative",
+    "K": "subject_agreement",
+    "EK": "joint"
+  },
+  "applied": false,
+  "agent_draft": true,
+  "production_changed": false,
+  "sealed_test_used": false
+}

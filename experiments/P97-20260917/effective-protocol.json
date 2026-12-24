@@ -1,0 +1,22 @@
+{
+  "stage": "P97",
+  "baseline": "P96",
+  "created_utc": "2026-09-16T23:28:16.545693+00:00",
+  "hypothesis": "Context targets P=/SIG=/R=/M= can be fed to CRC as borrowed parts rather than formatted String/Vec. Same UTF8 bytes, order and finalized CRC arrays.",
+  "basis": "P96 local descriptor experiment improved steady timing with exact features; context target String/Vec allocation remains unchanged. P94 context stage approximate3.982ms/1439calls is diagnostic only, not predicted gain.",
+  "changed_sources": [
+    "features.rs"
+  ],
+  "fixed": [
+    "local descriptor code fromP96",
+    "signature generation",
+    "BAG/capital/window/punctuation features",
+    "sort/dedup/index ordering",
+    "A1/ranking/runtime/gate/numeric andf32weights",
+    "physical IDs and stableP21",
+    "4MiB/1024cache"
+  ],
+  "validation": "5037oracle/7errors/466439CRC vs P96;2084encode/full/IDs/wire/roundtrip;484fullaudits;cache/budget/eviction;Send+Sync. Frozen reused regression data, no closedTEST/newaccuracy.",
+  "timing": "3freshprocesses/arm first+20warm early3/last6;84first/repeat3processes;same frozen model/probabilities;serial;all raw data and memory retained.",
+  "continuation": "completion-controller-v1/controller.py run <this directory>; actual completion sends same-thread continuation once"
+}

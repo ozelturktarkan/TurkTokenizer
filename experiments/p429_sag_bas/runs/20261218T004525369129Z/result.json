@@ -1,0 +1,3378 @@
+{
+  "phase": "P429",
+  "totals": {
+    "n": 29,
+    "unique": 28,
+    "contents": 28,
+    "documents": 8
+  },
+  "checks": [
+    "adj_noun",
+    "det_plural",
+    "adj_det",
+    "one_step",
+    "num_adj_genitive",
+    "no_noun",
+    "no_jump",
+    "case_barrier",
+    "opaque_middle",
+    "distance",
+    "direct_acc",
+    "distant_acc",
+    "pron_no_predicate",
+    "no_extra_poss",
+    "beyond_window",
+    "no_crossing",
+    "unlinked",
+    "possessive_alone",
+    "no_parsed_head",
+    "mixed"
+  ],
+  "methods": {
+    "ANY": {
+      "marked": {
+        "n": 8,
+        "unique": 8,
+        "contents": 8,
+        "documents": 7
+      },
+      "already_deferred": 6,
+      "previously_open": 2,
+      "addresses": [
+        [
+          "1.9.90/9",
+          "1.9.90/10"
+        ],
+        [
+          "2.1.505/7",
+          "2.1.505/8"
+        ],
+        [
+          "2.1.2550/3",
+          "2.1.2550/4"
+        ],
+        [
+          "3.5.159/4",
+          "3.5.159/5"
+        ],
+        [
+          "3.42.16/12",
+          "3.42.16/13"
+        ],
+        [
+          "3.134.157/3",
+          "3.134.157/4"
+        ],
+        [
+          "3.307.72/7",
+          "3.307.72/8"
+        ],
+        [
+          "3.321.29/22",
+          "3.321.29/24"
+        ]
+      ]
+    },
+    "NEXT": {
+      "marked": {
+        "n": 2,
+        "unique": 2,
+        "contents": 2,
+        "documents": 2
+      },
+      "already_deferred": 2,
+      "previously_open": 0,
+      "addresses": [
+        [
+          "2.1.2550/3",
+          "2.1.2550/4"
+        ],
+        [
+          "3.5.159/4",
+          "3.5.159/5"
+        ]
+      ]
+    },
+    "PHRASE": {
+      "marked": {
+        "n": 4,
+        "unique": 4,
+        "contents": 4,
+        "documents": 4
+      },
+      "already_deferred": 3,
+      "previously_open": 1,
+      "addresses": [
+        [
+          "2.1.2550/3",
+          "2.1.2550/4"
+        ],
+        [
+          "3.5.159/4",
+          "3.5.159/5"
+        ],
+        [
+          "3.42.16/12",
+          "3.42.16/13"
+        ],
+        [
+          "3.321.29/22",
+          "3.321.29/24"
+        ]
+      ]
+    },
+    "PRON": {
+      "marked": {
+        "n": 3,
+        "unique": 3,
+        "contents": 3,
+        "documents": 3
+      },
+      "already_deferred": 3,
+      "previously_open": 0,
+      "addresses": [
+        [
+          "1.9.90/9",
+          "1.9.90/10"
+        ],
+        [
+          "3.134.157/3",
+          "3.134.157/4"
+        ],
+        [
+          "3.307.72/7",
+          "3.307.72/8"
+        ]
+      ]
+    },
+    "JOINT": {
+      "marked": {
+        "n": 7,
+        "unique": 7,
+        "contents": 7,
+        "documents": 7
+      },
+      "already_deferred": 6,
+      "previously_open": 1,
+      "addresses": [
+        [
+          "1.9.90/9",
+          "1.9.90/10"
+        ],
+        [
+          "2.1.2550/3",
+          "2.1.2550/4"
+        ],
+        [
+          "3.5.159/4",
+          "3.5.159/5"
+        ],
+        [
+          "3.42.16/12",
+          "3.42.16/13"
+        ],
+        [
+          "3.134.157/3",
+          "3.134.157/4"
+        ],
+        [
+          "3.307.72/7",
+          "3.307.72/8"
+        ],
+        [
+          "3.321.29/22",
+          "3.321.29/24"
+        ]
+      ]
+    }
+  },
+  "cases": [
+    {
+      "addresses": [
+        "1.9.90/9",
+        "1.9.90/10"
+      ],
+      "evidence": {
+        "possessive": [
+          "[\"ben\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ],
+        "modifiers": [],
+        "pronouns": [
+          "[\"ben\",\"PRON\",[[\"CASE_ACC\",\"-\"]],\"PRON\"]"
+        ],
+        "indirect": [],
+        "frames": [],
+        "verbs": [
+          4
+        ],
+        "flags": {
+          "ANY": true,
+          "NEXT": false,
+          "PHRASE": false,
+          "PRON": true,
+          "JOINT": true
+        },
+        "role": "pronoun",
+        "selected": false
+      },
+      "previous": "defer",
+      "retained_sites": [
+        {
+          "index": 14,
+          "raw": "yatırıyordu",
+          "before": "arkaya",
+          "total": 1,
+          "adp": [],
+          "infinitives": [],
+          "common_inf": false,
+          "modifiers": [],
+          "plurals": [],
+          "paths": [
+            {
+              "key": "[\"yatır\",\"VERB\",[[\"TAM_PROG1\",\"-\"],[\"COP_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "imperative": false,
+              "aorist": false,
+              "same_stem": [],
+              "discounted": []
+            }
+          ],
+          "kept": {
+            "P427": [
+              "[\"yatır\",\"VERB\",[[\"TAM_PROG1\",\"-\"],[\"COP_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "KABA": [
+              "[\"yatır\",\"VERB\",[[\"TAM_PROG1\",\"-\"],[\"COP_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "EMIR": [
+              "[\"yatır\",\"VERB\",[[\"TAM_PROG1\",\"-\"],[\"COP_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "COGUL": [
+              "[\"yatır\",\"VERB\",[[\"TAM_PROG1\",\"-\"],[\"COP_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "BAGLAM": [
+              "[\"yatır\",\"VERB\",[[\"TAM_PROG1\",\"-\"],[\"COP_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ]
+          },
+          "evidence": {
+            "P427": true,
+            "KABA": true,
+            "EMIR": true,
+            "COGUL": true,
+            "BAGLAM": true
+          },
+          "selected": false
+        }
+      ],
+      "end": 14,
+      "applied": false,
+      "sid": "1.9.90",
+      "signature": "02d26b38a54176f56a04a66da5741ee804201c3596b55a6e96b8bb00df9c32d5",
+      "slot": [
+        9,
+        10
+      ],
+      "document": "1.9",
+      "i": 9,
+      "j": 10,
+      "phrase": "için beni",
+      "words": [
+        "Her",
+        "sorudan",
+        "sonra",
+        "kendimi",
+        "daha",
+        "çaresiz",
+        "ve",
+        "tehlikede",
+        "hissetmem",
+        "için",
+        "beni",
+        "daha",
+        "çok",
+        "arkaya",
+        "yatırıyordu",
+        ".",
+        "\""
+      ],
+      "group": "nominal_or_negative_aorist"
+    },
+    {
+      "addresses": [
+        "2.1.87/5",
+        "2.1.87/7"
+      ],
+      "evidence": {
+        "possessive": [
+          "[\"değişken\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]",
+          "[\"değişken\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+          "[\"değişken\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]",
+          "[\"değişken\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]",
+          "[\"değişken\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+          "[\"değişken\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]"
+        ],
+        "modifiers": [],
+        "pronouns": [],
+        "indirect": [],
+        "frames": [],
+        "verbs": [
+          3
+        ],
+        "flags": {
+          "ANY": false,
+          "NEXT": false,
+          "PHRASE": false,
+          "PRON": false,
+          "JOINT": false
+        },
+        "role": "unresolved",
+        "selected": false
+      },
+      "previous": "defer",
+      "retained_sites": [
+        {
+          "index": 10,
+          "raw": "açıklar",
+          "before": "seçenekleri",
+          "total": 18,
+          "adp": [],
+          "infinitives": [],
+          "common_inf": false,
+          "modifiers": [],
+          "plurals": [
+            "[\"aç\",\"VERB\",[[\"V_IK\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"]],\"NOUN\"]",
+            "[\"açık\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"]],\"NOUN\"]",
+            "[\"açık\",\"NOUN\",[[\"NUMBER_PL\",\"-\"]],\"NOUN\"]"
+          ],
+          "paths": [
+            {
+              "key": "[\"aç\",\"VERB\",[[\"V_IK\",\"ADJ\"],[\"A_MAKE\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "imperative": false,
+              "aorist": true,
+              "same_stem": [
+                "[\"aç\",\"VERB\",[[\"V_IK\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"]],\"NOUN\"]"
+              ],
+              "discounted": [
+                "KABA"
+              ]
+            },
+            {
+              "key": "[\"açık\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "imperative": false,
+              "aorist": true,
+              "same_stem": [
+                "[\"açık\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"]],\"NOUN\"]"
+              ],
+              "discounted": [
+                "KABA"
+              ]
+            },
+            {
+              "key": "[\"açık\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "imperative": false,
+              "aorist": true,
+              "same_stem": [
+                "[\"açık\",\"NOUN\",[[\"NUMBER_PL\",\"-\"]],\"NOUN\"]"
+              ],
+              "discounted": [
+                "KABA"
+              ]
+            },
+            {
+              "key": "[\"açıkla\",\"VERB\",[[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "imperative": false,
+              "aorist": true,
+              "same_stem": [],
+              "discounted": [
+                "KABA"
+              ]
+            }
+          ],
+          "kept": {
+            "P427": [
+              "[\"aç\",\"VERB\",[[\"V_IK\",\"ADJ\"],[\"A_MAKE\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "[\"açık\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "[\"açık\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "[\"açıkla\",\"VERB\",[[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "KABA": [],
+            "EMIR": [
+              "[\"aç\",\"VERB\",[[\"V_IK\",\"ADJ\"],[\"A_MAKE\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "[\"açık\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "[\"açık\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "[\"açıkla\",\"VERB\",[[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "COGUL": [
+              "[\"aç\",\"VERB\",[[\"V_IK\",\"ADJ\"],[\"A_MAKE\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "[\"açık\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "[\"açık\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "[\"açıkla\",\"VERB\",[[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "BAGLAM": [
+              "[\"aç\",\"VERB\",[[\"V_IK\",\"ADJ\"],[\"A_MAKE\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "[\"açık\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "[\"açık\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "[\"açıkla\",\"VERB\",[[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ]
+          },
+          "evidence": {
+            "P427": true,
+            "KABA": false,
+            "EMIR": true,
+            "COGUL": true,
+            "BAGLAM": true
+          },
+          "selected": false
+        }
+      ],
+      "end": 10,
+      "applied": false,
+      "sid": "2.1.87",
+      "signature": "cccc32617f51667c409f761327e90d754becbe80623fbfa190de1531bfba4a50",
+      "slot": [
+        5,
+        7
+      ],
+      "document": "2.1",
+      "i": 5,
+      "j": 7,
+      "phrase": "için bağımsız değişkenleri",
+      "words": [
+        "Aşağıdaki",
+        "tablo",
+        ",",
+        "bu",
+        "komut",
+        "için",
+        "bağımsız",
+        "değişkenleri",
+        "ve",
+        "seçenekleri",
+        "açıklar",
+        "."
+      ],
+      "group": "other_context"
+    },
+    {
+      "addresses": [
+        "2.1.213/11",
+        "2.1.213/13"
+      ],
+      "evidence": {
+        "possessive": [
+          "[\"tür\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+          "[\"tür\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ],
+        "modifiers": [],
+        "pronouns": [],
+        "indirect": [],
+        "frames": [],
+        "verbs": [],
+        "flags": {
+          "ANY": false,
+          "NEXT": false,
+          "PHRASE": false,
+          "PRON": false,
+          "JOINT": false
+        },
+        "role": "unresolved",
+        "selected": false
+      },
+      "previous": "hypothesis",
+      "retained_sites": [],
+      "end": 14,
+      "applied": false,
+      "sid": "2.1.213",
+      "signature": "474bcecb39a5b2f8e5abc94bcc6bc80fda349ade968586b89360f9ee343ca489",
+      "slot": [
+        11,
+        13
+      ],
+      "document": "2.1",
+      "i": 11,
+      "j": 13,
+      "phrase": "için ikinci türü",
+      "words": [
+        "Özet",
+        "Tablo",
+        "listenizde",
+        "bir",
+        "toplam",
+        "alanı",
+        "varsa",
+        "satır",
+        "ve",
+        "kolon",
+        "alanları",
+        "için",
+        "ikinci",
+        "türü",
+        "de",
+        "-",
+        "alt",
+        "toplamlar",
+        "ve",
+        "genel",
+        "toplamlar",
+        "-",
+        "görüntüleyebilirsiniz",
+        "."
+      ],
+      "group": "other_context"
+    },
+    {
+      "addresses": [
+        "2.1.249/2",
+        "2.1.249/3"
+      ],
+      "evidence": {
+        "possessive": [
+          "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]",
+          "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+          "[\"veri\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]"
+        ],
+        "modifiers": [],
+        "pronouns": [],
+        "indirect": [],
+        "frames": [],
+        "verbs": [
+          4
+        ],
+        "flags": {
+          "ANY": false,
+          "NEXT": false,
+          "PHRASE": false,
+          "PRON": false,
+          "JOINT": false
+        },
+        "role": "unresolved",
+        "selected": false
+      },
+      "previous": "defer",
+      "retained_sites": [
+        {
+          "index": 7,
+          "raw": "istiyorsanız",
+          "before": "hesaplamak",
+          "total": 1,
+          "adp": [],
+          "infinitives": [
+            "[\"hesap\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"INF_MAK\",\"NOUN\"]],\"NOUN\"]",
+            "[\"hesapla\",\"VERB\",[[\"INF_MAK\",\"NOUN\"]],\"NOUN\"]"
+          ],
+          "common_inf": true,
+          "modifiers": [],
+          "plurals": [],
+          "paths": [
+            {
+              "key": "[\"iste\",\"VERB\",[[\"TAM_PROG1\",\"-\"],[\"COP_COND\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+              "imperative": false,
+              "aorist": false,
+              "same_stem": [],
+              "discounted": []
+            }
+          ],
+          "kept": {
+            "P427": [
+              "[\"iste\",\"VERB\",[[\"TAM_PROG1\",\"-\"],[\"COP_COND\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]"
+            ],
+            "KABA": [
+              "[\"iste\",\"VERB\",[[\"TAM_PROG1\",\"-\"],[\"COP_COND\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]"
+            ],
+            "EMIR": [
+              "[\"iste\",\"VERB\",[[\"TAM_PROG1\",\"-\"],[\"COP_COND\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]"
+            ],
+            "COGUL": [
+              "[\"iste\",\"VERB\",[[\"TAM_PROG1\",\"-\"],[\"COP_COND\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]"
+            ],
+            "BAGLAM": [
+              "[\"iste\",\"VERB\",[[\"TAM_PROG1\",\"-\"],[\"COP_COND\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]"
+            ]
+          },
+          "evidence": {
+            "P427": true,
+            "KABA": true,
+            "EMIR": true,
+            "COGUL": true,
+            "BAGLAM": true
+          },
+          "selected": false
+        }
+      ],
+      "end": 7,
+      "applied": false,
+      "sid": "2.1.249",
+      "signature": "288f72ef51562aed412bc62cad5e6871a239c5d339f77812f7638ae14fc156df",
+      "slot": [
+        2,
+        3
+      ],
+      "document": "2.1",
+      "i": 2,
+      "j": 3,
+      "phrase": "için verileri",
+      "words": [
+        "Yeni",
+        "düzen",
+        "için",
+        "verileri",
+        "almak",
+        "ve",
+        "hesaplamak",
+        "istiyorsanız",
+        ",",
+        "PivotTable",
+        "listesindeki",
+        "araç",
+        "çubuğunda",
+        "Yenile",
+        "/",
+        "seçeneğini",
+        "tıklatın",
+        "."
+      ],
+      "group": "other_context"
+    },
+    {
+      "addresses": [
+        "2.1.505/7",
+        "2.1.505/8"
+      ],
+      "evidence": {
+        "possessive": [
+          "[\"birim\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ],
+        "modifiers": [],
+        "pronouns": [],
+        "indirect": [
+          "[\"biri\",\"PRON\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"PRON\"]"
+        ],
+        "frames": [],
+        "verbs": [],
+        "flags": {
+          "ANY": true,
+          "NEXT": false,
+          "PHRASE": false,
+          "PRON": false,
+          "JOINT": false
+        },
+        "role": "unresolved",
+        "selected": false
+      },
+      "previous": "hypothesis",
+      "retained_sites": [],
+      "end": 13,
+      "applied": false,
+      "sid": "2.1.505",
+      "signature": "cd0f405d5278a171993fd37715b32247f917688b5942b9bf7274ae34cf92562d",
+      "slot": [
+        7,
+        8
+      ],
+      "document": "2.1",
+      "i": 7,
+      "j": 8,
+      "phrase": "için birimi",
+      "words": [
+        "Mantıksal",
+        "sürücüler",
+        ",",
+        "önyükleme",
+        "veya",
+        "sistem",
+        "birimleri",
+        "için",
+        "birimi",
+        "yalnızca",
+        "bitişik",
+        "alana",
+        "ve",
+        "yalnızca",
+        "disk",
+        "dinamik",
+        "diske",
+        "yükseltilebiliyorsa",
+        "genişletebilirsiniz",
+        "."
+      ],
+      "group": "other_context"
+    },
+    {
+      "addresses": [
+        "2.1.902/3",
+        "2.1.902/4"
+      ],
+      "evidence": {
+        "possessive": [
+          "[\"denetim\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ],
+        "modifiers": [],
+        "pronouns": [],
+        "indirect": [],
+        "frames": [],
+        "verbs": [],
+        "flags": {
+          "ANY": false,
+          "NEXT": false,
+          "PHRASE": false,
+          "PRON": false,
+          "JOINT": false
+        },
+        "role": "unresolved",
+        "selected": false
+      },
+      "previous": "hypothesis",
+      "retained_sites": [],
+      "end": 6,
+      "applied": false,
+      "sid": "2.1.902",
+      "signature": "b6962717d52b1b4e5bb1f15c15161262c2211cc9a72726255ccee17d4926e2d4",
+      "slot": [
+        3,
+        4
+      ],
+      "document": "2.1",
+      "i": 3,
+      "j": 4,
+      "phrase": "için denetimi",
+      "words": [
+        "Dosyalar",
+        "ve",
+        "klasörler",
+        "için",
+        "denetimi",
+        "ayarlamadan",
+        "önce",
+        ",",
+        "denetleme",
+        "ilkesi",
+        "ayarlarını",
+        "tanımlayarak",
+        "nesne",
+        "erişimi",
+        "olay",
+        "kategorisi",
+        "için",
+        "nesne",
+        "erişim",
+        "denetimini",
+        "etkinleştirmelisiniz",
+        "."
+      ],
+      "group": "other_context"
+    },
+    {
+      "addresses": [
+        "2.1.1476/23",
+        "2.1.1476/25"
+      ],
+      "evidence": {
+        "possessive": [
+          "[\"çubuk\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ],
+        "modifiers": [],
+        "pronouns": [],
+        "indirect": [],
+        "frames": [],
+        "verbs": [
+          2
+        ],
+        "flags": {
+          "ANY": false,
+          "NEXT": false,
+          "PHRASE": false,
+          "PRON": false,
+          "JOINT": false
+        },
+        "role": "unresolved",
+        "selected": false
+      },
+      "previous": "defer",
+      "retained_sites": [
+        {
+          "index": 27,
+          "raw": "sağlayabilir",
+          "before": "düğmeleri",
+          "total": 9,
+          "adp": [],
+          "infinitives": [],
+          "common_inf": false,
+          "modifiers": [],
+          "plurals": [],
+          "paths": [
+            {
+              "key": "[\"sağ\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "imperative": false,
+              "aorist": true,
+              "same_stem": [],
+              "discounted": []
+            },
+            {
+              "key": "[\"sağ\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "imperative": false,
+              "aorist": true,
+              "same_stem": [],
+              "discounted": []
+            },
+            {
+              "key": "[\"sağla\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "imperative": false,
+              "aorist": true,
+              "same_stem": [],
+              "discounted": []
+            }
+          ],
+          "kept": {
+            "P427": [
+              "[\"sağ\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "[\"sağ\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "[\"sağla\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "KABA": [
+              "[\"sağ\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "[\"sağ\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "[\"sağla\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "EMIR": [
+              "[\"sağ\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "[\"sağ\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "[\"sağla\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "COGUL": [
+              "[\"sağ\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "[\"sağ\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "[\"sağla\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "BAGLAM": [
+              "[\"sağ\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "[\"sağ\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "[\"sağla\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ]
+          },
+          "evidence": {
+            "P427": true,
+            "KABA": true,
+            "EMIR": true,
+            "COGUL": true,
+            "BAGLAM": true
+          },
+          "selected": false
+        }
+      ],
+      "end": 27,
+      "applied": false,
+      "sid": "2.1.1476",
+      "signature": "4cb1c2796452732fee42c074a7d6afb6fd3aa14b2bfd9a01186327cede54abd5",
+      "slot": [
+        23,
+        25
+      ],
+      "document": "2.1",
+      "i": 23,
+      "j": 25,
+      "phrase": "için araç çubuğu",
+      "words": [
+        "Veri",
+        "erişim",
+        "sayfası",
+        ",",
+        "veri",
+        "sıralama",
+        "ve",
+        "filtre",
+        "uygulama",
+        "için",
+        "veya",
+        "bazı",
+        "grup",
+        "düzeylerinde",
+        "veya",
+        "tüm",
+        "düzeylerde",
+        "veri",
+        "ekleme",
+        ",",
+        "düzenleme",
+        "ve",
+        "silme",
+        "için",
+        "araç",
+        "çubuğu",
+        "düğmeleri",
+        "sağlayabilir",
+        "."
+      ],
+      "group": "bare_verbal_noun"
+    },
+    {
+      "addresses": [
+        "2.1.2257/23",
+        "2.1.2257/25"
+      ],
+      "evidence": {
+        "possessive": [
+          "[\"açı\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]"
+        ],
+        "modifiers": [],
+        "pronouns": [],
+        "indirect": [],
+        "frames": [],
+        "verbs": [
+          3
+        ],
+        "flags": {
+          "ANY": false,
+          "NEXT": false,
+          "PHRASE": false,
+          "PRON": false,
+          "JOINT": false
+        },
+        "role": "unresolved",
+        "selected": false
+      },
+      "previous": "defer",
+      "retained_sites": [
+        {
+          "index": 28,
+          "raw": "yapabilirsiniz",
+          "before": "verimli",
+          "total": 7,
+          "adp": [],
+          "infinitives": [],
+          "common_inf": false,
+          "modifiers": [],
+          "plurals": [],
+          "paths": [
+            {
+              "key": "[\"yap\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+              "imperative": false,
+              "aorist": false,
+              "same_stem": [],
+              "discounted": []
+            }
+          ],
+          "kept": {
+            "P427": [
+              "[\"yap\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]"
+            ],
+            "KABA": [
+              "[\"yap\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]"
+            ],
+            "EMIR": [
+              "[\"yap\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]"
+            ],
+            "COGUL": [
+              "[\"yap\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]"
+            ],
+            "BAGLAM": [
+              "[\"yap\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]"
+            ]
+          },
+          "evidence": {
+            "P427": true,
+            "KABA": true,
+            "EMIR": true,
+            "COGUL": true,
+            "BAGLAM": true
+          },
+          "selected": false
+        }
+      ],
+      "end": 28,
+      "applied": false,
+      "sid": "2.1.2257",
+      "signature": "ae9c68fdfb3fa19f1ff425212b750aaf093bb5c00b4710f6e1c44eebeccea20b",
+      "slot": [
+        23,
+        25
+      ],
+      "document": "2.1",
+      "i": 23,
+      "j": 25,
+      "phrase": "için zaman açısından",
+      "words": [
+        "Gezici",
+        "Kullanıcı",
+        "Profillerini",
+        "kullanıyorsanız",
+        ",",
+        "Gezici",
+        "Profilinizin",
+        "toplam",
+        "boyutunu",
+        "küçültmek",
+        "için",
+        "Klasör",
+        "Yeniden",
+        "Yönlendirme'yi",
+        "kullanabilir",
+        "ve",
+        "oturum",
+        "açma",
+        "ve",
+        "kapatma",
+        "işlemini",
+        "son",
+        "kullanıcı",
+        "için",
+        "zaman",
+        "açısından",
+        "daha",
+        "verimli",
+        "yapabilirsiniz",
+        "."
+      ],
+      "group": "other_context"
+    },
+    {
+      "addresses": [
+        "2.1.2550/3",
+        "2.1.2550/4"
+      ],
+      "evidence": {
+        "possessive": [
+          "[\"ayn\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ],
+        "modifiers": [
+          "[\"aynı\",\"ADJ\",[],\"ADJ\"]"
+        ],
+        "pronouns": [],
+        "indirect": [],
+        "frames": [
+          {
+            "distance": 1,
+            "middle": [],
+            "nouns": [
+              "[\"birim\",\"NOUN\",[],\"NOUN\"]"
+            ]
+          }
+        ],
+        "verbs": [
+          2
+        ],
+        "flags": {
+          "ANY": true,
+          "NEXT": true,
+          "PHRASE": true,
+          "PRON": false,
+          "JOINT": true
+        },
+        "role": "modifier",
+        "selected": false
+      },
+      "previous": "defer",
+      "retained_sites": [
+        {
+          "index": 6,
+          "raw": "kullanılmalıdır",
+          "before": "birim",
+          "total": 6,
+          "adp": [],
+          "infinitives": [],
+          "common_inf": false,
+          "modifiers": [],
+          "plurals": [],
+          "paths": [
+            {
+              "key": "[\"kul\",\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"TAM_NEC\",\"-\"],[\"COP_GENERAL\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "imperative": false,
+              "aorist": false,
+              "same_stem": [],
+              "discounted": []
+            },
+            {
+              "key": "[\"kullan\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"TAM_NEC\",\"-\"],[\"COP_GENERAL\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "imperative": false,
+              "aorist": false,
+              "same_stem": [],
+              "discounted": []
+            }
+          ],
+          "kept": {
+            "P427": [
+              "[\"kul\",\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"TAM_NEC\",\"-\"],[\"COP_GENERAL\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "[\"kullan\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"TAM_NEC\",\"-\"],[\"COP_GENERAL\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "KABA": [
+              "[\"kul\",\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"TAM_NEC\",\"-\"],[\"COP_GENERAL\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "[\"kullan\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"TAM_NEC\",\"-\"],[\"COP_GENERAL\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "EMIR": [
+              "[\"kul\",\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"TAM_NEC\",\"-\"],[\"COP_GENERAL\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "[\"kullan\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"TAM_NEC\",\"-\"],[\"COP_GENERAL\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "COGUL": [
+              "[\"kul\",\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"TAM_NEC\",\"-\"],[\"COP_GENERAL\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "[\"kullan\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"TAM_NEC\",\"-\"],[\"COP_GENERAL\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "BAGLAM": [
+              "[\"kul\",\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"TAM_NEC\",\"-\"],[\"COP_GENERAL\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "[\"kullan\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"TAM_NEC\",\"-\"],[\"COP_GENERAL\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ]
+          },
+          "evidence": {
+            "P427": true,
+            "KABA": true,
+            "EMIR": true,
+            "COGUL": true,
+            "BAGLAM": true
+          },
+          "selected": false
+        }
+      ],
+      "end": 6,
+      "applied": false,
+      "sid": "2.1.2550",
+      "signature": "59a9990c91891894dae284e765dce94fcca206ff48f9ed7a80646d3c1090968a",
+      "slot": [
+        3,
+        4
+      ],
+      "document": "2.1",
+      "i": 3,
+      "j": 4,
+      "phrase": "için aynı",
+      "words": [
+        "Dönem",
+        "ile",
+        "ömür",
+        "için",
+        "aynı",
+        "birim",
+        "kullanılmalıdır",
+        "."
+      ],
+      "group": "other_context"
+    },
+    {
+      "addresses": [
+        "2.1.2901/6",
+        "2.1.2901/8"
+      ],
+      "evidence": {
+        "possessive": [
+          "[\"dağılım\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ],
+        "modifiers": [],
+        "pronouns": [],
+        "indirect": [],
+        "frames": [],
+        "verbs": [
+          1
+        ],
+        "flags": {
+          "ANY": false,
+          "NEXT": false,
+          "PHRASE": false,
+          "PRON": false,
+          "JOINT": false
+        },
+        "role": "unresolved",
+        "selected": false
+      },
+      "previous": "defer",
+      "retained_sites": [
+        {
+          "index": 9,
+          "raw": "verir",
+          "before": "dağılımı",
+          "total": 3,
+          "adp": [],
+          "infinitives": [],
+          "common_inf": false,
+          "modifiers": [],
+          "plurals": [],
+          "paths": [
+            {
+              "key": "[\"ver\",\"VERB\",[[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "imperative": false,
+              "aorist": true,
+              "same_stem": [],
+              "discounted": []
+            }
+          ],
+          "kept": {
+            "P427": [
+              "[\"ver\",\"VERB\",[[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "KABA": [
+              "[\"ver\",\"VERB\",[[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "EMIR": [
+              "[\"ver\",\"VERB\",[[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "COGUL": [
+              "[\"ver\",\"VERB\",[[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "BAGLAM": [
+              "[\"ver\",\"VERB\",[[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ]
+          },
+          "evidence": {
+            "P427": true,
+            "KABA": true,
+            "EMIR": true,
+            "COGUL": true,
+            "BAGLAM": true
+          },
+          "selected": false
+        }
+      ],
+      "end": 9,
+      "applied": false,
+      "sid": "2.1.2901",
+      "signature": "f3d1a776a3fef18f997d7f6100758cbd5317384a0c84f6593517f9252efb7682",
+      "slot": [
+        6,
+        8
+      ],
+      "document": "2.1",
+      "i": 6,
+      "j": 8,
+      "phrase": "için normal dağılımı",
+      "words": [
+        "Belirtilen",
+        "orta",
+        "değer",
+        "ve",
+        "standart",
+        "sapma",
+        "için",
+        "normal",
+        "dağılımı",
+        "verir",
+        "."
+      ],
+      "group": "bare_verbal_noun"
+    },
+    {
+      "addresses": [
+        "2.1.3613/11",
+        "2.1.3613/13"
+      ],
+      "evidence": {
+        "possessive": [
+          "[\"hesap\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ],
+        "modifiers": [],
+        "pronouns": [],
+        "indirect": [],
+        "frames": [],
+        "verbs": [
+          4
+        ],
+        "flags": {
+          "ANY": false,
+          "NEXT": false,
+          "PHRASE": false,
+          "PRON": false,
+          "JOINT": false
+        },
+        "role": "unresolved",
+        "selected": false
+      },
+      "previous": "defer",
+      "retained_sites": [
+        {
+          "index": 17,
+          "raw": "değiştirebilir",
+          "before": "davranışını",
+          "total": 3,
+          "adp": [],
+          "infinitives": [],
+          "common_inf": false,
+          "modifiers": [],
+          "plurals": [],
+          "paths": [
+            {
+              "key": "[\"değiş\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "imperative": false,
+              "aorist": true,
+              "same_stem": [],
+              "discounted": []
+            }
+          ],
+          "kept": {
+            "P427": [
+              "[\"değiş\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "KABA": [
+              "[\"değiş\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "EMIR": [
+              "[\"değiş\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "COGUL": [
+              "[\"değiş\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "BAGLAM": [
+              "[\"değiş\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ]
+          },
+          "evidence": {
+            "P427": true,
+            "KABA": true,
+            "EMIR": true,
+            "COGUL": true,
+            "BAGLAM": true
+          },
+          "selected": false
+        }
+      ],
+      "end": 17,
+      "applied": false,
+      "sid": "2.1.3613",
+      "signature": "510cbe83ee4c531ea59d59256bd2b014d78222850b5035332bf940f7e79c4732",
+      "slot": [
+        11,
+        13
+      ],
+      "document": "2.1",
+      "i": 11,
+      "j": 13,
+      "phrase": "için Kullanıcı Hesabı",
+      "words": [
+        "Bir",
+        "yönetici",
+        ",",
+        "Yönetici",
+        "Onay",
+        "Modu'nda",
+        "standart",
+        "kullanıcılar",
+        "veya",
+        "yerel",
+        "yöneticiler",
+        "için",
+        "Kullanıcı",
+        "Hesabı",
+        "Denetimi",
+        "iletisinin",
+        "davranışını",
+        "değiştirebilir",
+        "."
+      ],
+      "group": "other_context"
+    },
+    {
+      "addresses": [
+        "2.1.4082/4",
+        "2.1.4082/7"
+      ],
+      "evidence": {
+        "possessive": [
+          "[\"grup\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ],
+        "modifiers": [],
+        "pronouns": [],
+        "indirect": [],
+        "frames": [],
+        "verbs": [],
+        "flags": {
+          "ANY": false,
+          "NEXT": false,
+          "PHRASE": false,
+          "PRON": false,
+          "JOINT": false
+        },
+        "role": "unresolved",
+        "selected": false
+      },
+      "previous": "hypothesis",
+      "retained_sites": [],
+      "end": 12,
+      "applied": false,
+      "sid": "2.1.4082",
+      "signature": "8e1cc428d02c7d4058ce088573099d35ce61da26d6d7d0f79305810eda4758c9",
+      "slot": [
+        4,
+        7
+      ],
+      "document": "2.1",
+      "i": 4,
+      "j": 7,
+      "phrase": "için son özel grubu",
+      "words": [
+        "Benzer",
+        "şekilde",
+        "bir",
+        "alan",
+        "için",
+        "son",
+        "özel",
+        "grubu",
+        "sildiğiniz",
+        "özel",
+        "grup",
+        "alanı",
+        "da",
+        "otomatik",
+        "olarak",
+        "silinir",
+        "."
+      ],
+      "group": "other_context"
+    },
+    {
+      "addresses": [
+        "2.1.4165/27",
+        "2.1.4165/29"
+      ],
+      "evidence": {
+        "possessive": [
+          "[\"toplam\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]",
+          "[\"toplam\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+          "[\"toplam\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]"
+        ],
+        "modifiers": [],
+        "pronouns": [],
+        "indirect": [],
+        "frames": [],
+        "verbs": [
+          1
+        ],
+        "flags": {
+          "ANY": false,
+          "NEXT": false,
+          "PHRASE": false,
+          "PRON": false,
+          "JOINT": false
+        },
+        "role": "unresolved",
+        "selected": false
+      },
+      "previous": "defer",
+      "retained_sites": [
+        {
+          "index": 30,
+          "raw": "görüntüleyebilirsiniz",
+          "before": "toplamları",
+          "total": 21,
+          "adp": [],
+          "infinitives": [],
+          "common_inf": false,
+          "modifiers": [],
+          "plurals": [],
+          "paths": [
+            {
+              "key": "[\"görün\",\"VERB\",[[\"VN_TI\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+              "imperative": false,
+              "aorist": false,
+              "same_stem": [],
+              "discounted": []
+            },
+            {
+              "key": "[\"görüntü\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+              "imperative": false,
+              "aorist": false,
+              "same_stem": [],
+              "discounted": []
+            },
+            {
+              "key": "[\"görüntüle\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+              "imperative": false,
+              "aorist": false,
+              "same_stem": [],
+              "discounted": []
+            }
+          ],
+          "kept": {
+            "P427": [
+              "[\"görün\",\"VERB\",[[\"VN_TI\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+              "[\"görüntü\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+              "[\"görüntüle\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]"
+            ],
+            "KABA": [
+              "[\"görün\",\"VERB\",[[\"VN_TI\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+              "[\"görüntü\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+              "[\"görüntüle\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]"
+            ],
+            "EMIR": [
+              "[\"görün\",\"VERB\",[[\"VN_TI\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+              "[\"görüntü\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+              "[\"görüntüle\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]"
+            ],
+            "COGUL": [
+              "[\"görün\",\"VERB\",[[\"VN_TI\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+              "[\"görüntü\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+              "[\"görüntüle\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]"
+            ],
+            "BAGLAM": [
+              "[\"görün\",\"VERB\",[[\"VN_TI\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+              "[\"görüntü\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+              "[\"görüntüle\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]"
+            ]
+          },
+          "evidence": {
+            "P427": true,
+            "KABA": true,
+            "EMIR": true,
+            "COGUL": true,
+            "BAGLAM": true
+          },
+          "selected": false
+        }
+      ],
+      "end": 30,
+      "applied": false,
+      "sid": "2.1.4165",
+      "signature": "74f43578a6570e1f3510b97170ac04685c695db1b9243bb08ba924ec0d395614",
+      "slot": [
+        27,
+        29
+      ],
+      "document": "2.1",
+      "i": 27,
+      "j": 29,
+      "phrase": "için alt toplamları",
+      "words": [
+        "Özet",
+        "Tablo",
+        "listesinde",
+        "en",
+        "az",
+        "bir",
+        "toplam",
+        "alanı",
+        "ve",
+        "birden",
+        "çok",
+        "satır",
+        "alanı",
+        "veya",
+        "birden",
+        "çok",
+        "sütun",
+        "alanı",
+        "varsa",
+        ",",
+        "listedeki",
+        "herhangi",
+        "bir",
+        "satır",
+        "veya",
+        "sütun",
+        "alanı",
+        "için",
+        "alt",
+        "toplamları",
+        "görüntüleyebilirsiniz",
+        "."
+      ],
+      "group": "other_context"
+    },
+    {
+      "addresses": [
+        "2.1.4382/7",
+        "2.1.4382/8"
+      ],
+      "evidence": {
+        "possessive": [
+          "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]",
+          "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+          "[\"veri\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]"
+        ],
+        "modifiers": [],
+        "pronouns": [],
+        "indirect": [],
+        "frames": [],
+        "verbs": [
+          1
+        ],
+        "flags": {
+          "ANY": false,
+          "NEXT": false,
+          "PHRASE": false,
+          "PRON": false,
+          "JOINT": false
+        },
+        "role": "unresolved",
+        "selected": false
+      },
+      "previous": "defer",
+      "retained_sites": [
+        {
+          "index": 9,
+          "raw": "görüntüleyebilir",
+          "before": "verileri",
+          "total": 9,
+          "adp": [],
+          "infinitives": [],
+          "common_inf": false,
+          "modifiers": [],
+          "plurals": [],
+          "paths": [
+            {
+              "key": "[\"görün\",\"VERB\",[[\"VN_TI\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "imperative": false,
+              "aorist": true,
+              "same_stem": [],
+              "discounted": []
+            },
+            {
+              "key": "[\"görüntü\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "imperative": false,
+              "aorist": true,
+              "same_stem": [],
+              "discounted": []
+            },
+            {
+              "key": "[\"görüntüle\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "imperative": false,
+              "aorist": true,
+              "same_stem": [],
+              "discounted": []
+            }
+          ],
+          "kept": {
+            "P427": [
+              "[\"görün\",\"VERB\",[[\"VN_TI\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "[\"görüntü\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "[\"görüntüle\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "KABA": [
+              "[\"görün\",\"VERB\",[[\"VN_TI\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "[\"görüntü\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "[\"görüntüle\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "EMIR": [
+              "[\"görün\",\"VERB\",[[\"VN_TI\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "[\"görüntü\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "[\"görüntüle\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "COGUL": [
+              "[\"görün\",\"VERB\",[[\"VN_TI\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "[\"görüntü\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "[\"görüntüle\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "BAGLAM": [
+              "[\"görün\",\"VERB\",[[\"VN_TI\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "[\"görüntü\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "[\"görüntüle\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ]
+          },
+          "evidence": {
+            "P427": true,
+            "KABA": true,
+            "EMIR": true,
+            "COGUL": true,
+            "BAGLAM": true
+          },
+          "selected": false
+        }
+      ],
+      "end": 13,
+      "applied": false,
+      "sid": "2.1.4382",
+      "signature": "e57103816992c9d78a78be4e7f1c5697a827c71259dafe52b3fbaaad720f45df",
+      "slot": [
+        7,
+        8
+      ],
+      "document": "2.1",
+      "i": 7,
+      "j": 8,
+      "phrase": "için verileri",
+      "words": [
+        "Bir",
+        "bölgeyi",
+        "süzdüğünüzde",
+        ",",
+        "tek",
+        "bir",
+        "öğe",
+        "için",
+        "verileri",
+        "görüntüleyebilir",
+        "veya",
+        "bazı",
+        "öğeleri",
+        "görüntülemek",
+        ",",
+        "diğerlerini",
+        "de",
+        "gizlemek",
+        "üzere",
+        "seçebilirsiniz",
+        "."
+      ],
+      "group": "other_context"
+    },
+    {
+      "addresses": [
+        "2.1.4419/11",
+        "2.1.4419/13"
+      ],
+      "evidence": {
+        "possessive": [
+          "[\"hücre\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ],
+        "modifiers": [],
+        "pronouns": [],
+        "indirect": [],
+        "frames": [],
+        "verbs": [
+          1
+        ],
+        "flags": {
+          "ANY": false,
+          "NEXT": false,
+          "PHRASE": false,
+          "PRON": false,
+          "JOINT": false
+        },
+        "role": "unresolved",
+        "selected": false
+      },
+      "previous": "defer",
+      "retained_sites": [
+        {
+          "index": 14,
+          "raw": "seçin",
+          "before": "hücresi",
+          "total": 2,
+          "adp": [],
+          "infinitives": [],
+          "common_inf": false,
+          "modifiers": [],
+          "plurals": [],
+          "paths": [
+            {
+              "key": "[\"seç\",\"VERB\",[[\"TAM_IMP\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+              "imperative": true,
+              "aorist": false,
+              "same_stem": [],
+              "discounted": [
+                "KABA"
+              ]
+            }
+          ],
+          "kept": {
+            "P427": [
+              "[\"seç\",\"VERB\",[[\"TAM_IMP\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]"
+            ],
+            "KABA": [],
+            "EMIR": [
+              "[\"seç\",\"VERB\",[[\"TAM_IMP\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]"
+            ],
+            "COGUL": [
+              "[\"seç\",\"VERB\",[[\"TAM_IMP\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]"
+            ],
+            "BAGLAM": [
+              "[\"seç\",\"VERB\",[[\"TAM_IMP\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]"
+            ]
+          },
+          "evidence": {
+            "P427": true,
+            "KABA": false,
+            "EMIR": true,
+            "COGUL": true,
+            "BAGLAM": true
+          },
+          "selected": false
+        }
+      ],
+      "end": 14,
+      "applied": false,
+      "sid": "2.1.4419",
+      "signature": "f9148b76e25b0db7fbcd54778275f467378f9af396f95656d68018b09c2dab2e",
+      "slot": [
+        11,
+        13
+      ],
+      "document": "2.1",
+      "i": 11,
+      "j": 13,
+      "phrase": "için veri hücresi",
+      "words": [
+        "Aşağıdaki",
+        "kısayolları",
+        "kullanmak",
+        "için",
+        "ilk",
+        "olarak",
+        "detay",
+        "alanı",
+        "veya",
+        "toplam",
+        "alanı",
+        "için",
+        "veri",
+        "hücresi",
+        "seçin",
+        "."
+      ],
+      "group": "other_context"
+    },
+    {
+      "addresses": [
+        "2.1.4964/15",
+        "2.1.4964/17"
+      ],
+      "evidence": {
+        "possessive": [
+          "[\"dış\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+          "[\"dış\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ],
+        "modifiers": [],
+        "pronouns": [],
+        "indirect": [],
+        "frames": [],
+        "verbs": [
+          1,
+          2
+        ],
+        "flags": {
+          "ANY": false,
+          "NEXT": false,
+          "PHRASE": false,
+          "PRON": false,
+          "JOINT": false
+        },
+        "role": "unresolved",
+        "selected": false
+      },
+      "previous": "defer",
+      "retained_sites": [
+        {
+          "index": 18,
+          "raw": "bırakılmış",
+          "before": "dışı",
+          "total": 3,
+          "adp": [],
+          "infinitives": [],
+          "common_inf": false,
+          "modifiers": [],
+          "plurals": [],
+          "paths": [
+            {
+              "key": "[\"bırak\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"TAM_EVID\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "imperative": false,
+              "aorist": false,
+              "same_stem": [],
+              "discounted": []
+            }
+          ],
+          "kept": {
+            "P427": [
+              "[\"bırak\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"TAM_EVID\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "KABA": [
+              "[\"bırak\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"TAM_EVID\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "EMIR": [
+              "[\"bırak\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"TAM_EVID\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "COGUL": [
+              "[\"bırak\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"TAM_EVID\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "BAGLAM": [
+              "[\"bırak\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"TAM_EVID\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ]
+          },
+          "evidence": {
+            "P427": true,
+            "KABA": true,
+            "EMIR": true,
+            "COGUL": true,
+            "BAGLAM": true
+          },
+          "selected": false
+        },
+        {
+          "index": 19,
+          "raw": "olabilir",
+          "before": "bırakılmış",
+          "total": 3,
+          "adp": [],
+          "infinitives": [],
+          "common_inf": false,
+          "modifiers": [],
+          "plurals": [],
+          "paths": [
+            {
+              "key": "[\"ol\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "imperative": false,
+              "aorist": true,
+              "same_stem": [],
+              "discounted": []
+            }
+          ],
+          "kept": {
+            "P427": [
+              "[\"ol\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "KABA": [
+              "[\"ol\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "EMIR": [
+              "[\"ol\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "COGUL": [
+              "[\"ol\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "BAGLAM": [
+              "[\"ol\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ]
+          },
+          "evidence": {
+            "P427": true,
+            "KABA": true,
+            "EMIR": true,
+            "COGUL": true,
+            "BAGLAM": true
+          },
+          "selected": false
+        }
+      ],
+      "end": 19,
+      "applied": false,
+      "sid": "2.1.4964",
+      "signature": "e14d53b01eb2c1041f302b4c9a85d888599f4345f88567fe2879444bcf780f36",
+      "slot": [
+        15,
+        17
+      ],
+      "document": "2.1",
+      "i": 15,
+      "j": 17,
+      "phrase": "için devre dışı",
+      "words": [
+        "Salt",
+        "okunur",
+        "veya",
+        "devre",
+        "dışı",
+        "bırakılmış",
+        "denetimler",
+        "Bir",
+        "denetim",
+        "salt",
+        "okunur",
+        "durumda",
+        "veya",
+        "veri",
+        "girişi",
+        "için",
+        "devre",
+        "dışı",
+        "bırakılmış",
+        "olabilir",
+        "."
+      ],
+      "group": "other_context"
+    },
+    {
+      "addresses": [
+        "2.1.4987/7",
+        "2.1.4987/8"
+      ],
+      "evidence": {
+        "possessive": [
+          "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]",
+          "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+          "[\"veri\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]"
+        ],
+        "modifiers": [],
+        "pronouns": [],
+        "indirect": [],
+        "frames": [],
+        "verbs": [
+          1
+        ],
+        "flags": {
+          "ANY": false,
+          "NEXT": false,
+          "PHRASE": false,
+          "PRON": false,
+          "JOINT": false
+        },
+        "role": "unresolved",
+        "selected": false
+      },
+      "previous": "defer",
+      "retained_sites": [
+        {
+          "index": 9,
+          "raw": "görüntüleyebilir",
+          "before": "verileri",
+          "total": 9,
+          "adp": [],
+          "infinitives": [],
+          "common_inf": false,
+          "modifiers": [],
+          "plurals": [],
+          "paths": [
+            {
+              "key": "[\"görün\",\"VERB\",[[\"VN_TI\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "imperative": false,
+              "aorist": true,
+              "same_stem": [],
+              "discounted": []
+            },
+            {
+              "key": "[\"görüntü\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "imperative": false,
+              "aorist": true,
+              "same_stem": [],
+              "discounted": []
+            },
+            {
+              "key": "[\"görüntüle\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "imperative": false,
+              "aorist": true,
+              "same_stem": [],
+              "discounted": []
+            }
+          ],
+          "kept": {
+            "P427": [
+              "[\"görün\",\"VERB\",[[\"VN_TI\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "[\"görüntü\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "[\"görüntüle\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "KABA": [
+              "[\"görün\",\"VERB\",[[\"VN_TI\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "[\"görüntü\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "[\"görüntüle\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "EMIR": [
+              "[\"görün\",\"VERB\",[[\"VN_TI\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "[\"görüntü\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "[\"görüntüle\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "COGUL": [
+              "[\"görün\",\"VERB\",[[\"VN_TI\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "[\"görüntü\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "[\"görüntüle\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "BAGLAM": [
+              "[\"görün\",\"VERB\",[[\"VN_TI\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "[\"görüntü\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "[\"görüntüle\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ]
+          },
+          "evidence": {
+            "P427": true,
+            "KABA": true,
+            "EMIR": true,
+            "COGUL": true,
+            "BAGLAM": true
+          },
+          "selected": false
+        }
+      ],
+      "end": 13,
+      "applied": false,
+      "sid": "2.1.4987",
+      "signature": "e57103816992c9d78a78be4e7f1c5697a827c71259dafe52b3fbaaad720f45df",
+      "slot": [
+        7,
+        8
+      ],
+      "document": "2.1",
+      "i": 7,
+      "j": 8,
+      "phrase": "için verileri",
+      "words": [
+        "Bir",
+        "bölgeyi",
+        "süzdüğünüzde",
+        ",",
+        "tek",
+        "bir",
+        "öğe",
+        "için",
+        "verileri",
+        "görüntüleyebilir",
+        "veya",
+        "bazı",
+        "öğeleri",
+        "görüntülemek",
+        ",",
+        "diğerlerini",
+        "de",
+        "gizlemek",
+        "üzere",
+        "seçebilirsiniz",
+        "."
+      ],
+      "group": "other_context"
+    },
+    {
+      "addresses": [
+        "2.1.5036/4",
+        "2.1.5036/6"
+      ],
+      "evidence": {
+        "possessive": [
+          "[\"bilgi\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]",
+          "[\"bilgi\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+          "[\"bilgi\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]"
+        ],
+        "modifiers": [],
+        "pronouns": [],
+        "indirect": [],
+        "frames": [],
+        "verbs": [
+          1
+        ],
+        "flags": {
+          "ANY": false,
+          "NEXT": false,
+          "PHRASE": false,
+          "PRON": false,
+          "JOINT": false
+        },
+        "role": "unresolved",
+        "selected": false
+      },
+      "previous": "defer",
+      "retained_sites": [
+        {
+          "index": 7,
+          "raw": "kaldırır",
+          "before": "bilgileri",
+          "total": 6,
+          "adp": [],
+          "infinitives": [],
+          "common_inf": false,
+          "modifiers": [],
+          "plurals": [],
+          "paths": [
+            {
+              "key": "[\"kal\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "imperative": false,
+              "aorist": true,
+              "same_stem": [],
+              "discounted": []
+            },
+            {
+              "key": "[\"kaldır\",\"VERB\",[[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "imperative": false,
+              "aorist": true,
+              "same_stem": [],
+              "discounted": []
+            }
+          ],
+          "kept": {
+            "P427": [
+              "[\"kal\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "[\"kaldır\",\"VERB\",[[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "KABA": [
+              "[\"kal\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "[\"kaldır\",\"VERB\",[[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "EMIR": [
+              "[\"kal\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "[\"kaldır\",\"VERB\",[[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "COGUL": [
+              "[\"kal\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "[\"kaldır\",\"VERB\",[[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "BAGLAM": [
+              "[\"kal\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "[\"kaldır\",\"VERB\",[[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ]
+          },
+          "evidence": {
+            "P427": true,
+            "KABA": true,
+            "EMIR": true,
+            "COGUL": true,
+            "BAGLAM": true
+          },
+          "selected": false
+        }
+      ],
+      "end": 11,
+      "applied": false,
+      "sid": "2.1.5036",
+      "signature": "ba5848abaf42183a95b14a4cad6c31c7ee212ad9f2b2230f67f38260e4f06ad2",
+      "slot": [
+        4,
+        6
+      ],
+      "document": "2.1",
+      "i": 4,
+      "j": 6,
+      "phrase": "için ayrıntılı bilgileri",
+      "words": [
+        "Daraltma",
+        ",",
+        "o",
+        "öğe",
+        "için",
+        "ayrıntılı",
+        "bilgileri",
+        "kaldırır",
+        "ve",
+        "grafiğin",
+        "genişletme",
+        "öncesindeki",
+        "durumuna",
+        "geri",
+        "döner",
+        "."
+      ],
+      "group": "other_context"
+    },
+    {
+      "addresses": [
+        "2.1.5225/3",
+        "2.1.5225/6"
+      ],
+      "evidence": {
+        "possessive": [
+          "[\"ara\",\"ADJ\",[[\"A_NESS\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+          "[\"ara\",\"NOUN\",[[\"FOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+          "[\"ara\",\"NOUN\",[[\"N_NESS_PLACE\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+          "[\"aralık\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+          "[\"aralık\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ],
+        "modifiers": [],
+        "pronouns": [],
+        "indirect": [],
+        "frames": [],
+        "verbs": [],
+        "flags": {
+          "ANY": false,
+          "NEXT": false,
+          "PHRASE": false,
+          "PRON": false,
+          "JOINT": false
+        },
+        "role": "unresolved",
+        "selected": false
+      },
+      "previous": "hypothesis",
+      "retained_sites": [],
+      "end": 11,
+      "applied": false,
+      "sid": "2.1.5225",
+      "signature": "f2b10e42b83504bfa339ddfd8827d66b402c9f950b38d1c55b55fd05996e5e86",
+      "slot": [
+        3,
+        6
+      ],
+      "document": "2.1",
+      "i": 3,
+      "j": 6,
+      "phrase": "için herhangi bir aralığı",
+      "words": [
+        "Ölçüt",
+        "bağımsız",
+        "değişkenleri",
+        "için",
+        "herhangi",
+        "bir",
+        "aralığı",
+        "en",
+        "az",
+        "bir",
+        "sütun",
+        "etiketi",
+        "ve",
+        "sütun",
+        "etiketinin",
+        "altında",
+        "sütun",
+        "koşulunu",
+        "belirtmek",
+        "için",
+        "en",
+        "az",
+        "bir",
+        "hücre",
+        "içerdiği",
+        "sürece",
+        "kullanabilirsiniz",
+        "."
+      ],
+      "group": "other_context"
+    },
+    {
+      "addresses": [
+        "2.1.5642/24",
+        "2.1.5642/27"
+      ],
+      "evidence": {
+        "possessive": [
+          "[\"dosya\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+          "[\"dosya\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+          "[\"dosya\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]"
+        ],
+        "modifiers": [],
+        "pronouns": [],
+        "indirect": [],
+        "frames": [],
+        "verbs": [
+          3
+        ],
+        "flags": {
+          "ANY": false,
+          "NEXT": false,
+          "PHRASE": false,
+          "PRON": false,
+          "JOINT": false
+        },
+        "role": "unresolved",
+        "selected": false
+      },
+      "previous": "defer",
+      "retained_sites": [
+        {
+          "index": 30,
+          "raw": "olur",
+          "before": "neden",
+          "total": 5,
+          "adp": [],
+          "infinitives": [],
+          "common_inf": false,
+          "modifiers": [],
+          "plurals": [],
+          "paths": [
+            {
+              "key": "[\"ol\",\"VERB\",[[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "imperative": false,
+              "aorist": true,
+              "same_stem": [],
+              "discounted": []
+            }
+          ],
+          "kept": {
+            "P427": [
+              "[\"ol\",\"VERB\",[[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "KABA": [
+              "[\"ol\",\"VERB\",[[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "EMIR": [
+              "[\"ol\",\"VERB\",[[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "COGUL": [
+              "[\"ol\",\"VERB\",[[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "BAGLAM": [
+              "[\"ol\",\"VERB\",[[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ]
+          },
+          "evidence": {
+            "P427": true,
+            "KABA": true,
+            "EMIR": true,
+            "COGUL": true,
+            "BAGLAM": true
+          },
+          "selected": false
+        }
+      ],
+      "end": 30,
+      "applied": false,
+      "sid": "2.1.5642",
+      "signature": "b5ab5d3c7745c67e1a2baeb00165b8c2e8800fe8cb6a29843397e0ce06a1bb3f",
+      "slot": [
+        24,
+        27
+      ],
+      "document": "2.1",
+      "i": 24,
+      "j": 27,
+      "phrase": "için ayrı günlük dosyalarında",
+      "words": [
+        "Toplam",
+        "süre",
+        "durdurma",
+        "koşuluyla",
+        "birlikte",
+        "kullanıldığında",
+        ",",
+        "otomatik",
+        "yeniden",
+        "başlatmalar",
+        "yapılandırmak",
+        ",",
+        "toplam",
+        "süre",
+        "durdurma",
+        "koşulu",
+        "sağlanana",
+        "kadar",
+        "verilerin",
+        "belirtilen",
+        "her",
+        "süre",
+        "veya",
+        "boyut",
+        "için",
+        "ayrı",
+        "günlük",
+        "dosyalarında",
+        "toplanmasına",
+        "neden",
+        "olur",
+        "."
+      ],
+      "group": "other_context"
+    },
+    {
+      "addresses": [
+        "2.1.5997/11",
+        "2.1.5997/14"
+      ],
+      "evidence": {
+        "possessive": [
+          "[\"ilke\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ],
+        "modifiers": [],
+        "pronouns": [],
+        "indirect": [],
+        "frames": [],
+        "verbs": [
+          2
+        ],
+        "flags": {
+          "ANY": false,
+          "NEXT": false,
+          "PHRASE": false,
+          "PRON": false,
+          "JOINT": false
+        },
+        "role": "unresolved",
+        "selected": false
+      },
+      "previous": "defer",
+      "retained_sites": [
+        {
+          "index": 16,
+          "raw": "oluşturabilir",
+          "before": "nesnesi",
+          "total": 3,
+          "adp": [],
+          "infinitives": [],
+          "common_inf": false,
+          "modifiers": [],
+          "plurals": [],
+          "paths": [
+            {
+              "key": "[\"oluş\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "imperative": false,
+              "aorist": true,
+              "same_stem": [],
+              "discounted": []
+            }
+          ],
+          "kept": {
+            "P427": [
+              "[\"oluş\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "KABA": [
+              "[\"oluş\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "EMIR": [
+              "[\"oluş\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "COGUL": [
+              "[\"oluş\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "BAGLAM": [
+              "[\"oluş\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ]
+          },
+          "evidence": {
+            "P427": true,
+            "KABA": true,
+            "EMIR": true,
+            "COGUL": true,
+            "BAGLAM": true
+          },
+          "selected": false
+        }
+      ],
+      "end": 19,
+      "applied": false,
+      "sid": "2.1.5997",
+      "signature": "bc448d639f52609fb49c7db18835675aedd1f94a26f188ad14b56c2e37d4c6a0",
+      "slot": [
+        11,
+        14
+      ],
+      "document": "2.1",
+      "i": 11,
+      "j": 14,
+      "phrase": "için bir Grup İlkesi",
+      "words": [
+        "Artırılmış",
+        "güvenlik",
+        "yapılandırması",
+        "olan",
+        "ve",
+        "olmayan",
+        "kullanıcıları",
+        "desteklemek",
+        "amacıyla",
+        "her",
+        "senaryo",
+        "için",
+        "bir",
+        "Grup",
+        "İlkesi",
+        "nesnesi",
+        "oluşturabilir",
+        "ve",
+        "bu",
+        "ilkeleri",
+        "uygulanabilir",
+        "kullanıcılara",
+        "uygulayabilirsiniz",
+        "."
+      ],
+      "group": "other_context"
+    },
+    {
+      "addresses": [
+        "2.1.6422/5",
+        "2.1.6422/6"
+      ],
+      "evidence": {
+        "possessive": [
+          "[\"sertifika\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]",
+          "[\"sertifika\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+          "[\"sertifika\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]"
+        ],
+        "modifiers": [],
+        "pronouns": [],
+        "indirect": [],
+        "frames": [],
+        "verbs": [],
+        "flags": {
+          "ANY": false,
+          "NEXT": false,
+          "PHRASE": false,
+          "PRON": false,
+          "JOINT": false
+        },
+        "role": "unresolved",
+        "selected": false
+      },
+      "previous": "hypothesis",
+      "retained_sites": [],
+      "end": 11,
+      "applied": false,
+      "sid": "2.1.6422",
+      "signature": "1d282c83ff5350364270a0f7000f4a59811dd22afe2038e8fe2b5c7bf3e30fa8",
+      "slot": [
+        5,
+        6
+      ],
+      "document": "2.1",
+      "i": 5,
+      "j": 6,
+      "phrase": "için sertifikaları",
+      "words": [
+        "Bilgisayar",
+        "veya",
+        "hizmet",
+        "kullanıcı",
+        "hesabınız",
+        "için",
+        "sertifikaları",
+        "yönetme",
+        "arasında",
+        "geçiş",
+        "yapmak",
+        "için",
+        ",",
+        "konsola",
+        "eklenmiş",
+        "ayrı",
+        "Sertifika",
+        "ek",
+        "bileşeni",
+        "örneklerinizin",
+        "olması",
+        "gerekir",
+        "."
+      ],
+      "group": "other_context"
+    },
+    {
+      "addresses": [
+        "2.1.6543/9",
+        "2.1.6543/10"
+      ],
+      "evidence": {
+        "possessive": [
+          "[\"anlam\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ],
+        "modifiers": [],
+        "pronouns": [],
+        "indirect": [],
+        "frames": [],
+        "verbs": [],
+        "flags": {
+          "ANY": false,
+          "NEXT": false,
+          "PHRASE": false,
+          "PRON": false,
+          "JOINT": false
+        },
+        "role": "unresolved",
+        "selected": false
+      },
+      "previous": "hypothesis",
+      "retained_sites": [],
+      "end": 15,
+      "applied": false,
+      "sid": "2.1.6543",
+      "signature": "56ae6dbe655fdcbccb81ffd1e17739c81c56432b69ebb3368044e5c96aa81f25",
+      "slot": [
+        9,
+        10
+      ],
+      "document": "2.1",
+      "i": 9,
+      "j": 10,
+      "phrase": "için anlamı",
+      "words": [
+        "Görev",
+        ",",
+        "yetkilendirme",
+        "gerektiren",
+        "bir",
+        "çalışma",
+        "birimi",
+        "olarak",
+        "yönetici",
+        "için",
+        "anlamı",
+        "olan",
+        "işlemler",
+        "veya",
+        "diğer",
+        "görevler",
+        "topluluğudur",
+        "."
+      ],
+      "group": "other_context"
+    },
+    {
+      "addresses": [
+        "3.5.159/4",
+        "3.5.159/5"
+      ],
+      "evidence": {
+        "possessive": [
+          "[\"baz\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+          "[\"baz\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ],
+        "modifiers": [
+          "[\"bazı\",\"ADJ\",[],\"ADJ\"]",
+          "[\"bazı\",\"DET\",[],\"DET\"]"
+        ],
+        "pronouns": [],
+        "indirect": [],
+        "frames": [
+          {
+            "distance": 1,
+            "middle": [],
+            "nouns": [
+              "[\"şey\",\"NOUN\",[[\"NUMBER_PL\",\"-\"]],\"NOUN\"]"
+            ]
+          }
+        ],
+        "verbs": [
+          3
+        ],
+        "flags": {
+          "ANY": true,
+          "NEXT": true,
+          "PHRASE": true,
+          "PRON": false,
+          "JOINT": true
+        },
+        "role": "modifier",
+        "selected": false
+      },
+      "previous": "defer",
+      "retained_sites": [
+        {
+          "index": 8,
+          "raw": "istiyorum",
+          "before": "yapmak",
+          "total": 1,
+          "adp": [],
+          "infinitives": [
+            "[\"yap\",\"VERB\",[[\"INF_MAK\",\"NOUN\"]],\"NOUN\"]"
+          ],
+          "common_inf": true,
+          "modifiers": [],
+          "plurals": [],
+          "paths": [
+            {
+              "key": "[\"iste\",\"VERB\",[[\"TAM_PROG1\",\"-\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]",
+              "imperative": false,
+              "aorist": false,
+              "same_stem": [],
+              "discounted": []
+            }
+          ],
+          "kept": {
+            "P427": [
+              "[\"iste\",\"VERB\",[[\"TAM_PROG1\",\"-\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "KABA": [
+              "[\"iste\",\"VERB\",[[\"TAM_PROG1\",\"-\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "EMIR": [
+              "[\"iste\",\"VERB\",[[\"TAM_PROG1\",\"-\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "COGUL": [
+              "[\"iste\",\"VERB\",[[\"TAM_PROG1\",\"-\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "BAGLAM": [
+              "[\"iste\",\"VERB\",[[\"TAM_PROG1\",\"-\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]"
+            ]
+          },
+          "evidence": {
+            "P427": true,
+            "KABA": true,
+            "EMIR": true,
+            "COGUL": true,
+            "BAGLAM": true
+          },
+          "selected": false
+        }
+      ],
+      "end": 8,
+      "applied": false,
+      "sid": "3.5.159",
+      "signature": "b50ddc7ab4d43d77faf95abc30d188ff56c915c575b9774d27a43c0d34842a56",
+      "slot": [
+        4,
+        5
+      ],
+      "document": "3.5",
+      "i": 4,
+      "j": 5,
+      "phrase": "için bazı",
+      "words": [
+        "Bir",
+        "de",
+        "sokak",
+        "köpekleri",
+        "için",
+        "bazı",
+        "şeyler",
+        "yapmak",
+        "istiyorum",
+        "."
+      ],
+      "group": "other_context"
+    },
+    {
+      "addresses": [
+        "3.42.16/12",
+        "3.42.16/13"
+      ],
+      "evidence": {
+        "possessive": [
+          "[\"yen\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ],
+        "modifiers": [
+          "[\"yeni\",\"ADJ\",[],\"ADJ\"]"
+        ],
+        "pronouns": [],
+        "indirect": [],
+        "frames": [
+          {
+            "distance": 2,
+            "middle": [
+              "[\"bir\",\"ADJ\",[],\"ADJ\"]",
+              "[\"bir\",\"DET\",[],\"DET\"]",
+              "[\"bir\",\"NUM\",[],\"NUM\"]"
+            ],
+            "nouns": [
+              "[\"kampanya\",\"NOUN\",[],\"NOUN\"]"
+            ]
+          }
+        ],
+        "verbs": [
+          3
+        ],
+        "flags": {
+          "ANY": true,
+          "NEXT": false,
+          "PHRASE": true,
+          "PRON": false,
+          "JOINT": true
+        },
+        "role": "modifier",
+        "selected": false
+      },
+      "previous": "defer",
+      "retained_sites": [
+        {
+          "index": 16,
+          "raw": "başlatıyor",
+          "before": "kampanya",
+          "total": 2,
+          "adp": [],
+          "infinitives": [],
+          "common_inf": false,
+          "modifiers": [],
+          "plurals": [],
+          "paths": [
+            {
+              "key": "[\"baş\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VOICE_CAUS\",\"VERB\"],[\"TAM_PROG1\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "imperative": false,
+              "aorist": false,
+              "same_stem": [],
+              "discounted": []
+            },
+            {
+              "key": "[\"başla\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_PROG1\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "imperative": false,
+              "aorist": false,
+              "same_stem": [],
+              "discounted": []
+            }
+          ],
+          "kept": {
+            "P427": [
+              "[\"baş\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VOICE_CAUS\",\"VERB\"],[\"TAM_PROG1\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "[\"başla\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_PROG1\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "KABA": [
+              "[\"baş\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VOICE_CAUS\",\"VERB\"],[\"TAM_PROG1\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "[\"başla\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_PROG1\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "EMIR": [
+              "[\"baş\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VOICE_CAUS\",\"VERB\"],[\"TAM_PROG1\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "[\"başla\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_PROG1\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "COGUL": [
+              "[\"baş\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VOICE_CAUS\",\"VERB\"],[\"TAM_PROG1\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "[\"başla\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_PROG1\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "BAGLAM": [
+              "[\"baş\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VOICE_CAUS\",\"VERB\"],[\"TAM_PROG1\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "[\"başla\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_PROG1\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ]
+          },
+          "evidence": {
+            "P427": true,
+            "KABA": true,
+            "EMIR": true,
+            "COGUL": true,
+            "BAGLAM": true
+          },
+          "selected": false
+        }
+      ],
+      "end": 16,
+      "applied": false,
+      "sid": "3.42.16",
+      "signature": "ae398730c0652d2e8c81ad8191ec4bb47677527248b6620d90c78eb44b7eed63",
+      "slot": [
+        12,
+        13
+      ],
+      "document": "3.42",
+      "i": 12,
+      "j": 13,
+      "phrase": "için yeni",
+      "words": [
+        "Fulda",
+        "lastik",
+        "alana",
+        "indirim",
+        "Fulda",
+        ",",
+        "standart",
+        "binek",
+        "ve",
+        "yüksek",
+        "performans",
+        "lastikleri",
+        "için",
+        "yeni",
+        "bir",
+        "kampanya",
+        "başlatıyor",
+        "."
+      ],
+      "group": "other_context"
+    },
+    {
+      "addresses": [
+        "3.134.157/3",
+        "3.134.157/4"
+      ],
+      "evidence": {
+        "possessive": [
+          "[\"ben\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ],
+        "modifiers": [],
+        "pronouns": [
+          "[\"ben\",\"PRON\",[[\"CASE_ACC\",\"-\"]],\"PRON\"]"
+        ],
+        "indirect": [],
+        "frames": [],
+        "verbs": [
+          3
+        ],
+        "flags": {
+          "ANY": true,
+          "NEXT": false,
+          "PHRASE": false,
+          "PRON": true,
+          "JOINT": true
+        },
+        "role": "pronoun",
+        "selected": false
+      },
+      "previous": "defer",
+      "retained_sites": [
+        {
+          "index": 7,
+          "raw": "etti",
+          "before": "davet",
+          "total": 2,
+          "adp": [],
+          "infinitives": [],
+          "common_inf": false,
+          "modifiers": [],
+          "plurals": [],
+          "paths": [
+            {
+              "key": "[\"et\",\"VERB\",[[\"TAM_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "imperative": false,
+              "aorist": false,
+              "same_stem": [],
+              "discounted": []
+            }
+          ],
+          "kept": {
+            "P427": [
+              "[\"et\",\"VERB\",[[\"TAM_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "KABA": [
+              "[\"et\",\"VERB\",[[\"TAM_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "EMIR": [
+              "[\"et\",\"VERB\",[[\"TAM_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "COGUL": [
+              "[\"et\",\"VERB\",[[\"TAM_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "BAGLAM": [
+              "[\"et\",\"VERB\",[[\"TAM_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ]
+          },
+          "evidence": {
+            "P427": true,
+            "KABA": true,
+            "EMIR": true,
+            "COGUL": true,
+            "BAGLAM": true
+          },
+          "selected": false
+        }
+      ],
+      "end": 7,
+      "applied": false,
+      "sid": "3.134.157",
+      "signature": "09a0752f0dac7c543940fffe19d456f720d7b9265d8591df7dd1992a9a69176c",
+      "slot": [
+        3,
+        4
+      ],
+      "document": "3.134",
+      "i": 3,
+      "j": 4,
+      "phrase": "için beni",
+      "words": [
+        "Larry",
+        "şovunu",
+        "izlemem",
+        "için",
+        "beni",
+        "de",
+        "davet",
+        "etti",
+        "."
+      ],
+      "group": "nominal_or_negative_aorist"
+    },
+    {
+      "addresses": [
+        "3.244.15/12",
+        "3.244.15/15"
+      ],
+      "evidence": {
+        "possessive": [
+          "[\"tarife\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ],
+        "modifiers": [],
+        "pronouns": [],
+        "indirect": [],
+        "frames": [],
+        "verbs": [],
+        "flags": {
+          "ANY": false,
+          "NEXT": false,
+          "PHRASE": false,
+          "PRON": false,
+          "JOINT": false
+        },
+        "role": "unresolved",
+        "selected": false
+      },
+      "previous": "hypothesis",
+      "retained_sites": [],
+      "end": 17,
+      "applied": false,
+      "sid": "3.244.15",
+      "signature": "da22f817460e65f206a952d428e7ee2b571db673a8c2c231d6e66fff418c4861",
+      "slot": [
+        12,
+        15
+      ],
+      "document": "3.244",
+      "i": 12,
+      "j": 15,
+      "phrase": "için özel ücret tarifesi",
+      "words": [
+        "Haber",
+        "-",
+        "Sen",
+        "Genel",
+        "Sekreteri",
+        "Köse",
+        ",",
+        "dini",
+        "programların",
+        "sunucuları",
+        "ve",
+        "konukları",
+        "için",
+        "özel",
+        "ücret",
+        "tarifesi",
+        "uygulandığını",
+        "belirterek",
+        ",",
+        "\"",
+        "Özerk",
+        ",",
+        "demokratik",
+        "ve",
+        "laik",
+        "bir",
+        "TRT",
+        "istiyoruz",
+        "\"",
+        "dedi",
+        "."
+      ],
+      "group": "other_context"
+    },
+    {
+      "addresses": [
+        "3.307.72/7",
+        "3.307.72/8"
+      ],
+      "evidence": {
+        "possessive": [
+          "[\"bun\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ],
+        "modifiers": [],
+        "pronouns": [
+          "[\"bu\",\"PRON\",[[\"CASE_ACC\",\"-\"]],\"PRON\"]"
+        ],
+        "indirect": [],
+        "frames": [],
+        "verbs": [
+          1
+        ],
+        "flags": {
+          "ANY": true,
+          "NEXT": false,
+          "PHRASE": false,
+          "PRON": true,
+          "JOINT": true
+        },
+        "role": "pronoun",
+        "selected": false
+      },
+      "previous": "defer",
+      "retained_sites": [
+        {
+          "index": 9,
+          "raw": "yaptı",
+          "before": "bunu",
+          "total": 1,
+          "adp": [],
+          "infinitives": [],
+          "common_inf": false,
+          "modifiers": [],
+          "plurals": [],
+          "paths": [
+            {
+              "key": "[\"yap\",\"VERB\",[[\"TAM_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+              "imperative": false,
+              "aorist": false,
+              "same_stem": [],
+              "discounted": []
+            }
+          ],
+          "kept": {
+            "P427": [
+              "[\"yap\",\"VERB\",[[\"TAM_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "KABA": [
+              "[\"yap\",\"VERB\",[[\"TAM_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "EMIR": [
+              "[\"yap\",\"VERB\",[[\"TAM_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "COGUL": [
+              "[\"yap\",\"VERB\",[[\"TAM_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ],
+            "BAGLAM": [
+              "[\"yap\",\"VERB\",[[\"TAM_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+            ]
+          },
+          "evidence": {
+            "P427": true,
+            "KABA": true,
+            "EMIR": true,
+            "COGUL": true,
+            "BAGLAM": true
+          },
+          "selected": false
+        }
+      ],
+      "end": 9,
+      "applied": false,
+      "sid": "3.307.72",
+      "signature": "cccb5216d7cf7d392a670c4d985594f2a39b9a5b89a7a7922df5b8f7dc68803b",
+      "slot": [
+        7,
+        8
+      ],
+      "document": "3.307",
+      "i": 7,
+      "j": 8,
+      "phrase": "için bunu",
+      "words": [
+        "Neden",
+        "bu",
+        "kadar",
+        "az",
+        "miktar",
+        "da",
+        "para",
+        "için",
+        "bunu",
+        "yaptı",
+        ",",
+        "her",
+        "şeyi",
+        "kabul",
+        "etti",
+        "?"
+      ],
+      "group": "other_context"
+    },
+    {
+      "addresses": [
+        "3.321.29/22",
+        "3.321.29/24"
+      ],
+      "evidence": {
+        "possessive": [
+          "[\"alt\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+          "[\"alt\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ],
+        "modifiers": [
+          "[\"altı\",\"NUM\",[],\"NUM\"]"
+        ],
+        "pronouns": [],
+        "indirect": [],
+        "frames": [
+          {
+            "distance": 2,
+            "middle": [
+              "[\"ün\",\"NOUN\",[[\"WITH\",\"ADJ\"]],\"ADJ\"]"
+            ],
+            "nouns": [
+              "[\"mimar\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]"
+            ]
+          }
+        ],
+        "verbs": [],
+        "flags": {
+          "ANY": true,
+          "NEXT": false,
+          "PHRASE": true,
+          "PRON": false,
+          "JOINT": true
+        },
+        "role": "modifier",
+        "selected": false
+      },
+      "previous": "hypothesis",
+      "retained_sites": [],
+      "end": 29,
+      "applied": false,
+      "sid": "3.321.29",
+      "signature": "1c13fb99022f2c43c46fbafe3c06911ef7843c4a3a38bc371902f9067497049e",
+      "slot": [
+        23,
+        25
+      ],
+      "document": "3.321",
+      "i": 22,
+      "j": 24,
+      "phrase": "için yabancı altı",
+      "words": [
+        "Halûk",
+        "TARCAN",
+        "-",
+        "(CNRS",
+        "/",
+        "Sorbon",
+        "6'ncı",
+        "seksiyon'dan",
+        ")",
+        "Bilimsel",
+        "araştırmacı",
+        "-",
+        "PARİS",
+        "Büyükşehir",
+        "Belediye",
+        "Başkanı",
+        "Topbaş",
+        ":",
+        "Heyecanlandım",
+        "Kartal",
+        "ve",
+        "Küçükçekmece",
+        "için",
+        "yabancı",
+        "altı",
+        "ünlü",
+        "mimarın",
+        "sunduğu",
+        "projeler",
+        "hakkında",
+        "ne",
+        "diyorlar",
+        "?",
+        "n",
+        "Mimar",
+        "Kadir",
+        "Topbaş",
+        ",",
+        "\"",
+        "Bir",
+        "kent",
+        "kendi",
+        "kendine",
+        "ayağa",
+        "kalkmaz",
+        "."
+      ],
+      "group": "other_context"
+    }
+  ],
+  "examples": [
+    {
+      "address": "1.9.90/9",
+      "word": "beni",
+      "expected": "pronoun",
+      "observed": "pronoun",
+      "match": true
+    },
+    {
+      "address": "2.1.505/7",
+      "word": "birimi",
+      "expected": "unresolved",
+      "observed": "unresolved",
+      "match": true
+    },
+    {
+      "address": "2.1.2550/3",
+      "word": "aynı",
+      "expected": "modifier",
+      "observed": "modifier",
+      "match": true
+    },
+    {
+      "address": "2.1.2901/6",
+      "word": "dağılımı",
+      "expected": "unresolved",
+      "observed": "unresolved",
+      "match": true
+    },
+    {
+      "address": "2.1.4419/11",
+      "word": "hücresi",
+      "expected": "unresolved",
+      "observed": "unresolved",
+      "match": true
+    },
+    {
+      "address": "3.5.159/4",
+      "word": "bazı",
+      "expected": "modifier",
+      "observed": "modifier",
+      "match": true
+    },
+    {
+      "address": "3.42.16/12",
+      "word": "yeni",
+      "expected": "modifier",
+      "observed": "modifier",
+      "match": true
+    },
+    {
+      "address": "3.134.157/3",
+      "word": "beni",
+      "expected": "pronoun",
+      "observed": "pronoun",
+      "match": true
+    },
+    {
+      "address": "3.307.72/7",
+      "word": "bunu",
+      "expected": "pronoun",
+      "observed": "pronoun",
+      "match": true
+    },
+    {
+      "address": "3.321.29/22",
+      "word": "altı",
+      "expected": "modifier",
+      "observed": "modifier",
+      "match": true
+    }
+  ],
+  "by_role": {
+    "pronoun": 3,
+    "unresolved": 22,
+    "modifier": 4
+  },
+  "previous": {
+    "defer": 20,
+    "hypothesis": 9
+  },
+  "agent_draft": true,
+  "independent_evaluation": false,
+  "applied": false,
+  "training_applied": false,
+  "sealed_test_used": false
+}

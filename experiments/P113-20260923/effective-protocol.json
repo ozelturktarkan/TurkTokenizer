@@ -1,0 +1,18 @@
+{
+  "stage": "P113",
+  "baseline": "P111",
+  "baseline_experiment": "P111-20260923",
+  "mode": "diagnostic_only",
+  "created_utc": "2026-09-23T06:32:01.217822+00:00",
+  "hypothesis": "Phase1 candidate retrieval can be attributed to cache paths, provider search including its output creation, projection/replay and JSON work without material profiler overhead.",
+  "scope": "P111 exact lookup index reused unchanged. Only cfg candidate_profile instrumentation; no optimization/model/data/search/score/ID/f32/cache policy changes. P21 frozen, P107 retained research baseline, closed TEST unused.",
+  "timing": "6 fresh paired baseline/profile processes, alternating AB/BA;84texts first+3warm. Profile snapshot/reset RPCs outside timed loop, digest outside timer. Source records and own phase1 timer kept. BPE same local Rust reference in3 fresh processes on84first+3warm; no morphology init and no new BPE superiority claim.",
+  "accounting": "Fixed-size thread-local stack and scalar arrays, no per-span heap allocation or text copy. Inclusive and exclusive/self separately. Exclusive subtracts only direct child inclusive durations with checked arithmetic. Only scopes under phase1 root recorded; sum all self times==root inclusive. Early return/? uses RAII.",
+  "cache_schema": "For encode-only benchmark:phase1 requests=prepared hits+serialized hits+provider misses; prepared attempt calls=requests; candidate function calls=requests-prepared hits; provider calls=search calls=provider misses. Native cache hits delta=sum both hit types; native cache misses delta=provider misses. Prepared misses are not assumed to be provider misses. cache_insertions/cache_evictions count phase1 serialized admission only; phase2 prepared admission evictions are not counted.",
+  "overhead": "First84 and warm treated separately. Primary ratio=geometric mean of6paired profile/baseline process ratios; warm perprocess=median3repeats. Paired bootstrap95% with50000resamples seed1122026. Timing attribution usable only if upper95%bound<=1.05 for BOTH first and warm. Otherwise counters/equality valid but timings provisional. Never distribute overhead evenly or subtract invented correction.",
+  "decision": "Engineering checks must pass; report per-process inclusive/self fractions, descriptive clustered medians and leading categories. A category is a robust local majority only if its inclusive share of phase1>0.5 in every6profile warm-process summaries and overhead gate passes. Parent inclusive and child inclusive percentages are not summed; no independent accuracy/general speed claim.",
+  "validation": "Deterministic stack arithmetic nesting/repeat/reset and RAII early None/error tests; reversible instrumentation stripping to P111 sources; reference84wire vs originalP111;2084profileID/wire/roundtrip plus484fullaudits/cachecases; existing raw search outputs/work counters on smoke/edge/limits; timer roots/counter equations each measured pass; native memory recorded to disclose profiler state, no memory attribution claim.",
+  "continuation": "Complete the single authorized diagnostic via this build repair, review/report/await user. No automatic P114.",
+  "repair_of": "P112-20260923",
+  "repair_scope": "P112 failed before measurement: standalone test harness omitted search_json dependency. Compile the same profiler tests from the actual engine lib.rs instead; instrumentation/semantics/hypothesis/thresholds unchanged."
+}

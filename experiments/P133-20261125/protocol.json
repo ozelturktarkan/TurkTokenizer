@@ -1,0 +1,313 @@
+{
+  "id": "P133-FIELD-SCOPE-PILOT-IMPLEMENTATION-v1",
+  "status": "PREPARING",
+  "date": "2026-11-25",
+  "objective": "Separate operational effects of showing the requested source field and removing competing events, using the frozen P131 N model.",
+  "authorization": {
+    "plan": true,
+    "implementation": true,
+    "new_dataset": true,
+    "model_inference": false,
+    "native_execution": false,
+    "training": false,
+    "automatic_followup": false
+  },
+  "model": {
+    "name": "Qwen3-0.6B-Base",
+    "local_path": "V:/TurkTokenizer/Deneyler/hf-runtime-v1/Qwen3-0.6B-Base",
+    "revision": "2dbaa23833ca4f21ecbf38999b27ba8d3cebedde",
+    "weights_sha256_expected": "cd2a512003e2f9f3cd3c32a9c3573f820bb28c940f73c57b1ddaa983d9223eba",
+    "initialization": "P131 N.pt restored in full; same LoRA construction seed retained only for compatibility. No training.",
+    "training_seed": 13111,
+    "lora": {
+      "r": 8,
+      "alpha": 16,
+      "dropout": 0,
+      "target_modules": [
+        "q_proj",
+        "v_proj"
+      ],
+      "dtype": "FP32",
+      "expected_trainable_parameters": 1146880
+    },
+    "base_dtype": "BF16",
+    "base_frozen": true,
+    "new_embedding_adapter": false,
+    "auxiliary_head": false,
+    "tokenizer_changes": false,
+    "loss": "No loss/optimizer/backward; inference only after a future explicit --infer action.",
+    "parameters_validation": "Uygulamada bütün kollarda aynı aktif LoRA parametre sayısı ve başlangıç hash'i doğrulanmalı.",
+    "checkpoint": "V:/TurkTokenizer/Deneyler/P131-20261125/models/N.pt",
+    "checkpoint_sha256": "3c522b3b9a37c11b29f68885f874daf3517e35473f73ac99e765faea95947ac5",
+    "base": "Qwen3-0.6B-Base",
+    "weights": "Same existing N LoRA for all inputs; no new weights, labels, embeddings, head, optimizer or calibration."
+  },
+  "frozen": {
+    "p21_lock_sha256": "99ebf5ca4de9cadbabf7e19ca9d0c74a8eed6f9e2091ffbeec96e958d808abda",
+    "id_count": 345127,
+    "P21": true,
+    "A1_A2_A3": true,
+    "P119_P128": true,
+    "P132_query_router_field_reader": true,
+    "P132_results": true,
+    "closed_TEST_not_accessed": true,
+    "checkpoint": "V:/TurkTokenizer/Deneyler/P131-20261125/models/N.pt",
+    "checkpoint_sha256": "3c522b3b9a37c11b29f68885f874daf3517e35473f73ac99e765faea95947ac5"
+  },
+  "factors": {
+    "field_display": [
+      0,
+      1
+    ],
+    "competing_events_removed": [
+      0,
+      1
+    ]
+  },
+  "arms": {
+    "T": {
+      "field_display": 0,
+      "competing_events_removed": 0,
+      "description": "Exact P132 T prompt, all three raw clauses and evidence rows."
+    },
+    "F": {
+      "field_display": 1,
+      "competing_events_removed": 0,
+      "description": "T plus one source-field line immediately before the question."
+    },
+    "S": {
+      "field_display": 0,
+      "competing_events_removed": 1,
+      "description": "Only computed UNIQUE event's original clause and evidence row; unchanged original C ID and local spans; same T role/event trace."
+    },
+    "SF": {
+      "field_display": 1,
+      "competing_events_removed": 1,
+      "description": "S plus exactly the same source-field line used by F."
+    }
+  },
+  "reference_arms": {
+    "N": "Exact P132 N input, same checkpoint; rerun on all pilot rows, not part of the factorial.",
+    "D": "Frozen deterministic CPU reader; retain correct/wrong/abstain, never replace model answers."
+  },
+  "field_contract": {
+    "source": "P132 select_field(query, routing, full_context_view), before choices or reference access.",
+    "forbidden": [
+      "gold",
+      "correct_option_letter",
+      "reference_root",
+      "reference_role",
+      "target_event_reference_only",
+      "generator_identity",
+      "family_id",
+      "option_candidate_mapping"
+    ],
+    "source_field": "Raw value and original sentence-local span; VAR. G0_kök=tek means one root+POS+derivation identity within the bounded G0 comparison view, not unique morphology.",
+    "explicit_absence": "Only requested OVERT_OWNER plus verified NO_OVERT_OWNER; value is the literal 'açık sahip belirtilmemiş', not the answer choice Belirtilmedi; no invented token span.",
+    "unknown": "No selected value/source event when routing or field is unknown. Use ÇÖZÜLEMEDİ / BELİRSİZ; do not map to absence.",
+    "ambiguity": "Preserve original canonical keys in metadata. SOURCE_FIELD with multiple G0 lexical identities remains VAR with G0_kök=çoklu; do not force a normalized answer.",
+    "scope": "A SUBJECT field line shows the subject, even when that event's owner is absent; requested field state and owner state are separate.",
+    "templates": {
+      "SOURCE_FIELD": "Alan kanıtı: {özne|açık_sahip}={raw} ({sid}:{start}-{end}); durum=VAR; G0_kök={tek|çoklu}.",
+      "EXPLICIT_ABSENCE": "Alan kanıtı: açık_sahip=açık sahip belirtilmemiş ({sid}); durum=YOK; G0_kök=uygulanmaz.",
+      "UNKNOWN": "Alan kanıtı: {özne|açık_sahip|belirsiz}=ÇÖZÜLEMEDİ; durum=BELİRSİZ; kaynak=—."
+    }
+  },
+  "crop_contract": {
+    "compute_on": "Always full original context; never route again on a cropped view.",
+    "eligible": "Routing UNIQUE AND select_field state SOURCE_FIELD or EXPLICIT_ABSENCE AND valid complete source evidence.",
+    "remove": "Both other raw clauses and their evidence rows, preserving selected original raw text, C ID and source offsets. Never mutate source documents.",
+    "fallback": "On AMBIGUOUS/NO_MATCH/ANALYSIS_UNKNOWN/query UNKNOWN/invalid field, retain full context. S=T byte-for-byte; SF=F byte-for-byte. Do not choose first matching event.",
+    "keep": [
+      "question",
+      "choices",
+      "choice_order",
+      "old_instruction",
+      "original_source_ids",
+      "all_candidate_keys_in_metadata"
+    ],
+    "not_done": "No automatic answer correction, output mask, D gate or forced abstention for SLM."
+  },
+  "data": {
+    "status": "SEEN_DEVELOPMENT_ONLY",
+    "reference_status": "AGENT_SYNTHETIC_DRAFT_NOT_HUMAN_GOLD",
+    "stress": {
+      "families": 20,
+      "questions": 160,
+      "selection": "All families containing the 33 reviewed T errors; include every 8-question family counterpart."
+    },
+    "controls": {
+      "families": 16,
+      "questions": 128,
+      "new_source_families": 8,
+      "old_source_families": 8,
+      "selection_seed": "13320261125",
+      "forced_boundary_families": [
+        "new_assessment:F013",
+        "assessment:F051"
+      ],
+      "new_constraints": "Two families in each pattern x panel cell; balanced correct letters in all three categories; exclude stress families.",
+      "old_constraints": "Two families per owner-present correct letter, preserving all four variants and both roles; exclude stress families.",
+      "ranking": "SHA256(seed + '|' + text), UTF-8. New: minimum rank of '|' joined sorted family IDs among feasible combinations. Old: per-letter rank, with mandatory F051.",
+      "bias": "Controls are from the remaining P132 families, hence all T-correct in the old run; success/uncertainty controls, not random independent evaluation. Mandatory boundary families are selected for known routing ambiguity."
+    },
+    "total": {
+      "families": 36,
+      "questions": 288,
+      "owner_present": 72,
+      "owner_absent": 72,
+      "subject": 144,
+      "original_new_source": 152,
+      "original_old_source": 136
+    },
+    "unknowns": {
+      "routing_unique": 284,
+      "routing_ambiguous": 4,
+      "D_answer": 278,
+      "D_option_ambiguous": 6,
+      "D_abstain_route": 4
+    },
+    "main_order": "Keep original P132 all-768 question order after filtering to the frozen family list.",
+    "sentinels": {
+      "families": "dev:F000..dev:F003",
+      "questions": 16,
+      "per_family": [
+        "present:A:owner",
+        "present:B:subject",
+        "absent:B:owner",
+        "absent:A:subject"
+      ],
+      "role_presence_cells": 4,
+      "per_cell": 4
+    },
+    "future_independent_validation": "Not part of this pilot. Freeze one candidate after seen development, then create disjoint fresh families and predeclare candidate-vs-N. No closed TEST or fresh data used for selection here."
+  },
+  "metrics": {
+    "priority": [
+      "field_main=0.5*((F-T)+(SF-S))",
+      "removal_main=0.5*((S-T)+(SF-F))"
+    ],
+    "simple_contrasts": [
+      "F-T",
+      "SF-S",
+      "S-T",
+      "SF-F"
+    ],
+    "interaction": "SF-S-F+T",
+    "unit": "Per-question correctness differences, clustered by complete 8-question family.",
+    "reporting": "Stress and controls separately; also by source and three categories. Combined 288 descriptive only; no representative population claim.",
+    "bootstrap": {
+      "repeats": 10000,
+      "seed": 13320261126,
+      "method": "Paired family bootstrap, resample within cohort x original-source strata, preserve 11/9 stress and 8/8 control family counts; 95% percentile intervals.",
+      "interpretation": "Descriptive sensitivity within selected seen families; unadjusted exploratory intervals, not independent significance or multiple-testing confirmation."
+    },
+    "secondary": [
+      "correct/wrong/abstain and coverage for D",
+      "all fixed/broken/changed-wrong rows",
+      "33 errors and 3 new owner-present losses",
+      "owner-present false absence",
+      "subject false absence",
+      "person answer under explicit owner absence",
+      "other-order consistency",
+      "whole-family joint correctness",
+      "source/D disagreement with proper conditional denominators",
+      "exact top-logit ties and option positions",
+      "active/physical tokens, runtime and VRAM"
+    ],
+    "candidate_selection": {
+      "eligible": "Technical checks pass; in BOTH stress and control cohorts, no category has more errors than the simultaneously run N reference.",
+      "rank": [
+        "maximum stress correct",
+        "maximum control correct",
+        "fixed tie order F then S then SF"
+      ],
+      "no_candidate": "Record no eligible candidate; no automatic retries, thresholds lowered, extra arms or training.",
+      "warning": "Named owner losses and every new N/T regression remain visible; selection on this development set is not acceptance or independent validation."
+    }
+  },
+  "runtime": {
+    "shape": [
+      1,
+      512
+    ],
+    "padding": "right",
+    "pad_token_id": 151643,
+    "mask": "bool, true only for active tokens; preserve active EOS/pad IDs",
+    "position_ids": "(mask.cumsum(-1)-1).clamp_min(0)",
+    "readout": "Last active token; A/B/C/D logits; argmax first maximum and all exact ties recorded",
+    "batching": "One question and one arm per call; no dynamic padding, packing or KV reuse.",
+    "precision": "BF16 base, FP32 N LoRA; eval + inference_mode; requires_grad=False; SDPA; TF32 off; CPU 4/inter-op 2.",
+    "versions": {
+      "torch": "2.10.0+cu128",
+      "transformers": "4.57.6",
+      "peft": "0.18.1",
+      "tokenizers": "0.22.2"
+    },
+    "planned_call_order": "16 sentinel questions x N,T,F,S,SF; main 288 in fixed order x N,T,F,S,SF; same sentinel block.",
+    "checks": "80 start/end sentinel pairs exact logits/probabilities/answers. Compare all 576 N/T main outputs to P132 archived same-shape outputs; mismatch is technical deviation, preserve partial run, no automatic rerun or gain claim.",
+    "overflow": "All 1,440 actual main prompts and 80 distinct sentinel prompts <=512 before model loading; no truncation, dropping or widening.",
+    "identity": "Checkpoint, P21/native/tokenizer/data/source/shape/mask/position hashes; GPU/driver/CUDA/attention runtime logged; weights unchanged."
+  },
+  "budget": {
+    "factorial_main_calls": 1152,
+    "N_reference_calls": 288,
+    "main_calls": 1440,
+    "sentinel_calls": 160,
+    "total_model_calls": 1600,
+    "D_main_rows": 288,
+    "training_steps": 0,
+    "new_checkpoints": 0,
+    "native_calls": 0,
+    "automatic_repeats": 0
+  },
+  "preparation_checks": {
+    "old_contract_cases": 32,
+    "new_render_contract_cases": 16,
+    "total_planned_CPU_cases": 48,
+    "new_cases": [
+      "owner source single lexical identity",
+      "subject source",
+      "explicit owner absence",
+      "subject when owner absent",
+      "overt owner with multiple roots stays present",
+      "one possible but non-guaranteed event",
+      "multiple matching events",
+      "NO_MATCH fallback",
+      "ANALYSIS_UNKNOWN fallback",
+      "UNKNOWN query role",
+      "invalid field source span",
+      "incomplete G0 enumeration/candidates",
+      "unknown competitor row not dropped",
+      "preserved C3 ID and Unicode offsets",
+      "field invariant under options/gold metadata changes",
+      "remove raw competitors AND evidence; F line invariant across scope; fallback equality"
+    ],
+    "leakage": "Rendering accepts only public context/query/computed field; never a reference row or D prediction.",
+    "stages": [
+      "read-only pins and selection",
+      "render/CPU checks and all-input token bounds",
+      "seal",
+      "only a later explicit inference request may load N"
+    ]
+  },
+  "limitations": [
+    "2x2 separates operational interventions; not pure semantic causality.",
+    "F changes active length/positions; S changes source information and active length despite fixed physical shape.",
+    "Length-matched neutral additions and controlled C-ID/option permutations are deferred, not silently added or claimed performed.",
+    "Stress and controls selected from seen outcomes; paired bootstrap does not make them independent.",
+    "No general Turkish, human gold or P21 accuracy claim; no change to old acceptance/+5 rules."
+  ],
+  "not_executed": [
+    "model_inference",
+    "native_execution",
+    "training",
+    "fresh_validation"
+  ],
+  "implementation": {
+    "plan_sha256": "76f1d4bd4746dcedae0f5c7d36f8bf4c5e91a7f4e41c47022e3e85bd1eae2681",
+    "tokenizers_version": "0.22.2",
+    "current_authorization": "DATA_CODE_CHECKS_ONLY",
+    "data_status": "SEEN_DEVELOPMENT_ONLY"
+  }
+}

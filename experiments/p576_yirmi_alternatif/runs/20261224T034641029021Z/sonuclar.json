@@ -1,0 +1,168 @@
+{
+  "phase": "P576",
+  "preparation": "af42c12e8c31ee594ee6c902aac4adec7839413c7d896467eaaf7ae63139f9ea",
+  "source_run": "20261224T033436020763Z",
+  "base": "baglam",
+  "checks": [
+    "P575 · P574 · kişi ve yönelme",
+    "P575 · P574 · araç hâlinde koru",
+    "P575 · P574 · belirleyici yok",
+    "P575 · P574 · yanlış kişi",
+    "P575 · P574 · tamlayan",
+    "P575 · P574 · edilgen",
+    "P575 · P574 · ters yön",
+    "P575 · P574 · eksik aday",
+    "P575 · P574 · aynı aday",
+    "P575 · P574 · soru",
+    "P575 · P574 · açık baş",
+    "P575 · P574 · sınır",
+    "P575 · P574 · iyelik ve açıklama",
+    "P575 · P574 · paralel",
+    "P575 · P574 · aralık yok",
+    "P575 · P574 · bağlam yok",
+    "P575 · paralel iyelik",
+    "P575 · iyelikte aralık yok",
+    "P575 · ortak ad yetmez",
+    "P575 · eylem adı tekrarı",
+    "P575 · eylem adı ayrılma",
+    "P575 · farklı kök",
+    "P575 · öbek sınırı",
+    "P575 · eksik rakip",
+    "P575 · zaman",
+    "P575 · edilgen",
+    "P575 · sıfat yüklemi",
+    "P575 · tamlayan",
+    "P575 · sağ bağlam yok",
+    "P575 · belirleyici",
+    "P575 · iyelik tabanı yeniden değiştirilmez",
+    "P575 · yönelme",
+    "Aynı kimlikler",
+    "Aynı kimlikte baş incelemesi",
+    "Eksik rakip",
+    "Özdeş anahtar",
+    "Çift okuma ve iyelik",
+    "Yalın baş",
+    "Açık son yok",
+    "Virgülden önce zamir",
+    "Ölçülü aralık",
+    "Ölçü yok",
+    "Ortak baş",
+    "Paralel ayrılma",
+    "İkinci ayrılma yok",
+    "Yüklem yok",
+    "Kesme tek başına yetmez",
+    "Kişili sıfat-fiil",
+    "Baş eksik",
+    "Açık tamlayan",
+    "Niteleyici öbeği",
+    "Yalın ad",
+    "İkileme",
+    "İkilemede başsız",
+    "İkileme ortak kol",
+    "İkilemede tek tarafı engelle",
+    "Üçlü tekrarda tek yönü engelle",
+    "Paralel yüklem",
+    "Edilgen engeli",
+    "İyelik ispatı",
+    "Boş öbek",
+    "Virgülsüz paralellik yok",
+    "Ayrı kök önerisi gerekli"
+  ],
+  "arms": {
+    "yapisal": {
+      "gains": 6,
+      "target_gains": 6,
+      "remaining": 14,
+      "solved": 28,
+      "losses": 0,
+      "other_wrong": 0,
+      "other": 0,
+      "outside": 0,
+      "families": {
+        "kök türü": 4,
+        "ek zinciri veya son tür": 2,
+        "kök": 0
+      },
+      "totals": {
+        "correct": 22049,
+        "bpe": 4634,
+        "wrong": 360,
+        "split": 110,
+        "unknown": 1297
+      },
+      "kept": {
+        "correct": 22043,
+        "blocks": 27,
+        "history": 489,
+        "prior22": 22,
+        "prevented5": 5,
+        "other248": 248,
+        "gaps": 98,
+        "old46": 46,
+        "recovered42": 42
+      },
+      "panels": {
+        "DEV": {
+          "gains": 0,
+          "losses": 0
+        },
+        "P225": {
+          "gains": 6,
+          "losses": 0
+        }
+      },
+      "preservation": true
+    },
+    "genis": {
+      "gains": 15,
+      "target_gains": 15,
+      "remaining": 5,
+      "solved": 37,
+      "losses": 2,
+      "other_wrong": 0,
+      "other": 0,
+      "outside": 2,
+      "families": {
+        "kök türü": 10,
+        "ek zinciri veya son tür": 4,
+        "kök": 1
+      },
+      "totals": {
+        "correct": 22056,
+        "bpe": 4634,
+        "wrong": 353,
+        "split": 110,
+        "unknown": 1297
+      },
+      "kept": {
+        "correct": 22041,
+        "blocks": 27,
+        "history": 489,
+        "prior22": 22,
+        "prevented5": 5,
+        "other248": 248,
+        "gaps": 98,
+        "old46": 46,
+        "recovered42": 42
+      },
+      "panels": {
+        "DEV": {
+          "gains": 2,
+          "losses": 2
+        },
+        "P225": {
+          "gains": 13,
+          "losses": 0
+        }
+      },
+      "preservation": false
+    }
+  },
+  "training_applied": false,
+  "calibration_applied": false,
+  "production_changed": false,
+  "labels_changed": false,
+  "sealed_test_used": false,
+  "independent_result": false,
+  "shadow_only": true
+}

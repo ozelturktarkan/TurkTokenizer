@@ -1,0 +1,288 @@
+{
+  "version": "P59",
+  "benchmark": {
+    "baseline": {
+      "cold_trials": [
+        52.1825348999555,
+        53.43653870004346,
+        52.341828099961276
+      ],
+      "warm_trials": [
+        3.3687770999822533,
+        3.2952768999966793,
+        3.2884090000297874
+      ],
+      "cold_median_seconds": 52.341828099961276,
+      "warm_median_seconds": 3.2952768999966793,
+      "load_median_seconds": 8.146715400012909,
+      "working_set_median_mib": 568.09375,
+      "peak_working_set_median_mib": 571.609375,
+      "cold_call_p50_seconds": 3.480620299997099,
+      "cold_call_p95_seconds": 7.453542684997232,
+      "warm_call_p50_seconds": 0.10826349999115337,
+      "warm_call_p95_seconds": 0.2521763849952549,
+      "cold_speed_ratio": 1.0,
+      "warm_speed_ratio": 1.0,
+      "cold_time_reduction_percent": 0.0,
+      "warm_time_reduction_percent": 0.0
+    },
+    "manifest": {
+      "cold_trials": [
+        35.601698400001624,
+        35.42366959998617,
+        34.64471679997223
+      ],
+      "warm_trials": [
+        3.3334235999791417,
+        4.312188500014599,
+        3.2544246000034036
+      ],
+      "cold_median_seconds": 35.42366959998617,
+      "warm_median_seconds": 3.3334235999791417,
+      "load_median_seconds": 8.070226299998467,
+      "working_set_median_mib": 591.12890625,
+      "peak_working_set_median_mib": 591.12890625,
+      "cold_call_p50_seconds": 2.3823110000084853,
+      "cold_call_p95_seconds": 5.177607370003537,
+      "warm_call_p50_seconds": 0.11792835000233026,
+      "warm_call_p95_seconds": 0.26046109499220615,
+      "cold_speed_ratio": 1.4775947464229315,
+      "warm_speed_ratio": 0.9885562999005884,
+      "cold_time_reduction_percent": 32.322444809656204,
+      "warm_time_reduction_percent": -1.1576174367168068
+    },
+    "candidates": {
+      "cold_trials": [
+        52.075469400006114,
+        52.997266600010335,
+        53.68455179997545
+      ],
+      "warm_trials": [
+        1.7698414000042249,
+        1.7701948000030825,
+        1.788145500002429
+      ],
+      "cold_median_seconds": 52.997266600010335,
+      "warm_median_seconds": 1.7701948000030825,
+      "load_median_seconds": 8.178811999998288,
+      "working_set_median_mib": 568.2734375,
+      "peak_working_set_median_mib": 571.80078125,
+      "cold_call_p50_seconds": 3.506297200008703,
+      "cold_call_p95_seconds": 7.454170125003296,
+      "warm_call_p50_seconds": 0.060079200004111044,
+      "warm_call_p95_seconds": 0.12614365499975974,
+      "cold_speed_ratio": 0.9876325980168772,
+      "warm_speed_ratio": 1.86153348772177,
+      "cold_time_reduction_percent": -1.2522269929077012,
+      "warm_time_reduction_percent": 46.280848204141314
+    },
+    "combined": {
+      "cold_trials": [
+        34.250025699977414,
+        34.56340349999664,
+        33.975327200008905
+      ],
+      "warm_trials": [
+        1.8994161000300664,
+        2.0571967999858316,
+        1.9762523999961559
+      ],
+      "cold_median_seconds": 34.250025699977414,
+      "warm_median_seconds": 1.9762523999961559,
+      "load_median_seconds": 8.0512674000056,
+      "working_set_median_mib": 566.66015625,
+      "peak_working_set_median_mib": 566.66015625,
+      "cold_call_p50_seconds": 2.3580365000016172,
+      "cold_call_p95_seconds": 5.1551850900010345,
+      "warm_call_p50_seconds": 0.05956080000032671,
+      "warm_call_p95_seconds": 0.13761832000091087,
+      "cold_speed_ratio": 1.5282274109358054,
+      "warm_speed_ratio": 1.6674372666179123,
+      "cold_time_reduction_percent": 34.564712499977134,
+      "warm_time_reduction_percent": 40.02772877756806
+    }
+  },
+  "regression": {
+    "manifest": {
+      "documents": 84,
+      "occurrences": 8426,
+      "panels": {
+        "code_url": 12,
+        "technical": 12,
+        "ordinary_tr": 12,
+        "names_brands": 12,
+        "chat": 12,
+        "compounds": 12,
+        "foreign_words": 12
+      },
+      "exact_results_candidates_all_scores_and_decisions": true
+    },
+    "candidates": {
+      "documents": 84,
+      "occurrences": 8426,
+      "panels": {
+        "code_url": 12,
+        "technical": 12,
+        "ordinary_tr": 12,
+        "names_brands": 12,
+        "chat": 12,
+        "compounds": 12,
+        "foreign_words": 12
+      },
+      "exact_results_candidates_all_scores_and_decisions": true
+    },
+    "combined": {
+      "documents": 2084,
+      "occurrences": 67594,
+      "panels": {
+        "code_url": 12,
+        "ordinary_tr": 12,
+        "names_brands": 12,
+        "technical": 12,
+        "chat": 12,
+        "foreign_words": 12,
+        "compounds": 12,
+        "reviews": 2000
+      },
+      "exact_results_candidates_all_scores_and_decisions": true
+    }
+  },
+  "baseline_regression_documents": 2084,
+  "cache_budget_checks": 49,
+  "repeated_cache_samples": [
+    {
+      "arm": "combined",
+      "part": 0,
+      "source": "all-combined-0.summary.json",
+      "processed": null,
+      "repeat": 0,
+      "memory": {
+        "pid": 32712,
+        "working_set_bytes": 765677568,
+        "peak_working_set_bytes": 775356416,
+        "private_commit_bytes": 756723712,
+        "scope": "Actual worker process only; no IPC parent or venv launcher included."
+      },
+      "cache": {
+        "manifest_memo_reads": 9535,
+        "raw": {
+          "namespace": "c2f850e5922218718d32f7c7cccbbf116a6f18aea0977a30532b7f148dcce861:raw",
+          "entries": 2163,
+          "max_entries": 4096,
+          "charged_bytes": 16770174,
+          "payload_bytes": 15978241,
+          "max_bytes": 16777216,
+          "hits": 0,
+          "misses": 9566,
+          "stores": 9535,
+          "evictions": 7372,
+          "oversize_skips": 0
+        },
+        "candidates": {
+          "namespace": "c2f850e5922218718d32f7c7cccbbf116a6f18aea0977a30532b7f148dcce861:typed",
+          "entries": 4096,
+          "max_entries": 4096,
+          "charged_bytes": 9110308,
+          "payload_bytes": 7617543,
+          "max_bytes": 33554432,
+          "hits": 12072,
+          "misses": 9566,
+          "stores": 9566,
+          "evictions": 5470,
+          "oversize_skips": 0
+        }
+      }
+    },
+    {
+      "arm": "combined",
+      "part": 0,
+      "source": "all-combined-0.summary.json",
+      "processed": null,
+      "repeat": 1,
+      "memory": {
+        "pid": 32712,
+        "working_set_bytes": 765964288,
+        "peak_working_set_bytes": 775356416,
+        "private_commit_bytes": 756998144,
+        "scope": "Actual worker process only; no IPC parent or venv launcher included."
+      },
+      "cache": {
+        "manifest_memo_reads": 9535,
+        "raw": {
+          "namespace": "c2f850e5922218718d32f7c7cccbbf116a6f18aea0977a30532b7f148dcce861:raw",
+          "entries": 2163,
+          "max_entries": 4096,
+          "charged_bytes": 16770174,
+          "payload_bytes": 15978241,
+          "max_bytes": 16777216,
+          "hits": 0,
+          "misses": 9566,
+          "stores": 9535,
+          "evictions": 7372,
+          "oversize_skips": 0
+        },
+        "candidates": {
+          "namespace": "c2f850e5922218718d32f7c7cccbbf116a6f18aea0977a30532b7f148dcce861:typed",
+          "entries": 4096,
+          "max_entries": 4096,
+          "charged_bytes": 9110308,
+          "payload_bytes": 7617543,
+          "max_bytes": 33554432,
+          "hits": 15789,
+          "misses": 9566,
+          "stores": 9566,
+          "evictions": 5470,
+          "oversize_skips": 0
+        }
+      }
+    },
+    {
+      "arm": "combined",
+      "part": 0,
+      "source": "all-combined-0.summary.json",
+      "processed": null,
+      "repeat": 2,
+      "memory": {
+        "pid": 32712,
+        "working_set_bytes": 765972480,
+        "peak_working_set_bytes": 775356416,
+        "private_commit_bytes": 756998144,
+        "scope": "Actual worker process only; no IPC parent or venv launcher included."
+      },
+      "cache": {
+        "manifest_memo_reads": 9535,
+        "raw": {
+          "namespace": "c2f850e5922218718d32f7c7cccbbf116a6f18aea0977a30532b7f148dcce861:raw",
+          "entries": 2163,
+          "max_entries": 4096,
+          "charged_bytes": 16770174,
+          "payload_bytes": 15978241,
+          "max_bytes": 16777216,
+          "hits": 0,
+          "misses": 9566,
+          "stores": 9535,
+          "evictions": 7372,
+          "oversize_skips": 0
+        },
+        "candidates": {
+          "namespace": "c2f850e5922218718d32f7c7cccbbf116a6f18aea0977a30532b7f148dcce861:typed",
+          "entries": 4096,
+          "max_entries": 4096,
+          "charged_bytes": 9110308,
+          "payload_bytes": 7617543,
+          "max_bytes": 33554432,
+          "hits": 19506,
+          "misses": 9566,
+          "stores": 9566,
+          "evictions": 5470,
+          "oversize_skips": 0
+        }
+      }
+    }
+  ],
+  "tests": 8,
+  "no_quality_improvement_claim": true,
+  "no_closed_test": true,
+  "selected_release_unchanged": true,
+  "protocol_sha256": "2559f6b76f51f45e0c466bedd0fcd489a5aa8665f386187891af5d307f1c0628"
+}

@@ -1,0 +1,5096 @@
+{
+  "phase": "P446",
+  "source_run": "20261218T175505612691Z",
+  "rows": [
+    {
+      "id": "N01",
+      "question": {
+        "archive": 345,
+        "revisited": false,
+        "position": "1.1.374/0",
+        "sid": "1.1.374",
+        "index": 0,
+        "signature": "1d7df90ae35d22b9e3c0f5ac150b4c33e9fb10ab7d30e1391d41661f027dbd16",
+        "word": "Sessizce",
+        "role": "ADV",
+        "task": "local",
+        "anchor": "1.1.374/1",
+        "anchor_word": "oturup",
+        "expected": "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+        "source": "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]"
+      },
+      "detected": true,
+      "available": true,
+      "source_available": true,
+      "event": "1.1.374/1",
+      "event_type": "converb",
+      "direction": "right",
+      "modes": {
+        "noun": {
+          "kind": null,
+          "proposal": null,
+          "linked": null,
+          "reason": "no_head",
+          "branches": [],
+          "ambiguous": false,
+          "kept": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_EQU\",\"-\"]],\"NOUN\"]",
+            "[\"ses\",\"PROPN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"ses\",\"PROPN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"ses\",\"PROPN\",[[\"WITHOUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_EQU\",\"-\"]],\"NOUN\"]",
+            "[\"sessiz\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_EQU\",\"-\"]],\"NOUN\"]",
+            "[\"sessiz\",\"NOUN\",[[\"CASE_EQU\",\"-\"]],\"NOUN\"]",
+            "[\"sessiz\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sessiz\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"PROPN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sessiz\",\"PROPN\",[[\"DERIV_SIMILAR_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessizce\",\"ADV\",[],\"ADV\"]"
+          ],
+          "compatible": [],
+          "role_match": false,
+          "correct": false,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": false
+        },
+        "action": {
+          "kind": "action",
+          "proposal": "1.1.374/1",
+          "linked": "1.1.374/1",
+          "reason": "right",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"ses\",\"PROPN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"ses\",\"PROPN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": false,
+          "unique": false,
+          "anchor_match": true
+        },
+        "joint": {
+          "kind": "action",
+          "proposal": "1.1.374/1",
+          "linked": "1.1.374/1",
+          "reason": "converb",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"ses\",\"PROPN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"ses\",\"PROPN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": false,
+          "unique": false,
+          "anchor_match": true
+        },
+        "context": {
+          "kind": "action",
+          "proposal": "1.1.374/1",
+          "linked": "1.1.374/1",
+          "reason": "converb",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"ses\",\"PROPN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"ses\",\"PROPN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": false,
+          "unique": false,
+          "anchor_match": true
+        }
+      },
+      "applied": false
+    },
+    {
+      "id": "N02",
+      "question": {
+        "archive": 345,
+        "revisited": false,
+        "position": "1.2.461/2",
+        "sid": "1.2.461",
+        "index": 2,
+        "signature": "f739a1ad2211669a68302b543b172d491a158a287f240d4b884f49dc8e2dbb95",
+        "word": "sessizce",
+        "role": "ADV",
+        "task": "local",
+        "anchor": "1.2.461/4",
+        "anchor_word": "uzattı",
+        "expected": "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+        "source": "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]"
+      },
+      "detected": true,
+      "available": true,
+      "source_available": true,
+      "event": "1.2.461/4",
+      "event_type": "predicate",
+      "direction": "right",
+      "modes": {
+        "noun": {
+          "kind": "noun",
+          "proposal": "1.2.461/3",
+          "linked": "1.2.461/3",
+          "reason": "adjacent",
+          "branches": [
+            "K15.3"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sessiz\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sessiz\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]"
+          ],
+          "compatible": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sessiz\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sessiz\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]"
+          ],
+          "role_match": false,
+          "correct": false,
+          "wrong": true,
+          "retained": false,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": false
+        },
+        "action": {
+          "kind": "action",
+          "proposal": "1.2.461/4",
+          "linked": "1.2.461/4",
+          "reason": "right",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": false,
+          "unique": false,
+          "anchor_match": true
+        },
+        "joint": {
+          "kind": "action",
+          "proposal": "1.2.461/4",
+          "linked": "1.2.461/4",
+          "reason": "argument",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": true,
+          "kept": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]"
+          ],
+          "compatible": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": true
+        },
+        "context": {
+          "kind": "action",
+          "proposal": "1.2.461/4",
+          "linked": "1.2.461/4",
+          "reason": "argument",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": true,
+          "kept": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]"
+          ],
+          "compatible": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": true
+        }
+      },
+      "applied": false
+    },
+    {
+      "id": "N03",
+      "question": {
+        "archive": 345,
+        "revisited": false,
+        "position": "1.3.109/9",
+        "sid": "1.3.109",
+        "index": 9,
+        "signature": "ac347be39dad3d9c8ff9ac858dc99cc50688ca65d473c5329c2e11f4f9f63267",
+        "word": "sessizce",
+        "role": "ADV",
+        "task": "local",
+        "anchor": "1.3.109/10",
+        "anchor_word": "kayıp",
+        "expected": "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+        "source": "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]"
+      },
+      "detected": true,
+      "available": true,
+      "source_available": true,
+      "event": "1.3.109/10",
+      "event_type": "converb",
+      "direction": "right",
+      "modes": {
+        "noun": {
+          "kind": null,
+          "proposal": null,
+          "linked": null,
+          "reason": "adjacent",
+          "branches": [],
+          "ambiguous": false,
+          "kept": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_EQU\",\"-\"]],\"NOUN\"]",
+            "[\"sessiz\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_EQU\",\"-\"]],\"NOUN\"]",
+            "[\"sessiz\",\"NOUN\",[[\"CASE_EQU\",\"-\"]],\"NOUN\"]",
+            "[\"sessiz\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sessiz\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessizce\",\"ADV\",[],\"ADV\"]"
+          ],
+          "compatible": [],
+          "role_match": false,
+          "correct": false,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": false
+        },
+        "action": {
+          "kind": "action",
+          "proposal": "1.3.109/10",
+          "linked": "1.3.109/10",
+          "reason": "right",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": false,
+          "unique": false,
+          "anchor_match": true
+        },
+        "joint": {
+          "kind": "action",
+          "proposal": "1.3.109/10",
+          "linked": "1.3.109/10",
+          "reason": "converb",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": false,
+          "unique": false,
+          "anchor_match": true
+        },
+        "context": {
+          "kind": "action",
+          "proposal": "1.3.109/10",
+          "linked": "1.3.109/10",
+          "reason": "converb",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": false,
+          "unique": false,
+          "anchor_match": true
+        }
+      },
+      "applied": false
+    },
+    {
+      "id": "N04",
+      "question": {
+        "archive": 345,
+        "revisited": true,
+        "position": "1.6.611/9",
+        "sid": "1.6.611",
+        "index": 9,
+        "signature": "7e33bd7817cdb923fddb53858095875444754a85ffa39b809babbdcdbac8ef7a",
+        "word": "sessizce",
+        "role": "ADV",
+        "task": "local",
+        "anchor": "1.6.611/12",
+        "anchor_word": "oturduğum",
+        "expected": "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+        "source": "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]"
+      },
+      "detected": true,
+      "available": true,
+      "source_available": true,
+      "event": "1.6.611/12",
+      "event_type": "participle",
+      "direction": "right",
+      "modes": {
+        "noun": {
+          "kind": "noun",
+          "proposal": "1.6.611/11",
+          "linked": "1.6.611/11",
+          "reason": "determiner",
+          "branches": [
+            "K15.3"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sessiz\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sessiz\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]"
+          ],
+          "compatible": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sessiz\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sessiz\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]"
+          ],
+          "role_match": false,
+          "correct": false,
+          "wrong": true,
+          "retained": false,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": false
+        },
+        "action": {
+          "kind": "action",
+          "proposal": "1.6.611/12",
+          "linked": "1.6.611/12",
+          "reason": "right",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": false,
+          "unique": false,
+          "anchor_match": true
+        },
+        "joint": {
+          "kind": "action",
+          "proposal": "1.6.611/12",
+          "linked": "1.6.611/12",
+          "reason": "argument",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": true,
+          "kept": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]"
+          ],
+          "compatible": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": true
+        },
+        "context": {
+          "kind": "action",
+          "proposal": "1.6.611/12",
+          "linked": "1.6.611/12",
+          "reason": "argument",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": true,
+          "kept": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]"
+          ],
+          "compatible": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": true
+        }
+      },
+      "applied": false
+    },
+    {
+      "id": "N05",
+      "question": {
+        "archive": 345,
+        "revisited": false,
+        "position": "1.7.48/8",
+        "sid": "1.7.48",
+        "index": 8,
+        "signature": "0e0e812f3aeff247dd79f8be36b30b5f87adbd5fa5dddf39f4157a059d1629d8",
+        "word": "sessizce",
+        "role": "ADV",
+        "task": "local",
+        "anchor": "1.7.48/10",
+        "anchor_word": "içtiği",
+        "expected": "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+        "source": "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]"
+      },
+      "detected": true,
+      "available": true,
+      "source_available": true,
+      "event": "1.7.48/9",
+      "event_type": "predicate",
+      "direction": "right",
+      "modes": {
+        "noun": {
+          "kind": "noun",
+          "proposal": "1.7.48/9",
+          "linked": "1.7.48/9",
+          "reason": "adjacent",
+          "branches": [
+            "K15.3"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sessiz\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sessiz\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]"
+          ],
+          "compatible": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sessiz\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sessiz\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]"
+          ],
+          "role_match": false,
+          "correct": false,
+          "wrong": true,
+          "retained": false,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": false
+        },
+        "action": {
+          "kind": "action",
+          "proposal": "1.7.48/9",
+          "linked": "1.7.48/9",
+          "reason": "right",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": false,
+          "wrong": true,
+          "retained": true,
+          "source_kept": false,
+          "unique": false,
+          "anchor_match": false
+        },
+        "joint": {
+          "kind": "noun",
+          "proposal": "1.7.48/9",
+          "linked": "1.7.48/9",
+          "reason": "adjacent",
+          "branches": [
+            "K15.3"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sessiz\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sessiz\",\"NOUN\",[[\"CASE_EQU\",\"-\"]],\"NOUN\"]",
+            "[\"sessiz\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]"
+          ],
+          "compatible": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sessiz\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sessiz\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]"
+          ],
+          "role_match": false,
+          "correct": false,
+          "wrong": true,
+          "retained": false,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": false
+        },
+        "context": {
+          "kind": "noun",
+          "proposal": "1.7.48/9",
+          "linked": "1.7.48/9",
+          "reason": "adjacent",
+          "branches": [
+            "K15.3"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sessiz\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sessiz\",\"NOUN\",[[\"CASE_EQU\",\"-\"]],\"NOUN\"]",
+            "[\"sessiz\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]"
+          ],
+          "compatible": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sessiz\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sessiz\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]"
+          ],
+          "role_match": false,
+          "correct": false,
+          "wrong": true,
+          "retained": false,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": false
+        }
+      },
+      "applied": false
+    },
+    {
+      "id": "N06",
+      "question": {
+        "archive": 345,
+        "revisited": false,
+        "position": "1.8.283/10",
+        "sid": "1.8.283",
+        "index": 10,
+        "signature": "a0d783ecedb638e03f01d236ce463c03e4320d77baff845e015b374ff3fb53cb",
+        "word": "sessizce",
+        "role": "ADV",
+        "task": "local",
+        "anchor": "1.8.283/12",
+        "anchor_word": "başladı",
+        "expected": "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+        "source": "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]"
+      },
+      "detected": true,
+      "available": true,
+      "source_available": true,
+      "event": "1.8.283/12",
+      "event_type": "predicate",
+      "direction": "right",
+      "modes": {
+        "noun": {
+          "kind": "noun",
+          "proposal": "1.8.283/11",
+          "linked": "1.8.283/11",
+          "reason": "adjacent",
+          "branches": [
+            "K15.3"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sessiz\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sessiz\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]"
+          ],
+          "compatible": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sessiz\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sessiz\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]"
+          ],
+          "role_match": false,
+          "correct": false,
+          "wrong": true,
+          "retained": false,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": false
+        },
+        "action": {
+          "kind": "action",
+          "proposal": "1.8.283/12",
+          "linked": "1.8.283/12",
+          "reason": "right",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": false,
+          "unique": false,
+          "anchor_match": true
+        },
+        "joint": {
+          "kind": "action",
+          "proposal": "1.8.283/12",
+          "linked": "1.8.283/12",
+          "reason": "argument",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": true,
+          "kept": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]"
+          ],
+          "compatible": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": true
+        },
+        "context": {
+          "kind": "action",
+          "proposal": "1.8.283/12",
+          "linked": "1.8.283/12",
+          "reason": "argument",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": true,
+          "kept": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]"
+          ],
+          "compatible": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": true
+        }
+      },
+      "applied": false
+    },
+    {
+      "id": "N07",
+      "question": {
+        "archive": 345,
+        "revisited": false,
+        "position": "1.8.314/1",
+        "sid": "1.8.314",
+        "index": 1,
+        "signature": "e4facbf4b97235eb3d048655c8a60a12a4fd935b89f9f0fc1fd6e57c9ba94afb",
+        "word": "sessizce",
+        "role": "ADV",
+        "task": "local",
+        "anchor": "1.8.314/5",
+        "anchor_word": "inceliyor",
+        "expected": "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+        "source": "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]"
+      },
+      "detected": true,
+      "available": true,
+      "source_available": true,
+      "event": "1.8.314/2",
+      "event_type": "predicate",
+      "direction": "right",
+      "modes": {
+        "noun": {
+          "kind": "noun",
+          "proposal": "1.8.314/2",
+          "linked": "1.8.314/2",
+          "reason": "adjacent",
+          "branches": [
+            "K15.3"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sessiz\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sessiz\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]"
+          ],
+          "compatible": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sessiz\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sessiz\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]"
+          ],
+          "role_match": false,
+          "correct": false,
+          "wrong": true,
+          "retained": false,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": false
+        },
+        "action": {
+          "kind": "action",
+          "proposal": "1.8.314/2",
+          "linked": "1.8.314/2",
+          "reason": "right",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": false,
+          "wrong": true,
+          "retained": true,
+          "source_kept": false,
+          "unique": false,
+          "anchor_match": false
+        },
+        "joint": {
+          "kind": "noun",
+          "proposal": "1.8.314/2",
+          "linked": "1.8.314/2",
+          "reason": "adjacent",
+          "branches": [
+            "K15.3"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sessiz\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sessiz\",\"NOUN\",[[\"CASE_EQU\",\"-\"]],\"NOUN\"]",
+            "[\"sessiz\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]"
+          ],
+          "compatible": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sessiz\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sessiz\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]"
+          ],
+          "role_match": false,
+          "correct": false,
+          "wrong": true,
+          "retained": false,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": false
+        },
+        "context": {
+          "kind": "noun",
+          "proposal": "1.8.314/2",
+          "linked": "1.8.314/2",
+          "reason": "adjacent",
+          "branches": [
+            "K15.3"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sessiz\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sessiz\",\"NOUN\",[[\"CASE_EQU\",\"-\"]],\"NOUN\"]",
+            "[\"sessiz\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]"
+          ],
+          "compatible": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sessiz\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sessiz\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]"
+          ],
+          "role_match": false,
+          "correct": false,
+          "wrong": true,
+          "retained": false,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": false
+        }
+      },
+      "applied": false
+    },
+    {
+      "id": "N08",
+      "question": {
+        "archive": 345,
+        "revisited": false,
+        "position": "1.9.244/15",
+        "sid": "1.9.244",
+        "index": 15,
+        "signature": "4d3b73343a637a8b6811c9a6efc569ab4781156a97e3e70bf0492b480327ca56",
+        "word": "sessizce",
+        "role": "ADV",
+        "task": "local",
+        "anchor": "1.9.244/23",
+        "anchor_word": "dedi",
+        "expected": "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+        "source": "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]"
+      },
+      "detected": true,
+      "available": true,
+      "source_available": true,
+      "event": "1.9.244/23",
+      "event_type": "predicate",
+      "direction": "quote",
+      "modes": {
+        "noun": {
+          "kind": null,
+          "proposal": null,
+          "linked": null,
+          "reason": "no_head",
+          "branches": [],
+          "ambiguous": false,
+          "kept": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_EQU\",\"-\"]],\"NOUN\"]",
+            "[\"sessiz\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_EQU\",\"-\"]],\"NOUN\"]",
+            "[\"sessiz\",\"NOUN\",[[\"CASE_EQU\",\"-\"]],\"NOUN\"]",
+            "[\"sessiz\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sessiz\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessizce\",\"ADV\",[],\"ADV\"]"
+          ],
+          "compatible": [],
+          "role_match": false,
+          "correct": false,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": false
+        },
+        "action": {
+          "kind": "action",
+          "proposal": "1.9.244/23",
+          "linked": "1.9.244/23",
+          "reason": "quote",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": false,
+          "unique": false,
+          "anchor_match": true
+        },
+        "joint": {
+          "kind": "action",
+          "proposal": "1.9.244/23",
+          "linked": "1.9.244/23",
+          "reason": "event",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": false,
+          "unique": false,
+          "anchor_match": true
+        },
+        "context": {
+          "kind": "action",
+          "proposal": "1.9.244/23",
+          "linked": "1.9.244/23",
+          "reason": "event",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": false,
+          "unique": false,
+          "anchor_match": true
+        }
+      },
+      "applied": false
+    },
+    {
+      "id": "N09",
+      "question": {
+        "archive": 345,
+        "revisited": false,
+        "position": "1.14.257/0",
+        "sid": "1.14.257",
+        "index": 0,
+        "signature": "08bdb20c19cf256519cc2641ba44c19a8fe32f8f010a0995bae32c1e07fbb07f",
+        "word": "Sessizce",
+        "role": "ADV",
+        "task": "local",
+        "anchor": "1.14.257/4",
+        "anchor_word": "içti",
+        "expected": "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+        "source": "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]"
+      },
+      "detected": true,
+      "available": true,
+      "source_available": true,
+      "event": "1.14.257/4",
+      "event_type": "predicate",
+      "direction": "repeat",
+      "modes": {
+        "noun": {
+          "kind": null,
+          "proposal": null,
+          "linked": null,
+          "reason": "no_head",
+          "branches": [],
+          "ambiguous": false,
+          "kept": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_EQU\",\"-\"]],\"NOUN\"]",
+            "[\"ses\",\"PROPN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"ses\",\"PROPN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"ses\",\"PROPN\",[[\"WITHOUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_EQU\",\"-\"]],\"NOUN\"]",
+            "[\"sessiz\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_EQU\",\"-\"]],\"NOUN\"]",
+            "[\"sessiz\",\"NOUN\",[[\"CASE_EQU\",\"-\"]],\"NOUN\"]",
+            "[\"sessiz\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sessiz\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"PROPN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sessiz\",\"PROPN\",[[\"DERIV_SIMILAR_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessizce\",\"ADV\",[],\"ADV\"]"
+          ],
+          "compatible": [],
+          "role_match": false,
+          "correct": false,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": false
+        },
+        "action": {
+          "kind": "action",
+          "proposal": "1.14.257/4",
+          "linked": "1.14.257/4",
+          "reason": "repeat",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"ses\",\"PROPN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"ses\",\"PROPN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": false,
+          "unique": false,
+          "anchor_match": true
+        },
+        "joint": {
+          "kind": "action",
+          "proposal": "1.14.257/4",
+          "linked": "1.14.257/4",
+          "reason": "event",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"ses\",\"PROPN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"ses\",\"PROPN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": false,
+          "unique": false,
+          "anchor_match": true
+        },
+        "context": {
+          "kind": "action",
+          "proposal": "1.14.257/4",
+          "linked": "1.14.257/4",
+          "reason": "event",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"ses\",\"PROPN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"ses\",\"PROPN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": false,
+          "unique": false,
+          "anchor_match": true
+        }
+      },
+      "applied": false
+    },
+    {
+      "id": "N10",
+      "question": {
+        "archive": 345,
+        "revisited": false,
+        "position": "3.109.25/16",
+        "sid": "3.109.25",
+        "index": 16,
+        "signature": "8d6f78aab7681ab396229a319a6386f1cc5e344e60edcf45d6b00362d103a707",
+        "word": "sessizce",
+        "role": "ADV",
+        "task": "local",
+        "anchor": "3.109.25/17",
+        "anchor_word": "süzülen",
+        "expected": "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+        "source": "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]"
+      },
+      "detected": true,
+      "available": true,
+      "source_available": true,
+      "event": "3.109.25/17",
+      "event_type": "participle",
+      "direction": "right",
+      "modes": {
+        "noun": {
+          "kind": null,
+          "proposal": null,
+          "linked": null,
+          "reason": "no_head",
+          "branches": [],
+          "ambiguous": false,
+          "kept": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_EQU\",\"-\"]],\"NOUN\"]",
+            "[\"sessiz\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_EQU\",\"-\"]],\"NOUN\"]",
+            "[\"sessiz\",\"NOUN\",[[\"CASE_EQU\",\"-\"]],\"NOUN\"]",
+            "[\"sessiz\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sessiz\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessizce\",\"ADV\",[],\"ADV\"]"
+          ],
+          "compatible": [],
+          "role_match": false,
+          "correct": false,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": false
+        },
+        "action": {
+          "kind": "action",
+          "proposal": "3.109.25/17",
+          "linked": "3.109.25/17",
+          "reason": "right",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": false,
+          "unique": false,
+          "anchor_match": true
+        },
+        "joint": {
+          "kind": "action",
+          "proposal": "3.109.25/17",
+          "linked": "3.109.25/17",
+          "reason": "event",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": false,
+          "unique": false,
+          "anchor_match": true
+        },
+        "context": {
+          "kind": "action",
+          "proposal": "3.109.25/17",
+          "linked": "3.109.25/17",
+          "reason": "event",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": false,
+          "unique": false,
+          "anchor_match": true
+        }
+      },
+      "applied": false
+    },
+    {
+      "id": "N11",
+      "question": {
+        "archive": 345,
+        "revisited": false,
+        "position": "3.135.36/6",
+        "sid": "3.135.36",
+        "index": 6,
+        "signature": "fae76f850475a78cba9d54568a6e003ef9a63472d2e7df47844830dcdc9d7297",
+        "word": "sessizce",
+        "role": "ADV",
+        "task": "local",
+        "anchor": "3.135.36/7",
+        "anchor_word": "dinleyen",
+        "expected": "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+        "source": "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]"
+      },
+      "detected": true,
+      "available": true,
+      "source_available": true,
+      "event": "3.135.36/7",
+      "event_type": "participle",
+      "direction": "right",
+      "modes": {
+        "noun": {
+          "kind": null,
+          "proposal": null,
+          "linked": null,
+          "reason": "no_head",
+          "branches": [],
+          "ambiguous": false,
+          "kept": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_EQU\",\"-\"]],\"NOUN\"]",
+            "[\"sessiz\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_EQU\",\"-\"]],\"NOUN\"]",
+            "[\"sessiz\",\"NOUN\",[[\"CASE_EQU\",\"-\"]],\"NOUN\"]",
+            "[\"sessiz\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sessiz\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessizce\",\"ADV\",[],\"ADV\"]"
+          ],
+          "compatible": [],
+          "role_match": false,
+          "correct": false,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": false
+        },
+        "action": {
+          "kind": "action",
+          "proposal": "3.135.36/7",
+          "linked": "3.135.36/7",
+          "reason": "right",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": false,
+          "unique": false,
+          "anchor_match": true
+        },
+        "joint": {
+          "kind": "action",
+          "proposal": "3.135.36/7",
+          "linked": "3.135.36/7",
+          "reason": "event",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": false,
+          "unique": false,
+          "anchor_match": true
+        },
+        "context": {
+          "kind": "action",
+          "proposal": "3.135.36/7",
+          "linked": "3.135.36/7",
+          "reason": "event",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": false,
+          "unique": false,
+          "anchor_match": true
+        }
+      },
+      "applied": false
+    },
+    {
+      "id": "N12",
+      "question": {
+        "archive": 345,
+        "revisited": false,
+        "position": "3.200.10/0",
+        "sid": "3.200.10",
+        "index": 0,
+        "signature": "592330597fe97b792ab9d60fd88fa2b26eac002bdcdc4e02f55c45181bdcbdd6",
+        "word": "Sessizce",
+        "role": "ADV",
+        "task": "local",
+        "anchor": "3.200.10/1",
+        "anchor_word": "yağan",
+        "expected": "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+        "source": "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]"
+      },
+      "detected": true,
+      "available": true,
+      "source_available": true,
+      "event": "3.200.10/1",
+      "event_type": "participle",
+      "direction": "right",
+      "modes": {
+        "noun": {
+          "kind": null,
+          "proposal": null,
+          "linked": null,
+          "reason": "no_head",
+          "branches": [],
+          "ambiguous": false,
+          "kept": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_EQU\",\"-\"]],\"NOUN\"]",
+            "[\"ses\",\"PROPN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"ses\",\"PROPN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"ses\",\"PROPN\",[[\"WITHOUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_EQU\",\"-\"]],\"NOUN\"]",
+            "[\"sessiz\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_EQU\",\"-\"]],\"NOUN\"]",
+            "[\"sessiz\",\"NOUN\",[[\"CASE_EQU\",\"-\"]],\"NOUN\"]",
+            "[\"sessiz\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sessiz\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"PROPN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sessiz\",\"PROPN\",[[\"DERIV_SIMILAR_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessizce\",\"ADV\",[],\"ADV\"]"
+          ],
+          "compatible": [],
+          "role_match": false,
+          "correct": false,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": false
+        },
+        "action": {
+          "kind": "action",
+          "proposal": "3.200.10/1",
+          "linked": "3.200.10/1",
+          "reason": "right",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"ses\",\"PROPN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"ses\",\"PROPN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": false,
+          "unique": false,
+          "anchor_match": true
+        },
+        "joint": {
+          "kind": "action",
+          "proposal": "3.200.10/1",
+          "linked": "3.200.10/1",
+          "reason": "event",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"ses\",\"PROPN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"ses\",\"PROPN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": false,
+          "unique": false,
+          "anchor_match": true
+        },
+        "context": {
+          "kind": "action",
+          "proposal": "3.200.10/1",
+          "linked": "3.200.10/1",
+          "reason": "event",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"ses\",\"PROPN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"ses\",\"PROPN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": false,
+          "unique": false,
+          "anchor_match": true
+        }
+      },
+      "applied": false
+    },
+    {
+      "id": "N13",
+      "question": {
+        "archive": 345,
+        "revisited": false,
+        "position": "3.231.26/15",
+        "sid": "3.231.26",
+        "index": 15,
+        "signature": "8ac45532b33d77f66a8578756ce602d5d485a068fe06443cf79ebb365f96f91e",
+        "word": "sessizce",
+        "role": "ADV",
+        "task": "local",
+        "anchor": "3.231.26/14",
+        "anchor_word": "yürürdüm",
+        "expected": "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+        "source": "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]"
+      },
+      "detected": true,
+      "available": true,
+      "source_available": true,
+      "event": "3.231.26/14",
+      "event_type": "predicate",
+      "direction": "left",
+      "modes": {
+        "noun": {
+          "kind": null,
+          "proposal": null,
+          "linked": null,
+          "reason": "no_head",
+          "branches": [],
+          "ambiguous": false,
+          "kept": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_EQU\",\"-\"]],\"NOUN\"]",
+            "[\"sessiz\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_EQU\",\"-\"]],\"NOUN\"]",
+            "[\"sessiz\",\"NOUN\",[[\"CASE_EQU\",\"-\"]],\"NOUN\"]",
+            "[\"sessiz\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sessiz\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessizce\",\"ADV\",[],\"ADV\"]"
+          ],
+          "compatible": [],
+          "role_match": false,
+          "correct": false,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": false
+        },
+        "action": {
+          "kind": "action",
+          "proposal": "3.231.26/14",
+          "linked": "3.231.26/14",
+          "reason": "left",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": false,
+          "unique": false,
+          "anchor_match": true
+        },
+        "joint": {
+          "kind": "action",
+          "proposal": "3.231.26/14",
+          "linked": "3.231.26/14",
+          "reason": "event",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": false,
+          "unique": false,
+          "anchor_match": true
+        },
+        "context": {
+          "kind": "action",
+          "proposal": "3.231.26/14",
+          "linked": "3.231.26/14",
+          "reason": "event",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"ses\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sessiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": false,
+          "unique": false,
+          "anchor_match": true
+        }
+      },
+      "applied": false
+    },
+    {
+      "id": "N14",
+      "question": {
+        "archive": 346,
+        "revisited": false,
+        "position": "1.1.16/1",
+        "sid": "1.1.16",
+        "index": 1,
+        "signature": "c8a77931d840ccc97dab2273bf269a4298b8c8ed654c3a3969c660703f2e333f",
+        "word": "huysuzca",
+        "role": "ADV",
+        "task": "local",
+        "anchor": "1.1.16/3",
+        "anchor_word": "verdi",
+        "expected": "[\"huy\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+        "source": "[\"huy\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]"
+      },
+      "detected": true,
+      "available": true,
+      "source_available": true,
+      "event": "1.1.16/3",
+      "event_type": "predicate",
+      "direction": "right",
+      "modes": {
+        "noun": {
+          "kind": null,
+          "proposal": null,
+          "linked": null,
+          "reason": "adjacent",
+          "branches": [],
+          "ambiguous": false,
+          "kept": [
+            "[\"huy\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"huy\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"huy\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_EQU\",\"-\"]],\"NOUN\"]"
+          ],
+          "compatible": [],
+          "role_match": false,
+          "correct": false,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": false
+        },
+        "action": {
+          "kind": "action",
+          "proposal": "1.1.16/3",
+          "linked": "1.1.16/3",
+          "reason": "right",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"huy\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"huy\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": false,
+          "unique": true,
+          "anchor_match": true
+        },
+        "joint": {
+          "kind": "action",
+          "proposal": "1.1.16/3",
+          "linked": "1.1.16/3",
+          "reason": "argument",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": true,
+          "kept": [
+            "[\"huy\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"huy\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"huy\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": true
+        },
+        "context": {
+          "kind": "action",
+          "proposal": "1.1.16/3",
+          "linked": "1.1.16/3",
+          "reason": "argument",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": true,
+          "kept": [
+            "[\"huy\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"huy\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"huy\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": true
+        }
+      },
+      "applied": false
+    },
+    {
+      "id": "N15",
+      "question": {
+        "archive": 346,
+        "revisited": true,
+        "position": "1.2.845/2",
+        "sid": "1.2.845",
+        "index": 2,
+        "signature": "f0aab0f61866267f4a630760efa704f413ee29727d12f235a1d0914cc1fd697c",
+        "word": "hesapsızca",
+        "role": "ADV",
+        "task": "previous",
+        "anchor": "1.2.843/7",
+        "anchor_word": "ettim",
+        "expected": "[\"hesap\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+        "source": "[\"hesap\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]"
+      },
+      "detected": true,
+      "available": true,
+      "source_available": true,
+      "event": null,
+      "event_type": null,
+      "direction": "no_event",
+      "modes": {
+        "noun": {
+          "kind": null,
+          "proposal": null,
+          "linked": null,
+          "reason": "no_head",
+          "branches": [],
+          "ambiguous": false,
+          "kept": [
+            "[\"hesap\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"hesap\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"hesap\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_EQU\",\"-\"]],\"NOUN\"]"
+          ],
+          "compatible": [],
+          "role_match": false,
+          "correct": false,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": false
+        },
+        "action": {
+          "kind": null,
+          "proposal": null,
+          "linked": null,
+          "reason": "no_event",
+          "branches": [],
+          "ambiguous": false,
+          "kept": [
+            "[\"hesap\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"hesap\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"hesap\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_EQU\",\"-\"]],\"NOUN\"]"
+          ],
+          "compatible": [],
+          "role_match": false,
+          "correct": false,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": false
+        },
+        "joint": {
+          "kind": null,
+          "proposal": null,
+          "linked": null,
+          "reason": "abstain",
+          "branches": [],
+          "ambiguous": false,
+          "kept": [
+            "[\"hesap\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"hesap\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"hesap\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_EQU\",\"-\"]],\"NOUN\"]"
+          ],
+          "compatible": [],
+          "role_match": false,
+          "correct": false,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": false
+        },
+        "context": {
+          "kind": "action",
+          "proposal": "1.2.843/7",
+          "linked": "1.2.843/7",
+          "reason": "prior_series",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": true,
+          "kept": [
+            "[\"hesap\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"hesap\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"hesap\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": true
+        }
+      },
+      "applied": false
+    },
+    {
+      "id": "N16",
+      "question": {
+        "archive": 346,
+        "revisited": true,
+        "position": "1.2.846/1",
+        "sid": "1.2.846",
+        "index": 1,
+        "signature": "96751d060ebf75c1a15f0b6ea06259caeffe9c2208799fdbd405f7992b96e487",
+        "word": "hesapsızca",
+        "role": "ADV",
+        "task": "previous",
+        "anchor": "1.2.843/7",
+        "anchor_word": "ettim",
+        "expected": "[\"hesap\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+        "source": "[\"hesap\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]"
+      },
+      "detected": true,
+      "available": true,
+      "source_available": true,
+      "event": null,
+      "event_type": null,
+      "direction": "no_event",
+      "modes": {
+        "noun": {
+          "kind": null,
+          "proposal": null,
+          "linked": null,
+          "reason": "no_head",
+          "branches": [],
+          "ambiguous": false,
+          "kept": [
+            "[\"hesap\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"hesap\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"hesap\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_EQU\",\"-\"]],\"NOUN\"]"
+          ],
+          "compatible": [],
+          "role_match": false,
+          "correct": false,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": false
+        },
+        "action": {
+          "kind": null,
+          "proposal": null,
+          "linked": null,
+          "reason": "no_event",
+          "branches": [],
+          "ambiguous": false,
+          "kept": [
+            "[\"hesap\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"hesap\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"hesap\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_EQU\",\"-\"]],\"NOUN\"]"
+          ],
+          "compatible": [],
+          "role_match": false,
+          "correct": false,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": false
+        },
+        "joint": {
+          "kind": null,
+          "proposal": null,
+          "linked": null,
+          "reason": "abstain",
+          "branches": [],
+          "ambiguous": false,
+          "kept": [
+            "[\"hesap\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"hesap\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"hesap\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_EQU\",\"-\"]],\"NOUN\"]"
+          ],
+          "compatible": [],
+          "role_match": false,
+          "correct": false,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": false
+        },
+        "context": {
+          "kind": "action",
+          "proposal": "1.2.843/7",
+          "linked": "1.2.843/7",
+          "reason": "prior_series",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": true,
+          "kept": [
+            "[\"hesap\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"hesap\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"hesap\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": true
+        }
+      },
+      "applied": false
+    },
+    {
+      "id": "N17",
+      "question": {
+        "archive": 346,
+        "revisited": false,
+        "position": "1.3.49/6",
+        "sid": "1.3.49",
+        "index": 6,
+        "signature": "002d6dc4888e8bf1f815e266bab3b862f698193cc40b25169ba064d2af4f75b9",
+        "word": "çaresizce",
+        "role": "ADV",
+        "task": "local",
+        "anchor": "1.3.49/8",
+        "anchor_word": "kaldı",
+        "expected": "[\"çare\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+        "source": "[\"çare\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]"
+      },
+      "detected": true,
+      "available": true,
+      "source_available": true,
+      "event": "1.3.49/8",
+      "event_type": "predicate",
+      "direction": "right",
+      "modes": {
+        "noun": {
+          "kind": null,
+          "proposal": null,
+          "linked": null,
+          "reason": "adjacent",
+          "branches": [],
+          "ambiguous": false,
+          "kept": [
+            "[\"çare\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"çare\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"çare\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_EQU\",\"-\"]],\"NOUN\"]"
+          ],
+          "compatible": [],
+          "role_match": false,
+          "correct": false,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": false
+        },
+        "action": {
+          "kind": "action",
+          "proposal": "1.3.49/8",
+          "linked": "1.3.49/8",
+          "reason": "right",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"çare\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"çare\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": false,
+          "unique": true,
+          "anchor_match": true
+        },
+        "joint": {
+          "kind": "action",
+          "proposal": "1.3.49/8",
+          "linked": "1.3.49/8",
+          "reason": "argument",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": true,
+          "kept": [
+            "[\"çare\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"çare\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"çare\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": true
+        },
+        "context": {
+          "kind": "action",
+          "proposal": "1.3.49/8",
+          "linked": "1.3.49/8",
+          "reason": "argument",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": true,
+          "kept": [
+            "[\"çare\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"çare\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"çare\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": true
+        }
+      },
+      "applied": false
+    },
+    {
+      "id": "N18",
+      "question": {
+        "archive": 346,
+        "revisited": false,
+        "position": "1.6.264/16",
+        "sid": "1.6.264",
+        "index": 16,
+        "signature": "3b0c36d731d864d5c804f2f54b1288694c40ce0d9c307f8b5830ebaf84c67a98",
+        "word": "sabırsızca",
+        "role": "ADV",
+        "task": "local",
+        "anchor": "1.6.264/13",
+        "anchor_word": "dedi",
+        "expected": "[\"sabır\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+        "source": "[\"sabır\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]"
+      },
+      "detected": true,
+      "available": true,
+      "source_available": true,
+      "event": "1.6.264/13",
+      "event_type": "predicate",
+      "direction": "left",
+      "modes": {
+        "noun": {
+          "kind": null,
+          "proposal": null,
+          "linked": null,
+          "reason": "no_head",
+          "branches": [],
+          "ambiguous": false,
+          "kept": [
+            "[\"sabır\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sabır\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"sabır\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_EQU\",\"-\"]],\"NOUN\"]"
+          ],
+          "compatible": [],
+          "role_match": false,
+          "correct": false,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": false
+        },
+        "action": {
+          "kind": "action",
+          "proposal": "1.6.264/13",
+          "linked": "1.6.264/13",
+          "reason": "left",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"sabır\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"sabır\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": false,
+          "unique": true,
+          "anchor_match": true
+        },
+        "joint": {
+          "kind": "action",
+          "proposal": "1.6.264/13",
+          "linked": "1.6.264/13",
+          "reason": "event",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"sabır\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"sabır\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": false,
+          "unique": true,
+          "anchor_match": true
+        },
+        "context": {
+          "kind": "action",
+          "proposal": "1.6.264/13",
+          "linked": "1.6.264/13",
+          "reason": "event",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"sabır\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"sabır\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": false,
+          "unique": true,
+          "anchor_match": true
+        }
+      },
+      "applied": false
+    },
+    {
+      "id": "N19",
+      "question": {
+        "archive": 346,
+        "revisited": false,
+        "position": "1.6.273/0",
+        "sid": "1.6.273",
+        "index": 0,
+        "signature": "06dbef066d24850d66228cc1ab32371713d567c426484bc01ef0f7a0484d88ad",
+        "word": "İsteksizce",
+        "role": "ADV",
+        "task": "local",
+        "anchor": "1.6.273/2",
+        "anchor_word": "kaplayan",
+        "expected": "[\"istek\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+        "source": "[\"istek\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]"
+      },
+      "detected": true,
+      "available": true,
+      "source_available": true,
+      "event": "1.6.273/2",
+      "event_type": "participle",
+      "direction": "right",
+      "modes": {
+        "noun": {
+          "kind": "noun",
+          "proposal": "1.6.273/1",
+          "linked": "1.6.273/1",
+          "reason": "adjacent",
+          "branches": [
+            "K15.3"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"istek\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"istek\",\"PROPN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]"
+          ],
+          "compatible": [
+            "[\"istek\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"istek\",\"PROPN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]"
+          ],
+          "role_match": false,
+          "correct": false,
+          "wrong": true,
+          "retained": false,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": false
+        },
+        "action": {
+          "kind": "action",
+          "proposal": "1.6.273/2",
+          "linked": "1.6.273/2",
+          "reason": "right",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"istek\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"istek\",\"PROPN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"istek\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"istek\",\"PROPN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": false,
+          "unique": false,
+          "anchor_match": true
+        },
+        "joint": {
+          "kind": "action",
+          "proposal": "1.6.273/2",
+          "linked": "1.6.273/2",
+          "reason": "argument",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": true,
+          "kept": [
+            "[\"istek\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"istek\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"istek\",\"PROPN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"istek\",\"PROPN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"istek\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"istek\",\"PROPN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": true
+        },
+        "context": {
+          "kind": "action",
+          "proposal": "1.6.273/2",
+          "linked": "1.6.273/2",
+          "reason": "argument",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": true,
+          "kept": [
+            "[\"istek\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"istek\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"istek\",\"PROPN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"istek\",\"PROPN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"istek\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"istek\",\"PROPN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": true
+        }
+      },
+      "applied": false
+    },
+    {
+      "id": "N20",
+      "question": {
+        "archive": 346,
+        "revisited": false,
+        "position": "1.6.363/16",
+        "sid": "1.6.363",
+        "index": 16,
+        "signature": "a641cbe4ca4f034b3daa379e0ee81053f4ae88536031a50397b4d9005bf61155",
+        "word": "şuursuzca",
+        "role": "ADV",
+        "task": "local",
+        "anchor": "1.6.363/17",
+        "anchor_word": "yattığımı",
+        "expected": "[\"şuur\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+        "source": "[\"şuur\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]"
+      },
+      "detected": true,
+      "available": true,
+      "source_available": true,
+      "event": "1.6.363/17",
+      "event_type": "participle",
+      "direction": "right",
+      "modes": {
+        "noun": {
+          "kind": null,
+          "proposal": null,
+          "linked": null,
+          "reason": "no_head",
+          "branches": [],
+          "ambiguous": false,
+          "kept": [
+            "[\"şuur\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"şuur\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"şuur\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_EQU\",\"-\"]],\"NOUN\"]"
+          ],
+          "compatible": [],
+          "role_match": false,
+          "correct": false,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": false
+        },
+        "action": {
+          "kind": "action",
+          "proposal": "1.6.363/17",
+          "linked": "1.6.363/17",
+          "reason": "right",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"şuur\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"şuur\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": false,
+          "unique": true,
+          "anchor_match": true
+        },
+        "joint": {
+          "kind": "action",
+          "proposal": "1.6.363/17",
+          "linked": "1.6.363/17",
+          "reason": "event",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"şuur\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"şuur\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": false,
+          "unique": true,
+          "anchor_match": true
+        },
+        "context": {
+          "kind": "action",
+          "proposal": "1.6.363/17",
+          "linked": "1.6.363/17",
+          "reason": "event",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"şuur\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"şuur\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": false,
+          "unique": true,
+          "anchor_match": true
+        }
+      },
+      "applied": false
+    },
+    {
+      "id": "N21",
+      "question": {
+        "archive": 346,
+        "revisited": false,
+        "position": "1.6.477/8",
+        "sid": "1.6.477",
+        "index": 8,
+        "signature": "33e7a6dd7e4fce9719fefb9cfda4c8267989d0ca57c7a3de3724ded7e65959bc",
+        "word": "umutsuzca",
+        "role": "ADV",
+        "task": "local",
+        "anchor": "1.6.477/10",
+        "anchor_word": "bakıyordum",
+        "expected": "[\"umut\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+        "source": "[\"umut\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]"
+      },
+      "detected": true,
+      "available": true,
+      "source_available": true,
+      "event": "1.6.477/9",
+      "event_type": "predicate",
+      "direction": "right",
+      "modes": {
+        "noun": {
+          "kind": "noun",
+          "proposal": "1.6.477/9",
+          "linked": "1.6.477/9",
+          "reason": "adjacent",
+          "branches": [
+            "K15.3"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"umut\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]"
+          ],
+          "compatible": [
+            "[\"umut\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]"
+          ],
+          "role_match": false,
+          "correct": false,
+          "wrong": true,
+          "retained": false,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": false
+        },
+        "action": {
+          "kind": "action",
+          "proposal": "1.6.477/9",
+          "linked": "1.6.477/9",
+          "reason": "right",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"umut\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"umut\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": false,
+          "wrong": true,
+          "retained": true,
+          "source_kept": false,
+          "unique": true,
+          "anchor_match": false
+        },
+        "joint": {
+          "kind": "noun",
+          "proposal": "1.6.477/9",
+          "linked": "1.6.477/9",
+          "reason": "adjacent",
+          "branches": [
+            "K15.3"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"umut\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]"
+          ],
+          "compatible": [
+            "[\"umut\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]"
+          ],
+          "role_match": false,
+          "correct": false,
+          "wrong": true,
+          "retained": false,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": false
+        },
+        "context": {
+          "kind": "noun",
+          "proposal": "1.6.477/9",
+          "linked": "1.6.477/9",
+          "reason": "adjacent",
+          "branches": [
+            "K15.3"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"umut\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]"
+          ],
+          "compatible": [
+            "[\"umut\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]"
+          ],
+          "role_match": false,
+          "correct": false,
+          "wrong": true,
+          "retained": false,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": false
+        }
+      },
+      "applied": false
+    },
+    {
+      "id": "N22",
+      "question": {
+        "archive": 346,
+        "revisited": false,
+        "position": "1.9.224/3",
+        "sid": "1.9.224",
+        "index": 3,
+        "signature": "9a9892d3e68b75844139cda0824c52f5c142aa7df5bd7251bc8bc3e27961af08",
+        "word": "umutsuzca",
+        "role": "ADV",
+        "task": "local",
+        "anchor": "1.9.224/4",
+        "anchor_word": "anladım",
+        "expected": "[\"umut\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+        "source": "[\"umut\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]"
+      },
+      "detected": true,
+      "available": true,
+      "source_available": true,
+      "event": "1.9.224/4",
+      "event_type": "predicate",
+      "direction": "right",
+      "modes": {
+        "noun": {
+          "kind": null,
+          "proposal": null,
+          "linked": null,
+          "reason": "no_head",
+          "branches": [],
+          "ambiguous": false,
+          "kept": [
+            "[\"umut\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"umut\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"umut\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_EQU\",\"-\"]],\"NOUN\"]"
+          ],
+          "compatible": [],
+          "role_match": false,
+          "correct": false,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": false
+        },
+        "action": {
+          "kind": "action",
+          "proposal": "1.9.224/4",
+          "linked": "1.9.224/4",
+          "reason": "right",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"umut\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"umut\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": false,
+          "unique": true,
+          "anchor_match": true
+        },
+        "joint": {
+          "kind": "action",
+          "proposal": "1.9.224/4",
+          "linked": "1.9.224/4",
+          "reason": "event",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"umut\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"umut\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": false,
+          "unique": true,
+          "anchor_match": true
+        },
+        "context": {
+          "kind": "action",
+          "proposal": "1.9.224/4",
+          "linked": "1.9.224/4",
+          "reason": "event",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"umut\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"umut\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": false,
+          "unique": true,
+          "anchor_match": true
+        }
+      },
+      "applied": false
+    },
+    {
+      "id": "N23",
+      "question": {
+        "archive": 346,
+        "revisited": false,
+        "position": "1.9.243/2",
+        "sid": "1.9.243",
+        "index": 2,
+        "signature": "3e0c228af6a2b05813e60a06920ae57d9a520b620330a80253a47d59bb1d4ae3",
+        "word": "çaresizce",
+        "role": "ADV",
+        "task": "local",
+        "anchor": "1.9.243/5",
+        "anchor_word": "aldı",
+        "expected": "[\"çare\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+        "source": "[\"çare\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]"
+      },
+      "detected": true,
+      "available": true,
+      "source_available": true,
+      "event": "1.9.243/5",
+      "event_type": "predicate",
+      "direction": "right",
+      "modes": {
+        "noun": {
+          "kind": "noun",
+          "proposal": "1.9.243/4",
+          "linked": "1.9.243/4",
+          "reason": "determiner",
+          "branches": [
+            "K15.3"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"çare\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]"
+          ],
+          "compatible": [
+            "[\"çare\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]"
+          ],
+          "role_match": false,
+          "correct": false,
+          "wrong": true,
+          "retained": false,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": false
+        },
+        "action": {
+          "kind": "action",
+          "proposal": "1.9.243/5",
+          "linked": "1.9.243/5",
+          "reason": "right",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"çare\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"çare\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": false,
+          "unique": true,
+          "anchor_match": true
+        },
+        "joint": {
+          "kind": "action",
+          "proposal": "1.9.243/5",
+          "linked": "1.9.243/5",
+          "reason": "argument",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": true,
+          "kept": [
+            "[\"çare\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"çare\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"çare\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": true
+        },
+        "context": {
+          "kind": "action",
+          "proposal": "1.9.243/5",
+          "linked": "1.9.243/5",
+          "reason": "argument",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": true,
+          "kept": [
+            "[\"çare\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"çare\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"çare\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": true
+        }
+      },
+      "applied": false
+    },
+    {
+      "id": "N24",
+      "question": {
+        "archive": 346,
+        "revisited": false,
+        "position": "1.15.472/6",
+        "sid": "1.15.472",
+        "index": 6,
+        "signature": "4a2e96f15fb1cd80cc6ef46b6e89ec909aa0a413ba28e2c81f960219211c281e",
+        "word": "beceriksizce",
+        "role": "ADV",
+        "task": "local",
+        "anchor": "1.15.472/7",
+        "anchor_word": "yoklayarak",
+        "expected": "[\"becerik\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+        "source": "[\"becerik\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]"
+      },
+      "detected": true,
+      "available": true,
+      "source_available": true,
+      "event": "1.15.472/7",
+      "event_type": "converb",
+      "direction": "right",
+      "modes": {
+        "noun": {
+          "kind": null,
+          "proposal": null,
+          "linked": null,
+          "reason": "no_head",
+          "branches": [],
+          "ambiguous": false,
+          "kept": [
+            "[\"becerik\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"becerik\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"becerik\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_EQU\",\"-\"]],\"NOUN\"]",
+            "[\"beceriksiz\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"beceriksiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"beceriksiz\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_EQU\",\"-\"]],\"NOUN\"]"
+          ],
+          "compatible": [],
+          "role_match": false,
+          "correct": false,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": false
+        },
+        "action": {
+          "kind": "action",
+          "proposal": "1.15.472/7",
+          "linked": "1.15.472/7",
+          "reason": "right",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"becerik\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"beceriksiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"becerik\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"beceriksiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": false,
+          "unique": false,
+          "anchor_match": true
+        },
+        "joint": {
+          "kind": "action",
+          "proposal": "1.15.472/7",
+          "linked": "1.15.472/7",
+          "reason": "converb",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"becerik\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"beceriksiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"becerik\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"beceriksiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": false,
+          "unique": false,
+          "anchor_match": true
+        },
+        "context": {
+          "kind": "action",
+          "proposal": "1.15.472/7",
+          "linked": "1.15.472/7",
+          "reason": "converb",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"becerik\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"beceriksiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"becerik\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"beceriksiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": false,
+          "unique": false,
+          "anchor_match": true
+        }
+      },
+      "applied": false
+    },
+    {
+      "id": "N25",
+      "question": {
+        "archive": 346,
+        "revisited": false,
+        "position": "1.18.94/14",
+        "sid": "1.18.94",
+        "index": 14,
+        "signature": "636af88168c74eb48df9f6bea1f532b2946ac2989ed159274f4a5b63c8bdb26e",
+        "word": "tedbirsizce",
+        "role": "ADV",
+        "task": "local",
+        "anchor": "1.18.94/15",
+        "anchor_word": "harcadığınız",
+        "expected": "[\"tedbir\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+        "source": "[\"tedbir\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]"
+      },
+      "detected": true,
+      "available": true,
+      "source_available": true,
+      "event": "1.18.94/15",
+      "event_type": "participle",
+      "direction": "right",
+      "modes": {
+        "noun": {
+          "kind": null,
+          "proposal": null,
+          "linked": null,
+          "reason": "no_head",
+          "branches": [],
+          "ambiguous": false,
+          "kept": [
+            "[\"tedbir\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"tedbir\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"tedbir\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_EQU\",\"-\"]],\"NOUN\"]"
+          ],
+          "compatible": [],
+          "role_match": false,
+          "correct": false,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": false
+        },
+        "action": {
+          "kind": "action",
+          "proposal": "1.18.94/15",
+          "linked": "1.18.94/15",
+          "reason": "right",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"tedbir\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"tedbir\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": false,
+          "unique": true,
+          "anchor_match": true
+        },
+        "joint": {
+          "kind": "action",
+          "proposal": "1.18.94/15",
+          "linked": "1.18.94/15",
+          "reason": "event",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"tedbir\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"tedbir\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": false,
+          "unique": true,
+          "anchor_match": true
+        },
+        "context": {
+          "kind": "action",
+          "proposal": "1.18.94/15",
+          "linked": "1.18.94/15",
+          "reason": "event",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"tedbir\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"tedbir\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": false,
+          "unique": true,
+          "anchor_match": true
+        }
+      },
+      "applied": false
+    },
+    {
+      "id": "N26",
+      "question": {
+        "archive": 346,
+        "revisited": false,
+        "position": "3.258.10/5",
+        "sid": "3.258.10",
+        "index": 5,
+        "signature": "006bbc82d31b81665b05564a9da07a56dd94b64a7b5200aa5f27456c841788ab",
+        "word": "korkusuzca",
+        "role": "ADV",
+        "task": "local",
+        "anchor": "3.258.10/6",
+        "anchor_word": "giren",
+        "expected": "[\"korku\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+        "source": "[\"korku\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]"
+      },
+      "detected": true,
+      "available": true,
+      "source_available": true,
+      "event": "3.258.10/6",
+      "event_type": "participle",
+      "direction": "right",
+      "modes": {
+        "noun": {
+          "kind": null,
+          "proposal": null,
+          "linked": null,
+          "reason": "no_head",
+          "branches": [],
+          "ambiguous": false,
+          "kept": [
+            "[\"korku\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"korku\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"korku\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_EQU\",\"-\"]],\"NOUN\"]"
+          ],
+          "compatible": [],
+          "role_match": false,
+          "correct": false,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": false
+        },
+        "action": {
+          "kind": "action",
+          "proposal": "3.258.10/6",
+          "linked": "3.258.10/6",
+          "reason": "right",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"korku\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"korku\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": false,
+          "unique": true,
+          "anchor_match": true
+        },
+        "joint": {
+          "kind": "action",
+          "proposal": "3.258.10/6",
+          "linked": "3.258.10/6",
+          "reason": "event",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"korku\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"korku\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": false,
+          "unique": true,
+          "anchor_match": true
+        },
+        "context": {
+          "kind": "action",
+          "proposal": "3.258.10/6",
+          "linked": "3.258.10/6",
+          "reason": "event",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"korku\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"korku\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": false,
+          "unique": true,
+          "anchor_match": true
+        }
+      },
+      "applied": false
+    },
+    {
+      "id": "N27",
+      "question": {
+        "archive": 346,
+        "revisited": false,
+        "position": "3.304.44/9",
+        "sid": "3.304.44",
+        "index": 9,
+        "signature": "3c95451ce61765ee818c8cebbdc2a4b7f351a853585ae26f5e0903f4c874b697",
+        "word": "eksiksizce",
+        "role": "ADV",
+        "task": "local",
+        "anchor": "3.304.44/11",
+        "anchor_word": "getirmeye",
+        "expected": "[\"eksik\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+        "source": "[\"eksik\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]"
+      },
+      "detected": true,
+      "available": true,
+      "source_available": true,
+      "event": "3.304.44/10",
+      "event_type": "predicate",
+      "direction": "right",
+      "modes": {
+        "noun": {
+          "kind": null,
+          "proposal": null,
+          "linked": null,
+          "reason": "adjacent",
+          "branches": [],
+          "ambiguous": false,
+          "kept": [
+            "[\"eksik\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"eksik\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"eksik\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_EQU\",\"-\"]],\"NOUN\"]",
+            "[\"eksiksiz\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"eksiksiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"eksiksiz\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_EQU\",\"-\"]],\"NOUN\"]"
+          ],
+          "compatible": [],
+          "role_match": false,
+          "correct": false,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": false
+        },
+        "action": {
+          "kind": "action",
+          "proposal": "3.304.44/10",
+          "linked": "3.304.44/10",
+          "reason": "right",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"eksik\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"eksiksiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"eksik\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"eksiksiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": false,
+          "wrong": true,
+          "retained": true,
+          "source_kept": false,
+          "unique": false,
+          "anchor_match": false
+        },
+        "joint": {
+          "kind": "action",
+          "proposal": "3.304.44/10",
+          "linked": "3.304.44/10",
+          "reason": "event",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"eksik\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"eksiksiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"eksik\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"eksiksiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": false,
+          "wrong": true,
+          "retained": true,
+          "source_kept": false,
+          "unique": false,
+          "anchor_match": false
+        },
+        "context": {
+          "kind": "action",
+          "proposal": "3.304.44/10",
+          "linked": "3.304.44/10",
+          "reason": "event",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"eksik\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"eksiksiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"eksik\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"eksiksiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": false,
+          "wrong": true,
+          "retained": true,
+          "source_kept": false,
+          "unique": false,
+          "anchor_match": false
+        }
+      },
+      "applied": false
+    },
+    {
+      "id": "N28",
+      "question": {
+        "archive": 346,
+        "revisited": false,
+        "position": "3.304.164/9",
+        "sid": "3.304.164",
+        "index": 9,
+        "signature": "3c95451ce61765ee818c8cebbdc2a4b7f351a853585ae26f5e0903f4c874b697",
+        "word": "eksiksizce",
+        "role": "ADV",
+        "task": "local",
+        "anchor": "3.304.164/11",
+        "anchor_word": "getirmeye",
+        "expected": "[\"eksik\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+        "source": "[\"eksik\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]"
+      },
+      "detected": true,
+      "available": true,
+      "source_available": true,
+      "event": "3.304.164/10",
+      "event_type": "predicate",
+      "direction": "right",
+      "modes": {
+        "noun": {
+          "kind": null,
+          "proposal": null,
+          "linked": null,
+          "reason": "adjacent",
+          "branches": [],
+          "ambiguous": false,
+          "kept": [
+            "[\"eksik\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"eksik\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"eksik\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_EQU\",\"-\"]],\"NOUN\"]",
+            "[\"eksiksiz\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"eksiksiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"eksiksiz\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_EQU\",\"-\"]],\"NOUN\"]"
+          ],
+          "compatible": [],
+          "role_match": false,
+          "correct": false,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": false
+        },
+        "action": {
+          "kind": "action",
+          "proposal": "3.304.164/10",
+          "linked": "3.304.164/10",
+          "reason": "right",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"eksik\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"eksiksiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"eksik\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"eksiksiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": false,
+          "wrong": true,
+          "retained": true,
+          "source_kept": false,
+          "unique": false,
+          "anchor_match": false
+        },
+        "joint": {
+          "kind": "action",
+          "proposal": "3.304.164/10",
+          "linked": "3.304.164/10",
+          "reason": "event",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"eksik\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"eksiksiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"eksik\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"eksiksiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": false,
+          "wrong": true,
+          "retained": true,
+          "source_kept": false,
+          "unique": false,
+          "anchor_match": false
+        },
+        "context": {
+          "kind": "action",
+          "proposal": "3.304.164/10",
+          "linked": "3.304.164/10",
+          "reason": "event",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"eksik\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"eksiksiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"eksik\",\"NOUN\",[[\"WITHOUT\",\"ADJ\"],[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"eksiksiz\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": false,
+          "wrong": true,
+          "retained": true,
+          "source_kept": false,
+          "unique": false,
+          "anchor_match": false
+        }
+      },
+      "applied": false
+    },
+    {
+      "id": "N29",
+      "question": {
+        "archive": 347,
+        "revisited": false,
+        "position": "1.2.843/3",
+        "sid": "1.2.843",
+        "index": 3,
+        "signature": "64da1405a9393dacb2ef26d632603ff2b0f7239f936bc4642a479c96777a086a",
+        "word": "adice",
+        "role": "ADV",
+        "task": "local",
+        "anchor": "1.2.843/7",
+        "anchor_word": "ettim",
+        "expected": "[\"adi\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+        "source": "[\"adi\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+      },
+      "detected": true,
+      "available": true,
+      "source_available": true,
+      "event": "1.2.843/7",
+      "event_type": "predicate",
+      "direction": "series",
+      "modes": {
+        "noun": {
+          "kind": null,
+          "proposal": null,
+          "linked": null,
+          "reason": "no_head",
+          "branches": [],
+          "ambiguous": false,
+          "kept": [
+            "[\"adi\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"adi\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"adi\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_EQU\",\"-\"]],\"NOUN\"]"
+          ],
+          "compatible": [],
+          "role_match": false,
+          "correct": false,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": false
+        },
+        "action": {
+          "kind": "action",
+          "proposal": "1.2.843/7",
+          "linked": "1.2.843/7",
+          "reason": "series",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"adi\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"adi\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": true,
+          "anchor_match": true
+        },
+        "joint": {
+          "kind": "action",
+          "proposal": "1.2.843/7",
+          "linked": "1.2.843/7",
+          "reason": "event",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"adi\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"adi\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": true,
+          "anchor_match": true
+        },
+        "context": {
+          "kind": "action",
+          "proposal": "1.2.843/7",
+          "linked": "1.2.843/7",
+          "reason": "event",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"adi\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"adi\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": true,
+          "anchor_match": true
+        }
+      },
+      "applied": false
+    },
+    {
+      "id": "N30",
+      "question": {
+        "archive": 347,
+        "revisited": false,
+        "position": "1.2.843/5",
+        "sid": "1.2.843",
+        "index": 5,
+        "signature": "64da1405a9393dacb2ef26d632603ff2b0f7239f936bc4642a479c96777a086a",
+        "word": "alçakça",
+        "role": "ADV",
+        "task": "local",
+        "anchor": "1.2.843/7",
+        "anchor_word": "ettim",
+        "expected": "[\"alçak\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+        "source": "[\"alçak\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]"
+      },
+      "detected": true,
+      "available": true,
+      "source_available": true,
+      "event": "1.2.843/7",
+      "event_type": "predicate",
+      "direction": "right",
+      "modes": {
+        "noun": {
+          "kind": null,
+          "proposal": null,
+          "linked": null,
+          "reason": "adjacent",
+          "branches": [],
+          "ambiguous": false,
+          "kept": [
+            "[\"alçak\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"alçak\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"alçak\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_EQU\",\"-\"]],\"NOUN\"]"
+          ],
+          "compatible": [],
+          "role_match": false,
+          "correct": false,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": false
+        },
+        "action": {
+          "kind": "action",
+          "proposal": "1.2.843/7",
+          "linked": "1.2.843/7",
+          "reason": "right",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"alçak\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"alçak\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": false,
+          "unique": true,
+          "anchor_match": true
+        },
+        "joint": {
+          "kind": "action",
+          "proposal": "1.2.843/7",
+          "linked": "1.2.843/7",
+          "reason": "bare_predicate",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": true,
+          "kept": [
+            "[\"alçak\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"alçak\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"alçak\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": true
+        },
+        "context": {
+          "kind": "action",
+          "proposal": "1.2.843/7",
+          "linked": "1.2.843/7",
+          "reason": "bare_predicate",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": true,
+          "kept": [
+            "[\"alçak\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"alçak\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"alçak\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": true
+        }
+      },
+      "applied": false
+    },
+    {
+      "id": "N31",
+      "question": {
+        "archive": 347,
+        "revisited": false,
+        "position": "1.3.49/1",
+        "sid": "1.3.49",
+        "index": 1,
+        "signature": "002d6dc4888e8bf1f815e266bab3b862f698193cc40b25169ba064d2af4f75b9",
+        "word": "düşmanca",
+        "role": "ADJ",
+        "task": "predicative",
+        "anchor": "1.3.49/2",
+        "anchor_word": "saydığı",
+        "expected": "[\"düşman\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+        "source": "[\"düşman\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]"
+      },
+      "detected": true,
+      "available": true,
+      "source_available": true,
+      "event": "1.3.49/2",
+      "event_type": "participle",
+      "direction": "right",
+      "modes": {
+        "noun": {
+          "kind": null,
+          "proposal": null,
+          "linked": null,
+          "reason": "no_head",
+          "branches": [],
+          "ambiguous": false,
+          "kept": [
+            "[\"düşman\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"düşman\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"düşman\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_EQU\",\"-\"]],\"NOUN\"]",
+            "[\"düşman\",\"NOUN\",[[\"CASE_EQU\",\"-\"]],\"NOUN\"]",
+            "[\"düşman\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"düşman\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [],
+          "role_match": false,
+          "correct": false,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": false
+        },
+        "action": {
+          "kind": "action",
+          "proposal": "1.3.49/2",
+          "linked": "1.3.49/2",
+          "reason": "right",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"düşman\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"düşman\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": false,
+          "correct": false,
+          "wrong": false,
+          "retained": false,
+          "source_kept": false,
+          "unique": false,
+          "anchor_match": true
+        },
+        "joint": {
+          "kind": null,
+          "proposal": null,
+          "linked": null,
+          "reason": "predication_possible",
+          "branches": [],
+          "ambiguous": true,
+          "kept": [
+            "[\"düşman\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"düşman\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"düşman\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_EQU\",\"-\"]],\"NOUN\"]",
+            "[\"düşman\",\"NOUN\",[[\"CASE_EQU\",\"-\"]],\"NOUN\"]",
+            "[\"düşman\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"düşman\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [],
+          "role_match": false,
+          "correct": false,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": false
+        },
+        "context": {
+          "kind": null,
+          "proposal": null,
+          "linked": null,
+          "reason": "predication_possible",
+          "branches": [],
+          "ambiguous": true,
+          "kept": [
+            "[\"düşman\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"düşman\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"düşman\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_EQU\",\"-\"]],\"NOUN\"]",
+            "[\"düşman\",\"NOUN\",[[\"CASE_EQU\",\"-\"]],\"NOUN\"]",
+            "[\"düşman\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"düşman\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [],
+          "role_match": false,
+          "correct": false,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": false
+        }
+      },
+      "applied": false
+    },
+    {
+      "id": "N32",
+      "question": {
+        "archive": 347,
+        "revisited": false,
+        "position": "1.18.94/9",
+        "sid": "1.18.94",
+        "index": 9,
+        "signature": "636af88168c74eb48df9f6bea1f532b2946ac2989ed159274f4a5b63c8bdb26e",
+        "word": "babaca",
+        "role": "NOUN",
+        "task": "equative",
+        "anchor": "1.18.94/10",
+        "anchor_word": "şefkat",
+        "expected": "[\"baba\",\"NOUN\",[[\"CASE_EQU\",\"-\"]],\"NOUN\"]",
+        "source": "[\"baba\",\"NOUN\",[[\"CASE_EQU\",\"-\"]],\"NOUN\"]"
+      },
+      "detected": true,
+      "available": true,
+      "source_available": true,
+      "event": null,
+      "event_type": null,
+      "direction": "no_event",
+      "modes": {
+        "noun": {
+          "kind": "noun",
+          "proposal": "1.18.94/10",
+          "linked": "1.18.94/10",
+          "reason": "adjacent",
+          "branches": [
+            "K15.3"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"baba\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"baba\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]"
+          ],
+          "compatible": [
+            "[\"baba\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"baba\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]"
+          ],
+          "role_match": false,
+          "correct": false,
+          "wrong": false,
+          "retained": false,
+          "source_kept": false,
+          "unique": false,
+          "anchor_match": true
+        },
+        "action": {
+          "kind": null,
+          "proposal": null,
+          "linked": null,
+          "reason": "no_event",
+          "branches": [],
+          "ambiguous": false,
+          "kept": [
+            "[\"baba\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"baba\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"baba\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_EQU\",\"-\"]],\"NOUN\"]",
+            "[\"baba\",\"NOUN\",[[\"CASE_EQU\",\"-\"]],\"NOUN\"]",
+            "[\"baba\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"baba\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"babaç\",\"NOUN\",[[\"CASE_DAT\",\"-\"]],\"NOUN\"]"
+          ],
+          "compatible": [],
+          "role_match": false,
+          "correct": false,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": false
+        },
+        "joint": {
+          "kind": "noun",
+          "proposal": "1.18.94/10",
+          "linked": "1.18.94/10",
+          "reason": "adjacent",
+          "branches": [
+            "K15.3"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"baba\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"baba\",\"NOUN\",[[\"CASE_EQU\",\"-\"]],\"NOUN\"]",
+            "[\"baba\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]"
+          ],
+          "compatible": [
+            "[\"baba\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"baba\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]"
+          ],
+          "role_match": false,
+          "correct": false,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": true
+        },
+        "context": {
+          "kind": "noun",
+          "proposal": "1.18.94/10",
+          "linked": "1.18.94/10",
+          "reason": "adjacent",
+          "branches": [
+            "K15.3"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"baba\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"baba\",\"NOUN\",[[\"CASE_EQU\",\"-\"]],\"NOUN\"]",
+            "[\"baba\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]"
+          ],
+          "compatible": [
+            "[\"baba\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"baba\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]"
+          ],
+          "role_match": false,
+          "correct": false,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": true
+        }
+      },
+      "applied": false
+    },
+    {
+      "id": "N33",
+      "question": {
+        "archive": 348,
+        "revisited": false,
+        "position": "1.3.138/10",
+        "sid": "1.3.138",
+        "index": 10,
+        "signature": "8d83e1a88ee2a8d2ae3d0a1286b7c777d870226c2330eb86e5e293510d577f95",
+        "word": "düşmanca",
+        "role": "ADJ",
+        "task": "noun",
+        "anchor": "1.3.138/11",
+        "anchor_word": "hareketi",
+        "expected": "[\"düşman\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+        "source": "[\"düşman\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]"
+      },
+      "detected": true,
+      "available": true,
+      "source_available": true,
+      "event": "1.3.138/12",
+      "event_type": "predicate",
+      "direction": "right",
+      "modes": {
+        "noun": {
+          "kind": "noun",
+          "proposal": "1.3.138/11",
+          "linked": "1.3.138/11",
+          "reason": "adjacent",
+          "branches": [
+            "K15.3"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"düşman\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"düşman\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]"
+          ],
+          "compatible": [
+            "[\"düşman\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"düşman\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": true
+        },
+        "action": {
+          "kind": "action",
+          "proposal": "1.3.138/12",
+          "linked": "1.3.138/12",
+          "reason": "right",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"düşman\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"düşman\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": false,
+          "correct": false,
+          "wrong": true,
+          "retained": false,
+          "source_kept": false,
+          "unique": false,
+          "anchor_match": false
+        },
+        "joint": {
+          "kind": "noun",
+          "proposal": "1.3.138/11",
+          "linked": "1.3.138/11",
+          "reason": "adjacent",
+          "branches": [
+            "K15.3"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"düşman\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"düşman\",\"NOUN\",[[\"CASE_EQU\",\"-\"]],\"NOUN\"]",
+            "[\"düşman\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]"
+          ],
+          "compatible": [
+            "[\"düşman\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"düşman\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": true
+        },
+        "context": {
+          "kind": "noun",
+          "proposal": "1.3.138/11",
+          "linked": "1.3.138/11",
+          "reason": "adjacent",
+          "branches": [
+            "K15.3"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"düşman\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"düşman\",\"NOUN\",[[\"CASE_EQU\",\"-\"]],\"NOUN\"]",
+            "[\"düşman\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]"
+          ],
+          "compatible": [
+            "[\"düşman\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"düşman\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": true
+        }
+      },
+      "applied": false
+    },
+    {
+      "id": "N34",
+      "question": {
+        "archive": 348,
+        "revisited": false,
+        "position": "1.15.1/10",
+        "sid": "1.15.1",
+        "index": 10,
+        "signature": "cd963bf906180489eaa57136033251478f0f130692f2f9935afc7b0fe1a782c2",
+        "word": "düşmanca",
+        "role": "ADJ",
+        "task": "noun",
+        "anchor": "1.15.1/11",
+        "anchor_word": "tavır",
+        "expected": "[\"düşman\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+        "source": "[\"düşman\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]"
+      },
+      "detected": true,
+      "available": true,
+      "source_available": true,
+      "event": "1.15.1/12",
+      "event_type": "participle",
+      "direction": "right",
+      "modes": {
+        "noun": {
+          "kind": "noun",
+          "proposal": "1.15.1/11",
+          "linked": "1.15.1/11",
+          "reason": "adjacent",
+          "branches": [
+            "K15.3"
+          ],
+          "ambiguous": true,
+          "kept": [
+            "[\"düşman\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"düşman\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"düşman\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]"
+          ],
+          "compatible": [
+            "[\"düşman\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"düşman\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": true
+        },
+        "action": {
+          "kind": "action",
+          "proposal": "1.15.1/12",
+          "linked": "1.15.1/12",
+          "reason": "right",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"düşman\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"düşman\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": false,
+          "correct": false,
+          "wrong": true,
+          "retained": false,
+          "source_kept": false,
+          "unique": false,
+          "anchor_match": false
+        },
+        "joint": {
+          "kind": "noun",
+          "proposal": "1.15.1/11",
+          "linked": "1.15.1/11",
+          "reason": "adjacent",
+          "branches": [
+            "K15.3"
+          ],
+          "ambiguous": true,
+          "kept": [
+            "[\"düşman\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"düşman\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"düşman\",\"NOUN\",[[\"CASE_EQU\",\"-\"]],\"NOUN\"]",
+            "[\"düşman\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]"
+          ],
+          "compatible": [
+            "[\"düşman\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"düşman\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": true
+        },
+        "context": {
+          "kind": "noun",
+          "proposal": "1.15.1/11",
+          "linked": "1.15.1/11",
+          "reason": "adjacent",
+          "branches": [
+            "K15.3"
+          ],
+          "ambiguous": true,
+          "kept": [
+            "[\"düşman\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"düşman\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"düşman\",\"NOUN\",[[\"CASE_EQU\",\"-\"]],\"NOUN\"]",
+            "[\"düşman\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]"
+          ],
+          "compatible": [
+            "[\"düşman\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"düşman\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": true
+        }
+      },
+      "applied": false
+    },
+    {
+      "id": "N35",
+      "question": {
+        "archive": 348,
+        "revisited": false,
+        "position": "1.15.350/9",
+        "sid": "1.15.350",
+        "index": 9,
+        "signature": "9a7dbe83428ced449563d7a945bfa897efd74564e00891c14e89f5b6a0a3f936",
+        "word": "düşmanca",
+        "role": "ADJ",
+        "task": "noun",
+        "anchor": "1.15.350/11",
+        "anchor_word": "ifadeyle",
+        "expected": "[\"düşman\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+        "source": "[\"düşman\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]"
+      },
+      "detected": true,
+      "available": true,
+      "source_available": true,
+      "event": "1.15.350/12",
+      "event_type": "participle",
+      "direction": "right",
+      "modes": {
+        "noun": {
+          "kind": "noun",
+          "proposal": "1.15.350/11",
+          "linked": "1.15.350/11",
+          "reason": "determiner",
+          "branches": [
+            "K15.3"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"düşman\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"düşman\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]"
+          ],
+          "compatible": [
+            "[\"düşman\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"düşman\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": true
+        },
+        "action": {
+          "kind": "action",
+          "proposal": "1.15.350/12",
+          "linked": "1.15.350/12",
+          "reason": "right",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"düşman\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"düşman\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": false,
+          "correct": false,
+          "wrong": true,
+          "retained": false,
+          "source_kept": false,
+          "unique": false,
+          "anchor_match": false
+        },
+        "joint": {
+          "kind": "noun",
+          "proposal": "1.15.350/11",
+          "linked": "1.15.350/11",
+          "reason": "determiner",
+          "branches": [
+            "K15.3"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"düşman\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"düşman\",\"NOUN\",[[\"CASE_EQU\",\"-\"]],\"NOUN\"]",
+            "[\"düşman\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]"
+          ],
+          "compatible": [
+            "[\"düşman\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"düşman\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": true
+        },
+        "context": {
+          "kind": "noun",
+          "proposal": "1.15.350/11",
+          "linked": "1.15.350/11",
+          "reason": "determiner",
+          "branches": [
+            "K15.3"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"düşman\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"düşman\",\"NOUN\",[[\"CASE_EQU\",\"-\"]],\"NOUN\"]",
+            "[\"düşman\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]"
+          ],
+          "compatible": [
+            "[\"düşman\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"düşman\",\"NOUN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": true
+        }
+      },
+      "applied": false
+    },
+    {
+      "id": "N36",
+      "question": {
+        "archive": 348,
+        "revisited": false,
+        "position": "1.18.54/9",
+        "sid": "1.18.54",
+        "index": 9,
+        "signature": "76439580541b0c9b057d5ad185b18a6cf567832476cc5cc619e2609cd16b95ea",
+        "word": "alçakça",
+        "role": "ADV",
+        "task": "local",
+        "anchor": "1.18.54/11",
+        "anchor_word": "verdim",
+        "expected": "[\"alçak\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+        "source": "[\"alçak\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]"
+      },
+      "detected": true,
+      "available": true,
+      "source_available": true,
+      "event": "1.18.54/11",
+      "event_type": "predicate",
+      "direction": "right",
+      "modes": {
+        "noun": {
+          "kind": null,
+          "proposal": null,
+          "linked": null,
+          "reason": "adjacent",
+          "branches": [],
+          "ambiguous": false,
+          "kept": [
+            "[\"alçak\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"alçak\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+            "[\"alçak\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_EQU\",\"-\"]],\"NOUN\"]"
+          ],
+          "compatible": [],
+          "role_match": false,
+          "correct": false,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": false
+        },
+        "action": {
+          "kind": "action",
+          "proposal": "1.18.54/11",
+          "linked": "1.18.54/11",
+          "reason": "right",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": false,
+          "kept": [
+            "[\"alçak\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"alçak\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": false,
+          "unique": true,
+          "anchor_match": true
+        },
+        "joint": {
+          "kind": "action",
+          "proposal": "1.18.54/11",
+          "linked": "1.18.54/11",
+          "reason": "bare_predicate",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": true,
+          "kept": [
+            "[\"alçak\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"alçak\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"alçak\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": true
+        },
+        "context": {
+          "kind": "action",
+          "proposal": "1.18.54/11",
+          "linked": "1.18.54/11",
+          "reason": "bare_predicate",
+          "branches": [
+            "K15.2"
+          ],
+          "ambiguous": true,
+          "kept": [
+            "[\"alçak\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"alçak\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "compatible": [
+            "[\"alçak\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]"
+          ],
+          "role_match": true,
+          "correct": true,
+          "wrong": false,
+          "retained": true,
+          "source_kept": true,
+          "unique": false,
+          "anchor_match": true
+        }
+      },
+      "applied": false
+    }
+  ],
+  "totals": {
+    "all": 36,
+    "groups": {
+      "local": {
+        "noun": {
+          "n": 29,
+          "positive": 29,
+          "detected": 29,
+          "missing": 0,
+          "correct": 0,
+          "wrong": 8,
+          "no_link": 21,
+          "lost": 8,
+          "retained": 21,
+          "source_kept": 29,
+          "unique": 0,
+          "ambiguous": 0,
+          "linked": 8,
+          "branches": {
+            "K15.2": 0,
+            "K15.3": 8
+          }
+        },
+        "action": {
+          "n": 29,
+          "positive": 29,
+          "detected": 29,
+          "missing": 0,
+          "correct": 24,
+          "wrong": 5,
+          "no_link": 0,
+          "lost": 0,
+          "retained": 29,
+          "source_kept": 1,
+          "unique": 12,
+          "ambiguous": 0,
+          "linked": 29,
+          "branches": {
+            "K15.2": 29,
+            "K15.3": 0
+          }
+        },
+        "joint": {
+          "n": 29,
+          "positive": 29,
+          "detected": 29,
+          "missing": 0,
+          "correct": 24,
+          "wrong": 5,
+          "no_link": 0,
+          "lost": 3,
+          "retained": 26,
+          "source_kept": 13,
+          "unique": 6,
+          "ambiguous": 9,
+          "linked": 29,
+          "branches": {
+            "K15.2": 26,
+            "K15.3": 3
+          }
+        },
+        "context": {
+          "n": 29,
+          "positive": 29,
+          "detected": 29,
+          "missing": 0,
+          "correct": 24,
+          "wrong": 5,
+          "no_link": 0,
+          "lost": 3,
+          "retained": 26,
+          "source_kept": 13,
+          "unique": 6,
+          "ambiguous": 9,
+          "linked": 29,
+          "branches": {
+            "K15.2": 26,
+            "K15.3": 3
+          }
+        }
+      },
+      "previous": {
+        "noun": {
+          "n": 2,
+          "positive": 2,
+          "detected": 2,
+          "missing": 0,
+          "correct": 0,
+          "wrong": 0,
+          "no_link": 2,
+          "lost": 0,
+          "retained": 2,
+          "source_kept": 2,
+          "unique": 0,
+          "ambiguous": 0,
+          "linked": 0,
+          "branches": {
+            "K15.2": 0,
+            "K15.3": 0
+          }
+        },
+        "action": {
+          "n": 2,
+          "positive": 2,
+          "detected": 2,
+          "missing": 0,
+          "correct": 0,
+          "wrong": 0,
+          "no_link": 2,
+          "lost": 0,
+          "retained": 2,
+          "source_kept": 2,
+          "unique": 0,
+          "ambiguous": 0,
+          "linked": 0,
+          "branches": {
+            "K15.2": 0,
+            "K15.3": 0
+          }
+        },
+        "joint": {
+          "n": 2,
+          "positive": 2,
+          "detected": 2,
+          "missing": 0,
+          "correct": 0,
+          "wrong": 0,
+          "no_link": 2,
+          "lost": 0,
+          "retained": 2,
+          "source_kept": 2,
+          "unique": 0,
+          "ambiguous": 0,
+          "linked": 0,
+          "branches": {
+            "K15.2": 0,
+            "K15.3": 0
+          }
+        },
+        "context": {
+          "n": 2,
+          "positive": 2,
+          "detected": 2,
+          "missing": 0,
+          "correct": 2,
+          "wrong": 0,
+          "no_link": 0,
+          "lost": 0,
+          "retained": 2,
+          "source_kept": 2,
+          "unique": 0,
+          "ambiguous": 2,
+          "linked": 2,
+          "branches": {
+            "K15.2": 2,
+            "K15.3": 0
+          }
+        }
+      },
+      "noun": {
+        "noun": {
+          "n": 3,
+          "positive": 3,
+          "detected": 3,
+          "missing": 0,
+          "correct": 3,
+          "wrong": 0,
+          "no_link": 0,
+          "lost": 0,
+          "retained": 3,
+          "source_kept": 3,
+          "unique": 0,
+          "ambiguous": 1,
+          "linked": 3,
+          "branches": {
+            "K15.2": 0,
+            "K15.3": 3
+          }
+        },
+        "action": {
+          "n": 3,
+          "positive": 3,
+          "detected": 3,
+          "missing": 0,
+          "correct": 0,
+          "wrong": 3,
+          "no_link": 0,
+          "lost": 3,
+          "retained": 0,
+          "source_kept": 0,
+          "unique": 0,
+          "ambiguous": 0,
+          "linked": 3,
+          "branches": {
+            "K15.2": 3,
+            "K15.3": 0
+          }
+        },
+        "joint": {
+          "n": 3,
+          "positive": 3,
+          "detected": 3,
+          "missing": 0,
+          "correct": 3,
+          "wrong": 0,
+          "no_link": 0,
+          "lost": 0,
+          "retained": 3,
+          "source_kept": 3,
+          "unique": 0,
+          "ambiguous": 1,
+          "linked": 3,
+          "branches": {
+            "K15.2": 0,
+            "K15.3": 3
+          }
+        },
+        "context": {
+          "n": 3,
+          "positive": 3,
+          "detected": 3,
+          "missing": 0,
+          "correct": 3,
+          "wrong": 0,
+          "no_link": 0,
+          "lost": 0,
+          "retained": 3,
+          "source_kept": 3,
+          "unique": 0,
+          "ambiguous": 1,
+          "linked": 3,
+          "branches": {
+            "K15.2": 0,
+            "K15.3": 3
+          }
+        }
+      },
+      "predicative": {
+        "noun": {
+          "n": 1,
+          "positive": 0,
+          "detected": 1,
+          "missing": 0,
+          "correct": 0,
+          "wrong": 0,
+          "no_link": 0,
+          "lost": 0,
+          "retained": 1,
+          "source_kept": 1,
+          "unique": 0,
+          "ambiguous": 0,
+          "linked": 0,
+          "branches": {
+            "K15.2": 0,
+            "K15.3": 0
+          }
+        },
+        "action": {
+          "n": 1,
+          "positive": 0,
+          "detected": 1,
+          "missing": 0,
+          "correct": 0,
+          "wrong": 0,
+          "no_link": 0,
+          "lost": 1,
+          "retained": 0,
+          "source_kept": 0,
+          "unique": 0,
+          "ambiguous": 0,
+          "linked": 1,
+          "branches": {
+            "K15.2": 1,
+            "K15.3": 0
+          }
+        },
+        "joint": {
+          "n": 1,
+          "positive": 0,
+          "detected": 1,
+          "missing": 0,
+          "correct": 0,
+          "wrong": 0,
+          "no_link": 0,
+          "lost": 0,
+          "retained": 1,
+          "source_kept": 1,
+          "unique": 0,
+          "ambiguous": 1,
+          "linked": 0,
+          "branches": {
+            "K15.2": 0,
+            "K15.3": 0
+          }
+        },
+        "context": {
+          "n": 1,
+          "positive": 0,
+          "detected": 1,
+          "missing": 0,
+          "correct": 0,
+          "wrong": 0,
+          "no_link": 0,
+          "lost": 0,
+          "retained": 1,
+          "source_kept": 1,
+          "unique": 0,
+          "ambiguous": 1,
+          "linked": 0,
+          "branches": {
+            "K15.2": 0,
+            "K15.3": 0
+          }
+        }
+      },
+      "equative": {
+        "noun": {
+          "n": 1,
+          "positive": 0,
+          "detected": 1,
+          "missing": 0,
+          "correct": 0,
+          "wrong": 0,
+          "no_link": 0,
+          "lost": 1,
+          "retained": 0,
+          "source_kept": 0,
+          "unique": 0,
+          "ambiguous": 0,
+          "linked": 1,
+          "branches": {
+            "K15.2": 0,
+            "K15.3": 1
+          }
+        },
+        "action": {
+          "n": 1,
+          "positive": 0,
+          "detected": 1,
+          "missing": 0,
+          "correct": 0,
+          "wrong": 0,
+          "no_link": 0,
+          "lost": 0,
+          "retained": 1,
+          "source_kept": 1,
+          "unique": 0,
+          "ambiguous": 0,
+          "linked": 0,
+          "branches": {
+            "K15.2": 0,
+            "K15.3": 0
+          }
+        },
+        "joint": {
+          "n": 1,
+          "positive": 0,
+          "detected": 1,
+          "missing": 0,
+          "correct": 0,
+          "wrong": 0,
+          "no_link": 0,
+          "lost": 0,
+          "retained": 1,
+          "source_kept": 1,
+          "unique": 0,
+          "ambiguous": 0,
+          "linked": 1,
+          "branches": {
+            "K15.2": 0,
+            "K15.3": 1
+          }
+        },
+        "context": {
+          "n": 1,
+          "positive": 0,
+          "detected": 1,
+          "missing": 0,
+          "correct": 0,
+          "wrong": 0,
+          "no_link": 0,
+          "lost": 0,
+          "retained": 1,
+          "source_kept": 1,
+          "unique": 0,
+          "ambiguous": 0,
+          "linked": 1,
+          "branches": {
+            "K15.2": 0,
+            "K15.3": 1
+          }
+        }
+      }
+    },
+    "modes": {
+      "noun": {
+        "n": 36,
+        "positive": 34,
+        "detected": 36,
+        "missing": 0,
+        "correct": 3,
+        "wrong": 8,
+        "no_link": 23,
+        "lost": 9,
+        "retained": 27,
+        "source_kept": 35,
+        "unique": 0,
+        "ambiguous": 1,
+        "linked": 12,
+        "branches": {
+          "K15.2": 0,
+          "K15.3": 12
+        }
+      },
+      "action": {
+        "n": 36,
+        "positive": 34,
+        "detected": 36,
+        "missing": 0,
+        "correct": 24,
+        "wrong": 8,
+        "no_link": 2,
+        "lost": 4,
+        "retained": 32,
+        "source_kept": 4,
+        "unique": 12,
+        "ambiguous": 0,
+        "linked": 33,
+        "branches": {
+          "K15.2": 33,
+          "K15.3": 0
+        }
+      },
+      "joint": {
+        "n": 36,
+        "positive": 34,
+        "detected": 36,
+        "missing": 0,
+        "correct": 27,
+        "wrong": 5,
+        "no_link": 2,
+        "lost": 3,
+        "retained": 33,
+        "source_kept": 20,
+        "unique": 6,
+        "ambiguous": 11,
+        "linked": 33,
+        "branches": {
+          "K15.2": 26,
+          "K15.3": 7
+        }
+      },
+      "context": {
+        "n": 36,
+        "positive": 34,
+        "detected": 36,
+        "missing": 0,
+        "correct": 29,
+        "wrong": 5,
+        "no_link": 0,
+        "lost": 3,
+        "retained": 33,
+        "source_kept": 20,
+        "unique": 6,
+        "ambiguous": 13,
+        "linked": 35,
+        "branches": {
+          "K15.2": 28,
+          "K15.3": 7
+        }
+      }
+    },
+    "controls": {
+      "n": 6,
+      "kept": 6
+    },
+    "extras": 3
+  },
+  "checks": [
+    "Biçim tek başına yetmez",
+    "Eksik adaydan bağ yok",
+    "Tarz",
+    "Ad niteliği",
+    "Basit eşitlik yolu korunur",
+    "Ad koşulu ayrı",
+    "Eylem koşulu ayrı",
+    "Belirleyicili ad",
+    "Yalın ad ve çekimli fiil",
+    "İkincil sıfat korunur",
+    "Yalın ad ve sıfat-fiil",
+    "Zarf-fiil ve ad rakibi",
+    "Yoksunluk ve yer tamlayıcısı",
+    "Yüklenen nitelik olasılığı",
+    "Eylem sonrası",
+    "Aynı cümlede ikileme",
+    "Kapalı alıntı",
+    "Açık alıntıyı geçme",
+    "Bölünmüş birim",
+    "Bilinmeyeni aşma",
+    "Bağlaç sınırı",
+    "Dayanak yoksa bütün yollar",
+    "Olmayan zarfı üretme",
+    "İki ortak baş",
+    "Önceki ortak eylem",
+    "Yerel sonuç değişmez",
+    "Tek öncül yetmez",
+    "Birden çok öncül",
+    "Kapanmamış söz",
+    "Kontrol adresi"
+  ],
+  "extras": [
+    {
+      "address": "1.3.49/0",
+      "word": "Böylece",
+      "linked": "1.3.49/1"
+    },
+    {
+      "address": "1.6.363/15",
+      "word": "boyunca",
+      "linked": "1.6.363/16"
+    },
+    {
+      "address": "1.8.314/10",
+      "word": "gittikçe",
+      "linked": null
+    }
+  ],
+  "replay": [
+    {
+      "code": "N33",
+      "same_head": true,
+      "same_keys": true
+    },
+    {
+      "code": "N34",
+      "same_head": true,
+      "same_keys": true
+    },
+    {
+      "code": "N35",
+      "same_head": true,
+      "same_keys": true
+    },
+    {
+      "code": "N36",
+      "same_head": true,
+      "same_keys": true
+    }
+  ],
+  "agent_draft": true,
+  "independent_evaluation": false,
+  "applied": false
+}

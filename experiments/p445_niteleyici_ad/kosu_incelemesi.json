@@ -1,0 +1,699 @@
+{
+  "phase": "P445",
+  "run": "20261218T175505612691Z",
+  "rerun": false,
+  "agent_draft": true,
+  "applied": false,
+  "independent_evaluation": false,
+  "totals": {
+    "all": 16,
+    "groups": {
+      "train": {
+        "near": {
+          "n": 10,
+          "positive": 7,
+          "negative": 3,
+          "target_missing": 0,
+          "detected": 10,
+          "position": 4,
+          "correct": 4,
+          "extra": 2,
+          "no_link": 2,
+          "false_link": 1,
+          "negative_preserved": 2,
+          "limited_negative": 1,
+          "lost": 1,
+          "unique": 3,
+          "source_count": 10,
+          "source_kept": 7,
+          "branches": {
+            "K15.3": 3,
+            "K16.2": 3
+          }
+        },
+        "phrase": {
+          "n": 10,
+          "positive": 7,
+          "negative": 3,
+          "target_missing": 0,
+          "detected": 10,
+          "position": 7,
+          "correct": 7,
+          "extra": 1,
+          "no_link": 0,
+          "false_link": 1,
+          "negative_preserved": 2,
+          "limited_negative": 1,
+          "lost": 1,
+          "unique": 4,
+          "source_count": 10,
+          "source_kept": 6,
+          "branches": {
+            "K15.3": 4,
+            "K16.2": 4
+          }
+        },
+        "strict": {
+          "n": 10,
+          "positive": 7,
+          "negative": 3,
+          "target_missing": 0,
+          "detected": 10,
+          "position": 3,
+          "correct": 3,
+          "extra": 0,
+          "no_link": 4,
+          "false_link": 0,
+          "negative_preserved": 3,
+          "limited_negative": 1,
+          "lost": 0,
+          "unique": 0,
+          "source_count": 10,
+          "source_kept": 10,
+          "branches": {
+            "K15.3": 3,
+            "K16.2": 0
+          }
+        },
+        "joint": {
+          "n": 10,
+          "positive": 7,
+          "negative": 3,
+          "target_missing": 0,
+          "detected": 10,
+          "position": 7,
+          "correct": 7,
+          "extra": 0,
+          "no_link": 0,
+          "false_link": 0,
+          "negative_preserved": 3,
+          "limited_negative": 1,
+          "lost": 0,
+          "unique": 4,
+          "source_count": 10,
+          "source_kept": 6,
+          "branches": {
+            "K15.3": 3,
+            "K16.2": 4
+          }
+        }
+      },
+      "design": {
+        "near": {
+          "n": 6,
+          "positive": 3,
+          "negative": 3,
+          "target_missing": 0,
+          "detected": 6,
+          "position": 1,
+          "correct": 1,
+          "extra": 0,
+          "no_link": 2,
+          "false_link": 0,
+          "negative_preserved": 3,
+          "limited_negative": 0,
+          "lost": 0,
+          "unique": 1,
+          "source_count": 0,
+          "source_kept": 0,
+          "branches": {
+            "K15.3": 0,
+            "K16.2": 1
+          }
+        },
+        "phrase": {
+          "n": 6,
+          "positive": 3,
+          "negative": 3,
+          "target_missing": 0,
+          "detected": 6,
+          "position": 3,
+          "correct": 3,
+          "extra": 0,
+          "no_link": 0,
+          "false_link": 0,
+          "negative_preserved": 3,
+          "limited_negative": 0,
+          "lost": 0,
+          "unique": 3,
+          "source_count": 0,
+          "source_kept": 0,
+          "branches": {
+            "K15.3": 1,
+            "K16.2": 2
+          }
+        },
+        "strict": {
+          "n": 6,
+          "positive": 3,
+          "negative": 3,
+          "target_missing": 0,
+          "detected": 6,
+          "position": 1,
+          "correct": 1,
+          "extra": 0,
+          "no_link": 2,
+          "false_link": 0,
+          "negative_preserved": 3,
+          "limited_negative": 0,
+          "lost": 0,
+          "unique": 1,
+          "source_count": 0,
+          "source_kept": 0,
+          "branches": {
+            "K15.3": 1,
+            "K16.2": 0
+          }
+        },
+        "joint": {
+          "n": 6,
+          "positive": 3,
+          "negative": 3,
+          "target_missing": 0,
+          "detected": 6,
+          "position": 3,
+          "correct": 3,
+          "extra": 0,
+          "no_link": 0,
+          "false_link": 0,
+          "negative_preserved": 3,
+          "limited_negative": 0,
+          "lost": 0,
+          "unique": 3,
+          "source_count": 0,
+          "source_kept": 0,
+          "branches": {
+            "K15.3": 1,
+            "K16.2": 2
+          }
+        }
+      }
+    },
+    "controls": {
+      "n": 6,
+      "kept": 6
+    }
+  },
+  "branch_hits": {
+    "K15.3": [
+      "N01",
+      "N02",
+      "N03",
+      "C01"
+    ],
+    "K16.2": [
+      "N05",
+      "N06",
+      "N07",
+      "N08",
+      "C03",
+      "C06"
+    ]
+  },
+  "targets": [
+    {
+      "id": "N01",
+      "group": "train",
+      "position": "1.3.138/10",
+      "word": "düşmanca",
+      "role": "ADJ",
+      "heads": {
+        "near": "hareketi",
+        "phrase": "hareketi",
+        "strict": "hareketi",
+        "joint": "hareketi"
+      },
+      "branches": [
+        "K15.3"
+      ],
+      "remaining": 2,
+      "source_kept": true,
+      "expected_kept": true,
+      "guards": []
+    },
+    {
+      "id": "N02",
+      "group": "train",
+      "position": "1.15.1/10",
+      "word": "düşmanca",
+      "role": "ADJ",
+      "heads": {
+        "near": "tavır",
+        "phrase": "tavır",
+        "strict": "tavır",
+        "joint": "tavır"
+      },
+      "branches": [
+        "K15.3"
+      ],
+      "remaining": 3,
+      "source_kept": true,
+      "expected_kept": true,
+      "guards": [
+        "participle_alternative"
+      ]
+    },
+    {
+      "id": "N03",
+      "group": "train",
+      "position": "1.15.350/9",
+      "word": "düşmanca",
+      "role": "ADJ",
+      "heads": {
+        "near": null,
+        "phrase": "ifadeyle",
+        "strict": "ifadeyle",
+        "joint": "ifadeyle"
+      },
+      "branches": [
+        "K15.3"
+      ],
+      "remaining": 2,
+      "source_kept": true,
+      "expected_kept": true,
+      "guards": []
+    },
+    {
+      "id": "N04",
+      "group": "train",
+      "position": "1.18.54/9",
+      "word": "alçakça",
+      "role": "ADV",
+      "heads": {
+        "near": "cevap",
+        "phrase": "cevap",
+        "strict": null,
+        "joint": null
+      },
+      "branches": [],
+      "remaining": 3,
+      "source_kept": true,
+      "expected_kept": true,
+      "guards": [
+        "manner_or_modifier"
+      ]
+    },
+    {
+      "id": "N05",
+      "group": "train",
+      "position": "3.268.56/22",
+      "word": "oluşacak",
+      "role": "ADJ",
+      "heads": {
+        "near": "ciro",
+        "phrase": "ciro",
+        "strict": null,
+        "joint": "ciro"
+      },
+      "branches": [
+        "K16.2"
+      ],
+      "remaining": 1,
+      "source_kept": false,
+      "expected_kept": true,
+      "guards": []
+    },
+    {
+      "id": "N06",
+      "group": "train",
+      "position": "3.317.20/15",
+      "word": "oluşacak",
+      "role": "ADJ",
+      "heads": {
+        "near": null,
+        "phrase": "devalüasyon",
+        "strict": null,
+        "joint": "devalüasyon"
+      },
+      "branches": [
+        "K16.2"
+      ],
+      "remaining": 1,
+      "source_kept": false,
+      "expected_kept": true,
+      "guards": []
+    },
+    {
+      "id": "N07",
+      "group": "train",
+      "position": "3.336.10/23",
+      "word": "oluşacak",
+      "role": "ADJ",
+      "heads": {
+        "near": "toplam",
+        "phrase": "bedeli",
+        "strict": null,
+        "joint": "bedeli"
+      },
+      "branches": [
+        "K16.2"
+      ],
+      "remaining": 1,
+      "source_kept": false,
+      "expected_kept": true,
+      "guards": []
+    },
+    {
+      "id": "N08",
+      "group": "train",
+      "position": "3.368.43/1",
+      "word": "oluşacak",
+      "role": "ADJ",
+      "heads": {
+        "near": "buhar",
+        "phrase": "buhar",
+        "strict": null,
+        "joint": "buhar"
+      },
+      "branches": [
+        "K16.2"
+      ],
+      "remaining": 1,
+      "source_kept": false,
+      "expected_kept": true,
+      "guards": []
+    },
+    {
+      "id": "N09",
+      "group": "train",
+      "position": "3.171.11/7",
+      "word": "artacak",
+      "role": "VERB",
+      "heads": {
+        "near": null,
+        "phrase": null,
+        "strict": null,
+        "joint": null
+      },
+      "branches": [],
+      "remaining": 3,
+      "source_kept": true,
+      "expected_kept": true,
+      "guards": [
+        "question"
+      ]
+    },
+    {
+      "id": "N10",
+      "group": "train",
+      "position": "3.354.16/1",
+      "word": "ARTACAK",
+      "role": "VERB",
+      "heads": {
+        "near": null,
+        "phrase": null,
+        "strict": null,
+        "joint": null
+      },
+      "branches": [],
+      "remaining": 3,
+      "source_kept": true,
+      "expected_kept": true,
+      "guards": [
+        "title",
+        "neighbor_missing"
+      ]
+    },
+    {
+      "id": "C01",
+      "group": "design",
+      "position": null,
+      "word": "alçakça",
+      "role": "ADJ",
+      "heads": {
+        "near": null,
+        "phrase": "cevap",
+        "strict": "cevap",
+        "joint": "cevap"
+      },
+      "branches": [
+        "K15.3"
+      ],
+      "remaining": 1,
+      "source_kept": null,
+      "expected_kept": true,
+      "guards": []
+    },
+    {
+      "id": "C02",
+      "group": "design",
+      "position": null,
+      "word": "düşmanca",
+      "role": "ADV",
+      "heads": {
+        "near": null,
+        "phrase": null,
+        "strict": null,
+        "joint": null
+      },
+      "branches": [],
+      "remaining": 6,
+      "source_kept": null,
+      "expected_kept": true,
+      "guards": []
+    },
+    {
+      "id": "C03",
+      "group": "design",
+      "position": null,
+      "word": "artacak",
+      "role": "ADJ",
+      "heads": {
+        "near": "fiyatlar",
+        "phrase": "fiyatlar",
+        "strict": null,
+        "joint": "fiyatlar"
+      },
+      "branches": [
+        "K16.2"
+      ],
+      "remaining": 1,
+      "source_kept": null,
+      "expected_kept": true,
+      "guards": []
+    },
+    {
+      "id": "C04",
+      "group": "design",
+      "position": null,
+      "word": "artacak",
+      "role": "VERB",
+      "heads": {
+        "near": null,
+        "phrase": null,
+        "strict": null,
+        "joint": null
+      },
+      "branches": [],
+      "remaining": 3,
+      "source_kept": null,
+      "expected_kept": true,
+      "guards": [
+        "end"
+      ]
+    },
+    {
+      "id": "C05",
+      "group": "design",
+      "position": null,
+      "word": "oluşacak",
+      "role": "VERB",
+      "heads": {
+        "near": null,
+        "phrase": null,
+        "strict": null,
+        "joint": null
+      },
+      "branches": [],
+      "remaining": 3,
+      "source_kept": null,
+      "expected_kept": true,
+      "guards": []
+    },
+    {
+      "id": "C06",
+      "group": "design",
+      "position": null,
+      "word": "oluşacak",
+      "role": "ADJ",
+      "heads": {
+        "near": null,
+        "phrase": "ciro",
+        "strict": null,
+        "joint": "ciro"
+      },
+      "branches": [
+        "K16.2"
+      ],
+      "remaining": 1,
+      "source_kept": null,
+      "expected_kept": true,
+      "guards": []
+    }
+  ],
+  "non_targets": [
+    {
+      "id": "N05",
+      "index": 14,
+      "word": "açacak",
+      "linked": null,
+      "review_head": "tavrı",
+      "scored": false
+    },
+    {
+      "id": "N06",
+      "index": 9,
+      "word": "yeterince",
+      "linked": null,
+      "review_head": null,
+      "scored": false
+    },
+    {
+      "id": "N06",
+      "index": 12,
+      "word": "yapılacak",
+      "linked": null,
+      "review_head": "devalüasyon",
+      "scored": false
+    },
+    {
+      "id": "N08",
+      "index": 0,
+      "word": "Böylece",
+      "linked": null,
+      "review_head": null,
+      "scored": false
+    },
+    {
+      "id": "N08",
+      "index": 6,
+      "word": "sağlayacaktır",
+      "linked": null,
+      "review_head": null,
+      "scored": false
+    }
+  ],
+  "tracked": [
+    {
+      "code": "G07",
+      "pair": [
+        0,
+        2,
+        "[\"se\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"duyuru\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "kept": true,
+      "observed": [],
+      "applied": false
+    },
+    {
+      "code": "G07",
+      "pair": [
+        0,
+        2,
+        "[\"se\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"duyuru\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "kept": true,
+      "observed": [],
+      "applied": false
+    },
+    {
+      "code": "T08",
+      "pair": [
+        0,
+        1,
+        "[\"se\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"zina\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+      ],
+      "kept": true,
+      "observed": [],
+      "applied": false
+    },
+    {
+      "code": "T08",
+      "pair": [
+        0,
+        1,
+        "[\"se\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"zina\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+      ],
+      "kept": true,
+      "observed": [],
+      "applied": false
+    },
+    {
+      "code": "T33",
+      "pair": [
+        0,
+        1,
+        "[\"se\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"nadya\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+      ],
+      "kept": true,
+      "observed": [],
+      "applied": false
+    },
+    {
+      "code": "T33",
+      "pair": [
+        0,
+        1,
+        "[\"se\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"nadya\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+      ],
+      "kept": true,
+      "observed": [],
+      "applied": false
+    }
+  ],
+  "include_controls_in_main": false,
+  "open_rivals": 6,
+  "progress": {
+    "through": "P445",
+    "branches": 62,
+    "counts": {
+      "verified": 0,
+      "partial": 6,
+      "open": 20,
+      "semantic": 36
+    },
+    "partial": [
+      "K03.1",
+      "K03.2",
+      "K04.2",
+      "K05.4",
+      "K15.3",
+      "K16.2"
+    ],
+    "awaiting_direct_test": 56,
+    "breakdown": {
+      "syntax_two": 15,
+      "both": 25,
+      "semantics_only": 11,
+      "syntax_one": 5
+    },
+    "previous": "P444",
+    "new_partial": [
+      "K15.3",
+      "K16.2"
+    ]
+  },
+  "next_proposal": {
+    "phase": "P446",
+    "focus": "K15.2",
+    "comparison": "K15.3",
+    "positions": 36,
+    "roles": {
+      "ADV": 31,
+      "ADJ": 4,
+      "NOUN": 1
+    },
+    "previous_followups": [
+      "1.2.845/2",
+      "1.2.846/1",
+      "1.6.611/9"
+    ],
+    "experiment_started": false
+  }
+}

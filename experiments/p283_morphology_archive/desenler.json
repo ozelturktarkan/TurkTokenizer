@@ -1,0 +1,283 @@
+[
+  {
+    "id": "D01",
+    "title": "Sözcük türü ve görev",
+    "layer": "A3",
+    "phases": [
+      147,
+      148,
+      149
+    ],
+    "positions": [
+      "3.7.6/5"
+    ],
+    "question": "“Bu” bir adı mı belirliyor, kendi başına mı gönderimde bulunuyor?",
+    "observation": "“Olay bu” okumasında “bu”dan sonra belirlenen bir ad gelmiyor. P148, açık son noktalama ve mevcut DET/PRON çiftinde dar bir puan müdahalesi denedi.",
+    "limit": "Başta, tırnakta veya ad önünde aynı kararı verme. P148’in beş seçici hatası adayı yirmi inceleme içinden ayrıldı. Beşi de doğrulanmış etiket sayılmıyor.",
+    "transfer": "Ardından ad gelip gelmediğini aynı yazılışın farklı görevlerinde karşılaştır."
+  },
+  {
+    "id": "D02",
+    "title": "İyelik ve belirtme",
+    "layer": "A3",
+    "phases": [
+      169,
+      183
+    ],
+    "positions": [
+      "3.137.72/16",
+      "3.144.72/18",
+      "3.7.37/8",
+      "3.86.10/15"
+    ],
+    "question": "Aynı “kitabı” biçimi nesne mi, aitlik bildiren özne mi?",
+    "observation": "“Bir kitabı bugün yayınlayamıyoruz” örneğinde kitap doğrudan nesne. “Bir kitabı yayımlandı” örneğinde edilgen yüklem ve metindeki sahiplik ilişkisi iyeliği destekliyor.",
+    "limit": "P183’te 278 ayrı konumun 87’sinde referans şüpheli, 31’inde tam yol açık. Bu dağılım bütün DEV’in hata oranı değildir.",
+    "transfer": "Yeni kökte yüklemin çatısını, nesne bağını ve tamlayanı ayrı kontrol et. Yalnız sözcük sonuna dayanma."
+  },
+  {
+    "id": "D03",
+    "title": "Çoğul ve tamlama",
+    "layer": "A2",
+    "phases": [
+      183,
+      184,
+      185,
+      250
+    ],
+    "positions": [
+      "3.194.58/5",
+      "3.248.10/5",
+      "3.248.18/13"
+    ],
+    "question": "Seçilmiş iyelik yolu gerçekten yayımlandı mı?",
+    "observation": "“Cüzdanı”, “komutanları” ve “bayrakları” P185’te doğru kabul edildi. P250 eşlemesinde aynı anahtar P249’da BPE’ye dönmüş.",
+    "limit": "Üçünde de yol aynı kaldı. P185’in “cüzdanları” için önceki uyuşmaz kabulü BPE’ye çevirmesi de ayrı tutulmalı. BPE’ye dönüş doğru morfolojik çözüm üretmiyor.",
+    "transfer": "Eski kazanımları koruma kümesinde tut. A3 seçimi, A2 kararı ve fiziksel ID listesini ayrı karşılaştır."
+  },
+  {
+    "id": "D04",
+    "title": "Kişi adı ve tanıklar",
+    "layer": "A2",
+    "phases": [
+      206,
+      214,
+      221
+    ],
+    "positions": [],
+    "question": "Ad tanığı başka bir belgeye taşınabiliyor mu?",
+    "observation": "P221’de kişi bağıyla 76 doğru fiziksel yolun dokuzunda ek kabul görüldü.",
+    "limit": "Hedef belge ve eşleşen cümleler tanıklardan çıkarıldığında ek kabul 0/76. Aynı metin kendi kanıtını sağlamamalı.",
+    "transfer": "Yeni bir soyadını değerlendirirken aynı belgeyi ve eşleşen cümleyi dışarıda tut."
+  },
+  {
+    "id": "D05",
+    "title": "Sözlükselleşmiş ad ve eylem",
+    "layer": "TRAIN",
+    "phases": [
+      225,
+      226,
+      228
+    ],
+    "positions": [
+      "3.42.5/15",
+      "3.42.6/7",
+      "3.42.22/8"
+    ],
+    "question": "“Çekiliş” etkinlik adı mı, fiilden kurulmuş bir yol mu?",
+    "observation": "P226’da aynı kampanya belgesindeki üç konumda çek fiilinden gelen yol çekiliş adına çevrildi. Üç eğitim örneğinde yeni hedefe uyum var.",
+    "limit": "P225’in hedefi P226’da BPE kaldı. P228’de de bir hedefte A3 doğru yolu seçti, A2 kabul etmedi. Eğitimdeki üç uyum aktarım kanıtı sağlamıyor.",
+    "transfer": "Etkinlik bağlamını farklı belge ve çekimlerde ara. Kök tercihinin ve kabulün etkisini ayır."
+  },
+  {
+    "id": "D06",
+    "title": "Geniş zaman ikilemesi",
+    "layer": "TRAIN",
+    "phases": [
+      239,
+      240,
+      241,
+      243
+    ],
+    "positions": [
+      "1.3.306/6",
+      "1.11.200/2",
+      "1.15.538/5",
+      "1.15.627/24",
+      "3.102.74/0"
+    ],
+    "question": "“Yer yemez”, “çıkar çıkmaz” ve “döner dönmez” nasıl ayrılıyor?",
+    "observation": "Aynı fiilin olumlu ve olumsuz geniş zaman biçimleri yan yana gelince ilk sözcüğün fiil yolu destekleniyor. P239’daki beş değişiklik P240’ta yeniden kullanılmış.",
+    "limit": "P240’ta “döner dönmez” morfolojik kabule geçti, “yer yemez” BPE kaldı. P241’de sağ fiil kanıtı da “yer yemez”i kabul ettirmedi.",
+    "transfer": "Tek bir eşleşmeye bağlanma. Sağ fiili, özne ve nesne görevlerini, ilk sözcükteki isim adayını ayrı denetle."
+  },
+  {
+    "id": "D07",
+    "title": "İkileme dışında fiil tanığı",
+    "layer": "TRAIN",
+    "phases": [
+      239,
+      240
+    ],
+    "positions": [
+      "1.5.49/7",
+      "1.8.328/10",
+      "1.14.298/17"
+    ],
+    "question": "“Yer” tek başına fiil olabilir mi?",
+    "observation": "P240’ın üç yeni konumunda yeme eylemi bağlamı var. Örneğin “yemeğini yer”de nesne, fiil yolunu destekliyor.",
+    "limit": "Üç kayıt aynı sözcüğün yeni eğitim bağlamları. Bunlar beş ikilemeye üç yeni ikileme eklemiyor. Her biri için ayrı kabul ölçümü bulunmuyor.",
+    "transfer": "Sözcük ezberini sınamak için isim işlevindeki “yer” karşılıklarını ve farklı fiilleri koru."
+  },
+  {
+    "id": "D08",
+    "title": "Komşu sözcük ve genel gerileme",
+    "layer": "A2/A3",
+    "phases": [
+      246,
+      249,
+      250,
+      251
+    ],
+    "positions": [],
+    "question": "Dar bir kalıptaki başarı neye mal oluyor?",
+    "observation": "P249’da “geri vokal yap…” bağlamında 16 isim kabulünün 14’ü kaynakla uyumlu. P250’de P185 ile P249 karşılaştırılırken 194 yeni doğru kabul ve 436 doğru kabul kaybı görüldü.",
+    "limit": "İki kaynak uyuşmazlığı var. Toplam doğru kabul farkı −242, uyuşmazlık farkı +27. Tüm farkı yalnız “vokal”e bağlamak mümkün değil.",
+    "transfer": "Hedef örnekleri ve hedef dışı kayıpları birlikte izle. Yeni 53 uyuşmazlığın 20’sinde referans yolunun A1’de bulunmadığını ayır."
+  },
+  {
+    "id": "D09",
+    "title": "“Çok” ve kapsam",
+    "layer": "A3",
+    "phases": [
+      255,
+      256,
+      257,
+      258
+    ],
+    "positions": [],
+    "question": "“Çok” sayıyı mı, dereceyi mi, karşılaştırmayı mı bildiriyor?",
+    "observation": "P256 ajan okumasında “çok yüzyıllar önce” miktarı, “çok radikalleştirici bir güç” dereceyi, “yönlerinden çok” karşılaştırmayı destekliyor.",
+    "limit": "Sağ komşu üzerinde anlaşılması üç konumdaki işlevi tek başına çözmedi. Kaynak uyuşmazlıkları ölçümde korunuyor.",
+    "transfer": "Komşunun türü yanında bütün öbeğin kapsamına ve karşılaştırmanın iki tarafına bak."
+  },
+  {
+    "id": "D10",
+    "title": "Görülmeyen biçim ve kök sınırı",
+    "layer": "A1",
+    "phases": [
+      259,
+      260,
+      261,
+      262
+    ],
+    "positions": [
+      "3.189.10/1",
+      "3.131.114/13",
+      "3.158.12/14"
+    ],
+    "question": "Doğru kök ve önceki ekler adaylar arasında mı?",
+    "observation": "“Yarışmalarda” için yarışma adı ile yarış + ma farklı kök sınırları veriyor. “Yarışmadan” da etkinlik adına bağlanabiliyor. “Yatırmadan” örneğinde çatının sınırı ayrıca önemli.",
+    "limit": "P260’taki 767 eksik yoldan 392’sinde aday yok, 375’inde başka yollar var. Bunlar doğrudan yeni sözlük maddesi veya A3 hatası sayılmıyor.",
+    "transfer": "Ön sözlük için bilinmeyen kökü, eksik ek yolunu ve alternatif temsili ayrı sınıflandır."
+  },
+  {
+    "id": "D11",
+    "title": "Zarf-fiilden sonra yönelme",
+    "layer": "A1",
+    "phases": [
+      260,
+      262
+    ],
+    "positions": [
+      "1.18.31/7",
+      "3.308.18/3",
+      "3.363.14/16"
+    ],
+    "question": "Kök mevcutken ek zincirinin devamı üretilebiliyor mu?",
+    "observation": "İki “getirinceye” ve bir “sararıncaya” konumunda kökten sonraki zarf-fiil ve yönelme zincirinin tamamı üretilmiyor.",
+    "limit": "Üçü P260’ın içinde. Kökün sözlüğe yeniden yazılması çözüm olarak gösterilemez. P262 bir kural incelemesi, canlı iz kaydı yok.",
+    "transfer": "Daha sonraki ayrı bir mimari çalışmada kök erişimini ve ek geçişini ayrı test et. Donmuş motoru değiştirme."
+  },
+  {
+    "id": "D12",
+    "title": "Atlanan işlem ve zaman sınırı",
+    "layer": "ETİKET",
+    "phases": [
+      267,
+      274,
+      278,
+      279
+    ],
+    "positions": [
+      "2.1.1921/2",
+      "2.1.4977/4",
+      "2.1.2067/5",
+      "2.1.4581/3",
+      "2.1.3614/19",
+      "2.1.6418/10"
+    ],
+    "question": "Eylem atlanıyor mu, sonraya mı bırakılıyor?",
+    "observation": "“Kaydetmeden kapatmak” atlamayı, “kaydetmeden önce” işlemlerin sırasını destekliyor. “İsteyerek veya istemeden” ile “sertifikayı istemeden önce” farklı okumalara örnek.",
+    "limit": "Zamanı anlamak tek başına VN_MA + CASE_ABL ile CONV_MADAN arasında tam anahtarı belirlemiyor. P279’un 10 zaman kararı açık.",
+    "transfer": "İşlevi, eylemin gerçekleşmesini ve tam yolu ayrı kaydet. Aynı tabanın iki adayını kontrol et."
+  },
+  {
+    "id": "D13",
+    "title": "Yerel yüklem ve kapsam",
+    "layer": "ETİKET",
+    "phases": [
+      267,
+      271,
+      277
+    ],
+    "positions": [
+      "1.9.251/7",
+      "1.9.252/6",
+      "1.9.252/15"
+    ],
+    "question": "“Çiğnemeden” cümlenin hangi eylemine bağlanıyor?",
+    "observation": "“Çiğnemeden yutanlar” ve “çiğnemeden yutanı” öbeklerinde yerel yüklem yutma eylemi. Cümle sonundaki “görmedim” gözlemi olumsuzluyor.",
+    "limit": "Son iki konum aynı cümledeki iki sözcük. Bağımsız iki doğrulama sayılmıyor. Üç kayıt da ajan önerisi.",
+    "transfer": "Yeni biçimde bütün cümlenin son fiiliyle yetinmeden yan öbeği ve nesneyi bul."
+  },
+  {
+    "id": "D14",
+    "title": "Kök değişikliği ve çekimserlik",
+    "layer": "ETİKET",
+    "phases": [
+      267,
+      277
+    ],
+    "positions": [
+      "3.319.54/1",
+      "2.1.2783/7",
+      "2.1.6577/19",
+      "3.273.2/2"
+    ],
+    "question": "Zarf-fiil yorumu kökü de belirliyor mu?",
+    "observation": "B05’te öneri görüşme + den adından görüş + meden fiil yoluna geçiyor. Önceki 47 önerideki gibi aynı kökü korumuyor.",
+    "limit": "B06’da “komut”un görevi, R023’te “bulun” ve “bul + un” ayrımı açık. B07’de yazılım adının eksikliği ayrıca kaydedildi.",
+    "transfer": "Kök ve çatı belirsizse hedef önerme. Aday eksikliğini seçiciye yükleme."
+  },
+  {
+    "id": "D15",
+    "title": "“Önce” ve sol tümleç",
+    "layer": "ETİKET",
+    "phases": [
+      279,
+      280,
+      281,
+      282
+    ],
+    "positions": [
+      "3.319.37/1",
+      "3.319.50/6",
+      "3.321.36/64"
+    ],
+    "question": "Zaman dayanağı ile işlem sırası farklı hedefler alıyor mu?",
+    "observation": "“Seyahatten önce” ile “önce şehir turları … daha sonra” ayrılıyor. P282’de 449 konumun her birinde adaylar arasında hem edat hem zarf var. Kaynak ve P21 her konumu zarf hedefiyle gösteriyor.",
+    "limit": "“Belediye tarafından önce mühürlendiğini” örneğinde soldaki ayrılma biçimi yapanı bildiriyor. 449 etiketi topluca hatalı saymak için dayanak yok.",
+    "transfer": "Yeni tanıkta sol öbeğin hangi sözcüğe bağlı olduğunu sor. Bu konumlar artık önceden görülmüş."
+  }
+]

@@ -1,0 +1,92 @@
+"""Karşı örnekler ve maskeleme denetimleri yalnız kullanıcı koşusunda çalışır."""
+import json
+from .bag import classify,evaluate
+from .olcum import compare,unique
+from .hazirla import require
+
+
+def tests():
+    passed=[]
+    def check(label,ok):
+        require(ok and label not in passed,label)
+        passed.append(label)
+    def key(r,p,*ts,end=None):
+        return json.dumps([r,p,[[t,"-"]for t in ts],end or p],ensure_ascii=False)
+    def w(raw,*keys,group=0,complete=True):
+        return dict(raw=raw,keys=list(keys),word=bool(keys),complete=complete,group=group)
+    def pick(seq,i=1,m="both"):
+        return classify(seq,i,m)["paths"]
+    loc=w("eve",key("ev","NOUN","CASE_DAT"))
+    obj=w("işi",key("iş","NOUN","CASE_ACC"))
+    noun=w("iş",key("iş","NOUN"))
+    det=w("bir",key("bir","DET"))
+    end=w("geldi",key("gel","VERB","TAM_PAST","AGR_3_SING"))
+    neg=w("gelmedi",key("gel","VERB","POLARITY_NEG","TAM_PAST","AGR_3_SING"))
+    no=w("git",key("git","VERB","TAM_IMP","AGR_2_SING"))
+    number=w("beş",key("beş","NUM"))
+    v=key("gel","VERB","TAM_AOR","CONV_KEN",end="ADV")
+    n=key("gelir","NOUN","CONV_KEN",end="ADV")
+    a=key("gelir","NOUN","COP_WHILE",end="ADV")
+    mov=w("gelirken",v,n,a)
+    check("Hareket ve yön",pick([loc,mov])==[v])
+    check("Sol kapalı",not pick([loc,mov],1,"right"))
+    check("Sağ kapalı",pick([loc,mov],1,"left")==[v])
+    check("Ad ve belirleyici",pick([det,mov])==[n,a])
+    check("Ad seçerken iki gösterim",pick([number,w("gelirken",n,a)])==[n,a])
+    check("Tek başına belirsiz",not pick([mov],0))
+    check("Yalın ad ve yargı",pick([noun,mov,end])==[v])
+    check("Yargı yok",not pick([noun,mov]))
+    check("Emir güçlü yargı sayılmaz",not pick([noun,mov,no]))
+    check("Virgül engeli",not pick([noun,mov,w(","),end]))
+    check("Sınır aşılmaz",not pick([dict(loc,group=2),mov]))
+    check("Eksik arama",not pick([loc,dict(mov,complete=False)]))
+    check("Yan sözcük eksik",not pick([dict(loc,complete=False),mov]))
+    check("Sayı ve zaman",pick([number,w("x",a)])==[a])
+    check("Sıfat başı yargı",pick([w("x",a),end],0)==[a])
+    check("Fiil tek rakip",pick([w("x",v),end],0)==[v])
+    do=key("et","VERB","TAM_AOR","CONV_KEN",end="ADV")
+    check("Yardımcı eylem",pick([noun,w("ederken",do)])==[do])
+    read=key("oku","VERB","TAM_AOR","CONV_KEN",end="ADV")
+    check("Nesne",pick([obj,w("okurken",read)])==[read])
+    check("Aynı yazım farklı aday",not pick([obj,w("okurken",n)]))
+    abl=key("yap","VERB","VN_MA","CASE_ABL",end="NOUN")
+    ger=key("yap","VERB","CONV_MADAN",end="ADV")
+    clause=w("yapmadan",abl,ger)
+    before=w("önce",key("önce","ADV"))
+    after=w("sonra",key("sonra","ADV"))
+    check("Önce",pick([obj,clause,before,end])==[abl])
+    check("Önce sol kapalı",pick([obj,clause,before],1,"right")==[abl])
+    check("Önce sağ kapalı",not pick([obj,clause,before],1,"left"))
+    check("Ayrılma rakibi",not pick([obj,clause,after,neg]))
+    check("Olumsuz yüklem",pick([clause,neg],0)==[ger])
+    check("Nesne ve yargı",pick([obj,clause,end])==[ger])
+    check("Yargısız",not pick([obj,clause,noun]))
+    check("Nesne gizli",not pick([obj,clause,end],1,"right"))
+    check("Ad öbeği",not pick([det,clause,neg]))
+    check("Aday ekleme",not pick([obj,w("x",ger),before]))
+    check("Diğer bağlaç",not pick([obj,clause,w("ama",key("ama","CONJ")),end]))
+    opt=key("dene","VERB","TAM_OPT","AGR_1_SING")
+    cop=key("deney","NOUN","CASE_DAT","COP_PRESENT","AGR_1_SING",end="VERB")
+    desire=w("deneyeyim",cop,opt)
+    ques=w("nasıl",key("nasıl","ADV"))
+    purpose=w("diye",key("diye","POSTP"))
+    check("Amaç",pick([desire,purpose],0)==[opt])
+    check("Soru",pick([ques,desire,w("?")])==[opt])
+    check("Soruda sol bağlam gerekli",not pick([ques,desire,w("?")],1,"right"))
+    check("Soruda sağ bağlam gerekli",not pick([ques,desire,w("?")],1,"left"))
+    check("İstek ve nesne",pick([obj,desire])==[opt])
+    check("İstek ve belirleyici",not pick([det,desire]))
+    check("Salt kişi yetersiz",not pick([w("ben",key("ben","PRON")),desire]))
+    check("Aday yok",not pick([obj,w("x")]))
+    check("Kapsam dışı",not pick([noun,end]))
+    check("Tüm görünümler",set(evaluate([obj,desire],1))=={"left","right","both"})
+    q=dict(baseline=dict(paths=[opt]),source=cop,preferred=[opt])
+    def score(values):
+        return compare(q,dict(paths=values))["state"]
+    check("Yalnız eski destek",score([opt])=="P484")
+    check("Yalnız kaynak",score([cop])=="kaynak")
+    check("İki destek",score([cop,opt])=="ikisi")
+    check("Başka yol",score([a])=="başka")
+    check("Erteleme",score([])=="ertele")
+    check("Çift görev tek adres",len(unique([dict(position="x"),dict(position="x")]))==1)
+    return passed

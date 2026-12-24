@@ -1,0 +1,167 @@
+{
+  "source": {
+    "P181D": {
+      "correct": 19519,
+      "words": 23478,
+      "bpe": 3691,
+      "wrong": 155,
+      "partial_morph": 2,
+      "split": 110,
+      "unknown": 3
+    },
+    "P184": {
+      "correct": 19522,
+      "words": 23478,
+      "bpe": 3687,
+      "wrong": 156,
+      "partial_morph": 2,
+      "split": 110,
+      "unknown": 3
+    },
+    "P185": {
+      "correct": 19522,
+      "words": 23478,
+      "bpe": 3688,
+      "wrong": 155,
+      "partial_morph": 2,
+      "split": 110,
+      "unknown": 3
+    }
+  },
+  "cohorts": {
+    "supported_poss": {
+      "total": 118,
+      "accepted": 3
+    },
+    "suspect": {
+      "total": 53,
+      "accepted": 0
+    },
+    "open_reading": {
+      "total": 25,
+      "accepted": 0
+    },
+    "supported_acc": {
+      "total": 18,
+      "accepted": 0
+    }
+  },
+  "target_withheld": true,
+  "gains_retained": 3,
+  "calib_retained": 4,
+  "calib_total": 4,
+  "pilot_criterion_met": true,
+  "decisions": [
+    {
+      "id": "3.194.53",
+      "unit": 6,
+      "token": 3,
+      "word": "cüzdanları",
+      "text": "ONLARIN elektronik nüfus cüzdanları var İlk doğduğunda kulağına takılan etikette 5 rakamlı bir numara yazılıyor .",
+      "P184_outcome": "wrong",
+      "key": "[\"cüzdan\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+      "reference": "[\"cüzdan\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]",
+      "witness": {
+        "owner": "ONLARIN",
+        "owner_index": 0,
+        "owner_type": "pronoun",
+        "frame": "existential",
+        "modifier": "elektronik",
+        "compound_left": "nüfus",
+        "key": "[\"cüzdan\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "singular_id": 224054,
+        "rival": "[\"cüzdan\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]",
+        "plural_id": 224134
+      },
+      "veto": true,
+      "P185_reason": "P185_PLURAL_OWNER_CONFLICT",
+      "P184_ids": [
+        130652,
+        222970,
+        224054
+      ],
+      "P185_ids": [
+        107,
+        334,
+        326,
+        344
+      ],
+      "kept_suffix_id": null
+    },
+    {
+      "id": "3.194.58",
+      "unit": 10,
+      "token": 5,
+      "word": "cüzdanı",
+      "text": "Hayvan öldüğünde ise , nüfus cüzdanı niteliği taşıyan numarası 15 yıl boyunca kayıtlarda saklanıyor .",
+      "P184_outcome": "correct",
+      "key": "[\"cüzdan\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+      "reference": "[\"cüzdan\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+      "witness": null,
+      "veto": false,
+      "P185_reason": "P184_P180_BPE/linked_pair",
+      "P184_ids": [
+        130652,
+        224054
+      ],
+      "P185_ids": [
+        130652,
+        224054
+      ],
+      "kept_suffix_id": 224054
+    },
+    {
+      "id": "3.248.10",
+      "unit": 10,
+      "token": 5,
+      "word": "komutanları",
+      "text": "[Kaynak metin yerel arşivde]",
+      "P184_outcome": "correct",
+      "key": "[\"komutan\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+      "reference": "[\"komutan\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+      "witness": null,
+      "veto": false,
+      "P185_reason": "P184_P180_BPE/linked_pair",
+      "P184_ids": [
+        21536,
+        222970,
+        224054
+      ],
+      "P185_ids": [
+        21536,
+        222970,
+        224054
+      ],
+      "kept_suffix_id": 224054
+    },
+    {
+      "id": "3.248.18",
+      "unit": 26,
+      "token": 13,
+      "word": "bayrakları",
+      "text": "[Kaynak metin yerel arşivde]",
+      "P184_outcome": "correct",
+      "key": "[\"bayrak\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+      "reference": "[\"bayrak\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+      "witness": null,
+      "veto": false,
+      "P185_reason": "P184_P180_BPE/linked_pair",
+      "P184_ids": [
+        70586,
+        222970,
+        224054
+      ],
+      "P185_ids": [
+        70586,
+        222970,
+        224054
+      ],
+      "kept_suffix_id": 224054
+    }
+  ],
+  "synthetic_count": 12,
+  "a1": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "a3": "P181C:P21:66f32acc629b41b43dbc90b20c92fa09c587fcff06f368c90c9bbebe6173112b:90af1a6da18ec6e570263106f5c5e0d17b7d6bbbd2474511266991d1c76f71c6:294cac0e56c43242fbd0f9faf446f0a87a74d5300ac05a12d2fe540cd6649e81:0fbc653fe42f2689968f9694a69ed149caca489f18bd375d2351c61f749b9ae8:ce380cab054137985c3ec75ba67c2cf0d253d1c162379ee057ce1c12ec7d79b8:540ec3b4348f9fceaeb3e1f7f738ac2974da6d9527da5f017edefa4b77427f41:isaret",
+  "parent_gate": "P184:09fcd83d85a181643c27c6c306255d66dd1e88560d93d842b28789e6a20490ee",
+  "gate": "P185:68e221038b5d1375b4b2670d79c2df849fe80a632a2a53e0f7685546869f76ea:P184:09fcd83d85a181643c27c6c306255d66dd1e88560d93d842b28789e6a20490ee"
+}

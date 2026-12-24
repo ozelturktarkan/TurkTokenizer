@@ -1,0 +1,114 @@
+P131 — OLAY VE SAHİPLİK PİLOTU
+25 Kasım 2026 | PLAN_ONLY | Eğitim başlatılmadı
+
+1. Amaç ve durum
+P131-OLAY-SAHIPLIK-PILOT-v1 · 25 Kasım 2026 · PLAN_ONLY. Bu paket yalnız deney tasarımıdır. Eğitim, model çıkarımı, veri seti üretimi ve otomatik devam yetkisi yoktur. Örnek promptlara yalnız yerel tokenizer uygulanmıştır.
+
+Hipotez: Aynı küçük model ve örnek bütçesinde, bütün görünür cümleleri kaynak aralıklarına bağlı olay kayıtlarıyla sunmak ve açık sahibin belirtilmediğini net ifade etmek, olayları karıştırmayı ve kişi uydurmayı azaltır.
+
+P130 hata incelemesinde 35 sorunun 83 cümlesi ve 308 sözcük görünümünde göreve uygun aday/bağlantılar bulundu. Hatalar: 13 sahip belirtilmemiş, 15 açık sahiplik, 7 açık özne sorusu. Bu 35 soru ve eşlenmiş 35 doğru kontrol tasarım/regresyon verisidir; yeni pilot başarı hesabına girmez.
+
+
+2. Sabit kalan sözleşme
+P21 seçimi, lock.json, 345.127 ID, aday motoru, kök/ek temsili, sözlük, morfotaktik kurallar, ham metin sınırları, korunmuş aralıklar, BPE ve A2/A3 bileşenleri değişmez. Eski deneyler, makbuzlar ve mevcut kapalı TEST korunur.
+
+Yan bilgi kaynağı P130 hattındaki mevcut donmuş P128 koşullu G0 / P119 adaylarıdır. Pilot tüketen Qwen modeline verilen sunumu değiştirir; sonuç P21'in yeniden ölçülmüş başarısı diye sunulmaz. A3 skoru veya A2 kapısı değişmediği için bu tasarımda yeni A2 kalibrasyonu yoktur.
+
+Temsil değişikliği açıktır: P130'un öğrenilmiş embedding adaptörü yerine metinsel olay kanıtı kullanılır. Native/model/tokenizer kaynakları makbuzlarla sabitlenir; üretim uygulamasında tam bütünlük kontrolü yapılır. Bu planda yalnız kaynak kimlikleri kaydedilir.
+
+
+3. Dört karşılaştırma koşulu
+Kol | Girdi | Ayırdığı soru
+P — Yalnız metin | Ortak görev yönergesi + ham bağlam + soru + seçenekler. | Pratik referans.
+E — Olay kanıtı, örtük yokluk | P girdisi + her cümlenin yüklem/özne/nesne/açık sahip kaynak aralıkları. Analiz tam ve sahip yoksa sahip=—; çözülemediyse sahip=ÇÖZÜLEMEDİ. | Olay tablosunun katkısı; ek token/format etkisiyle birlikte yorumlanır.
+N — Olay kanıtı, açık yokluk | E ile aynı. Yalnız analiz tam ve açık sahip yokken — yerine açık sahip belirtilmemiş yazılır. | Aynı yokluk bilgisinin açık ifade edilmesi; yeni gold bilgisi eklenmez.
+X — Bozulmuş ilişki kontrolü | N tablosunda özne sütunu bir satır, sahip+durum sütunu iki satır döngüsel kaydırılır. Yüklem/nesne satırı sabit; değer-kaynak paketi birlikte taşınır. | Doğru olay-rol bağının katkısı. Sütun değer/status çokluğu korunur; çelişen kaynakları model fark edebilir, bu kontrol her alternatif açıklamayı elemez.
+Bütün kollar aynı görev yönergesi, ham bağlam, soru, seçenekler ve cevap hedeflerini kullanır. N ile E arasında yalnız tamamlanmış analizdeki boş sahip alanının açık söze çevrilmesi değişir. Bu, bilginin ifade biçimini sınar; gold bilgi eklenmez.
+
+X'te özne ve sahip sütunları ayrı döngülerle kayar. Kaynak atıfları değerle birlikte korunur; yanlış olay satırındaki ilişkinin kaynakla çelişmesi görünürdür. Değer ve durum sayıları korunur. Model bu çelişkileri görüp yan bilgiyi yok sayabilir; kontrol her açıklamayı elemez.
+
+P ile kanıt kollarının aktif token sayıları farklıdır. Örnek/adım/LoRA kapasitesi eşit tutulur; aynı hesap maliyeti iddiası kurulmaz. N−E ifadenin etkisini, N−X doğru ilişki bağının etkisini, N−P pratik kazancı ölçer.
+
+
+4. Açık sahip yok ile analiz belirsiz ayrımı
+Alanlar: cümle kimliği; yüklem, özne, nesne ve açık tamlayanın ham metni ve kaynak aralığı. Atıf biçimi C1:başlangıç-bitiş; sıfır tabanlı Unicode kod noktası [başlangıç,bitiş). Bütün görünür cümleler aynı biçimde, metin sırasıyla sunulur.
+
+Yalnız G0_CONSENSUS, tamamlanmış aday üretimi ve tarama, tam özne/nesne/yüklem ve possessor=null birlikteyse açık sahip belirtilmemiş yazılabilir. Bu ifade gerçek dünyada nesnenin sahibi olmadığı anlamına gelmez; mevcut görevde sahip kimliğinin açık verilmediğini anlatır.
+
+Koşullar sağlanmıyorsa E ve N aynı ÇÖZÜLEMEDİ alanını taşır. Null tek başına yokluk kanıtı sayılamaz. Aralık uyuşmazlığı, kapsam dışı veya belirsiz analiz gold ile düzeltilmez; belirsiz sayılır ve bütün kollarda değerlendirmede kalır.
+
+Kanıt üreticisi soru, seçenek, cevap, hedef cümle kimliği veya üreticinin rol etiketlerini alamaz. Nominal kökleri üretici kimlikleriyle değiştiremez. Soruyu doğru olaya bağlamak tüketen modelin görevidir. Görev yönergesi bütün kollarda 'Yalnız verilen bağlama göre cevapla; sahibin kimliği açıkça belirtilmiyorsa Belirtilmedi seç' der.
+
+
+5. Küçük veri tasarımı
+Bölüm | Aile | Bağlam | Soru
+Eğitim | 64 | 256 | 512
+Geliştirme / teknik kontrol | 16 | 64 | 128
+Pilot değerlendirmesi | 64 | 256 | 512
+Toplam (planlanan) | 144 | 576 | 1.152
+Her aile üç cümle içerir. En az iki olay aynı fiili kullanır; nesneleri ayrıdır. Böylece fiili bulmak tek başına soruyu çözmez. Kişiler farklı cümlelerde özne ve tamlayan rollerini değiştirir; özne kişiler farklıdır. Ana kapsam olumlu etkin geçmiş, açık özne, ACC nesne ve isteğe bağlı GEN tamlayandır; olumsuzluk, örtük özne ve yan cümle eklenmez.
+
+Bir ailede dört varyant: açık sahip / sahip çıkarılmış × sıra A / sıra B. Sahip çıkarılırken nesne POSS3+ACC'den yalın ACC'ye çevrilir. Sıra B üç cümlenin +1 döngüsel kaydırmasıdır; hedefin yeri değişir. Her bağlamda bir sahiplik ve bir özne sorusu vardır. Sahiplik cevabı karşıt çiftte değişir, özne cevabı aynı kalır.
+
+Değerlendirmede 128 açık sahiplik, 128 sahip belirtilmemiş ve 256 özne sorusu planlanır. Dört seçenek üç bağlam kişisi + Belirtilmedi olur. Seçenek sırası kollar ve aile varyantları arasında korunur; cevap harfi dağılımı dengelenir.
+
+Referanslar ajan tasarımıdır; metin-soru-cevap tutarlılığı model çıktısı görülmeden incelenir. Gerçek insan incelemesi varsa ayrıca kaydedilir; yoksa bağımsız insan gold iddiası yapılmaz. Native analiz başarısızlığı örnek çıkarma gerekçesi değildir.
+
+
+6. Ayrım ve sızıntı denetimi
+Ailenin bütün varyantları ve iki soru rolü tek bölümde kalır. Normalize tam bağlam, sırasız olay imzası ve türev ailelerin bölümler arası örtüşmesi denetlenir; tam/aile örtüşmesi sıfır olmalıdır. Aynı denetim eski P129 bağlamlarına uygulanır. Tek cümle, sözcük ve şablon paylaşımı ayrıca raporlanır.
+
+Bu yeni değerlendirme, mevcut kapalı TEST değildir. Sentetik görev ilkeleri ve şablonları tasarımda bilindiğinden sonuç geliştirme pilotu olarak adlandırılır; yeni bağımsız doğal Türkçe sonucu sayılmaz.
+
+16 geliştirme ailesi veri/arayüz/yönerge/uzunluk denetimindedir. Öğrenme oranı, tohum veya checkpoint taraması yapılmaz. Gerekli plan revizyonları eğitimden önce sürümlenir. Dört sabit eğitim tamamlanmadan pilot değerlendirme model/ayar seçiminde kullanılmaz.
+
+Soru ve cevap değişirken aynı bağlamın kanıtının byte düzeyinde değişmediği sınanmalı. Gold hedef bilgisi renderer'a erişememeli. Kaynak aralıkları, alan çoklukları, X kaydırmaları, bilinmeyen-yokluk ayrımı ve tüm kollardaki ortak hedefler doğrulanmalı.
+
+
+7. İleride yetkilendirilirse eğitim bütçesi
+Ayar | Sabit öneri
+Başlangıç | Yerel Qwen3-0.6B-Base; göreve eğitilmemiş aynı snapshot. P129/P130 görev checkpoint'i yüklenmez.
+Eğitilen parça | Yalnız q_proj/v_proj LoRA: rank 8, alpha 16, dropout 0, FP32. Beklenen aktif parametre 1.146.880; uygulamada doğrulanacak.
+Donmuş parça | BF16 taban model; tokenizer ve BPE. Yeni embedding adaptörü ve yardımcı baş yok.
+Koşu | 4 kol × tek sabit tohum 13111 × 3 epoch
+Örnek / adım | Her kol: 512 soru × 3 = 1.536 gösterim, efektif batch 16 / microbatch 2 → 96 adım
+Toplam | 384 optimizer adımı, 6.144 örnek gösterimi
+Optimizasyon | AdamW; LR 2e-4, weight decay 0,01, clip 1; 5 adım warmup, cosine ile 0,1×LR
+Kayıp / son seçim | Dört seçenek koşullu çapraz entropi; son 96. adım checkpoint'i
+Uzunluk / checkpoint | En çok 512 token; kesme yok. Her 32 adımda kayıt.
+Çalıştırma | Yerel RTX 4070'te sıralı koşular; internet/API/ajan/otomatik devam yok.
+Her kolda aynı başlangıç LoRA hash'i, eğitim sırası, adım ve hedefler korunur. Mümkünse eşlenmiş batch tüm kolların ortak en uzun girdisine maskeli pad edilir. Aktif/padded token ve süre ayrı raporlanır. OOM, NaN veya sözleşme farkında çalışma durur; ayarlar sessizce değiştirilmez.
+
+32 tasarım promptunun yalnız yerel tokenizer ölçümü: P 116–126; E 318–340; N ve X 326–340 token. En uzun 340; bu yalnız örneklerin kontrolüdür. Üretilecek bütün promptlar eğitim öncesi kontrol edilmeli.
+
+Duvar saati ve VRAM henüz ölçülmedi. 384 adım bağlayıcı iş bütçesidir; süre tahmini gelecekteki kısa teknik ölçümden çıkacaktır. Kaynak/veri/model hash'leri ilk koşudan önce dondurulmalı.
+
+
+8. Ölçütler
+Birincil 1: N−E, sahip belirtilmemiş 128 sorudaki doğruluk farkı; aynı zamanda kişi uydurma oranının azalması. Birincil 2: N−X, açık sahiplik / sahip belirtilmemiş / özne doğruluğunun eşit ağırlıklı makro ortalaması.
+
+Her birincil karşılaştırma için 10.000 eşleştirilmiş aile-bootstrap örneği, %97,5 aralık; iki karşılaştırmaya Bonferroni düzeltmesi. Bir aile bütün dört varyantı ve iki soruyu birlikte taşır. Bağımsız örnekleme birimi 512 soru değil 64 ailedir. Tek seed belirsizliği model-tohum popülasyonunu kapsamaz.
+
+İkincil: N−P ve N−E alt grupları; 128 sahiplik karşıt çiftinin ikisinde de doğru cevap; her rol için 128 sıra çiftinin ikisinde de doğru cevap; salt aynı yanlış cevabı tekrar etme ayrıca; başka olayın kişisine yönelen hata. Bu çıktı göstergeleri modelin iç routing mekanizmasını kanıtlamaz.
+
+NLL, düzeltilen/bozulan kararlar, native kapsama/belirsizlik, aktif token, toplam ve p95 gecikme, tepe VRAM raporlanır. Native analiz + kanıt üretimi + model maliyeti birlikte verilir; önbellekten okuma ayrı gösterilir. Tam sözlük perplexity iddiası kurulmaz.
+
+
+9. Sonuçtan önce karar kuralı
+Ayrı doğrulamaya değer sinyal için birlikte: (1) N−E yokluk doğruluğu en az +5 puan ve %97,5 alt sınır >0; (2) N−X makro doğruluk en az +5 puan ve alt sınır >0; (3) N−P makro doğruluk en az +5 puan; (4) N açık sahiplik doğruluğu P ve E'nin her birinden en fazla 2 puan düşük, N özne doğruluğu P'den en fazla 2 puan düşük.
+
+Bunlar önerilen araştırma karar eşikleridir; başarı tahmini veya P21 kabul kotası değildir. Tek seed ve 64 aile küçük/değişken etkileri dışlamak için güç garantisi vermez. Nokta kazanımı olup aralık koşulu geçmezse belirsiz; hiçbiri geçmezse bu pilotta ilerleme sinyali yok diye raporlanır.
+
+Plain tavana yakınsa +5 puanın mümkün olup olmadığı açıkça yazılır; eşik sonuçtan sonra gevşetilmez. N−E kazancı yok, E−P kazancı varsa açık yokluk ifadesinin ek faydası gösterilmedi denir. N−X kazancı var ama N−P yoksa gerçek referans üstünlüğü gösterilmedi denir.
+
+Pozitif sinyal sonraki çalışmayı otomatik açmaz. Kullanıcı isterse ayrı veri ve üç önceden belirlenmiş tohumla doğrulama tasarlanır. Eksik aday/yanlış kenar bulunmayan bu hata grubunda sözlük büyütme veya native/gold aynı ilişkileri tekrar yarıştırma öncelikli değildir.
+
+
+10. Uygulama sırası ve teslim durumu
+Sonraki yetkilendirilen uygulama: (1) sürümlü veri üreticisi ve aile/örtüşme denetimi; (2) soru/cevabı almayan native-to-evidence dönüştürücü; (3) dört girdi renderer'ı ve sözleşme kontrolleri; (4) kaynak/veri/model dondurması; (5) tek sonlu dört koşu; (6) ön kayıtlı rapor.
+
+Şu an teslim edilenler: DENEY-PLANI.html, DENEY-PLANI.txt, protocol.json, tasarim-ornekleri.json, plan-makbuzu.json. Başlatıcı, eğitim betiği, yeni eğitim verisi, model sonucu veya zamanlayıcı oluşturulmadı. Tasarım örnekleri native çıktısı olarak sunulmaz.
+
+Eski P130 ve hata incelemesi dosyaları korunur. Plan V:\TurkTokenizer\Deneyler\P131-PLAN-20261125 altında ayrı kayıttır.
+
+

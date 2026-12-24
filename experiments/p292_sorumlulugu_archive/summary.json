@@ -1,0 +1,201 @@
+{
+  "phase": "P292",
+  "archive_only": true,
+  "agent_draft": true,
+  "development_only": true,
+  "independent_human_review": false,
+  "production_changed": false,
+  "source_changes": 0,
+  "training_applied": false,
+  "a1_contract_id": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "prior_rows": 21353,
+  "combined": 21386,
+  "new_rows": 33,
+  "positions": 52,
+  "reused": [
+    "3.146.46/7",
+    "3.146.47/1",
+    "3.154.13/10",
+    "3.166.15/14",
+    "3.166.15/18",
+    "3.265.31/9",
+    "3.300.10/11",
+    "3.315.14/5",
+    "3.315.15/1",
+    "3.334.33/22",
+    "3.5.88/1",
+    "3.65.39/2",
+    "bio_118@18",
+    "bio_512@48",
+    "bio_527@43",
+    "ess_164@109",
+    "ess_316@86",
+    "news_1458@176",
+    "news_836@76"
+  ],
+  "card_count": 92,
+  "cards": {
+    "D86": 2,
+    "D87": 14,
+    "D88": 21,
+    "D89": 10,
+    "D90": 4,
+    "D91": 7,
+    "D92": 8
+  },
+  "source": {
+    "main": 10,
+    "train": {
+      "sorumluluğu": 8,
+      "sorumluluğunu": 1
+    },
+    "calib": {
+      "sorumluluğu": 1
+    },
+    "dev": {},
+    "train_sorumlulugu_source_P3": 8,
+    "split_counts": {
+      "İç değerlendirme": 2,
+      "İç eğitim": 7,
+      "CALIB": 1
+    },
+    "aligned_context_tokens": 8,
+    "primary_documents": 9
+  },
+  "review": {
+    "by_reading": {
+      "ACC": [
+        "3.146.47/1",
+        "3.300.10/11",
+        "3.334.33/22"
+      ],
+      "P3": [
+        "3.154.13/10",
+        "3.265.31/9",
+        "3.5.88/1",
+        "3.65.39/2",
+        "3.315.14/5",
+        "3.315.15/1"
+      ],
+      "P3_ACC": [
+        "3.166.15/14"
+      ]
+    },
+    "by_split": {
+      "TRAIN": {
+        "ACC": 3,
+        "P3": 5,
+        "P3_ACC": 1
+      },
+      "CALIB": {
+        "P3": 1
+      }
+    },
+    "source_tail_review": [
+      "3.146.47/1",
+      "3.300.10/11",
+      "3.334.33/22"
+    ],
+    "source_unchanged": true
+  },
+  "paths": {
+    "gold_absent": 10,
+    "gap_nearest_only": [
+      "3.300.10/11",
+      "3.334.33/22",
+      "3.5.88/1",
+      "3.65.39/2",
+      "3.315.14/5",
+      "3.315.15/1",
+      "3.166.15/14"
+    ],
+    "recorded_selection": [
+      {
+        "raw": "sorumluluğu",
+        "position": "3.146.47/1",
+        "source": "POSS_3_SING",
+        "agent": "CASE_ACC",
+        "selected": "CASE_ACC"
+      },
+      {
+        "raw": "sorumluluğu",
+        "position": "3.154.13/10",
+        "source": "POSS_3_SING",
+        "agent": "POSS_3_SING",
+        "selected": "POSS_3_SING"
+      },
+      {
+        "raw": "sorumluluğu",
+        "position": "3.265.31/9",
+        "source": "POSS_3_SING",
+        "agent": "POSS_3_SING",
+        "selected": "POSS_3_SING"
+      }
+    ],
+    "a2_measured_here": false
+  },
+  "external_train": {
+    "BOUN": {
+      "sorumluluğu": 1,
+      "sorumluluğunu": 5
+    },
+    "IMST": {},
+    "case_by_form": {
+      "sorumluluğu": {
+        "Nom": 1
+      },
+      "sorumluluğunu": {
+        "Acc": 3,
+        "Nom": 2
+      }
+    },
+    "review_positions": [
+      "ess_164@109",
+      "ess_316@86"
+    ],
+    "typo_excluded": "news_1458@176"
+  },
+  "controls": {
+    "previous": "3.146.46/7",
+    "same_sentence": "3.166.15/18",
+    "anchors": [
+      "3.146.47/0",
+      "3.146.47/2",
+      "3.300.10/10",
+      "3.300.10/12",
+      "3.300.10/13",
+      "3.300.10/14",
+      "3.334.33/18",
+      "3.334.33/20",
+      "3.334.33/21",
+      "3.334.33/23",
+      "3.154.13/5",
+      "3.154.13/9",
+      "3.154.13/11",
+      "3.154.13/12",
+      "3.265.31/8",
+      "3.265.31/10",
+      "3.5.88/4",
+      "3.5.88/5",
+      "3.65.39/1",
+      "3.65.39/4",
+      "3.65.39/5",
+      "3.315.14/3",
+      "3.315.14/6",
+      "3.315.14/8",
+      "3.315.15/2",
+      "3.166.15/13",
+      "3.166.15/18",
+      "3.166.15/20"
+    ],
+    "ud_context": [
+      "ess_164@103",
+      "ess_164@123",
+      "ess_164@126",
+      "ess_164@132",
+      "ess_316@71",
+      "ess_316@100"
+    ]
+  },
+  "next_scope": "P293 · zorunluluğunu, zorunlu ve zorunluluk · BOUN lemma yazımı ve türetim"
+}

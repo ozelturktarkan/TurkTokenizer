@@ -1,0 +1,119 @@
+{
+  "created_at": "2026-09-10T05:52:43.831349+00:00",
+  "status": "BOUNDED_SOURCE_EXPANSION_COMPLETE_CORPUS_PENDING",
+  "candidate_documents": 592,
+  "candidate_words": 56834,
+  "agent_screen_candidates": 547,
+  "blocked_candidates": 45,
+  "new_sources": 12,
+  "new_candidate_documents": 2,
+  "new_candidates_passing_agent_screen": 2,
+  "unextracted_transcript_sources": 6,
+  "panels": {
+    "ordinary_tr": {
+      "pool": 215,
+      "after_agent_screen": 215,
+      "publishers": {
+        "globalvoices": 52,
+        "journo": 34,
+        "wikimedia": 104,
+        "cc_turkey": 25
+      },
+      "capacity_with_p36_order_and_caps": 12,
+      "missing_to12": 0
+    },
+    "chat": {
+      "pool": 68,
+      "after_agent_screen": 54,
+      "publishers": {
+        "document_foundation": 43,
+        "wikimedia": 11
+      },
+      "capacity_with_p36_order_and_caps": 6,
+      "missing_to12": 6
+    },
+    "technical": {
+      "pool": 85,
+      "after_agent_screen": 85,
+      "publishers": {
+        "pardus_gonullu": 33,
+        "ubuntu_tr": 25,
+        "mozilla": 22,
+        "python": 5
+      },
+      "capacity_with_p36_order_and_caps": 12,
+      "missing_to12": 0
+    },
+    "names_brands": {
+      "pool": 103,
+      "after_agent_screen": 101,
+      "publishers": {
+        "globalvoices": 16,
+        "journo": 25,
+        "pardus_gonullu": 18,
+        "wikimedia": 20,
+        "ubuntu_tr": 12,
+        "cc_turkey": 3,
+        "mozilla": 4,
+        "python": 3
+      },
+      "capacity_with_p36_order_and_caps": 12,
+      "missing_to12": 0
+    },
+    "foreign_words": {
+      "pool": 45,
+      "after_agent_screen": 16,
+      "publishers": {
+        "globalvoices": 1,
+        "pardus_gonullu": 1,
+        "ubuntu_tr": 1,
+        "journo": 3,
+        "wikimedia": 10
+      },
+      "capacity_with_p36_order_and_caps": 9,
+      "missing_to12": 3
+    },
+    "code_url": {
+      "pool": 33,
+      "after_agent_screen": 33,
+      "publishers": {
+        "journo": 1,
+        "pardus_gonullu": 10,
+        "ubuntu_tr": 8,
+        "mozilla": 10,
+        "python": 4
+      },
+      "capacity_with_p36_order_and_caps": 11,
+      "missing_to12": 1
+    },
+    "compounds": {
+      "pool": 43,
+      "after_agent_screen": 43,
+      "publishers": {
+        "globalvoices": 7,
+        "journo": 11,
+        "pardus_gonullu": 11,
+        "wikimedia": 12,
+        "ubuntu_tr": 2
+      },
+      "capacity_with_p36_order_and_caps": 12,
+      "missing_to12": 0
+    }
+  },
+  "capacity_total": 74,
+  "capacity_is_not_selection": true,
+  "history_hits": 17,
+  "full_source_history_hits": 1184,
+  "unresolved_overlap_source_ids": [],
+  "pool_pairs": 198,
+  "software_tests": 40,
+  "selected_release": "S06E-P21-Stable-v1.0.0",
+  "canonical_pool": "expanded-candidate-pool.jsonl.gz",
+  "canonical_registry": "reviewed-registry.jsonl.gz",
+  "canonical_new_sources": "expanded-source-documents.jsonl.gz",
+  "final_selected_documents": 0,
+  "human_gold_units": 0,
+  "model_inference": false,
+  "sealed_test_read": false,
+  "independence_proven": false
+}

@@ -1,0 +1,76 @@
+{
+  "phase": "P455",
+  "preparation": "33627eee5ade52aeb6a17445300ef65bfdd7f90102ea733cb9594d754c1ca64b",
+  "a1_contract_id": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "split": "P455 · 12 TRAIN konumu, 10 cümle · K04.1 ve K04.3",
+  "agent_draft": true,
+  "sealed_test_used": false,
+  "applied": false,
+  "production_changed": false,
+  "training_applied": false,
+  "calibration_applied": false,
+  "source_run": "20261218T214534258307Z",
+  "split_counts": {
+    "targets": 12,
+    "traces": 1220,
+    "objects": 10,
+    "other": 2,
+    "stages": {
+      "komsu": {
+        "total": 10,
+        "verdicts": {
+          "uyum": 9,
+          "ertele": 1
+        },
+        "unique": 0,
+        "multiple": 9
+      },
+      "obek": {
+        "total": 10,
+        "verdicts": {
+          "uyum": 10
+        },
+        "unique": 0,
+        "multiple": 10
+      },
+      "ortak": {
+        "total": 10,
+        "verdicts": {
+          "uyum": 10
+        },
+        "unique": 5,
+        "multiple": 5
+      },
+      "tercih": {
+        "total": 10,
+        "verdicts": {
+          "uyum": 10
+        },
+        "unique": 10,
+        "multiple": 0
+      }
+    },
+    "source_kept": 12,
+    "branches": {
+      "K04.1": 10,
+      "K04.3": 6
+    },
+    "governor": 10,
+    "left_supported": 4,
+    "head_supported": 2,
+    "overreach": 0,
+    "previous_matches": 36,
+    "controls": 49,
+    "extra": 13
+  },
+  "finished_utc": "2026-12-18T21:59:41.320397+00:00",
+  "checks": 42,
+  "outputs": {
+    "izler.jsonl": "2b8721fce70bd5943f2c6165c35a52c5226928381c7c2bf26f05da8784e14269",
+    "inceleme.tsv": "ba2a866ad11224a18dc223fe453652746097cb79effc81c823eb408efca3e23b",
+    "karsilastirma.json": "4a1f63afaa40a8f00bfdad049305dcbae2e8dc404020aa138b7eaeb018b5fa3c",
+    "kontroller.json": "b3fd2a7e62be48c7308499372a0e51586b22e0bae3d2e4ebc4a34b8f747789e5",
+    "result.json": "5d327334becd13ac992147e7d79c824177bdeea611fbdd8abe4334a1749477f5",
+    "SONUC.md": "e5609975825c03180be51fd74b898ebe668a94f9e379af5a592da41dfd31318b"
+  }
+}

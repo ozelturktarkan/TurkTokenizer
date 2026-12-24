@@ -1,0 +1,97 @@
+P135 — SF referanslı şık, diziliş, büyük harf ve gösterim pilotu
+25 Kasım 2026 · YALNIZ PLAN · çıkarım/eğitim yetkisi yok
+
+1. Amaç ve mevcut karar
+SF'nin ressam/sahip-yok özne sorularındaki sekiz kaybını ve K'nin ek kaybını açıklamak için, şık düzeni ile cümle dizilişinin etkisini birbirinden; dizilişi de büyük harf ve görünen kaynak/aday notlarından ayıracağız. SF yönergesi ve mevcut P131 N ağırlıkları referanstır. K/U yeniden çalıştırılmayacak; yeni yönerge aranmayacak.
+Bu klasör plan ve tasarım kontrolleridir. Çalışan veri seti, model paketi veya BASLAT.cmd hazırlanmadı. Yeni native çağrısı, model çıkarımı, eğitim ve checkpoint sıfırdır.
+P21'in 345.127 ID'si, kök/ek sözlüğü, null alanları, adayları, kuralları, korunmuş aralıkları, BPE ve kilidi sabit kalır. P132 soru/olay/alan çözücüsü ile P119/P128 kanıt sözleşmeleri korunur. Yalnız yeni deneyin modelde görünen metin sunumu değişken olabilir; kaynak analizinin kendisi değiştirilmez.
+
+2. Dayanak ve ölçülecek sorular
+P134'te yeni 128 tanıda SF/U 120, K 119 doğru. Odak gruptaki 16 ressam/sahip-yok özne sorusunda SF, fiil öndeyken 3/8; özne öndeyken 5/8 doğru. Sekiz SF hatası ve K'nin ek kaybında doğru özne girdide VAR olarak mevcut; yanlış cevapların tamamı Belirtilmedi. Aynı null/bağlama bilgisi korunurken şık değişimi sonucu değiştiriyor.
+Dört eski döndürme, doğru cevabın harfi ile Belirtilmedi'nin harfini birlikte hareket ettiriyordu. Eski doğal diziliş karşıtı da ressam/Ressam, sildi/Sildi, kaynak aralıkları, G0_kök notu ve token konumlarını birlikte değiştiriyordu. P135 bu karışan değişkenleri ayrı tasarım eksenleri yapar; iç öğrenme mekanizmasını kanıtladığını iddia etmez.
+Sorular: (a) doğru cevap sabit yerdeyken yokluk şıkkının ve iki çeldiricinin yerleri ne yapıyor? (b) büyük harfler sabitken yalnız kaynak cümlesinin sırası ne yapıyor? (c) görünen aralık ve aday çokluğu notları bu farkı değiştiriyor mu? (d) bir görünüm iyileşirken sahip-var/yok doğruluğu korunuyor mu?
+
+3. Dört görünüm: iki ayrı gösterim faktörü
+P=1 kaynak aralıkları görünür, P=0 yalnız modeldeki aralık gösterimi kapalı. G=1 mevcut G0_kök notu görünür, G=0 bu not kapalıdır.
+SF    : P=1, G=1 — P134 SF'nin aynısı; donmuş referans.
+P0    : P=0, G=1 — Olay kanıtı ve Alan kanıtı içindeki (Ck:başlangıç-bitiş) kaynak konumları gösterilmez.
+G0    : P=1, G=0 — Yalnız G0_kök=tek/çoklu/uygulanmaz alt alanı gösterilmez.
+P0G0  : P=0, G=0 — Bu iki gösterim alanı kapalıdır.
+Buradaki G0 kol etiketi yalnız “G gösterimi kapalı” demektir; native G0 çözümlemesi değiştirilmez. Raporlarda bu açıklama bulunacak.
+Her görünümde SF yönergesi, seçilen ham olay cümlesi, olay kimliği, rol değerleri, soru çözümlemesi, VAR/YOK/BELİRSİZ durumu, soru ve şıklar korunur. P0 kaynak aralıklarını denetim kaydından silmez; yalnız modele yazmaz. G0 çoklu adayı tekliye çevirmez; aday anahtarları aynen denetim kaydında kalır. Diğer C kimlikleri ve gerçek kaynak aralıkları yeniden numaralanmaz.
+Açık sahip belirtilmemiş kanıtı özne sorularında da bütün görünümlerde yer alır. Sahip sorusunda EXPLICIT_ABSENCE ve YOK alanı korunur; Belirtilmedi cevap şıkkı kaldırılmaz. ANALYSIS_UNKNOWN hiçbir koşulda sahip-yok kabul edilmez. Kanıtı geçersiz kaynaklarda mevcut geri dönüş korunur.
+P/G karşılaştırmaları bir gösterim değişiminin toplam etkisidir: alan silmek aktif uzunluğu ve sonraki token konumlarını da değiştirir. Bunları “yalnız metadata anlamının saf etkisi” diye sunmayacağız; dolgu sözcüğü veya yapay position_ids ile eşitlemeyeceğiz.
+
+4. A bloğu — Şık yerlerini ayrıştırma: 96 SF girdisi
+Kapsam: ressam × sahip-yok × özne sorusu; iki nesne (resim/tahta) × iki eski doğal diziliş (VSO/SVO) = dört sabit bağlam/soru.
+Her bağlam için [ressam, yazar, memur, Belirtilmedi] kümesinin 24 farklı sıralaması kullanılır. 2 nesne × 2 diziliş × 24 sıralama = 96. Yalnız SF görünümü vardır; kaynak ve şık öncesi gövde o blokta birebir aynıdır.
+Ressamın her harfinde Belirtilmedi kalan üç harfin her birine gelir; kalan iki çeldirici iki sırada da görünür. Bu, köşegeni yasak 4×4 yer tablosudur: 12 geçerli ressam/yokluk yer çifti × 2 çeldirici sırası. Her seçenek her harfte 6 kez bulunur. İki farklı seçenek aynı yeri paylaşamayacağı için sınırsız 4×4 bağımsızlık iddiası kurulmaz.
+Ressamın yeri sabitken yokluk konumlarını karşılaştır; diğer çeldiricilerin iki sırasını ayrı göster ve dengeli ortala. Yokluk yeri sabitken ressam konumlarını karşılaştır. Ressam ve yokluk yerleri aynıyken yalnız yazar/memur sırasının değiştiği çiftleri de göster. Tek şık düzenini en iyi diye seçip genel başarı sonucu verme.
+Eski dört döndürme bu 24'ün içindedir. Dolayısıyla bu blok eski 16 odak SF girdisini de aynen içerir. Bütün 24 düzen doğal SF'de ölçülür; 24 düzenin tamamı büyük harf ve yeni gösterimlerle çaprazlanmaz. Böyle yüksek mertebeli etkileşimler bu küçük pilotun kapsamı dışındadır.
+
+5. B bloğu — Diziliş, iki büyük harf ve iki gösterim: 256 girdi
+Yine ressam/sahip-yok özne odağı; iki nesne kullanılır. Bağımsız eksenler:
+- Diziliş: VSO / SVO.
+- Özne yazımı: ressam / Ressam.
+- Fiil yazımı: sildi / Sildi.
+- Şık düzeni: P134'ün R0/R1/R2/R3 döndürmeleri.
+- Kaynak konumu P: görünür / kapalı.
+- G0_kök notu G: görünür / kapalı.
+Toplam 2 nesne × 2 diziliş × 2 özne yazımı × 2 fiil yazımı × 4 şık düzeni × 4 görünüm = 256.
+VSO şablonu: {fiil} {özne} {nesne-belirtme}.
+SVO şablonu: {özne} {fiil} {nesne-belirtme}.
+Nesneler resmi / tahtayı; sorular her koşulda Resmi kim sildi? / Tahtayı kim sildi? olarak sabittir.
+Örnek sabit küçük harf karşıtı: sildi ressam resmi. ↔ ressam sildi resmi.
+Örnek sabit büyük özne karşıtı: sildi Ressam resmi. ↔ Ressam sildi resmi.
+Fiil büyük harfi bunlardan ayrıca çaprazlanır: Sildi ressam resmi., ressam Sildi resmi., Sildi Ressam resmi., Ressam Sildi resmi. de tasarımdadır. Bunlar kontrollü tanı yazımlarıdır; doğal metin başarımı sayılmaz.
+Eski doğal köprü: VSO'da Sildi ressam; SVO'da Ressam sildi. Bu iki hücre eski SF'nin aynısını verir. A ile ortak 16 SF girdisi bir kez çağrılır; aynı sonuç iki analiz bloğuna bağlanır. Tekrarlar bağımsız örnek sayılmaz.
+B'de 16 kaynak cümlesi bulunur: dördü eski, 12'si yeni büyük harf bileşimidir. Cümle gerçek yazımıyla donmuş çözümleyiciye verilecektir; küçük harf analizi büyük harf cümlesine sahte kanıt olarak taşınmaz. Henüz bu native işlemler yapılmadı.
+
+6. Temiz diziliş karşıtının koşulu
+Nesne, özne büyük harfi, fiil büyük harfi, soru ve şık düzeni sabitlenir; önce P0G0 görünümünde SVO/VSO çifti karşılaştırılır. Ham seçili cümle satırı dışında prompt baytları aynı olmalıdır. Rol değerleri aynı yazımda, aynı sırada gösterilir; kaynak aralıkları ve aday notu modele yazılmadığı için dizilişe eşlik etmez.
+Paket hazırlığında ayrıca aktif token sayısı, soru başlangıcı, her şıkkın ve cevap okumasının token konumu karşılaştırılır. Eşitse, aşağı akış uzunluk/konumları sabit kaynak sırası karşıtı elde edilir. Kaynak cümlesindeki sözcüklerin yer değiştirmesi zaten ölçülen sıra müdahalesidir; onu ortadan kaldırmaya çalışmayacağız.
+Bayt/konum eşitliği sağlanmazsa fark görünür biçimde raporlanır; “saf diziliş etkisi” denmez. Örnek atılmaz, dolgu sözcüğü eklenmez, aktif alanın içine maskeli token sokulmaz ve özel position_ids verilmez. Model çıktısından sonra tasarım seçilmez.
+Büyük harf etkisi de diğer eksenler sabitken ölçülür. G notu kapalı çift, kapitalizasyona eşlik eden tek/çoklu yazısını ayırır; P0G0 daha sade denetimdir. Büyük harf token uzunluğunu değiştirirse bu etki ayrıca açıklanır; harf biçimi ile bütün tokenizer etkilerinin ayrıldığı iddia edilmez.
+
+7. C bloğu — Rol ve sahiplik koruma: 448 girdi
+P134'ün 128 tanı kaydından 16 odak ressam/sahip-yok özne kaydı çıkarılır; kalan 112 eski kayıt dört görünümde ölçülür. 112 × 4 = 448. Kaynaklar, sorular, şık düzenleri ve doğal büyük harfler eski haliyle kalır.
+Bu 112 kayıt: 32 sahip-var özne, 16 yazar/sahip-yok özne, 32 sahip-var sorusu ve 32 sahip-yok sorusu. Her görünümde bu dört grup ayrı raporlanır. Özne düzelirken sahip-yok cevabının bozulması toplu ortalamaya gizlenmez.
+Odak 16 kaydın dört görünümü zaten B içindedir. Böylece eski 128 tanının tamamı dört görünümde bulunur. Yeni büyük harf faktörünü yalnız odak grupta genişletiyoruz; yazar veya sahip-var gruplarında kapitalizasyon etkisi ölçtüğümüzü iddia etmiyoruz.
+Eski 288 P133 regresyonu arşiv referansı olarak saklanır; bu pilotta 288 soru ayrıca tekrar çalıştırılmaz. Yeni görünümlerin geniş regresyondan geçtiği söylenemez. Gelecekte yararlı bir görünüm çıkarsa daha geniş regresyon ayrı aşamadır.
+
+8. Sayım ve gelecekteki kesin bütçe
+A 96 + B 256 + C 448 − A/B ortak 16 = 784 benzersiz ana girdi/model çağrısı.
+Eşdeğer sayım: eski 128 tanı × 4 görünüm = 512; 12 yeni büyük harf bağlamı × 4 şık × 4 görünüm = 192; A'nın eski dört döndürme dışındaki 80 SF girdisi = 80. Toplam 784.
+SF 256; P0 176; G0 176; P0G0 176 çağrı. Dört görünümde eşlenmiş 176 şıklı kayıt vardır; kalan 80 yalnız şık ayrıştırması için SF'dir. Kolların ham toplamları bu nedenle doğrudan karşılaştırılmayacak; eşlenmiş 176 kayıt kullanılacak.
+Kategoriler: sahip-yok olayında özne 400; sahip-var olayında özne 128; sahip-var sorusu 128; sahip-yok sorusu 128. Tasarımda 8 anlamsal hücre/16 rol sorusu, 28 kaynak bağlamı, 44 bağlam–rol durumu ve 256 farklı şıklı kamu kaydı vardır. 784 bağımsız soru/aile değildir.
+Başta ve sonda aynı 16 eski DEV sentineli, yalnız SF: 32 ek çağrı, 16 çift. İleride çalıştırma istenirse toplam 816 model çağrısı. Eğitim, yeni checkpoint, otomatik tekrar ve K/U çağrısı 0. Şu an gerçekleşmiş model/native çağrısı 0.
+Sıra: 16 başlangıç sentineli → A'nın 96 girdisi → B'nin daha önce çağrılmamış 240 girdisi → C'nin 448 girdisi → 16 bitiş sentineli. Kesin kimlik/sıra pakette çıktı görülmeden dondurulur.
+
+9. Ölçüm ve etkileşim raporu
+Her satırda dört seçenek skoru, cevap harfi/metni, doğruluk, eşitlik durumu, doğru−en iyi yanlış marjı, özne/sahip-var için doğru−Belirtilmedi marjı; sahip-yok için Belirtilmedi−en iyi diğer marjı kaydedilir. Marj kalibre güven değildir. Kanıt/eşleme hataları ve model tercih hataları ayrılır.
+A: Her nesne/dizilişte 12 yer çiftinin iki çeldirici sırası; aynı cevap metnini koruma, 24/24 doğru blok, en kötü düzen ve bütün kayıp kimlikleri. Doğru harfler değişirken aynı harfi seçmek tutarlılık değildir.
+B: Diğer eksenler sabitken diziliş farkı, özne büyük harfi farkı, fiil büyük harfi farkı; P0−SF ve P0G0−G0 ile konum gösterimi; G0−SF ve P0G0−P0 ile aday notu. Aynı eşlerde diziliş×büyük harf, diziliş×konum, diziliş×aday notu ve P×G etkileşimleri gösterilir. Birleşik eski doğal diziliş farkı ayrıca tutulur.
+C: Her yeni görünüm−SF için düzelen, bozulan, aynı kalan cevap kimlikleri; dört koruma grubunda ayrı paydalar. Eski sekiz SF hatası, K'nin ek kaybı ve doğru karşıtları görünür kalır.
+Yalnız eşlenmiş hücreler karşılaştırılır; döndürmeler, büyük harf varyantları ve yinelenen kaynaklar bağımsız Bernoulli örnekler sayılmaz. Bu küçük tanıda 784 tekrar üzerinden IID güven aralığı/p-değeri veya bağımsız başarı oranı üretilmez.
+
+10. Kaynak, yokluk ve fiziksel girdi sözleşmesi
+Tam bağlam eski iki çeldirici olay ile hedef olaydan oluşur. P132 önce kamu sorusu ve tam bağlamdan rol/olay/alanı hesaplar. Üretecin C3 etiketi, doğru cevap, aile adı veya şık eşlemesi çözücüye verilmez. SF'nin kaynak doğrulaması geçerse hesaplanan olay gösterilir; aksi halde eski geri dönüş kullanılır. D yalnız tanı kaydıdır, cevabı SLM'ye yamanmaz.
+Açık sahip yokluğunun anlamı korunur. Native possessor:null, geçerli NO_OVERT_OWNER durumu ve VAR özne birbirine karıştırılmaz. Belirsiz çözümleme açık yokluğa çevrilmez; lisanslı sıfır morfemler veya diğer sözlük null alanları değiştirilmez.
+Aynı N checkpoint: P131-20261125/models/N.pt; SHA-256 3c522b3b9a37c11b29f68885f874daf3517e35473f73ac99e765faea95947ac5. SF yönergesi birebir eski metindir. P21 lock SHA-256 99ebf5ca4de9cadbabf7e19ca9d0c74a8eed6f9e2091ffbeec96e958d808abda.
+Fiziksel düzen [1,512], sağ dolgu; pad 151643; gerçek aktif token maskesi; position_ids=(mask.cumsum−1).clamp_min(0); son aktif konumdan okuma. BF16 taban/FP32 LoRA, eval/inference_mode, SDPA, TF32 kapalı; mevcut sürümler korunur. Dinamik dolgu, paketleme, KV tekrar kullanımı veya örnek kesme yoktur.
+Boşluklu cevap etiketleri “ A”, “ B”, “ C”, “ D”; ID [362,425,356,422]. Tokenizer, manifest ve modelin gerçek readout buffer'ı ayrı doğrulanır. Toplam genişlik sabitliği aktif uzunluk eşitliği değildir.
+Bütün 784 ana görünüm ve 16 sentinel model yüklenmeden en çok 512 token olmalı. Yeni promptlar henüz üretilmediği için bu kontrol şimdiden geçmiş sayılmaz. Hazırlıkta eşlenmiş token konum farkları kaydedilir. Teknik kısıt sağlanmazsa sonuç görülmeden yeni sürümlü tasarım düzeltmesi yapılır; P21 veya sözlük değiştirilmez.
+
+11. Hazırlık ve çalışma denetimleri
+Bu planda yapılanlar: kaynak özetleri, P21 kilidi, eski soru kimlikleri, faktör kartları, 24 sıralamanın dengesi, A/B kesişimi, 784/816 aritmetiği ve eşlenmiş karşıtların varlığı. Bunlar çalışan veri veya model başarımı doğrulaması değildir.
+Gelecekte veri/kod hazırlığı istenirse: yeni P135 çalışma klasörü; kamu girdi/referans ayrımı; donmuş native önbelleğin doğrulanması ve eksik sorguların listesi; gerçek kanıttan rol/alan; büyük harf ve P/G dönüşümlerinin izinli değişiklikleri; yokluk/belirsizlik ve geçersiz kaynak fikstürleri; token/konum ve 512 sınırı; readout/maske; örtüşme ve makbuz kontrolleri hazırlanır. Native çağrıları bu planın parçası olarak çalıştırılmaz.
+128 eski SF tanı girdisi ve 16 sentinel fiziksel olarak arşivle aynı olmalı. İleride gerçek koşuda bu 144 benzersiz SF girdisinin cevap/logit/olasılık/eşitlik/şekil kayıtları arşivle karşılaştırılır; 16 başlangıç/bitiş çifti tam eşit olmalı. A/B ortak 16 giriş yalnız bir kez çağrılır, bağımsız tekrar testi sayılmaz.
+Teknik sapmada kısmi kayıt korunur ve koşu durur; otomatik yeniden başlatma yoktur. Ağırlık kimliği başlangıç/bitişte aynı kalır. Çalışırken değişen preflight dosyası değişmez hazır-paket özetlerine dahil edilmez.
+Kullanıcı daha sonra paket istediğinde BASLAT.cmd ile kendi başlatacağı düzen korunur. Bu planı yazmak çalıştırma yetkisi değildir; ajan koşuyu başlatmaz veya otomatik izleme döngüsüne girmez.
+
+12. Karar ve sonraki yol
+SF sabit referans kalır. Bu dört görünüm tanı amaçlıdır; sonuçla üretime otomatik aktarım yoktur. En iyi şık düzeni, en iyi büyük harf bileşimi veya tek kazanan örnek seçilerek çözüm ilan edilmez.
+P0G0'da büyük harf ve aşağı akış token konumları sabitken sıra etkisi kalırsa kaynak sıra duyarlılığına destek vardır. Etki yalnız tam SF'de varsa görünür kaynak/aday notu veya bunların etkileşimi katkıda bulunuyor olabilir; alan kaldırmanın uzunluk etkisi ayrıca belirtilir. Büyük harf veya şıkla düzelme tek başına rol kuralının öğrenildiği anlamına gelmez.
+Bir gösterim ancak en az bir eski SF hatasını düzeltip sahip-var özne, sahip-var sorusu ve sahip-yok sorusu koruma gruplarının her birinde SF'ye göre sıfır yeni kayıp üretiyorsa daha geniş regresyon için aday sinyali verir. Diğer özne kayıpları ve en kötü şık sonuçları yine açıkça raporlanır. Bu üretim kabul kotası değildir; daha geniş deneme otomatik başlamaz.
+Sonraki sıralama: istenirse veri/kod hazırlığı → kullanıcının başlatacağı pilot → sonuçların eşlenmiş incelemesi → yararlı aday için ayrıca istenen geniş görülmüş regresyon → örtüşmesi denetlenmiş yeni aileler. Yeni eğitim ayrı kapsamdır.
+Bu örnekler bilinen hatalardan türetilen ajan sentetik tanısıdır; bağımsız insan doğruluğu veya yeni bağımsız değerlendirme iddiası yoktur. Kapalı TEST açılmaz. Eski sonuçlar, makbuzlar ve devam notları korunur.

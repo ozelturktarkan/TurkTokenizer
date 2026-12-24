@@ -1,0 +1,540 @@
+{
+  "stage": "P118",
+  "status": "COMPLETE",
+  "engineering": "PASS",
+  "created_utc": "2026-09-23T10:35:00.633800+00:00",
+  "cache_limit_bytes": 4194304,
+  "entry_limit": 1024,
+  "timing": {
+    "baseline": {
+      "processes": 6,
+      "first_seconds": 6.811869200028013,
+      "warm_seconds": 6.365057799965143,
+      "ready_seconds": 0.39458125008968636,
+      "init_seconds": 0.7484679499757476,
+      "ready_init_first_seconds": 7.999679650005419,
+      "final_native_memory": {
+        "rss_mib": 75.212890625,
+        "peak_rss_mib": 76.501953125,
+        "private_commit_mib": 18.341796875,
+        "peak_private_commit_mib": 19.45703125,
+        "page_faults": 41263.0
+      },
+      "first_native_memory": {
+        "rss_mib": 74.67578125,
+        "peak_rss_mib": 75.375,
+        "private_commit_mib": 17.953125,
+        "peak_private_commit_mib": 18.66796875,
+        "page_faults": 26314.0
+      },
+      "positions": 15940,
+      "serialized_bytes": 77913
+    },
+    "candidate": {
+      "processes": 6,
+      "first_seconds": 6.872517750016414,
+      "warm_seconds": 6.421932399971411,
+      "ready_seconds": 0.39222729997709394,
+      "init_seconds": 0.7509151499834843,
+      "ready_init_first_seconds": 8.023531849961728,
+      "final_native_memory": {
+        "rss_mib": 75.48828125,
+        "peak_rss_mib": 76.640625,
+        "private_commit_mib": 18.56640625,
+        "peak_private_commit_mib": 19.4140625,
+        "page_faults": 38328.0
+      },
+      "first_native_memory": {
+        "rss_mib": 75.0390625,
+        "peak_rss_mib": 75.388671875,
+        "private_commit_mib": 18.25,
+        "peak_private_commit_mib": 18.69140625,
+        "page_faults": 25241.0
+      },
+      "positions": 15940,
+      "serialized_bytes": 77913
+    },
+    "bpe": {
+      "processes": 3,
+      "first_seconds": 0.04961490002460778,
+      "warm_seconds": 0.048588400008156896,
+      "ready_seconds": 0.3901704999152571,
+      "init_seconds": 7.00005330145359e-07,
+      "ready_init_first_seconds": 0.43978599982801825,
+      "final_native_memory": {
+        "rss_mib": 7.3359375,
+        "peak_rss_mib": 7.8046875,
+        "private_commit_mib": 4.51171875,
+        "peak_private_commit_mib": 5.1484375,
+        "page_faults": 2480
+      },
+      "first_native_memory": {
+        "rss_mib": 6.5,
+        "peak_rss_mib": 6.5,
+        "private_commit_mib": 3.3828125,
+        "peak_private_commit_mib": 3.390625,
+        "page_faults": 1713
+      },
+      "positions": 18310,
+      "serialized_bytes": 73240
+    }
+  },
+  "paired_sample_over_baseline": {
+    "first": {
+      "paired_ratios": [
+        1.0112669077602672,
+        1.0036000711814652,
+        1.0197274708984194,
+        0.967465098141796,
+        1.0010216562861185,
+        1.0305430887684834
+      ],
+      "geometric_mean_ratio": 1.0054085840709621,
+      "bootstrap95": [
+        0.9879885260072409,
+        1.0195654811671004
+      ],
+      "local_gain": false
+    },
+    "warm": {
+      "paired_ratios": [
+        1.0127513475690415,
+        1.0214439707161274,
+        1.010033410137133,
+        1.0113640499078,
+        1.0260085849077962,
+        1.00154454614871
+      ],
+      "geometric_mean_ratio": 1.0138265243228597,
+      "bootstrap95": [
+        1.0076649207142319,
+        1.0202912337178838
+      ],
+      "local_gain": false
+    },
+    "ready_init_first": {
+      "paired_ratios": [
+        1.0101169610604168,
+        0.9919540443105495,
+        1.0167654223034512,
+        0.9735372131211869,
+        1.0008490241041659,
+        1.0259105169393887
+      ],
+      "geometric_mean_ratio": 1.0030419548197305,
+      "bootstrap95": [
+        0.9886640860258348,
+        1.016019566579816
+      ],
+      "local_gain": false
+    }
+  },
+  "overhead_gate_passed": true,
+  "robust_local_leading_stage": "TRANSITION",
+  "sampled_majority": false,
+  "warm_attribution_by_process": [
+    {
+      "process": 0,
+      "samples": 30707,
+      "sample_total_ns": 57160800,
+      "residual_fraction": 0.2605404403017453,
+      "stages": {
+        "TRANSITION": {
+          "ns": 18346900,
+          "calls": 30707,
+          "fraction": 0.3209699654308547
+        },
+        "ROW_SURFACE": {
+          "ns": 1193100,
+          "calls": 17768,
+          "fraction": 0.020872695973464334
+        },
+        "CHANGED": {
+          "ns": 4352600,
+          "calls": 17768,
+          "fraction": 0.07614658997074919
+        },
+        "TEXT": {
+          "ns": 3316300,
+          "calls": 17768,
+          "fraction": 0.058017032651747354
+        },
+        "PREFIX": {
+          "ns": 1514200,
+          "calls": 17768,
+          "fraction": 0.026490182082825994
+        },
+        "NEXT_OK": {
+          "ns": 3207400,
+          "calls": 4722,
+          "fraction": 0.05611188086940701
+        },
+        "LICENSE_GUARD": {
+          "ns": 344400,
+          "calls": 4674,
+          "fraction": 0.00602510811605156
+        },
+        "CONTEXT": {
+          "ns": 7713200,
+          "calls": 4460,
+          "fraction": 0.1349386292704091
+        },
+        "LOCAL_CHECK": {
+          "ns": 1943100,
+          "calls": 4460,
+          "fraction": 0.03399357601713062
+        },
+        "STEP_BUILD": {
+          "ns": 336900,
+          "calls": 3618,
+          "fraction": 0.005893899315614897
+        }
+      },
+      "leading_stage": "TRANSITION"
+    },
+    {
+      "process": 1,
+      "samples": 30476,
+      "sample_total_ns": 58215200,
+      "residual_fraction": 0.268211738515027,
+      "stages": {
+        "TRANSITION": {
+          "ns": 18417700,
+          "calls": 30476,
+          "fraction": 0.31637269991342465
+        },
+        "ROW_SURFACE": {
+          "ns": 1306600,
+          "calls": 17558,
+          "fraction": 0.022444310077093268
+        },
+        "CHANGED": {
+          "ns": 4305400,
+          "calls": 17558,
+          "fraction": 0.07395662988360428
+        },
+        "TEXT": {
+          "ns": 3248300,
+          "calls": 17558,
+          "fraction": 0.05579814206598964
+        },
+        "PREFIX": {
+          "ns": 1844000,
+          "calls": 17558,
+          "fraction": 0.03167557613819071
+        },
+        "NEXT_OK": {
+          "ns": 2757800,
+          "calls": 4672,
+          "fraction": 0.04737250752380821
+        },
+        "LICENSE_GUARD": {
+          "ns": 341400,
+          "calls": 4615,
+          "fraction": 0.005864447773090189
+        },
+        "CONTEXT": {
+          "ns": 7766400,
+          "calls": 4404,
+          "fraction": 0.13340845689785485
+        },
+        "LOCAL_CHECK": {
+          "ns": 2277800,
+          "calls": 4404,
+          "fraction": 0.03912723824705575
+        },
+        "STEP_BUILD": {
+          "ns": 335800,
+          "calls": 3571,
+          "fraction": 0.005768252964861411
+        }
+      },
+      "leading_stage": "TRANSITION"
+    },
+    {
+      "process": 2,
+      "samples": 30720,
+      "sample_total_ns": 58830700,
+      "residual_fraction": 0.26399991840994586,
+      "stages": {
+        "TRANSITION": {
+          "ns": 18930400,
+          "calls": 30720,
+          "fraction": 0.32177757531356926
+        },
+        "ROW_SURFACE": {
+          "ns": 1309000,
+          "calls": 17868,
+          "fraction": 0.022250287689930596
+        },
+        "CHANGED": {
+          "ns": 4739400,
+          "calls": 17868,
+          "fraction": 0.08055997973846989
+        },
+        "TEXT": {
+          "ns": 3419100,
+          "calls": 17868,
+          "fraction": 0.0581176154626751
+        },
+        "PREFIX": {
+          "ns": 1527100,
+          "calls": 17868,
+          "fraction": 0.02595753577638886
+        },
+        "NEXT_OK": {
+          "ns": 2842000,
+          "calls": 4772,
+          "fraction": 0.048308111241239696
+        },
+        "LICENSE_GUARD": {
+          "ns": 336700,
+          "calls": 4734,
+          "fraction": 0.005723202341634555
+        },
+        "CONTEXT": {
+          "ns": 7841800,
+          "calls": 4538,
+          "fraction": 0.13329435141856208
+        },
+        "LOCAL_CHECK": {
+          "ns": 2009800,
+          "calls": 4538,
+          "fraction": 0.03416243559910047
+        },
+        "STEP_BUILD": {
+          "ns": 344100,
+          "calls": 3671,
+          "fraction": 0.005848987008483666
+        }
+      },
+      "leading_stage": "TRANSITION"
+    },
+    {
+      "process": 3,
+      "samples": 30567,
+      "sample_total_ns": 57532400,
+      "residual_fraction": 0.2619254541788627,
+      "stages": {
+        "TRANSITION": {
+          "ns": 18955200,
+          "calls": 30567,
+          "fraction": 0.32947000298961976
+        },
+        "ROW_SURFACE": {
+          "ns": 1180100,
+          "calls": 17726,
+          "fraction": 0.02051192023972579
+        },
+        "CHANGED": {
+          "ns": 4592000,
+          "calls": 17726,
+          "fraction": 0.07981589504348854
+        },
+        "TEXT": {
+          "ns": 3169300,
+          "calls": 17726,
+          "fraction": 0.05508722041840772
+        },
+        "PREFIX": {
+          "ns": 1543600,
+          "calls": 17726,
+          "fraction": 0.026830099213660478
+        },
+        "NEXT_OK": {
+          "ns": 2692800,
+          "calls": 4673,
+          "fraction": 0.0468049307868262
+        },
+        "LICENSE_GUARD": {
+          "ns": 324900,
+          "calls": 4610,
+          "fraction": 0.005647252678490729
+        },
+        "CONTEXT": {
+          "ns": 7676000,
+          "calls": 4429,
+          "fraction": 0.13342047263802656
+        },
+        "LOCAL_CHECK": {
+          "ns": 1989200,
+          "calls": 4429,
+          "fraction": 0.03457530017868193
+        },
+        "STEP_BUILD": {
+          "ns": 340100,
+          "calls": 3614,
+          "fraction": 0.0059114516342095936
+        }
+      },
+      "leading_stage": "TRANSITION"
+    },
+    {
+      "process": 4,
+      "samples": 30553,
+      "sample_total_ns": 57694600,
+      "residual_fraction": 0.27119869103867605,
+      "stages": {
+        "TRANSITION": {
+          "ns": 18813900,
+          "calls": 30553,
+          "fraction": 0.3260946431728446
+        },
+        "ROW_SURFACE": {
+          "ns": 1177200,
+          "calls": 17687,
+          "fraction": 0.02040398928149255
+        },
+        "CHANGED": {
+          "ns": 4521900,
+          "calls": 17687,
+          "fraction": 0.07837648584096259
+        },
+        "TEXT": {
+          "ns": 3109000,
+          "calls": 17687,
+          "fraction": 0.05388719221556264
+        },
+        "PREFIX": {
+          "ns": 1474600,
+          "calls": 17687,
+          "fraction": 0.025558717800279403
+        },
+        "NEXT_OK": {
+          "ns": 2725600,
+          "calls": 4703,
+          "fraction": 0.047241856256911394
+        },
+        "LICENSE_GUARD": {
+          "ns": 343500,
+          "calls": 4652,
+          "fraction": 0.005953763437132765
+        },
+        "CONTEXT": {
+          "ns": 7805800,
+          "calls": 4441,
+          "fraction": 0.1352951576057378
+        },
+        "LOCAL_CHECK": {
+          "ns": 1735500,
+          "calls": 4441,
+          "fraction": 0.03008080478935637
+        },
+        "STEP_BUILD": {
+          "ns": 340900,
+          "calls": 3621,
+          "fraction": 0.005908698561043841
+        }
+      },
+      "leading_stage": "TRANSITION"
+    },
+    {
+      "process": 5,
+      "samples": 30580,
+      "sample_total_ns": 56692100,
+      "residual_fraction": 0.2663034179365379,
+      "stages": {
+        "TRANSITION": {
+          "ns": 17888800,
+          "calls": 30580,
+          "fraction": 0.31554308272228404
+        },
+        "ROW_SURFACE": {
+          "ns": 1182700,
+          "calls": 17547,
+          "fraction": 0.0208618131979588
+        },
+        "CHANGED": {
+          "ns": 4577500,
+          "calls": 17547,
+          "fraction": 0.08074317232912522
+        },
+        "TEXT": {
+          "ns": 3610800,
+          "calls": 17547,
+          "fraction": 0.06369141379486737
+        },
+        "PREFIX": {
+          "ns": 1460800,
+          "calls": 17547,
+          "fraction": 0.025767258577473758
+        },
+        "NEXT_OK": {
+          "ns": 2824300,
+          "calls": 4662,
+          "fraction": 0.04981822864208593
+        },
+        "LICENSE_GUARD": {
+          "ns": 441800,
+          "calls": 4609,
+          "fraction": 0.007792972918625346
+        },
+        "CONTEXT": {
+          "ns": 7374100,
+          "calls": 4397,
+          "fraction": 0.13007279673887542
+        },
+        "LOCAL_CHECK": {
+          "ns": 1835400,
+          "calls": 4397,
+          "fraction": 0.03237488115628103
+        },
+        "STEP_BUILD": {
+          "ns": 398600,
+          "calls": 3535,
+          "fraction": 0.007030961985885159
+        }
+      },
+      "leading_stage": "TRANSITION"
+    }
+  ],
+  "sample_validation_passes": 28,
+  "paired_final_native_memory_delta": {
+    "rss_mib": 0.177734375,
+    "peak_rss_mib": 0.10546875,
+    "private_commit_mib": 0.025390625,
+    "peak_private_commit_mib": -0.08203125,
+    "page_faults": -2521.0
+  },
+  "executable_bytes": {
+    "baseline": 1392640,
+    "candidate": 1401344,
+    "profile": 1417728,
+    "baseline_profile": 1408512,
+    "oracle": 1397760,
+    "suffix_oracle": 1390592
+  },
+  "behavior_validation": {
+    "encode_only_wire_checks": 2084,
+    "encode_only_id_checks": 2084,
+    "exact_full_audits": 484,
+    "exact_physical_id_documents": 2084,
+    "exact_wire_documents": 2084,
+    "utf8_roundtrips": 2084,
+    "exact_unfuse_documents": 2084,
+    "full_smoke_analysis_checks": 48,
+    "extra_cache_audits": 56
+  },
+  "raw_output_stats_cases": 396,
+  "timing_cache_equalities": 24,
+  "diagnostic_work_cache_equalities": 4,
+  "source_scope": {
+    "status": "PASS",
+    "modified_files": [
+      "engine/lib.rs",
+      "engine/rules.rs",
+      "engine/search.rs",
+      "main.rs"
+    ],
+    "new_files": [
+      "engine/rule_sample.rs"
+    ],
+    "all_other_sources_identical": true,
+    "original_possible_preserved": true
+  },
+  "public_default_changed": false,
+  "bpe_overall_superiority_demonstrated": false,
+  "closed_test_used": false,
+  "new_independent_accuracy_claim": false,
+  "next_action": "Review diagnostic and choose one evidence-backed behavior-preserving optimization under latest explicit user authorization; keep automatic loop disabled."
+}

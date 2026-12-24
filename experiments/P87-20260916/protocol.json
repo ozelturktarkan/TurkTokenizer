@@ -1,0 +1,19 @@
+{
+  "stage": "P87",
+  "objective": "Reduce repeated Unicode/context preparation and temporary strings in feature CRC32 generation, with exactly identical full CRC feature sets, bucket order and f32 arithmetic",
+  "baseline": "P86 fast.exe",
+  "mutations": [
+    "features.rs: prepared per-word context and incremental CRC prefixes",
+    "ranking.rs: reuse parsed canonical path and prepared context"
+  ],
+  "unchanged": [
+    "Candidates and search limits",
+    "gate and scoring/evidence arithmetic",
+    "weights-f32.bin",
+    "P85 wire and BPE"
+  ],
+  "validation": "Independent old features.rs oracle; full candidate/score audit on 84 panel and 400 development comments, P82 IDs/P85 wires on 2084 docs; no-cache and cached runs",
+  "benchmark": "Only after equality checks; current baseline vs new implementation first and warm on same fixed 14; broader flow if useful; serial processes",
+  "quality": "No new learning or quality claim; exact preservation only",
+  "created_utc": "2026-09-16T21:01:04.176777+00:00"
+}

@@ -1,0 +1,158 @@
+{
+  "stage": "P91",
+  "status": "COMPLETE",
+  "engineering": "PASS",
+  "created_utc": "2026-09-16T22:32:40.839959+00:00",
+  "validation": {
+    "exact_full_audits": 484,
+    "exact_physical_id_documents": 2084,
+    "exact_wire_documents": 2084,
+    "utf8_roundtrips": 2084,
+    "exact_unfuse_documents": 2084,
+    "full_smoke_analysis_checks": 48,
+    "extra_cache_audits": 56
+  },
+  "cache_validation": {
+    "exact_cross_context_audits": 444,
+    "clear_then_audit": 6,
+    "entry_limit_id_checks": 1100
+  },
+  "source_changes": [
+    "runtime.rs"
+  ],
+  "benchmark": {
+    "baseline": {
+      "early_warm_total_seconds": 0.1267746000085026,
+      "steady_warm_total_seconds": 0.12881369999377057,
+      "steady_encoding_seconds": 0.11727635002171155,
+      "first_encoding_seconds": 1.3434747999708634,
+      "first_with_load_seconds": 1.8485129999462515,
+      "native_rss_mib": 38.826171875,
+      "native_private_commit_mib": 10.6875,
+      "host_rss_mib": 34.05078125,
+      "host_private_commit_mib": 56.1875,
+      "early_samples": 9,
+      "steady_samples": 18,
+      "processes": 3,
+      "positions": 755,
+      "wire_bytes": 3850,
+      "steady_range_seconds": [
+        0.12532039999496192,
+        0.1354138000169769
+      ],
+      "final_cache": {
+        "entries": 382,
+        "hits": 10517,
+        "misses": 382,
+        "payload_bytes": 1158735,
+        "payload_limit": 4194304,
+        "serialized_bytes": 1140790
+      }
+    },
+    "fast": {
+      "early_warm_total_seconds": 0.10246809999807738,
+      "steady_warm_total_seconds": 0.1035705000103917,
+      "steady_encoding_seconds": 0.09214400002383627,
+      "first_encoding_seconds": 1.3532661999342963,
+      "first_with_load_seconds": 1.7935119000030681,
+      "native_rss_mib": 39.9609375,
+      "native_private_commit_mib": 11.75390625,
+      "host_rss_mib": 34.1484375,
+      "host_private_commit_mib": 55.673828125,
+      "early_samples": 9,
+      "steady_samples": 18,
+      "processes": 3,
+      "positions": 755,
+      "wire_bytes": 3850,
+      "steady_range_seconds": [
+        0.09934869999415241,
+        0.11314460000721738
+      ],
+      "final_cache": {
+        "entries": 382,
+        "hits": 10517,
+        "misses": 382,
+        "payload_bytes": 2288035,
+        "payload_limit": 4194304,
+        "prepared_entries": 382,
+        "prepared_hits": 10517,
+        "prepared_misses": 382,
+        "prepared_payload_bytes": 1123188,
+        "serialized_bytes": 1140790
+      }
+    },
+    "bpe": {
+      "early_warm_total_seconds": 0.008604600006947294,
+      "steady_warm_total_seconds": 0.00840819999575615,
+      "steady_encoding_seconds": 0.0023767500097164884,
+      "first_encoding_seconds": 0.0042681000486481935,
+      "first_with_load_seconds": 0.16167550001409836,
+      "native_rss_mib": null,
+      "native_private_commit_mib": null,
+      "host_rss_mib": 40.748046875,
+      "host_private_commit_mib": 61.18359375,
+      "early_samples": 9,
+      "steady_samples": 18,
+      "processes": 3,
+      "positions": 798,
+      "wire_bytes": 3192,
+      "steady_range_seconds": [
+        0.007974999985890463,
+        0.009242500003892928
+      ],
+      "final_cache": null
+    }
+  },
+  "panel": {
+    "baseline": {
+      "first_seconds": 12.156066399998963,
+      "repeat_seconds": 12.125508800003445,
+      "rss_mib": 76.953125,
+      "private_commit_mib": 18.03515625,
+      "repeat_cache_misses": 5276,
+      "repeat_cache_hits": 3150,
+      "positions": 15940,
+      "wire_bytes": 77913,
+      "final_cache": {
+        "entries": 1010,
+        "hits": 6211,
+        "misses": 10641,
+        "payload_bytes": 4192549,
+        "payload_limit": 4194304,
+        "serialized_bytes": 4143577
+      }
+    },
+    "fast": {
+      "first_seconds": 12.628637399990112,
+      "repeat_seconds": 12.390357500000391,
+      "rss_mib": 78.15625,
+      "private_commit_mib": 19.10546875,
+      "repeat_cache_misses": 5745,
+      "repeat_cache_hits": 2681,
+      "positions": 15940,
+      "wire_bytes": 77913,
+      "final_cache": {
+        "entries": 552,
+        "hits": 5330,
+        "misses": 11522,
+        "payload_bytes": 4143536,
+        "payload_limit": 4194304,
+        "prepared_entries": 552,
+        "prepared_hits": 5330,
+        "prepared_misses": 11522,
+        "prepared_payload_bytes": 2067206,
+        "serialized_bytes": 2040872
+      }
+    }
+  },
+  "steady_speedup_vs_p89": 1.243729633253157,
+  "panel_repeat_speedup_vs_p89": 0.978624611921251,
+  "steady_time_ratio_vs_bpe": 12.317796919990794,
+  "public_default_changed": false,
+  "all_f32_arithmetic_unchanged": true,
+  "a1_ranker_gate_source_unchanged": true,
+  "bpe_overall_superiority_demonstrated": false,
+  "new_independent_accuracy_claim": false,
+  "closed_test_used": false,
+  "next_hypothesis": "Evaluate whether avoiding repeated candidate JSON parsing in encode-only path can save the remaining warm cost while preserving full/audit output and accounting for every retained cache field. Keep this within runtime layer; no A1/scorer/gate change."
+}

@@ -1,0 +1,1423 @@
+{
+  "phase": "P452",
+  "checks": [
+    "İki hipotez ayrı",
+    "Özel ad korunur",
+    "Uygulama yok",
+    "Olumsuzluk işlem adı olamaz",
+    "Tek fiil adayı",
+    "Tek türetim adayı",
+    "Eksik arama",
+    "Aday yok",
+    "Bağ yok",
+    "Uyumsuz dayanak",
+    "Ertelenen",
+    "Bağlı emir",
+    "Ayrı 55 kontrol",
+    "Aynı dış ek",
+    "Başka ek kaydı",
+    "Taban farkı",
+    "Çift tanık oy vermez",
+    "İlgisiz okuma",
+    "Doğrudan tanık",
+    "Türetim tanığı",
+    "Ad bağımsızdır",
+    "Adlaşma tekrarı",
+    "Türkçe harf",
+    "Ayrı yazım",
+    "Aynı yazım",
+    "Ayrı adres",
+    "Değerlendirme dışarıda",
+    "Aynı belge",
+    "Aynı imza",
+    "Başka belge ve içerik",
+    "Tanık yok",
+    "Ad tek başına yetmez",
+    "Tekrarlı biçim",
+    "Tek belge",
+    "Tek ek dizisi",
+    "Tek içerik",
+    "Doğrudan eğilim",
+    "Ad dayanağı aranır",
+    "Türetim eğilimi",
+    "Çelişkide dur",
+    "Yol eksikliği",
+    "Dış ek farkı"
+  ],
+  "totals": {
+    "positions": 10,
+    "traces": 53,
+    "outside": 43,
+    "commands": 2,
+    "paired": 7,
+    "missing": 1,
+    "branches": {
+      "K19.2": 7,
+      "K19.3": 10
+    },
+    "other": 1,
+    "comparison": {
+      "yalniz_kaynak": 7,
+      "tek_yol": 3
+    },
+    "candidate_tendency": 0,
+    "label_tendency": 7
+  },
+  "rows": [
+    {
+      "position": "1.8.94/14",
+      "code": "T01",
+      "raw": "tanımlama",
+      "role": "K08.2",
+      "group": "taslak",
+      "anchors": [
+        "becerisi"
+      ],
+      "branches": {
+        "K19.2": [
+          "[\"tanım\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VN_MA\",\"NOUN\"]],\"NOUN\"]"
+        ],
+        "K19.3": [
+          "[\"tanımla\",\"VERB\",[[\"VN_MA\",\"NOUN\"]],\"NOUN\"]"
+        ]
+      },
+      "other": [],
+      "parts": [
+        {
+          "key": "[\"tanımla\",\"VERB\",[[\"VN_MA\",\"NOUN\"]],\"NOUN\"]",
+          "analysis": "ee62a13f58772285631347b0",
+          "lexeme": "ZL:23027",
+          "pieces": [
+            "tanımla",
+            "ma"
+          ],
+          "base": "tanımla",
+          "outer": [
+            [
+              "flE0003",
+              "VN_MA",
+              "ma"
+            ]
+          ]
+        },
+        {
+          "key": "[\"tanım\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VN_MA\",\"NOUN\"]],\"NOUN\"]",
+          "analysis": "303059089b8dbd7fe6c2ba4e",
+          "lexeme": "ZL:23024",
+          "pieces": [
+            "tanım",
+            "la",
+            "ma"
+          ],
+          "base": "tanımla",
+          "outer": [
+            [
+              "flE0003",
+              "VN_MA",
+              "ma"
+            ]
+          ]
+        }
+      ],
+      "paired": true,
+      "source_present": true,
+      "preferred_kept": true,
+      "alternate_kept": true,
+      "shared": 34,
+      "blind": {
+        "reason": "ayirici_yok",
+        "branch": null,
+        "key": null,
+        "counts": {
+          "K19.2": {
+            "forms": 0,
+            "docs": 0,
+            "chains": 0,
+            "signatures": 0,
+            "occurrences": 0
+          },
+          "K19.3": {
+            "forms": 0,
+            "docs": 0,
+            "chains": 0,
+            "signatures": 0,
+            "occurrences": 0
+          },
+          "ad": {
+            "forms": 1,
+            "docs": 1,
+            "chains": 1,
+            "signatures": 1,
+            "occurrences": 1
+          }
+        }
+      },
+      "usage": {
+        "reason": "egilim",
+        "branch": "K19.3",
+        "key": "[\"tanımla\",\"VERB\",[[\"VN_MA\",\"NOUN\"]],\"NOUN\"]",
+        "counts": {
+          "K19.2": {
+            "forms": 0,
+            "docs": 0,
+            "chains": 0,
+            "signatures": 0,
+            "occurrences": 0
+          },
+          "K19.3": {
+            "forms": 29,
+            "docs": 8,
+            "chains": 29,
+            "signatures": 106,
+            "occurrences": 117
+          },
+          "ad": {
+            "forms": 12,
+            "docs": 6,
+            "chains": 13,
+            "signatures": 42,
+            "occurrences": 46
+          }
+        }
+      },
+      "comparison": "yalniz_kaynak",
+      "scores": {
+        "K19.2": "farkli",
+        "K19.3": "uyum",
+        "aday": "ertele",
+        "kaynak": "uyum"
+      },
+      "applied": false
+    },
+    {
+      "position": "2.1.541/14",
+      "code": "T02",
+      "raw": "tanımlama",
+      "role": "K08.1",
+      "group": "taslak",
+      "anchors": [
+        "oluşturma"
+      ],
+      "branches": {
+        "K19.2": [
+          "[\"tanım\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VN_MA\",\"NOUN\"]],\"NOUN\"]"
+        ],
+        "K19.3": [
+          "[\"tanımla\",\"VERB\",[[\"VN_MA\",\"NOUN\"]],\"NOUN\"]"
+        ]
+      },
+      "other": [],
+      "parts": [
+        {
+          "key": "[\"tanımla\",\"VERB\",[[\"VN_MA\",\"NOUN\"]],\"NOUN\"]",
+          "analysis": "ee62a13f58772285631347b0",
+          "lexeme": "ZL:23027",
+          "pieces": [
+            "tanımla",
+            "ma"
+          ],
+          "base": "tanımla",
+          "outer": [
+            [
+              "flE0003",
+              "VN_MA",
+              "ma"
+            ]
+          ]
+        },
+        {
+          "key": "[\"tanım\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VN_MA\",\"NOUN\"]],\"NOUN\"]",
+          "analysis": "303059089b8dbd7fe6c2ba4e",
+          "lexeme": "ZL:23024",
+          "pieces": [
+            "tanım",
+            "la",
+            "ma"
+          ],
+          "base": "tanımla",
+          "outer": [
+            [
+              "flE0003",
+              "VN_MA",
+              "ma"
+            ]
+          ]
+        }
+      ],
+      "paired": true,
+      "source_present": true,
+      "preferred_kept": true,
+      "alternate_kept": true,
+      "shared": 7,
+      "blind": {
+        "reason": "ayirici_yok",
+        "branch": null,
+        "key": null,
+        "counts": {
+          "K19.2": {
+            "forms": 0,
+            "docs": 0,
+            "chains": 0,
+            "signatures": 0,
+            "occurrences": 0
+          },
+          "K19.3": {
+            "forms": 0,
+            "docs": 0,
+            "chains": 0,
+            "signatures": 0,
+            "occurrences": 0
+          },
+          "ad": {
+            "forms": 0,
+            "docs": 0,
+            "chains": 0,
+            "signatures": 0,
+            "occurrences": 0
+          }
+        }
+      },
+      "usage": {
+        "reason": "egilim",
+        "branch": "K19.3",
+        "key": "[\"tanımla\",\"VERB\",[[\"VN_MA\",\"NOUN\"]],\"NOUN\"]",
+        "counts": {
+          "K19.2": {
+            "forms": 0,
+            "docs": 0,
+            "chains": 0,
+            "signatures": 0,
+            "occurrences": 0
+          },
+          "K19.3": {
+            "forms": 7,
+            "docs": 8,
+            "chains": 7,
+            "signatures": 11,
+            "occurrences": 12
+          },
+          "ad": {
+            "forms": 2,
+            "docs": 5,
+            "chains": 2,
+            "signatures": 6,
+            "occurrences": 6
+          }
+        }
+      },
+      "comparison": "yalniz_kaynak",
+      "scores": {
+        "K19.2": "farkli",
+        "K19.3": "uyum",
+        "aday": "ertele",
+        "kaynak": "uyum"
+      },
+      "applied": false
+    },
+    {
+      "position": "2.1.1938/3",
+      "code": "T03",
+      "raw": "tanımlama",
+      "role": "K08.1",
+      "group": "taslak",
+      "anchors": [
+        "tanımlanır"
+      ],
+      "branches": {
+        "K19.2": [
+          "[\"tanım\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VN_MA\",\"NOUN\"]],\"NOUN\"]"
+        ],
+        "K19.3": [
+          "[\"tanımla\",\"VERB\",[[\"VN_MA\",\"NOUN\"]],\"NOUN\"]"
+        ]
+      },
+      "other": [],
+      "parts": [
+        {
+          "key": "[\"tanımla\",\"VERB\",[[\"VN_MA\",\"NOUN\"]],\"NOUN\"]",
+          "analysis": "ee62a13f58772285631347b0",
+          "lexeme": "ZL:23027",
+          "pieces": [
+            "tanımla",
+            "ma"
+          ],
+          "base": "tanımla",
+          "outer": [
+            [
+              "flE0003",
+              "VN_MA",
+              "ma"
+            ]
+          ]
+        },
+        {
+          "key": "[\"tanım\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VN_MA\",\"NOUN\"]],\"NOUN\"]",
+          "analysis": "303059089b8dbd7fe6c2ba4e",
+          "lexeme": "ZL:23024",
+          "pieces": [
+            "tanım",
+            "la",
+            "ma"
+          ],
+          "base": "tanımla",
+          "outer": [
+            [
+              "flE0003",
+              "VN_MA",
+              "ma"
+            ]
+          ]
+        }
+      ],
+      "paired": true,
+      "source_present": true,
+      "preferred_kept": true,
+      "alternate_kept": true,
+      "shared": 7,
+      "blind": {
+        "reason": "ayirici_yok",
+        "branch": null,
+        "key": null,
+        "counts": {
+          "K19.2": {
+            "forms": 0,
+            "docs": 0,
+            "chains": 0,
+            "signatures": 0,
+            "occurrences": 0
+          },
+          "K19.3": {
+            "forms": 0,
+            "docs": 0,
+            "chains": 0,
+            "signatures": 0,
+            "occurrences": 0
+          },
+          "ad": {
+            "forms": 0,
+            "docs": 0,
+            "chains": 0,
+            "signatures": 0,
+            "occurrences": 0
+          }
+        }
+      },
+      "usage": {
+        "reason": "egilim",
+        "branch": "K19.3",
+        "key": "[\"tanımla\",\"VERB\",[[\"VN_MA\",\"NOUN\"]],\"NOUN\"]",
+        "counts": {
+          "K19.2": {
+            "forms": 0,
+            "docs": 0,
+            "chains": 0,
+            "signatures": 0,
+            "occurrences": 0
+          },
+          "K19.3": {
+            "forms": 7,
+            "docs": 8,
+            "chains": 7,
+            "signatures": 11,
+            "occurrences": 12
+          },
+          "ad": {
+            "forms": 2,
+            "docs": 5,
+            "chains": 2,
+            "signatures": 6,
+            "occurrences": 6
+          }
+        }
+      },
+      "comparison": "yalniz_kaynak",
+      "scores": {
+        "K19.2": "farkli",
+        "K19.3": "uyum",
+        "aday": "ertele",
+        "kaynak": "uyum"
+      },
+      "applied": false
+    },
+    {
+      "position": "2.1.5172/7",
+      "code": "T04",
+      "raw": "tanımlama",
+      "role": "K08.2",
+      "group": "taslak",
+      "anchors": [
+        "bilgileriniz"
+      ],
+      "branches": {
+        "K19.2": [
+          "[\"tanım\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VN_MA\",\"NOUN\"]],\"NOUN\"]"
+        ],
+        "K19.3": [
+          "[\"tanımla\",\"VERB\",[[\"VN_MA\",\"NOUN\"]],\"NOUN\"]"
+        ]
+      },
+      "other": [],
+      "parts": [
+        {
+          "key": "[\"tanımla\",\"VERB\",[[\"VN_MA\",\"NOUN\"]],\"NOUN\"]",
+          "analysis": "ee62a13f58772285631347b0",
+          "lexeme": "ZL:23027",
+          "pieces": [
+            "tanımla",
+            "ma"
+          ],
+          "base": "tanımla",
+          "outer": [
+            [
+              "flE0003",
+              "VN_MA",
+              "ma"
+            ]
+          ]
+        },
+        {
+          "key": "[\"tanım\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VN_MA\",\"NOUN\"]],\"NOUN\"]",
+          "analysis": "303059089b8dbd7fe6c2ba4e",
+          "lexeme": "ZL:23024",
+          "pieces": [
+            "tanım",
+            "la",
+            "ma"
+          ],
+          "base": "tanımla",
+          "outer": [
+            [
+              "flE0003",
+              "VN_MA",
+              "ma"
+            ]
+          ]
+        }
+      ],
+      "paired": true,
+      "source_present": true,
+      "preferred_kept": true,
+      "alternate_kept": true,
+      "shared": 7,
+      "blind": {
+        "reason": "ayirici_yok",
+        "branch": null,
+        "key": null,
+        "counts": {
+          "K19.2": {
+            "forms": 0,
+            "docs": 0,
+            "chains": 0,
+            "signatures": 0,
+            "occurrences": 0
+          },
+          "K19.3": {
+            "forms": 0,
+            "docs": 0,
+            "chains": 0,
+            "signatures": 0,
+            "occurrences": 0
+          },
+          "ad": {
+            "forms": 0,
+            "docs": 0,
+            "chains": 0,
+            "signatures": 0,
+            "occurrences": 0
+          }
+        }
+      },
+      "usage": {
+        "reason": "egilim",
+        "branch": "K19.3",
+        "key": "[\"tanımla\",\"VERB\",[[\"VN_MA\",\"NOUN\"]],\"NOUN\"]",
+        "counts": {
+          "K19.2": {
+            "forms": 0,
+            "docs": 0,
+            "chains": 0,
+            "signatures": 0,
+            "occurrences": 0
+          },
+          "K19.3": {
+            "forms": 7,
+            "docs": 8,
+            "chains": 7,
+            "signatures": 11,
+            "occurrences": 12
+          },
+          "ad": {
+            "forms": 2,
+            "docs": 5,
+            "chains": 2,
+            "signatures": 6,
+            "occurrences": 6
+          }
+        }
+      },
+      "comparison": "yalniz_kaynak",
+      "scores": {
+        "K19.2": "farkli",
+        "K19.3": "uyum",
+        "aday": "ertele",
+        "kaynak": "uyum"
+      },
+      "applied": false
+    },
+    {
+      "position": "2.1.5202/0",
+      "code": "T05",
+      "raw": "Tanımlama",
+      "role": "K08.2",
+      "group": "taslak",
+      "anchors": [
+        "bilgilerini"
+      ],
+      "branches": {
+        "K19.2": [
+          "[\"tanım\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VN_MA\",\"NOUN\"]],\"NOUN\"]"
+        ],
+        "K19.3": [
+          "[\"tanımla\",\"VERB\",[[\"VN_MA\",\"NOUN\"]],\"NOUN\"]"
+        ]
+      },
+      "other": [
+        "[\"tanım\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"VN_MA\",\"NOUN\"]],\"NOUN\"]"
+      ],
+      "parts": [
+        {
+          "key": "[\"tanımla\",\"VERB\",[[\"VN_MA\",\"NOUN\"]],\"NOUN\"]",
+          "analysis": "ee62a13f58772285631347b0",
+          "lexeme": "ZL:23027",
+          "pieces": [
+            "Tanımla",
+            "ma"
+          ],
+          "base": "Tanımla",
+          "outer": [
+            [
+              "flE0003",
+              "VN_MA",
+              "ma"
+            ]
+          ]
+        },
+        {
+          "key": "[\"tanım\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"VN_MA\",\"NOUN\"]],\"NOUN\"]",
+          "analysis": "1aa559740f5b61b386d74575",
+          "lexeme": "P11NAME:ROOT_NAME:ZL:23024",
+          "pieces": [
+            "Tanım",
+            "la",
+            "ma"
+          ],
+          "base": "Tanımla",
+          "outer": [
+            [
+              "flE0003",
+              "VN_MA",
+              "ma"
+            ]
+          ]
+        },
+        {
+          "key": "[\"tanım\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VN_MA\",\"NOUN\"]],\"NOUN\"]",
+          "analysis": "303059089b8dbd7fe6c2ba4e",
+          "lexeme": "ZL:23024",
+          "pieces": [
+            "Tanım",
+            "la",
+            "ma"
+          ],
+          "base": "Tanımla",
+          "outer": [
+            [
+              "flE0003",
+              "VN_MA",
+              "ma"
+            ]
+          ]
+        }
+      ],
+      "paired": true,
+      "source_present": true,
+      "preferred_kept": true,
+      "alternate_kept": true,
+      "shared": 7,
+      "blind": {
+        "reason": "ayirici_yok",
+        "branch": null,
+        "key": null,
+        "counts": {
+          "K19.2": {
+            "forms": 0,
+            "docs": 0,
+            "chains": 0,
+            "signatures": 0,
+            "occurrences": 0
+          },
+          "K19.3": {
+            "forms": 0,
+            "docs": 0,
+            "chains": 0,
+            "signatures": 0,
+            "occurrences": 0
+          },
+          "ad": {
+            "forms": 0,
+            "docs": 0,
+            "chains": 0,
+            "signatures": 0,
+            "occurrences": 0
+          }
+        }
+      },
+      "usage": {
+        "reason": "egilim",
+        "branch": "K19.3",
+        "key": "[\"tanımla\",\"VERB\",[[\"VN_MA\",\"NOUN\"]],\"NOUN\"]",
+        "counts": {
+          "K19.2": {
+            "forms": 0,
+            "docs": 0,
+            "chains": 0,
+            "signatures": 0,
+            "occurrences": 0
+          },
+          "K19.3": {
+            "forms": 7,
+            "docs": 8,
+            "chains": 7,
+            "signatures": 11,
+            "occurrences": 12
+          },
+          "ad": {
+            "forms": 2,
+            "docs": 5,
+            "chains": 2,
+            "signatures": 6,
+            "occurrences": 6
+          }
+        }
+      },
+      "comparison": "yalniz_kaynak",
+      "scores": {
+        "K19.2": "farkli",
+        "K19.3": "uyum",
+        "aday": "ertele",
+        "kaynak": "uyum"
+      },
+      "applied": false
+    },
+    {
+      "position": "3.84.84/6",
+      "code": "T06",
+      "raw": "tanımlama",
+      "role": "object",
+      "group": "taslak",
+      "anchors": [
+        "yapıyor"
+      ],
+      "branches": {
+        "K19.2": [
+          "[\"tanım\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VN_MA\",\"NOUN\"]],\"NOUN\"]"
+        ],
+        "K19.3": [
+          "[\"tanımla\",\"VERB\",[[\"VN_MA\",\"NOUN\"]],\"NOUN\"]"
+        ]
+      },
+      "other": [],
+      "parts": [
+        {
+          "key": "[\"tanımla\",\"VERB\",[[\"VN_MA\",\"NOUN\"]],\"NOUN\"]",
+          "analysis": "ee62a13f58772285631347b0",
+          "lexeme": "ZL:23027",
+          "pieces": [
+            "tanımla",
+            "ma"
+          ],
+          "base": "tanımla",
+          "outer": [
+            [
+              "flE0003",
+              "VN_MA",
+              "ma"
+            ]
+          ]
+        },
+        {
+          "key": "[\"tanım\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VN_MA\",\"NOUN\"]],\"NOUN\"]",
+          "analysis": "303059089b8dbd7fe6c2ba4e",
+          "lexeme": "ZL:23024",
+          "pieces": [
+            "tanım",
+            "la",
+            "ma"
+          ],
+          "base": "tanımla",
+          "outer": [
+            [
+              "flE0003",
+              "VN_MA",
+              "ma"
+            ]
+          ]
+        }
+      ],
+      "paired": true,
+      "source_present": true,
+      "preferred_kept": true,
+      "alternate_kept": true,
+      "shared": 33,
+      "blind": {
+        "reason": "ayirici_yok",
+        "branch": null,
+        "key": null,
+        "counts": {
+          "K19.2": {
+            "forms": 0,
+            "docs": 0,
+            "chains": 0,
+            "signatures": 0,
+            "occurrences": 0
+          },
+          "K19.3": {
+            "forms": 0,
+            "docs": 0,
+            "chains": 0,
+            "signatures": 0,
+            "occurrences": 0
+          },
+          "ad": {
+            "forms": 1,
+            "docs": 1,
+            "chains": 1,
+            "signatures": 1,
+            "occurrences": 1
+          }
+        }
+      },
+      "usage": {
+        "reason": "egilim",
+        "branch": "K19.3",
+        "key": "[\"tanımla\",\"VERB\",[[\"VN_MA\",\"NOUN\"]],\"NOUN\"]",
+        "counts": {
+          "K19.2": {
+            "forms": 0,
+            "docs": 0,
+            "chains": 0,
+            "signatures": 0,
+            "occurrences": 0
+          },
+          "K19.3": {
+            "forms": 28,
+            "docs": 8,
+            "chains": 28,
+            "signatures": 107,
+            "occurrences": 117
+          },
+          "ad": {
+            "forms": 12,
+            "docs": 6,
+            "chains": 13,
+            "signatures": 42,
+            "occurrences": 46
+          }
+        }
+      },
+      "comparison": "yalniz_kaynak",
+      "scores": {
+        "K19.2": "farkli",
+        "K19.3": "uyum",
+        "aday": "ertele",
+        "kaynak": "uyum"
+      },
+      "applied": false
+    },
+    {
+      "position": "2.1.1760/2",
+      "code": "T18",
+      "raw": "sınama",
+      "role": "K08.2",
+      "group": "kaynak",
+      "anchors": [
+        "iletisi"
+      ],
+      "branches": {
+        "K19.2": [],
+        "K19.3": [
+          "[\"sına\",\"VERB\",[[\"VN_MA\",\"NOUN\"]],\"NOUN\"]"
+        ]
+      },
+      "other": [],
+      "parts": [
+        {
+          "key": "[\"sına\",\"VERB\",[[\"VN_MA\",\"NOUN\"]],\"NOUN\"]",
+          "analysis": "04fb046554d97fd497ed76e1",
+          "lexeme": "ZL:21214",
+          "pieces": [
+            "sına",
+            "ma"
+          ],
+          "base": "sına",
+          "outer": [
+            [
+              "flE0003",
+              "VN_MA",
+              "ma"
+            ]
+          ]
+        }
+      ],
+      "paired": false,
+      "source_present": true,
+      "preferred_kept": true,
+      "alternate_kept": null,
+      "shared": 0,
+      "blind": {
+        "reason": "tek_yol",
+        "branch": null,
+        "key": null,
+        "counts": {
+          "K19.2": {
+            "forms": 0,
+            "docs": 0,
+            "chains": 0,
+            "signatures": 0,
+            "occurrences": 0
+          },
+          "K19.3": {
+            "forms": 2,
+            "docs": 2,
+            "chains": 2,
+            "signatures": 2,
+            "occurrences": 2
+          },
+          "ad": {
+            "forms": 0,
+            "docs": 0,
+            "chains": 0,
+            "signatures": 0,
+            "occurrences": 0
+          }
+        }
+      },
+      "usage": {
+        "reason": "tek_yol",
+        "branch": null,
+        "key": null,
+        "counts": {
+          "K19.2": {
+            "forms": 0,
+            "docs": 0,
+            "chains": 0,
+            "signatures": 0,
+            "occurrences": 0
+          },
+          "K19.3": {
+            "forms": 3,
+            "docs": 3,
+            "chains": 3,
+            "signatures": 3,
+            "occurrences": 3
+          },
+          "ad": {
+            "forms": 0,
+            "docs": 0,
+            "chains": 0,
+            "signatures": 0,
+            "occurrences": 0
+          }
+        }
+      },
+      "comparison": "tek_yol",
+      "scores": {
+        "K19.2": "disarida",
+        "K19.3": "disarida",
+        "aday": "disarida",
+        "kaynak": "disarida"
+      },
+      "applied": false
+    },
+    {
+      "position": "2.1.1760/20",
+      "code": "T18",
+      "raw": "sınama",
+      "role": "K08.2",
+      "group": "kaynak",
+      "anchors": [
+        "sırasına"
+      ],
+      "branches": {
+        "K19.2": [],
+        "K19.3": [
+          "[\"sına\",\"VERB\",[[\"VN_MA\",\"NOUN\"]],\"NOUN\"]"
+        ]
+      },
+      "other": [],
+      "parts": [
+        {
+          "key": "[\"sına\",\"VERB\",[[\"VN_MA\",\"NOUN\"]],\"NOUN\"]",
+          "analysis": "04fb046554d97fd497ed76e1",
+          "lexeme": "ZL:21214",
+          "pieces": [
+            "sına",
+            "ma"
+          ],
+          "base": "sına",
+          "outer": [
+            [
+              "flE0003",
+              "VN_MA",
+              "ma"
+            ]
+          ]
+        }
+      ],
+      "paired": false,
+      "source_present": true,
+      "preferred_kept": true,
+      "alternate_kept": null,
+      "shared": 0,
+      "blind": {
+        "reason": "tek_yol",
+        "branch": null,
+        "key": null,
+        "counts": {
+          "K19.2": {
+            "forms": 0,
+            "docs": 0,
+            "chains": 0,
+            "signatures": 0,
+            "occurrences": 0
+          },
+          "K19.3": {
+            "forms": 2,
+            "docs": 2,
+            "chains": 2,
+            "signatures": 2,
+            "occurrences": 2
+          },
+          "ad": {
+            "forms": 0,
+            "docs": 0,
+            "chains": 0,
+            "signatures": 0,
+            "occurrences": 0
+          }
+        }
+      },
+      "usage": {
+        "reason": "tek_yol",
+        "branch": null,
+        "key": null,
+        "counts": {
+          "K19.2": {
+            "forms": 0,
+            "docs": 0,
+            "chains": 0,
+            "signatures": 0,
+            "occurrences": 0
+          },
+          "K19.3": {
+            "forms": 3,
+            "docs": 3,
+            "chains": 3,
+            "signatures": 3,
+            "occurrences": 3
+          },
+          "ad": {
+            "forms": 0,
+            "docs": 0,
+            "chains": 0,
+            "signatures": 0,
+            "occurrences": 0
+          }
+        }
+      },
+      "comparison": "tek_yol",
+      "scores": {
+        "K19.2": "disarida",
+        "K19.3": "disarida",
+        "aday": "disarida",
+        "kaynak": "disarida"
+      },
+      "applied": false
+    },
+    {
+      "position": "2.1.2943/3",
+      "code": "T21",
+      "raw": "engelleme",
+      "role": "K08.2",
+      "group": "kaynak",
+      "anchors": [
+        "düzeyi"
+      ],
+      "branches": {
+        "K19.2": [
+          "[\"engel\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VN_MA\",\"NOUN\"]],\"NOUN\"]"
+        ],
+        "K19.3": [
+          "[\"engelle\",\"VERB\",[[\"VN_MA\",\"NOUN\"]],\"NOUN\"]"
+        ]
+      },
+      "other": [],
+      "parts": [
+        {
+          "key": "[\"engelle\",\"VERB\",[[\"VN_MA\",\"NOUN\"]],\"NOUN\"]",
+          "analysis": "e31c04873a6846df5c9793c1",
+          "lexeme": "ZL:7034",
+          "pieces": [
+            "engelle",
+            "me"
+          ],
+          "base": "engelle",
+          "outer": [
+            [
+              "flE0004",
+              "VN_MA",
+              "me"
+            ]
+          ]
+        },
+        {
+          "key": "[\"engel\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VN_MA\",\"NOUN\"]],\"NOUN\"]",
+          "analysis": "f800d71f0616d3114e7f2b5f",
+          "lexeme": "ZL:7033",
+          "pieces": [
+            "engel",
+            "le",
+            "me"
+          ],
+          "base": "engelle",
+          "outer": [
+            [
+              "flE0004",
+              "VN_MA",
+              "me"
+            ]
+          ]
+        }
+      ],
+      "paired": true,
+      "source_present": true,
+      "preferred_kept": true,
+      "alternate_kept": null,
+      "shared": 23,
+      "blind": {
+        "reason": "ayirici_yok",
+        "branch": null,
+        "key": null,
+        "counts": {
+          "K19.2": {
+            "forms": 0,
+            "docs": 0,
+            "chains": 0,
+            "signatures": 0,
+            "occurrences": 0
+          },
+          "K19.3": {
+            "forms": 0,
+            "docs": 0,
+            "chains": 0,
+            "signatures": 0,
+            "occurrences": 0
+          },
+          "ad": {
+            "forms": 1,
+            "docs": 11,
+            "chains": 1,
+            "signatures": 18,
+            "occurrences": 18
+          }
+        }
+      },
+      "usage": {
+        "reason": "egilim",
+        "branch": "K19.3",
+        "key": "[\"engelle\",\"VERB\",[[\"VN_MA\",\"NOUN\"]],\"NOUN\"]",
+        "counts": {
+          "K19.2": {
+            "forms": 0,
+            "docs": 0,
+            "chains": 0,
+            "signatures": 0,
+            "occurrences": 0
+          },
+          "K19.3": {
+            "forms": 19,
+            "docs": 23,
+            "chains": 20,
+            "signatures": 32,
+            "occurrences": 32
+          },
+          "ad": {
+            "forms": 6,
+            "docs": 17,
+            "chains": 6,
+            "signatures": 28,
+            "occurrences": 28
+          }
+        }
+      },
+      "comparison": "yalniz_kaynak",
+      "scores": {
+        "K19.2": "farkli",
+        "K19.3": "uyum",
+        "aday": "ertele",
+        "kaynak": "uyum"
+      },
+      "applied": false
+    },
+    {
+      "position": "2.1.4916/2",
+      "code": "T28",
+      "raw": "koruma",
+      "role": "K08.2",
+      "group": "eksik",
+      "anchors": [
+        "yazılımını"
+      ],
+      "branches": {
+        "K19.2": [],
+        "K19.3": [
+          "[\"koru\",\"VERB\",[[\"VN_MA\",\"NOUN\"]],\"NOUN\"]"
+        ]
+      },
+      "other": [],
+      "parts": [
+        {
+          "key": "[\"koru\",\"VERB\",[[\"VN_MA\",\"NOUN\"]],\"NOUN\"]",
+          "analysis": "154535d57e47db1640dd361a",
+          "lexeme": "ZL:13830",
+          "pieces": [
+            "koru",
+            "ma"
+          ],
+          "base": "koru",
+          "outer": [
+            [
+              "flE0003",
+              "VN_MA",
+              "ma"
+            ]
+          ]
+        }
+      ],
+      "paired": false,
+      "source_present": false,
+      "preferred_kept": false,
+      "alternate_kept": null,
+      "shared": 0,
+      "blind": {
+        "reason": "tek_yol",
+        "branch": null,
+        "key": null,
+        "counts": {
+          "K19.2": {
+            "forms": 0,
+            "docs": 0,
+            "chains": 0,
+            "signatures": 0,
+            "occurrences": 0
+          },
+          "K19.3": {
+            "forms": 11,
+            "docs": 16,
+            "chains": 11,
+            "signatures": 22,
+            "occurrences": 22
+          },
+          "ad": {
+            "forms": 0,
+            "docs": 0,
+            "chains": 0,
+            "signatures": 0,
+            "occurrences": 0
+          }
+        }
+      },
+      "usage": {
+        "reason": "tek_yol",
+        "branch": null,
+        "key": null,
+        "counts": {
+          "K19.2": {
+            "forms": 0,
+            "docs": 0,
+            "chains": 0,
+            "signatures": 0,
+            "occurrences": 0
+          },
+          "K19.3": {
+            "forms": 33,
+            "docs": 31,
+            "chains": 33,
+            "signatures": 52,
+            "occurrences": 54
+          },
+          "ad": {
+            "forms": 0,
+            "docs": 0,
+            "chains": 0,
+            "signatures": 0,
+            "occurrences": 0
+          }
+        }
+      },
+      "comparison": "tek_yol",
+      "scores": {
+        "K19.2": "disarida",
+        "K19.3": "disarida",
+        "aday": "disarida",
+        "kaynak": "disarida"
+      },
+      "applied": false
+    }
+  ],
+  "scores": {
+    "taslak": {
+      "K19.2": {
+        "farkli": 6
+      },
+      "K19.3": {
+        "uyum": 6
+      },
+      "aday": {
+        "ertele": 6
+      },
+      "kaynak": {
+        "uyum": 6
+      }
+    },
+    "kaynak": {
+      "K19.2": {
+        "disarida": 2,
+        "farkli": 1
+      },
+      "K19.3": {
+        "disarida": 2,
+        "uyum": 1
+      },
+      "aday": {
+        "disarida": 2,
+        "ertele": 1
+      },
+      "kaynak": {
+        "disarida": 2,
+        "uyum": 1
+      }
+    },
+    "eksik": {
+      "K19.2": {
+        "disarida": 1
+      },
+      "K19.3": {
+        "disarida": 1
+      },
+      "aday": {
+        "disarida": 1
+      },
+      "kaynak": {
+        "disarida": 1
+      }
+    }
+  },
+  "controls": {
+    "checks": [
+      "İki hipotez ayrı",
+      "Özel ad korunur",
+      "Uygulama yok",
+      "Olumsuzluk işlem adı olamaz",
+      "Tek fiil adayı",
+      "Tek türetim adayı",
+      "Eksik arama",
+      "Aday yok",
+      "Bağ yok",
+      "Uyumsuz dayanak",
+      "Ertelenen",
+      "Bağlı emir",
+      "Ayrı 55 kontrol",
+      "Aynı dış ek",
+      "Başka ek kaydı",
+      "Taban farkı",
+      "Çift tanık oy vermez",
+      "İlgisiz okuma",
+      "Doğrudan tanık",
+      "Türetim tanığı",
+      "Ad bağımsızdır",
+      "Adlaşma tekrarı",
+      "Türkçe harf",
+      "Ayrı yazım",
+      "Aynı yazım",
+      "Ayrı adres",
+      "Değerlendirme dışarıda",
+      "Aynı belge",
+      "Aynı imza",
+      "Başka belge ve içerik",
+      "Tanık yok",
+      "Ad tek başına yetmez",
+      "Tekrarlı biçim",
+      "Tek belge",
+      "Tek ek dizisi",
+      "Tek içerik",
+      "Doğrudan eğilim",
+      "Ad dayanağı aranır",
+      "Türetim eğilimi",
+      "Çelişkide dur",
+      "Yol eksikliği",
+      "Dış ek farkı"
+    ],
+    "other_roles": {
+      "K08.3": 26,
+      "defer": 16,
+      "K08.4": 1
+    },
+    "commands": {
+      "2.1.1565/1": {
+        "position": "2.1.1565/1",
+        "raw": "sıkmayın",
+        "active": false,
+        "branches": {
+          "K19.2": [],
+          "K19.3": []
+        },
+        "other": [],
+        "kept": [
+          "[\"sık\",\"VERB\",[[\"POLARITY_NEG\",\"-\"],[\"TAM_IMP\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]"
+        ],
+        "role": "defer",
+        "applied": false
+      },
+      "2.1.1565/6": {
+        "position": "2.1.1565/6",
+        "raw": "kavramayın",
+        "active": false,
+        "branches": {
+          "K19.2": [],
+          "K19.3": []
+        },
+        "other": [
+          "[\"kavra\",\"VERB\",[[\"POLARITY_NEG\",\"-\"],[\"TAM_IMP\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]"
+        ],
+        "kept": [
+          "[\"kavra\",\"VERB\",[[\"POLARITY_NEG\",\"-\"],[\"TAM_IMP\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]"
+        ],
+        "role": "K08.3",
+        "applied": false
+      }
+    },
+    "outside": 43,
+    "preserved": 53,
+    "reserved": {
+      "spelling": 3,
+      "no_native_path": 52
+    }
+  },
+  "agent_draft": true,
+  "training_applied": false,
+  "calibration_applied": false,
+  "production_changed": false,
+  "sealed_test_used": false,
+  "applied": false
+}

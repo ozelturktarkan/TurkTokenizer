@@ -1,0 +1,291 @@
+{
+  "counts": {
+    "P185": {
+      "correct": 19522,
+      "words": 23478,
+      "partial_morph": 2,
+      "bpe": 3688,
+      "wrong": 155,
+      "split": 110,
+      "unknown": 3
+    },
+    "P197": {
+      "correct": 19525,
+      "words": 23478,
+      "partial_morph": 2,
+      "bpe": 3684,
+      "wrong": 156,
+      "split": 110,
+      "unknown": 3
+    }
+  },
+  "by_source": {
+    "train_context": {
+      "proposed": 27,
+      "root_correct": 26,
+      "full_correct": 12,
+      "physical_correct": 12,
+      "opened_correct": 3,
+      "opened_wrong": 1
+    },
+    "participle": {
+      "proposed": 2,
+      "root_correct": 2,
+      "full_correct": 2,
+      "physical_correct": 2
+    },
+    "both": {}
+  },
+  "targets": [
+    {
+      "id": "3.86.35",
+      "unit": 40,
+      "word": "varanlar",
+      "text": "[Kaynak metin yerel arşivde]",
+      "before": "[\"varan\",\"NOUN\",[[\"NUMBER_PL\",\"-\"]],\"NOUN\"]",
+      "after": "[\"var\",\"VERB\",[[\"PART_AN\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"]],\"NOUN\"]",
+      "reference": "[\"var\",\"VERB\",[[\"PART_AN\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"]],\"NOUN\"]",
+      "root_correct": true,
+      "full_correct": true,
+      "physical_correct": true,
+      "accepted": false,
+      "reason": "P197_no_fit_examples",
+      "emitted": [
+        399,
+        268,
+        279
+      ],
+      "path_ids": [
+        67848,
+        223171,
+        222970
+      ],
+      "gold_ids": [
+        67848,
+        223171,
+        222970
+      ],
+      "proof": {
+        "source": "participle",
+        "slots": [],
+        "votes": 0.0,
+        "frame": "dative",
+        "argument": "yanına",
+        "a3": "P197:P196-A3:5ec4db845faec560f87f3286b049956c8cba55c442cbadcc87374cde0db93a4a:P181C:P21:66f32acc629b41b43dbc90b20c92fa09c587fcff06f368c90c9bbebe6173112b:90af1a6da18ec6e570263106f5c5e0d17b7d6bbbd2474511266991d1c76f71c6:294cac0e56c43242fbd0f9faf446f0a87a74d5300ac05a12d2fe540cd6649e81:0fbc653fe42f2689968f9694a69ed149caca489f18bd375d2351c61f749b9ae8:ce380cab054137985c3ec75ba67c2cf0d253d1c162379ee057ce1c12ec7d79b8:540ec3b4348f9fceaeb3e1f7f738ac2974da6d9527da5f017edefa4b77427f41:isaret:fc4cd059037ea90219837f87b99c959387a6baee413527848928173bb1d288bb:64aae6386cea20e6f06657efe9d7a911db2bc74863b7a7eb0a39f9a63f3d1c64:0fbc653fe42f2689968f9694a69ed149caca489f18bd375d2351c61f749b9ae8",
+        "key": "[\"var\",\"VERB\",[[\"PART_AN\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"]],\"NOUN\"]",
+        "old_key": "[\"varan\",\"NOUN\",[[\"NUMBER_PL\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          67848,
+          223171,
+          222970
+        ],
+        "old_ids": [
+          67770,
+          222970
+        ],
+        "deficit": 3.9144406914711,
+        "options": [
+          {
+            "key": "[\"var\",\"VERB\",[[\"PART_AN\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"]],\"NOUN\"]",
+            "score": 0.36252397298812866,
+            "ids": [
+              67848,
+              223171,
+              222970
+            ]
+          },
+          {
+            "key": "[\"var\",\"VERB\",[[\"PART_AN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"]],\"NOUN\"]",
+            "score": -7.112800598144531,
+            "ids": [
+              67848,
+              223171,
+              222970
+            ]
+          }
+        ],
+        "physical_choices": 1
+      }
+    },
+    {
+      "id": "3.260.33",
+      "unit": 14,
+      "word": "doğanlar",
+      "text": "Şimdi 1975'in ikinci yarısı ve 1976 yıllarında doğanlar için çok önemli bir dönem başlıyor .",
+      "before": "[\"doğan\",\"NOUN\",[[\"NUMBER_PL\",\"-\"]],\"NOUN\"]",
+      "after": "[\"doğ\",\"VERB\",[[\"PART_AN\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"]],\"NOUN\"]",
+      "reference": "[\"doğ\",\"VERB\",[[\"PART_AN\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"]],\"NOUN\"]",
+      "root_correct": true,
+      "full_correct": true,
+      "physical_correct": true,
+      "accepted": false,
+      "reason": "P197_no_fit_examples",
+      "emitted": [
+        2061,
+        279
+      ],
+      "path_ids": [
+        193036,
+        223171,
+        222970
+      ],
+      "gold_ids": [
+        193036,
+        223171,
+        222970
+      ],
+      "proof": {
+        "source": "participle",
+        "slots": [],
+        "votes": 0.0,
+        "frame": "dated_locative",
+        "argument": "yıllarında",
+        "a3": "P197:P196-A3:5ec4db845faec560f87f3286b049956c8cba55c442cbadcc87374cde0db93a4a:P181C:P21:66f32acc629b41b43dbc90b20c92fa09c587fcff06f368c90c9bbebe6173112b:90af1a6da18ec6e570263106f5c5e0d17b7d6bbbd2474511266991d1c76f71c6:294cac0e56c43242fbd0f9faf446f0a87a74d5300ac05a12d2fe540cd6649e81:0fbc653fe42f2689968f9694a69ed149caca489f18bd375d2351c61f749b9ae8:ce380cab054137985c3ec75ba67c2cf0d253d1c162379ee057ce1c12ec7d79b8:540ec3b4348f9fceaeb3e1f7f738ac2974da6d9527da5f017edefa4b77427f41:isaret:fc4cd059037ea90219837f87b99c959387a6baee413527848928173bb1d288bb:64aae6386cea20e6f06657efe9d7a911db2bc74863b7a7eb0a39f9a63f3d1c64:0fbc653fe42f2689968f9694a69ed149caca489f18bd375d2351c61f749b9ae8",
+        "key": "[\"doğ\",\"VERB\",[[\"PART_AN\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"]],\"NOUN\"]",
+        "old_key": "[\"doğan\",\"NOUN\",[[\"NUMBER_PL\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          193036,
+          223171,
+          222970
+        ],
+        "old_ids": [
+          192802,
+          222970
+        ],
+        "deficit": 1.5187463760375977,
+        "options": [
+          {
+            "key": "[\"doğ\",\"VERB\",[[\"PART_AN\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"]],\"NOUN\"]",
+            "score": 6.814885139465332,
+            "ids": [
+              193036,
+              223171,
+              222970
+            ]
+          },
+          {
+            "key": "[\"doğ\",\"VERB\",[[\"PART_AN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"]],\"NOUN\"]",
+            "score": 0.059873104095458984,
+            "ids": [
+              193036,
+              223171,
+              222970
+            ]
+          }
+        ],
+        "physical_choices": 1
+      }
+    }
+  ],
+  "names": {
+    "candidate_name_units": 3651
+  },
+  "name_source_counts": {
+    "P185": {
+      "correct": 2556,
+      "bpe": 965,
+      "wrong": 29,
+      "unknown": 3
+    },
+    "P197": {
+      "correct": 2556,
+      "bpe": 965,
+      "wrong": 29,
+      "unknown": 3
+    }
+  },
+  "name_probes": 4,
+  "regular_affixes": {
+    "P185": {
+      "i": 946,
+      "ı": 978
+    },
+    "P197": {
+      "i": 946,
+      "ı": 978
+    }
+  },
+  "vocabulary": 345127,
+  "controls": 261,
+  "prior_controls": 4,
+  "risk": {
+    "lost_choice": 1,
+    "hidden_name_touched": 0,
+    "opened_correct": 3,
+    "physical_mismatch": 1,
+    "review_open": 0,
+    "opened_wrong": 1
+  },
+  "safe": false,
+  "passed": false,
+  "a1": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "a3": "P197:P196-A3:5ec4db845faec560f87f3286b049956c8cba55c442cbadcc87374cde0db93a4a:P181C:P21:66f32acc629b41b43dbc90b20c92fa09c587fcff06f368c90c9bbebe6173112b:90af1a6da18ec6e570263106f5c5e0d17b7d6bbbd2474511266991d1c76f71c6:294cac0e56c43242fbd0f9faf446f0a87a74d5300ac05a12d2fe540cd6649e81:0fbc653fe42f2689968f9694a69ed149caca489f18bd375d2351c61f749b9ae8:ce380cab054137985c3ec75ba67c2cf0d253d1c162379ee057ce1c12ec7d79b8:540ec3b4348f9fceaeb3e1f7f738ac2974da6d9527da5f017edefa4b77427f41:isaret:fc4cd059037ea90219837f87b99c959387a6baee413527848928173bb1d288bb:64aae6386cea20e6f06657efe9d7a911db2bc74863b7a7eb0a39f9a63f3d1c64:0fbc653fe42f2689968f9694a69ed149caca489f18bd375d2351c61f749b9ae8",
+  "a2": "P197-A2:89bc8f940e336b37c923e9cefe10fecefb2a82bf3311e7de7a172c046da2fd92",
+  "rules": {
+    "train_context/one_id_path": {
+      "state": "open",
+      "fit_limit": 0.3749990463256836,
+      "max_deficit": 0.3749990463256836,
+      "fit": {
+        "correct": 12,
+        "wrong": 7
+      },
+      "held": {
+        "correct": 4,
+        "wrong": 1
+      },
+      "held_hits": {
+        "correct": 2
+      },
+      "witness_docs": [
+        "3.195",
+        "3.82"
+      ]
+    },
+    "train_context/many_id_paths": {
+      "state": "no_fit_examples",
+      "fit_limit": null,
+      "max_deficit": null,
+      "fit": {},
+      "held": {},
+      "held_hits": {},
+      "witness_docs": []
+    },
+    "participle/one_id_path": {
+      "state": "no_fit_examples",
+      "fit_limit": null,
+      "max_deficit": null,
+      "fit": {},
+      "held": {},
+      "held_hits": {},
+      "witness_docs": []
+    },
+    "participle/many_id_paths": {
+      "state": "no_fit_examples",
+      "fit_limit": null,
+      "max_deficit": null,
+      "fit": {},
+      "held": {},
+      "held_hits": {},
+      "witness_docs": []
+    },
+    "both/one_id_path": {
+      "state": "no_fit_examples",
+      "fit_limit": null,
+      "max_deficit": null,
+      "fit": {},
+      "held": {},
+      "held_hits": {},
+      "witness_docs": []
+    },
+    "both/many_id_paths": {
+      "state": "no_fit_examples",
+      "fit_limit": null,
+      "max_deficit": null,
+      "fit": {},
+      "held": {},
+      "held_hits": {},
+      "witness_docs": []
+    }
+  }
+}

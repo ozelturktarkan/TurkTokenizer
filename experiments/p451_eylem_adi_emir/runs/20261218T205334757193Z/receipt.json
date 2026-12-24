@@ -1,0 +1,983 @@
+{
+  "phase": "P451",
+  "preparation": "4843fec1501b37179b0105028b3b5be9fc65b30f2988d169959501402ae06f5b",
+  "a1_contract_id": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "split": "P405, P415, P342 · 33 TRAIN konumu ve 16 ayrı tasarım · geliştirme",
+  "agent_draft": true,
+  "sealed_test_used": false,
+  "applied": false,
+  "production_changed": false,
+  "training_applied": false,
+  "calibration_applied": false,
+  "source_run": "20261218T203436860797Z",
+  "split_counts": {
+    "groups": {
+      "all": {
+        "ending": {
+          "role_match": 26,
+          "address": 26,
+          "head_key": 26,
+          "preferred_supported": 26,
+          "joint": 26,
+          "branch_joint": 26,
+          "wrong": 2,
+          "preferred_kept": 31,
+          "source_kept": 33,
+          "unique": 19,
+          "n": 33,
+          "deferred": 5,
+          "absent": 0,
+          "failed": [
+            "T01",
+            "T02",
+            "T03",
+            "T04",
+            "T05",
+            "T06",
+            "T33"
+          ],
+          "excluded": [],
+          "lost": [
+            "T02",
+            "T03"
+          ],
+          "alt_lost": [
+            "T02",
+            "T03"
+          ]
+        },
+        "local": {
+          "role_match": 31,
+          "address": 31,
+          "head_key": 31,
+          "preferred_supported": 31,
+          "joint": 31,
+          "branch_joint": 30,
+          "wrong": 0,
+          "preferred_kept": 33,
+          "source_kept": 30,
+          "unique": 20,
+          "n": 33,
+          "deferred": 2,
+          "absent": 0,
+          "failed": [
+            "T02",
+            "T03"
+          ],
+          "excluded": [
+            "T01",
+            "T04",
+            "T05"
+          ],
+          "lost": [],
+          "alt_lost": []
+        },
+        "parallel": {
+          "role_match": 32,
+          "address": 32,
+          "head_key": 32,
+          "preferred_supported": 32,
+          "joint": 32,
+          "branch_joint": 31,
+          "wrong": 0,
+          "preferred_kept": 33,
+          "source_kept": 29,
+          "unique": 20,
+          "n": 33,
+          "deferred": 1,
+          "absent": 0,
+          "failed": [
+            "T03"
+          ],
+          "excluded": [
+            "T01",
+            "T02",
+            "T04",
+            "T05"
+          ],
+          "lost": [],
+          "alt_lost": []
+        },
+        "joint": {
+          "role_match": 33,
+          "address": 33,
+          "head_key": 33,
+          "preferred_supported": 33,
+          "joint": 33,
+          "branch_joint": 32,
+          "wrong": 0,
+          "preferred_kept": 33,
+          "source_kept": 28,
+          "unique": 20,
+          "n": 33,
+          "deferred": 0,
+          "absent": 0,
+          "failed": [],
+          "excluded": [
+            "T01",
+            "T02",
+            "T03",
+            "T04",
+            "T05"
+          ],
+          "lost": [],
+          "alt_lost": []
+        }
+      },
+      "branches": {
+        "ending": {
+          "role_match": 26,
+          "address": 26,
+          "head_key": 26,
+          "preferred_supported": 26,
+          "joint": 26,
+          "branch_joint": 26,
+          "wrong": 2,
+          "preferred_kept": 30,
+          "source_kept": 32,
+          "unique": 19,
+          "n": 32,
+          "deferred": 4,
+          "absent": 0,
+          "failed": [
+            "T01",
+            "T02",
+            "T03",
+            "T04",
+            "T05",
+            "T33"
+          ],
+          "excluded": [],
+          "lost": [
+            "T02",
+            "T03"
+          ],
+          "alt_lost": [
+            "T02",
+            "T03"
+          ]
+        },
+        "local": {
+          "role_match": 30,
+          "address": 30,
+          "head_key": 30,
+          "preferred_supported": 30,
+          "joint": 30,
+          "branch_joint": 30,
+          "wrong": 0,
+          "preferred_kept": 32,
+          "source_kept": 29,
+          "unique": 20,
+          "n": 32,
+          "deferred": 2,
+          "absent": 0,
+          "failed": [
+            "T02",
+            "T03"
+          ],
+          "excluded": [
+            "T01",
+            "T04",
+            "T05"
+          ],
+          "lost": [],
+          "alt_lost": []
+        },
+        "parallel": {
+          "role_match": 31,
+          "address": 31,
+          "head_key": 31,
+          "preferred_supported": 31,
+          "joint": 31,
+          "branch_joint": 31,
+          "wrong": 0,
+          "preferred_kept": 32,
+          "source_kept": 28,
+          "unique": 20,
+          "n": 32,
+          "deferred": 1,
+          "absent": 0,
+          "failed": [
+            "T03"
+          ],
+          "excluded": [
+            "T01",
+            "T02",
+            "T04",
+            "T05"
+          ],
+          "lost": [],
+          "alt_lost": []
+        },
+        "joint": {
+          "role_match": 32,
+          "address": 32,
+          "head_key": 32,
+          "preferred_supported": 32,
+          "joint": 32,
+          "branch_joint": 32,
+          "wrong": 0,
+          "preferred_kept": 32,
+          "source_kept": 27,
+          "unique": 20,
+          "n": 32,
+          "deferred": 0,
+          "absent": 0,
+          "failed": [],
+          "excluded": [
+            "T01",
+            "T02",
+            "T03",
+            "T04",
+            "T05"
+          ],
+          "lost": [],
+          "alt_lost": []
+        }
+      },
+      "K08.1": {
+        "ending": {
+          "role_match": 0,
+          "address": 0,
+          "head_key": 0,
+          "preferred_supported": 0,
+          "joint": 0,
+          "branch_joint": 0,
+          "wrong": 2,
+          "preferred_kept": 0,
+          "source_kept": 2,
+          "unique": 0,
+          "n": 2,
+          "deferred": 0,
+          "absent": 0,
+          "failed": [
+            "T02",
+            "T03"
+          ],
+          "excluded": [],
+          "lost": [
+            "T02",
+            "T03"
+          ],
+          "alt_lost": [
+            "T02",
+            "T03"
+          ]
+        },
+        "local": {
+          "role_match": 0,
+          "address": 0,
+          "head_key": 0,
+          "preferred_supported": 0,
+          "joint": 0,
+          "branch_joint": 0,
+          "wrong": 0,
+          "preferred_kept": 2,
+          "source_kept": 2,
+          "unique": 0,
+          "n": 2,
+          "deferred": 2,
+          "absent": 0,
+          "failed": [
+            "T02",
+            "T03"
+          ],
+          "excluded": [],
+          "lost": [],
+          "alt_lost": []
+        },
+        "parallel": {
+          "role_match": 1,
+          "address": 1,
+          "head_key": 1,
+          "preferred_supported": 1,
+          "joint": 1,
+          "branch_joint": 1,
+          "wrong": 0,
+          "preferred_kept": 2,
+          "source_kept": 1,
+          "unique": 0,
+          "n": 2,
+          "deferred": 1,
+          "absent": 0,
+          "failed": [
+            "T03"
+          ],
+          "excluded": [
+            "T02"
+          ],
+          "lost": [],
+          "alt_lost": []
+        },
+        "joint": {
+          "role_match": 2,
+          "address": 2,
+          "head_key": 2,
+          "preferred_supported": 2,
+          "joint": 2,
+          "branch_joint": 2,
+          "wrong": 0,
+          "preferred_kept": 2,
+          "source_kept": 0,
+          "unique": 0,
+          "n": 2,
+          "deferred": 0,
+          "absent": 0,
+          "failed": [],
+          "excluded": [
+            "T02",
+            "T03"
+          ],
+          "lost": [],
+          "alt_lost": []
+        }
+      },
+      "K08.2": {
+        "ending": {
+          "role_match": 0,
+          "address": 0,
+          "head_key": 0,
+          "preferred_supported": 0,
+          "joint": 0,
+          "branch_joint": 0,
+          "wrong": 0,
+          "preferred_kept": 3,
+          "source_kept": 3,
+          "unique": 0,
+          "n": 3,
+          "deferred": 3,
+          "absent": 0,
+          "failed": [
+            "T01",
+            "T04",
+            "T05"
+          ],
+          "excluded": [],
+          "lost": [],
+          "alt_lost": []
+        },
+        "local": {
+          "role_match": 3,
+          "address": 3,
+          "head_key": 3,
+          "preferred_supported": 3,
+          "joint": 3,
+          "branch_joint": 3,
+          "wrong": 0,
+          "preferred_kept": 3,
+          "source_kept": 0,
+          "unique": 0,
+          "n": 3,
+          "deferred": 0,
+          "absent": 0,
+          "failed": [],
+          "excluded": [
+            "T01",
+            "T04",
+            "T05"
+          ],
+          "lost": [],
+          "alt_lost": []
+        },
+        "parallel": {
+          "role_match": 3,
+          "address": 3,
+          "head_key": 3,
+          "preferred_supported": 3,
+          "joint": 3,
+          "branch_joint": 3,
+          "wrong": 0,
+          "preferred_kept": 3,
+          "source_kept": 0,
+          "unique": 0,
+          "n": 3,
+          "deferred": 0,
+          "absent": 0,
+          "failed": [],
+          "excluded": [
+            "T01",
+            "T04",
+            "T05"
+          ],
+          "lost": [],
+          "alt_lost": []
+        },
+        "joint": {
+          "role_match": 3,
+          "address": 3,
+          "head_key": 3,
+          "preferred_supported": 3,
+          "joint": 3,
+          "branch_joint": 3,
+          "wrong": 0,
+          "preferred_kept": 3,
+          "source_kept": 0,
+          "unique": 0,
+          "n": 3,
+          "deferred": 0,
+          "absent": 0,
+          "failed": [],
+          "excluded": [
+            "T01",
+            "T04",
+            "T05"
+          ],
+          "lost": [],
+          "alt_lost": []
+        }
+      },
+      "K08.3": {
+        "ending": {
+          "role_match": 26,
+          "address": 26,
+          "head_key": 26,
+          "preferred_supported": 26,
+          "joint": 26,
+          "branch_joint": 26,
+          "wrong": 0,
+          "preferred_kept": 26,
+          "source_kept": 26,
+          "unique": 19,
+          "n": 26,
+          "deferred": 0,
+          "absent": 0,
+          "failed": [],
+          "excluded": [],
+          "lost": [],
+          "alt_lost": []
+        },
+        "local": {
+          "role_match": 26,
+          "address": 26,
+          "head_key": 26,
+          "preferred_supported": 26,
+          "joint": 26,
+          "branch_joint": 26,
+          "wrong": 0,
+          "preferred_kept": 26,
+          "source_kept": 26,
+          "unique": 19,
+          "n": 26,
+          "deferred": 0,
+          "absent": 0,
+          "failed": [],
+          "excluded": [],
+          "lost": [],
+          "alt_lost": []
+        },
+        "parallel": {
+          "role_match": 26,
+          "address": 26,
+          "head_key": 26,
+          "preferred_supported": 26,
+          "joint": 26,
+          "branch_joint": 26,
+          "wrong": 0,
+          "preferred_kept": 26,
+          "source_kept": 26,
+          "unique": 19,
+          "n": 26,
+          "deferred": 0,
+          "absent": 0,
+          "failed": [],
+          "excluded": [],
+          "lost": [],
+          "alt_lost": []
+        },
+        "joint": {
+          "role_match": 26,
+          "address": 26,
+          "head_key": 26,
+          "preferred_supported": 26,
+          "joint": 26,
+          "branch_joint": 26,
+          "wrong": 0,
+          "preferred_kept": 26,
+          "source_kept": 26,
+          "unique": 19,
+          "n": 26,
+          "deferred": 0,
+          "absent": 0,
+          "failed": [],
+          "excluded": [],
+          "lost": [],
+          "alt_lost": []
+        }
+      },
+      "K08.4": {
+        "ending": {
+          "role_match": 0,
+          "address": 0,
+          "head_key": 0,
+          "preferred_supported": 0,
+          "joint": 0,
+          "branch_joint": 0,
+          "wrong": 0,
+          "preferred_kept": 1,
+          "source_kept": 1,
+          "unique": 0,
+          "n": 1,
+          "deferred": 1,
+          "absent": 0,
+          "failed": [
+            "T33"
+          ],
+          "excluded": [],
+          "lost": [],
+          "alt_lost": []
+        },
+        "local": {
+          "role_match": 1,
+          "address": 1,
+          "head_key": 1,
+          "preferred_supported": 1,
+          "joint": 1,
+          "branch_joint": 1,
+          "wrong": 0,
+          "preferred_kept": 1,
+          "source_kept": 1,
+          "unique": 1,
+          "n": 1,
+          "deferred": 0,
+          "absent": 0,
+          "failed": [],
+          "excluded": [],
+          "lost": [],
+          "alt_lost": []
+        },
+        "parallel": {
+          "role_match": 1,
+          "address": 1,
+          "head_key": 1,
+          "preferred_supported": 1,
+          "joint": 1,
+          "branch_joint": 1,
+          "wrong": 0,
+          "preferred_kept": 1,
+          "source_kept": 1,
+          "unique": 1,
+          "n": 1,
+          "deferred": 0,
+          "absent": 0,
+          "failed": [],
+          "excluded": [],
+          "lost": [],
+          "alt_lost": []
+        },
+        "joint": {
+          "role_match": 1,
+          "address": 1,
+          "head_key": 1,
+          "preferred_supported": 1,
+          "joint": 1,
+          "branch_joint": 1,
+          "wrong": 0,
+          "preferred_kept": 1,
+          "source_kept": 1,
+          "unique": 1,
+          "n": 1,
+          "deferred": 0,
+          "absent": 0,
+          "failed": [],
+          "excluded": [],
+          "lost": [],
+          "alt_lost": []
+        }
+      },
+      "object": {
+        "ending": {
+          "role_match": 0,
+          "address": 0,
+          "head_key": 0,
+          "preferred_supported": 0,
+          "joint": 0,
+          "branch_joint": 0,
+          "wrong": 0,
+          "preferred_kept": 1,
+          "source_kept": 1,
+          "unique": 0,
+          "n": 1,
+          "deferred": 1,
+          "absent": 0,
+          "failed": [
+            "T06"
+          ],
+          "excluded": [],
+          "lost": [],
+          "alt_lost": []
+        },
+        "local": {
+          "role_match": 1,
+          "address": 1,
+          "head_key": 1,
+          "preferred_supported": 1,
+          "joint": 1,
+          "branch_joint": 0,
+          "wrong": 0,
+          "preferred_kept": 1,
+          "source_kept": 1,
+          "unique": 0,
+          "n": 1,
+          "deferred": 0,
+          "absent": 0,
+          "failed": [],
+          "excluded": [],
+          "lost": [],
+          "alt_lost": []
+        },
+        "parallel": {
+          "role_match": 1,
+          "address": 1,
+          "head_key": 1,
+          "preferred_supported": 1,
+          "joint": 1,
+          "branch_joint": 0,
+          "wrong": 0,
+          "preferred_kept": 1,
+          "source_kept": 1,
+          "unique": 0,
+          "n": 1,
+          "deferred": 0,
+          "absent": 0,
+          "failed": [],
+          "excluded": [],
+          "lost": [],
+          "alt_lost": []
+        },
+        "joint": {
+          "role_match": 1,
+          "address": 1,
+          "head_key": 1,
+          "preferred_supported": 1,
+          "joint": 1,
+          "branch_joint": 0,
+          "wrong": 0,
+          "preferred_kept": 1,
+          "source_kept": 1,
+          "unique": 0,
+          "n": 1,
+          "deferred": 0,
+          "absent": 0,
+          "failed": [],
+          "excluded": [],
+          "lost": [],
+          "alt_lost": []
+        }
+      },
+      "ad": {
+        "ending": {
+          "role_match": 0,
+          "address": 0,
+          "head_key": 0,
+          "preferred_supported": 0,
+          "joint": 0,
+          "branch_joint": 0,
+          "wrong": 2,
+          "preferred_kept": 4,
+          "source_kept": 6,
+          "unique": 0,
+          "n": 6,
+          "deferred": 4,
+          "absent": 0,
+          "failed": [
+            "T01",
+            "T02",
+            "T03",
+            "T04",
+            "T05",
+            "T06"
+          ],
+          "excluded": [],
+          "lost": [
+            "T02",
+            "T03"
+          ],
+          "alt_lost": [
+            "T02",
+            "T03"
+          ]
+        },
+        "local": {
+          "role_match": 4,
+          "address": 4,
+          "head_key": 4,
+          "preferred_supported": 4,
+          "joint": 4,
+          "branch_joint": 3,
+          "wrong": 0,
+          "preferred_kept": 6,
+          "source_kept": 3,
+          "unique": 0,
+          "n": 6,
+          "deferred": 2,
+          "absent": 0,
+          "failed": [
+            "T02",
+            "T03"
+          ],
+          "excluded": [
+            "T01",
+            "T04",
+            "T05"
+          ],
+          "lost": [],
+          "alt_lost": []
+        },
+        "parallel": {
+          "role_match": 5,
+          "address": 5,
+          "head_key": 5,
+          "preferred_supported": 5,
+          "joint": 5,
+          "branch_joint": 4,
+          "wrong": 0,
+          "preferred_kept": 6,
+          "source_kept": 2,
+          "unique": 0,
+          "n": 6,
+          "deferred": 1,
+          "absent": 0,
+          "failed": [
+            "T03"
+          ],
+          "excluded": [
+            "T01",
+            "T02",
+            "T04",
+            "T05"
+          ],
+          "lost": [],
+          "alt_lost": []
+        },
+        "joint": {
+          "role_match": 6,
+          "address": 6,
+          "head_key": 6,
+          "preferred_supported": 6,
+          "joint": 6,
+          "branch_joint": 5,
+          "wrong": 0,
+          "preferred_kept": 6,
+          "source_kept": 1,
+          "unique": 0,
+          "n": 6,
+          "deferred": 0,
+          "absent": 0,
+          "failed": [],
+          "excluded": [
+            "T01",
+            "T02",
+            "T03",
+            "T04",
+            "T05"
+          ],
+          "lost": [],
+          "alt_lost": []
+        }
+      },
+      "emir": {
+        "ending": {
+          "role_match": 26,
+          "address": 26,
+          "head_key": 26,
+          "preferred_supported": 26,
+          "joint": 26,
+          "branch_joint": 26,
+          "wrong": 0,
+          "preferred_kept": 26,
+          "source_kept": 26,
+          "unique": 19,
+          "n": 26,
+          "deferred": 0,
+          "absent": 0,
+          "failed": [],
+          "excluded": [],
+          "lost": [],
+          "alt_lost": []
+        },
+        "local": {
+          "role_match": 26,
+          "address": 26,
+          "head_key": 26,
+          "preferred_supported": 26,
+          "joint": 26,
+          "branch_joint": 26,
+          "wrong": 0,
+          "preferred_kept": 26,
+          "source_kept": 26,
+          "unique": 19,
+          "n": 26,
+          "deferred": 0,
+          "absent": 0,
+          "failed": [],
+          "excluded": [],
+          "lost": [],
+          "alt_lost": []
+        },
+        "parallel": {
+          "role_match": 26,
+          "address": 26,
+          "head_key": 26,
+          "preferred_supported": 26,
+          "joint": 26,
+          "branch_joint": 26,
+          "wrong": 0,
+          "preferred_kept": 26,
+          "source_kept": 26,
+          "unique": 19,
+          "n": 26,
+          "deferred": 0,
+          "absent": 0,
+          "failed": [],
+          "excluded": [],
+          "lost": [],
+          "alt_lost": []
+        },
+        "joint": {
+          "role_match": 26,
+          "address": 26,
+          "head_key": 26,
+          "preferred_supported": 26,
+          "joint": 26,
+          "branch_joint": 26,
+          "wrong": 0,
+          "preferred_kept": 26,
+          "source_kept": 26,
+          "unique": 19,
+          "n": 26,
+          "deferred": 0,
+          "absent": 0,
+          "failed": [],
+          "excluded": [],
+          "lost": [],
+          "alt_lost": []
+        }
+      },
+      "olumsuz_ad": {
+        "ending": {
+          "role_match": 0,
+          "address": 0,
+          "head_key": 0,
+          "preferred_supported": 0,
+          "joint": 0,
+          "branch_joint": 0,
+          "wrong": 0,
+          "preferred_kept": 1,
+          "source_kept": 1,
+          "unique": 0,
+          "n": 1,
+          "deferred": 1,
+          "absent": 0,
+          "failed": [
+            "T33"
+          ],
+          "excluded": [],
+          "lost": [],
+          "alt_lost": []
+        },
+        "local": {
+          "role_match": 1,
+          "address": 1,
+          "head_key": 1,
+          "preferred_supported": 1,
+          "joint": 1,
+          "branch_joint": 1,
+          "wrong": 0,
+          "preferred_kept": 1,
+          "source_kept": 1,
+          "unique": 1,
+          "n": 1,
+          "deferred": 0,
+          "absent": 0,
+          "failed": [],
+          "excluded": [],
+          "lost": [],
+          "alt_lost": []
+        },
+        "parallel": {
+          "role_match": 1,
+          "address": 1,
+          "head_key": 1,
+          "preferred_supported": 1,
+          "joint": 1,
+          "branch_joint": 1,
+          "wrong": 0,
+          "preferred_kept": 1,
+          "source_kept": 1,
+          "unique": 1,
+          "n": 1,
+          "deferred": 0,
+          "absent": 0,
+          "failed": [],
+          "excluded": [],
+          "lost": [],
+          "alt_lost": []
+        },
+        "joint": {
+          "role_match": 1,
+          "address": 1,
+          "head_key": 1,
+          "preferred_supported": 1,
+          "joint": 1,
+          "branch_joint": 1,
+          "wrong": 0,
+          "preferred_kept": 1,
+          "source_kept": 1,
+          "unique": 1,
+          "n": 1,
+          "deferred": 0,
+          "absent": 0,
+          "failed": [],
+          "excluded": [],
+          "lost": [],
+          "alt_lost": []
+        }
+      }
+    },
+    "design": {
+      "ending": {
+        "matched": 9,
+        "failed": [
+          "D02",
+          "D03",
+          "D05",
+          "D07",
+          "D08",
+          "D13",
+          "D14"
+        ]
+      },
+      "local": {
+        "matched": 15,
+        "failed": [
+          "D13"
+        ]
+      },
+      "parallel": {
+        "matched": 16,
+        "failed": []
+      },
+      "joint": {
+        "matched": 16,
+        "failed": []
+      }
+    },
+    "extra": 20,
+    "inventory": {
+      "available": 33,
+      "original_available": 33,
+      "preferred_available": 33,
+      "alternate_available": 6
+    }
+  },
+  "finished_utc": "2026-12-18T20:53:49.358027+00:00",
+  "checks": 36,
+  "outputs": {
+    "izler.jsonl": "4a6cf8f15c82ae45ad06815237389e2649780bad9782d5aeaabf2b3f41f50580",
+    "inceleme.tsv": "5c2352c1f012744dc90833c3b3db42d1c6335211921794e75d0f12b5b45e5437",
+    "karsilastirma.json": "6d53e87c187afe30a55b6aa8eb59d2a96b08e490ada77bc77f9dcd10d7c2edad",
+    "kontroller.json": "b3b09df443b3627d5e1749906ec993898647348ffe2aaebad0197341e1197819",
+    "result.json": "78e417e6513345833a6149b92f0e50967025fdfa4819c6bba973f3f6dac1ab58",
+    "SONUC.md": "ac96f04dd8be5c80f018610ac714febe027505daa94c739707e9196168666653"
+  }
+}

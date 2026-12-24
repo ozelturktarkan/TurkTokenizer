@@ -1,0 +1,101 @@
+{
+  "phase": "P454",
+  "preparation": "014ce24a51871bcbccce4068c3281b329e2bebe6b1431164282c06e239679e90",
+  "a1_contract_id": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "split": "P454 · 37 TRAIN konumu ve 49 ayrı kontrol · P453 izleri",
+  "agent_draft": true,
+  "sealed_test_used": false,
+  "applied": false,
+  "production_changed": false,
+  "training_applied": false,
+  "calibration_applied": false,
+  "source_run": "20261218T213114182817Z",
+  "split_counts": {
+    "main": 37,
+    "main_unique": 36,
+    "controls": 49,
+    "traces": 1220,
+    "stages": {
+      "p453": {
+        "total": 37,
+        "verdicts": {
+          "ertele": 13,
+          "uyum": 23,
+          "sinir_farki": 1
+        },
+        "source": 24,
+        "unique": 16,
+        "multiple": 7
+      },
+      "sinir": {
+        "total": 37,
+        "verdicts": {
+          "ertele": 13,
+          "uyum": 24
+        },
+        "source": 24,
+        "unique": 17,
+        "multiple": 7
+      },
+      "eylem": {
+        "total": 37,
+        "verdicts": {
+          "uyum": 28,
+          "ertele": 9
+        },
+        "source": 28,
+        "unique": 20,
+        "multiple": 8
+      },
+      "virgul": {
+        "total": 37,
+        "verdicts": {
+          "uyum": 31,
+          "ertele": 6
+        },
+        "source": 31,
+        "unique": 23,
+        "multiple": 8
+      },
+      "tekrar": {
+        "total": 37,
+        "verdicts": {
+          "uyum": 36,
+          "ertele": 1
+        },
+        "source": 36,
+        "unique": 27,
+        "multiple": 9
+      },
+      "basvuru": {
+        "total": 37,
+        "verdicts": {
+          "uyum": 37
+        },
+        "source": 37,
+        "unique": 28,
+        "multiple": 9
+      }
+    },
+    "primary": "tekrar",
+    "kept": 37,
+    "recovered": 12,
+    "fixed": 1,
+    "preserved": 23,
+    "single_kept": 16,
+    "unchanged": 23,
+    "stable_controls": 49,
+    "stable_extra": 2,
+    "reference_only": 1
+  },
+  "finished_utc": "2026-12-18T21:45:36.981442+00:00",
+  "checks": 40,
+  "outputs": {
+    "izler.jsonl": "66c20cfd95b13491f26431fe3e4242d402aadb9a49d8287fc8aab44b9cb1f915",
+    "inceleme.tsv": "e21956a2c57214578878eef0b337389c972751a0a4980eff8fe9385e630a7a04",
+    "karsilastirma.json": "a4464cf523965a536d56e5d6562abee953921f23219791630fddcd37ffa8d536",
+    "kontroller.json": "f69e4c61a797c932210c15a005cdec945d8067db1eac1b6623b718da0aedf2dc",
+    "result.json": "af7e31bd15632dde64f2897533ebefbb4258a56a1fa50e60cd8cdb95fdc795fb",
+    "SONUC.md": "19a2b8e07da94f829ff1e9339dd63d3ddb1f1afe461673e4d1c98f0f2f7e0867"
+  }
+}

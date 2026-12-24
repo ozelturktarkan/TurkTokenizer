@@ -1,0 +1,175 @@
+{
+  "phase": "P484",
+  "preparation": "b596bd5f84c2675f079cbfe3e914548ee5d7411ae1753b13e39e15907e143b91",
+  "a1_contract_id": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "split": "P484 · Altı çift ve 357 soruda kaynak ayrımı · TRAIN",
+  "agent_draft": true,
+  "sealed_test_used": false,
+  "applied": false,
+  "production_changed": false,
+  "training_applied": false,
+  "calibration_applied": false,
+  "source_run": "20261220T185124738213Z",
+  "checkpoint": "7ee06839d31b32b82da3c9622a5c0b15f16b2a6aae6df42e8e3d62a693d03980",
+  "split_counts": {
+    "questions": 389,
+    "addresses": 365,
+    "traces": 6834,
+    "units": 5913,
+    "paired": 24,
+    "divergent": 0,
+    "extra_changed": 0,
+    "unresolved": 6,
+    "witnesses": 532,
+    "source_before": {
+      "kaynak destekli": 122,
+      "kaynak adayı yok": 7,
+      "kaynak adayı var, destek dışı": 218,
+      "kaynak tanımsız": 8,
+      "kaynak etiketi desteklenmiyor": 2
+    },
+    "source_after": {
+      "kaynak destekli": 122,
+      "kaynak adayı yok": 7,
+      "kaynak adayı var, destek dışı": 218,
+      "kaynak tanımsız": 8,
+      "kaynak etiketi desteklenmiyor": 2
+    },
+    "differences": {
+      "istek kipi": 17,
+      "diğer ek farkı": 2,
+      "geniş zaman ve -ken": 156,
+      "ek fiil ve -ken": 5,
+      "diğer kök veya tür farkı": 9,
+      "aynı ek etiketleri, farklı anahtar": 9,
+      "-madan ve eylem adı": 20
+    },
+    "all_rows": {
+      "old": {
+        "one": 351,
+        "multi": 6,
+        "preferred": 348,
+        "source": 122,
+        "one_loss": [],
+        "preferred_loss": [],
+        "source_loss": [],
+        "root_support_loss": [],
+        "changed": 0
+      },
+      "local_only": {
+        "one": 353,
+        "multi": 4,
+        "preferred": 348,
+        "source": 121,
+        "one_loss": [],
+        "preferred_loss": [],
+        "source_loss": [
+          "P470 · 1.1.380/2"
+        ],
+        "root_support_loss": [],
+        "changed": 2
+      },
+      "full": {
+        "one": 351,
+        "multi": 6,
+        "preferred": 348,
+        "source": 122,
+        "one_loss": [],
+        "preferred_loss": [],
+        "source_loss": [],
+        "root_support_loss": [],
+        "changed": 0
+      }
+    },
+    "main": {
+      "old": {
+        "one": 0,
+        "multi": 6,
+        "preferred": 5,
+        "source": 3,
+        "one_loss": [],
+        "preferred_loss": [],
+        "source_loss": [],
+        "root_support_loss": [],
+        "changed": 0
+      },
+      "local_only": {
+        "one": 2,
+        "multi": 4,
+        "preferred": 5,
+        "source": 2,
+        "one_loss": [],
+        "preferred_loss": [],
+        "source_loss": [
+          "P470 · 1.1.380/2"
+        ],
+        "root_support_loss": [],
+        "changed": 2
+      },
+      "full": {
+        "one": 0,
+        "multi": 6,
+        "preferred": 5,
+        "source": 3,
+        "one_loss": [],
+        "preferred_loss": [],
+        "source_loss": [],
+        "root_support_loss": [],
+        "changed": 0
+      }
+    },
+    "controls": {
+      "old": {
+        "one": 351,
+        "multi": 0,
+        "preferred": 343,
+        "source": 119,
+        "one_loss": [],
+        "preferred_loss": [],
+        "source_loss": [],
+        "root_support_loss": [],
+        "changed": 0
+      },
+      "local_only": {
+        "one": 351,
+        "multi": 0,
+        "preferred": 343,
+        "source": 119,
+        "one_loss": [],
+        "preferred_loss": [],
+        "source_loss": [],
+        "root_support_loss": [],
+        "changed": 0
+      },
+      "full": {
+        "one": 351,
+        "multi": 0,
+        "preferred": 343,
+        "source": 119,
+        "one_loss": [],
+        "preferred_loss": [],
+        "source_loss": [],
+        "root_support_loss": [],
+        "changed": 0
+      }
+    }
+  },
+  "finished_utc": "2026-12-20T19:05:10.235987+00:00",
+  "checks": 44,
+  "outputs": {
+    "izler.jsonl": "d202680756db3bb05988f9e0810a441520960bb239b9f1ba651f00dc8704edf2",
+    "inceleme.tsv": "41e715d5237fd5b28cff336009d803bb51c0ed87bb3937e485e0012cf107bb7c",
+    "kontroller.tsv": "edcc5421a815a6ae619fa04e222cea94c3dd2fdf2dd96dac9f75550238b3ce5c",
+    "coklu.tsv": "20ef08d5c0cda4b1af0a16495108a36cb79b99fbee8299b35ab6763f4773f7cb",
+    "yan_etkiler.tsv": "82c30f0d8d425dcf7a93a5918e8391050fa6a5d9fc993ebfb77d56a2027c0968",
+    "rakipler.tsv": "aaf2e159f157b16ad755c97061a1337cf65eea637405096762daeb1665b1b6df",
+    "kaynak.tsv": "8d720a25294ad420f7878af68088e3289f2cf35a1606c7a39e8e86ca2e22ab12",
+    "taniklar.tsv": "3684e328bab5cfbe940ae3af7239fb35f20bc81b7da076ed9a1bf078862b5830",
+    "birimler.jsonl": "209b82e50fd5d79fd3e3e8199bda274ca1924673a546994b8a581cc66c72535a",
+    "acik.tsv": "e8f320a6a8bc5b58b6fdc31ff0f813fd963f4d4b552bc0d58d815ddf717f5501",
+    "karsilastirma.json": "cfc14801be59fb5931c4c80addcdfbcb6ad21fd66d85998ad988d2f8ea662622",
+    "kontroller.json": "cc783735e34b3c9224aac2c49e0d138e63ae1b9acd07a00c7d3df325ff43fda0",
+    "result.json": "fc1fe0435c71222c147441bfc2a2aa8e670ab62dfe1de0fadc94c44541cb6c23",
+    "SONUC.md": "7283fa0c66e5578277faa9e66a5bbf12ae2f89a199fee1fe4f037f23e383334e"
+  }
+}

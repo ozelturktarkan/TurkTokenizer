@@ -1,0 +1,107 @@
+{
+  "a1": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "a3": "P181C:P21:66f32acc629b41b43dbc90b20c92fa09c587fcff06f368c90c9bbebe6173112b:90af1a6da18ec6e570263106f5c5e0d17b7d6bbbd2474511266991d1c76f71c6:294cac0e56c43242fbd0f9faf446f0a87a74d5300ac05a12d2fe540cd6649e81:0fbc653fe42f2689968f9694a69ed149caca489f18bd375d2351c61f749b9ae8:ce380cab054137985c3ec75ba67c2cf0d253d1c162379ee057ce1c12ec7d79b8:540ec3b4348f9fceaeb3e1f7f738ac2974da6d9527da5f017edefa4b77427f41:isaret",
+  "a2": "P185:68e221038b5d1375b4b2670d79c2df849fe80a632a2a53e0f7685546869f76ea:P184:09fcd83d85a181643c27c6c306255d66dd1e88560d93d842b28789e6a20490ee",
+  "source": {
+    "sentences": 27512,
+    "source_tokens": 364498
+  },
+  "excluded": {
+    "controlled_proper_unknown_root": 2011,
+    "natural_proper_unknown_root": 25,
+    "natural_common_unaligned": 7
+  },
+  "totals": {
+    "natural_proper": {
+      "rows": 7,
+      "recovered": 6,
+      "new_paths": 13,
+      "new_physical": 13,
+      "original_reference": 0,
+      "missed": 1
+    },
+    "controlled_proper": {
+      "rows": 2841,
+      "recovered": 2713,
+      "new_paths": 4263,
+      "new_physical": 4265,
+      "original_reference": 0,
+      "physical_recovered": 2711,
+      "missed": 128,
+      "physical_original_reference_unavailable": 128,
+      "physical_original_physical_ambiguous": 2
+    },
+    "natural_common": {
+      "rows": 93833,
+      "no_false_open": 83180,
+      "new_paths": 17679,
+      "new_physical": 17679,
+      "original_reference": 90546,
+      "false_open": 10653,
+      "false_with_noun": 10460
+    }
+  },
+  "datives": {
+    "natural_proper": {
+      "rows": 1,
+      "recovered": 1,
+      "new_paths": 1,
+      "new_physical": 1,
+      "original_reference": 0
+    },
+    "controlled_proper": {
+      "rows": 495,
+      "recovered": 462,
+      "new_paths": 523,
+      "new_physical": 525,
+      "original_reference": 0,
+      "physical_recovered": 460,
+      "missed": 33,
+      "physical_original_reference_unavailable": 33,
+      "physical_original_physical_ambiguous": 2
+    },
+    "natural_common": {
+      "rows": 9564,
+      "no_false_open": 8128,
+      "new_paths": 2177,
+      "new_physical": 2177,
+      "original_reference": 9295,
+      "false_open": 1436,
+      "false_with_noun": 1418
+    }
+  },
+  "unique": {
+    "natural_proper": 7,
+    "controlled_proper": 1231,
+    "natural_common": 21768
+  },
+  "shared_forms": 67,
+  "shared": {
+    "rows": 345,
+    "false_open": 314
+  },
+  "names": 34465,
+  "diagnostic": {
+    "input": "tarkana",
+    "complete": true,
+    "baseline_complete": true,
+    "baseline_keys": [],
+    "baseline_proper": [],
+    "variants": [
+      {
+        "key": "[\"tarkan\",\"PROPN\",[[\"CASE_DAT\",\"-\"]],\"PROPN\"]",
+        "ids": [
+          182724,
+          223480
+        ],
+        "spelling": "Tarkan'a"
+      }
+    ],
+    "reference": "[\"tarkan\",\"PROPN\",[[\"CASE_DAT\",\"-\"]],\"PROPN\"]",
+    "original_reference": false,
+    "new_paths": 1,
+    "new_physical": 1,
+    "outcome": "recovered",
+    "physical_outcome": "recovered"
+  }
+}

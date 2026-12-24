@@ -1,0 +1,94 @@
+"""Öneriler kapatılana kadar yalnız ham bağlamlar, adaylar ve önceki tercihler."""
+from experiments.p549_kok_ve_yan_cumle.tarama import inputs,cache_for,resolver,context,batches
+from .hazirla import HERE,PREV,RUN,P545,P546,require,digest,save,read
+from .bag import inspect,choose,pairs,physical
+
+
+def train(engine,prior,tick):
+    # P549'un düzeltilen bağlam eşlemesini ve etiket içermeyen dizinini aynen kullan.
+    addresses=read(PREV/"adresler.json")
+    jobs,raw=inputs(addresses)
+    tick("TRAIN adresleri hizalandı. Kayıtlı P21 komşuları okunuyor")
+    resolve=resolver(engine,cache_for(raw))
+    result={}
+    for k in addresses["assessment"]:
+        ctx,u,doc=jobs[k]
+        w=prior[k]
+        words=ctx.words(u)
+        require(w["origin"]=="inner" and w["complete"] and w["doc"]==doc and
+                w["raw"]==words[u.index] and w["first"]in w["keys"] and w["selected"]in w["keys"],k+" ilk yol")
+        left,right=context(ctx,resolve)(u)
+        facts=inspect(left,right,w["keys"])
+        require([list(p)for p in facts["pool"]]==w["pool"] and facts["root"]==w["root"] and
+                facts["evidence"]==w["evidence"],k+" P549 gözlemleri")
+        decision=choose(w["first"],facts,right)
+        require(decision["selected"]in w["keys"] and decision["broad"]in w["keys"],k+" adaylar")
+        result[k]=dict(**decision,raw=w["raw"],doc=doc,previous=w["selected"],
+                       neighbors=[v.raw for v in right],before_role=facts["evidence"]["role"])
+    require(len(result)==146,"146 ayrılmış kontrol")
+    return result
+
+
+def panel(resolve,prior):
+    from context_p21 import prepare_text,MORPH_KINDS
+    raw=read(P546/"girdiler.json")
+    starts=read(P545/"p185.json")
+    require(raw.keys()==starts.keys()==prior.keys() and len(raw)==515,"Panel adresleri")
+    records={}
+    for text,rows in batches(raw):
+        ctx=prepare_text(text)
+        units={(u.start,u.end):u for u in ctx.units if u.kind in MORPH_KINDS}
+        around=context(ctx,resolve)
+        for row in rows:
+            k=row["address"]
+            old=prior[k]
+            enc={t["key"]:t["ids"]for t in starts[k]["candidates"]}
+            anchor,ids=old["selected"],old["ids"]
+            first=old["first"]
+            carry=first!=starts[k]["chosen"]
+            original=ids if carry else starts[k]["ids"]
+            require(anchor==old["cold"] and ids==old["cold_ids"] and ids in enc[anchor] and
+                    original in enc[first] and (not carry or first==anchor),k+" iki başlangıç")
+            active=not carry and bool(pairs(enc))
+            if active:
+                u=units[row["start"],row["end"]]
+                left,right=around(u)
+                facts=inspect(left,right,enc)
+                kept=choose(anchor,facts,right)
+                fresh=choose(first,facts,right)
+                a,b=kept["selected"],fresh["selected"]
+            else:
+                a,b=anchor,first
+            selected,seq,defer=physical(anchor,a,ids,enc)
+            cold,cold_ids,cold_defer=physical(first,b,original,enc)
+            require(seq in enc[selected] and cold_ids in enc[cold] and k not in records,k+" panel dizisi")
+            records[k]=dict(first=first,anchor=anchor,selected=selected,ids=seq,deferred=defer,
+                cold=cold,cold_ids=cold_ids,cold_deferred=cold_defer,carry=carry,
+                evidence=kept["evidence"] if active else None,cold_evidence=fresh["evidence"] if active else None,
+                current=kept if active else None,rebuild=fresh if active else None)
+    return records
+
+
+def verify_trace(out,tag):
+    proof=read(out/"oneri_makbuzu.json")
+    require(proof["phase"]=="P550" and proof["preparation"]==tag and
+            proof["sha256"]==digest(out/"oneriler.json") and
+            proof["components"]==read(HERE/"plan.json")["components"],"P550 öneri makbuzu")
+
+
+def scan(out,tag,tick,lock):
+    if (out/"oneri_makbuzu.json").is_file():
+        verify_trace(out,tag)
+        tick("Kapatılmış öneriler doğrulandı")
+        return
+    from typed_candidates_p21 import Analyzer
+    engine=Analyzer()
+    require(engine.manifest()==lock["native_manifest"],"P21 aday motoru")
+    data=read(RUN/"oneriler.json")
+    tr=train(engine,data["train"],tick)
+    tick("146 kayıt tamamlandı. 515 panel konumu iki başlangıçla inceleniyor")
+    pv=panel(resolver(engine,{}),data["panel"])
+    save(out/"oneriler.json",dict(train=tr,panel=pv))
+    save(out/"oneri_makbuzu.json",dict(phase="P550",preparation=tag,
+         components=read(HERE/"plan.json")["components"],sha256=digest(out/"oneriler.json")))
+    verify_trace(out,tag)

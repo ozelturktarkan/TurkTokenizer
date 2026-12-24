@@ -1,0 +1,13 @@
+{
+  "stage": "P116",
+  "baseline_experiment": "P115-20260923",
+  "created_utc": "2026-09-23T08:23:33.540169+00:00",
+  "hypothesis": "Immutable per-rule suffix predicates plus within-target equivalent predicate sharing reduce actual first-use and warm search work at unchanged 4 MiB candidate cache.",
+  "scope": "Only suffix_filter mask implementation, new immutable suffix_plan module and diagnostic-only inspection RPCs. P115 remaining Rust sources byte-identical. No rules, candidates, search order/budgets, scores, IDs, f32, representation or cache policy change. Same 1024 entry and 4 MiB cache; no target-result cache.",
+  "implementation": "OnceLock lazy immutable plan; all ROWS retain order. Always-true row sentinel; other key=(suffix, outputVERB && suffixendsa/e). Four progressive variants constructed once; exact str.contains retained. Per-target group bool values reconstructed to identical row bool mask. No bit packing.",
+  "timing": "Six fresh paired baseline/candidate processes, alternating AB/BA; original 84 texts first+3 warm; no hidden mask warmup. Ready/init/first and ready+init+first separately. Stats, hashes, plan inspection, memory outside pass timer. BPE three fresh processes same local Rust driver. No OS flush, no outlier deletion.",
+  "decision": "Primary first84 and process-median warm candidate/baseline geometric ratios, 50000 paired bootstrap seed1162026. Local first/warm gain only if corresponding upper95%<1; promote neither public default nor general BPE superiority. First gain does not mean cache-free panel. Report ready+init+first ratio too; all six pairs retained.",
+  "validation": "2084 physicalID/wire/decode/unfuse;484fullaudit;cacheedges;396rawlimits;existing deep profiler trees and work counters; direct mask equality against unchanged possible for all actual targets of2084oracle encode and raw suite. Direct and Rust-normalized Unicode/adversarial, ROWsuffix/progressive constructed cases and prefix implication tests. Oracle not performance timed. Dedicated same-source baselineprofile/candidateprofile single paired84+3 diagnostic; timings descriptive only, work/cache equals P115.",
+  "memory": "Native PID ready/init/first/final WS/private/peak; plan inspection must not initialize plan. Report exact reserved element/string capacities as allocation estimate excluding allocator overhead and actual PID differences; executable size delta. First-use plan creation inside first84 and fresh one-word probe, not init.",
+  "continuation": "Latest user authorizes one P116. Wrapper run, Muhalif review, report and await user. Automatic continuation disabled."
+}

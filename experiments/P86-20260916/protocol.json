@@ -1,0 +1,32 @@
+{
+  "stage": "P86",
+  "created_utc": "2026-09-16T20:26:33.770422+00:00",
+  "objective": "Profile frozen P82 and evaluate read-only Windows mapped I/O without changing morphology or P85 representation.",
+  "status": "Development engineering experiment; 14-document exploratory pilot already observed before this validation/benchmark plan.",
+  "primary": "fast.exe: mapped P82 table/lexicon/codec reads and P84 postprocessing surfaces",
+  "ablation": "mapped.exe: mapped P82 only, original P84 surface reader",
+  "baseline": "baseline.exe: frozen P82 rlib and original P84/P85 representation sources",
+  "constraints": [
+    "No candidate/rule/score/weight/ID changes",
+    "P85 wire byte equality",
+    "No retraining or evaluation-based quality tuning",
+    "No public default change",
+    "No 10 MiB target"
+  ],
+  "candidate_cache_limit_bytes": 4194304,
+  "validation": {
+    "fixture_documents": 2084,
+    "full_baseline_audits": "all 84 panel texts plus 400 existing evaluation comments",
+    "cache_disabled": "12 frozen smoke texts and first 14 evaluation comments",
+    "classifier": "Reuse all three fused_sum and fused_proj P85 models on 400 comments; reproduce probabilities"
+  },
+  "benchmark": {
+    "e2e": "14 old evaluation comments; baseline, mapped, fast, HF BPE, Rust BPE; 3 fresh processes each, rotated order; 1 first and 3 warm repeats; fixed P85 fused_sum model/BPE model per seed",
+    "panel": "84 panel documents; baseline and fast; 3 fresh processes each rotated, first pass and repeat pass; cache turnover expected",
+    "cache": "4 MiB candidate payload identical; no OS cache flush; first means empty application candidate cache, not cold disk",
+    "statistics": "Median first-process times and median nine warm timings; descriptive local measurements, not statistical speed confidence bounds",
+    "memory": "Working set/RSS and private commit measured separately; mapped file pages count toward RSS. No total RAM ceiling."
+  },
+  "closed_test_used": false,
+  "new_independent_accuracy_claim": false
+}

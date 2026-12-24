@@ -1,0 +1,1449 @@
+{
+  "phase": "P417",
+  "status": "STATIC_INVENTORY_COMPLETE",
+  "archive_only": true,
+  "agent_draft": true,
+  "development_only": true,
+  "independent_human_review": false,
+  "independent_evaluation": false,
+  "a1_contract_id": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "source_changes": 0,
+  "production_changed": false,
+  "training_applied": false,
+  "applied": false,
+  "experiment_started": false,
+  "sealed_test_used": false,
+  "model_training": false,
+  "score_replay": false,
+  "new_selector_errors_counted": 0,
+  "new_train_reviews": 0,
+  "remaining_total": 0,
+  "levels": {
+    "B": "Yüzey",
+    "A": "Hedef adayları",
+    "C": "Komşu çifti",
+    "Y": "Sözdizimsel bağ",
+    "S": "Anlam ve gönderge"
+  },
+  "features": [
+    {
+      "feature": "ad_basi_var",
+      "level": "Y",
+      "label": "Ad başı var",
+      "evidence": "Sağdaki ad ve adlaşma adaylarını yan cümle sınırına kadar listele.",
+      "guard": "Bir adın varlığı, hedefin ona bağlı olduğunu göstermez.",
+      "level_name": "Sözdizimsel bağ",
+      "branches": [
+        "K01.1",
+        "K08.2"
+      ],
+      "families": [
+        "K01",
+        "K08"
+      ]
+    },
+    {
+      "feature": "nitelik_ada_bagli",
+      "level": "Y",
+      "label": "Nitelik bir ada bağlı",
+      "evidence": "Niteleyici ile ad başı arasında kapsam ve bağ uyumu ara.",
+      "guard": "Aynı söz bir eylemi de niteleyebiliyorsa bağ açık kalır.",
+      "level_name": "Sözdizimsel bağ",
+      "branches": [
+        "K01.1",
+        "K15.3",
+        "K16.2",
+        "K16.4"
+      ],
+      "families": [
+        "K01",
+        "K15",
+        "K16"
+      ]
+    },
+    {
+      "feature": "derecelenebilir_bas",
+      "level": "S",
+      "label": "Baş derecelenebilir",
+      "evidence": "Özellik veya eylem başını belirleyip derecelenebilirlik bilgisiyle karşılaştır.",
+      "guard": "Bir sıfat adayı tek başına derece kabul ettiğini kanıtlamaz.",
+      "level_name": "Anlam ve gönderge",
+      "branches": [
+        "K01.2"
+      ],
+      "families": [
+        "K01"
+      ]
+    },
+    {
+      "feature": "derece_ozellik_veya_eylemde",
+      "level": "Y",
+      "label": "Derece özellik veya eylem üzerinde",
+      "evidence": "Derece sözü ile özellik ve eylem adaylarının yerini karşılaştır.",
+      "guard": "Miktar veya karşılaştırma okumasını elemeden bağ kurma.",
+      "level_name": "Sözdizimsel bağ",
+      "branches": [
+        "K01.2"
+      ],
+      "families": [
+        "K01"
+      ]
+    },
+    {
+      "feature": "ayrilma_obegi",
+      "level": "Y",
+      "label": "Ayrılma öbeği var",
+      "evidence": "CASE_ABL olasılığı taşıyan sözcüğün bağlı olduğu başı ve öbek sınırını bul.",
+      "guard": "Tek adayda ayrılma bulunması, tüm öbeğin görevini belirlemez.",
+      "level_name": "Sözdizimsel bağ",
+      "branches": [
+        "K01.3"
+      ],
+      "families": [
+        "K01"
+      ]
+    },
+    {
+      "feature": "iki_alternatif_karsilasiyor",
+      "level": "S",
+      "label": "İki seçenek karşılaştırılıyor",
+      "evidence": "İki paralel öğe, ayrılma ve karşılaştırma kalıbı ara.",
+      "guard": "İkinci seçeneğin kapsamı ve anlam eşdeğerliği belirsiz olabilir.",
+      "level_name": "Anlam ve gönderge",
+      "branches": [
+        "K01.3"
+      ],
+      "families": [
+        "K01"
+      ]
+    },
+    {
+      "feature": "belirli_gonderge",
+      "level": "S",
+      "label": "Belirli bir gönderge var",
+      "evidence": "Özel ad, unvan ve metindeki tekrarları aynı varlığa bağla.",
+      "guard": "Büyük harf ve kesme tek başına kişiyi veya kurumu saptamaz.",
+      "level_name": "Anlam ve gönderge",
+      "branches": [
+        "K02.1"
+      ],
+      "families": [
+        "K02"
+      ]
+    },
+    {
+      "feature": "ad_veya_unvan_bagi",
+      "level": "Y",
+      "label": "Ad veya unvan bağı var",
+      "evidence": "Olası ad dizisi ile unvanın sırasını ve ortak çekim sınırını incele.",
+      "guard": "Başlık ve tümce başı büyük harfi yanıltabilir.",
+      "level_name": "Sözdizimsel bağ",
+      "branches": [
+        "K02.1"
+      ],
+      "families": [
+        "K02"
+      ]
+    },
+    {
+      "feature": "tur_gondergesi",
+      "level": "S",
+      "label": "Tür adı kullanılıyor",
+      "evidence": "Ortak adın sınıf bildiren bağlamlarını ve olası özel ad göndergesini karşılaştır.",
+      "guard": "NOUN seçeneği özel adla eş biçimli olabilir.",
+      "level_name": "Anlam ve gönderge",
+      "branches": [
+        "K02.2"
+      ],
+      "families": [
+        "K02"
+      ]
+    },
+    {
+      "feature": "ad_cekimi",
+      "level": "A",
+      "label": "Ad çekimi var",
+      "evidence": "Her hedef yolunda ad tabanının açık sayı, iyelik veya hâl çekimi bulunmalı.",
+      "guard": "Yalın sıfır çekim ve adlaşmış başka türler bu dar denetimin dışında.",
+      "level_name": "Hedef adayları",
+      "branches": [
+        "K02.2"
+      ],
+      "families": [
+        "K02"
+      ]
+    },
+    {
+      "feature": "tamlanan_bulundu",
+      "level": "Y",
+      "label": "Tamlanan bulundu",
+      "evidence": "Hedefin ilgi olasılığını izleyen iyelikli ad veya adlaşmış eylem başlarını sırala.",
+      "guard": "En yakın iyelikli öğe başka bir tamlamanın içinde kalabilir.",
+      "level_name": "Sözdizimsel bağ",
+      "branches": [
+        "K03.1"
+      ],
+      "families": [
+        "K03"
+      ]
+    },
+    {
+      "feature": "ilgi_bagi_hedeften_basliyor",
+      "level": "Y",
+      "label": "İlgi bağı hedefte başlıyor",
+      "evidence": "CASE_GEN olasılığı ile ilerideki uyumlu iyelik başı arasında bağ ara.",
+      "guard": "-ın yüzeyi ikinci tekil iyelikle karışır. Sadece hedefe bakma.",
+      "level_name": "Sözdizimsel bağ",
+      "branches": [
+        "K03.1",
+        "K05.4",
+        "K07.3"
+      ],
+      "families": [
+        "K03",
+        "K05",
+        "K07"
+      ]
+    },
+    {
+      "feature": "tamlayan_cozuldu",
+      "level": "Y",
+      "label": "Tamlayan çözüldü",
+      "evidence": "Soldaki ilgi adayları ile iyelikli başın kişi uyumunu ve iç içe öbekleri incele.",
+      "guard": "Birden fazla açık veya örtük tamlayan varsa tek sahip seçme.",
+      "level_name": "Sözdizimsel bağ",
+      "branches": [
+        "K03.2"
+      ],
+      "families": [
+        "K03"
+      ]
+    },
+    {
+      "feature": "hedef_tamlanan",
+      "level": "Y",
+      "label": "Hedef tamlanan",
+      "evidence": "Açık ilgi öbeği veya ad tamlamasıyla hedefin birleşebildiği sınırları karşılaştır.",
+      "guard": "POSS olasılığı hedefin tamlanan olduğunu tek başına göstermez.",
+      "level_name": "Sözdizimsel bağ",
+      "branches": [
+        "K03.2",
+        "K04.2",
+        "K04.3",
+        "K05.5",
+        "K06.1",
+        "K09.5"
+      ],
+      "families": [
+        "K03",
+        "K04",
+        "K05",
+        "K06",
+        "K09"
+      ]
+    },
+    {
+      "feature": "tur_bildiren_yalin_ad",
+      "level": "S",
+      "label": "Yalın ad tür bildiriyor",
+      "evidence": "Yalın ortak ad ile sağ başın bir alt tür veya terim adı kurup kurmadığına bak.",
+      "guard": "Yan yana iki ad, sıralama ya da özel ad da olabilir.",
+      "level_name": "Anlam ve gönderge",
+      "branches": [
+        "K03.3"
+      ],
+      "families": [
+        "K03"
+      ]
+    },
+    {
+      "feature": "birlesik_adi_bitiren_bas",
+      "level": "Y",
+      "label": "Birleşik adın son başı",
+      "evidence": "Son sözcüğe gelen dış hâl ve iç iyeliğin önceki adlarla ilişkisini kur.",
+      "guard": "Ad sınırını doğrulamadan yakındaki başı seçme.",
+      "level_name": "Sözdizimsel bağ",
+      "branches": [
+        "K03.3"
+      ],
+      "families": [
+        "K03"
+      ]
+    },
+    {
+      "feature": "yerel_gecisli_eylem",
+      "level": "S",
+      "label": "Yerel fiil geçişli",
+      "evidence": "Yerel fiil adayını ve çatı zincirini, kullanılan anlamın geçişlilik bilgisiyle eşleştir.",
+      "guard": "VERB türü geçişliliği kodlamaz. Birden çok anlam ve çatı mümkündür.",
+      "level_name": "Anlam ve gönderge",
+      "branches": [
+        "K04.1"
+      ],
+      "families": [
+        "K04"
+      ]
+    },
+    {
+      "feature": "hedef_belirtili_nesne",
+      "level": "Y",
+      "label": "Hedef belirtili nesne",
+      "evidence": "Yerel fiile bağlanan nesne öbeğini, özne ve tamlanan rakipleriyle karşılaştır.",
+      "guard": "Belirtme adayı veya son ünlü kanıt olarak kendi sonucunu doğrulayamaz.",
+      "level_name": "Sözdizimsel bağ",
+      "branches": [
+        "K04.1",
+        "K04.3",
+        "K06.2",
+        "K07.1"
+      ],
+      "families": [
+        "K04",
+        "K06",
+        "K07"
+      ]
+    },
+    {
+      "feature": "dis_hal_yok",
+      "level": "A",
+      "label": "Dış hâl olayı yok",
+      "evidence": "Bütün yollar yalın ad çekiminde kalmalı ve hiçbirinde CASE olayı bulunmamalı.",
+      "guard": "Eksik havuzda yokluk çıkarma. İç hâl veya türetim varsa bu dar ölçüt susar.",
+      "level_name": "Hedef adayları",
+      "branches": [
+        "K04.2"
+      ],
+      "families": [
+        "K04"
+      ]
+    },
+    {
+      "feature": "ad_cogul_kanitli",
+      "level": "A",
+      "label": "Ad biçimsel olarak çoğul",
+      "evidence": "Bütün yalın ad tabanlı çekim yollarında NUMBER_PL bulunmalı.",
+      "guard": "POSS_3_PLUR tek başına ad çoğulu değildir. Anlamsal sayı çıkarma.",
+      "level_name": "Hedef adayları",
+      "branches": [
+        "K05.1",
+        "K05.2",
+        "K05.4"
+      ],
+      "families": [
+        "K05"
+      ]
+    },
+    {
+      "feature": "sahip_ucuncu_tekil",
+      "level": "S",
+      "label": "Sahip üçüncü tekil kişi",
+      "evidence": "Açık tamlayan veya önceki tekil göndergeyi başa bağla.",
+      "guard": "POSS_3_SING biçimi çoğul tamlayanla da kullanılabilir.",
+      "level_name": "Anlam ve gönderge",
+      "branches": [
+        "K05.1"
+      ],
+      "families": [
+        "K05"
+      ]
+    },
+    {
+      "feature": "sahip_ucuncu_cogul",
+      "level": "S",
+      "label": "Sahip üçüncü çoğul kişi",
+      "evidence": "Bağlantılı kişi grubunu, tamlayanı ve eşgüdümlü göndergeyi doğrula.",
+      "guard": "Çoğul eyleyici veya -ları yüzeyi sahipliği kanıtlamaz.",
+      "level_name": "Anlam ve gönderge",
+      "branches": [
+        "K05.2",
+        "K05.3"
+      ],
+      "families": [
+        "K05"
+      ]
+    },
+    {
+      "feature": "ad_tekil_kanitli",
+      "level": "Y",
+      "label": "Ad tekilliği destekleniyor",
+      "evidence": "Yalnız bir varlığı belirten sözleri, topluluk ve ölçü öbeklerini incele.",
+      "guard": "NUMBER_PL yokluğu tekil gönderge için yeterli olmaz.",
+      "level_name": "Sözdizimsel bağ",
+      "branches": [
+        "K05.3"
+      ],
+      "families": [
+        "K05"
+      ]
+    },
+    {
+      "feature": "ikinci_tekil_sahip",
+      "level": "S",
+      "label": "Sahip ikinci tekil kişi",
+      "evidence": "Senin gibi bir tamlayanın veya muhatap göndergesinin bu ada bağlılığını ara.",
+      "guard": "Emrin muhatabı ile nesnenin sahibi farklı olabilir.",
+      "level_name": "Anlam ve gönderge",
+      "branches": [
+        "K05.5"
+      ],
+      "families": [
+        "K05"
+      ]
+    },
+    {
+      "feature": "butun_tekil_gondergeli",
+      "level": "S",
+      "label": "Bütün tek bir gönderge",
+      "evidence": "Önceki metinde aynı parçaya karşılık gelen bütünleri belirle.",
+      "guard": "Dilbilgisel tekil sayı, tek bir bütünün seçildiğini göstermez.",
+      "level_name": "Anlam ve gönderge",
+      "branches": [
+        "K06.1"
+      ],
+      "families": [
+        "K06"
+      ]
+    },
+    {
+      "feature": "parca_butune_bagli",
+      "level": "S",
+      "label": "Parça bütüne bağlı",
+      "evidence": "Parça ilişkisinin hangi açık veya örtük bütüne döndüğünü çöz.",
+      "guard": "Bir bölümü dizisi hem nesne hem iyelikli baş olabilir.",
+      "level_name": "Anlam ve gönderge",
+      "branches": [
+        "K06.1"
+      ],
+      "families": [
+        "K06"
+      ]
+    },
+    {
+      "feature": "parca_ayri_nesne",
+      "level": "Y",
+      "label": "Parça ayrı nesne",
+      "evidence": "Parça adının bir yerel fiilin nesne alanında bağımsız baş olup olmadığını denetle.",
+      "guard": "İyelikli bir parça da nesne olabilir. Tamlayanı otomatik düşürme.",
+      "level_name": "Sözdizimsel bağ",
+      "branches": [
+        "K06.2"
+      ],
+      "families": [
+        "K06"
+      ]
+    },
+    {
+      "feature": "etiket_ad_siniri",
+      "level": "Y",
+      "label": "Etiket adının sınırı",
+      "evidence": "Alıntı, kesme, etiket adayı ve tıklama fiili çevresinde olası aralığı belirle.",
+      "guard": "Ham alıntı sınırı ile düğme adı sınırı aynı olmak zorunda değildir.",
+      "level_name": "Sözdizimsel bağ",
+      "branches": [
+        "K07.1"
+      ],
+      "families": [
+        "K07"
+      ]
+    },
+    {
+      "feature": "arac_adi_sonu",
+      "level": "Y",
+      "label": "Araç adının sonu",
+      "evidence": "Tekrarlanan çok sözcüklü adı ve hâl ekini taşıyan son öğeyi hizala.",
+      "guard": "Kesme eksikliği veya birden çok olası ad sınırı kararı engeller.",
+      "level_name": "Sözdizimsel bağ",
+      "branches": [
+        "K07.2",
+        "K07.3"
+      ],
+      "families": [
+        "K07"
+      ]
+    },
+    {
+      "feature": "ortam_bildiriyor",
+      "level": "S",
+      "label": "Ortam bildiriliyor",
+      "evidence": "Bulunma öbeğinin işlemin gerçekleştiği aracı gösterdiğini doğrula.",
+      "guard": "Konum, konu, sahiplik ve zaman okumaları aynı ekle gelebilir.",
+      "level_name": "Anlam ve gönderge",
+      "branches": [
+        "K07.2"
+      ],
+      "families": [
+        "K07"
+      ]
+    },
+    {
+      "feature": "muhataba_yonelik_is",
+      "level": "S",
+      "label": "Muhataba yöneltilen iş",
+      "evidence": "İkinci kişi, yönerge dizisi, hitap biçimi ve alıntının konuşanını denetle.",
+      "guard": "Alıntı içindeki komut veya düğme etiketi muhataba yöneltilmiş olmayabilir.",
+      "level_name": "Anlam ve gönderge",
+      "branches": [
+        "K07.4"
+      ],
+      "families": [
+        "K07"
+      ]
+    },
+    {
+      "feature": "hedef_komut_yuklemi",
+      "level": "Y",
+      "label": "Hedef komut yüklemi",
+      "evidence": "Emir adayı ile yerel nesneyi eşleştir, alıntı veya etiket sınırını denetle.",
+      "guard": "TAM_IMP varlığı olası adlaşmayı veya etiket kullanımını elemez.",
+      "level_name": "Sözdizimsel bağ",
+      "branches": [
+        "K07.4",
+        "K08.3"
+      ],
+      "families": [
+        "K07",
+        "K08"
+      ]
+    },
+    {
+      "feature": "islem_adi_bagi",
+      "level": "Y",
+      "label": "İşlem adı bağı",
+      "evidence": "Paralel işlem adlarıyla adlaşmış fiilin nesnesini ve başlık yerini karşılaştır.",
+      "guard": "Satır sonu ve nokta işlem adı kanıtı değildir.",
+      "level_name": "Sözdizimsel bağ",
+      "branches": [
+        "K08.1",
+        "K08.4",
+        "K19.2",
+        "K19.3"
+      ],
+      "families": [
+        "K08",
+        "K19"
+      ]
+    },
+    {
+      "feature": "paralel_gorev_veya_aciklama",
+      "level": "Y",
+      "label": "Paralel görev veya açıklama",
+      "evidence": "Görünür metinde eş biçimli satırlar ve izlekteki açıklayıcı yüklemleri ara.",
+      "guard": "Tek sözcük grubunda satır düzeni ve komşu kayıtlar kaybolabilir.",
+      "level_name": "Sözdizimsel bağ",
+      "branches": [
+        "K08.1"
+      ],
+      "families": [
+        "K08"
+      ]
+    },
+    {
+      "feature": "eylem_adi_belirten",
+      "level": "Y",
+      "label": "Eylem adı belirten",
+      "evidence": "VN_MA adayı ardından gelen iyelikli başın türünü belirtiyor mu denetle.",
+      "guard": "Komşu ad yeni bir öbek başlatabilir.",
+      "level_name": "Sözdizimsel bağ",
+      "branches": [
+        "K08.2"
+      ],
+      "families": [
+        "K08"
+      ]
+    },
+    {
+      "feature": "yasak_hedef_eylemde",
+      "level": "S",
+      "label": "Yasak hedef eylemde",
+      "evidence": "Olumsuzluk ile emri aynı yargıya bağla, yasağın kime yöneldiğini belirle.",
+      "guard": "Olumsuz yan cümle, araç adı veya başlık yasak getirmeyebilir.",
+      "level_name": "Anlam ve gönderge",
+      "branches": [
+        "K08.3"
+      ],
+      "families": [
+        "K08"
+      ]
+    },
+    {
+      "feature": "olumsuzluk_hedef_fiilde",
+      "level": "A",
+      "label": "Hedef fiilin olumsuzluğu",
+      "evidence": "Aynı doğrudan fiil tabanında bütün adaylarda POLARITY_NEG bulunmalı.",
+      "guard": "Başka sözcükteki olumsuzluğu taşıma. Bu bilgi yasak anlamı vermez.",
+      "level_name": "Hedef adayları",
+      "branches": [
+        "K08.4"
+      ],
+      "families": [
+        "K08"
+      ]
+    },
+    {
+      "feature": "konusan_eyleyici",
+      "level": "S",
+      "label": "Konuşan eyleyici",
+      "evidence": "Birinci kişiyi, aktarılan söz ve denetleyen özneyle ilişkilendir.",
+      "guard": "Konuşan, alıntılanan kişi veya eylemden etkilenen kişi farklı olabilir.",
+      "level_name": "Anlam ve gönderge",
+      "branches": [
+        "K09.1"
+      ],
+      "families": [
+        "K09"
+      ]
+    },
+    {
+      "feature": "istek_kipi_bagi",
+      "level": "Y",
+      "label": "İstek kipi bağı",
+      "evidence": "İstek ve birinci kişi olasılığını özne, kip ve yan tümceyle karşılaştır.",
+      "guard": "-ayım biçimi tek başına kip ve taban seçtirmez.",
+      "level_name": "Sözdizimsel bağ",
+      "branches": [
+        "K09.1"
+      ],
+      "families": [
+        "K09"
+      ]
+    },
+    {
+      "feature": "ad_yuklemi",
+      "level": "Y",
+      "label": "Ad yüklemi",
+      "evidence": "Ad kökü ve bildirme adayını özne ve yüklem konumuyla karşılaştır.",
+      "guard": "Aynı kişi sonu iyelikte de görülebilir.",
+      "level_name": "Sözdizimsel bağ",
+      "branches": [
+        "K09.2"
+      ],
+      "families": [
+        "K09"
+      ]
+    },
+    {
+      "feature": "ozne_birinci_tekil",
+      "level": "Y",
+      "label": "Özne birinci tekil kişi",
+      "evidence": "Ben veya uyumlu kişi işaretinin yerel yüklemin öznesi olduğunu doğrula.",
+      "guard": "Örtük özne, başka yan cümle veya alıntı kapsamı belirsiz olabilir.",
+      "level_name": "Sözdizimsel bağ",
+      "branches": [
+        "K09.2"
+      ],
+      "families": [
+        "K09"
+      ]
+    },
+    {
+      "feature": "eylem_yuklemi",
+      "level": "Y",
+      "label": "Fiil yüklemi",
+      "evidence": "Çekimli fiil adayının özneyle ilişkisini ve yargı sınırını ara.",
+      "guard": "Bir önerinin VERB ile bitmesi ad yüklemi olasılığını kaldırmaz.",
+      "level_name": "Sözdizimsel bağ",
+      "branches": [
+        "K09.3",
+        "K09.4"
+      ],
+      "families": [
+        "K09"
+      ]
+    },
+    {
+      "feature": "kosul_bagi",
+      "level": "Y",
+      "label": "Koşul bağı",
+      "evidence": "Koşul biçimi ve sonuç yargısının sınırlarını, olumsuz önkoşulu birlikte çöz.",
+      "guard": "-sa dilek de bildirebilir. Koşul her zaman açık ek taşımaz.",
+      "level_name": "Sözdizimsel bağ",
+      "branches": [
+        "K09.3",
+        "K13.4"
+      ],
+      "families": [
+        "K09",
+        "K13"
+      ]
+    },
+    {
+      "feature": "gecmis_olay",
+      "level": "S",
+      "label": "Geçmiş olay",
+      "evidence": "Geçmiş zaman biçimi ile olayın anlatıdaki zaman dayanağını karşılaştır.",
+      "guard": "TAM_PAST ile geçmişte gerçekten olmuş bir olay aynı bilgi değildir.",
+      "level_name": "Anlam ve gönderge",
+      "branches": [
+        "K09.4"
+      ],
+      "families": [
+        "K09"
+      ]
+    },
+    {
+      "feature": "konusan_sahip",
+      "level": "S",
+      "label": "Konuşan sahip",
+      "evidence": "Benim gibi bir tamlayanın işaret ettiği kişiyi ilgili adla eşleştir.",
+      "guard": "Birinci kişi yüklemi, konuşanın sahipliğini göstermez.",
+      "level_name": "Anlam ve gönderge",
+      "branches": [
+        "K09.5"
+      ],
+      "families": [
+        "K09"
+      ]
+    },
+    {
+      "feature": "mastar_oznesi_uyumlu",
+      "level": "Y",
+      "label": "Mastarın özne uyumu",
+      "evidence": "Mastarın örtük öznesini denetleyen kişiyle ana fiilin katılımcısını eşleştir.",
+      "guard": "Amaç öbeği ve başka eyleyici olasılıkları denetimi engeller.",
+      "level_name": "Sözdizimsel bağ",
+      "branches": [
+        "K10.1"
+      ],
+      "families": [
+        "K10"
+      ]
+    },
+    {
+      "feature": "zorunluluk_yuklemi",
+      "level": "S",
+      "label": "Zorunluluk yüklemi",
+      "evidence": "Mastar, gereklilik ifadesi ve zorunda kalmak gibi yapıların yüklem ilişkisini denetle.",
+      "guard": "Tek başına kalmak veya olmak zorunluluk bildirmez.",
+      "level_name": "Anlam ve gönderge",
+      "branches": [
+        "K10.1"
+      ],
+      "families": [
+        "K10"
+      ]
+    },
+    {
+      "feature": "ad_ve_fiil_ortak_anlam",
+      "level": "S",
+      "label": "Ad ve fiil ortak anlamda",
+      "evidence": "Olası kalıbı ayrı nesne ve yüklem okumasıyla karşılaştır.",
+      "guard": "Sık yan yanalık tek başına birleşik anlam kurmaz.",
+      "level_name": "Anlam ve gönderge",
+      "branches": [
+        "K10.2"
+      ],
+      "families": [
+        "K10"
+      ]
+    },
+    {
+      "feature": "hedef_yardimci_fiil",
+      "level": "S",
+      "label": "Hedef yardımcı fiil",
+      "evidence": "Fiilin eylem yükünü önceki ad veya mastarla nasıl paylaştığını değerlendir.",
+      "guard": "Aynı fiil bağımsız sözlük anlamıyla da kullanılabilir.",
+      "level_name": "Anlam ve gönderge",
+      "branches": [
+        "K10.2"
+      ],
+      "families": [
+        "K10"
+      ]
+    },
+    {
+      "feature": "ayni_tabanli_karsit_cift",
+      "level": "C",
+      "label": "Aynı tabanlı karşıt çift",
+      "evidence": "Ardışık iki sözcüğün bütün yolları ortak fiil tabanlı, ilki olumlu ikincisi olumsuz geniş zamanlı olmalı.",
+      "guard": "İki ayrı yargı da biçimce eşleşebilir. Ortak zaman sınırı ayrıca gerekir.",
+      "level_name": "Komşu çifti",
+      "branches": [
+        "K11.1",
+        "K11.2"
+      ],
+      "families": [
+        "K11"
+      ]
+    },
+    {
+      "feature": "ortak_zaman_siniri",
+      "level": "Y",
+      "label": "Ortak zaman sınırı",
+      "evidence": "Çiftin bağlı olduğu ana olay ile zaman ilişkisini ve tümce ayrımını belirle.",
+      "guard": "Karşıt biçim çifti iki bağımsız yargı da bildirebilir.",
+      "level_name": "Sözdizimsel bağ",
+      "branches": [
+        "K11.1",
+        "K11.2"
+      ],
+      "families": [
+        "K11"
+      ]
+    },
+    {
+      "feature": "ilk_oge",
+      "level": "C",
+      "label": "Çiftin ilk öğesi",
+      "evidence": "Doğrulanmış biçim çiftinin solundaki olumlu fiilin hedef olduğunu denetle.",
+      "guard": "Cümle başındaki ilk sözcük anlamına gelmez. Çift belirsizse atama yapma.",
+      "level_name": "Komşu çifti",
+      "branches": [
+        "K11.1"
+      ],
+      "families": [
+        "K11"
+      ]
+    },
+    {
+      "feature": "ikinci_oge",
+      "level": "C",
+      "label": "Çiftin ikinci öğesi",
+      "evidence": "Doğrulanmış biçim çiftinin sağındaki olumsuz fiilin hedef olduğunu denetle.",
+      "guard": "Bitişiklik ve aynı taban koşulu sağlanmadan sıra atama.",
+      "level_name": "Komşu çifti",
+      "branches": [
+        "K11.2"
+      ],
+      "families": [
+        "K11"
+      ]
+    },
+    {
+      "feature": "zaman_bagi",
+      "level": "Y",
+      "label": "Zaman bağı",
+      "evidence": "Yan eylemi veya durum yüklemini zamanını belirlediği yargıya bağla.",
+      "guard": "-ken varlığı bağlandığı yargıyı belirlemez.",
+      "level_name": "Sözdizimsel bağ",
+      "branches": [
+        "K12.1",
+        "K12.2"
+      ],
+      "families": [
+        "K12"
+      ]
+    },
+    {
+      "feature": "eylem_cercevesi_dogrulandi",
+      "level": "S",
+      "label": "Eylem çerçevesi doğrulandı",
+      "evidence": "Kökün ilgili anlamının özne, nesne veya yönelme beklentisini bağlamla karşılaştır.",
+      "guard": "Gerekli katılımcılar örtük olabilir. Uyumlu sözcük sonu yeterli değildir.",
+      "level_name": "Anlam ve gönderge",
+      "branches": [
+        "K12.1"
+      ],
+      "families": [
+        "K12"
+      ]
+    },
+    {
+      "feature": "genis_zaman_govdesi",
+      "level": "A",
+      "label": "Geniş zaman gövdesi",
+      "evidence": "K12 kapsamında bütün yollar aynı doğrudan fiil kökünden TAM_AOR ve CONV_KEN dizisini taşımalı.",
+      "guard": "Ad veya sıfatla COP_WHILE alternatifi kaldığında gövdeyi kesinleştirme.",
+      "level_name": "Hedef adayları",
+      "branches": [
+        "K12.1"
+      ],
+      "families": [
+        "K12"
+      ]
+    },
+    {
+      "feature": "durum_yuklemi",
+      "level": "Y",
+      "label": "Durum yüklemi",
+      "evidence": "Ad veya sıfat tabanlı bildirme yolunu ve durumu taşıyan özneyi ara.",
+      "guard": "Ad seçeneği tek başına durum yüklemini kanıtlamaz.",
+      "level_name": "Sözdizimsel bağ",
+      "branches": [
+        "K12.2"
+      ],
+      "families": [
+        "K12"
+      ]
+    },
+    {
+      "feature": "eylem_zaman_dayanagi",
+      "level": "S",
+      "label": "Eylem zaman dayanağı",
+      "evidence": "Bir eylemin zamanının diğerine göre kurulduğunu ve hangi işlemin sınır verdiğini belirle.",
+      "guard": "Yapılmayan iş ve ayrılma kaynağı da aynı yazımı taşıyabilir.",
+      "level_name": "Anlam ve gönderge",
+      "branches": [
+        "K13.1"
+      ],
+      "families": [
+        "K13"
+      ]
+    },
+    {
+      "feature": "once_kapsami_dogrulandi",
+      "level": "Y",
+      "label": "Önce sözcüğünün kapsamı",
+      "evidence": "Önce için soldaki tümleç ve eşgüdümlü fiil adaylarını sırala.",
+      "guard": "Sadece bitişik olan fiil kapsamda olmayabilir. Ortak bağ ayrıca gerekir.",
+      "level_name": "Sözdizimsel bağ",
+      "branches": [
+        "K13.1"
+      ],
+      "families": [
+        "K13"
+      ]
+    },
+    {
+      "feature": "ayrilma_isteyen_yuklem",
+      "level": "S",
+      "label": "Yüklem ayrılma istiyor",
+      "evidence": "Fiil anlamına özgü hâl yönetimini CASE_ABL olasılığıyla karşılaştır.",
+      "guard": "Ayrılma eki serbest bir zarf öbeği de kurabilir.",
+      "level_name": "Anlam ve gönderge",
+      "branches": [
+        "K13.2"
+      ],
+      "families": [
+        "K13"
+      ]
+    },
+    {
+      "feature": "eylem_adi_kaynak",
+      "level": "S",
+      "label": "Eylem adı kaynak görevinde",
+      "evidence": "Adlaşmış işlem ile etkilenme veya uzaklaşma kaynağının ilişkisini belirle.",
+      "guard": "Zaman ve neden okumalarını yalnız CASE_ABL ile ayırma.",
+      "level_name": "Anlam ve gönderge",
+      "branches": [
+        "K13.2"
+      ],
+      "families": [
+        "K13"
+      ]
+    },
+    {
+      "feature": "eylem_bagi",
+      "level": "Y",
+      "label": "Eylemler arası bağ",
+      "evidence": "Zarf-fiilin bağlanabileceği yakın ve uzak yüklemleri öbek sınırlarıyla karşılaştır.",
+      "guard": "En son fiil her zaman yönetici değildir.",
+      "level_name": "Sözdizimsel bağ",
+      "branches": [
+        "K13.3",
+        "K13.6"
+      ],
+      "families": [
+        "K13"
+      ]
+    },
+    {
+      "feature": "is_atlaniyor",
+      "level": "S",
+      "label": "İş atlanıyor",
+      "evidence": "Ana olay gerçekleşirken ikinci işin gerçekleşmediğini bağlamdan doğrula.",
+      "guard": "Zaman sırası veya kaçınılmazlık kalıbı aynı sonu taşıyabilir.",
+      "level_name": "Anlam ve gönderge",
+      "branches": [
+        "K13.3"
+      ],
+      "families": [
+        "K13"
+      ]
+    },
+    {
+      "feature": "madan_bicimi",
+      "level": "B",
+      "label": "-madan veya -meden görünümü",
+      "evidence": "Türkçe küçük harfe çevrilen hedefte madan veya meden sonunu denetle.",
+      "guard": "Son harfler ek sınırını, adlaşmayı veya atlanan işi kanıtlamaz.",
+      "level_name": "Yüzey",
+      "branches": [
+        "K13.3",
+        "K13.4",
+        "K13.5"
+      ],
+      "families": [
+        "K13"
+      ]
+    },
+    {
+      "feature": "gerekli_is_yok",
+      "level": "S",
+      "label": "Gerekli iş yok",
+      "evidence": "Sonucun bir ön koşul yerine gelmedikçe mümkün olmadığını belirle.",
+      "guard": "Olumsuzluk veya zaman bağı zorunlu koşul için yeterli değildir.",
+      "level_name": "Anlam ve gönderge",
+      "branches": [
+        "K13.4"
+      ],
+      "families": [
+        "K13"
+      ]
+    },
+    {
+      "feature": "kacinilmazlik_kalibi",
+      "level": "S",
+      "label": "Kaçınılmazlık kalıbı",
+      "evidence": "Olumsuz zarf-fiilin edememek veya duramamak gibi bir yüklemle ilişkisini değerlendir.",
+      "guard": "Aynı fiil gerçek durma veya yapabilme anlamı taşıyabilir.",
+      "level_name": "Anlam ve gönderge",
+      "branches": [
+        "K13.5"
+      ],
+      "families": [
+        "K13"
+      ]
+    },
+    {
+      "feature": "maksizin_bicimi",
+      "level": "B",
+      "label": "-maksızın veya -meksizin görünümü",
+      "evidence": "Türkçe küçük harfe çevrilen hedefte maksızın veya meksizin sonunu denetle.",
+      "guard": "Bu görünüm taban ve çatı yorumunu doğrulamaz.",
+      "level_name": "Yüzey",
+      "branches": [
+        "K13.6"
+      ],
+      "families": [
+        "K13"
+      ]
+    },
+    {
+      "feature": "iki_eylem_ayni_ozne",
+      "level": "Y",
+      "label": "İki eylemin öznesi ortak",
+      "evidence": "İki fiilin açık veya örtük öznelerini kişi uyumu ve yan cümle sınırıyla eşleştir.",
+      "guard": "Aynı kişi çekimi iki ayrı göndergeye ait olabilir.",
+      "level_name": "Sözdizimsel bağ",
+      "branches": [
+        "K14.1"
+      ],
+      "families": [
+        "K14"
+      ]
+    },
+    {
+      "feature": "sirali_veya_birlesik_hareket",
+      "level": "S",
+      "label": "Sıralı veya birleşik hareket",
+      "evidence": "İki olayın tek bir hareket mi, art arda işler mi kurduğunu bağlamdan değerlendir.",
+      "guard": "İkinci fiil ve -ıp görünümü tek başına zincir kanıtı sağlamaz.",
+      "level_name": "Anlam ve gönderge",
+      "branches": [
+        "K14.1"
+      ],
+      "families": [
+        "K14"
+      ]
+    },
+    {
+      "feature": "olculen_veya_nitelenen_ad",
+      "level": "Y",
+      "label": "Ölçülen veya nitelenen ad",
+      "evidence": "Sayı, ölçü öbeği veya sıfatın bağlandığı ad başını ara.",
+      "guard": "Yakındaki sayı başka bir adı niteliyor olabilir.",
+      "level_name": "Sözdizimsel bağ",
+      "branches": [
+        "K14.2"
+      ],
+      "families": [
+        "K14"
+      ]
+    },
+    {
+      "feature": "ad_obegi_basi",
+      "level": "Y",
+      "label": "Ad öbeğinin başı",
+      "evidence": "İç niteleyicileri ve dış çekimi öbek sonuyla karşılaştır.",
+      "guard": "Baş adayının NOUN türü başlık veya adıl kullanımıyla karışabilir.",
+      "level_name": "Sözdizimsel bağ",
+      "branches": [
+        "K14.2"
+      ],
+      "families": [
+        "K14"
+      ]
+    },
+    {
+      "feature": "yoksunluk_anlami",
+      "level": "S",
+      "label": "Yoksunluk anlamı",
+      "evidence": "Eksik olduğu söylenen özelliği ve bu özelliğin taşıyıcısını belirle.",
+      "guard": "WITHOUT, kalıplaşmış gövde ve başka -siz okumalarıyla karışabilir.",
+      "level_name": "Anlam ve gönderge",
+      "branches": [
+        "K15.1"
+      ],
+      "families": [
+        "K15"
+      ]
+    },
+    {
+      "feature": "durum_veya_ad_niteligi",
+      "level": "Y",
+      "label": "Durum veya ad niteliği",
+      "evidence": "Niteliğin ad veya durum öznesine mi, eylemin yapılışına mı bağlandığını sınırla.",
+      "guard": "Aynı fiziksel yol sıfat ve zarf anahtarı taşıyabilir.",
+      "level_name": "Sözdizimsel bağ",
+      "branches": [
+        "K15.1"
+      ],
+      "families": [
+        "K15"
+      ]
+    },
+    {
+      "feature": "ca_bicimi",
+      "level": "B",
+      "label": "-CA görünümü",
+      "evidence": "Son iki harfi ca, ce, ça veya çe olan hedefi işaretle.",
+      "guard": "Gece de ce ile biter. Bu yüzey bir ek ya da görev iddiası taşımaz.",
+      "level_name": "Yüzey",
+      "branches": [
+        "K15.2",
+        "K15.3",
+        "K15.4"
+      ],
+      "families": [
+        "K15"
+      ]
+    },
+    {
+      "feature": "eylemin_tarzi",
+      "level": "Y",
+      "label": "Eylemin tarzı",
+      "evidence": "Tarz sözünün bağlı olduğu yerel fiili ve nitelenebilecek adları karşılaştır.",
+      "guard": "Yakındaki ad ve eylem aynı ölçüde mümkünse bağ açık kalır.",
+      "level_name": "Sözdizimsel bağ",
+      "branches": [
+        "K15.2"
+      ],
+      "families": [
+        "K15"
+      ]
+    },
+    {
+      "feature": "esitlik_hal_bagi",
+      "level": "S",
+      "label": "Eşitlik hâli bağı",
+      "evidence": "Adın benzerlik veya görecelik ilişkisini, tarz ve niteleme ile karşılaştır.",
+      "guard": "CASE_EQU seçeneği yapım ve tarz okumalarını elemez.",
+      "level_name": "Anlam ve gönderge",
+      "branches": [
+        "K15.4"
+      ],
+      "families": [
+        "K15"
+      ]
+    },
+    {
+      "feature": "bagimsiz_yargi",
+      "level": "Y",
+      "label": "Bağımsız yargı",
+      "evidence": "Özne, yüklem, soru ve yan cümle sınırlarını birlikte belirle.",
+      "guard": "Nokta, büyük harf ve satır sonu başlıkta da vardır.",
+      "level_name": "Sözdizimsel bağ",
+      "branches": [
+        "K16.1"
+      ],
+      "families": [
+        "K16"
+      ]
+    },
+    {
+      "feature": "gelecek_zaman_bagi",
+      "level": "S",
+      "label": "Gelecek zaman bağı",
+      "evidence": "Olayın zamanını söylemdeki referans noktasına göre çöz.",
+      "guard": "Gelecek biçimi niyet, varsayım veya niteleme de taşıyabilir.",
+      "level_name": "Anlam ve gönderge",
+      "branches": [
+        "K16.1"
+      ],
+      "families": [
+        "K16"
+      ]
+    },
+    {
+      "feature": "gelecek_sifat_fiili",
+      "level": "A",
+      "label": "Gelecek sıfat-fiil biçimi",
+      "evidence": "Bütün adaylar aynı fiil tabanında PART_FUT taşımalı ve son tür ad veya sıfat olmalı.",
+      "guard": "TAM_FUT rakibi varsa sus. İşaret adlaşma ile nitelemeyi birbirinden ayırmaz.",
+      "level_name": "Hedef adayları",
+      "branches": [
+        "K16.2",
+        "K16.3"
+      ],
+      "families": [
+        "K16"
+      ]
+    },
+    {
+      "feature": "icerik_isteyen_ad",
+      "level": "S",
+      "label": "Ad içerik tümleci istiyor",
+      "evidence": "Beklenti veya görüş gibi adın bir önermeyi içerik olarak alıp almadığını belirle.",
+      "guard": "Her yakın ad bir içerik yargısı yönetmez.",
+      "level_name": "Anlam ve gönderge",
+      "branches": [
+        "K16.3"
+      ],
+      "families": [
+        "K16"
+      ]
+    },
+    {
+      "feature": "iyelikli_yan_cumle",
+      "level": "Y",
+      "label": "İyelikli yan cümle",
+      "evidence": "İyelikli fiilimsi ile özne tamlayanı ve dış başı eşleştir.",
+      "guard": "Başka adın iç iyeliği veya adlaşmış nesne olasılığı kalabilir.",
+      "level_name": "Sözdizimsel bağ",
+      "branches": [
+        "K16.3"
+      ],
+      "families": [
+        "K16"
+      ]
+    },
+    {
+      "feature": "sifat_fiili_bagi",
+      "level": "Y",
+      "label": "Sıfat-fiil bağı",
+      "evidence": "PART adayı ile nitelenen adın ilişkisini ve araya giren ögeleri belirle.",
+      "guard": "Adlaşmış sıfat-fiilin açık bir ad başı olmayabilir.",
+      "level_name": "Sözdizimsel bağ",
+      "branches": [
+        "K16.4"
+      ],
+      "families": [
+        "K16"
+      ]
+    },
+    {
+      "feature": "ettiren_katilimci",
+      "level": "S",
+      "label": "Ettiren katılımcı",
+      "evidence": "İşi yaptıran ile gerçekleştirenin rollerini belirle.",
+      "guard": "Özne ve nesne sayısı tek başına ettiren kişiyi göstermez.",
+      "level_name": "Anlam ve gönderge",
+      "branches": [
+        "K17.1"
+      ],
+      "families": [
+        "K17"
+      ]
+    },
+    {
+      "feature": "eylemi_yaptirma_veya_hareket_ettirme",
+      "level": "S",
+      "label": "Yaptırma veya hareket ettirme",
+      "evidence": "Eylemi başlatan ile etkilenen arasındaki nedensel ilişkiyi incele.",
+      "guard": "VOICE_CAUS olasılığı kalıplaşmış bir gövdede de bulunabilir.",
+      "level_name": "Anlam ve gönderge",
+      "branches": [
+        "K17.1"
+      ],
+      "families": [
+        "K17"
+      ]
+    },
+    {
+      "feature": "edilgen_cerceve",
+      "level": "S",
+      "label": "Edilgen çerçeve",
+      "evidence": "Eyleyen, etkilenen ve söylenmeyen katılımcıları anlam ve çatıyla birlikte değerlendir.",
+      "guard": "VOICE_PASS etiketi kendiliğinden hareketi de temsil edebilir.",
+      "level_name": "Anlam ve gönderge",
+      "branches": [
+        "K17.2"
+      ],
+      "families": [
+        "K17"
+      ]
+    },
+    {
+      "feature": "etkilenen_one_cikiyor",
+      "level": "S",
+      "label": "Etkilenen öne çıkıyor",
+      "evidence": "Yüzey öznesinin eylemi yapanı mı, etkileneni mi gösterdiğini belirle.",
+      "guard": "Cümlenin ilk adı çoğu zaman konu olabilir. Diziliş yeterli olmaz.",
+      "level_name": "Anlam ve gönderge",
+      "branches": [
+        "K17.2"
+      ],
+      "families": [
+        "K17"
+      ]
+    },
+    {
+      "feature": "ozne_kendi_eyleminden_etkileniyor",
+      "level": "S",
+      "label": "Özne kendi eyleminden etkileniyor",
+      "evidence": "Özne ve etkilenenin aynı gönderge olduğunu, eylemin anlamıyla birlikte belirle.",
+      "guard": "Dönüşlülük, edilgenlik ve kendiliğinden hareket birbirine karışabilir.",
+      "level_name": "Anlam ve gönderge",
+      "branches": [
+        "K17.3"
+      ],
+      "families": [
+        "K17"
+      ]
+    },
+    {
+      "feature": "donuslu_ek_siniri",
+      "level": "S",
+      "label": "Dönüşlü ek sınırı",
+      "evidence": "Fiil ailesi, fiziksel ek sınırı ve VOICE_REFL alternatifini ayrı denetle.",
+      "guard": "Kanonik anahtar yüzeydeki ek konumunu tek başına vermez. Eksik yolu icat etme.",
+      "level_name": "Anlam ve gönderge",
+      "branches": [
+        "K17.3"
+      ],
+      "families": [
+        "K17"
+      ]
+    },
+    {
+      "feature": "yan_cumle_siniri",
+      "level": "Y",
+      "label": "Yan cümle sınırı",
+      "evidence": "Fiilimsi, bağlayıcı, alıntı, noktalama ve çekimli yüklem konumlarını karşılaştır.",
+      "guard": "Tek virgül veya tek fiilimsi sınırın iki ucunu belirlemez.",
+      "level_name": "Sözdizimsel bağ",
+      "branches": [
+        "K18.1"
+      ],
+      "families": [
+        "K18"
+      ]
+    },
+    {
+      "feature": "yerel_bas_tek",
+      "level": "Y",
+      "label": "Yerel baş tek",
+      "evidence": "Aynı öbekteki rakip başları ve yönettikleri ilişkileri eledikten sonra kalanları say.",
+      "guard": "Görünen tek fiil örtük veya uzaktaki başı dışlamaz.",
+      "level_name": "Sözdizimsel bağ",
+      "branches": [
+        "K18.1"
+      ],
+      "families": [
+        "K18"
+      ]
+    },
+    {
+      "feature": "esgudum_siniri",
+      "level": "Y",
+      "label": "Eşgüdüm sınırı",
+      "evidence": "Bağlaç ile iki yanında yapıca paralel öbek aralıklarını bul.",
+      "guard": "“Ve” ile “veya” iki sözcük, iki öbek ya da iki cümleyi bağlayabilir.",
+      "level_name": "Sözdizimsel bağ",
+      "branches": [
+        "K18.2"
+      ],
+      "families": [
+        "K18"
+      ]
+    },
+    {
+      "feature": "ortak_bas_kaniti",
+      "level": "Y",
+      "label": "Ortak baş kanıtı",
+      "evidence": "Eşgüdümlü ögelerin aynı başa ve aynı ilişkiye bağlanabildiğini doğrula.",
+      "guard": "Bir öğede eksik görünen baş diğer öğeden otomatik aktarılamaz.",
+      "level_name": "Sözdizimsel bağ",
+      "branches": [
+        "K18.2"
+      ],
+      "families": [
+        "K18"
+      ]
+    },
+    {
+      "feature": "ilk_ogede_derece",
+      "level": "Y",
+      "label": "İlk öğede derece",
+      "evidence": "Sol öbekte olası derece sözü ile ölçülen niteliğin yerini karşılaştır.",
+      "guard": "Hiç sözü geniş kapsama veya olumsuzluğa da bağlanabilir.",
+      "level_name": "Sözdizimsel bağ",
+      "branches": [
+        "K18.3"
+      ],
+      "families": [
+        "K18"
+      ]
+    },
+    {
+      "feature": "ikinci_ogede_ayri_derece",
+      "level": "Y",
+      "label": "İkinci öğede ayrı derece",
+      "evidence": "Sağ öbekte ayrı bir derece sözü ve nitelik bağı ara.",
+      "guard": "İki belirteç iki ayrı kapsamı tek başına kanıtlamaz.",
+      "level_name": "Sözdizimsel bağ",
+      "branches": [
+        "K18.3"
+      ],
+      "families": [
+        "K18"
+      ]
+    },
+    {
+      "feature": "eyleyici_veya_arac_adi",
+      "level": "S",
+      "label": "Eyleyici veya araç adı",
+      "evidence": "Adın bir işi yapan kişiyi ya da bir aracı gösterdiğini izlekte doğrula.",
+      "guard": "Yapım eki görünümü özel ad veya başka bir anlamla çakışabilir.",
+      "level_name": "Anlam ve gönderge",
+      "branches": [
+        "K19.1"
+      ],
+      "families": [
+        "K19"
+      ]
+    },
+    {
+      "feature": "fiilden_turetim_kaniti",
+      "level": "S",
+      "label": "Fiilden türetim kanıtı",
+      "evidence": "Fiil ailesi, yapım ekinin katkısı ve ilgili anlamı bağımsız biçimlerle doğrula.",
+      "guard": "V_AGENT adayı hazır ad kökünden üstün sayılmaz.",
+      "level_name": "Anlam ve gönderge",
+      "branches": [
+        "K19.1"
+      ],
+      "families": [
+        "K19"
+      ]
+    },
+    {
+      "feature": "addan_fiil_kaniti",
+      "level": "S",
+      "label": "Addan fiil türetme kanıtı",
+      "evidence": "Adın bağımsız kullanımı, fiil ailesi ve MAKE ekinin anlamını karşılaştır.",
+      "guard": "Aynı son tür hazır fiil tabanıyla da üretilebilir.",
+      "level_name": "Anlam ve gönderge",
+      "branches": [
+        "K19.2"
+      ],
+      "families": [
+        "K19"
+      ]
+    },
+    {
+      "feature": "dogrudan_fiil_tabani_kaniti",
+      "level": "S",
+      "label": "Doğrudan fiil tabanı kanıtı",
+      "evidence": "Türetimden bağımsız fiil tanıklarını, anlam devamını ve kök politikasını denetle.",
+      "guard": "Adayda hazır fiil bulunması diğer türetimi elemez.",
+      "level_name": "Anlam ve gönderge",
+      "branches": [
+        "K19.3"
+      ],
+      "families": [
+        "K19"
+      ]
+    }
+  ]
+}

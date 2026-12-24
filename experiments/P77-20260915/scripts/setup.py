@@ -1,0 +1,22 @@
+from pathlib import Path
+B=Path(__file__).resolve().parents[1];P=B.parent/"P76-20260915"
+s=(P/"scripts/p76_support_v2.py").read_text(encoding="utf8")
+s=s.replace('P75=BASE.parent/"P75-20260915"','P75=BASE.parent/"P75-20260915";P76=BASE.parent/"P76-20260915"')
+s=s.replace('("P75",P75,"files_sha256")','("P75",P75,"files_sha256"),("P76",P76,"files_sha256")')
+s=s.replace("protocol-v2.json","protocol-v1.json").replace("a1_lexicon_v2.exe","a1_surface_v1.exe").replace("P76A23v2","P77A23v1")
+s=s.replace('str(BASE/"data")],','str(P76/"data"),str(BASE/"data")],')
+s=s.replace('lex_variants=0)','lex_variants=0,initial=0,classes=0,surface_steps=0,prefix=0,phonetic=0)')
+# The data serializer is small and shared in a P77 helper; importing a P76 script must not reset TEMP to P76.
+s=s.replace('from build import lex_blob','from p77_data import lex_blob')
+s=s.replace("Python A1 transitions/search/projection/replay","A1 initial state, class order, changed stem and prefix viability now run natively. Python A1 transitions/context/search/projection/replay")
+(B/"scripts/p77_support.py").write_text(s,encoding="utf8")
+s=(P/"scripts/build.py").read_text(encoding="utf8")
+start=s.index("def lex_blob(");end=s.index("def main():")
+(B/"scripts/p77_data.py").write_text('from p77_support import *\nimport io\nfrom r5.lexicon import Lexeme\n'+s[start:end],encoding="utf8")
+s=(P/"scripts/bridge_v2.py").read_text(encoding="utf8").replace("from p76_support_v2 import *","from p77_support import *").replace("def install(m,c):","def install_lexical(m,c):")
+(B/"scripts/bridge.py").write_text(s,encoding="utf8")
+s=(B/"src/main.rs").read_text(encoding="utf8")
+s="mod surface;\n"+s.replace("args.len()!=5","args.len()!=6").replace("P76A23v2","P77A23v1").replace("P76:","P77:")
+s=s.replace('let stdin=io::stdin();','let mut surface=surface::Config::open(Path::new(&args[5]))?;let stdin=io::stdin();')
+s=s.replace('_=>return Err(io::Error::other("unknown command"))','24..=28=>surface::command(cmd,&mut input,&mut out,&mut surface)?,_=>return Err(io::Error::other("unknown command"))')
+(B/"src/main.rs").write_text(s,encoding="utf8")

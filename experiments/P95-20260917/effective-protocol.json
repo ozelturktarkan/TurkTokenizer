@@ -1,0 +1,23 @@
+{
+  "stage": "P95",
+  "created_utc": "2026-09-16T23:02:22.504948+00:00",
+  "baseline": "P93",
+  "hypothesis": "Avoid construction of unused diagnostic JSON in encode-only; move the owned ranked.evidence Vec to gate request, preserving identical gate computation.",
+  "basis": "P94 steady median rank phase31.087ms vs nested rank25.084ms+group0.897ms; gate phase9.355ms vs nested gate7.441ms. Timers inclusive/noisy: subtraction is approximate, not a promised saving.",
+  "changed": [
+    "runtime.rs"
+  ],
+  "fixed": [
+    "All A1 search/candidates/rules",
+    "A3 ranking/features/numeric arithmetic",
+    "A2 gate logic and parameters",
+    "f32 weights",
+    "all physical IDs and wire",
+    "cache admission and charged payload",
+    "full analyze/audit/public candidates"
+  ],
+  "validation": "2084 encode-only and full lossless/IDs/wire,484 complete audits,48 smoke,56 additionalcache,444 context/cache,1100 eviction comparisons,Send+Sync. These are reused development regression fixtures; no independent accuracy or closedTEST.",
+  "benchmark": "Same frozen classifier models and probabilities;3 fresh processes first+20warm (early first3/steadylast6 separate), 84 first/repeat3processes, serial. Record first-load and actual native/host RSS/private; no success assumption.",
+  "scope_approval": "P91 explicit user answer applies; no repeat permission required.",
+  "production_default_changed": false
+}

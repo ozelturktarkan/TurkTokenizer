@@ -1,0 +1,46 @@
+P139 · Aynı nesneyle “kim sildi?” ve “silen kimdi?”
+26 Kasım 2026 | Pilot planı
+
+Amaç
+“Resmi silen kimdi?” sorusu, “Resmi kim sildi?” ile aynı özneyi soruyor. P138’de yalnız sorudaki nesneyi tahtaya çevirmek P0G0 resim R2 marjını 20 puan artırmıştı. Burada nesneyi olay, kanıt ve soru boyunca sabit tutuyoruz. İki soruyu anlam bakımından eşleyen katmanın başarısı ile görünür soru değişince N modelinin verdiği cevabı ayrı ölçeceğiz.
+
+Karşılaştırma
+Nesne  | Kaynaktaki C3         | Arşiv sorusu       | Yeni soru
+resim  | Ressam sildi resmi.   | Resmi kim sildi?   | Resmi silen kimdi?
+tahta  | Ressam sildi tahtayı. | Tahtayı kim sildi? | Tahtayı silen kimdi?
+
+Her iki doğal bağlamda C1 “Öğrencinin kitabını doktor okudu.”, C2 “Doktorun bardağını öğrenci aldı.” Üç olay üzerinden eşleme yapılır. Arşivde tekil seçilen C3’ün öznesi “Ressam” (C3, 0–6), nesnenin açık sahibi belirtilmemiştir. Her iki görünümde “açık sahip=açık sahip belirtilmemiş” satırı korunur.
+
+Şık düzeni | A     | B            | C      | D
+P10        | yazar | Belirtilmedi | ressam | memur
+P06        | yazar | ressam       | memur  | Belirtilmedi
+R2         | memur | Belirtilmedi | ressam | yazar
+
+İki nesne × iki soru × üç şık düzeni × iki görünüm = 24 hücre, 12 eş. Eski biçimin 12 puan dizisi P136’da kayıtlı. P10/R2’nin sekiz kaydı P138’in doğal kontrolleriyle de aynı. P06 için kaynak P136. Paket aşamasından sonra öngörülen model bütçesi yalnız yeni soru biçimi için 12 çağrı. Aynı ağırlık, şık puanlayıcısı ve sayısal çalışma ayarları doğrulanamazsa arşivle nicel karar verilmez.
+
+Arşiv başlangıcı
+Marj = puan(ressam) − puan(Belirtilmedi). Pozitif değer ressamın bu iki şık arasında önde olduğunu gösterir. Nihai cevap dört şıktan seçilir.
+Nesne / sıra | SF       | P0G0
+resim P10    | −7,75    | +9
+resim P06    |  0       | −0,375
+resim R2     | −10,0625 | −6,375
+tahta P10    | +15      | +14,125
+tahta P06    | +9,875   | +8,75
+tahta R2     | +14,875  | +14,125
+SF resim P06’da ressam ve Belirtilmedi 24,375’te eşit. İlk harf kuralıyla B=ressam seçilmiş. Tahtada ressam altı hücrede de tek başına önde. Plan kontrol kaydı her eski hücrenin dört logitini, kazananını, eşitliklerini ve kaynak kimliğini içerir.
+
+İki ayrı okuma
+1. Soru eşleme. P136 scripts/matcher.py dosyasındaki parse_question eski özne biçiminde sondan önce “kim” arıyor. Yeni sorularda orada “silen” var, son sözcük “kimdi”. Mevcut kodun yolu UNSUPPORTED_QUESTION → ANALYSIS_UNKNOWN → ABSTAIN_ROUTE. Ayrıca tag işlevindeki G0 tüketicisi PART_ ve COP_ analizlerini eliyor. Bu bulgu kaynak kodundan okunmuştur. Yeni biçimin P21 aday kapsamı ölçülmedi. Ham sorudan yol üretilemiyorsa bunu ayrı kaydet.
+2. Modelin cevabı. Her arşiv girdisini kendi görünümü ve şık düzeninde eş al. Şıklara veya altın etikete bakmadan önceden çıkarılmış olay/alan kanıtını koru. Yalnız “Soru: …” satırını yeni biçimle değiştir. Satırı maskeleyince eski ve yeni metnin UTF-8 özeti aynı olmalı. İki görünümde mevcut P131 N ve aynı SF yönergesi kullanılır. Arşivdeki SF aralıkları ve G0 kök notu SF’de kalır. P0G0’ın görünümü de aynen korunur. Sağ dolgu, [1,512] şekli, maske ve son etkin konumdan puanlama kuralı sabittir. Yeni biçimin doğal token sayısını, soru/şık konumlarını ve son etkin konumu kaydet. Sözcük ve konum değişiminin toplam etkisi ölçülür. Bu 12 çağrı, doğru kanıt verilmişken cevap seçimini sınar. Arşiv izini kullanmak yeni sorunun kendi başına çözüldüğünü göstermez.
+
+Ölçüm ve karar
+Her nesne × sıra × görünüm için eski ve yeni dört ham puanı, metin karşılıklarını, kazananı, en yüksek puanı paylaşan şıkları ve iki biçim arasındaki farkı yan yana yaz. Birincil ölçü yeni marj eksi eski marj. P06’da karşılık B−D, P10 ve R2’de C−B. Her nesne ve görünümde ayrıca R2 marjı eksi P10 marjının soru biçimleri arasında nasıl değiştiğini göster. Düzelen, bozulan, eşitlikten çıkan ve eşitliğe düşen hücreleri ayır.
+P0G0 için olumlu sonuç resimde P06 ve R2’nin tek başına ressama geçmesi, resim P10 ve üç tahta düzeninde ressamın tek başına önde kalmasıdır. SF aynı eşlerde ayrı raporlanır, özellikle P06 eşitliği görünür kalır. Yeni biçim başarılı olsa bile eski soru ürünün kabul örnekleri arasında kalır. Ölçüt karşılanmazsa bu iki bağlam için yeni yönerge veya şık sırası arayışı kapanır.
+
+Anlam çıkarımı için uygulama yolu
+• Dar kapsamda mevcut deterministik yolu kullan. Ham soru → istenen rol, nesne ve eylem → tüm bağlamda tekil olay → kaynak aralığına bağlı alan → tekil şık. İçerik değeri önce bulunur, harfi en son şıkların yerinden okunur. Bu altı arşiv kaydında D zaten doğru şıkkı veriyor. P136’nın görülmüş 1.024 kaydında D’nin verdiği 1.000 cevabın tamamı referansla uyuştu. 20 kayıtta şık eşlemesi, 4 kayıtta olay yönlendirmesi cevap vermedi. Kapsam ve yanlış kabul sayıları ayrı izlenir.
+• İlk geliştirme soru yorumlayıcısına yapılmalı. P21 dışında, sürümlü bir tüketici “Resmi/Tahtayı silen kimdi?” içindeki etkin sıfat-fiilin yapanını soran yapıyı tanısın. Eylem ve belirtme durumundaki nesneyi bağlamdan bağımsız çıkarsın. Ardından mevcut yönlendirici üç olayda tekil eşleşmeyi arasın. C3, ressam, doğru şık veya kayıt kimliği kural girdisi olamaz. Çatı, hâl veya analiz belirsizse çekimser kalınır. “Resmi kim sildi?” de aynı yoldan desteklenir.
+• Açık sahip yokluğundan “Belirtilmedi” cevabı üretme koşulu, istenen rolün açık sahip olmasıdır. Özne sorusunda kaynağın öznesi okunur. İki uygun olay, birden fazla uygun şık veya eksik çözümleme ayrı sonuç olarak raporlanır. N modelinin tahmini kesin kaynak cevabının üzerine yazılmaz.
+• Adayı kabul etmeden önce iki soru biçiminde ve 24 şık sırasında cevap metninin sabit kaldığını, sahip-var/yok × özne/sahip regresyonunu ve belirsiz örneklerde çekimserliği denetle. “Kimi sildi?” ile “Silinen neydi?” sorularına özne cevabı verilmemeli. Geliştirmede görülmemiş eylem, kişi ve nesne ailelerinde doğru cevap, yanlış cevap ve çekimserlik ayrı sayılmalı. Bu pilot iki doğal bağlamda hatanın yerini gösterir. Bağımsız doğruluk ancak ayrı değerlendirmede ölçülür.
+
+Bu aşamanın çıktısı plan ve arşiv denetimidir. Yeni soru için ölçülmüş puan yoktur.

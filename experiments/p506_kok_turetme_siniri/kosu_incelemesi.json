@@ -1,0 +1,120 @@
+{
+  "phase": "P506",
+  "run": "20261221T011742309680Z",
+  "source_run": "20261221T004326130001Z",
+  "a1_contract_id": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "rerun": false,
+  "agent_draft": true,
+  "independent_evaluation": false,
+  "applied": false,
+  "labels_changed": false,
+  "training_applied": false,
+  "calibration_applied": false,
+  "model_scored": false,
+  "production_changed": false,
+  "sealed_test_used": false,
+  "checks": 55,
+  "totals": {
+    "n": 91,
+    "roots": 53,
+    "docs": 30,
+    "forms": 71,
+    "valid": 91,
+    "exact": 0,
+    "before": 70,
+    "preserved": 70,
+    "narrow": 35,
+    "aligned": 43,
+    "other_only": 7,
+    "competing": 1,
+    "conflict": 2,
+    "nominal": 53,
+    "ambiguous": 9,
+    "sole": 44,
+    "spelling_root": 20,
+    "spelling_events": 2,
+    "spelling_exact": 0,
+    "spelling_incomplete": 0,
+    "reasons": {
+      "uygun türetme sınırı yok": 10,
+      "dar sınır": 35,
+      "geniş sınır": 8,
+      "aday yok": 21,
+      "aynı kökte tür rakibi": 12,
+      "sınır var, kalan yol farklı": 5
+    },
+    "links": 181,
+    "dictionary_queries": 423,
+    "probes": 98,
+    "guards": 0
+  },
+  "groups": {
+    "sinir": {
+      "sınır eşleşmesi yok": 7,
+      "dar": 35,
+      "geniş": 8,
+      "yalnız başka aday": 2
+    },
+    "uyusmazlik": {
+      "yalnız başka aday": 5,
+      "sınır eşleşmesi yok": 1
+    },
+    "tur": {
+      "sınır eşleşmesi yok": 12
+    },
+    "bos": {
+      "sınır eşleşmesi yok": 21
+    }
+  },
+  "special_excluded": [
+    "3.40.58/0"
+  ],
+  "controls": {
+    "all": 39,
+    "nonempty": 18,
+    "matched_previous": 0
+  },
+  "n_agent": {
+    "positions": 25,
+    "roots": 17,
+    "documents": 16,
+    "narrow": 25
+  },
+  "unanswered_boundary": [
+    "1.18.34/10",
+    "3.11.56/16",
+    "3.40.2/8",
+    "3.131.27/4",
+    "1.18.45/1",
+    "3.174.14/5",
+    "3.146.9/4"
+  ],
+  "other_only": [
+    "3.271.4/12",
+    "3.337.30/0",
+    "3.328.1/8",
+    "3.50.77/11",
+    "3.152.59/5",
+    "3.119.28/3",
+    "3.268.25/77"
+  ],
+  "source_conflicts": [
+    "3.328.1/1",
+    "3.328.1/8"
+  ],
+  "softening": {
+    "status": "doğrulanacak varsayım",
+    "evidence": "kayıt tablosu ve P506 kod incelemesi",
+    "links_with_change": 0,
+    "affected_positions": 7,
+    "affected_roots": 6,
+    "individual_record_ids_confirmed": false
+  },
+  "nominal_empty": {
+    "total": 21,
+    "source_present": 21,
+    "unambiguous": 17,
+    "ambiguous": 4,
+    "spelling_exact": 0
+  }
+}

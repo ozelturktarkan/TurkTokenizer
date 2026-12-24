@@ -1,0 +1,1195 @@
+{
+  "state": "COMPLETE",
+  "run": "C:/TurkTokenizer\\experiments\\p172_talep\\runs\\20261128T122828052981Z",
+  "focus": {
+    "id": "3.318.6",
+    "unit": 36,
+    "document": "3.318",
+    "split": "train",
+    "group": "clean",
+    "words": [
+      "belirtilirken",
+      ",",
+      "arzın",
+      "talebi",
+      "karşılayamaması",
+      "da",
+      "fiyatları"
+    ],
+    "index": 3,
+    "pair": {
+      "poss": "[\"talep\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+      "acc": "[\"talep\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+    },
+    "note": "Karşılayamayan arz, karşılanamayan talep. Üçü bitişik. “Karşıla” mevcut nesne çerçevelerinde yok. Hâl almayan fiilimsiyi “da” izliyor.",
+    "side": "acc",
+    "prior_bonus": 1,
+    "prior_withheld": false,
+    "source_triple": {
+      "subject_key": "[\"arz\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+      "subject_index": 2,
+      "object_key": "[\"talep\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "object_index": 3,
+      "predicate_key": "[\"karşıla\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"VN_MA\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+      "predicate_index": 4
+    },
+    "bonus_before": 1,
+    "arms": {
+      "P171": {
+        "withheld": false,
+        "witnesses": [],
+        "bonus_after": 1,
+        "source_triple_match": false
+      },
+      "cerceve": {
+        "withheld": false,
+        "witnesses": [],
+        "bonus_after": 1,
+        "source_triple_match": false
+      },
+      "baglac": {
+        "withheld": false,
+        "witnesses": [],
+        "bonus_after": 1,
+        "source_triple_match": false
+      },
+      "birlikte": {
+        "withheld": false,
+        "witnesses": [],
+        "bonus_after": 1,
+        "source_triple_match": false
+      }
+    },
+    "particle": "da",
+    "unambiguous_particle": true,
+    "predicate_checks": [
+      {
+        "key": "[\"karşıla\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"VN_MA\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "root": "karşıla",
+        "bare_vn_ma": true,
+        "original_ending_ok": false,
+        "old_frame": false,
+        "new_frame": true,
+        "competing_keys": [
+          "[\"karşı\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"VN_MA\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+          "[\"karşı\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"VN_MA\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ],
+        "agreeing_owner_keys": [
+          "[\"arz\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]"
+        ]
+      }
+    ]
+  },
+  "guard": {
+    "id": "3.325.31",
+    "unit": 4,
+    "document": "3.325",
+    "split": "train",
+    "group": "clean",
+    "words": [
+      "Aziz",
+      "Yıldırım'ın",
+      "görevi",
+      "bırakmasından",
+      "sonra",
+      "konuşulmaya"
+    ],
+    "index": 2,
+    "pair": {
+      "poss": "[\"görev\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+      "acc": "[\"görev\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+    },
+    "note": "Bırakan Aziz Yıldırım, bırakılan görev. Üçü bitişik. Ayrılma hâlli fiilimsiyi “sonra” izliyor.",
+    "side": "acc",
+    "prior_bonus": 1,
+    "prior_withheld": true,
+    "source_triple": {
+      "subject_key": "[\"yıldırım\",\"PROPN\",[[\"CASE_GEN\",\"-\"]],\"PROPN\"]",
+      "subject_index": 1,
+      "object_key": "[\"görev\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "object_index": 2,
+      "predicate_key": "[\"bırak\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+      "predicate_index": 3
+    },
+    "bonus_before": 1,
+    "arms": {
+      "P171": {
+        "withheld": true,
+        "witnesses": [
+          {
+            "subject_index": 1,
+            "subject_key": "[\"yıldırım\",\"PROPN\",[[\"CASE_GEN\",\"-\"]],\"PROPN\"]",
+            "object_index": 2,
+            "object_key": "[\"görev\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "predicate_index": 3,
+            "predicate_key": "[\"bırak\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+            "frame": "bırak",
+            "compound_index": null
+          }
+        ],
+        "bonus_after": 0,
+        "source_triple_match": true
+      },
+      "cerceve": {
+        "withheld": true,
+        "witnesses": [
+          {
+            "subject_index": 1,
+            "subject_key": "[\"yıldırım\",\"PROPN\",[[\"CASE_GEN\",\"-\"]],\"PROPN\"]",
+            "object_index": 2,
+            "object_key": "[\"görev\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "predicate_index": 3,
+            "predicate_key": "[\"bırak\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+            "frame": "bırak",
+            "compound_index": null
+          }
+        ],
+        "bonus_after": 0,
+        "source_triple_match": true
+      },
+      "baglac": {
+        "withheld": true,
+        "witnesses": [
+          {
+            "subject_index": 1,
+            "subject_key": "[\"yıldırım\",\"PROPN\",[[\"CASE_GEN\",\"-\"]],\"PROPN\"]",
+            "object_index": 2,
+            "object_key": "[\"görev\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "predicate_index": 3,
+            "predicate_key": "[\"bırak\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+            "frame": "bırak",
+            "compound_index": null
+          }
+        ],
+        "bonus_after": 0,
+        "source_triple_match": true
+      },
+      "birlikte": {
+        "withheld": true,
+        "witnesses": [
+          {
+            "subject_index": 1,
+            "subject_key": "[\"yıldırım\",\"PROPN\",[[\"CASE_GEN\",\"-\"]],\"PROPN\"]",
+            "object_index": 2,
+            "object_key": "[\"görev\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "predicate_index": 3,
+            "predicate_key": "[\"bırak\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+            "frame": "bırak",
+            "compound_index": null
+          }
+        ],
+        "bonus_after": 0,
+        "source_triple_match": true
+      }
+    },
+    "particle": null,
+    "unambiguous_particle": false,
+    "predicate_checks": [
+      {
+        "key": "[\"bırak\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+        "root": "bırak",
+        "bare_vn_ma": false,
+        "original_ending_ok": true,
+        "old_frame": true,
+        "new_frame": true,
+        "competing_keys": [],
+        "agreeing_owner_keys": [
+          "[\"yıldırım\",\"PROPN\",[[\"CASE_GEN\",\"-\"]],\"PROPN\"]"
+        ]
+      }
+    ]
+  },
+  "summary": [
+    {
+      "group": "prior_main",
+      "split": "train",
+      "arm": "P171",
+      "n": 187,
+      "before": 13,
+      "withheld": 1,
+      "new": 0,
+      "new_acc": 0,
+      "new_poss": 0,
+      "new_outside": 0
+    },
+    {
+      "group": "prior_main",
+      "split": "train",
+      "arm": "cerceve",
+      "n": 187,
+      "before": 13,
+      "withheld": 1,
+      "new": 0,
+      "new_acc": 0,
+      "new_poss": 0,
+      "new_outside": 0
+    },
+    {
+      "group": "prior_main",
+      "split": "train",
+      "arm": "baglac",
+      "n": 187,
+      "before": 13,
+      "withheld": 1,
+      "new": 0,
+      "new_acc": 0,
+      "new_poss": 0,
+      "new_outside": 0
+    },
+    {
+      "group": "prior_main",
+      "split": "train",
+      "arm": "birlikte",
+      "n": 187,
+      "before": 13,
+      "withheld": 1,
+      "new": 0,
+      "new_acc": 0,
+      "new_poss": 0,
+      "new_outside": 0
+    },
+    {
+      "group": "prior_outside",
+      "split": "train",
+      "arm": "P171",
+      "n": 68,
+      "before": 1,
+      "withheld": 1,
+      "new": 0,
+      "new_acc": 0,
+      "new_poss": 0,
+      "new_outside": 0
+    },
+    {
+      "group": "prior_outside",
+      "split": "train",
+      "arm": "cerceve",
+      "n": 68,
+      "before": 1,
+      "withheld": 1,
+      "new": 0,
+      "new_acc": 0,
+      "new_poss": 0,
+      "new_outside": 0
+    },
+    {
+      "group": "prior_outside",
+      "split": "train",
+      "arm": "baglac",
+      "n": 68,
+      "before": 1,
+      "withheld": 1,
+      "new": 0,
+      "new_acc": 0,
+      "new_poss": 0,
+      "new_outside": 0
+    },
+    {
+      "group": "prior_outside",
+      "split": "train",
+      "arm": "birlikte",
+      "n": 68,
+      "before": 1,
+      "withheld": 1,
+      "new": 0,
+      "new_acc": 0,
+      "new_poss": 0,
+      "new_outside": 0
+    },
+    {
+      "group": "prior_suspect",
+      "split": "train",
+      "arm": "P171",
+      "n": 3,
+      "before": 3,
+      "withheld": 1,
+      "new": 0,
+      "new_acc": 0,
+      "new_poss": 0,
+      "new_outside": 0
+    },
+    {
+      "group": "prior_suspect",
+      "split": "train",
+      "arm": "cerceve",
+      "n": 3,
+      "before": 3,
+      "withheld": 1,
+      "new": 0,
+      "new_acc": 0,
+      "new_poss": 0,
+      "new_outside": 0
+    },
+    {
+      "group": "prior_suspect",
+      "split": "train",
+      "arm": "baglac",
+      "n": 3,
+      "before": 3,
+      "withheld": 1,
+      "new": 0,
+      "new_acc": 0,
+      "new_poss": 0,
+      "new_outside": 0
+    },
+    {
+      "group": "prior_suspect",
+      "split": "train",
+      "arm": "birlikte",
+      "n": 3,
+      "before": 3,
+      "withheld": 1,
+      "new": 0,
+      "new_acc": 0,
+      "new_poss": 0,
+      "new_outside": 0
+    },
+    {
+      "group": "prior_main",
+      "split": "heldout",
+      "arm": "P171",
+      "n": 26,
+      "before": 0,
+      "withheld": 0,
+      "new": 0,
+      "new_acc": 0,
+      "new_poss": 0,
+      "new_outside": 0
+    },
+    {
+      "group": "prior_main",
+      "split": "heldout",
+      "arm": "cerceve",
+      "n": 26,
+      "before": 0,
+      "withheld": 0,
+      "new": 0,
+      "new_acc": 0,
+      "new_poss": 0,
+      "new_outside": 0
+    },
+    {
+      "group": "prior_main",
+      "split": "heldout",
+      "arm": "baglac",
+      "n": 26,
+      "before": 0,
+      "withheld": 0,
+      "new": 0,
+      "new_acc": 0,
+      "new_poss": 0,
+      "new_outside": 0
+    },
+    {
+      "group": "prior_main",
+      "split": "heldout",
+      "arm": "birlikte",
+      "n": 26,
+      "before": 0,
+      "withheld": 0,
+      "new": 0,
+      "new_acc": 0,
+      "new_poss": 0,
+      "new_outside": 0
+    },
+    {
+      "group": "prior_suspect",
+      "split": "heldout",
+      "arm": "P171",
+      "n": 1,
+      "before": 1,
+      "withheld": 0,
+      "new": 0,
+      "new_acc": 0,
+      "new_poss": 0,
+      "new_outside": 0
+    },
+    {
+      "group": "prior_suspect",
+      "split": "heldout",
+      "arm": "cerceve",
+      "n": 1,
+      "before": 1,
+      "withheld": 0,
+      "new": 0,
+      "new_acc": 0,
+      "new_poss": 0,
+      "new_outside": 0
+    },
+    {
+      "group": "prior_suspect",
+      "split": "heldout",
+      "arm": "baglac",
+      "n": 1,
+      "before": 1,
+      "withheld": 0,
+      "new": 0,
+      "new_acc": 0,
+      "new_poss": 0,
+      "new_outside": 0
+    },
+    {
+      "group": "prior_suspect",
+      "split": "heldout",
+      "arm": "birlikte",
+      "n": 1,
+      "before": 1,
+      "withheld": 0,
+      "new": 0,
+      "new_acc": 0,
+      "new_poss": 0,
+      "new_outside": 0
+    },
+    {
+      "group": "prior_outside",
+      "split": "heldout",
+      "arm": "P171",
+      "n": 8,
+      "before": 0,
+      "withheld": 0,
+      "new": 0,
+      "new_acc": 0,
+      "new_poss": 0,
+      "new_outside": 0
+    },
+    {
+      "group": "prior_outside",
+      "split": "heldout",
+      "arm": "cerceve",
+      "n": 8,
+      "before": 0,
+      "withheld": 0,
+      "new": 0,
+      "new_acc": 0,
+      "new_poss": 0,
+      "new_outside": 0
+    },
+    {
+      "group": "prior_outside",
+      "split": "heldout",
+      "arm": "baglac",
+      "n": 8,
+      "before": 0,
+      "withheld": 0,
+      "new": 0,
+      "new_acc": 0,
+      "new_poss": 0,
+      "new_outside": 0
+    },
+    {
+      "group": "prior_outside",
+      "split": "heldout",
+      "arm": "birlikte",
+      "n": 8,
+      "before": 0,
+      "withheld": 0,
+      "new": 0,
+      "new_acc": 0,
+      "new_poss": 0,
+      "new_outside": 0
+    },
+    {
+      "group": "clean",
+      "split": "train",
+      "arm": "P171",
+      "n": 7,
+      "before": 3,
+      "withheld": 1,
+      "new": 0,
+      "new_acc": 0,
+      "new_poss": 0,
+      "new_outside": 0
+    },
+    {
+      "group": "clean",
+      "split": "train",
+      "arm": "cerceve",
+      "n": 7,
+      "before": 3,
+      "withheld": 1,
+      "new": 0,
+      "new_acc": 0,
+      "new_poss": 0,
+      "new_outside": 0
+    },
+    {
+      "group": "clean",
+      "split": "train",
+      "arm": "baglac",
+      "n": 7,
+      "before": 3,
+      "withheld": 1,
+      "new": 0,
+      "new_acc": 0,
+      "new_poss": 0,
+      "new_outside": 0
+    },
+    {
+      "group": "clean",
+      "split": "train",
+      "arm": "birlikte",
+      "n": 7,
+      "before": 3,
+      "withheld": 1,
+      "new": 0,
+      "new_acc": 0,
+      "new_poss": 0,
+      "new_outside": 0
+    },
+    {
+      "group": "supplement",
+      "split": "train",
+      "arm": "P171",
+      "n": 2,
+      "before": 0,
+      "withheld": 0,
+      "new": 0,
+      "new_acc": 0,
+      "new_poss": 0,
+      "new_outside": 0
+    },
+    {
+      "group": "supplement",
+      "split": "train",
+      "arm": "cerceve",
+      "n": 2,
+      "before": 0,
+      "withheld": 0,
+      "new": 0,
+      "new_acc": 0,
+      "new_poss": 0,
+      "new_outside": 0
+    },
+    {
+      "group": "supplement",
+      "split": "train",
+      "arm": "baglac",
+      "n": 2,
+      "before": 0,
+      "withheld": 0,
+      "new": 0,
+      "new_acc": 0,
+      "new_poss": 0,
+      "new_outside": 0
+    },
+    {
+      "group": "supplement",
+      "split": "train",
+      "arm": "birlikte",
+      "n": 2,
+      "before": 0,
+      "withheld": 0,
+      "new": 0,
+      "new_acc": 0,
+      "new_poss": 0,
+      "new_outside": 0
+    },
+    {
+      "group": "attachment_control",
+      "split": "train",
+      "arm": "P171",
+      "n": 15,
+      "before": 3,
+      "withheld": 0,
+      "new": 0,
+      "new_acc": 0,
+      "new_poss": 0,
+      "new_outside": 0
+    },
+    {
+      "group": "attachment_control",
+      "split": "train",
+      "arm": "cerceve",
+      "n": 15,
+      "before": 3,
+      "withheld": 0,
+      "new": 0,
+      "new_acc": 0,
+      "new_poss": 0,
+      "new_outside": 0
+    },
+    {
+      "group": "attachment_control",
+      "split": "train",
+      "arm": "baglac",
+      "n": 15,
+      "before": 3,
+      "withheld": 0,
+      "new": 0,
+      "new_acc": 0,
+      "new_poss": 0,
+      "new_outside": 0
+    },
+    {
+      "group": "attachment_control",
+      "split": "train",
+      "arm": "birlikte",
+      "n": 15,
+      "before": 3,
+      "withheld": 0,
+      "new": 0,
+      "new_acc": 0,
+      "new_poss": 0,
+      "new_outside": 0
+    },
+    {
+      "group": "near",
+      "split": "train",
+      "arm": "P171",
+      "n": 1,
+      "before": 0,
+      "withheld": 0,
+      "new": 0,
+      "new_acc": 0,
+      "new_poss": 0,
+      "new_outside": 0
+    },
+    {
+      "group": "near",
+      "split": "train",
+      "arm": "cerceve",
+      "n": 1,
+      "before": 0,
+      "withheld": 0,
+      "new": 0,
+      "new_acc": 0,
+      "new_poss": 0,
+      "new_outside": 0
+    },
+    {
+      "group": "near",
+      "split": "train",
+      "arm": "baglac",
+      "n": 1,
+      "before": 0,
+      "withheld": 0,
+      "new": 0,
+      "new_acc": 0,
+      "new_poss": 0,
+      "new_outside": 0
+    },
+    {
+      "group": "near",
+      "split": "train",
+      "arm": "birlikte",
+      "n": 1,
+      "before": 0,
+      "withheld": 0,
+      "new": 0,
+      "new_acc": 0,
+      "new_poss": 0,
+      "new_outside": 0
+    },
+    {
+      "group": "near_suspect",
+      "split": "train",
+      "arm": "P171",
+      "n": 3,
+      "before": 1,
+      "withheld": 0,
+      "new": 0,
+      "new_acc": 0,
+      "new_poss": 0,
+      "new_outside": 0
+    },
+    {
+      "group": "near_suspect",
+      "split": "train",
+      "arm": "cerceve",
+      "n": 3,
+      "before": 1,
+      "withheld": 0,
+      "new": 0,
+      "new_acc": 0,
+      "new_poss": 0,
+      "new_outside": 0
+    },
+    {
+      "group": "near_suspect",
+      "split": "train",
+      "arm": "baglac",
+      "n": 3,
+      "before": 1,
+      "withheld": 0,
+      "new": 0,
+      "new_acc": 0,
+      "new_poss": 0,
+      "new_outside": 0
+    },
+    {
+      "group": "near_suspect",
+      "split": "train",
+      "arm": "birlikte",
+      "n": 3,
+      "before": 1,
+      "withheld": 0,
+      "new": 0,
+      "new_acc": 0,
+      "new_poss": 0,
+      "new_outside": 0
+    }
+  ],
+  "fixtures": [
+    {
+      "name": "Tek köklü karşıla, hâl eki ve talep",
+      "expected": [
+        false,
+        true,
+        false,
+        true
+      ],
+      "observed": [
+        false,
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "name": "Bilinen bırak fiili ve ayrı da",
+      "expected": [
+        false,
+        false,
+        true,
+        true
+      ],
+      "observed": [
+        false,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "name": "Tek köklü karşıla ve ayrı da",
+      "expected": [
+        false,
+        false,
+        false,
+        true
+      ],
+      "observed": [
+        false,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "name": "Aynı ses dizisi, ad kökünden türeyen ek yol",
+      "expected": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "observed": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "Ayrı da var, nesne çerçevesi yok",
+      "expected": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "observed": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "Fiilimside bitişik bulunma eki",
+      "expected": [
+        false,
+        true,
+        false,
+        true
+      ],
+      "observed": [
+        false,
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "name": "Nesne kapsamı dışında karşıla",
+      "expected": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "observed": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "Bağlaçtan önce virgül",
+      "expected": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "observed": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "Eklenmiş bulunma hâli yüzeyi, ayrı bağlaç yok",
+      "expected": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "observed": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "Ayrı de, rakip fiil okuması",
+      "expected": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "observed": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "Edilgen fiilimsi",
+      "expected": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "observed": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "Tamlayan yolu yok",
+      "expected": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "observed": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "P171'in ayrılma hâlli bırak yolu",
+      "expected": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "near_controls": [
+    {
+      "id": "3.311.2",
+      "unit": 2,
+      "document": "3.311",
+      "split": "train",
+      "group": "near",
+      "words": [
+        "Artan",
+        "talebi",
+        "karşılayabilmek",
+        "için",
+        "SAP"
+      ],
+      "index": 1,
+      "pair": {
+        "poss": "[\"talep\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "acc": "[\"talep\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      },
+      "note": "artan talebi karşılayabilmek",
+      "side": "acc",
+      "bonus_before": 0,
+      "arms": {
+        "P171": {
+          "withheld": false,
+          "witnesses": [],
+          "bonus_after": 0
+        },
+        "cerceve": {
+          "withheld": false,
+          "witnesses": [],
+          "bonus_after": 0
+        },
+        "baglac": {
+          "withheld": false,
+          "witnesses": [],
+          "bonus_after": 0
+        },
+        "birlikte": {
+          "withheld": false,
+          "witnesses": [],
+          "bonus_after": 0
+        }
+      },
+      "particle": null,
+      "unambiguous_particle": false,
+      "predicate_checks": []
+    },
+    {
+      "id": "3.332.22",
+      "unit": 24,
+      "document": "3.332",
+      "split": "train",
+      "group": "near_suspect",
+      "words": [
+        "bir",
+        "başka",
+        "firmanın",
+        "talebi",
+        "üzerine",
+        "firmaya",
+        "26"
+      ],
+      "index": 3,
+      "pair": {
+        "poss": "[\"talep\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "acc": "[\"talep\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      },
+      "note": "firmanın talebi üzerine",
+      "side": "acc",
+      "bonus_before": 1,
+      "arms": {
+        "P171": {
+          "withheld": false,
+          "witnesses": [],
+          "bonus_after": 1
+        },
+        "cerceve": {
+          "withheld": false,
+          "witnesses": [],
+          "bonus_after": 1
+        },
+        "baglac": {
+          "withheld": false,
+          "witnesses": [],
+          "bonus_after": 1
+        },
+        "birlikte": {
+          "withheld": false,
+          "witnesses": [],
+          "bonus_after": 1
+        }
+      },
+      "particle": null,
+      "unambiguous_particle": false,
+      "predicate_checks": []
+    },
+    {
+      "id": "3.334.10",
+      "unit": 18,
+      "document": "3.334",
+      "split": "train",
+      "group": "near_suspect",
+      "words": [
+        ",",
+        "\"",
+        "yabancıların",
+        "talebi",
+        "biraz",
+        "artmış",
+        "gözüküyor"
+      ],
+      "index": 3,
+      "pair": {
+        "poss": "[\"talep\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "acc": "[\"talep\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      },
+      "note": "yabancıların talebi biraz artmış",
+      "side": "acc",
+      "bonus_before": 0,
+      "arms": {
+        "P171": {
+          "withheld": false,
+          "witnesses": [],
+          "bonus_after": 0
+        },
+        "cerceve": {
+          "withheld": false,
+          "witnesses": [],
+          "bonus_after": 0
+        },
+        "baglac": {
+          "withheld": false,
+          "witnesses": [],
+          "bonus_after": 0
+        },
+        "birlikte": {
+          "withheld": false,
+          "witnesses": [],
+          "bonus_after": 0
+        }
+      },
+      "particle": null,
+      "unambiguous_particle": false,
+      "predicate_checks": []
+    },
+    {
+      "id": "1.17.94",
+      "unit": 32,
+      "document": "1.17",
+      "split": "train",
+      "group": "near_suspect",
+      "words": [
+        "ağaçları",
+        "budamaları",
+        ",",
+        "kuşları",
+        "avlamaları",
+        "da",
+        "boşunaydı"
+      ],
+      "index": 3,
+      "pair": {
+        "poss": "[\"kuş\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "acc": "[\"kuş\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      },
+      "note": "kuşları avlamaları da",
+      "side": "poss",
+      "bonus_before": 0,
+      "arms": {
+        "P171": {
+          "withheld": false,
+          "witnesses": [],
+          "bonus_after": 0
+        },
+        "cerceve": {
+          "withheld": false,
+          "witnesses": [],
+          "bonus_after": 0
+        },
+        "baglac": {
+          "withheld": false,
+          "witnesses": [],
+          "bonus_after": 0
+        },
+        "birlikte": {
+          "withheld": false,
+          "witnesses": [],
+          "bonus_after": 0
+        }
+      },
+      "particle": "da",
+      "unambiguous_particle": true,
+      "predicate_checks": [
+        {
+          "key": "[\"avla\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]",
+          "root": "avla",
+          "bare_vn_ma": true,
+          "original_ending_ok": false,
+          "old_frame": false,
+          "new_frame": false,
+          "competing_keys": [
+            "[\"av\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VN_MA\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"av\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VN_MA\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+            "[\"av\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VN_MA\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"av\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VN_MA\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+            "[\"av\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VN_MA\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"av\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VN_MA\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]",
+            "[\"av\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VN_MA\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+            "[\"av\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VN_MA\",\"NOUN\"],[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]"
+          ],
+          "agreeing_owner_keys": []
+        }
+      ]
+    }
+  ],
+  "protection": {
+    "p171": {
+      "p170": {
+        "P21_locked_files": 166,
+        "recorded_control_groups": {
+          "adj59": {
+            "units": 59,
+            "narrow_pair_scope_hits": 2,
+            "frozen_selection_in_pair": 0,
+            "scores_and_decisions_unchanged": true
+          },
+          "noun45": {
+            "units": 45,
+            "narrow_pair_scope_hits": 0,
+            "frozen_selection_in_pair": 0,
+            "scores_and_decisions_unchanged": true
+          },
+          "radikal2": {
+            "units": 2,
+            "narrow_pair_scope_hits": 0,
+            "frozen_selection_in_pair": 0,
+            "scores_and_decisions_unchanged": true
+          },
+          "A2_six": {
+            "units": 6,
+            "narrow_pair_scope_hits": 0,
+            "frozen_selection_in_pair": 0,
+            "scores_and_decisions_unchanged": true
+          },
+          "tilki1": {
+            "units": 1,
+            "narrow_pair_scope_hits": 0,
+            "frozen_selection_in_pair": 0,
+            "scores_and_decisions_unchanged": true
+          }
+        },
+        "method": "verified frozen records",
+        "model_calls": 0,
+        "score_updates": 0,
+        "preparation_sha256": "b834cb539d29c8531fa36e22cda60fbad68701287ac3d32d8371425c7c01fa88"
+      },
+      "preparation_sha256": "97e4320c353930e858ad8637e45b45815c3860397c7a3e803a29db72df0dd0bb",
+      "model_calls": 0,
+      "score_updates": 0
+    },
+    "preparation_sha256": "ff337fdca4d235dcf1086a41c4ff2ab53b25664d4afa8bd20bbc7084b27e8e42",
+    "model_calls": 0,
+    "score_updates": 0
+  },
+  "elapsed_seconds": 16.453
+}

@@ -1,0 +1,105 @@
+{
+  "stage": "P68",
+  "accepted_as_optin": true,
+  "selected_arm": "lean",
+  "feature_limits": {
+    "identity": 2048,
+    "descriptors": 2048,
+    "hash_feature": 0
+  },
+  "actual_environment": {
+    "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+    "executable": "C:\\Program Files\\Python311\\python.exe",
+    "numpy": "1.26.4",
+    "numpy_source": "C:/TurkTokenizer\\.deps-s06\\numpy\\__init__.py",
+    "a1_contract_id": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+    "runtime_contract_id": "780b12ee1ca98203651e45233ffd0882494b76a8887e46f12052bd4433344b1a"
+  },
+  "timing": {
+    "selected": "lean",
+    "medians": {
+      "p66": {
+        "load_seconds": 5.804854599999999,
+        "total_encode_seconds": 82.06057039999814,
+        "first_encode_seconds": 75.92307319999782,
+        "warm_encode_seconds": 6.137497200000325,
+        "decode_seconds": 0.028860499986876675,
+        "final_rss_mib": 268.8515625,
+        "final_private_mib": 240.796875,
+        "peak_rss_mib": 269.30859375
+      },
+      "balanced": {
+        "load_seconds": 5.839380499999606,
+        "total_encode_seconds": 83.12416110000049,
+        "first_encode_seconds": 76.00899550000031,
+        "warm_encode_seconds": 7.115165600000182,
+        "decode_seconds": 0.02999240001281578,
+        "final_rss_mib": 224.84375,
+        "final_private_mib": 196.51171875,
+        "peak_rss_mib": 226.6796875
+      },
+      "lean": {
+        "load_seconds": 6.045583000000079,
+        "total_encode_seconds": 84.56127450000258,
+        "first_encode_seconds": 77.95641530000285,
+        "warm_encode_seconds": 6.768993399995452,
+        "decode_seconds": 0.02972179999233049,
+        "final_rss_mib": 201.84765625,
+        "final_private_mib": 172.90625,
+        "peak_rss_mib": 201.84765625
+      }
+    },
+    "change_percent": {
+      "balanced": {
+        "load_seconds": 0.5947763101526782,
+        "total_encode_seconds": 1.2961044443366099,
+        "first_encode_seconds": 0.11317020818710777,
+        "warm_encode_seconds": 15.929431299778107,
+        "decode_seconds": 3.9219695655092535,
+        "final_rss_mib": -16.36881411094644,
+        "final_private_mib": -18.391084290441896,
+        "peak_rss_mib": -15.829018174433951
+      },
+      "lean": {
+        "load_seconds": 4.14701860060509,
+        "total_encode_seconds": 3.04738815220873,
+        "first_encode_seconds": 2.6781609520056815,
+        "warm_encode_seconds": 10.289148482138511,
+        "decode_seconds": 2.9843558006460658,
+        "final_rss_mib": -24.922267747653503,
+        "final_private_mib": -28.19414703783012,
+        "peak_rss_mib": -25.049678720102108
+      }
+    },
+    "checks": {
+      "balanced": {
+        "rss": true,
+        "total_encode": true,
+        "first_encode": true,
+        "warm_encode": true,
+        "load": true
+      },
+      "lean": {
+        "rss": true,
+        "total_encode": true,
+        "first_encode": true,
+        "warm_encode": true,
+        "load": true
+      }
+    },
+    "eligible": [
+      "balanced",
+      "lean"
+    ],
+    "acceptance_pending_full_regression": true
+  },
+  "regression_documents": 2084,
+  "candidate_calls": 67594,
+  "all_candidate_score_decision_result_id_utf8_equal": true,
+  "protected_files_checked": 273,
+  "stable_p21_changed": false,
+  "p67_package_changed": false,
+  "packaged": false,
+  "independent_accuracy_claim": false,
+  "memory_scope": "142 development documents x 3 in each fresh direct-API process; median of three serial balanced trials. Not total application memory or an arbitrary-input RAM ceiling."
+}

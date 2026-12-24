@@ -1,0 +1,781 @@
+{
+  "stage": "P105",
+  "status": "COMPLETE",
+  "engineering": "PASS",
+  "kind": "diagnostic_only",
+  "created_utc": "2026-09-17T00:58:49.848212+00:00",
+  "reference_stage": "P103",
+  "production_research_baseline": "P103",
+  "instrumented_inclusive_stages": {
+    "14_first": [
+      {
+        "name": "candidate_provider",
+        "calls": 382,
+        "seconds": 0.5108217
+      },
+      {
+        "name": "search",
+        "calls": 382,
+        "seconds": 0.3557484
+      },
+      {
+        "name": "search_expansion",
+        "calls": 8783,
+        "seconds": 0.2144797
+      },
+      {
+        "name": "replay",
+        "calls": 1014,
+        "seconds": 0.0582116
+      },
+      {
+        "name": "provider_json_parse",
+        "calls": 382,
+        "seconds": 0.036097
+      },
+      {
+        "name": "ranking",
+        "calls": 519,
+        "seconds": 0.0189761
+      },
+      {
+        "name": "gate",
+        "calls": 519,
+        "seconds": 0.0144436
+      },
+      {
+        "name": "rule_apply",
+        "calls": 60972,
+        "seconds": 0.1989149
+      },
+      {
+        "name": "transition",
+        "calls": 60972,
+        "seconds": 0.0477215
+      },
+      {
+        "name": "surface_change",
+        "calls": 36242,
+        "seconds": 0.0129514
+      },
+      {
+        "name": "surface_prefix",
+        "calls": 36242,
+        "seconds": 0.0080244
+      },
+      {
+        "name": "next_constraints",
+        "calls": 11246,
+        "seconds": 0.0091462
+      },
+      {
+        "name": "exact_license",
+        "calls": 476,
+        "seconds": 0.000309
+      },
+      {
+        "name": "context_build",
+        "calls": 10688,
+        "seconds": 0.0785295
+      },
+      {
+        "name": "record_constraints",
+        "calls": 10688,
+        "seconds": 0.0076342
+      },
+      {
+        "name": "literal_predicate",
+        "calls": 18875,
+        "seconds": 0.0041023
+      },
+      {
+        "name": "final_constraints",
+        "calls": 3832,
+        "seconds": 0.0098107
+      },
+      {
+        "name": "state_node",
+        "calls": 12084,
+        "seconds": 0.0217246
+      },
+      {
+        "name": "state_children",
+        "calls": 9016,
+        "seconds": 0.0233807
+      },
+      {
+        "name": "state_seen",
+        "calls": 8973,
+        "seconds": 0.001624
+      },
+      {
+        "name": "surface_node",
+        "calls": 10768,
+        "seconds": 0.0044197
+      },
+      {
+        "name": "search_analysis",
+        "calls": 1014,
+        "seconds": 0.0251556
+      },
+      {
+        "name": "lexicon_seeds",
+        "calls": 382,
+        "seconds": 0.0200468
+      },
+      {
+        "name": "context_base",
+        "calls": 10688,
+        "seconds": 0.0586899
+      },
+      {
+        "name": "phonetic_scan",
+        "calls": 24598,
+        "seconds": 0.0284994
+      },
+      {
+        "name": "phonology",
+        "calls": 5306,
+        "seconds": 0.0010679
+      }
+    ],
+    "14_steady": [
+      {
+        "name": "candidate_provider",
+        "calls": 0.0,
+        "seconds": 0.0
+      },
+      {
+        "name": "search",
+        "calls": 0.0,
+        "seconds": 0.0
+      },
+      {
+        "name": "search_expansion",
+        "calls": 0.0,
+        "seconds": 0.0
+      },
+      {
+        "name": "replay",
+        "calls": 0.0,
+        "seconds": 0.0
+      },
+      {
+        "name": "provider_json_parse",
+        "calls": 0.0,
+        "seconds": 0.0
+      },
+      {
+        "name": "ranking",
+        "calls": 519.0,
+        "seconds": 0.01491195
+      },
+      {
+        "name": "gate",
+        "calls": 519.0,
+        "seconds": 0.007503849999999999
+      },
+      {
+        "name": "rule_apply",
+        "calls": 0.0,
+        "seconds": 0.0
+      },
+      {
+        "name": "transition",
+        "calls": 0.0,
+        "seconds": 0.0
+      },
+      {
+        "name": "surface_change",
+        "calls": 0.0,
+        "seconds": 0.0
+      },
+      {
+        "name": "surface_prefix",
+        "calls": 0.0,
+        "seconds": 0.0
+      },
+      {
+        "name": "next_constraints",
+        "calls": 0.0,
+        "seconds": 0.0
+      },
+      {
+        "name": "exact_license",
+        "calls": 0.0,
+        "seconds": 0.0
+      },
+      {
+        "name": "context_build",
+        "calls": 0.0,
+        "seconds": 0.0
+      },
+      {
+        "name": "record_constraints",
+        "calls": 0.0,
+        "seconds": 0.0
+      },
+      {
+        "name": "literal_predicate",
+        "calls": 0.0,
+        "seconds": 0.0
+      },
+      {
+        "name": "final_constraints",
+        "calls": 0.0,
+        "seconds": 0.0
+      },
+      {
+        "name": "state_node",
+        "calls": 0.0,
+        "seconds": 0.0
+      },
+      {
+        "name": "state_children",
+        "calls": 0.0,
+        "seconds": 0.0
+      },
+      {
+        "name": "state_seen",
+        "calls": 0.0,
+        "seconds": 0.0
+      },
+      {
+        "name": "surface_node",
+        "calls": 0.0,
+        "seconds": 0.0
+      },
+      {
+        "name": "search_analysis",
+        "calls": 0.0,
+        "seconds": 0.0
+      },
+      {
+        "name": "lexicon_seeds",
+        "calls": 0.0,
+        "seconds": 0.0
+      },
+      {
+        "name": "context_base",
+        "calls": 0.0,
+        "seconds": 0.0
+      },
+      {
+        "name": "phonetic_scan",
+        "calls": 0.0,
+        "seconds": 0.0
+      },
+      {
+        "name": "phonology",
+        "calls": 0.0,
+        "seconds": 0.0
+      }
+    ],
+    "panel_first": [
+      {
+        "name": "candidate_provider",
+        "calls": 5704,
+        "seconds": 10.0465016
+      },
+      {
+        "name": "search",
+        "calls": 5704,
+        "seconds": 7.2510306
+      },
+      {
+        "name": "search_expansion",
+        "calls": 180031,
+        "seconds": 4.7411616
+      },
+      {
+        "name": "replay",
+        "calls": 17345,
+        "seconds": 1.1700046
+      },
+      {
+        "name": "provider_json_parse",
+        "calls": 5704,
+        "seconds": 0.5466625
+      },
+      {
+        "name": "ranking",
+        "calls": 8426,
+        "seconds": 0.3458926
+      },
+      {
+        "name": "gate",
+        "calls": 8426,
+        "seconds": 0.181444
+      },
+      {
+        "name": "rule_apply",
+        "calls": 1347503,
+        "seconds": 4.4486676
+      },
+      {
+        "name": "transition",
+        "calls": 1347503,
+        "seconds": 1.057802
+      },
+      {
+        "name": "surface_change",
+        "calls": 796296,
+        "seconds": 0.2645016
+      },
+      {
+        "name": "surface_prefix",
+        "calls": 796296,
+        "seconds": 0.1760376
+      },
+      {
+        "name": "next_constraints",
+        "calls": 242710,
+        "seconds": 0.2145539
+      },
+      {
+        "name": "exact_license",
+        "calls": 9363,
+        "seconds": 0.0061651
+      },
+      {
+        "name": "context_build",
+        "calls": 231378,
+        "seconds": 1.7971976
+      },
+      {
+        "name": "record_constraints",
+        "calls": 231378,
+        "seconds": 0.1651545
+      },
+      {
+        "name": "literal_predicate",
+        "calls": 425951,
+        "seconds": 0.0885828
+      },
+      {
+        "name": "final_constraints",
+        "calls": 68798,
+        "seconds": 0.2054061
+      },
+      {
+        "name": "state_node",
+        "calls": 245125,
+        "seconds": 0.4850134
+      },
+      {
+        "name": "state_children",
+        "calls": 195093,
+        "seconds": 0.4994301
+      },
+      {
+        "name": "state_seen",
+        "calls": 184235,
+        "seconds": 0.0339699
+      },
+      {
+        "name": "surface_node",
+        "calls": 222078,
+        "seconds": 0.0956924
+      },
+      {
+        "name": "search_analysis",
+        "calls": 17404,
+        "seconds": 0.4602663
+      },
+      {
+        "name": "lexicon_seeds",
+        "calls": 5681,
+        "seconds": 0.270759
+      },
+      {
+        "name": "context_base",
+        "calls": 231378,
+        "seconds": 1.3150276
+      },
+      {
+        "name": "phonetic_scan",
+        "calls": 529190,
+        "seconds": 0.7275289
+      },
+      {
+        "name": "phonology",
+        "calls": 118681,
+        "seconds": 0.0241768
+      }
+    ],
+    "panel_repeat": [
+      {
+        "name": "candidate_provider",
+        "calls": 5665,
+        "seconds": 9.9499674
+      },
+      {
+        "name": "search",
+        "calls": 5665,
+        "seconds": 7.1890041
+      },
+      {
+        "name": "search_expansion",
+        "calls": 179293,
+        "seconds": 4.7161492
+      },
+      {
+        "name": "replay",
+        "calls": 17229,
+        "seconds": 1.1617975
+      },
+      {
+        "name": "provider_json_parse",
+        "calls": 5665,
+        "seconds": 0.5384343
+      },
+      {
+        "name": "ranking",
+        "calls": 8426,
+        "seconds": 0.3442902
+      },
+      {
+        "name": "gate",
+        "calls": 8426,
+        "seconds": 0.1715149
+      },
+      {
+        "name": "rule_apply",
+        "calls": 1343801,
+        "seconds": 4.4277053
+      },
+      {
+        "name": "transition",
+        "calls": 1343801,
+        "seconds": 1.0511697
+      },
+      {
+        "name": "surface_change",
+        "calls": 794192,
+        "seconds": 0.2627995
+      },
+      {
+        "name": "surface_prefix",
+        "calls": 794192,
+        "seconds": 0.1756168
+      },
+      {
+        "name": "next_constraints",
+        "calls": 241898,
+        "seconds": 0.2140585
+      },
+      {
+        "name": "exact_license",
+        "calls": 9339,
+        "seconds": 0.0061249
+      },
+      {
+        "name": "context_build",
+        "calls": 230601,
+        "seconds": 1.7876189
+      },
+      {
+        "name": "record_constraints",
+        "calls": 230601,
+        "seconds": 0.1640374
+      },
+      {
+        "name": "literal_predicate",
+        "calls": 424602,
+        "seconds": 0.0878341
+      },
+      {
+        "name": "final_constraints",
+        "calls": 68380,
+        "seconds": 0.2043128
+      },
+      {
+        "name": "state_node",
+        "calls": 244159,
+        "seconds": 0.4827859
+      },
+      {
+        "name": "state_children",
+        "calls": 194431,
+        "seconds": 0.4962135
+      },
+      {
+        "name": "state_seen",
+        "calls": 183493,
+        "seconds": 0.0337901
+      },
+      {
+        "name": "surface_node",
+        "calls": 221240,
+        "seconds": 0.0954495
+      },
+      {
+        "name": "search_analysis",
+        "calls": 17288,
+        "seconds": 0.4571435
+      },
+      {
+        "name": "lexicon_seeds",
+        "calls": 5642,
+        "seconds": 0.2579072
+      },
+      {
+        "name": "context_base",
+        "calls": 230601,
+        "seconds": 1.308051
+      },
+      {
+        "name": "phonetic_scan",
+        "calls": 527444,
+        "seconds": 0.7254497
+      },
+      {
+        "name": "phonology",
+        "calls": 118364,
+        "seconds": 0.0240895
+      }
+    ]
+  },
+  "paired_wall_controls": {
+    "14": {
+      "baseline": {
+        "first": {
+          "seconds": 0.5719974999956321,
+          "native_rss_mib": 39.2421875,
+          "native_private_commit_mib": 10.89453125,
+          "samples": 3
+        },
+        "steady": {
+          "seconds": 0.03891040000598878,
+          "native_rss_mib": 39.3359375,
+          "native_private_commit_mib": 10.9765625,
+          "samples": 18
+        }
+      },
+      "profile": {
+        "first": {
+          "seconds": 0.6063649000134319,
+          "native_rss_mib": 39.3359375,
+          "native_private_commit_mib": 11.09765625,
+          "samples": 3
+        },
+        "steady": {
+          "seconds": 0.03919875000428874,
+          "native_rss_mib": 39.41015625,
+          "native_private_commit_mib": 11.1328125,
+          "samples": 18
+        }
+      }
+    },
+    "panel": {
+      "baseline": {
+        "first": {
+          "seconds": 10.657321500009857,
+          "native_rss_mib": 76.66796875,
+          "native_private_commit_mib": 17.76171875,
+          "samples": 3
+        },
+        "steady": {
+          "seconds": 10.497910000005504,
+          "native_rss_mib": 77.015625,
+          "native_private_commit_mib": 18.19140625,
+          "samples": 3
+        }
+      },
+      "profile": {
+        "first": {
+          "seconds": 11.600547599984566,
+          "native_rss_mib": 76.92578125,
+          "native_private_commit_mib": 17.98046875,
+          "samples": 3
+        },
+        "steady": {
+          "seconds": 11.47328700000071,
+          "native_rss_mib": 77.2890625,
+          "native_private_commit_mib": 18.359375,
+          "samples": 3
+        }
+      }
+    }
+  },
+  "validation": {
+    "full_audits": 26,
+    "edge_checks": {
+      "raws": 86,
+      "budgets": 288,
+      "candidates": 86,
+      "texts": 32
+    },
+    "exact_raw_work_counters": true,
+    "profile_call_counts_repeatable": true,
+    "exact_encoded_documents": 2772,
+    "cache_statistics_equal": true,
+    "send_sync": true,
+    "production_source_hash_identical": true
+  },
+  "uninstrumented_benchmark": {
+    "baseline": {
+      "early_warm_total_seconds": 0.04626750000170432,
+      "steady_warm_total_seconds": 0.046352949997526594,
+      "steady_encoding_seconds": 0.0356910999835236,
+      "first_encoding_seconds": 1.2304998999170493,
+      "first_with_load_seconds": 1.666174999991199,
+      "native_rss_mib": 39.48828125,
+      "native_private_commit_mib": 11.1484375,
+      "host_rss_mib": 34.23828125,
+      "host_private_commit_mib": 56.5859375,
+      "positions": 755,
+      "wire_bytes": 3850,
+      "processes": 3,
+      "steady_samples": 18,
+      "early_samples": 9,
+      "steady_range_seconds": [
+        0.0454911999986507,
+        0.047431199986021966
+      ]
+    },
+    "bpe": {
+      "early_warm_total_seconds": 0.008429600013187155,
+      "steady_warm_total_seconds": 0.008369450020836666,
+      "steady_encoding_seconds": 0.0024094499822240323,
+      "first_encoding_seconds": 0.003987400035839528,
+      "first_with_load_seconds": 0.13888640000368468,
+      "native_rss_mib": null,
+      "native_private_commit_mib": null,
+      "host_rss_mib": 40.8359375,
+      "host_private_commit_mib": 61.4296875,
+      "positions": 798,
+      "wire_bytes": 3192,
+      "processes": 3,
+      "steady_samples": 18,
+      "early_samples": 9,
+      "steady_range_seconds": [
+        0.007641600008355454,
+        0.012631799996597692
+      ]
+    }
+  },
+  "uninstrumented_time_ratio_vs_bpe": 5.538350773602307,
+  "profile_wall_not_production_benchmark": true,
+  "public_default_changed": false,
+  "bpe_overall_superiority_demonstrated": false,
+  "new_independent_accuracy_claim": false,
+  "closed_test_used": false,
+  "continuation_mode": "experiment_completion",
+  "next_action": "Keep P103 as unchanged production research baseline; P105 src/profile is diagnostic only. Compare paired wall overhead and rule sub-stage durations/calls; choose one dominant cost in transition, surface feasibility, context construction or constraints for the next behavior-preserving experiment. Avoid stacking speculative tiny optimizations. Preserve all candidate/rule/score/ID/f32 semantics and closed TEST, with production BPE controls. General independent superiority remains unproven; continue through completion controller.",
+  "rule_pipeline_stages": {
+    "14_first": [
+      {
+        "name": "context_build",
+        "calls": 10688,
+        "seconds": 0.0785295
+      },
+      {
+        "name": "transition",
+        "calls": 60972,
+        "seconds": 0.0477215
+      },
+      {
+        "name": "surface_change",
+        "calls": 36242,
+        "seconds": 0.0129514
+      },
+      {
+        "name": "next_constraints",
+        "calls": 11246,
+        "seconds": 0.0091462
+      },
+      {
+        "name": "surface_prefix",
+        "calls": 36242,
+        "seconds": 0.0080244
+      },
+      {
+        "name": "record_constraints",
+        "calls": 10688,
+        "seconds": 0.0076342
+      },
+      {
+        "name": "exact_license",
+        "calls": 476,
+        "seconds": 0.000309
+      }
+    ],
+    "panel_first": [
+      {
+        "name": "context_build",
+        "calls": 231378,
+        "seconds": 1.7971976
+      },
+      {
+        "name": "transition",
+        "calls": 1347503,
+        "seconds": 1.057802
+      },
+      {
+        "name": "surface_change",
+        "calls": 796296,
+        "seconds": 0.2645016
+      },
+      {
+        "name": "next_constraints",
+        "calls": 242710,
+        "seconds": 0.2145539
+      },
+      {
+        "name": "surface_prefix",
+        "calls": 796296,
+        "seconds": 0.1760376
+      },
+      {
+        "name": "record_constraints",
+        "calls": 231378,
+        "seconds": 0.1651545
+      },
+      {
+        "name": "exact_license",
+        "calls": 9363,
+        "seconds": 0.0061651
+      }
+    ],
+    "panel_repeat": [
+      {
+        "name": "context_build",
+        "calls": 230601,
+        "seconds": 1.7876189
+      },
+      {
+        "name": "transition",
+        "calls": 1343801,
+        "seconds": 1.0511697
+      },
+      {
+        "name": "surface_change",
+        "calls": 794192,
+        "seconds": 0.2627995
+      },
+      {
+        "name": "next_constraints",
+        "calls": 241898,
+        "seconds": 0.2140585
+      },
+      {
+        "name": "surface_prefix",
+        "calls": 794192,
+        "seconds": 0.1756168
+      },
+      {
+        "name": "record_constraints",
+        "calls": 230601,
+        "seconds": 0.1640374
+      },
+      {
+        "name": "exact_license",
+        "calls": 9339,
+        "seconds": 0.0061249
+      }
+    ]
+  },
+  "profiler_storage": "Individual thread-local Cell counters; no full-array copy per sample. Timer overhead remains included in parent stages.",
+  "timing_stage_count": 26
+}

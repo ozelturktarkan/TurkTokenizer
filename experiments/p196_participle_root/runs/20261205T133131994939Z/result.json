@@ -1,0 +1,258 @@
+{
+  "counts": {
+    "P185": {
+      "correct": 19522,
+      "words": 23478,
+      "partial_morph": 2,
+      "bpe": 3688,
+      "wrong": 155,
+      "split": 110,
+      "unknown": 3
+    },
+    "P196": {
+      "correct": 19522,
+      "words": 23478,
+      "partial_morph": 2,
+      "bpe": 3688,
+      "wrong": 155,
+      "split": 110,
+      "unknown": 3
+    }
+  },
+  "targets": [
+    {
+      "id": "3.86.35",
+      "unit": 40,
+      "word": "varanlar",
+      "text": "[Kaynak metin yerel arşivde]",
+      "before": "[\"varan\",\"NOUN\",[[\"NUMBER_PL\",\"-\"]],\"NOUN\"]",
+      "after": "[\"var\",\"VERB\",[[\"PART_AN\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"]],\"NOUN\"]",
+      "reference": "[\"var\",\"VERB\",[[\"PART_AN\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"]],\"NOUN\"]",
+      "root_correct": true,
+      "full_correct": true,
+      "physical_correct": true,
+      "accepted": false,
+      "correct_accept": false,
+      "reason": "P196_no_fit_examples",
+      "proof": {
+        "a3": "P196-A3:5ec4db845faec560f87f3286b049956c8cba55c442cbadcc87374cde0db93a4a:P181C:P21:66f32acc629b41b43dbc90b20c92fa09c587fcff06f368c90c9bbebe6173112b:90af1a6da18ec6e570263106f5c5e0d17b7d6bbbd2474511266991d1c76f71c6:294cac0e56c43242fbd0f9faf446f0a87a74d5300ac05a12d2fe540cd6649e81:0fbc653fe42f2689968f9694a69ed149caca489f18bd375d2351c61f749b9ae8:ce380cab054137985c3ec75ba67c2cf0d253d1c162379ee057ce1c12ec7d79b8:540ec3b4348f9fceaeb3e1f7f738ac2974da6d9527da5f017edefa4b77427f41:isaret",
+        "old_key": "[\"varan\",\"NOUN\",[[\"NUMBER_PL\",\"-\"]],\"NOUN\"]",
+        "key": "[\"var\",\"VERB\",[[\"PART_AN\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"]],\"NOUN\"]",
+        "frame": "dative",
+        "argument": "yanına",
+        "root": "var",
+        "chain": "adj_zero_plural",
+        "options": [
+          {
+            "key": "[\"var\",\"VERB\",[[\"PART_AN\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"]],\"NOUN\"]",
+            "score": 0.36252397298812866,
+            "ids": [
+              67848,
+              223171,
+              222970
+            ]
+          },
+          {
+            "key": "[\"var\",\"VERB\",[[\"PART_AN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"]],\"NOUN\"]",
+            "score": -7.112800598144531,
+            "ids": [
+              67848,
+              223171,
+              222970
+            ]
+          }
+        ],
+        "margin": 7.47532457113266,
+        "old_ids": [
+          67770,
+          222970
+        ],
+        "ids": [
+          67848,
+          223171,
+          222970
+        ]
+      },
+      "old_path_ids": [
+        67770,
+        222970
+      ],
+      "path_ids": [
+        67848,
+        223171,
+        222970
+      ],
+      "gold_ids": [
+        67848,
+        223171,
+        222970
+      ],
+      "emitted": [
+        399,
+        268,
+        279
+      ],
+      "bucket": "dative/adj_zero_plural/competing"
+    },
+    {
+      "id": "3.260.33",
+      "unit": 14,
+      "word": "doğanlar",
+      "text": "Şimdi 1975'in ikinci yarısı ve 1976 yıllarında doğanlar için çok önemli bir dönem başlıyor .",
+      "before": "[\"doğan\",\"NOUN\",[[\"NUMBER_PL\",\"-\"]],\"NOUN\"]",
+      "after": "[\"doğ\",\"VERB\",[[\"PART_AN\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"]],\"NOUN\"]",
+      "reference": "[\"doğ\",\"VERB\",[[\"PART_AN\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"]],\"NOUN\"]",
+      "root_correct": true,
+      "full_correct": true,
+      "physical_correct": true,
+      "accepted": false,
+      "correct_accept": false,
+      "reason": "P196_no_fit_examples",
+      "proof": {
+        "a3": "P196-A3:5ec4db845faec560f87f3286b049956c8cba55c442cbadcc87374cde0db93a4a:P181C:P21:66f32acc629b41b43dbc90b20c92fa09c587fcff06f368c90c9bbebe6173112b:90af1a6da18ec6e570263106f5c5e0d17b7d6bbbd2474511266991d1c76f71c6:294cac0e56c43242fbd0f9faf446f0a87a74d5300ac05a12d2fe540cd6649e81:0fbc653fe42f2689968f9694a69ed149caca489f18bd375d2351c61f749b9ae8:ce380cab054137985c3ec75ba67c2cf0d253d1c162379ee057ce1c12ec7d79b8:540ec3b4348f9fceaeb3e1f7f738ac2974da6d9527da5f017edefa4b77427f41:isaret",
+        "old_key": "[\"doğan\",\"NOUN\",[[\"NUMBER_PL\",\"-\"]],\"NOUN\"]",
+        "key": "[\"doğ\",\"VERB\",[[\"PART_AN\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"]],\"NOUN\"]",
+        "frame": "dated_locative",
+        "argument": "yıllarında",
+        "root": "doğ",
+        "chain": "adj_zero_plural",
+        "options": [
+          {
+            "key": "[\"doğ\",\"VERB\",[[\"PART_AN\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"]],\"NOUN\"]",
+            "score": 6.814885139465332,
+            "ids": [
+              193036,
+              223171,
+              222970
+            ]
+          },
+          {
+            "key": "[\"doğ\",\"VERB\",[[\"PART_AN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"]],\"NOUN\"]",
+            "score": 0.059873104095458984,
+            "ids": [
+              193036,
+              223171,
+              222970
+            ]
+          }
+        ],
+        "margin": 6.755012035369873,
+        "old_ids": [
+          192802,
+          222970
+        ],
+        "ids": [
+          193036,
+          223171,
+          222970
+        ]
+      },
+      "old_path_ids": [
+        192802,
+        222970
+      ],
+      "path_ids": [
+        193036,
+        223171,
+        222970
+      ],
+      "gold_ids": [
+        193036,
+        223171,
+        222970
+      ],
+      "emitted": [
+        2061,
+        279
+      ],
+      "bucket": "dated_locative/adj_zero_plural/competing"
+    }
+  ],
+  "preserved": 261,
+  "prior_controls": 4,
+  "risk": {
+    "lost_choice": 0,
+    "fixed_choice": 2,
+    "hidden_name_touched": 0
+  },
+  "changed": 2,
+  "safe": true,
+  "passed": false,
+  "a1": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "a3": "P196-A3:5ec4db845faec560f87f3286b049956c8cba55c442cbadcc87374cde0db93a4a:P181C:P21:66f32acc629b41b43dbc90b20c92fa09c587fcff06f368c90c9bbebe6173112b:90af1a6da18ec6e570263106f5c5e0d17b7d6bbbd2474511266991d1c76f71c6:294cac0e56c43242fbd0f9faf446f0a87a74d5300ac05a12d2fe540cd6649e81:0fbc653fe42f2689968f9694a69ed149caca489f18bd375d2351c61f749b9ae8:ce380cab054137985c3ec75ba67c2cf0d253d1c162379ee057ce1c12ec7d79b8:540ec3b4348f9fceaeb3e1f7f738ac2974da6d9527da5f017edefa4b77427f41:isaret",
+  "a2": "P196-A2:c1dccc2baf43bfb904034556def107d7d6eb78de0ddab467d85a67f1aa185d42",
+  "rules": {
+    "dative/adj_zero_plural/single": {
+      "state": "no_fit_examples",
+      "cut": null,
+      "fit_cut": null,
+      "fit": {},
+      "held": {},
+      "witnesses": {},
+      "witness_docs": []
+    },
+    "dative/adj_zero_plural/competing": {
+      "state": "no_fit_examples",
+      "cut": null,
+      "fit_cut": null,
+      "fit": {},
+      "held": {},
+      "witnesses": {},
+      "witness_docs": []
+    },
+    "dative/noun_plural/single": {
+      "state": "no_fit_examples",
+      "cut": null,
+      "fit_cut": null,
+      "fit": {},
+      "held": {},
+      "witnesses": {},
+      "witness_docs": []
+    },
+    "dative/noun_plural/competing": {
+      "state": "no_fit_examples",
+      "cut": null,
+      "fit_cut": null,
+      "fit": {},
+      "held": {},
+      "witnesses": {},
+      "witness_docs": []
+    },
+    "dated_locative/adj_zero_plural/single": {
+      "state": "no_fit_examples",
+      "cut": null,
+      "fit_cut": null,
+      "fit": {},
+      "held": {},
+      "witnesses": {},
+      "witness_docs": []
+    },
+    "dated_locative/adj_zero_plural/competing": {
+      "state": "no_fit_examples",
+      "cut": null,
+      "fit_cut": null,
+      "fit": {},
+      "held": {},
+      "witnesses": {},
+      "witness_docs": []
+    },
+    "dated_locative/noun_plural/single": {
+      "state": "no_fit_examples",
+      "cut": null,
+      "fit_cut": null,
+      "fit": {},
+      "held": {},
+      "witnesses": {},
+      "witness_docs": []
+    },
+    "dated_locative/noun_plural/competing": {
+      "state": "no_fit_examples",
+      "cut": null,
+      "fit_cut": null,
+      "fit": {},
+      "held": {},
+      "witnesses": {},
+      "witness_docs": []
+    }
+  }
+}

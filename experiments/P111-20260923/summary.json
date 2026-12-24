@@ -1,0 +1,377 @@
+{
+  "stage": "P111",
+  "status": "COMPLETE",
+  "engineering": "PASS",
+  "created_utc": "2026-09-23T06:17:46.471469+00:00",
+  "hypothesis": "An exact fingerprint/offset index only for codec lookup reduces total native resident memory including the new index and improves or preserves encoding speed on the existing 84-text development panel.",
+  "memory_supported": true,
+  "speed": {
+    "paired_ratios": [
+      0.996464412768341,
+      1.0363974425508535,
+      1.0213559544200168,
+      1.0058144326669796,
+      0.9542435129050275,
+      0.9887070980601295
+    ],
+    "geometric_mean_ratio": 1.0001573488975606,
+    "bootstrap95": [
+      0.9789786355944721,
+      1.0202503969859162
+    ],
+    "classification": "unresolved"
+  },
+  "first_with_load": {
+    "paired_ratios": [
+      1.007131881291127,
+      0.9538346861984374,
+      1.0134455132391296,
+      0.9929521899835715,
+      1.002350790086345,
+      1.0001805120673657
+    ],
+    "geometric_mean_ratio": 0.9947891821021947,
+    "bootstrap95": [
+      0.9770323843621981,
+      1.007268541108048
+    ],
+    "classification": "unresolved"
+  },
+  "timing": {
+    "baseline": {
+      "processes": 6,
+      "first_seconds": 6.986227450019214,
+      "warm_seconds": 6.43177475000266,
+      "init_seconds": 0.6672684999648482,
+      "spawn_ready_seconds": 0.3962267499882728,
+      "first_with_ready_init_seconds": 8.048087249975652,
+      "positions": 15940,
+      "serialized_bytes": 77913
+    },
+    "fast": {
+      "processes": 6,
+      "first_seconds": 6.923263699980453,
+      "warm_seconds": 6.433024799975101,
+      "init_seconds": 0.7465732000418939,
+      "spawn_ready_seconds": 0.4017056500306353,
+      "first_with_ready_init_seconds": 8.071847299986985,
+      "positions": 15940,
+      "serialized_bytes": 77913
+    },
+    "bpe": {
+      "processes": 6,
+      "first_seconds": 0.048364499933086336,
+      "warm_seconds": 0.048758150020148605,
+      "init_seconds": 6.00004568696022e-07,
+      "spawn_ready_seconds": 0.3932901000371203,
+      "first_with_ready_init_seconds": 0.443634350085631,
+      "positions": 18310,
+      "serialized_bytes": 73240
+    }
+  },
+  "memory_medians_bytes": {
+    "baseline": {
+      "ready": {
+        "working_set": 6795264.0,
+        "private_commit": 3538944.0,
+        "private_working_set": 2945024.0,
+        "peak_working_set": 6795264,
+        "lookup": 0,
+        "index": 0,
+        "lookup_plus_index": 0,
+        "p81_model": 4096,
+        "all_mapped": 315392,
+        "unresolved_mapped": 229376,
+        "all_reliable": true
+      },
+      "init": {
+        "working_set": 11485184.0,
+        "private_commit": 7995392.0,
+        "private_working_set": 7204864.0,
+        "peak_working_set": 11485184,
+        "lookup": 4096,
+        "index": 0,
+        "lookup_plus_index": 4096,
+        "p81_model": 61440,
+        "all_mapped": 372736,
+        "unresolved_mapped": 229376,
+        "all_reliable": true
+      },
+      "first84": {
+        "working_set": 80506880.0,
+        "private_commit": 19005440.0,
+        "private_working_set": 16932864.0,
+        "peak_working_set": 81522688,
+        "lookup": 12414976,
+        "index": 0,
+        "lookup_plus_index": 12414976,
+        "p81_model": 58654720,
+        "all_mapped": 58966016,
+        "unresolved_mapped": 229376,
+        "all_reliable": true
+      },
+      "repeat84": {
+        "working_set": 81195008.0,
+        "private_commit": 19202048.0,
+        "private_working_set": 17620992.0,
+        "peak_working_set": 81907712,
+        "lookup": 12414976,
+        "index": 0,
+        "lookup_plus_index": 12414976,
+        "p81_model": 58654720,
+        "all_mapped": 58966016,
+        "unresolved_mapped": 229376,
+        "all_reliable": true
+      }
+    },
+    "fast": {
+      "ready": {
+        "working_set": 6803456.0,
+        "private_commit": 3547136.0,
+        "private_working_set": 2953216.0,
+        "peak_working_set": 6803456,
+        "lookup": 0,
+        "index": 0,
+        "lookup_plus_index": 0,
+        "p81_model": 4096,
+        "all_mapped": 315392,
+        "unresolved_mapped": 229376,
+        "all_reliable": true
+      },
+      "init": {
+        "working_set": 11493376.0,
+        "private_commit": 8007680.0,
+        "private_working_set": 7208960.0,
+        "peak_working_set": 11493376,
+        "lookup": 4096,
+        "index": 4096,
+        "lookup_plus_index": 8192,
+        "p81_model": 61440,
+        "all_mapped": 376832,
+        "unresolved_mapped": 229376,
+        "all_reliable": true
+      },
+      "first84": {
+        "working_set": 78118912.0,
+        "private_commit": 18194432.0,
+        "private_working_set": 16896000.0,
+        "peak_working_set": 78823424,
+        "lookup": 5980160,
+        "index": 4079616,
+        "lookup_plus_index": 10059776,
+        "p81_model": 52219904,
+        "all_mapped": 56610816,
+        "unresolved_mapped": 229376,
+        "all_reliable": true
+      },
+      "repeat84": {
+        "working_set": 78344192.0,
+        "private_commit": 18980864.0,
+        "private_working_set": 17113088.0,
+        "peak_working_set": 79798272,
+        "lookup": 5980160,
+        "index": 4079616,
+        "lookup_plus_index": 10059776,
+        "p81_model": 52219904,
+        "all_mapped": 56610816,
+        "unresolved_mapped": 229376,
+        "all_reliable": true
+      }
+    },
+    "bpe": {
+      "ready": {
+        "working_set": 6799360.0,
+        "private_commit": 3543040.0,
+        "private_working_set": 2949120.0,
+        "peak_working_set": 6799360,
+        "lookup": 0,
+        "index": 0,
+        "lookup_plus_index": 0,
+        "p81_model": 4096,
+        "all_mapped": 315392,
+        "unresolved_mapped": 229376,
+        "all_reliable": true
+      },
+      "init": {
+        "working_set": 6799360.0,
+        "private_commit": 3543040.0,
+        "private_working_set": 2949120.0,
+        "peak_working_set": 6799360,
+        "lookup": 0,
+        "index": 0,
+        "lookup_plus_index": 0,
+        "p81_model": 4096,
+        "all_mapped": 315392,
+        "unresolved_mapped": 229376,
+        "all_reliable": true
+      },
+      "first84": {
+        "working_set": 6807552.0,
+        "private_commit": 3547136.0,
+        "private_working_set": 2953216.0,
+        "peak_working_set": 6807552,
+        "lookup": 0,
+        "index": 0,
+        "lookup_plus_index": 0,
+        "p81_model": 4096,
+        "all_mapped": 315392,
+        "unresolved_mapped": 229376,
+        "all_reliable": true
+      },
+      "repeat84": {
+        "working_set": 6881280.0,
+        "private_commit": 3690496.0,
+        "private_working_set": 3026944.0,
+        "peak_working_set": 6881280,
+        "lookup": 0,
+        "index": 0,
+        "lookup_plus_index": 0,
+        "p81_model": 4096,
+        "all_mapped": 315392,
+        "unresolved_mapped": 229376,
+        "all_reliable": true
+      }
+    }
+  },
+  "memory_pairs": [
+    {
+      "run": 0,
+      "delta_bytes_fast_minus_baseline": {
+        "working_set": -2957312.0,
+        "private_commit": -487424.0,
+        "private_working_set": -606208.0,
+        "peak_working_set": -1613824,
+        "lookup": -6434816,
+        "index": 4079616,
+        "lookup_plus_index": -2355200,
+        "p81_model": -6434816,
+        "all_mapped": -2355200,
+        "unresolved_mapped": 0
+      },
+      "reliable": true,
+      "observed_accounting_allowance_bytes": 73728.0,
+      "support": true
+    },
+    {
+      "run": 1,
+      "delta_bytes_fast_minus_baseline": {
+        "working_set": -3178496.0,
+        "private_commit": -851968.0,
+        "private_working_set": -827392.0,
+        "peak_working_set": -2908160,
+        "lookup": -6434816,
+        "index": 4079616,
+        "lookup_plus_index": -2355200,
+        "p81_model": -6434816,
+        "all_mapped": -2355200,
+        "unresolved_mapped": 0
+      },
+      "reliable": true,
+      "observed_accounting_allowance_bytes": 69632.0,
+      "support": true
+    },
+    {
+      "run": 2,
+      "delta_bytes_fast_minus_baseline": {
+        "working_set": -2527232.0,
+        "private_commit": -221184.0,
+        "private_working_set": -192512.0,
+        "peak_working_set": -2412544,
+        "lookup": -6434816,
+        "index": 4079616,
+        "lookup_plus_index": -2355200,
+        "p81_model": -6434816,
+        "all_mapped": -2355200,
+        "unresolved_mapped": 0
+      },
+      "reliable": true,
+      "observed_accounting_allowance_bytes": 73728.0,
+      "support": true
+    }
+  ],
+  "index_build": {
+    "status": "PASS",
+    "entries": 342815,
+    "slots": 524288,
+    "index_bytes": 4194368,
+    "build_probes": 664512,
+    "max_insert_probes": 86,
+    "seconds": 0.1145732,
+    "peak_ws_bytes": 59101184,
+    "source_sha256": "a7300f60bfdf024d6fa74b7bcfedee1f2cf45d88abb68257d8bc23e373941d9b",
+    "index_sha256": "f142b4051e635f6f9f8f8fbf9b18f7db9a8a2ef99dbe4e8612be46c7da65f241"
+  },
+  "lookup_validation": {
+    "status": "PASS",
+    "all_keys": 342815,
+    "negative_keys": 127641,
+    "negative_fingerprint_collisions": 8,
+    "stored_fingerprint_collisions": 13,
+    "adversarial": 60000,
+    "synthetic_checks": 36,
+    "hash_vectors": [
+      1553988978,
+      756388166,
+      3221739411,
+      3597489663
+    ],
+    "seconds": 1.3274816,
+    "peak_ws_bytes": 94281728,
+    "production_wrong_index_rejected": true
+  },
+  "lookup_profile": {
+    "status": "PASS",
+    "records": [
+      {
+        "label": "first84",
+        "calls": 78266,
+        "slot_probes": 110311,
+        "full_key_checks": 78260,
+        "hits": 78260,
+        "misses": 6,
+        "cumulative_max_probes": 71,
+        "output_sha256": "419b4613a3332b159a17cbda2d3ea887bde18c945875d51f34aa3934685a7353"
+      },
+      {
+        "label": "repeat84",
+        "calls": 78052,
+        "slot_probes": 109979,
+        "full_key_checks": 78046,
+        "hits": 78046,
+        "misses": 6,
+        "cumulative_max_probes": 71,
+        "output_sha256": "419b4613a3332b159a17cbda2d3ea887bde18c945875d51f34aa3934685a7353"
+      }
+    ],
+    "scope": "Separate instrumented binary; no timing/memory conclusions from this process. Counts reset by differences; max depth cumulative."
+  },
+  "behavior_validation": {
+    "encode_only_wire_checks": 2084,
+    "encode_only_id_checks": 2084,
+    "exact_full_audits": 484,
+    "exact_physical_id_documents": 2084,
+    "exact_wire_documents": 2084,
+    "utf8_roundtrips": 2084,
+    "exact_unfuse_documents": 2084,
+    "full_smoke_analysis_checks": 48,
+    "extra_cache_audits": 56
+  },
+  "cache_validation": {
+    "exact_cross_context_audits": 444,
+    "clear_then_audit": 6,
+    "entry_limit_id_checks": 1100
+  },
+  "timing_cache_comparisons_equal": 24,
+  "raw_snapshot_checks": 37,
+  "all_memory_snapshots_reliable": true,
+  "max_accounting_residual_bytes": 32768.0,
+  "local_warm_memory_benefit": false,
+  "first_with_load_improvement_supported": false,
+  "public_default_changed": false,
+  "research_baseline_unchanged": "P107-20260923",
+  "base_for_this_ab": "P108-20260923",
+  "bpe_overall_superiority_demonstrated": false,
+  "closed_test_used": false,
+  "new_independent_accuracy_claim": false,
+  "next_action": "Review P111 with Muhalif/user; no P112 or automatic continuation."
+}

@@ -1,0 +1,48 @@
+{
+  "stage": "p64",
+  "base": "p63",
+  "created_utc": "2026-09-11T09:18:22.385807+00:00",
+  "serial_orders": [
+    [
+      "p63",
+      "p64"
+    ],
+    [
+      "p64",
+      "p63"
+    ],
+    [
+      "p63",
+      "p64"
+    ]
+  ],
+  "hypothesis": {
+    "change": "Decode-only direct ID-to-surface offsets. All P63 records and morphology remain identical.",
+    "acceptance": {
+      "warm_decode_seconds": -20,
+      "cold_encode_seconds": 10,
+      "warm_encode_seconds": 15,
+      "load_seconds": 30,
+      "final_rss_mib": 5
+    },
+    "criteria_semantics": "Maximum percentage change versus new same-harness P63 baseline; negative limit requires improvement. Predeclared before timings.",
+    "new_accuracy_claim": false
+  },
+  "files_sha256": {
+    "training_controls/architecture_p64/experiment.py": "3838152b53a82091fbc5a73a5aa49bdf0a19f7731554f9bf86a40d0abc359812",
+    "optimized_p64.py": "303f56f8631dfa178dc63dae5b1ee89818543169a2e2e9cfca826cc2f8f1fbcb",
+    "models/surfaces-p64/manifest.json": "8728d077a6d0030a736deea7c634b7221ca5946f72ec8cc58a25a6a608fde6de",
+    "models/surfaces-p64/offsets.bin": "8a851abb8eb6515337ed0d37afdb4ce260fb7696712eff366deb0b1ec975e8a0",
+    "results_architecture_p64/hypothesis.json": "f6d9007b1b71f2f01b2072a205e781b025f9e01edc4c6e49a7eb1e5d10fe9a9b",
+    "results_architecture_p64/tests.json": "7f762850f49de8f595c3dc0751c28349ae4f3c670322694e7f76e9e6fb346acd",
+    "results_architecture_p63/release-receipt.json": "8a64b2f07f170bd6bebf7457104f9c37c53e83de1777d30fed9d4ae58f493303",
+    "releases/p21-stable/lock.json": "99ebf5ca4de9cadbabf7e19ca9d0c74a8eed6f9e2091ffbeec96e958d808abda",
+    "releases/selected.json": "7f607722a709d317274b6f01fcfced4c71c1c842b7c681013475d9809f1aec06",
+    "results_architecture_p56/p55-inputs.json": "24212fe5ad0e5d5024b74a9c72fcf801a02519861e519727c4f3cae1db2acdfa",
+    "results_architecture_p59/regression/all-baseline-0.jsonl": "576bcbdc8ceed61f2ea5d383ceefb0b92765b8a8ac049bf98c0995d785f68362",
+    "results_architecture_p59/regression/all-baseline-1.jsonl": "5be1f108c1c8e944fd5edd55ec5f1f6d16e470af2acc1fa40e52d64db963cfea",
+    "results_architecture_p59/regression/all-baseline-2.jsonl": "df3d53506e6ef87f241dc533c64915a2df4fa6823025b530a334feb96fc41f8e",
+    "results_architecture_p59/regression/all-baseline-3.jsonl": "e390459afd4f401aa57818aa54bf57f21aab07bc9e49c3fa353d4d7e6eae1ce4"
+  },
+  "independent_accuracy_claim": false
+}

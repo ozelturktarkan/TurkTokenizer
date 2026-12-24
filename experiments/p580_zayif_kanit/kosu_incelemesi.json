@@ -1,0 +1,267 @@
+{
+  "phase": "P580",
+  "run": "20261224T051623183988Z",
+  "source_run": "20261224T045134600059Z",
+  "pool_run": "20261224T042554030031Z",
+  "author": "Codex",
+  "preparation_sha256": "e9e1c06b7762bee08a454934abd1cf51f6ba38dff7a11f1aecaecc024bb95023",
+  "receipt_sha256": "c69baf11b563924eedd6eaf0d5b82d9ebda2b8f801162484fe2321b07fb53054",
+  "review_utc": "2026-12-24T05:21:19.383736+00:00",
+  "rerun": false,
+  "training_applied": false,
+  "calibration_applied": false,
+  "production_changed": false,
+  "labels_changed": false,
+  "sealed_test_used": false,
+  "independent_result": false,
+  "shadow_only": true,
+  "checks": 150,
+  "positions": 28450,
+  "sentences": 2497,
+  "outputs_verified": 21,
+  "base": "P579/baglam",
+  "baseline": {
+    "correct": 22070,
+    "bpe": 4634,
+    "wrong": 339,
+    "split": 110,
+    "unknown": 1297
+  },
+  "arms": {
+    "dar": {
+      "target_gains": 8,
+      "gains": 8,
+      "losses": 2,
+      "outside": 2,
+      "same_support": 2,
+      "other_wrong": 0,
+      "other": 0,
+      "unaligned": 0,
+      "totals": {
+        "correct": 22076,
+        "bpe": 4634,
+        "wrong": 333,
+        "split": 110,
+        "unknown": 1297
+      },
+      "panels": {
+        "DEV": {
+          "gains": 0,
+          "losses": 2
+        },
+        "P225": {
+          "gains": 8,
+          "losses": 0
+        }
+      },
+      "kept": {
+        "correct": 22068,
+        "blocks": 27,
+        "history": 489,
+        "prior49": 49,
+        "last14": 14,
+        "spared9": 9,
+        "repeats": 10,
+        "comparison": 224,
+        "remaining7": 7,
+        "gaps": 98,
+        "same2": 2
+      },
+      "preservation": false
+    },
+    "genis": {
+      "target_gains": 8,
+      "gains": 8,
+      "losses": 3,
+      "outside": 3,
+      "same_support": 2,
+      "other_wrong": 0,
+      "other": 0,
+      "unaligned": 0,
+      "totals": {
+        "correct": 22075,
+        "bpe": 4634,
+        "wrong": 334,
+        "split": 110,
+        "unknown": 1297
+      },
+      "panels": {
+        "DEV": {
+          "gains": 0,
+          "losses": 3
+        },
+        "P225": {
+          "gains": 8,
+          "losses": 0
+        }
+      },
+      "kept": {
+        "correct": 22067,
+        "blocks": 27,
+        "history": 489,
+        "prior49": 49,
+        "last14": 14,
+        "spared9": 9,
+        "repeats": 10,
+        "comparison": 224,
+        "remaining7": 7,
+        "gaps": 98,
+        "same2": 2
+      },
+      "preservation": false
+    }
+  },
+  "modes": {
+    "erteleme": 986,
+    "ortak kimlik": 49,
+    "tekil fiziksel yol yok": 5,
+    "öneri": 11
+  },
+  "leaders": 1051,
+  "protections": {
+    "correct": 22070,
+    "blocks": 27,
+    "history": 489,
+    "prior49": 49,
+    "last14": 14,
+    "spared9": 9,
+    "repeats": 10,
+    "comparison": 224,
+    "remaining7": 7,
+    "gaps": 98,
+    "same2": 2
+  },
+  "history": {
+    "correct": 484,
+    "bpe": 5
+  },
+  "gains": {
+    "dar": [
+      "P225/tr-blog:00000057:S006/29:31",
+      "P225/tr-blog:00000477:S024/3:5",
+      "P225/tr-blog:00000567:S021/26:30",
+      "P225/tr-forum:00000710:S002/40:46",
+      "P225/tr-guide:00000129:S037/15:19",
+      "P225/tr-guide:00000224:S031/79:88",
+      "P225/tr-guide:00000264:S024/0:7",
+      "P225/tr-review:00000281:S007/71:76"
+    ],
+    "genis": [
+      "P225/tr-blog:00000057:S006/29:31",
+      "P225/tr-blog:00000477:S024/3:5",
+      "P225/tr-blog:00000567:S021/26:30",
+      "P225/tr-forum:00000710:S002/40:46",
+      "P225/tr-guide:00000129:S037/15:19",
+      "P225/tr-guide:00000224:S031/79:88",
+      "P225/tr-guide:00000264:S024/0:7",
+      "P225/tr-review:00000281:S007/71:76"
+    ]
+  },
+  "losses": {
+    "dar": [
+      "DEV/3.144.57/91:96",
+      "DEV/3.297.16/50:56"
+    ],
+    "genis": [
+      "DEV/3.144.57/91:96",
+      "DEV/3.175.22/33:38",
+      "DEV/3.297.16/50:56"
+    ]
+  },
+  "changed": {
+    "dar": [
+      "DEV/3.144.57/91:96",
+      "DEV/3.297.16/50:56",
+      "P225/tr-blog:00000057:S006/29:31",
+      "P225/tr-blog:00000477:S024/3:5",
+      "P225/tr-blog:00000567:S021/26:30",
+      "P225/tr-forum:00000710:S002/40:46",
+      "P225/tr-guide:00000129:S037/15:19",
+      "P225/tr-guide:00000224:S031/79:88",
+      "P225/tr-guide:00000264:S024/0:7",
+      "P225/tr-review:00000281:S007/71:76"
+    ],
+    "genis": [
+      "DEV/3.144.57/91:96",
+      "DEV/3.175.22/33:38",
+      "DEV/3.297.16/50:56",
+      "P225/tr-blog:00000057:S006/29:31",
+      "P225/tr-blog:00000477:S024/3:5",
+      "P225/tr-blog:00000567:S021/26:30",
+      "P225/tr-forum:00000710:S002/40:46",
+      "P225/tr-guide:00000129:S037/15:19",
+      "P225/tr-guide:00000224:S031/79:88",
+      "P225/tr-guide:00000264:S024/0:7",
+      "P225/tr-review:00000281:S007/71:76"
+    ]
+  },
+  "same_ids": [
+    "P225/tr-forum:00002210:S030/27:41",
+    "P225/tr-guide:00000557:S007/13:24"
+  ],
+  "same_supported": {
+    "dar": [
+      "P225/tr-forum:00002210:S030/27:41",
+      "P225/tr-guide:00000557:S007/13:24"
+    ],
+    "genis": [
+      "P225/tr-forum:00002210:S030/27:41",
+      "P225/tr-guide:00000557:S007/13:24"
+    ]
+  },
+  "panel_wrong": {
+    "baglam": {
+      "DEV": 129,
+      "P225": 210
+    },
+    "dar": {
+      "DEV": 131,
+      "P225": 202
+    },
+    "genis": {
+      "DEV": 132,
+      "P225": 202
+    }
+  },
+  "previous_correct": 22070,
+  "arm_recommended": "P579/baglam",
+  "preferred_p580_arm": "dar",
+  "applied": false,
+  "github_release_modified": false,
+  "proposed_p581": {
+    "focus": [
+      "DEV/3.144.57/91:96",
+      "DEV/3.297.16/50:56",
+      "P225/tr-blog:00000057:S006/29:31",
+      "P225/tr-blog:00000477:S024/3:5",
+      "P225/tr-blog:00000567:S021/26:30",
+      "P225/tr-forum:00000710:S002/40:46",
+      "P225/tr-guide:00000129:S037/15:19",
+      "P225/tr-guide:00000224:S031/79:88",
+      "P225/tr-guide:00000264:S024/0:7",
+      "P225/tr-review:00000281:S007/71:76"
+    ],
+    "gain_only": [
+      "P225/tr-blog:00000057:S006/29:31",
+      "P225/tr-blog:00000477:S024/3:5",
+      "P225/tr-blog:00000567:S021/26:30",
+      "P225/tr-forum:00000710:S002/40:46",
+      "P225/tr-guide:00000129:S037/15:19",
+      "P225/tr-guide:00000264:S024/0:7",
+      "P225/tr-review:00000281:S007/71:76"
+    ],
+    "mixed": [
+      "DEV/3.144.57/91:96",
+      "DEV/3.297.16/50:56",
+      "P225/tr-guide:00000224:S031/79:88"
+    ],
+    "separate_control": [
+      "DEV/3.175.22/33:38"
+    ],
+    "arithmetic_only": {
+      "correct": 22077,
+      "wrong": 332
+    },
+    "started": false
+  }
+}

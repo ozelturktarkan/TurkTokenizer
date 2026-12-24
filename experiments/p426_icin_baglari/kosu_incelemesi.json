@@ -1,0 +1,660 @@
+{
+  "phase": "P426",
+  "run": "20261217T235255293585Z",
+  "rerun": false,
+  "agent_draft": true,
+  "independent_evaluation": false,
+  "applied": false,
+  "totals": {
+    "n": 143,
+    "unique": 141,
+    "sentences": 143,
+    "contents": 141,
+    "documents": 36
+  },
+  "sources": 209,
+  "package": 14,
+  "checks": 23,
+  "methods": {
+    "EK": {
+      "added": {
+        "n": 0,
+        "unique": 0,
+        "sentences": 0,
+        "contents": 0,
+        "documents": 0
+      },
+      "states": {
+        "hypothesis": 128,
+        "defer": 15
+      },
+      "immediate": 0
+    },
+    "MAK": {
+      "added": {
+        "n": 74,
+        "unique": 74,
+        "sentences": 74,
+        "contents": 74,
+        "documents": 16
+      },
+      "states": {
+        "defer": 89,
+        "hypothesis": 54
+      },
+      "immediate": 20
+    },
+    "ANY": {
+      "added": {
+        "n": 100,
+        "unique": 99,
+        "sentences": 100,
+        "contents": 99,
+        "documents": 27
+      },
+      "states": {
+        "defer": 115,
+        "hypothesis": 28
+      },
+      "immediate": 37
+    },
+    "COMMON": {
+      "added": {
+        "n": 98,
+        "unique": 97,
+        "sentences": 98,
+        "contents": 97,
+        "documents": 27
+      },
+      "states": {
+        "defer": 113,
+        "hypothesis": 30
+      },
+      "immediate": 35
+    },
+    "ALL": {
+      "added": {
+        "n": 79,
+        "unique": 79,
+        "sentences": 79,
+        "contents": 79,
+        "documents": 18
+      },
+      "states": {
+        "defer": 94,
+        "hypothesis": 49
+      },
+      "immediate": 22
+    }
+  },
+  "examples": [
+    {
+      "addresses": [
+        "1.2.775/4",
+        "1.2.775/7"
+      ],
+      "left": "açıklamak",
+      "phrase": "için biraz konu dışına",
+      "reason": "all",
+      "families": [
+        "INF_MAK"
+      ],
+      "states": {
+        "EK": "hypothesis",
+        "MAK": "defer",
+        "ANY": "defer",
+        "COMMON": "defer",
+        "ALL": "defer"
+      },
+      "old_candidate": false,
+      "paths": 4,
+      "matching": 4
+    },
+    {
+      "addresses": [
+        "1.3.142/13",
+        "1.3.142/14"
+      ],
+      "left": "yeltenmemesi",
+      "phrase": "için onu",
+      "reason": "all",
+      "families": [
+        "VN_MA"
+      ],
+      "states": {
+        "EK": "hypothesis",
+        "MAK": "hypothesis",
+        "ANY": "defer",
+        "COMMON": "defer",
+        "ALL": "defer"
+      },
+      "old_candidate": false,
+      "paths": 1,
+      "matching": 1
+    },
+    {
+      "addresses": [
+        "1.4.428/4",
+        "1.4.428/5"
+      ],
+      "left": "söylediğim",
+      "phrase": "için beni",
+      "reason": "common",
+      "families": [
+        "PART_DIK"
+      ],
+      "states": {
+        "EK": "hypothesis",
+        "MAK": "hypothesis",
+        "ANY": "defer",
+        "COMMON": "defer",
+        "ALL": "hypothesis"
+      },
+      "old_candidate": false,
+      "paths": 5,
+      "matching": 3
+    },
+    {
+      "addresses": [
+        "1.8.386/7",
+        "1.8.386/8"
+      ],
+      "left": "yansıtmadıkları",
+      "phrase": "için başlarına",
+      "reason": "common",
+      "families": [
+        "PART_DIK"
+      ],
+      "states": {
+        "EK": "hypothesis",
+        "MAK": "hypothesis",
+        "ANY": "defer",
+        "COMMON": "defer",
+        "ALL": "hypothesis"
+      },
+      "old_candidate": true,
+      "paths": 17,
+      "matching": 7
+    }
+  ],
+  "common_extra_over_all": [
+    [
+      "1.13.460/4",
+      "1.13.460/5"
+    ],
+    [
+      "1.15.535/17",
+      "1.15.535/18"
+    ],
+    [
+      "1.3.187/4",
+      "1.3.187/5"
+    ],
+    [
+      "1.4.322/4",
+      "1.4.322/5"
+    ],
+    [
+      "1.4.428/4",
+      "1.4.428/5"
+    ],
+    [
+      "1.6.407/9",
+      "1.6.407/10"
+    ],
+    [
+      "1.8.23/9",
+      "1.8.23/10"
+    ],
+    [
+      "1.8.386/7",
+      "1.8.386/8"
+    ],
+    [
+      "1.9.348/19",
+      "1.9.348/20"
+    ],
+    [
+      "2.1.3896/7",
+      "2.1.3896/8"
+    ],
+    [
+      "2.1.6408/4",
+      "2.1.6408/5"
+    ],
+    [
+      "3.143.51/7",
+      "3.143.51/9"
+    ],
+    [
+      "3.152.4/5",
+      "3.152.4/7"
+    ],
+    [
+      "3.17.60/10",
+      "3.17.60/12"
+    ],
+    [
+      "3.217.164/11",
+      "3.217.164/13"
+    ],
+    [
+      "3.217.22/11",
+      "3.217.22/13"
+    ],
+    [
+      "3.277.23/18",
+      "3.277.23/20"
+    ],
+    [
+      "3.84.82/10",
+      "3.84.82/11"
+    ],
+    [
+      "3.92.82/5",
+      "3.92.82/6"
+    ]
+  ],
+  "any_extra_over_common": [
+    [
+      "1.9.90/9",
+      "1.9.90/10"
+    ],
+    [
+      "3.134.157/3",
+      "3.134.157/4"
+    ]
+  ],
+  "remaining": {
+    "n": 30,
+    "unique": 29,
+    "sentences": 30,
+    "contents": 29,
+    "documents": 9
+  },
+  "queue": [
+    {
+      "addresses": [
+        "1.9.90/9",
+        "1.9.90/10"
+      ],
+      "left": "hissetmem",
+      "phrase": "için beni",
+      "signature": "02d26b38a54176f56a04a66da5741ee804201c3596b55a6e96b8bb00df9c32d5",
+      "group": "nominal_or_negative_aorist",
+      "document": "1.9"
+    },
+    {
+      "addresses": [
+        "2.1.87/5",
+        "2.1.87/7"
+      ],
+      "left": "komut",
+      "phrase": "için bağımsız değişkenleri",
+      "signature": "cccc32617f51667c409f761327e90d754becbe80623fbfa190de1531bfba4a50",
+      "group": "other_context",
+      "document": "2.1"
+    },
+    {
+      "addresses": [
+        "2.1.213/11",
+        "2.1.213/13"
+      ],
+      "left": "alanları",
+      "phrase": "için ikinci türü",
+      "signature": "474bcecb39a5b2f8e5abc94bcc6bc80fda349ade968586b89360f9ee343ca489",
+      "group": "other_context",
+      "document": "2.1"
+    },
+    {
+      "addresses": [
+        "2.1.249/2",
+        "2.1.249/3"
+      ],
+      "left": "düzen",
+      "phrase": "için verileri",
+      "signature": "288f72ef51562aed412bc62cad5e6871a239c5d339f77812f7638ae14fc156df",
+      "group": "other_context",
+      "document": "2.1"
+    },
+    {
+      "addresses": [
+        "2.1.505/7",
+        "2.1.505/8"
+      ],
+      "left": "birimleri",
+      "phrase": "için birimi",
+      "signature": "cd0f405d5278a171993fd37715b32247f917688b5942b9bf7274ae34cf92562d",
+      "group": "other_context",
+      "document": "2.1"
+    },
+    {
+      "addresses": [
+        "2.1.902/3",
+        "2.1.902/4"
+      ],
+      "left": "klasörler",
+      "phrase": "için denetimi",
+      "signature": "b6962717d52b1b4e5bb1f15c15161262c2211cc9a72726255ccee17d4926e2d4",
+      "group": "other_context",
+      "document": "2.1"
+    },
+    {
+      "addresses": [
+        "2.1.1476/23",
+        "2.1.1476/25"
+      ],
+      "left": "silme",
+      "phrase": "için araç çubuğu",
+      "signature": "4cb1c2796452732fee42c074a7d6afb6fd3aa14b2bfd9a01186327cede54abd5",
+      "group": "bare_verbal_noun",
+      "document": "2.1"
+    },
+    {
+      "addresses": [
+        "2.1.2257/23",
+        "2.1.2257/25"
+      ],
+      "left": "kullanıcı",
+      "phrase": "için zaman açısından",
+      "signature": "ae9c68fdfb3fa19f1ff425212b750aaf093bb5c00b4710f6e1c44eebeccea20b",
+      "group": "other_context",
+      "document": "2.1"
+    },
+    {
+      "addresses": [
+        "2.1.2550/3",
+        "2.1.2550/4"
+      ],
+      "left": "ömür",
+      "phrase": "için aynı",
+      "signature": "59a9990c91891894dae284e765dce94fcca206ff48f9ed7a80646d3c1090968a",
+      "group": "other_context",
+      "document": "2.1"
+    },
+    {
+      "addresses": [
+        "2.1.2901/6",
+        "2.1.2901/8"
+      ],
+      "left": "sapma",
+      "phrase": "için normal dağılımı",
+      "signature": "f3d1a776a3fef18f997d7f6100758cbd5317384a0c84f6593517f9252efb7682",
+      "group": "bare_verbal_noun",
+      "document": "2.1"
+    },
+    {
+      "addresses": [
+        "2.1.3613/11",
+        "2.1.3613/13"
+      ],
+      "left": "yöneticiler",
+      "phrase": "için Kullanıcı Hesabı",
+      "signature": "510cbe83ee4c531ea59d59256bd2b014d78222850b5035332bf940f7e79c4732",
+      "group": "other_context",
+      "document": "2.1"
+    },
+    {
+      "addresses": [
+        "2.1.4082/4",
+        "2.1.4082/7"
+      ],
+      "left": "alan",
+      "phrase": "için son özel grubu",
+      "signature": "8e1cc428d02c7d4058ce088573099d35ce61da26d6d7d0f79305810eda4758c9",
+      "group": "other_context",
+      "document": "2.1"
+    },
+    {
+      "addresses": [
+        "2.1.4165/27",
+        "2.1.4165/29"
+      ],
+      "left": "alanı",
+      "phrase": "için alt toplamları",
+      "signature": "74f43578a6570e1f3510b97170ac04685c695db1b9243bb08ba924ec0d395614",
+      "group": "other_context",
+      "document": "2.1"
+    },
+    {
+      "addresses": [
+        "2.1.4382/7",
+        "2.1.4382/8"
+      ],
+      "left": "öğe",
+      "phrase": "için verileri",
+      "signature": "e57103816992c9d78a78be4e7f1c5697a827c71259dafe52b3fbaaad720f45df",
+      "group": "other_context",
+      "document": "2.1"
+    },
+    {
+      "addresses": [
+        "2.1.4419/11",
+        "2.1.4419/13"
+      ],
+      "left": "alanı",
+      "phrase": "için veri hücresi",
+      "signature": "f9148b76e25b0db7fbcd54778275f467378f9af396f95656d68018b09c2dab2e",
+      "group": "other_context",
+      "document": "2.1"
+    },
+    {
+      "addresses": [
+        "2.1.4964/15",
+        "2.1.4964/17"
+      ],
+      "left": "girişi",
+      "phrase": "için devre dışı",
+      "signature": "e14d53b01eb2c1041f302b4c9a85d888599f4345f88567fe2879444bcf780f36",
+      "group": "other_context",
+      "document": "2.1"
+    },
+    {
+      "addresses": [
+        "2.1.4987/7",
+        "2.1.4987/8"
+      ],
+      "left": "öğe",
+      "phrase": "için verileri",
+      "signature": "e57103816992c9d78a78be4e7f1c5697a827c71259dafe52b3fbaaad720f45df",
+      "group": "other_context",
+      "document": "2.1"
+    },
+    {
+      "addresses": [
+        "2.1.5036/4",
+        "2.1.5036/6"
+      ],
+      "left": "öğe",
+      "phrase": "için ayrıntılı bilgileri",
+      "signature": "ba5848abaf42183a95b14a4cad6c31c7ee212ad9f2b2230f67f38260e4f06ad2",
+      "group": "other_context",
+      "document": "2.1"
+    },
+    {
+      "addresses": [
+        "2.1.5225/3",
+        "2.1.5225/6"
+      ],
+      "left": "değişkenleri",
+      "phrase": "için herhangi bir aralığı",
+      "signature": "f2b10e42b83504bfa339ddfd8827d66b402c9f950b38d1c55b55fd05996e5e86",
+      "group": "other_context",
+      "document": "2.1"
+    },
+    {
+      "addresses": [
+        "2.1.5642/24",
+        "2.1.5642/27"
+      ],
+      "left": "boyut",
+      "phrase": "için ayrı günlük dosyalarında",
+      "signature": "b5ab5d3c7745c67e1a2baeb00165b8c2e8800fe8cb6a29843397e0ce06a1bb3f",
+      "group": "other_context",
+      "document": "2.1"
+    },
+    {
+      "addresses": [
+        "2.1.5997/11",
+        "2.1.5997/14"
+      ],
+      "left": "senaryo",
+      "phrase": "için bir Grup İlkesi",
+      "signature": "bc448d639f52609fb49c7db18835675aedd1f94a26f188ad14b56c2e37d4c6a0",
+      "group": "other_context",
+      "document": "2.1"
+    },
+    {
+      "addresses": [
+        "2.1.6422/5",
+        "2.1.6422/6"
+      ],
+      "left": "hesabınız",
+      "phrase": "için sertifikaları",
+      "signature": "1d282c83ff5350364270a0f7000f4a59811dd22afe2038e8fe2b5c7bf3e30fa8",
+      "group": "other_context",
+      "document": "2.1"
+    },
+    {
+      "addresses": [
+        "2.1.6543/9",
+        "2.1.6543/10"
+      ],
+      "left": "yönetici",
+      "phrase": "için anlamı",
+      "signature": "56ae6dbe655fdcbccb81ffd1e17739c81c56432b69ebb3368044e5c96aa81f25",
+      "group": "other_context",
+      "document": "2.1"
+    },
+    {
+      "addresses": [
+        "3.5.159/4",
+        "3.5.159/5"
+      ],
+      "left": "köpekleri",
+      "phrase": "için bazı",
+      "signature": "b50ddc7ab4d43d77faf95abc30d188ff56c915c575b9774d27a43c0d34842a56",
+      "group": "other_context",
+      "document": "3.5"
+    },
+    {
+      "addresses": [
+        "3.42.16/12",
+        "3.42.16/13"
+      ],
+      "left": "lastikleri",
+      "phrase": "için yeni",
+      "signature": "ae398730c0652d2e8c81ad8191ec4bb47677527248b6620d90c78eb44b7eed63",
+      "group": "other_context",
+      "document": "3.42"
+    },
+    {
+      "addresses": [
+        "3.134.157/3",
+        "3.134.157/4"
+      ],
+      "left": "izlemem",
+      "phrase": "için beni",
+      "signature": "09a0752f0dac7c543940fffe19d456f720d7b9265d8591df7dd1992a9a69176c",
+      "group": "nominal_or_negative_aorist",
+      "document": "3.134"
+    },
+    {
+      "addresses": [
+        "3.149.36/1",
+        "3.149.36/3"
+      ],
+      "left": "Bunu",
+      "phrase": "için okul alışverişi",
+      "signature": "8dc0e045e4041a4c3d2d3dde8fd5101002bb0d8f6a77cedf01c5f43d667c8a74",
+      "group": "source_review",
+      "document": "3.149"
+    },
+    {
+      "addresses": [
+        "3.244.15/12",
+        "3.244.15/15"
+      ],
+      "left": "konukları",
+      "phrase": "için özel ücret tarifesi",
+      "signature": "da22f817460e65f206a952d428e7ee2b571db673a8c2c231d6e66fff418c4861",
+      "group": "other_context",
+      "document": "3.244"
+    },
+    {
+      "addresses": [
+        "3.307.72/7",
+        "3.307.72/8"
+      ],
+      "left": "para",
+      "phrase": "için bunu",
+      "signature": "cccb5216d7cf7d392a670c4d985594f2a39b9a5b89a7a7922df5b8f7dc68803b",
+      "group": "other_context",
+      "document": "3.307"
+    },
+    {
+      "addresses": [
+        "3.321.29/22",
+        "3.321.29/24"
+      ],
+      "left": "Küçükçekmece",
+      "phrase": "için yabancı altı",
+      "signature": "1c13fb99022f2c43c46fbafe3c06911ef7843c4a3a38bc371902f9067497049e",
+      "group": "other_context",
+      "document": "3.321"
+    }
+  ],
+  "queue_counts": {
+    "nominal_or_negative_aorist": 2,
+    "other_context": 25,
+    "bare_verbal_noun": 2,
+    "source_review": 1
+  },
+  "controls": [
+    [
+      "3.156.16/0",
+      "3.156.16/1"
+    ],
+    [
+      "3.255.43/3",
+      "3.255.43/4"
+    ]
+  ],
+  "constructed": [
+    {
+      "tag": "IYELIK",
+      "text": "İçin rahat olsun",
+      "expected": "possessive",
+      "present": true,
+      "reason": "start"
+    },
+    {
+      "tag": "EMIR",
+      "text": "Su için",
+      "expected": "imperative",
+      "present": true,
+      "reason": "no_form"
+    },
+    {
+      "tag": "ZAMIR",
+      "text": "Senin için",
+      "expected": "adposition",
+      "present": true,
+      "reason": "no_form"
+    },
+    {
+      "tag": "MASTAR",
+      "text": "Çalışmak için",
+      "expected": "adposition",
+      "present": true,
+      "reason": "all"
+    },
+    {
+      "tag": "ORTAK",
+      "text": "Yemek için",
+      "expected": "adposition",
+      "present": true,
+      "reason": "alternative"
+    }
+  ]
+}

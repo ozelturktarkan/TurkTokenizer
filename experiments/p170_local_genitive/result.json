@@ -1,0 +1,206 @@
+{
+  "state": "COMPLETE",
+  "roles": {
+    "train": {
+      "pairs": 258,
+      "evaluable": 190,
+      "outside_pair": 68,
+      "support": 0,
+      "conflict": 0,
+      "abstain_evaluable": 190,
+      "coverage": 0.0,
+      "agreement": null,
+      "unconditional_poss_share": 0.8157894736842105,
+      "table": {
+        "boundary": {
+          "poss": 13,
+          "acc": 1,
+          "outside": 13
+        },
+        "empty_inventory": {
+          "poss": 3,
+          "acc": 0,
+          "outside": 0
+        },
+        "no_eligible_genitive": {
+          "poss": 126,
+          "acc": 31,
+          "outside": 54
+        },
+        "possible_genitive": {
+          "poss": 13,
+          "acc": 3,
+          "outside": 1
+        }
+      },
+      "signalled_evaluable_documents": [],
+      "signalled_evaluable_roots": [],
+      "targets_screened": 4081,
+      "p169_decided": 0,
+      "excluding_design_sentence": {
+        "pairs": 257,
+        "evaluable": 189,
+        "outside_pair": 68,
+        "support": 0,
+        "conflict": 0,
+        "abstain_evaluable": 189,
+        "coverage": 0.0,
+        "agreement": null,
+        "unconditional_poss_share": 0.8148148148148148,
+        "table": {
+          "boundary": {
+            "poss": 13,
+            "acc": 1,
+            "outside": 13
+          },
+          "empty_inventory": {
+            "poss": 3,
+            "acc": 0,
+            "outside": 0
+          },
+          "no_eligible_genitive": {
+            "poss": 126,
+            "acc": 31,
+            "outside": 54
+          },
+          "possible_genitive": {
+            "poss": 12,
+            "acc": 3,
+            "outside": 1
+          }
+        },
+        "signalled_evaluable_documents": [],
+        "signalled_evaluable_roots": []
+      }
+    },
+    "heldout": {
+      "pairs": 35,
+      "evaluable": 27,
+      "outside_pair": 8,
+      "support": 0,
+      "conflict": 0,
+      "abstain_evaluable": 27,
+      "coverage": 0.0,
+      "agreement": null,
+      "unconditional_poss_share": 0.9629629629629629,
+      "table": {
+        "boundary": {
+          "poss": 0,
+          "acc": 0,
+          "outside": 3
+        },
+        "no_eligible_genitive": {
+          "poss": 25,
+          "acc": 1,
+          "outside": 5
+        },
+        "possible_genitive": {
+          "poss": 1,
+          "acc": 0,
+          "outside": 0
+        }
+      },
+      "signalled_evaluable_documents": [],
+      "signalled_evaluable_roots": [],
+      "targets_screened": 477,
+      "p169_decided": 0
+    }
+  },
+  "design_example": [
+    {
+      "id": "3.159.16",
+      "unit": 14,
+      "document": "3.159",
+      "context_signature": "b871caca162db948a8c79e480e6ddab41c102a31961d1ce06158034cf9198dd9",
+      "words": [
+        "Resmi",
+        "haberler",
+        "ailelere",
+        "ulaşmadan",
+        ",",
+        "ölen",
+        "kişilerin",
+        "isimleri",
+        "TV'de",
+        "yayınlanmaktadır",
+        "."
+      ],
+      "index": 7,
+      "left_word": "kişilerin",
+      "target_word": "isimleri",
+      "link": {
+        "class": "possible_genitive",
+        "owner_keys": [
+          "[\"kişi\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]"
+        ],
+        "other_keys": [
+          "[\"kişi\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"kişi\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"]],\"NOUN\"]",
+          "[\"kişi\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"kişi\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_2_SING\",\"-\"]],\"NOUN\"]",
+          "[\"kişi\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"]],\"NOUN\"]"
+        ]
+      },
+      "root": "isim",
+      "poss": "[\"isim\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+      "acc": "[\"isim\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "preferred": null,
+      "reference_side": "poss",
+      "reference_key": "[\"isim\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+      "target_inventory": [
+        "[\"isim\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"isim\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"isim\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"isim\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"isim\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"isim\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]",
+        "[\"isim\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"isim\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]"
+      ],
+      "target_has_other_paths": true,
+      "p169_reason": "PUNCTUATION_OR_UNSUPPORTED_TOKEN",
+      "design_example": true
+    }
+  ],
+  "protection": {
+    "P21_locked_files": 166,
+    "recorded_control_groups": {
+      "adj59": {
+        "units": 59,
+        "narrow_pair_scope_hits": 2,
+        "frozen_selection_in_pair": 0,
+        "scores_and_decisions_unchanged": true
+      },
+      "noun45": {
+        "units": 45,
+        "narrow_pair_scope_hits": 0,
+        "frozen_selection_in_pair": 0,
+        "scores_and_decisions_unchanged": true
+      },
+      "radikal2": {
+        "units": 2,
+        "narrow_pair_scope_hits": 0,
+        "frozen_selection_in_pair": 0,
+        "scores_and_decisions_unchanged": true
+      },
+      "A2_six": {
+        "units": 6,
+        "narrow_pair_scope_hits": 0,
+        "frozen_selection_in_pair": 0,
+        "scores_and_decisions_unchanged": true
+      },
+      "tilki1": {
+        "units": 1,
+        "narrow_pair_scope_hits": 0,
+        "frozen_selection_in_pair": 0,
+        "scores_and_decisions_unchanged": true
+      }
+    },
+    "method": "verified frozen records",
+    "model_calls": 0,
+    "score_updates": 0,
+    "preparation_sha256": "b834cb539d29c8531fa36e22cda60fbad68701287ac3d32d8371425c7c01fa88"
+  },
+  "elapsed_seconds": 2.078,
+  "run": "C:/TurkTokenizer\\experiments\\p170_local_genitive\\runs\\20261128T070003862589Z"
+}

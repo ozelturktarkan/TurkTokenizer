@@ -1,0 +1,84 @@
+{
+  "version": "P60",
+  "tests": 5,
+  "transition_attempts": 299591,
+  "benchmark": {
+    "p59": {
+      "cold_seconds": [
+        33.808097800050746,
+        34.48715990000346,
+        34.181311299995286
+      ],
+      "warm_seconds": [
+        1.9092983999871649,
+        1.925746800043271,
+        1.9814717999688582
+      ],
+      "load_seconds": [
+        7.925931599995238,
+        7.935651500010863,
+        7.967266399995424
+      ],
+      "rss_mib": [
+        562.96484375,
+        566.39453125,
+        566.48828125
+      ],
+      "cold_median": 34.181311299995286,
+      "warm_median": 1.925746800043271,
+      "load_median": 7.935651500010863,
+      "rss_median": 566.39453125
+    },
+    "p60": {
+      "cold_seconds": [
+        29.52044530006242,
+        29.519809100034763,
+        29.899587299965788
+      ],
+      "warm_seconds": [
+        1.9025307000410976,
+        1.910925900010625,
+        1.9123471999628237
+      ],
+      "load_seconds": [
+        8.16938960000698,
+        8.027472100002342,
+        8.078006099996855
+      ],
+      "rss_mib": [
+        566.84765625,
+        566.94140625,
+        566.3515625
+      ],
+      "cold_median": 29.52044530006242,
+      "warm_median": 1.910925900010625,
+      "load_median": 8.078006099996855,
+      "rss_median": 566.84765625
+    }
+  },
+  "cold_speedup": 1.1578860329699368,
+  "cold_time_reduction": 0.13635714437712376,
+  "warm_speedup": 1.007755873753432,
+  "warm_time_change": -0.007696183128702461,
+  "accepted_as_optin": true,
+  "predefined_criterion": "All differential checks exact; cold median improves >= 5%; warm median does not regress > 10%.",
+  "regression": {
+    "documents": 2084,
+    "candidate_calls": 67594,
+    "panels": {
+      "code_url": 12,
+      "ordinary_tr": 12,
+      "names_brands": 12,
+      "technical": 12,
+      "chat": 12,
+      "foreign_words": 12,
+      "compounds": 12,
+      "reviews": 2000
+    },
+    "full_exact_equality": true,
+    "new_accuracy_evidence": false
+  },
+  "limits": "Three serial repeats on 14 already-seen documents; warm phase has 28 calls. No p95/p99 or universal speed claim.",
+  "selected_release_changed": false,
+  "training": false
+}

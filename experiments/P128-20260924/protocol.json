@@ -1,0 +1,40 @@
+{
+  "stage": "P128",
+  "date": "2026-09-24",
+  "mode": "manual_single_engineering_experiment",
+  "purpose": "Bind frozen candidate paths to exact whole-clause syntactic roles before SLM integration",
+  "baseline": "P119-20260923 immutable rlib + P21 lock",
+  "grammar": "G0: one active affirmative simple past predicate from existing transitive frame inventory; explicit Nom subject, Acc object; optional one explicit Gen possessor with matching possessive candidate. No other content tokens. Person equality and 1st/2nd number equality, 3rd number unrestricted.",
+  "all_feasible_plans": true,
+  "score_pruning": false,
+  "candidate_source": "All native proposals including A2 rejected; candidate generator completeness is internal only",
+  "role_answer_scope": [
+    "predicate token and lemma",
+    "subject token",
+    "object token",
+    "explicit possessor token and head"
+  ],
+  "not_certified": [
+    "natural-language truth",
+    "correct complete candidate inventory",
+    "full morphology consensus",
+    "implicit possessor",
+    "semantic agent",
+    "SLM/BPE superiority"
+  ],
+  "resource_cap": 200000,
+  "maximum_user_cap": 2000000,
+  "no_training": true,
+  "no_closed_test": true,
+  "authoring": "Agent-authored synthetic inventories and 18 pairs; not human gold",
+  "acceptance": [
+    "exact oracle match on generated inventories",
+    "metamorphic constraints and full raw coverage",
+    "budget/source incompleteness suppresses consensus",
+    "P119 analysis/trace/score/ID parity",
+    "BPE ID/raw parity",
+    "sidecar error preserves baseline",
+    "frozen receipts unchanged"
+  ],
+  "timing": "3 descriptive warm repeated same-text same-process component measurements, no statistical/general superiority claim"
+}

@@ -1,0 +1,199 @@
+{
+  "json_oracle": {
+    "status": "PASS",
+    "cases": 7062,
+    "byte_comparisons": 14124,
+    "roundtrips": 14124,
+    "serialized_bytes": 4558738,
+    "old_capacity": [
+      3091771,
+      3343847
+    ],
+    "new_capacity": [
+      3091771,
+      3343847
+    ],
+    "parse_error_cases": 270,
+    "cases_sha256": "560921f2cd550f9832eed1e7dd56a38b1a05c1d913e9fbcdbfeafab0b5bcecc0",
+    "invalid_cases_sha256": "08cefecbe98e873f6a9a63eff8ee5054189b3c4cbaf4ff931e507b7ae0e09c49",
+    "old_source_sha256": "68c140ab15b42be78554b2851d00e250e1bd984f23e87391949648261f773fe0",
+    "new_source_sha256": "e0f3073f2f328f6f06a4cccff019185c033fa1d2055b8144962b5ed466ef9e9f",
+    "path_exercised": "P100 vs P102 parse values, compact/spaced bytes, roundtrips and invalid-input Err text. Serializer itself unchanged; capacity totals here measure dump output, not parsed strings."
+  },
+  "continuation_mode": "experiment_completion",
+  "stage": "P102",
+  "baseline_stage": "P100",
+  "status": "COMPLETE",
+  "engineering": "PASS",
+  "created_utc": "2026-09-17T00:26:09.034024+00:00",
+  "validation": {
+    "encode_only_wire_checks": 2084,
+    "encode_only_id_checks": 2084,
+    "exact_full_audits": 484,
+    "exact_physical_id_documents": 2084,
+    "exact_wire_documents": 2084,
+    "utf8_roundtrips": 2084,
+    "exact_unfuse_documents": 2084,
+    "full_smoke_analysis_checks": 48,
+    "extra_cache_audits": 56
+  },
+  "cache_validation": {
+    "exact_cross_context_audits": 444,
+    "clear_then_audit": 6,
+    "entry_limit_id_checks": 1100
+  },
+  "source_changes": [
+    "json.rs"
+  ],
+  "benchmark": {
+    "baseline": {
+      "early_warm_total_seconds": 0.04667489998973906,
+      "steady_warm_total_seconds": 0.04653084998426493,
+      "steady_encoding_seconds": 0.03582599999208469,
+      "first_encoding_seconds": 1.2635091000120156,
+      "first_with_load_seconds": 1.7347902999899816,
+      "native_rss_mib": 39.375,
+      "native_private_commit_mib": 11.08203125,
+      "host_rss_mib": 34.150390625,
+      "host_private_commit_mib": 56.404296875,
+      "early_samples": 9,
+      "steady_samples": 18,
+      "processes": 3,
+      "positions": 755,
+      "wire_bytes": 3850,
+      "steady_range_seconds": [
+        0.04574490000959486,
+        0.0481339999823831
+      ],
+      "final_cache": {
+        "entries": 382,
+        "hits": 10517,
+        "misses": 382,
+        "payload_bytes": 2023097,
+        "payload_limit": 4194304,
+        "prepared_entries": 382,
+        "prepared_hits": 10517,
+        "prepared_misses": 382,
+        "prepared_payload_bytes": 858250,
+        "serialized_bytes": 1140790
+      }
+    },
+    "fast": {
+      "early_warm_total_seconds": 0.046735100011574104,
+      "steady_warm_total_seconds": 0.046470450004562736,
+      "steady_encoding_seconds": 0.035610299950349145,
+      "first_encoding_seconds": 1.2706612999900244,
+      "first_with_load_seconds": 1.7132549000089057,
+      "native_rss_mib": 39.33203125,
+      "native_private_commit_mib": 11.0234375,
+      "host_rss_mib": 34.240234375,
+      "host_private_commit_mib": 56.13671875,
+      "early_samples": 9,
+      "steady_samples": 18,
+      "processes": 3,
+      "positions": 755,
+      "wire_bytes": 3850,
+      "steady_range_seconds": [
+        0.045176600018749014,
+        0.0469118999899365
+      ],
+      "final_cache": {
+        "entries": 382,
+        "hits": 10517,
+        "misses": 382,
+        "payload_bytes": 2023097,
+        "payload_limit": 4194304,
+        "prepared_entries": 382,
+        "prepared_hits": 10517,
+        "prepared_misses": 382,
+        "prepared_payload_bytes": 858250,
+        "serialized_bytes": 1140790
+      }
+    },
+    "bpe": {
+      "early_warm_total_seconds": 0.008406500011915341,
+      "steady_warm_total_seconds": 0.008230949999415316,
+      "steady_encoding_seconds": 0.002260499997646548,
+      "first_encoding_seconds": 0.004027900024084374,
+      "first_with_load_seconds": 0.14698869996936992,
+      "native_rss_mib": null,
+      "native_private_commit_mib": null,
+      "host_rss_mib": 40.873046875,
+      "host_private_commit_mib": 61.6171875,
+      "early_samples": 9,
+      "steady_samples": 18,
+      "processes": 3,
+      "positions": 798,
+      "wire_bytes": 3192,
+      "steady_range_seconds": [
+        0.007794300006935373,
+        0.010538500006077811
+      ],
+      "final_cache": null
+    }
+  },
+  "panel": {
+    "baseline": {
+      "first_seconds": 11.00746920000529,
+      "repeat_seconds": 10.924824099987745,
+      "rss_mib": 78.05859375,
+      "private_commit_mib": 18.890625,
+      "repeat_cache_misses": 5665,
+      "repeat_cache_hits": 2761,
+      "positions": 15940,
+      "wire_bytes": 77913,
+      "final_cache": {
+        "entries": 604,
+        "hits": 5483,
+        "misses": 11369,
+        "payload_bytes": 4137293,
+        "payload_limit": 4194304,
+        "prepared_entries": 604,
+        "prepared_hits": 5483,
+        "prepared_misses": 11369,
+        "prepared_payload_bytes": 1798119,
+        "serialized_bytes": 2300345
+      }
+    },
+    "fast": {
+      "first_seconds": 10.874868799990509,
+      "repeat_seconds": 10.637139200000092,
+      "rss_mib": 77.19921875,
+      "private_commit_mib": 18.18359375,
+      "repeat_cache_misses": 5665,
+      "repeat_cache_hits": 2761,
+      "positions": 15940,
+      "wire_bytes": 77913,
+      "final_cache": {
+        "entries": 604,
+        "hits": 5483,
+        "misses": 11369,
+        "payload_bytes": 4137293,
+        "payload_limit": 4194304,
+        "prepared_entries": 604,
+        "prepared_hits": 5483,
+        "prepared_misses": 11369,
+        "prepared_payload_bytes": 1798119,
+        "serialized_bytes": 2300345
+      }
+    }
+  },
+  "steady_speedup_vs_baseline": 1.001299750264873,
+  "panel_repeat_speedup_vs_baseline": 1.0270453262459562,
+  "steady_time_ratio_vs_bpe": 5.64581852737093,
+  "public_default_changed": false,
+  "all_f32_arithmetic_unchanged": true,
+  "a1_ranker_gate_runtime_numeric_source_unchanged": true,
+  "json_string_unescaped_scan_changed": true,
+  "json_escape_number_serializer_unchanged": true,
+  "parse_errors_exact": true,
+  "compact_and_spaced_bytes_exact": true,
+  "allocation_capacities_may_change": true,
+  "bpe_overall_superiority_demonstrated": false,
+  "new_independent_accuracy_claim": false,
+  "closed_test_used": false,
+  "next_hypothesis": "Assess P102 against contemporaneous P100 on first, steady, panel and memory, including exact candidate-cache equality. Keep only useful measured changes. P101 still identifies search expansion and state/provider work as the dominant diverse-text cost; investigate one such substantial cost next while preserving candidate/rule/score/ID/f32 contracts. No overall BPE claim from reused data. Continue through completion controller.",
+  "candidate_cache_statistics_equal": true,
+  "cache_comparisons": 69,
+  "diagnostic_basis": "P101"
+}

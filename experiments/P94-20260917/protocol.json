@@ -1,0 +1,12 @@
+{
+  "stage": "P94",
+  "created_utc": "2026-09-16T22:56:59.424119+00:00",
+  "kind": "diagnostic_only",
+  "reference": "P93 frozen engine (whether retained or rejected as optimization must follow its own summary)",
+  "hypothesis": "Locate remaining cold, warm and streaming costs before choosing next behavior-preserving optimization.",
+  "fixed": "No inference arithmetic/candidate/model/ID changes. Inject RAII timers in isolated diagnostic source only. Baseline P93 binary unchanged.",
+  "validation": "All profiled encodes checked against frozen expected wire; 26 full audits vs P93 before profile. Golden CRC already established by P93. Raw/candidate output equality unchanged by timers.",
+  "measurement": "3 fresh process pairs, alternating baseline/profile order;14 texts first+20warm, report instrumented inclusive stage totals and matched uninstrumented wall control.84 panel first/repeat3pairs. Serial with completed P93;4MiB/1024 cache. No new model training/TEST/independent accuracy.",
+  "warning": "Timers add work; parent/child stage measurements overlap. Do not sum nested stages or call profiler wall time production performance.",
+  "next": "Choose next experiment using measured dominant costs; no success promise."
+}

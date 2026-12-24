@@ -1,0 +1,122 @@
+{
+  "stage": "P89",
+  "status": "COMPLETE",
+  "engineering": "PASS",
+  "created_utc": "2026-09-16T21:50:23.443439+00:00",
+  "validation": {
+    "exact_full_audits": 484,
+    "exact_physical_id_documents": 2084,
+    "exact_wire_documents": 2084,
+    "utf8_roundtrips": 2084,
+    "exact_unfuse_documents": 2084,
+    "full_smoke_analysis_checks": 48,
+    "extra_cache_audits": 56
+  },
+  "oracle_validation": {
+    "status": "PASS",
+    "counts": {
+      "wire_documents": 2084,
+      "oracle_raws": 86,
+      "oracle_budgets": 288,
+      "oracle_candidates": 86,
+      "oracle_full_gold_analyses": 32,
+      "fast_raws": 86,
+      "fast_budgets": 288,
+      "fast_candidates": 86,
+      "fast_full_gold_analyses": 32
+    },
+    "corpus_pruned_transitions": 156314168,
+    "corpus_oracle_checked_transitions": 156314168,
+    "edges": [
+      {
+        "arm": "oracle",
+        "pruned_transitions": 1250173,
+        "oracle_checked_transitions": 1250173
+      },
+      {
+        "arm": "fast",
+        "pruned_transitions": 1250173,
+        "oracle_checked_transitions": 0
+      }
+    ],
+    "elapsed_seconds": 183.7824814999767,
+    "diagnostic_stats_excluded": "Only work audit counts; full raw analysis including visited_nodes and search_complete is digest-exact",
+    "fixture_sha256": "a45ab1a71e187282d54a2620add880412809e058cdf3d84ceb0675e08d4f011a"
+  },
+  "benchmark": {
+    "baseline": {
+      "warm_total_seconds": 0.10087409999687225,
+      "warm_encoding_seconds": 0.08995769993634894,
+      "first_encoding_seconds": 2.680662700033281,
+      "first_with_load_seconds": 3.1837701000331435,
+      "rss_mib": 40.8125,
+      "private_commit_mib": 10.78515625,
+      "warm_samples": 9,
+      "processes": 3,
+      "positions": 755,
+      "time_range_seconds": [
+        0.0975602000253275,
+        0.10633189999498427
+      ]
+    },
+    "fast": {
+      "warm_total_seconds": 0.1250237000058405,
+      "warm_encoding_seconds": 0.11420519999228418,
+      "first_encoding_seconds": 1.3409613999538124,
+      "first_with_load_seconds": 1.8502269000164233,
+      "rss_mib": 38.71875,
+      "private_commit_mib": 10.6484375,
+      "warm_samples": 9,
+      "processes": 3,
+      "positions": 755,
+      "time_range_seconds": [
+        0.1239101999963168,
+        0.13236459999461658
+      ]
+    },
+    "bpe": {
+      "warm_total_seconds": 0.008102399995550513,
+      "warm_encoding_seconds": 0.0023738999443594366,
+      "first_encoding_seconds": 0.0040046999347396195,
+      "first_with_load_seconds": 0.14525380000122823,
+      "rss_mib": 40.671875,
+      "private_commit_mib": 61.2265625,
+      "warm_samples": 9,
+      "processes": 3,
+      "positions": 798,
+      "time_range_seconds": [
+        0.007793400000082329,
+        0.008385299996007234
+      ]
+    }
+  },
+  "panel": {
+    "baseline": {
+      "first_seconds": 29.29215709998971,
+      "repeat_seconds": 28.382868699991377,
+      "rss_mib": 77.6484375,
+      "private_commit_mib": 17.5078125,
+      "positions": 15940,
+      "wire_bytes": 77913
+    },
+    "fast": {
+      "first_seconds": 9.41169379997882,
+      "repeat_seconds": 8.69826100001228,
+      "rss_mib": 77.14453125,
+      "private_commit_mib": 18.00390625,
+      "positions": 15940,
+      "wire_bytes": 77913
+    }
+  },
+  "first_encoding_speedup_vs_p88": 1.9990603011582682,
+  "panel_repeat_speedup_vs_p88": 3.2630509362677556,
+  "warm_time_ratio_vs_p88": 1.2394033751945945,
+  "warm_time_ratio_vs_bpe": 15.43045271456582,
+  "public_default_changed": false,
+  "all_f32_arithmetic_unchanged": true,
+  "accuracy_superiority_demonstrated": false,
+  "bpe_overall_superiority_demonstrated": false,
+  "new_independent_accuracy_claim": false,
+  "closed_test_used": false,
+  "next_hypothesis": "Profile warm ranking/feature extraction/codec encodability and JSON parsing. Prepare reusable immutable candidate descriptors if justified; context scores and decisions must still be recomputed."
+}

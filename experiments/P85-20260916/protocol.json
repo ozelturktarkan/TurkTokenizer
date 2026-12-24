@@ -1,0 +1,113 @@
+{
+  "stage": "P85",
+  "created_utc": "2026-09-16T19:51:25.368777+00:00",
+  "objective": "Fuse each adjacent ROOT + suffix packet in frozen P84 space representation into one outer position, preserving complete recoverable P84 blocks and all raw UTF8.",
+  "representation": "P85WRD1 tagged stream. New tag3 contains physical root ID, explicit ASCII-space prefix flag and ordered physical suffix packet. Unmatched roots and orphan suffix packets remain separate. No silent changes to P82 morphology, fallback choice, A2/A3, labels, source data or weights.",
+  "arms": {
+    "fused_sum": "Parameter-free local combination x=(Eroot+h_suffix)/sqrt(2); same learned parameters as P84 space. Add prefix vector afterwards.",
+    "fused_proj": "Primary P85 arm. x=tanh(Eroot@R+h_suffix@T+f), R and T initialized I/sqrt(2), f=0. Add prefix vector afterwards. 1176 extra parameters.",
+    "space": "Frozen P84 space baseline; matched weights and fixed/matched predictions reused with exact reproduction checks.",
+    "bpe": "Frozen P83 standard BPE baseline, actual vocabulary 26930; same data/seeds/budget and exact reproduction."
+  },
+  "train": 1600,
+  "evaluation": 400,
+  "evaluation_status": "Repeated development evaluation, film-disjoint from training; not independent new accuracy evidence",
+  "closed_test_used": false,
+  "seeds": [
+    8301,
+    8302,
+    8303
+  ],
+  "model": {
+    "dimension": 24,
+    "hash_buckets": 8192,
+    "suffix_semantic_rows": 753,
+    "attention_heads": 1,
+    "batch": 16,
+    "learning_rate": 0.003,
+    "optimizer": "Adam",
+    "gradient_clip": 5,
+    "full_sequence": true,
+    "early_stopping": false,
+    "hyperparameter_selection_on_eval": false
+  },
+  "conditions": {
+    "fixed": "Snapshot after first 1000 updates, equal schedule, unequal arithmetic",
+    "primary": "Greatest complete-batch prefix under same P83 seed-specific approximately 59.4-billion matrix MAC budget. Includes local suffix recurrence and 2 fusion projections forward/backward."
+  },
+  "accounting": "Padded attention/projections/backprop and local matrix operations counted; embeddings, nonlinearities, prefix additions, sum fusion, softmax, optimizer and tokenization excluded. Equal matrix budget is not equal total FLOP or wall time.",
+  "quality_statistics": "Primary fused_proj minus BPE; secondary fused_proj minus space and fused_proj minus fused_sum. Three-seed mean macro-F1 and paired movie-cluster bootstrap, 2000 replicates. No multiple-testing correction; exploratory reused evaluation.",
+  "observed_before_training": {
+    "status": "PASS",
+    "groups": {
+      "panel": {
+        "documents": 84,
+        "p85_positions": 15940,
+        "p84_positions": 19346,
+        "bpe_positions": 18310,
+        "p85_wire_bytes": 77913,
+        "p84_wire_bytes": 81326,
+        "bpe_u32_bytes": 73240,
+        "bpe_varint_bytes": 34264,
+        "fewer_than_bpe": 84,
+        "equal_bpe": 0,
+        "more_than_bpe": 0,
+        "bpe_units": 9666,
+        "fused_root_suffix": 3406,
+        "local_suffix_atoms": 6344,
+        "prefix_flags": 5961,
+        "roots_without_attached_suffix": 2803,
+        "orphan_suffix_packets": 65
+      },
+      "train": {
+        "documents": 1600,
+        "p85_positions": 62918,
+        "p84_positions": 79698,
+        "bpe_positions": 66241,
+        "p85_wire_bytes": 364633,
+        "p84_wire_bytes": 381442,
+        "bpe_u32_bytes": 264964,
+        "bpe_varint_bytes": 130960,
+        "fewer_than_bpe": 1147,
+        "equal_bpe": 453,
+        "more_than_bpe": 0,
+        "roots_without_attached_suffix": 19253,
+        "prefix_flags": 34767,
+        "bpe_units": 26774,
+        "fused_root_suffix": 16780,
+        "local_suffix_atoms": 30322,
+        "orphan_suffix_packets": 111
+      },
+      "evaluation": {
+        "documents": 400,
+        "p85_positions": 15576,
+        "p84_positions": 19429,
+        "bpe_positions": 16957,
+        "p85_wire_bytes": 87118,
+        "p84_wire_bytes": 90978,
+        "bpe_u32_bytes": 67828,
+        "bpe_varint_bytes": 32940,
+        "fewer_than_bpe": 333,
+        "equal_bpe": 67,
+        "more_than_bpe": 0,
+        "fused_root_suffix": 3853,
+        "local_suffix_atoms": 6980,
+        "prefix_flags": 8029,
+        "roots_without_attached_suffix": 4479,
+        "bpe_units": 7219,
+        "orphan_suffix_packets": 25
+      }
+    },
+    "raw_utf8_exact": true,
+    "p84_entire_block_sequence_exact": true,
+    "p82_selected_morph_ids_exact": true,
+    "old_p82_fallback_ids_preserved": false
+  },
+  "limitations": [
+    "Custom structured input, not plug-in flat vocabulary IDs",
+    "Wire losslessness does not imply invertible learned vectors or human morphological correctness",
+    "Small classification pilot; no generative LM, perplexity, output head, GPU or KV-cache claims",
+    "8k hashed E-table capacity; report all local atom keys and collision counts",
+    "Baseline models/data used in place to fit V disk; no retraining or copying old models"
+  ]
+}

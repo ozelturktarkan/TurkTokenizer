@@ -1,0 +1,250 @@
+{
+  "counts": {
+    "rows": 313,
+    "controls": 309,
+    "untouched": 309,
+    "lost_reference": 0,
+    "new_wrong_single": 0,
+    "people": 4,
+    "gold_retained": 4,
+    "people_physical_before": 1,
+    "people_physical_after": 4,
+    "people_physical_short": 3
+  },
+  "metrics": {
+    "before": {
+      "NOUN": 208,
+      "NOUN/abstain": 206,
+      "PROPN": 105,
+      "PROPN/abstain": 100,
+      "PROPN/PROPN": 5,
+      "multiple": 4,
+      "multiple_with_reference": 4,
+      "single_correct": 2,
+      "one_physical_proper_correct": 1,
+      "NOUN/conflict": 1,
+      "NOUN/NOUN": 1
+    },
+    "short": {
+      "NOUN": 208,
+      "NOUN/abstain": 206,
+      "PROPN": 105,
+      "PROPN/abstain": 100,
+      "PROPN/PROPN": 5,
+      "single_correct": 4,
+      "one_physical_proper_correct": 3,
+      "multiple": 2,
+      "multiple_with_reference": 2,
+      "NOUN/conflict": 1,
+      "NOUN/NOUN": 1
+    },
+    "context": {
+      "NOUN": 208,
+      "NOUN/abstain": 206,
+      "PROPN": 105,
+      "PROPN/abstain": 100,
+      "PROPN/PROPN": 5,
+      "single_correct": 5,
+      "one_physical_proper_correct": 4,
+      "NOUN/conflict": 1,
+      "multiple": 1,
+      "multiple_with_reference": 1,
+      "NOUN/NOUN": 1
+    }
+  },
+  "oracle": {
+    "unique": 60,
+    "tied": 35,
+    "discarded": 10
+  },
+  "people": [
+    {
+      "sentence": "3.40.41",
+      "token": 11,
+      "word": "belgenin",
+      "source": "Belge'nin",
+      "stance": "PROPN",
+      "person": true,
+      "reference": "[\"belge\",\"PROPN\",[[\"CASE_GEN\",\"-\"]],\"PROPN\"]",
+      "before": [
+        "[\"belge\",\"PROPN\",[[\"CASE_GEN\",\"-\"]],\"PROPN\"]",
+        "[\"belge\",\"PROPN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"PROPN\"]"
+      ],
+      "shortest": [
+        "[\"belge\",\"PROPN\",[[\"CASE_GEN\",\"-\"]],\"PROPN\"]"
+      ],
+      "after": [
+        "[\"belge\",\"PROPN\",[[\"CASE_GEN\",\"-\"]],\"PROPN\"]"
+      ],
+      "reason": "tanıklı soyad ve sağda iyelikli baş",
+      "witness": "meşhur kültür turlarına",
+      "noun_reference_in_pool": false,
+      "physical_after": true
+    },
+    {
+      "sentence": "3.101.16",
+      "token": 8,
+      "word": "terimi",
+      "source": "Terim'i",
+      "stance": "PROPN",
+      "person": true,
+      "reference": "[\"terim\",\"PROPN\",[[\"CASE_ACC\",\"-\"]],\"PROPN\"]",
+      "before": [
+        "[\"terim\",\"PROPN\",[[\"CASE_ACC\",\"-\"]],\"PROPN\"]",
+        "[\"terim\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+      ],
+      "shortest": [
+        "[\"terim\",\"PROPN\",[[\"CASE_ACC\",\"-\"]],\"PROPN\"]",
+        "[\"terim\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+      ],
+      "after": [
+        "[\"terim\",\"PROPN\",[[\"CASE_ACC\",\"-\"]],\"PROPN\"]"
+      ],
+      "reason": "görev bildiren yönelme ve bitişik etken yüklem",
+      "witness": "başına … getirmiş",
+      "noun_reference_in_pool": false,
+      "physical_after": true
+    },
+    {
+      "sentence": "3.108.27",
+      "token": 15,
+      "word": "kalenin",
+      "source": "Kale'nin",
+      "stance": "PROPN",
+      "person": true,
+      "reference": "[\"kale\",\"PROPN\",[[\"CASE_GEN\",\"-\"]],\"PROPN\"]",
+      "before": [
+        "[\"kale\",\"PROPN\",[[\"CASE_GEN\",\"-\"]],\"PROPN\"]",
+        "[\"kale\",\"PROPN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"PROPN\"]"
+      ],
+      "shortest": [
+        "[\"kale\",\"PROPN\",[[\"CASE_GEN\",\"-\"]],\"PROPN\"]"
+      ],
+      "after": [
+        "[\"kale\",\"PROPN\",[[\"CASE_GEN\",\"-\"]],\"PROPN\"]"
+      ],
+      "reason": "tanıklı soyad ve sağda iyelikli baş",
+      "witness": "söylediklerini",
+      "noun_reference_in_pool": false,
+      "physical_after": true
+    },
+    {
+      "sentence": "3.108.41",
+      "token": 10,
+      "word": "kaleye",
+      "source": "Kale'ye",
+      "stance": "PROPN",
+      "person": true,
+      "reference": "[\"kale\",\"PROPN\",[[\"CASE_DAT\",\"-\"]],\"PROPN\"]",
+      "before": [
+        "[\"kale\",\"PROPN\",[[\"CASE_DAT\",\"-\"]],\"PROPN\"]"
+      ],
+      "shortest": [
+        "[\"kale\",\"PROPN\",[[\"CASE_DAT\",\"-\"]],\"PROPN\"]"
+      ],
+      "after": [
+        "[\"kale\",\"PROPN\",[[\"CASE_DAT\",\"-\"]],\"PROPN\"]"
+      ],
+      "reason": "P209 kararı korundu",
+      "witness": "",
+      "noun_reference_in_pool": false,
+      "physical_after": true
+    }
+  ],
+  "focus": {
+    "haber grupları": {
+      "sentence": "2.1.2285",
+      "token": 10,
+      "word": "grupları",
+      "source": "grupları",
+      "stance": "abstain",
+      "person": false,
+      "reference": "[\"grup\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+      "before": [],
+      "shortest": [],
+      "after": [],
+      "reason": "P209 kararı korundu",
+      "witness": "",
+      "noun_reference_in_pool": true,
+      "physical_after": false
+    },
+    "Fatih Terim": {
+      "sentence": "3.101.16",
+      "token": 8,
+      "word": "terimi",
+      "source": "Terim'i",
+      "stance": "PROPN",
+      "person": true,
+      "reference": "[\"terim\",\"PROPN\",[[\"CASE_ACC\",\"-\"]],\"PROPN\"]",
+      "before": [
+        "[\"terim\",\"PROPN\",[[\"CASE_ACC\",\"-\"]],\"PROPN\"]",
+        "[\"terim\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+      ],
+      "shortest": [
+        "[\"terim\",\"PROPN\",[[\"CASE_ACC\",\"-\"]],\"PROPN\"]",
+        "[\"terim\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+      ],
+      "after": [
+        "[\"terim\",\"PROPN\",[[\"CASE_ACC\",\"-\"]],\"PROPN\"]"
+      ],
+      "reason": "görev bildiren yönelme ve bitişik etken yüklem",
+      "witness": "başına … getirmiş",
+      "noun_reference_in_pool": false,
+      "physical_after": true
+    },
+    "Çin ve çini · ülke": {
+      "sentence": "3.283.9",
+      "token": 27,
+      "word": "çini",
+      "source": "Çin'i",
+      "stance": "PROPN",
+      "person": false,
+      "reference": "[\"çin\",\"PROPN\",[[\"CASE_ACC\",\"-\"]],\"PROPN\"]",
+      "before": [
+        "[\"çin\",\"PROPN\",[[\"CASE_ACC\",\"-\"]],\"PROPN\"]",
+        "[\"çin\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+      ],
+      "shortest": [
+        "[\"çin\",\"PROPN\",[[\"CASE_ACC\",\"-\"]],\"PROPN\"]",
+        "[\"çin\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+      ],
+      "after": [
+        "[\"çin\",\"PROPN\",[[\"CASE_ACC\",\"-\"]],\"PROPN\"]",
+        "[\"çin\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+      ],
+      "reason": "P209 kararı korundu",
+      "witness": "",
+      "noun_reference_in_pool": false,
+      "physical_after": false
+    },
+    "Çin ve çini · malzeme": {
+      "sentence": "3.355.32",
+      "token": 4,
+      "word": "çini",
+      "source": "çini",
+      "stance": "NOUN",
+      "person": false,
+      "reference": "[\"çini\",\"NOUN\",[],\"NOUN\"]",
+      "before": [
+        "[\"çini\",\"NOUN\",[],\"NOUN\"]"
+      ],
+      "shortest": [
+        "[\"çini\",\"NOUN\",[],\"NOUN\"]"
+      ],
+      "after": [
+        "[\"çini\",\"NOUN\",[],\"NOUN\"]"
+      ],
+      "reason": "P209 kararı korundu",
+      "witness": "",
+      "noun_reference_in_pool": true,
+      "physical_after": false
+    }
+  },
+  "success": true,
+  "p209_run": "20261206T153115468328Z",
+  "baseline": {
+    "a1": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+    "a3": "P181C:P21:66f32acc629b41b43dbc90b20c92fa09c587fcff06f368c90c9bbebe6173112b:90af1a6da18ec6e570263106f5c5e0d17b7d6bbbd2474511266991d1c76f71c6:294cac0e56c43242fbd0f9faf446f0a87a74d5300ac05a12d2fe540cd6649e81:0fbc653fe42f2689968f9694a69ed149caca489f18bd375d2351c61f749b9ae8:ce380cab054137985c3ec75ba67c2cf0d253d1c162379ee057ce1c12ec7d79b8:540ec3b4348f9fceaeb3e1f7f738ac2974da6d9527da5f017edefa4b77427f41:isaret",
+    "gate": "P185:68e221038b5d1375b4b2670d79c2df849fe80a632a2a53e0f7685546869f76ea:P184:09fcd83d85a181643c27c6c306255d66dd1e88560d93d842b28789e6a20490ee"
+  }
+}

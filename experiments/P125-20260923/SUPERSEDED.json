@@ -1,0 +1,15 @@
+{
+  "status": "SUPERSEDED_FOR_ENGINEERING_THROUGHPUT",
+  "reason": "TRAIN-only smoke ~574tokens/s and1.34GiB CUDA peak; microbatch1 underuses12GiB GPU. Preserve same logicalbatch16, actualtokens,steps,seedorder,loss; P126 will batch16 chunks and CE256 for utilization. No held-out quality seen.",
+  "at": "2026-09-23T14:09:59.829857+00:00",
+  "main_train_logs": [],
+  "saved_models": [],
+  "stopped_pids": [
+    13012,
+    12164,
+    32492,
+    8792,
+    13692,
+    5532
+  ]
+}

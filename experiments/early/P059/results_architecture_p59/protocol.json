@@ -1,0 +1,112 @@
+{
+  "version": "P59",
+  "created_utc": "2026-09-11T06:01:32.466332+00:00",
+  "authorization": "User approved continuing P58 recommended manifest reuse and complete-candidate cache experiments.",
+  "arms": [
+    "baseline",
+    "manifest",
+    "candidates",
+    "combined"
+  ],
+  "no_model_training": true,
+  "no_new_gold": true,
+  "closed_test_not_opened": true,
+  "fixed_cache_limits": {
+    "entries": 4096,
+    "candidate_bytes": 33554432,
+    "raw_bytes": 16777216
+  },
+  "benchmark": {
+    "ordinals": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      7,
+      10,
+      11,
+      15,
+      19,
+      20,
+      24,
+      32,
+      41
+    ],
+    "trials": 3,
+    "phases": [
+      "first_encounter",
+      "repeat_1",
+      "repeat_2"
+    ],
+    "worker_scope": "Actual installed payload + external P59 adapter in identical interpreter, no IPC or profiler.",
+    "serial_orders": [
+      [
+        "baseline",
+        "manifest",
+        "candidates",
+        "combined"
+      ],
+      [
+        "combined",
+        "candidates",
+        "manifest",
+        "baseline"
+      ],
+      [
+        "manifest",
+        "baseline",
+        "combined",
+        "candidates"
+      ]
+    ],
+    "combined_condition": "Enable combined timing only if trial 0 manifest first-encounter and candidate warm-repeat totals each beat baseline, with successful correctness tests. This is a mechanical exploration condition, not statistical significance.",
+    "report": "Report all trials, medians, per-document distributions, load and memory separately; no guaranteed generalization."
+  },
+  "regression": {
+    "all_arms_p55": 84,
+    "baseline_and_combined_reviews": 2000,
+    "independent_parts": 4,
+    "compare": "Exact old IDs and UTF8; complete semantic result, all candidate structures/order, all A3 score bits and A2 decisions against new untouched baseline.",
+    "fixtures": [
+      "Bu yazar dün bir kitap yazdı.",
+      "Ahmet her gün mektup yazar.",
+      "Onun kitabı kayboldu.",
+      "Kitabı dün okudum.",
+      "Çocuklar evlerimizden çıktılar. https://example.com/a 😊",
+      "Ankara'ya gittim. Ankara’ya döndüm. ankara ve ANKARA farklı yazılır.",
+      "Zeytinyağlı yemek, hanımeli ve bilgisayarlarımızdan söz ettik.",
+      "Apple, TÜBİTAK ve OpenAI: foo_bar(x); `print(\"evler\")` https://örnek.tr/a?q=1",
+      "İ ı I i, İ, ç ş ğ; 2026-09-11\t€\r\n🙂",
+      "a''b 'evler evler' 91.8′e 600‘ün",
+      "",
+      "   \n\t"
+    ],
+    "cache_stress": "Tiny 8-entry/8KiB fixtures plus default-budget 64-document repeated working set after 521-document partition.",
+    "scope": "Previously seen development/regression data; no quality improvement or independent accuracy claim."
+  },
+  "source_sha256": {
+    "optimized_p59.py": "fc9a6aa0e8aca604f14a404eeeb7be9ff3265c0994db5232bea9060e7d1c6736",
+    "training_controls/architecture_p59/p59_support.py": "7023c35a73f8884f9db6864641bbcd730af4eb8f678013b6c2ce4d5b72990195",
+    "training_controls/architecture_p59/prepare.py": "57a84ec7892644c6e6dbba791ce1f31fde5253554954963e51e9207fac29647d",
+    "training_controls/architecture_p59/run.py": "f129dfc94782c31ed316f7ae97bf9f95d3ee238f592754e562ccdaebcc47e3e4",
+    "training_controls/architecture_p59/test_adapter.py": "f10e66bd22880c4671df973c19fa023822f705daa255599318f36355ec492129",
+    "training_controls/architecture_p59/worker.py": "4b6c0136f7e92eb2c27531348a5fb41839a92410eb27a7b565598d901ffbb911"
+  },
+  "parent_sha256": {
+    "releases/selected.json": "7f607722a709d317274b6f01fcfced4c71c1c842b7c681013475d9809f1aec06",
+    "releases/p21-stable/lock.json": "99ebf5ca4de9cadbabf7e19ca9d0c74a8eed6f9e2091ffbeec96e958d808abda",
+    "releases/p21-stable/validation.json": "12efc3281e71137f762aef97824e6afcfc12c0dbd9e5836431192d2025814f96",
+    "results_architecture_p56/release-receipt.json": "74d9567bbdb346c9074efb8026761c44b259dc6c2bfdf8bd5ee52c4e5e512372",
+    "results_architecture_p57/release-receipt.json": "a4ff04fab4fd184fa938e182c5f1d0672525e34f7206ea546f5db6c81cbfb40e",
+    "results_architecture_p58/review-receipt.json": "c38c700d7b66b9137b288362ffe3ef9ea09718c8c359c8bc47ad3b0820baa178",
+    "results_architecture_p56/p55-inputs.json": "24212fe5ad0e5d5024b74a9c72fcf801a02519861e519727c4f3cae1db2acdfa",
+    "results_architecture_p56/task-inputs.json": "d474314bdf00b40f8da0f53a8803cff3e9c116e1358f28e65118fb1a816eb0b4",
+    "results_architecture_p56/encoded/p21-0.jsonl": "73519bd2704ac2cec6bd4ef650940cf80dfafba875eb4226fcea9f9089a96e8e",
+    "results_architecture_p56/encoded/p21-1.jsonl": "2b746af268c09f89a942273857c8019b41de4ee24668447b5a117408d5ecbb71",
+    "results_architecture_p56/encoded/p21-2.jsonl": "735ff7bc472a915eb145ff34c7313fa024db101c0306c0fc73f2c048a04cba05",
+    "results_architecture_p56/encoded/p21-3.jsonl": "50d244728ee6710292ce223b6b6ea362a8849fd9cae0699f3e6ce08575d10304"
+  },
+  "stable_files_verified": 166,
+  "p21_selected_unchanged": true
+}

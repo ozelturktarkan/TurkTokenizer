@@ -1,0 +1,202 @@
+{
+  "phase": "P421",
+  "run": "20261217T205731343689Z",
+  "agent_draft": true,
+  "independent_evaluation": false,
+  "rerun": false,
+  "applied": false,
+  "cases": {
+    "A": {
+      "phrase": "Evin → kapısı",
+      "positive": true,
+      "address": [
+        "P421-A/0",
+        "P421-A/1"
+      ],
+      "pairs": [
+        [
+          "[\"ev\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"kapı\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ]
+      ],
+      "p418": "hypothesis",
+      "p419": "hypothesis",
+      "p416_pair": true,
+      "p420": {
+        "state": "defer",
+        "reasons": [
+          "bare_compound"
+        ]
+      },
+      "eligible": true,
+      "false_deferral": true
+    },
+    "B": {
+      "phrase": "Evin → kapısı",
+      "positive": true,
+      "address": [
+        "P421-B/0",
+        "P421-B/2"
+      ],
+      "pairs": [
+        [
+          "[\"ev\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"kapı\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ]
+      ],
+      "p418": "hypothesis",
+      "p419": "hypothesis",
+      "p416_pair": true,
+      "p420": {
+        "state": "hypothesis",
+        "reasons": []
+      },
+      "eligible": true,
+      "false_deferral": false
+    },
+    "C": {
+      "phrase": "Benim → duyurum",
+      "positive": true,
+      "address": [
+        "P421-C/0",
+        "P421-C/2"
+      ],
+      "pairs": [
+        [
+          "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"duyuru\",\"NOUN\",[[\"POSS_1_SING\",\"-\"]],\"NOUN\"]"
+        ]
+      ],
+      "p418": "hypothesis",
+      "p419": "hypothesis",
+      "p416_pair": false,
+      "p420": {
+        "state": "hypothesis",
+        "reasons": []
+      },
+      "eligible": true,
+      "false_deferral": false
+    },
+    "D": {
+      "phrase": "Benim → bulunmamı",
+      "positive": true,
+      "address": [
+        "P421-D/0",
+        "P421-D/3"
+      ],
+      "pairs": [
+        [
+          "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"bul\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"VN_MA\",\"NOUN\"],[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+        ],
+        [
+          "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"bulun\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+        ]
+      ],
+      "p418": "blocked",
+      "p419": "blocked",
+      "p416_pair": null,
+      "p420": {
+        "state": "blocked",
+        "reasons": [
+          "clause",
+          "inner_role",
+          "multiple_heads",
+          "opaque_gap"
+        ]
+      },
+      "eligible": false,
+      "false_deferral": false
+    },
+    "D_near": {
+      "phrase": "Benim → duyurusunda",
+      "positive": false,
+      "address": [
+        "P421-D/0",
+        "P421-D/2"
+      ],
+      "pairs": [
+        [
+          "[\"ben\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"duyuru\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]"
+        ]
+      ],
+      "p418": "blocked",
+      "p419": "hypothesis",
+      "p416_pair": true,
+      "p420": {
+        "state": "defer",
+        "reasons": [
+          "personal_subject"
+        ]
+      },
+      "eligible": true,
+      "false_deferral": false
+    }
+  },
+  "eligible": [
+    "A",
+    "B",
+    "C"
+  ],
+  "false_deferrals": [
+    "A"
+  ],
+  "kept": [
+    "B",
+    "C"
+  ],
+  "earlier_blocked": [
+    "D"
+  ],
+  "kept_with_conditional_path": [
+    "B"
+  ],
+  "c_projection": {
+    "signals": [
+      "tamlayan_cozuldu",
+      "hedef_tamlanan",
+      "dis_hal_yok"
+    ],
+    "status": "unsupported_reading",
+    "reasons": [
+      "K04.2"
+    ],
+    "branches": [
+      "K03.2",
+      "K04.2"
+    ],
+    "p416_compatible": [],
+    "joint_compatible": []
+  },
+  "d_traces": [
+    {
+      "local": [
+        "[\"ben\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"duyuru\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]"
+      ],
+      "alternative": [
+        "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+        "[\"bul\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"VN_MA\",\"NOUN\"],[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "local_person": "POSS_3_SING",
+      "verbal_person": "POSS_1_SING",
+      "kind": "pronoun"
+    },
+    {
+      "local": [
+        "[\"ben\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"duyuru\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]"
+      ],
+      "alternative": [
+        "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+        "[\"bulun\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "local_person": "POSS_3_SING",
+      "verbal_person": "POSS_1_SING",
+      "kind": "pronoun"
+    }
+  ],
+  "previous_control": "dizin hizmeti"
+}

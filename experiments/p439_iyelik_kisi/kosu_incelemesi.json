@@ -1,0 +1,1970 @@
+{
+  "phase": "P439",
+  "run": "20261218T160529126873Z",
+  "rerun": false,
+  "agent_draft": true,
+  "independent_evaluation": false,
+  "training_applied": false,
+  "calibration_applied": false,
+  "sealed_test_used": false,
+  "applied": false,
+  "production_changed": false,
+  "source_count": 590,
+  "package_count": 15,
+  "results": {
+    "phase": "P439",
+    "checks": [
+      "ben / 1_SING",
+      "ben / 2_SING",
+      "ben / 3_SING",
+      "ben / 1_PLUR",
+      "ben / 2_PLUR",
+      "ben / 3_PLUR",
+      "sen / 1_SING",
+      "sen / 2_SING",
+      "sen / 3_SING",
+      "sen / 1_PLUR",
+      "sen / 2_PLUR",
+      "sen / 3_PLUR",
+      "o / 1_SING",
+      "o / 2_SING",
+      "o / 3_SING",
+      "o / 1_PLUR",
+      "o / 2_PLUR",
+      "o / 3_PLUR",
+      "biz / 1_SING",
+      "biz / 2_SING",
+      "biz / 3_SING",
+      "biz / 1_PLUR",
+      "biz / 2_PLUR",
+      "biz / 3_PLUR",
+      "siz / 1_SING",
+      "siz / 2_SING",
+      "siz / 3_SING",
+      "siz / 1_PLUR",
+      "siz / 2_PLUR",
+      "siz / 3_PLUR",
+      "ad ve zamir ayrımı",
+      "üçüncü çoğul ve rakip çiftler",
+      "sıra bağımsızlığı",
+      "ad üçüncü kişi",
+      "yalnız nesne",
+      "iyelik sonrası belirtme",
+      "hâl rakibi",
+      "türetim öncesi iyelik",
+      "fiilimsi",
+      "çoğul ad tekil sahip",
+      "kapalı bağ",
+      "aday yok",
+      "eksik arama",
+      "55 kontrol"
+    ],
+    "design": [
+      {
+        "case": "A",
+        "kind": "prior",
+        "text": "Evin kapısı açıldı.",
+        "positive": true,
+        "slot": [
+          0,
+          1
+        ],
+        "gate": "defer",
+        "active": true,
+        "old": false,
+        "new": false,
+        "conditional_old": true,
+        "conditional_new": true,
+        "old_size": 1,
+        "new_size": 1,
+        "phrase": "Evin → kapısı",
+        "owner_available": true,
+        "head_available": true,
+        "stage": "defer"
+      },
+      {
+        "case": "B",
+        "kind": "prior",
+        "text": "Evin o kapısı açıldı.",
+        "positive": true,
+        "slot": [
+          0,
+          2
+        ],
+        "gate": "hypothesis",
+        "active": true,
+        "old": true,
+        "new": true,
+        "conditional_old": true,
+        "conditional_new": true,
+        "old_size": 1,
+        "new_size": 1,
+        "phrase": "Evin → kapısı",
+        "owner_available": true,
+        "head_available": true,
+        "stage": "retained_single"
+      },
+      {
+        "case": "C",
+        "kind": "prior",
+        "text": "Benim suç duyurum.",
+        "positive": true,
+        "slot": [
+          0,
+          2
+        ],
+        "gate": "hypothesis",
+        "active": true,
+        "old": false,
+        "new": true,
+        "conditional_old": false,
+        "conditional_new": true,
+        "old_size": 0,
+        "new_size": 1,
+        "phrase": "Benim → duyurum",
+        "owner_available": true,
+        "head_available": true,
+        "stage": "retained_single"
+      },
+      {
+        "case": "D",
+        "kind": "prior",
+        "text": "Benim suç duyurusunda bulunmamı…",
+        "positive": true,
+        "slot": [
+          0,
+          3
+        ],
+        "gate": "blocked",
+        "active": false,
+        "old": false,
+        "new": false,
+        "conditional_old": false,
+        "conditional_new": false,
+        "old_size": 0,
+        "new_size": 0,
+        "phrase": "Benim → bulunmamı",
+        "owner_available": true,
+        "head_available": true,
+        "stage": "scope"
+      },
+      {
+        "case": "D",
+        "kind": "prior",
+        "text": "Benim suç duyurusunda bulunmamı…",
+        "positive": false,
+        "slot": [
+          0,
+          2
+        ],
+        "gate": "defer",
+        "active": false,
+        "old": false,
+        "new": false,
+        "conditional_old": true,
+        "conditional_new": true,
+        "old_size": 1,
+        "new_size": 1,
+        "phrase": "Benim → duyurusunda",
+        "owner_available": true,
+        "head_available": true,
+        "stage": "defer"
+      },
+      {
+        "case": "G01",
+        "kind": "cross",
+        "text": "Benim suç duyurun.",
+        "positive": false,
+        "slot": [
+          0,
+          2
+        ],
+        "gate": "no_link",
+        "active": false,
+        "old": false,
+        "new": false,
+        "conditional_old": false,
+        "conditional_new": false,
+        "old_size": 0,
+        "new_size": 0,
+        "phrase": "Benim → duyurun",
+        "owner_available": true,
+        "head_available": true,
+        "stage": "no_link"
+      },
+      {
+        "case": "G02",
+        "kind": "cross",
+        "text": "Benim suç duyurusu.",
+        "positive": false,
+        "slot": [
+          0,
+          2
+        ],
+        "gate": "hypothesis",
+        "active": true,
+        "old": true,
+        "new": true,
+        "conditional_old": true,
+        "conditional_new": true,
+        "old_size": 1,
+        "new_size": 1,
+        "phrase": "Benim → duyurusu",
+        "owner_available": true,
+        "head_available": true,
+        "stage": "negative_risk"
+      },
+      {
+        "case": "G03",
+        "kind": "cross",
+        "text": "Benim suç duyurumuz.",
+        "positive": false,
+        "slot": [
+          0,
+          2
+        ],
+        "gate": "no_link",
+        "active": false,
+        "old": false,
+        "new": false,
+        "conditional_old": false,
+        "conditional_new": false,
+        "old_size": 0,
+        "new_size": 0,
+        "phrase": "Benim → duyurumuz",
+        "owner_available": true,
+        "head_available": true,
+        "stage": "no_link"
+      },
+      {
+        "case": "G04",
+        "kind": "cross",
+        "text": "Benim suç duyurunuz.",
+        "positive": false,
+        "slot": [
+          0,
+          2
+        ],
+        "gate": "no_link",
+        "active": false,
+        "old": false,
+        "new": false,
+        "conditional_old": false,
+        "conditional_new": false,
+        "old_size": 0,
+        "new_size": 0,
+        "phrase": "Benim → duyurunuz",
+        "owner_available": true,
+        "head_available": true,
+        "stage": "no_link"
+      },
+      {
+        "case": "G05",
+        "kind": "cross",
+        "text": "Senin suç duyurum.",
+        "positive": false,
+        "slot": [
+          0,
+          2
+        ],
+        "gate": "no_link",
+        "active": false,
+        "old": false,
+        "new": false,
+        "conditional_old": false,
+        "conditional_new": false,
+        "old_size": 0,
+        "new_size": 0,
+        "phrase": "Senin → duyurum",
+        "owner_available": true,
+        "head_available": true,
+        "stage": "no_link"
+      },
+      {
+        "case": "G06",
+        "kind": "same",
+        "text": "Senin suç duyurun.",
+        "positive": true,
+        "slot": [
+          0,
+          2
+        ],
+        "gate": "hypothesis",
+        "active": false,
+        "old": true,
+        "new": true,
+        "conditional_old": true,
+        "conditional_new": true,
+        "old_size": 1,
+        "new_size": 1,
+        "phrase": "Senin → duyurun",
+        "owner_available": true,
+        "head_available": true,
+        "stage": "retained_single"
+      },
+      {
+        "case": "G07",
+        "kind": "cross",
+        "text": "Senin suç duyurusu.",
+        "positive": false,
+        "slot": [
+          0,
+          2
+        ],
+        "gate": "hypothesis",
+        "active": true,
+        "old": true,
+        "new": true,
+        "conditional_old": true,
+        "conditional_new": true,
+        "old_size": 2,
+        "new_size": 2,
+        "phrase": "Senin → duyurusu",
+        "owner_available": true,
+        "head_available": true,
+        "stage": "negative_risk"
+      },
+      {
+        "case": "G08",
+        "kind": "cross",
+        "text": "Senin suç duyurumuz.",
+        "positive": false,
+        "slot": [
+          0,
+          2
+        ],
+        "gate": "no_link",
+        "active": false,
+        "old": false,
+        "new": false,
+        "conditional_old": false,
+        "conditional_new": false,
+        "old_size": 0,
+        "new_size": 0,
+        "phrase": "Senin → duyurumuz",
+        "owner_available": true,
+        "head_available": true,
+        "stage": "no_link"
+      },
+      {
+        "case": "G09",
+        "kind": "cross",
+        "text": "Senin suç duyurunuz.",
+        "positive": false,
+        "slot": [
+          0,
+          2
+        ],
+        "gate": "no_link",
+        "active": false,
+        "old": false,
+        "new": false,
+        "conditional_old": false,
+        "conditional_new": false,
+        "old_size": 0,
+        "new_size": 0,
+        "phrase": "Senin → duyurunuz",
+        "owner_available": true,
+        "head_available": true,
+        "stage": "no_link"
+      },
+      {
+        "case": "G10",
+        "kind": "cross",
+        "text": "Onun suç duyurum.",
+        "positive": false,
+        "slot": [
+          0,
+          2
+        ],
+        "gate": "no_link",
+        "active": false,
+        "old": false,
+        "new": false,
+        "conditional_old": false,
+        "conditional_new": false,
+        "old_size": 0,
+        "new_size": 0,
+        "phrase": "Onun → duyurum",
+        "owner_available": true,
+        "head_available": true,
+        "stage": "no_link"
+      },
+      {
+        "case": "G11",
+        "kind": "cross",
+        "text": "Onun suç duyurun.",
+        "positive": false,
+        "slot": [
+          0,
+          2
+        ],
+        "gate": "no_link",
+        "active": false,
+        "old": false,
+        "new": false,
+        "conditional_old": false,
+        "conditional_new": false,
+        "old_size": 0,
+        "new_size": 0,
+        "phrase": "Onun → duyurun",
+        "owner_available": true,
+        "head_available": true,
+        "stage": "no_link"
+      },
+      {
+        "case": "G12",
+        "kind": "same",
+        "text": "Onun suç duyurusu.",
+        "positive": true,
+        "slot": [
+          0,
+          2
+        ],
+        "gate": "hypothesis",
+        "active": true,
+        "old": true,
+        "new": true,
+        "conditional_old": true,
+        "conditional_new": true,
+        "old_size": 4,
+        "new_size": 4,
+        "phrase": "Onun → duyurusu",
+        "owner_available": true,
+        "head_available": true,
+        "stage": "retained_multiple"
+      },
+      {
+        "case": "G13",
+        "kind": "cross",
+        "text": "Onun suç duyurumuz.",
+        "positive": false,
+        "slot": [
+          0,
+          2
+        ],
+        "gate": "no_link",
+        "active": false,
+        "old": false,
+        "new": false,
+        "conditional_old": false,
+        "conditional_new": false,
+        "old_size": 0,
+        "new_size": 0,
+        "phrase": "Onun → duyurumuz",
+        "owner_available": true,
+        "head_available": true,
+        "stage": "no_link"
+      },
+      {
+        "case": "G14",
+        "kind": "cross",
+        "text": "Onun suç duyurunuz.",
+        "positive": false,
+        "slot": [
+          0,
+          2
+        ],
+        "gate": "no_link",
+        "active": false,
+        "old": false,
+        "new": false,
+        "conditional_old": false,
+        "conditional_new": false,
+        "old_size": 0,
+        "new_size": 0,
+        "phrase": "Onun → duyurunuz",
+        "owner_available": true,
+        "head_available": true,
+        "stage": "no_link"
+      },
+      {
+        "case": "G15",
+        "kind": "cross",
+        "text": "Bizim suç duyurum.",
+        "positive": false,
+        "slot": [
+          0,
+          2
+        ],
+        "gate": "no_link",
+        "active": false,
+        "old": false,
+        "new": false,
+        "conditional_old": false,
+        "conditional_new": false,
+        "old_size": 0,
+        "new_size": 0,
+        "phrase": "Bizim → duyurum",
+        "owner_available": true,
+        "head_available": true,
+        "stage": "no_link"
+      },
+      {
+        "case": "G16",
+        "kind": "cross",
+        "text": "Bizim suç duyurun.",
+        "positive": false,
+        "slot": [
+          0,
+          2
+        ],
+        "gate": "no_link",
+        "active": false,
+        "old": false,
+        "new": false,
+        "conditional_old": false,
+        "conditional_new": false,
+        "old_size": 0,
+        "new_size": 0,
+        "phrase": "Bizim → duyurun",
+        "owner_available": true,
+        "head_available": true,
+        "stage": "no_link"
+      },
+      {
+        "case": "G17",
+        "kind": "cross",
+        "text": "Bizim suç duyurusu.",
+        "positive": false,
+        "slot": [
+          0,
+          2
+        ],
+        "gate": "hypothesis",
+        "active": true,
+        "old": true,
+        "new": true,
+        "conditional_old": true,
+        "conditional_new": true,
+        "old_size": 1,
+        "new_size": 1,
+        "phrase": "Bizim → duyurusu",
+        "owner_available": true,
+        "head_available": true,
+        "stage": "negative_risk"
+      },
+      {
+        "case": "G18",
+        "kind": "same",
+        "text": "Bizim suç duyurumuz.",
+        "positive": true,
+        "slot": [
+          0,
+          2
+        ],
+        "gate": "hypothesis",
+        "active": false,
+        "old": true,
+        "new": true,
+        "conditional_old": true,
+        "conditional_new": true,
+        "old_size": 1,
+        "new_size": 1,
+        "phrase": "Bizim → duyurumuz",
+        "owner_available": true,
+        "head_available": true,
+        "stage": "retained_single"
+      },
+      {
+        "case": "G19",
+        "kind": "cross",
+        "text": "Bizim suç duyurunuz.",
+        "positive": false,
+        "slot": [
+          0,
+          2
+        ],
+        "gate": "no_link",
+        "active": false,
+        "old": false,
+        "new": false,
+        "conditional_old": false,
+        "conditional_new": false,
+        "old_size": 0,
+        "new_size": 0,
+        "phrase": "Bizim → duyurunuz",
+        "owner_available": true,
+        "head_available": true,
+        "stage": "no_link"
+      },
+      {
+        "case": "G20",
+        "kind": "cross",
+        "text": "Sizin suç duyurum.",
+        "positive": false,
+        "slot": [
+          0,
+          2
+        ],
+        "gate": "no_link",
+        "active": false,
+        "old": false,
+        "new": false,
+        "conditional_old": false,
+        "conditional_new": false,
+        "old_size": 0,
+        "new_size": 0,
+        "phrase": "Sizin → duyurum",
+        "owner_available": true,
+        "head_available": true,
+        "stage": "no_link"
+      },
+      {
+        "case": "G21",
+        "kind": "cross",
+        "text": "Sizin suç duyurun.",
+        "positive": false,
+        "slot": [
+          0,
+          2
+        ],
+        "gate": "no_link",
+        "active": false,
+        "old": false,
+        "new": false,
+        "conditional_old": false,
+        "conditional_new": false,
+        "old_size": 0,
+        "new_size": 0,
+        "phrase": "Sizin → duyurun",
+        "owner_available": true,
+        "head_available": true,
+        "stage": "no_link"
+      },
+      {
+        "case": "G22",
+        "kind": "cross",
+        "text": "Sizin suç duyurusu.",
+        "positive": false,
+        "slot": [
+          0,
+          2
+        ],
+        "gate": "no_link",
+        "active": false,
+        "old": false,
+        "new": false,
+        "conditional_old": false,
+        "conditional_new": false,
+        "old_size": 0,
+        "new_size": 0,
+        "phrase": "Sizin → duyurusu",
+        "owner_available": true,
+        "head_available": true,
+        "stage": "no_link"
+      },
+      {
+        "case": "G23",
+        "kind": "cross",
+        "text": "Sizin suç duyurumuz.",
+        "positive": false,
+        "slot": [
+          0,
+          2
+        ],
+        "gate": "no_link",
+        "active": false,
+        "old": false,
+        "new": false,
+        "conditional_old": false,
+        "conditional_new": false,
+        "old_size": 0,
+        "new_size": 0,
+        "phrase": "Sizin → duyurumuz",
+        "owner_available": true,
+        "head_available": true,
+        "stage": "no_link"
+      },
+      {
+        "case": "G24",
+        "kind": "same",
+        "text": "Sizin suç duyurunuz.",
+        "positive": true,
+        "slot": [
+          0,
+          2
+        ],
+        "gate": "hypothesis",
+        "active": false,
+        "old": true,
+        "new": true,
+        "conditional_old": true,
+        "conditional_new": true,
+        "old_size": 1,
+        "new_size": 1,
+        "phrase": "Sizin → duyurunuz",
+        "owner_available": true,
+        "head_available": true,
+        "stage": "retained_single"
+      },
+      {
+        "case": "G25",
+        "kind": "transfer",
+        "text": "Benim evim güzel.",
+        "positive": true,
+        "slot": [
+          0,
+          1
+        ],
+        "gate": "hypothesis",
+        "active": false,
+        "old": true,
+        "new": true,
+        "conditional_old": true,
+        "conditional_new": true,
+        "old_size": 1,
+        "new_size": 1,
+        "phrase": "Benim → evim",
+        "owner_available": true,
+        "head_available": true,
+        "stage": "retained_single"
+      },
+      {
+        "case": "G26",
+        "kind": "transfer",
+        "text": "Senin evin güzel.",
+        "positive": true,
+        "slot": [
+          0,
+          1
+        ],
+        "gate": "hypothesis",
+        "active": false,
+        "old": true,
+        "new": true,
+        "conditional_old": true,
+        "conditional_new": true,
+        "old_size": 1,
+        "new_size": 1,
+        "phrase": "Senin → evin",
+        "owner_available": true,
+        "head_available": true,
+        "stage": "retained_single"
+      },
+      {
+        "case": "G27",
+        "kind": "transfer",
+        "text": "Onun evi güzel.",
+        "positive": true,
+        "slot": [
+          0,
+          1
+        ],
+        "gate": "hypothesis",
+        "active": false,
+        "old": true,
+        "new": true,
+        "conditional_old": true,
+        "conditional_new": true,
+        "old_size": 4,
+        "new_size": 4,
+        "phrase": "Onun → evi",
+        "owner_available": true,
+        "head_available": true,
+        "stage": "retained_multiple"
+      },
+      {
+        "case": "G28",
+        "kind": "transfer",
+        "text": "Bizim evimiz güzel.",
+        "positive": true,
+        "slot": [
+          0,
+          1
+        ],
+        "gate": "hypothesis",
+        "active": false,
+        "old": true,
+        "new": true,
+        "conditional_old": true,
+        "conditional_new": true,
+        "old_size": 1,
+        "new_size": 1,
+        "phrase": "Bizim → evimiz",
+        "owner_available": true,
+        "head_available": true,
+        "stage": "retained_single"
+      },
+      {
+        "case": "G29",
+        "kind": "transfer",
+        "text": "Sizin eviniz güzel.",
+        "positive": true,
+        "slot": [
+          0,
+          1
+        ],
+        "gate": "hypothesis",
+        "active": false,
+        "old": true,
+        "new": true,
+        "conditional_old": true,
+        "conditional_new": true,
+        "old_size": 1,
+        "new_size": 1,
+        "phrase": "Sizin → eviniz",
+        "owner_available": true,
+        "head_available": true,
+        "stage": "retained_single"
+      },
+      {
+        "case": "G30",
+        "kind": "plural",
+        "text": "Onların evleri güzel.",
+        "positive": true,
+        "slot": [
+          0,
+          1
+        ],
+        "gate": "hypothesis",
+        "active": false,
+        "old": true,
+        "new": true,
+        "conditional_old": true,
+        "conditional_new": true,
+        "old_size": 4,
+        "new_size": 4,
+        "phrase": "Onların → evleri",
+        "owner_available": true,
+        "head_available": true,
+        "stage": "retained_multiple"
+      },
+      {
+        "case": "G31",
+        "kind": "plural",
+        "text": "Çocukların evleri güzel.",
+        "positive": true,
+        "slot": [
+          0,
+          1
+        ],
+        "gate": "hypothesis",
+        "active": false,
+        "old": true,
+        "new": true,
+        "conditional_old": true,
+        "conditional_new": true,
+        "old_size": 9,
+        "new_size": 9,
+        "phrase": "Çocukların → evleri",
+        "owner_available": true,
+        "head_available": true,
+        "stage": "retained_multiple"
+      },
+      {
+        "case": "G32",
+        "kind": "outer",
+        "text": "Benim evimi gördüm.",
+        "positive": true,
+        "slot": [
+          0,
+          1
+        ],
+        "gate": "hypothesis",
+        "active": false,
+        "old": true,
+        "new": true,
+        "conditional_old": true,
+        "conditional_new": true,
+        "old_size": 1,
+        "new_size": 1,
+        "phrase": "Benim → evimi",
+        "owner_available": true,
+        "head_available": true,
+        "stage": "retained_single"
+      },
+      {
+        "case": "G33",
+        "kind": "outer",
+        "text": "Senin evini gördüm.",
+        "positive": true,
+        "slot": [
+          0,
+          1
+        ],
+        "gate": "hypothesis",
+        "active": false,
+        "old": true,
+        "new": true,
+        "conditional_old": true,
+        "conditional_new": true,
+        "old_size": 5,
+        "new_size": 5,
+        "phrase": "Senin → evini",
+        "owner_available": true,
+        "head_available": true,
+        "stage": "retained_multiple"
+      },
+      {
+        "case": "G34",
+        "kind": "outer",
+        "text": "Onun evini gördüm.",
+        "positive": true,
+        "slot": [
+          0,
+          1
+        ],
+        "gate": "hypothesis",
+        "active": false,
+        "old": true,
+        "new": true,
+        "conditional_old": true,
+        "conditional_new": true,
+        "old_size": 8,
+        "new_size": 8,
+        "phrase": "Onun → evini",
+        "owner_available": true,
+        "head_available": true,
+        "stage": "retained_multiple"
+      },
+      {
+        "case": "G35",
+        "kind": "outer",
+        "text": "Bizim evimizi gördüm.",
+        "positive": true,
+        "slot": [
+          0,
+          1
+        ],
+        "gate": "hypothesis",
+        "active": false,
+        "old": true,
+        "new": true,
+        "conditional_old": true,
+        "conditional_new": true,
+        "old_size": 1,
+        "new_size": 1,
+        "phrase": "Bizim → evimizi",
+        "owner_available": true,
+        "head_available": true,
+        "stage": "retained_single"
+      },
+      {
+        "case": "G36",
+        "kind": "outer",
+        "text": "Sizin evinizi gördüm.",
+        "positive": true,
+        "slot": [
+          0,
+          1
+        ],
+        "gate": "supported",
+        "active": false,
+        "old": true,
+        "new": true,
+        "conditional_old": true,
+        "conditional_new": true,
+        "old_size": 1,
+        "new_size": 1,
+        "phrase": "Sizin → evinizi",
+        "owner_available": true,
+        "head_available": true,
+        "stage": "retained_single"
+      },
+      {
+        "case": "G37",
+        "kind": "object",
+        "text": "Onun için evi aldım.",
+        "positive": false,
+        "slot": [
+          0,
+          2
+        ],
+        "gate": "blocked",
+        "active": false,
+        "old": false,
+        "new": false,
+        "conditional_old": false,
+        "conditional_new": false,
+        "old_size": 0,
+        "new_size": 0,
+        "phrase": "Onun → evi",
+        "owner_available": true,
+        "head_available": true,
+        "stage": "scope"
+      },
+      {
+        "case": "G38",
+        "kind": "object",
+        "text": "Benim için kapıyı açtı.",
+        "positive": false,
+        "slot": [
+          0,
+          2
+        ],
+        "gate": "no_link",
+        "active": false,
+        "old": false,
+        "new": false,
+        "conditional_old": false,
+        "conditional_new": false,
+        "old_size": 0,
+        "new_size": 0,
+        "phrase": "Benim → kapıyı",
+        "owner_available": true,
+        "head_available": true,
+        "stage": "no_link"
+      },
+      {
+        "case": "G39",
+        "kind": "object",
+        "text": "Senin için kitabı getirdim.",
+        "positive": false,
+        "slot": [
+          0,
+          2
+        ],
+        "gate": "blocked",
+        "active": false,
+        "old": false,
+        "new": false,
+        "conditional_old": false,
+        "conditional_new": false,
+        "old_size": 0,
+        "new_size": 0,
+        "phrase": "Senin → kitabı",
+        "owner_available": true,
+        "head_available": true,
+        "stage": "scope"
+      },
+      {
+        "case": "G40",
+        "kind": "boundary",
+        "text": "Benim değil, evim güzel.",
+        "positive": false,
+        "slot": [
+          0,
+          2
+        ],
+        "gate": "no_link",
+        "active": false,
+        "old": false,
+        "new": false,
+        "conditional_old": false,
+        "conditional_new": false,
+        "old_size": 0,
+        "new_size": 0,
+        "phrase": "Benim → evim",
+        "owner_available": true,
+        "head_available": true,
+        "stage": "no_link"
+      }
+    ],
+    "totals": {
+      "open": 3532,
+      "source_present": 3404,
+      "multiple": 2605,
+      "empty": 1,
+      "same": 3522,
+      "source_pair": 2779,
+      "source_outside_pair": 625,
+      "lost_old": 11,
+      "lost_new": 1,
+      "person_loss_old": 11,
+      "person_loss_new": 1,
+      "old_kept": 2768,
+      "new_kept": 2778,
+      "regression": 0,
+      "active": 184,
+      "active_source_present": 177,
+      "changed": 10,
+      "added_pairs": 10,
+      "changed_multiple": 0,
+      "recovered": 10,
+      "extra_nonref": 0,
+      "risk_link": 0,
+      "candidate_gap": 117,
+      "active_candidate_gap": 6,
+      "unscored": 11,
+      "active_unscored": 1,
+      "all": 18376,
+      "unique_open": 3491,
+      "unique_active": 183,
+      "unique_changed": 10
+    },
+    "states": {
+      "hypothesis": 3526,
+      "blocked": 14738,
+      "defer": 106,
+      "supported": 6
+    },
+    "people": {
+      "POSS_1_SING": {
+        "source": 9,
+        "pair": 9,
+        "old": 0,
+        "new": 8,
+        "added_pairs": 8
+      },
+      "POSS_2_SING": {
+        "source": 2,
+        "pair": 2,
+        "old": 0,
+        "new": 2,
+        "added_pairs": 2
+      },
+      "POSS_3_SING": {
+        "source": 166,
+        "pair": 150,
+        "old": 150,
+        "new": 150
+      },
+      "POSS_1_PLUR": {},
+      "POSS_2_PLUR": {},
+      "POSS_3_PLUR": {},
+      "OTHER": {}
+    },
+    "pilot": {
+      "found": 22,
+      "old": 22,
+      "new": 22,
+      "expected": 22,
+      "missing": 0
+    },
+    "controls": {
+      "spelling": 3,
+      "no_native_path": 52
+    },
+    "agent_draft": true,
+    "training_applied": false,
+    "calibration_applied": false,
+    "sealed_test_used": false,
+    "applied": false,
+    "production_changed": false
+  },
+  "active_subset": {
+    "n": 184,
+    "source_present": 177,
+    "source_pair": 161,
+    "by_person": {
+      "POSS_1_SING": 9,
+      "POSS_3_SING": 150,
+      "POSS_2_SING": 2
+    },
+    "old": 150,
+    "new": 160
+  },
+  "recovered": [
+    {
+      "addresses": [
+        "1.1.252/0",
+        "1.1.252/3"
+      ],
+      "raw": [
+        "Benim",
+        "teorim"
+      ],
+      "source": [
+        "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+        "[\"teori\",\"NOUN\",[[\"POSS_1_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "source_status": [
+        "multiple",
+        "unique"
+      ],
+      "state": "hypothesis",
+      "before_person": [
+        [
+          "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"teori\",\"NOUN\",[[\"POSS_1_SING\",\"-\"]],\"NOUN\"]"
+        ]
+      ],
+      "old": [],
+      "new": [
+        [
+          "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"teori\",\"NOUN\",[[\"POSS_1_SING\",\"-\"]],\"NOUN\"]"
+        ]
+      ]
+    },
+    {
+      "addresses": [
+        "1.9.70/1",
+        "1.9.70/2"
+      ],
+      "raw": [
+        "benim",
+        "annem"
+      ],
+      "source": [
+        "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+        "[\"anne\",\"NOUN\",[[\"POSS_1_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "source_status": [
+        "multiple",
+        "unique"
+      ],
+      "state": "hypothesis",
+      "before_person": [
+        [
+          "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"anne\",\"NOUN\",[[\"POSS_1_SING\",\"-\"]],\"NOUN\"]"
+        ]
+      ],
+      "old": [],
+      "new": [
+        [
+          "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"anne\",\"NOUN\",[[\"POSS_1_SING\",\"-\"]],\"NOUN\"]"
+        ]
+      ]
+    },
+    {
+      "addresses": [
+        "1.9.196/0",
+        "1.9.196/1"
+      ],
+      "raw": [
+        "Senin",
+        "annen"
+      ],
+      "source": [
+        "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+        "[\"anne\",\"NOUN\",[[\"POSS_2_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "source_status": [
+        "multiple",
+        "unique"
+      ],
+      "state": "hypothesis",
+      "before_person": [
+        [
+          "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"anne\",\"NOUN\",[[\"POSS_2_SING\",\"-\"]],\"NOUN\"]"
+        ]
+      ],
+      "old": [],
+      "new": [
+        [
+          "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"anne\",\"NOUN\",[[\"POSS_2_SING\",\"-\"]],\"NOUN\"]"
+        ]
+      ]
+    },
+    {
+      "addresses": [
+        "1.15.630/20",
+        "1.15.630/22"
+      ],
+      "raw": [
+        "benim",
+        "oğlum"
+      ],
+      "source": [
+        "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+        "[\"oğul\",\"NOUN\",[[\"POSS_1_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "source_status": [
+        "multiple",
+        "unique"
+      ],
+      "state": "hypothesis",
+      "before_person": [
+        [
+          "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"oğul\",\"NOUN\",[[\"POSS_1_SING\",\"-\"]],\"NOUN\"]"
+        ]
+      ],
+      "old": [],
+      "new": [
+        [
+          "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"oğul\",\"NOUN\",[[\"POSS_1_SING\",\"-\"]],\"NOUN\"]"
+        ]
+      ]
+    },
+    {
+      "addresses": [
+        "3.79.52/6",
+        "3.79.52/7"
+      ],
+      "raw": [
+        "Senin",
+        "kafan"
+      ],
+      "source": [
+        "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+        "[\"kafa\",\"NOUN\",[[\"POSS_2_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "source_status": [
+        "multiple",
+        "unique"
+      ],
+      "state": "hypothesis",
+      "before_person": [
+        [
+          "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"kafa\",\"NOUN\",[[\"POSS_2_SING\",\"-\"]],\"NOUN\"]"
+        ]
+      ],
+      "old": [],
+      "new": [
+        [
+          "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"kafa\",\"NOUN\",[[\"POSS_2_SING\",\"-\"]],\"NOUN\"]"
+        ]
+      ]
+    },
+    {
+      "addresses": [
+        "3.133.34/1",
+        "3.133.34/2"
+      ],
+      "raw": [
+        "benim",
+        "korkum"
+      ],
+      "source": [
+        "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+        "[\"korku\",\"NOUN\",[[\"POSS_1_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "source_status": [
+        "multiple",
+        "unique"
+      ],
+      "state": "hypothesis",
+      "before_person": [
+        [
+          "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"korku\",\"NOUN\",[[\"POSS_1_SING\",\"-\"]],\"NOUN\"]"
+        ]
+      ],
+      "old": [],
+      "new": [
+        [
+          "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"korku\",\"NOUN\",[[\"POSS_1_SING\",\"-\"]],\"NOUN\"]"
+        ]
+      ]
+    },
+    {
+      "addresses": [
+        "3.133.37/0",
+        "3.133.37/2"
+      ],
+      "raw": [
+        "Benim",
+        "korkum"
+      ],
+      "source": [
+        "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+        "[\"korku\",\"NOUN\",[[\"POSS_1_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "source_status": [
+        "multiple",
+        "unique"
+      ],
+      "state": "hypothesis",
+      "before_person": [
+        [
+          "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"korku\",\"NOUN\",[[\"POSS_1_SING\",\"-\"]],\"NOUN\"]"
+        ]
+      ],
+      "old": [],
+      "new": [
+        [
+          "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"korku\",\"NOUN\",[[\"POSS_1_SING\",\"-\"]],\"NOUN\"]"
+        ]
+      ]
+    },
+    {
+      "addresses": [
+        "3.138.30/9",
+        "3.138.30/10"
+      ],
+      "raw": [
+        "benim",
+        "oğlum"
+      ],
+      "source": [
+        "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+        "[\"oğul\",\"NOUN\",[[\"POSS_1_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "source_status": [
+        "multiple",
+        "unique"
+      ],
+      "state": "hypothesis",
+      "before_person": [
+        [
+          "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"oğul\",\"NOUN\",[[\"POSS_1_SING\",\"-\"]],\"NOUN\"]"
+        ]
+      ],
+      "old": [],
+      "new": [
+        [
+          "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"oğul\",\"NOUN\",[[\"POSS_1_SING\",\"-\"]],\"NOUN\"]"
+        ]
+      ]
+    },
+    {
+      "addresses": [
+        "3.198.51/0",
+        "3.198.51/2"
+      ],
+      "raw": [
+        "Benim",
+        "makinem"
+      ],
+      "source": [
+        "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+        "[\"makine\",\"NOUN\",[[\"POSS_1_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "source_status": [
+        "multiple",
+        "unique"
+      ],
+      "state": "hypothesis",
+      "before_person": [
+        [
+          "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"makine\",\"NOUN\",[[\"POSS_1_SING\",\"-\"]],\"NOUN\"]"
+        ]
+      ],
+      "old": [],
+      "new": [
+        [
+          "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"makine\",\"NOUN\",[[\"POSS_1_SING\",\"-\"]],\"NOUN\"]"
+        ]
+      ]
+    },
+    {
+      "addresses": [
+        "3.294.49/2",
+        "3.294.49/5"
+      ],
+      "raw": [
+        "benim",
+        "maskem"
+      ],
+      "source": [
+        "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+        "[\"maske\",\"NOUN\",[[\"POSS_1_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "source_status": [
+        "multiple",
+        "unique"
+      ],
+      "state": "hypothesis",
+      "before_person": [
+        [
+          "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"maske\",\"NOUN\",[[\"POSS_1_SING\",\"-\"]],\"NOUN\"]"
+        ]
+      ],
+      "old": [],
+      "new": [
+        [
+          "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"maske\",\"NOUN\",[[\"POSS_1_SING\",\"-\"]],\"NOUN\"]"
+        ]
+      ]
+    }
+  ],
+  "residual": {
+    "addresses": [
+      "1.2.401/8",
+      "1.2.401/9"
+    ],
+    "raw": [
+      "benim",
+      "Zina'm"
+    ],
+    "source": [
+      "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+      "[\"zina\",\"PROPN\",[[\"POSS_1_SING\",\"-\"]],\"PROPN\"]"
+    ],
+    "source_status": [
+      "multiple",
+      "unique"
+    ],
+    "state": "hypothesis",
+    "before_person": [
+      [
+        "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+        "[\"zina\",\"PROPN\",[[\"POSS_1_SING\",\"-\"]],\"PROPN\"]"
+      ]
+    ],
+    "old": [],
+    "new": []
+  },
+  "proper_noun_controls": [
+    {
+      "addresses": [
+        "1.2.401/8",
+        "1.2.401/9"
+      ],
+      "raw": [
+        "benim",
+        "Zina'm"
+      ],
+      "source": [
+        "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+        "[\"zina\",\"PROPN\",[[\"POSS_1_SING\",\"-\"]],\"PROPN\"]"
+      ],
+      "source_status": [
+        "multiple",
+        "unique"
+      ],
+      "state": "hypothesis",
+      "before_person": [
+        [
+          "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"zina\",\"PROPN\",[[\"POSS_1_SING\",\"-\"]],\"PROPN\"]"
+        ]
+      ],
+      "old": [],
+      "new": []
+    },
+    {
+      "addresses": [
+        "2.1.3042/4",
+        "2.1.3042/5"
+      ],
+      "raw": [
+        "kişinin",
+        "Soyadı"
+      ],
+      "source": [
+        "[\"kişi\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"soyad\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "source_status": [
+        "multiple",
+        "root_gap"
+      ],
+      "state": "hypothesis",
+      "before_person": [
+        [
+          "[\"kişi\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"soyadı\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ],
+        [
+          "[\"kişi\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"soyadı\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+        ],
+        [
+          "[\"kişi\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"soyadı\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ],
+        [
+          "[\"kişi\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"soyadı\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+        ]
+      ],
+      "old": [
+        [
+          "[\"kişi\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"soyadı\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ],
+        [
+          "[\"kişi\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"soyadı\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+        ],
+        [
+          "[\"kişi\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"soyadı\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ],
+        [
+          "[\"kişi\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"soyadı\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+        ]
+      ],
+      "new": [
+        [
+          "[\"kişi\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"soyadı\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ],
+        [
+          "[\"kişi\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"soyadı\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+        ],
+        [
+          "[\"kişi\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"soyadı\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ],
+        [
+          "[\"kişi\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"soyadı\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+        ]
+      ]
+    },
+    {
+      "addresses": [
+        "3.8.27/4",
+        "3.8.27/5"
+      ],
+      "raw": [
+        "Turizmin",
+        "BM'si"
+      ],
+      "source": [
+        "[\"turizm\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"bm\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+      ],
+      "source_status": [
+        "multiple",
+        "unique"
+      ],
+      "state": "hypothesis",
+      "before_person": [
+        [
+          "[\"turizm\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"bm\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+        ]
+      ],
+      "old": [
+        [
+          "[\"turizm\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"bm\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+        ]
+      ],
+      "new": [
+        [
+          "[\"turizm\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"bm\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+        ]
+      ]
+    },
+    {
+      "addresses": [
+        "3.109.41/7",
+        "3.109.41/8"
+      ],
+      "raw": [
+        "dönemin",
+        "Cumhurbaşkanı"
+      ],
+      "source": [
+        "[\"dönem\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"cumhurbaşkanı\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "source_status": [
+        "multiple",
+        "multiple"
+      ],
+      "state": "hypothesis",
+      "before_person": [
+        [
+          "[\"dönem\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"cumhurbaşkanı\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ],
+        [
+          "[\"dönem\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"cumhurbaşkanı\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+        ]
+      ],
+      "old": [
+        [
+          "[\"dönem\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"cumhurbaşkanı\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ],
+        [
+          "[\"dönem\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"cumhurbaşkanı\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+        ]
+      ],
+      "new": [
+        [
+          "[\"dönem\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"cumhurbaşkanı\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ],
+        [
+          "[\"dönem\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"cumhurbaşkanı\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+        ]
+      ]
+    },
+    {
+      "addresses": [
+        "3.274.1/1",
+        "3.274.1/3"
+      ],
+      "raw": [
+        "Ali'nin",
+        "Nadya'sı"
+      ],
+      "source": [
+        "[\"ali\",\"PROPN\",[[\"CASE_GEN\",\"-\"]],\"PROPN\"]",
+        "[\"nadya\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+      ],
+      "source_status": [
+        "multiple",
+        "unique"
+      ],
+      "state": "hypothesis",
+      "before_person": [
+        [
+          "[\"ali\",\"PROPN\",[[\"CASE_GEN\",\"-\"]],\"PROPN\"]",
+          "[\"nadya\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+        ],
+        [
+          "[\"ali\",\"PROPN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"PROPN\"]",
+          "[\"nadya\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+        ]
+      ],
+      "old": [
+        [
+          "[\"ali\",\"PROPN\",[[\"CASE_GEN\",\"-\"]],\"PROPN\"]",
+          "[\"nadya\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+        ],
+        [
+          "[\"ali\",\"PROPN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"PROPN\"]",
+          "[\"nadya\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+        ]
+      ],
+      "new": [
+        [
+          "[\"ali\",\"PROPN\",[[\"CASE_GEN\",\"-\"]],\"PROPN\"]",
+          "[\"nadya\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+        ],
+        [
+          "[\"ali\",\"PROPN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"PROPN\"]",
+          "[\"nadya\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+        ]
+      ]
+    }
+  ],
+  "prior_risks": {
+    "G02": [
+      {
+        "i": 0,
+        "j": 2,
+        "gate": "hypothesis",
+        "rf": "hypothesis",
+        "scope": [],
+        "original": [
+          [
+            "[\"ben\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"duyuru\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+          ]
+        ],
+        "trial": {
+          "state": "hypothesis",
+          "active": true,
+          "reason": "k04_2",
+          "signals": [
+            "tamlayan_cozuldu",
+            "hedef_tamlanan",
+            "dis_hal_yok"
+          ],
+          "pairs": [
+            [
+              "[\"ben\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+              "[\"duyuru\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+            ]
+          ],
+          "old": [
+            [
+              "[\"ben\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+              "[\"duyuru\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+            ]
+          ],
+          "new": [
+            [
+              "[\"ben\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+              "[\"duyuru\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+            ]
+          ],
+          "old_people": [
+            "POSS_3_SING"
+          ],
+          "new_people": [
+            "POSS_3_SING"
+          ],
+          "applied": false,
+          "before_person": [
+            [
+              "[\"ben\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+              "[\"duyuru\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+            ]
+          ],
+          "old_status": "draft_only",
+          "old_reasons": []
+        }
+      }
+    ],
+    "G07": [
+      {
+        "i": 0,
+        "j": 2,
+        "gate": "hypothesis",
+        "rf": "hypothesis",
+        "scope": [],
+        "original": [
+          [
+            "[\"se\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"duyuru\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"se\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"duyuru\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+          ]
+        ],
+        "trial": {
+          "state": "hypothesis",
+          "active": true,
+          "reason": "k04_2",
+          "signals": [
+            "tamlayan_cozuldu",
+            "hedef_tamlanan",
+            "dis_hal_yok"
+          ],
+          "pairs": [
+            [
+              "[\"se\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+              "[\"duyuru\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+            ],
+            [
+              "[\"se\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+              "[\"duyuru\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+            ]
+          ],
+          "old": [
+            [
+              "[\"se\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+              "[\"duyuru\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+            ],
+            [
+              "[\"se\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+              "[\"duyuru\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+            ]
+          ],
+          "new": [
+            [
+              "[\"se\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+              "[\"duyuru\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+            ],
+            [
+              "[\"se\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+              "[\"duyuru\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+            ]
+          ],
+          "old_people": [
+            "POSS_3_SING"
+          ],
+          "new_people": [
+            "POSS_3_SING"
+          ],
+          "applied": false,
+          "before_person": [
+            [
+              "[\"se\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+              "[\"duyuru\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+            ],
+            [
+              "[\"se\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+              "[\"duyuru\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+            ]
+          ],
+          "old_status": "draft_only",
+          "old_reasons": []
+        }
+      }
+    ],
+    "G17": [
+      {
+        "i": 0,
+        "j": 2,
+        "gate": "hypothesis",
+        "rf": "hypothesis",
+        "scope": [],
+        "original": [
+          [
+            "[\"biz\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"duyuru\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+          ]
+        ],
+        "trial": {
+          "state": "hypothesis",
+          "active": true,
+          "reason": "k04_2",
+          "signals": [
+            "tamlayan_cozuldu",
+            "hedef_tamlanan",
+            "dis_hal_yok"
+          ],
+          "pairs": [
+            [
+              "[\"biz\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+              "[\"duyuru\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+            ]
+          ],
+          "old": [
+            [
+              "[\"biz\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+              "[\"duyuru\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+            ]
+          ],
+          "new": [
+            [
+              "[\"biz\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+              "[\"duyuru\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+            ]
+          ],
+          "old_people": [
+            "POSS_3_SING"
+          ],
+          "new_people": [
+            "POSS_3_SING"
+          ],
+          "applied": false,
+          "before_person": [
+            [
+              "[\"biz\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+              "[\"duyuru\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+            ]
+          ],
+          "old_status": "draft_only",
+          "old_reasons": []
+        }
+      }
+    ]
+  },
+  "natural_risk": {
+    "addresses": [
+      "3.92.46/0",
+      "3.92.46/2"
+    ],
+    "raw": [
+      "Benim",
+      "Büyükelçisi"
+    ],
+    "source": [
+      "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+      "[\"büyükelçi\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+    ],
+    "source_status": [
+      "multiple",
+      "unique"
+    ],
+    "state": "hypothesis",
+    "before_person": [
+      [
+        "[\"ben\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"büyükelçi\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ]
+    ],
+    "old": [
+      [
+        "[\"ben\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"büyükelçi\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ]
+    ],
+    "new": [
+      [
+        "[\"ben\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"büyükelçi\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ]
+    ]
+  },
+  "branch": "K04.2",
+  "decision": "partial",
+  "next": "P440"
+}

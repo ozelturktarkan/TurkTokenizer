@@ -1,0 +1,240 @@
+{
+  "phase": "P560",
+  "kind": "review_only",
+  "status": "PLANNED",
+  "experiment_started": false,
+  "training_authorized": false,
+  "calibration_authorized": false,
+  "auto_start": false,
+  "auto_promote": false,
+  "sealed_test_used": false,
+  "contract": {
+    "stable": "P21",
+    "a1": "frozen",
+    "runtime": "a23.runtime.Tokenizer",
+    "inner_historical_only": "P543 A",
+    "end_to_end_reference": "P185 with own A2",
+    "bpe": "frozen",
+    "target": "P21_UNCHANGED",
+    "new_gate_per_scorer": true
+  },
+  "roles": {
+    "assignment": "belge_rolleri.tsv",
+    "initial_filter": "P558/a3_dizin.tsv.gz draft_fit=1, plus separately indexed P17 helper draft_fit=1",
+    "stop_document_order": "SHA256(UTF8('P560-v1/'+document)), ascending, 1 from prefix 1. and 16 from prefix 3. Skip cross-document signature, old, folded, or P17 overlap.",
+    "a2_folds": "Sort fit documents by descending known prepool count then ascending document. Assign to least loaded fold, ties lowest fold ID.",
+    "a2_outside_policy": "separate audit by role, never fit; unresolved eligible threshold accepts included in denominator, not in numerator",
+    "never_refit_on_stop": true
+  },
+  "a3": {
+    "arms": {
+      "A": {
+        "features": "P21 split",
+        "dimensions": 1048576
+      },
+      "B": {
+        "features": "P21 split plus four bounded contextual interactions",
+        "families": [
+          "VN_MA_NUMBER_PL_POSS",
+          "POSS_vs_CASE_ACC",
+          "PART_DIK_NOUN_vs_ADJ",
+          "PASSIVE_TAM_FUT_vs_PART_FUT"
+        ],
+        "columns": "fixed schema in OZELLIKLER.md, joint indicators only, context channel, zero for unmatched, no vocabulary learned on held data",
+        "extra_dimensions": 52,
+        "dimensions": 1048628,
+        "block_widths": [
+          15,
+          12,
+          10,
+          15
+        ]
+      }
+    },
+    "inputs": [
+      "words",
+      "index",
+      "keys"
+    ],
+    "outputs": [
+      "total",
+      "local",
+      "context"
+    ],
+    "forbidden": [
+      "gold_or_good_in_features",
+      "address",
+      "document",
+      "split_or_control_flag",
+      "selected_neighbor_parse",
+      "reference_links",
+      "full_search_flag",
+      "P185_decision",
+      "previous_model_weights"
+    ],
+    "natural_examples": 174247,
+    "natural_rows": 787621,
+    "helper_examples": 576,
+    "helper_rows": 1494,
+    "validation_examples": 10247,
+    "validation_rows": 44790,
+    "optimizer": "L-BFGS-B",
+    "init": "zeros_float64",
+    "objective": "mean_natural_CE + 0.02*mean_helper_CE + 1e-6*dot(w,w)",
+    "paired": 0,
+    "maxiter": 250,
+    "maxfun": 500,
+    "ftol": 1e-9,
+    "gtol": 0.00001,
+    "maxcor": 10,
+    "export_dtype": "float32",
+    "threads": 1,
+    "sequential": true
+  },
+  "stop": {
+    "mode": "9/3_proposed",
+    "unit": "accepted_optimizer_iteration",
+    "validate_every": 5,
+    "validate_last_once": true,
+    "warm_start_validation": false,
+    "metric": "mean_over_documents_of_mean_natural_NLL",
+    "min_delta": 0.0001,
+    "min_delta_inclusive": true,
+    "patience": 9,
+    "joker_patience": 3,
+    "joker_conditions": [
+      "train_CE lower than previous evaluation",
+      "macro_val_NLL up by at least 0.0001 from previous evaluation",
+      "macro_val_NLL >= best + max(0.001,0.01*best)",
+      "at least 9 of 17 documents worse than at best by at least 0.0001"
+    ],
+    "new_best": "save atomic best and reset both",
+    "no_improvement": "increment normal, increment joker if all conditions else reset joker",
+    "priority": [
+      "invalid_numeric_or_contract",
+      "new_best",
+      "joker",
+      "normal",
+      "optimizer_exit_or_budget"
+    ],
+    "restore": "best meaningful validated float32 weights, replay NLL before any gate fit",
+    "failure": "no gate or promotion on invalid run",
+    "metric_weights": "float32 archived copy",
+    "include_stop_in_gradients": false
+  },
+  "a2": {
+    "pairs": [
+      {
+        "arm": "A",
+        "gate": "A2-A",
+        "bind_to": "A3-A restored artifact"
+      },
+      {
+        "arm": "B",
+        "gate": "A2-B",
+        "bind_to": "A3-B restored artifact"
+      }
+    ],
+    "fit_prepool": 6165,
+    "threshold_prepool": 7024,
+    "assessment_prepool": 4989,
+    "outside_labels": {
+      "fit": 9,
+      "threshold": 32,
+      "assessment": 6
+    },
+    "gate": "P21 baseline logistic + anchored evidence residual, refitted from scratch",
+    "baseline_l2": 0.001,
+    "residual_l2": 0.01,
+    "maxiter_per_fit": 200,
+    "feature_counts": "a3_fit only, no held roles or P21 full frequencies",
+    "frequency_source": "natural draft training targets only",
+    "calibration": {
+      "folds": 5,
+      "split": "document",
+      "scores": "OOF logit of residual plus anchor",
+      "mapping": "sigmoid(a*z+b)",
+      "loss": "mean_binary_CE + 0.001*((a-1)^2+b^2)",
+      "a_min": 0.000001,
+      "initial": [
+        1,
+        0
+      ],
+      "maxiter": 200,
+      "refit_base_gate_on_all_fit": true
+    },
+    "threshold": {
+      "role": "a2_threshold",
+      "metric": "Wilson one-sided agreement lower bound",
+      "z": 1.6448536269514722,
+      "min_lower": 0.99,
+      "min_accepted": 300,
+      "min_docs": 5,
+      "ties": "keep together",
+      "selection": "largest admissible score prefix; midpoint to next, zero if all",
+      "if_none": "null threshold, no morphological acceptance, no promotion",
+      "risk_guarantee": false,
+      "unknown_policy": "eligible unresolved accepted: count only in denominator",
+      "pre_eligibility_audit": 7056
+    },
+    "assessment_pre_eligibility_audit": 4995
+  },
+  "evaluation": {
+    "a3": "exact canonical choice and NLL on 3347 screened assessment examples, full historical 7053 reported separately",
+    "a2": "paired source counts and Brier/reliability on resolved eligible labels, unknown separately; risk coverage on all roles reported separately",
+    "paired_bootstrap": {
+      "unit": "document",
+      "replicates": 2000,
+      "seed": 560,
+      "interval_percentiles": [
+        2.5,
+        97.5
+      ]
+    },
+    "regression": {
+      "known": 22,
+      "gains_subset": 17,
+      "controls": [
+        142,
+        146
+      ],
+      "panel": [
+        489,
+        515
+      ],
+      "stage": "separate, no aggregate claims",
+      "three_plural_seen_by_old_model_only": true
+    },
+    "checks": [
+      "roundtrip",
+      "candidate order",
+      "unchanged ID mapping and boundaries",
+      "paired scorer gate identity",
+      "wrong and unknown accepts",
+      "correct rejected",
+      "BPE and split counts",
+      "latency and length",
+      "new surfaces and new roots after resplit"
+    ],
+    "test": false
+  },
+  "budget": {
+    "mode": "planning_only",
+    "cpu_only": true,
+    "a3_fits": 2,
+    "fit_folds_per_arm": 5,
+    "a2_logistic_fits_total": 24,
+    "a2_sigmoid_fits_total": 2,
+    "max_val_evals_per_arm": 50,
+    "working_minutes_estimate": [
+      15,
+      30
+    ],
+    "reservation_minutes": 45,
+    "ram_gib_planning": 8,
+    "free_disk_gib_planning": 2,
+    "full_dev_web_replay_included": false,
+    "meter_first_stage": true,
+    "feature_storage_upper_values_per_candidate": 4
+  }
+}

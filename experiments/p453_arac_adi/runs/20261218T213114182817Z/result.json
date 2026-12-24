@@ -1,0 +1,3415 @@
+{
+  "phase": "P453",
+  "checks": [
+    "Koşullu dal yalnız fiil köklü",
+    "İki uyumlu fiil yolu",
+    "Hazır kök rakibi",
+    "Addan ve sıfattan yollar korunur",
+    "Uygulama yok",
+    "İki sözcüklü ad",
+    "Teknik dayanak izi",
+    "Sıfır geçiş yüzey ekini kaydırmaz",
+    "Dış hâl sınırın dışında",
+    "Belirtme anahtarda korunur",
+    "Kök yolu yok",
+    "Türetim var, fiil kökü yok",
+    "Sıfattan ad",
+    "İyelik eksik",
+    "Yanlış iyelik",
+    "Aynı yolda buluşma",
+    "Aday kümesi boş",
+    "Arama yarım",
+    "Ön ad yok",
+    "Küçük başlangıç",
+    "Küçük baş",
+    "Korunmuş aralık",
+    "Fiil niteleyen yerine geçmez",
+    "Üç sözcüklü ad",
+    "Noktalama öbeği keser",
+    "Biçimden tek başına anlam çıkmaz",
+    "Niteleyen kendi kendini desteklemez",
+    "Kişi işareti",
+    "Çelişkili bağlam",
+    "Noktalama sonrası ipucu",
+    "Bağlaç sonrası ipucu",
+    "Sağdaki fiil",
+    "Soldaki dayanak",
+    "Uzak dayanak",
+    "Türkçe harf",
+    "Ayrı 55 adres"
+  ],
+  "totals": {
+    "main": 37,
+    "main_unique": 36,
+    "controls": 49,
+    "separate": {
+      "empty": 47,
+      "root_gap": 2
+    },
+    "traces": 1220,
+    "records": 84,
+    "preserved": 37,
+    "segments": 37,
+    "span": 36,
+    "rivals": {
+      "addan": 37,
+      "sifattan": 37,
+      "ozel_addan": 37,
+      "ara_fiil": 9
+    },
+    "reasons": {
+      "teknik_kanit_yok": 13,
+      "arac_destegi": 24
+    },
+    "extra_form": 22,
+    "extra_context": 1,
+    "modes": {
+      "bicim": {
+        "total": 37,
+        "verdicts": {
+          "uyum": 37
+        },
+        "source": 37,
+        "unique": 28,
+        "other_paths": 10,
+        "multiple": 9
+      },
+      "ad": {
+        "total": 37,
+        "verdicts": {
+          "uyum": 36,
+          "sinir_farki": 1
+        },
+        "source": 37,
+        "unique": 27,
+        "other_paths": 10,
+        "multiple": 9
+      },
+      "baglam": {
+        "total": 37,
+        "verdicts": {
+          "ertele": 13,
+          "uyum": 23,
+          "sinir_farki": 1
+        },
+        "source": 24,
+        "unique": 16,
+        "other_paths": 7,
+        "multiple": 7
+      }
+    }
+  },
+  "rows": [
+    {
+      "position": "2.1.2102/3",
+      "phase": "P409",
+      "status": "multiple",
+      "signature": "6b9d945e050823aedd8a16f2dcc7d0e65ab75af19f3427e5ed1126087cb0ffbd",
+      "raw": "Düzenleyicisi",
+      "name": "Grup İlkesi Nesne Düzenleyicisi",
+      "observed": "Grup İlkesi Nesne Düzenleyicisi",
+      "span_ok": true,
+      "reason": "teknik_kanit_yok",
+      "candidates": 10,
+      "source_present": true,
+      "ready_tail": [],
+      "segments_match": true,
+      "rivals": {
+        "[\"düzenle\",\"VERB\",[[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"düzen\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"düzen\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"düzen\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "ozel_addan",
+        "[\"düzen\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "addan",
+        "[\"düz\",\"VERB\",[[\"PART_AN\",\"ADJ\"],[\"A_MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "ara_fiil",
+        "[\"düz\",\"VERB\",[[\"PART_AN\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"düz\",\"VERB\",[[\"PART_AN\",\"ADJ\"],[\"A_MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"düz\",\"VERB\",[[\"PART_AN\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "ara_fiil"
+      },
+      "scores": {
+        "bicim": {
+          "n": 3,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false,
+          "others": 2
+        },
+        "ad": {
+          "n": 3,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false,
+          "others": 2
+        },
+        "baglam": {
+          "n": 0,
+          "source": false,
+          "verdict": "ertele",
+          "unique": false,
+          "others": 0
+        }
+      },
+      "cues": [],
+      "applied": false
+    },
+    {
+      "position": "2.1.1785/1",
+      "phase": "P313",
+      "status": "multiple",
+      "signature": "6af7260ed3084a61e26b26b7ffb27118282febcb33208991dd120db94f49764c",
+      "raw": "Görüntüleyicisi",
+      "name": "Olay Görüntüleyicisi",
+      "observed": "Olay Görüntüleyicisi",
+      "span_ok": true,
+      "reason": "arac_destegi",
+      "candidates": 8,
+      "source_present": true,
+      "ready_tail": [],
+      "segments_match": true,
+      "rivals": {
+        "[\"görüntüle\",\"VERB\",[[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"görüntü\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"görüntü\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"görüntü\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "ozel_addan",
+        "[\"görüntü\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "addan",
+        "[\"görün\",\"VERB\",[[\"VN_TI\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "ara_fiil",
+        "[\"görün\",\"VERB\",[[\"VN_TI\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan"
+      },
+      "scores": {
+        "bicim": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false,
+          "others": 1
+        },
+        "ad": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false,
+          "others": 1
+        },
+        "baglam": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false,
+          "others": 1
+        }
+      },
+      "cues": [
+        "bilgisayara"
+      ],
+      "applied": false
+    },
+    {
+      "position": "2.1.1809/1",
+      "phase": "P313",
+      "status": "multiple",
+      "signature": "ac19b1f034727c2745eefd079ad9dbc9bb1a1c42d916346ccd27bd7aef844ce9",
+      "raw": "Görüntüleyicisi",
+      "name": "Olay Görüntüleyicisi",
+      "observed": "Olay Görüntüleyicisi",
+      "span_ok": true,
+      "reason": "arac_destegi",
+      "candidates": 8,
+      "source_present": true,
+      "ready_tail": [],
+      "segments_match": true,
+      "rivals": {
+        "[\"görüntüle\",\"VERB\",[[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"görüntü\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"görüntü\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"görüntü\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "ozel_addan",
+        "[\"görüntü\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "addan",
+        "[\"görün\",\"VERB\",[[\"VN_TI\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "ara_fiil",
+        "[\"görün\",\"VERB\",[[\"VN_TI\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan"
+      },
+      "scores": {
+        "bicim": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false,
+          "others": 1
+        },
+        "ad": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false,
+          "others": 1
+        },
+        "baglam": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false,
+          "others": 1
+        }
+      },
+      "cues": [
+        "günlüklerdeki"
+      ],
+      "applied": false
+    },
+    {
+      "position": "2.1.1815/1",
+      "phase": "P313",
+      "status": "multiple",
+      "signature": "85e2f5c1e8e67ab7453cb393f888c775364b4ca27aff2df309e85157bd90c428",
+      "raw": "Görüntüleyicisi",
+      "name": "Olay Görüntüleyicisi",
+      "observed": "Olay Görüntüleyicisi",
+      "span_ok": true,
+      "reason": "arac_destegi",
+      "candidates": 8,
+      "source_present": true,
+      "ready_tail": [],
+      "segments_match": true,
+      "rivals": {
+        "[\"görüntüle\",\"VERB\",[[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"görüntü\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"görüntü\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"görüntü\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "ozel_addan",
+        "[\"görüntü\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "addan",
+        "[\"görün\",\"VERB\",[[\"VN_TI\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "ara_fiil",
+        "[\"görün\",\"VERB\",[[\"VN_TI\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan"
+      },
+      "scores": {
+        "bicim": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false,
+          "others": 1
+        },
+        "ad": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false,
+          "others": 1
+        },
+        "baglam": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false,
+          "others": 1
+        }
+      },
+      "cues": [
+        "görünümleri"
+      ],
+      "applied": false
+    },
+    {
+      "position": "2.1.1819/1",
+      "phase": "P313",
+      "status": "multiple",
+      "signature": "aa50e091573a6e64c953e78d958034446cdfcf04aef1f7399774763dd6fdc5af",
+      "raw": "Görüntüleyicisi",
+      "name": "Olay Görüntüleyicisi",
+      "observed": "Olay Görüntüleyicisi",
+      "span_ok": true,
+      "reason": "arac_destegi",
+      "candidates": 8,
+      "source_present": true,
+      "ready_tail": [],
+      "segments_match": true,
+      "rivals": {
+        "[\"görüntüle\",\"VERB\",[[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"görüntü\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"görüntü\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"görüntü\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "ozel_addan",
+        "[\"görüntü\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "addan",
+        "[\"görün\",\"VERB\",[[\"VN_TI\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "ara_fiil",
+        "[\"görün\",\"VERB\",[[\"VN_TI\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan"
+      },
+      "scores": {
+        "bicim": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false,
+          "others": 1
+        },
+        "ad": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false,
+          "others": 1
+        },
+        "baglam": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false,
+          "others": 1
+        }
+      },
+      "cues": [
+        "aracı"
+      ],
+      "applied": false
+    },
+    {
+      "position": "2.1.1823/1",
+      "phase": "P313",
+      "status": "multiple",
+      "signature": "bb1dbf8d0eb180ab6bef42310e394ba198cf8fbdf1c68ac4168bf0d4784ab8f2",
+      "raw": "Görüntüleyicisi",
+      "name": "Olay Görüntüleyicisi",
+      "observed": "Olay Görüntüleyicisi",
+      "span_ok": true,
+      "reason": "arac_destegi",
+      "candidates": 8,
+      "source_present": true,
+      "ready_tail": [],
+      "segments_match": true,
+      "rivals": {
+        "[\"görüntüle\",\"VERB\",[[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"görüntü\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"görüntü\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"görüntü\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "ozel_addan",
+        "[\"görüntü\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "addan",
+        "[\"görün\",\"VERB\",[[\"VN_TI\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "ara_fiil",
+        "[\"görün\",\"VERB\",[[\"VN_TI\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan"
+      },
+      "scores": {
+        "bicim": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false,
+          "others": 1
+        },
+        "ad": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false,
+          "others": 1
+        },
+        "baglam": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false,
+          "others": 1
+        }
+      },
+      "cues": [
+        "bilgisayardaki"
+      ],
+      "applied": false
+    },
+    {
+      "position": "2.1.1833/1",
+      "phase": "P313",
+      "status": "multiple",
+      "signature": "193f3cda86a4c6d02c211de1d8a51e2302c57b78722f2df61782d3c928af74e8",
+      "raw": "Görüntüleyicisi",
+      "name": "Olay Görüntüleyicisi",
+      "observed": "Olay Görüntüleyicisi",
+      "span_ok": true,
+      "reason": "teknik_kanit_yok",
+      "candidates": 8,
+      "source_present": true,
+      "ready_tail": [],
+      "segments_match": true,
+      "rivals": {
+        "[\"görüntüle\",\"VERB\",[[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"görüntü\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"görüntü\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"görüntü\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "ozel_addan",
+        "[\"görüntü\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "addan",
+        "[\"görün\",\"VERB\",[[\"VN_TI\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "ara_fiil",
+        "[\"görün\",\"VERB\",[[\"VN_TI\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan"
+      },
+      "scores": {
+        "bicim": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false,
+          "others": 1
+        },
+        "ad": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false,
+          "others": 1
+        },
+        "baglam": {
+          "n": 0,
+          "source": false,
+          "verdict": "ertele",
+          "unique": false,
+          "others": 0
+        }
+      },
+      "cues": [],
+      "applied": false
+    },
+    {
+      "position": "2.1.6636/3",
+      "phase": "P313",
+      "status": "multiple",
+      "signature": "6298bd10d352bc83d35c3b3d06b1c7dfc8e1b511023b45957215e5d6d3c6f605",
+      "raw": "Görüntüleyicisi",
+      "name": "Olay Görüntüleyicisi",
+      "observed": "Olay Görüntüleyicisi",
+      "span_ok": true,
+      "reason": "arac_destegi",
+      "candidates": 8,
+      "source_present": true,
+      "ready_tail": [],
+      "segments_match": true,
+      "rivals": {
+        "[\"görüntüle\",\"VERB\",[[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"görüntü\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"görüntü\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"görüntü\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "ozel_addan",
+        "[\"görüntü\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "addan",
+        "[\"görün\",\"VERB\",[[\"VN_TI\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "ara_fiil",
+        "[\"görün\",\"VERB\",[[\"VN_TI\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan"
+      },
+      "scores": {
+        "bicim": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false,
+          "others": 1
+        },
+        "ad": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false,
+          "others": 1
+        },
+        "baglam": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false,
+          "others": 1
+        }
+      },
+      "cues": [
+        "günlüğünü"
+      ],
+      "applied": false
+    },
+    {
+      "position": "2.1.5543/2",
+      "phase": "P313",
+      "status": "multiple",
+      "signature": "b41eefb08736bb116e77cc5d6e8c892637e9076973964a4a4b78665e8cb154ca",
+      "raw": "Görüntüleyicisi",
+      "name": "Kapanma Olayı Görüntüleyicisi",
+      "observed": "Kapanma Olayı Görüntüleyicisi",
+      "span_ok": true,
+      "reason": "arac_destegi",
+      "candidates": 8,
+      "source_present": true,
+      "ready_tail": [],
+      "segments_match": true,
+      "rivals": {
+        "[\"görüntüle\",\"VERB\",[[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"görüntü\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"görüntü\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"görüntü\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "ozel_addan",
+        "[\"görüntü\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "addan",
+        "[\"görün\",\"VERB\",[[\"VN_TI\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "ara_fiil",
+        "[\"görün\",\"VERB\",[[\"VN_TI\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan"
+      },
+      "scores": {
+        "bicim": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false,
+          "others": 1
+        },
+        "ad": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false,
+          "others": 1
+        },
+        "baglam": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false,
+          "others": 1
+        }
+      },
+      "cues": [
+        "verileri"
+      ],
+      "applied": false
+    },
+    {
+      "position": "2.1.2441/8",
+      "phase": "P314",
+      "status": "multiple",
+      "signature": "cf2836e0d5a1821b3d497b1bcf26bd6762a766ea7b55704d4c615c1e8ce17d71",
+      "raw": "İzleyicisi",
+      "name": "Kapanma Olayı İzleyicisi",
+      "observed": "Kapanma Olayı İzleyicisi",
+      "span_ok": true,
+      "reason": "teknik_kanit_yok",
+      "candidates": 6,
+      "source_present": true,
+      "ready_tail": [],
+      "segments_match": true,
+      "rivals": {
+        "[\"izle\",\"VERB\",[[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "ozel_addan",
+        "[\"iz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "addan"
+      },
+      "scores": {
+        "bicim": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        },
+        "ad": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        },
+        "baglam": {
+          "n": 0,
+          "source": false,
+          "verdict": "ertele",
+          "unique": false,
+          "others": 0
+        }
+      },
+      "cues": [],
+      "applied": false
+    },
+    {
+      "position": "2.1.5511/2",
+      "phase": "P314",
+      "status": "multiple",
+      "signature": "3e6e4a125be6834aa6819826dc30116633741a75052f6717999cdf08e0148623",
+      "raw": "İzleyicisi",
+      "name": "Kapanma Olayı İzleyicisi",
+      "observed": "Kapanma Olayı İzleyicisi",
+      "span_ok": true,
+      "reason": "teknik_kanit_yok",
+      "candidates": 6,
+      "source_present": true,
+      "ready_tail": [],
+      "segments_match": true,
+      "rivals": {
+        "[\"izle\",\"VERB\",[[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "ozel_addan",
+        "[\"iz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "addan"
+      },
+      "scores": {
+        "bicim": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        },
+        "ad": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        },
+        "baglam": {
+          "n": 0,
+          "source": false,
+          "verdict": "ertele",
+          "unique": false,
+          "others": 0
+        }
+      },
+      "cues": [],
+      "applied": false
+    },
+    {
+      "position": "2.1.5522/2",
+      "phase": "P314",
+      "status": "multiple",
+      "signature": "d76d4880fbe76c61a99660f47446ff929fde8ac92528520aeb3c31b3a73d40ef",
+      "raw": "İzleyicisi",
+      "name": "Kapanma Olayı İzleyicisi",
+      "observed": "Kapanma Olayı İzleyicisi",
+      "span_ok": true,
+      "reason": "teknik_kanit_yok",
+      "candidates": 6,
+      "source_present": true,
+      "ready_tail": [],
+      "segments_match": true,
+      "rivals": {
+        "[\"izle\",\"VERB\",[[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "ozel_addan",
+        "[\"iz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "addan"
+      },
+      "scores": {
+        "bicim": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        },
+        "ad": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        },
+        "baglam": {
+          "n": 0,
+          "source": false,
+          "verdict": "ertele",
+          "unique": false,
+          "others": 0
+        }
+      },
+      "cues": [],
+      "applied": false
+    },
+    {
+      "position": "2.1.5531/2",
+      "phase": "P314",
+      "status": "multiple",
+      "signature": "4cced83807350a19df1bf0fb2b3da81d94a15cfdbd51a7959a2fddc9a6648bdd",
+      "raw": "İzleyicisi",
+      "name": "Kapanma Olayı İzleyicisi",
+      "observed": "Kapanma Olayı İzleyicisi",
+      "span_ok": true,
+      "reason": "arac_destegi",
+      "candidates": 6,
+      "source_present": true,
+      "ready_tail": [],
+      "segments_match": true,
+      "rivals": {
+        "[\"izle\",\"VERB\",[[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "ozel_addan",
+        "[\"iz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "addan"
+      },
+      "scores": {
+        "bicim": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        },
+        "ad": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        },
+        "baglam": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        }
+      },
+      "cues": [
+        "bilgisayarı"
+      ],
+      "applied": false
+    },
+    {
+      "position": "2.1.5534/2",
+      "phase": "P314",
+      "status": "multiple",
+      "signature": "4894ef81af187acd6f6c1c6fd1df7f180c17292400245ef0e32c8b2b21d95fb8",
+      "raw": "İzleyicisi",
+      "name": "Kapanma Olayı İzleyicisi",
+      "observed": "Kapanma Olayı İzleyicisi",
+      "span_ok": true,
+      "reason": "teknik_kanit_yok",
+      "candidates": 6,
+      "source_present": true,
+      "ready_tail": [],
+      "segments_match": true,
+      "rivals": {
+        "[\"izle\",\"VERB\",[[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "ozel_addan",
+        "[\"iz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "addan"
+      },
+      "scores": {
+        "bicim": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        },
+        "ad": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        },
+        "baglam": {
+          "n": 0,
+          "source": false,
+          "verdict": "ertele",
+          "unique": false,
+          "others": 0
+        }
+      },
+      "cues": [],
+      "applied": false
+    },
+    {
+      "position": "2.1.5537/2",
+      "phase": "P314",
+      "status": "multiple",
+      "signature": "4cced83807350a19df1bf0fb2b3da81d94a15cfdbd51a7959a2fddc9a6648bdd",
+      "raw": "İzleyicisi",
+      "name": "Kapanma Olayı İzleyicisi",
+      "observed": "Kapanma Olayı İzleyicisi",
+      "span_ok": true,
+      "reason": "arac_destegi",
+      "candidates": 6,
+      "source_present": true,
+      "ready_tail": [],
+      "segments_match": true,
+      "rivals": {
+        "[\"izle\",\"VERB\",[[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "ozel_addan",
+        "[\"iz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "addan"
+      },
+      "scores": {
+        "bicim": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        },
+        "ad": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        },
+        "baglam": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        }
+      },
+      "cues": [
+        "bilgisayarı"
+      ],
+      "applied": false
+    },
+    {
+      "position": "2.1.5539/10",
+      "phase": "P314",
+      "status": "multiple",
+      "signature": "6e68b4ab3e8d260a4d161693f933f0195512c5ad7a3d1e543375117cd5b2bc14",
+      "raw": "İzleyicisi",
+      "name": "Kapanma Olayı İzleyicisi",
+      "observed": "Kapanma Olayı İzleyicisi",
+      "span_ok": true,
+      "reason": "arac_destegi",
+      "candidates": 6,
+      "source_present": true,
+      "ready_tail": [],
+      "segments_match": true,
+      "rivals": {
+        "[\"izle\",\"VERB\",[[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "ozel_addan",
+        "[\"iz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "addan"
+      },
+      "scores": {
+        "bicim": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        },
+        "ad": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        },
+        "baglam": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        }
+      },
+      "cues": [
+        "ayarları",
+        "bilgisayarda"
+      ],
+      "applied": false
+    },
+    {
+      "position": "2.1.5546/1",
+      "phase": "P314",
+      "status": "multiple",
+      "signature": "f773640a2d5427e9d9b20f320ec4a93555a6bf763df85b84c5b544fad3ba8f50",
+      "raw": "İzleyicisi",
+      "name": "Olay İzleyicisi",
+      "observed": "Olay İzleyicisi",
+      "span_ok": true,
+      "reason": "teknik_kanit_yok",
+      "candidates": 6,
+      "source_present": true,
+      "ready_tail": [],
+      "segments_match": true,
+      "rivals": {
+        "[\"izle\",\"VERB\",[[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "ozel_addan",
+        "[\"iz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "addan"
+      },
+      "scores": {
+        "bicim": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        },
+        "ad": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        },
+        "baglam": {
+          "n": 0,
+          "source": false,
+          "verdict": "ertele",
+          "unique": false,
+          "others": 0
+        }
+      },
+      "cues": [],
+      "applied": false
+    },
+    {
+      "position": "2.1.384/2",
+      "phase": "P315",
+      "status": "multiple",
+      "signature": "2885b171a489b10535b34816185b1bae97e8905bf4167ba0b5d147ff310a235d",
+      "raw": "İzleyicisi",
+      "name": "Performans İzleyicisi",
+      "observed": "Geçerli Performans İzleyicisi",
+      "span_ok": false,
+      "reason": "arac_destegi",
+      "candidates": 6,
+      "source_present": true,
+      "ready_tail": [],
+      "segments_match": true,
+      "rivals": {
+        "[\"izle\",\"VERB\",[[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "ozel_addan",
+        "[\"iz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "addan"
+      },
+      "scores": {
+        "bicim": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        },
+        "ad": {
+          "n": 1,
+          "source": true,
+          "verdict": "sinir_farki",
+          "unique": false,
+          "others": 0
+        },
+        "baglam": {
+          "n": 1,
+          "source": true,
+          "verdict": "sinir_farki",
+          "unique": false,
+          "others": 0
+        }
+      },
+      "cues": [
+        "Veri",
+        "görünümündeki",
+        "sayaçlardan"
+      ],
+      "applied": false
+    },
+    {
+      "position": "2.1.2464/1",
+      "phase": "P315",
+      "status": "multiple",
+      "signature": "33808dbf38b5da1a85953e2be3f8f4b6c44bde38d2b34caddb182ca64443f32f",
+      "raw": "İzleyicisini",
+      "name": "Performans İzleyicisi",
+      "observed": "Performans İzleyicisi",
+      "span_ok": true,
+      "reason": "teknik_kanit_yok",
+      "candidates": 6,
+      "source_present": true,
+      "ready_tail": [],
+      "segments_match": true,
+      "rivals": {
+        "[\"izle\",\"VERB\",[[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]": "addan",
+        "[\"iz\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]": "ozel_addan"
+      },
+      "scores": {
+        "bicim": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        },
+        "ad": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        },
+        "baglam": {
+          "n": 0,
+          "source": false,
+          "verdict": "ertele",
+          "unique": false,
+          "others": 0
+        }
+      },
+      "cues": [],
+      "applied": false
+    },
+    {
+      "position": "2.1.2596/22",
+      "phase": "P315",
+      "status": "multiple",
+      "signature": "7d5ae4106308a607a98b87f3dc9f0373ea6090c36c5613a02adcfd3b271d1acb",
+      "raw": "İzleyicisi",
+      "name": "Performans İzleyicisi",
+      "observed": "Performans İzleyicisi",
+      "span_ok": true,
+      "reason": "arac_destegi",
+      "candidates": 6,
+      "source_present": true,
+      "ready_tail": [],
+      "segments_match": true,
+      "rivals": {
+        "[\"izle\",\"VERB\",[[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "ozel_addan",
+        "[\"iz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "addan"
+      },
+      "scores": {
+        "bicim": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        },
+        "ad": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        },
+        "baglam": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        }
+      },
+      "cues": [
+        "görünümüne",
+        "veri"
+      ],
+      "applied": false
+    },
+    {
+      "position": "2.1.2597/11",
+      "phase": "P315",
+      "status": "multiple",
+      "signature": "a5d5f745418bda23077e4a9fcffad11c44d95ccb179a409c92bd7f61ac359cb5",
+      "raw": "İzleyicisi",
+      "name": "Performans İzleyicisi",
+      "observed": "Performans İzleyicisi",
+      "span_ok": true,
+      "reason": "arac_destegi",
+      "candidates": 6,
+      "source_present": true,
+      "ready_tail": [],
+      "segments_match": true,
+      "rivals": {
+        "[\"izle\",\"VERB\",[[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "ozel_addan",
+        "[\"iz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "addan"
+      },
+      "scores": {
+        "bicim": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        },
+        "ad": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        },
+        "baglam": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        }
+      },
+      "cues": [
+        "dosyasındaki",
+        "grafiğinin",
+        "günlük",
+        "veri"
+      ],
+      "applied": false
+    },
+    {
+      "position": "2.1.5603/4",
+      "phase": "P315",
+      "status": "multiple",
+      "signature": "fa32843d53e0702bc626c2a38dd0f2a1195540baccfd1e44ba484b8357aaa560",
+      "raw": "İzleyicisi",
+      "name": "Performans İzleyicisi",
+      "observed": "Performans İzleyicisi",
+      "span_ok": true,
+      "reason": "arac_destegi",
+      "candidates": 6,
+      "source_present": true,
+      "ready_tail": [],
+      "segments_match": true,
+      "rivals": {
+        "[\"izle\",\"VERB\",[[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "ozel_addan",
+        "[\"iz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "addan"
+      },
+      "scores": {
+        "bicim": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        },
+        "ad": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        },
+        "baglam": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        }
+      },
+      "cues": [
+        "Günlük",
+        "dosyalarını",
+        "pencerelerinde"
+      ],
+      "applied": false
+    },
+    {
+      "position": "2.1.5604/3",
+      "phase": "P315",
+      "status": "multiple",
+      "signature": "151bf63d0b8aa2f01a9b0ea22f8acd8457f665baa19deaa00b2a6ceef1cbdfff",
+      "raw": "İzleyicisi",
+      "name": "Performans İzleyicisi",
+      "observed": "Performans İzleyicisi",
+      "span_ok": true,
+      "reason": "arac_destegi",
+      "candidates": 6,
+      "source_present": true,
+      "ready_tail": [],
+      "segments_match": true,
+      "rivals": {
+        "[\"izle\",\"VERB\",[[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "ozel_addan",
+        "[\"iz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "addan"
+      },
+      "scores": {
+        "bicim": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        },
+        "ad": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        },
+        "baglam": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        }
+      },
+      "cues": [
+        "modda"
+      ],
+      "applied": false
+    },
+    {
+      "position": "2.1.5605/22",
+      "phase": "P315",
+      "status": "multiple",
+      "signature": "dd42946c17c6eeee20b1469469c523e14a534e726a5965b7ba9b8a755a0fbffd",
+      "raw": "İzleyicisi",
+      "name": "Performans İzleyicisi",
+      "observed": "Performans İzleyicisi",
+      "span_ok": true,
+      "reason": "arac_destegi",
+      "candidates": 6,
+      "source_present": true,
+      "ready_tail": [],
+      "segments_match": true,
+      "rivals": {
+        "[\"izle\",\"VERB\",[[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "ozel_addan",
+        "[\"iz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "addan"
+      },
+      "scores": {
+        "bicim": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        },
+        "ad": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        },
+        "baglam": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        }
+      },
+      "cues": [
+        "görünümüne",
+        "veri"
+      ],
+      "applied": false
+    },
+    {
+      "position": "2.1.5619/12",
+      "phase": "P315",
+      "status": "multiple",
+      "signature": "6752f3426d329bbe9506eb6796c0eac42e58c8b55053cdead24c453666c946a6",
+      "raw": "İzleyicisi",
+      "name": "Performans İzleyicisi",
+      "observed": "Performans İzleyicisi",
+      "span_ok": true,
+      "reason": "arac_destegi",
+      "candidates": 6,
+      "source_present": true,
+      "ready_tail": [],
+      "segments_match": true,
+      "rivals": {
+        "[\"izle\",\"VERB\",[[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "ozel_addan",
+        "[\"iz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "addan"
+      },
+      "scores": {
+        "bicim": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        },
+        "ad": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        },
+        "baglam": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        }
+      },
+      "cues": [
+        "verilerini"
+      ],
+      "applied": false
+    },
+    {
+      "position": "2.1.5623/13",
+      "phase": "P315",
+      "status": "multiple",
+      "signature": "18bce2e81cba415814bac25be9edcb262766ee23e993977f4b62780156977d1d",
+      "raw": "İzleyicisi",
+      "name": "Performans İzleyicisi",
+      "observed": "Performans İzleyicisi",
+      "span_ok": true,
+      "reason": "arac_destegi",
+      "candidates": 6,
+      "source_present": true,
+      "ready_tail": [],
+      "segments_match": true,
+      "rivals": {
+        "[\"izle\",\"VERB\",[[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "ozel_addan",
+        "[\"iz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "addan"
+      },
+      "scores": {
+        "bicim": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        },
+        "ad": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        },
+        "baglam": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        }
+      },
+      "cues": [
+        "verileri"
+      ],
+      "applied": false
+    },
+    {
+      "position": "2.1.5643/7",
+      "phase": "P315",
+      "status": "multiple",
+      "signature": "f445ecd7d520eb4fa9ee9452951389bc4235f75a22a71e090f5d2738fb18da27",
+      "raw": "İzleyicisi",
+      "name": "Performans İzleyicisi",
+      "observed": "Performans İzleyicisi",
+      "span_ok": true,
+      "reason": "arac_destegi",
+      "candidates": 6,
+      "source_present": true,
+      "ready_tail": [],
+      "segments_match": true,
+      "rivals": {
+        "[\"izle\",\"VERB\",[[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "ozel_addan",
+        "[\"iz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "addan"
+      },
+      "scores": {
+        "bicim": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        },
+        "ad": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        },
+        "baglam": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        }
+      },
+      "cues": [
+        "Veri",
+        "görünümündeki"
+      ],
+      "applied": false
+    },
+    {
+      "position": "2.1.5644/1",
+      "phase": "P315",
+      "status": "multiple",
+      "signature": "a888343aa282af97ea4dae26f5668474d5b8e5d9ad3186ea9af70f358c53fd3f",
+      "raw": "İzleyicisi",
+      "name": "Performans İzleyicisi",
+      "observed": "Performans İzleyicisi",
+      "span_ok": true,
+      "reason": "teknik_kanit_yok",
+      "candidates": 6,
+      "source_present": true,
+      "ready_tail": [],
+      "segments_match": true,
+      "rivals": {
+        "[\"izle\",\"VERB\",[[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "ozel_addan",
+        "[\"iz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "addan"
+      },
+      "scores": {
+        "bicim": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        },
+        "ad": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        },
+        "baglam": {
+          "n": 0,
+          "source": false,
+          "verdict": "ertele",
+          "unique": false,
+          "others": 0
+        }
+      },
+      "cues": [],
+      "applied": false
+    },
+    {
+      "position": "2.1.393/1",
+      "phase": "P315",
+      "status": "multiple",
+      "signature": "f0074c3f3b3f9ec79d1751fd5bd11be759db6af51010eb0b536cb0ace6f082a9",
+      "raw": "İzleyicisi",
+      "name": "Güvenilirlik İzleyicisi",
+      "observed": "Güvenilirlik İzleyicisi",
+      "span_ok": true,
+      "reason": "arac_destegi",
+      "candidates": 6,
+      "source_present": true,
+      "ready_tail": [],
+      "segments_match": true,
+      "rivals": {
+        "[\"izle\",\"VERB\",[[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "ozel_addan",
+        "[\"iz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "addan"
+      },
+      "scores": {
+        "bicim": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        },
+        "ad": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        },
+        "baglam": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        }
+      },
+      "cues": [
+        "sistem"
+      ],
+      "applied": false
+    },
+    {
+      "position": "2.1.395/1",
+      "phase": "P315",
+      "status": "multiple",
+      "signature": "995b6a6a6a4d575171d68b16c07ed88cbaee365c2caccf15742437f9023e9e3c",
+      "raw": "İzleyicisi",
+      "name": "Güvenilirlik İzleyicisi",
+      "observed": "Güvenilirlik İzleyicisi",
+      "span_ok": true,
+      "reason": "arac_destegi",
+      "candidates": 6,
+      "source_present": true,
+      "ready_tail": [],
+      "segments_match": true,
+      "rivals": {
+        "[\"izle\",\"VERB\",[[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "ozel_addan",
+        "[\"iz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "addan"
+      },
+      "scores": {
+        "bicim": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        },
+        "ad": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        },
+        "baglam": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        }
+      },
+      "cues": [
+        "sistem"
+      ],
+      "applied": false
+    },
+    {
+      "position": "2.1.1397/7",
+      "phase": "P315",
+      "status": "multiple",
+      "signature": "ba7ec9e5ce418b57d5bd1045a4a107f6de2e991727c706ac4ce68b412a3389f0",
+      "raw": "İzleyicisi",
+      "name": "Güvenilirlik İzleyicisi",
+      "observed": "Güvenilirlik İzleyicisi",
+      "span_ok": true,
+      "reason": "teknik_kanit_yok",
+      "candidates": 6,
+      "source_present": true,
+      "ready_tail": [],
+      "segments_match": true,
+      "rivals": {
+        "[\"izle\",\"VERB\",[[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "ozel_addan",
+        "[\"iz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "addan"
+      },
+      "scores": {
+        "bicim": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        },
+        "ad": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        },
+        "baglam": {
+          "n": 0,
+          "source": false,
+          "verdict": "ertele",
+          "unique": false,
+          "others": 0
+        }
+      },
+      "cues": [],
+      "applied": false
+    },
+    {
+      "position": "2.1.2459/7",
+      "phase": "P315",
+      "status": "multiple",
+      "signature": "bad04f48d25e2f3384a60ae74a3eb0584af4ab9b2276a1931ddf1da98f5cf30f",
+      "raw": "İzleyicisi",
+      "name": "Güvenilirlik İzleyicisi",
+      "observed": "Güvenilirlik İzleyicisi",
+      "span_ok": true,
+      "reason": "arac_destegi",
+      "candidates": 6,
+      "source_present": true,
+      "ready_tail": [],
+      "segments_match": true,
+      "rivals": {
+        "[\"izle\",\"VERB\",[[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "ozel_addan",
+        "[\"iz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "addan"
+      },
+      "scores": {
+        "bicim": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        },
+        "ad": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        },
+        "baglam": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        }
+      },
+      "cues": [
+        "bilgisayardaki",
+        "verileri"
+      ],
+      "applied": false
+    },
+    {
+      "position": "2.1.2466/1",
+      "phase": "P315",
+      "status": "multiple",
+      "signature": "3816b9962b3e4ed18effd4ea2d6d2f529a1711fa7c6b91e43b7f3a0b6e3f0f24",
+      "raw": "İzleyicisi",
+      "name": "Güvenilirlik İzleyicisi",
+      "observed": "Güvenilirlik İzleyicisi",
+      "span_ok": true,
+      "reason": "arac_destegi",
+      "candidates": 6,
+      "source_present": true,
+      "ready_tail": [],
+      "segments_match": true,
+      "rivals": {
+        "[\"izle\",\"VERB\",[[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "ozel_addan",
+        "[\"iz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "addan"
+      },
+      "scores": {
+        "bicim": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        },
+        "ad": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        },
+        "baglam": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        }
+      },
+      "cues": [
+        "verilerini"
+      ],
+      "applied": false
+    },
+    {
+      "position": "2.1.5617/1",
+      "phase": "P315",
+      "status": "multiple",
+      "signature": "d14afccc0a959d0cd45b228077b9968989cf5c12bc79b0ba2570f38058035322",
+      "raw": "İzleyicisi",
+      "name": "Güvenilirlik İzleyicisi",
+      "observed": "Güvenilirlik İzleyicisi",
+      "span_ok": true,
+      "reason": "teknik_kanit_yok",
+      "candidates": 6,
+      "source_present": true,
+      "ready_tail": [],
+      "segments_match": true,
+      "rivals": {
+        "[\"izle\",\"VERB\",[[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "ozel_addan",
+        "[\"iz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "addan"
+      },
+      "scores": {
+        "bicim": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        },
+        "ad": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        },
+        "baglam": {
+          "n": 0,
+          "source": false,
+          "verdict": "ertele",
+          "unique": false,
+          "others": 0
+        }
+      },
+      "cues": [],
+      "applied": false
+    },
+    {
+      "position": "2.1.5655/1",
+      "phase": "P315",
+      "status": "multiple",
+      "signature": "5b1273cb9d7b0666913f662c742e4d6f8b577c5ce66c1ce011bc118537617fcc",
+      "raw": "İzleyicisi",
+      "name": "Güvenilirlik İzleyicisi",
+      "observed": "Güvenilirlik İzleyicisi",
+      "span_ok": true,
+      "reason": "teknik_kanit_yok",
+      "candidates": 6,
+      "source_present": true,
+      "ready_tail": [],
+      "segments_match": true,
+      "rivals": {
+        "[\"izle\",\"VERB\",[[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "ozel_addan",
+        "[\"iz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "addan"
+      },
+      "scores": {
+        "bicim": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        },
+        "ad": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        },
+        "baglam": {
+          "n": 0,
+          "source": false,
+          "verdict": "ertele",
+          "unique": false,
+          "others": 0
+        }
+      },
+      "cues": [],
+      "applied": false
+    },
+    {
+      "position": "2.1.5684/1",
+      "phase": "P315",
+      "status": "multiple",
+      "signature": "fd4c2096560d41e9d6e45ddca2fd59d70f35034684f19e25599eb90454b25f8a",
+      "raw": "İzleyicisi",
+      "name": "Güvenilirlik İzleyicisi",
+      "observed": "Güvenilirlik İzleyicisi",
+      "span_ok": true,
+      "reason": "teknik_kanit_yok",
+      "candidates": 6,
+      "source_present": true,
+      "ready_tail": [],
+      "segments_match": true,
+      "rivals": {
+        "[\"izle\",\"VERB\",[[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "ozel_addan",
+        "[\"iz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "addan"
+      },
+      "scores": {
+        "bicim": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        },
+        "ad": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        },
+        "baglam": {
+          "n": 0,
+          "source": false,
+          "verdict": "ertele",
+          "unique": false,
+          "others": 0
+        }
+      },
+      "cues": [],
+      "applied": false
+    },
+    {
+      "position": "2.1.5685/1",
+      "phase": "P315",
+      "status": "multiple",
+      "signature": "9363f3d6dd93b9894213679cd30b8da97a841c03f6966b04b45575b73e7420bc",
+      "raw": "İzleyicisi",
+      "name": "Güvenilirlik İzleyicisi",
+      "observed": "Güvenilirlik İzleyicisi",
+      "span_ok": true,
+      "reason": "arac_destegi",
+      "candidates": 6,
+      "source_present": true,
+      "ready_tail": [],
+      "segments_match": true,
+      "rivals": {
+        "[\"izle\",\"VERB\",[[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "ozel_addan",
+        "[\"iz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"V_INHERENT\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "sifattan",
+        "[\"iz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": "addan"
+      },
+      "scores": {
+        "bicim": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        },
+        "ad": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        },
+        "baglam": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true,
+          "others": 0
+        }
+      },
+      "cues": [
+        "donanım"
+      ],
+      "applied": false
+    }
+  ],
+  "comparison": {
+    "modes": {
+      "bicim": {
+        "total": 37,
+        "verdicts": {
+          "uyum": 37
+        },
+        "source": 37,
+        "unique": 28,
+        "other_paths": 10,
+        "multiple": 9
+      },
+      "ad": {
+        "total": 37,
+        "verdicts": {
+          "uyum": 36,
+          "sinir_farki": 1
+        },
+        "source": 37,
+        "unique": 27,
+        "other_paths": 10,
+        "multiple": 9
+      },
+      "baglam": {
+        "total": 37,
+        "verdicts": {
+          "ertele": 13,
+          "uyum": 23,
+          "sinir_farki": 1
+        },
+        "source": 24,
+        "unique": 16,
+        "other_paths": 7,
+        "multiple": 7
+      }
+    },
+    "by_form": {
+      "Düzenleyicisi": {
+        "bicim": {
+          "total": 1,
+          "verdicts": {
+            "uyum": 1
+          },
+          "source": 1,
+          "unique": 0,
+          "other_paths": 2,
+          "multiple": 1
+        },
+        "ad": {
+          "total": 1,
+          "verdicts": {
+            "uyum": 1
+          },
+          "source": 1,
+          "unique": 0,
+          "other_paths": 2,
+          "multiple": 1
+        },
+        "baglam": {
+          "total": 1,
+          "verdicts": {
+            "ertele": 1
+          },
+          "source": 0,
+          "unique": 0,
+          "other_paths": 0,
+          "multiple": 0
+        }
+      },
+      "Görüntüleyicisi": {
+        "bicim": {
+          "total": 8,
+          "verdicts": {
+            "uyum": 8
+          },
+          "source": 8,
+          "unique": 0,
+          "other_paths": 8,
+          "multiple": 8
+        },
+        "ad": {
+          "total": 8,
+          "verdicts": {
+            "uyum": 8
+          },
+          "source": 8,
+          "unique": 0,
+          "other_paths": 8,
+          "multiple": 8
+        },
+        "baglam": {
+          "total": 8,
+          "verdicts": {
+            "uyum": 7,
+            "ertele": 1
+          },
+          "source": 7,
+          "unique": 0,
+          "other_paths": 7,
+          "multiple": 7
+        }
+      },
+      "İzleyicisi": {
+        "bicim": {
+          "total": 27,
+          "verdicts": {
+            "uyum": 27
+          },
+          "source": 27,
+          "unique": 27,
+          "other_paths": 0,
+          "multiple": 0
+        },
+        "ad": {
+          "total": 27,
+          "verdicts": {
+            "uyum": 26,
+            "sinir_farki": 1
+          },
+          "source": 27,
+          "unique": 26,
+          "other_paths": 0,
+          "multiple": 0
+        },
+        "baglam": {
+          "total": 27,
+          "verdicts": {
+            "ertele": 10,
+            "uyum": 16,
+            "sinir_farki": 1
+          },
+          "source": 17,
+          "unique": 16,
+          "other_paths": 0,
+          "multiple": 0
+        }
+      },
+      "İzleyicisini": {
+        "bicim": {
+          "total": 1,
+          "verdicts": {
+            "uyum": 1
+          },
+          "source": 1,
+          "unique": 1,
+          "other_paths": 0,
+          "multiple": 0
+        },
+        "ad": {
+          "total": 1,
+          "verdicts": {
+            "uyum": 1
+          },
+          "source": 1,
+          "unique": 1,
+          "other_paths": 0,
+          "multiple": 0
+        },
+        "baglam": {
+          "total": 1,
+          "verdicts": {
+            "ertele": 1
+          },
+          "source": 0,
+          "unique": 0,
+          "other_paths": 0,
+          "multiple": 0
+        }
+      }
+    },
+    "deduplicated": {
+      "bicim": {
+        "total": 36,
+        "verdicts": {
+          "uyum": 36
+        },
+        "source": 36,
+        "unique": 27,
+        "other_paths": 10,
+        "multiple": 9
+      },
+      "ad": {
+        "total": 36,
+        "verdicts": {
+          "uyum": 35,
+          "sinir_farki": 1
+        },
+        "source": 36,
+        "unique": 26,
+        "other_paths": 10,
+        "multiple": 9
+      },
+      "baglam": {
+        "total": 36,
+        "verdicts": {
+          "ertele": 13,
+          "uyum": 22,
+          "sinir_farki": 1
+        },
+        "source": 23,
+        "unique": 15,
+        "other_paths": 7,
+        "multiple": 7
+      }
+    },
+    "extras": {
+      "2.1.1819/4": {
+        "raw": "Zamanlayıcısı",
+        "modes": {
+          "bicim": [
+            "[\"zamanla\",\"VERB\",[[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+          ],
+          "ad": [
+            "[\"zamanla\",\"VERB\",[[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+          ],
+          "baglam": [
+            "[\"zamanla\",\"VERB\",[[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+          ]
+        },
+        "reason": "arac_destegi"
+      },
+      "2.1.2107/13": {
+        "raw": "yöneticisi",
+        "modes": {
+          "bicim": [
+            "[\"yönet\",\"VERB\",[[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+          ],
+          "ad": [],
+          "baglam": []
+        },
+        "reason": "bas_harf"
+      },
+      "2.1.2107/23": {
+        "raw": "denetleyicisi",
+        "modes": {
+          "bicim": [
+            "[\"denetle\",\"VERB\",[[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+          ],
+          "ad": [],
+          "baglam": []
+        },
+        "reason": "bas_harf"
+      },
+      "2.1.2440/16": {
+        "raw": "kullanıcıyı",
+        "modes": {
+          "bicim": [
+            "[\"kullan\",\"VERB\",[[\"V_AGENT\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          "ad": [],
+          "baglam": []
+        },
+        "reason": "bas_harf"
+      },
+      "2.1.2464/5": {
+        "raw": "Toplayıcı",
+        "modes": {
+          "bicim": [
+            "[\"topla\",\"VERB\",[[\"V_AGENT\",\"NOUN\"]],\"NOUN\"]"
+          ],
+          "ad": [],
+          "baglam": []
+        },
+        "reason": "iyelik_yok"
+      },
+      "2.1.2597/2": {
+        "raw": "Toplayıcı",
+        "modes": {
+          "bicim": [
+            "[\"topla\",\"VERB\",[[\"V_AGENT\",\"NOUN\"]],\"NOUN\"]"
+          ],
+          "ad": [],
+          "baglam": []
+        },
+        "reason": "iyelik_yok"
+      },
+      "2.1.2928/1": {
+        "raw": "sürücüler",
+        "modes": {
+          "bicim": [
+            "[\"sür\",\"VERB\",[[\"V_AGENT\",\"NOUN\"],[\"COP_PRESENT\",\"VERB\"],[\"AGR_3_PLUR\",\"-\"]],\"VERB\"]",
+            "[\"sür\",\"VERB\",[[\"V_AGENT\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"]],\"ADJ\"]",
+            "[\"sür\",\"VERB\",[[\"V_AGENT\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"]],\"NOUN\"]",
+            "[\"sür\",\"VERB\",[[\"V_AGENT\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+            "[\"sür\",\"VERB\",[[\"V_AGENT\",\"NOUN\"],[\"NUMBER_PL\",\"-\"]],\"NOUN\"]"
+          ],
+          "ad": [],
+          "baglam": []
+        },
+        "reason": "bas_harf"
+      },
+      "2.1.384/6": {
+        "raw": "Toplayıcı",
+        "modes": {
+          "bicim": [
+            "[\"topla\",\"VERB\",[[\"V_AGENT\",\"NOUN\"]],\"NOUN\"]"
+          ],
+          "ad": [],
+          "baglam": []
+        },
+        "reason": "iyelik_yok"
+      },
+      "2.1.5511/6": {
+        "raw": "kullanıcı",
+        "modes": {
+          "bicim": [
+            "[\"kullan\",\"VERB\",[[\"V_AGENT\",\"NOUN\"]],\"NOUN\"]"
+          ],
+          "ad": [],
+          "baglam": []
+        },
+        "reason": "bas_harf"
+      },
+      "2.1.5531/4": {
+        "raw": "kullanıcılar",
+        "modes": {
+          "bicim": [
+            "[\"kullan\",\"VERB\",[[\"V_AGENT\",\"NOUN\"],[\"COP_PRESENT\",\"VERB\"],[\"AGR_3_PLUR\",\"-\"]],\"VERB\"]",
+            "[\"kullan\",\"VERB\",[[\"V_AGENT\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"]],\"ADJ\"]",
+            "[\"kullan\",\"VERB\",[[\"V_AGENT\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"]],\"NOUN\"]",
+            "[\"kullan\",\"VERB\",[[\"V_AGENT\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+            "[\"kullan\",\"VERB\",[[\"V_AGENT\",\"NOUN\"],[\"NUMBER_PL\",\"-\"]],\"NOUN\"]"
+          ],
+          "ad": [],
+          "baglam": []
+        },
+        "reason": "bas_harf"
+      },
+      "2.1.5532/17": {
+        "raw": "kullanıcıdan",
+        "modes": {
+          "bicim": [
+            "[\"kullan\",\"VERB\",[[\"V_AGENT\",\"NOUN\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]"
+          ],
+          "ad": [],
+          "baglam": []
+        },
+        "reason": "bas_harf"
+      },
+      "2.1.5537/4": {
+        "raw": "kullanıcılar",
+        "modes": {
+          "bicim": [
+            "[\"kullan\",\"VERB\",[[\"V_AGENT\",\"NOUN\"],[\"COP_PRESENT\",\"VERB\"],[\"AGR_3_PLUR\",\"-\"]],\"VERB\"]",
+            "[\"kullan\",\"VERB\",[[\"V_AGENT\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"]],\"ADJ\"]",
+            "[\"kullan\",\"VERB\",[[\"V_AGENT\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"]],\"NOUN\"]",
+            "[\"kullan\",\"VERB\",[[\"V_AGENT\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+            "[\"kullan\",\"VERB\",[[\"V_AGENT\",\"NOUN\"],[\"NUMBER_PL\",\"-\"]],\"NOUN\"]"
+          ],
+          "ad": [],
+          "baglam": []
+        },
+        "reason": "bas_harf"
+      },
+      "2.1.5620/1": {
+        "raw": "Toplayıcı",
+        "modes": {
+          "bicim": [
+            "[\"topla\",\"VERB\",[[\"V_AGENT\",\"NOUN\"]],\"NOUN\"]"
+          ],
+          "ad": [],
+          "baglam": []
+        },
+        "reason": "iyelik_yok"
+      },
+      "2.1.5643/1": {
+        "raw": "Toplayıcı",
+        "modes": {
+          "bicim": [
+            "[\"topla\",\"VERB\",[[\"V_AGENT\",\"NOUN\"]],\"NOUN\"]"
+          ],
+          "ad": [],
+          "baglam": []
+        },
+        "reason": "iyelik_yok"
+      },
+      "2.1.5643/12": {
+        "raw": "Toplayıcıları",
+        "modes": {
+          "bicim": [
+            "[\"topla\",\"VERB\",[[\"V_AGENT\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"topla\",\"VERB\",[[\"V_AGENT\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+            "[\"topla\",\"VERB\",[[\"V_AGENT\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"topla\",\"VERB\",[[\"V_AGENT\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+            "[\"topla\",\"VERB\",[[\"V_AGENT\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"topla\",\"VERB\",[[\"V_AGENT\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]",
+            "[\"topla\",\"VERB\",[[\"V_AGENT\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+            "[\"topla\",\"VERB\",[[\"V_AGENT\",\"NOUN\"],[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]"
+          ],
+          "ad": [],
+          "baglam": []
+        },
+        "reason": "ayni_yolda_birlesmedi"
+      },
+      "2.1.5643/16": {
+        "raw": "Toplayıcılarını",
+        "modes": {
+          "bicim": [
+            "[\"topla\",\"VERB\",[[\"V_AGENT\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"topla\",\"VERB\",[[\"V_AGENT\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"topla\",\"VERB\",[[\"V_AGENT\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"topla\",\"VERB\",[[\"V_AGENT\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"topla\",\"VERB\",[[\"V_AGENT\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"topla\",\"VERB\",[[\"V_AGENT\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"topla\",\"VERB\",[[\"V_AGENT\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"topla\",\"VERB\",[[\"V_AGENT\",\"NOUN\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          "ad": [],
+          "baglam": []
+        },
+        "reason": "ayni_yolda_birlesmedi"
+      },
+      "2.1.5643/21": {
+        "raw": "Toplayıcı",
+        "modes": {
+          "bicim": [
+            "[\"topla\",\"VERB\",[[\"V_AGENT\",\"NOUN\"]],\"NOUN\"]"
+          ],
+          "ad": [],
+          "baglam": []
+        },
+        "reason": "iyelik_yok"
+      },
+      "2.1.5662/1": {
+        "raw": "Toplayıcı",
+        "modes": {
+          "bicim": [
+            "[\"topla\",\"VERB\",[[\"V_AGENT\",\"NOUN\"]],\"NOUN\"]"
+          ],
+          "ad": [],
+          "baglam": []
+        },
+        "reason": "iyelik_yok"
+      },
+      "2.1.5663/9": {
+        "raw": "kaydırıcılarını",
+        "modes": {
+          "bicim": [
+            "[\"kay\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"kay\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"kay\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"kay\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"kay\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"kay\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"kay\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"kay\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          "ad": [],
+          "baglam": []
+        },
+        "reason": "bas_harf"
+      },
+      "2.1.5664/9": {
+        "raw": "kaydırıcılarını",
+        "modes": {
+          "bicim": [
+            "[\"kay\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"kay\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"kay\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"kay\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"kay\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"kay\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"kay\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"kay\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"V_AGENT\",\"NOUN\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          "ad": [],
+          "baglam": []
+        },
+        "reason": "bas_harf"
+      },
+      "2.1.6007/9": {
+        "raw": "kullanıcı",
+        "modes": {
+          "bicim": [
+            "[\"kullan\",\"VERB\",[[\"V_AGENT\",\"NOUN\"]],\"NOUN\"]"
+          ],
+          "ad": [],
+          "baglam": []
+        },
+        "reason": "bas_harf"
+      },
+      "2.1.6079/3": {
+        "raw": "yönetici",
+        "modes": {
+          "bicim": [
+            "[\"yönet\",\"VERB\",[[\"V_AGENT\",\"NOUN\"]],\"NOUN\"]"
+          ],
+          "ad": [],
+          "baglam": []
+        },
+        "reason": "bas_harf"
+      }
+    },
+    "applied": false
+  },
+  "controls": {
+    "rows": [
+      {
+        "position": "2.1.658/3",
+        "phase": "P409",
+        "status": "empty",
+        "signature": "45f41ecc455290a6d20e2b0f42d97856f2fb1b59f0ad72a0b966370aecf163d8",
+        "raw": "Düzenleyicisi'ni",
+        "name": "Grup İlkesi Nesne Düzenleyicisi",
+        "observed": null,
+        "span_ok": false,
+        "reason": "yol_yok",
+        "candidates": 0,
+        "source_present": false,
+        "ready_tail": [],
+        "segments_match": false,
+        "rivals": {},
+        "scores": {},
+        "cues": [],
+        "applied": false
+      },
+      {
+        "position": "2.1.660/3",
+        "phase": "P409",
+        "status": "empty",
+        "signature": "f5a92832132c5ec783c95dac72c4315f1409cfb1c6ddff3356095d6c08cd712a",
+        "raw": "Düzenleyicisi'ni",
+        "name": "Grup İlkesi Nesne Düzenleyicisi",
+        "observed": null,
+        "span_ok": false,
+        "reason": "yol_yok",
+        "candidates": 0,
+        "source_present": false,
+        "ready_tail": [],
+        "segments_match": false,
+        "rivals": {},
+        "scores": {},
+        "cues": [],
+        "applied": false
+      },
+      {
+        "position": "2.1.2106/7",
+        "phase": "P409",
+        "status": "empty",
+        "signature": "9905994dcd7119eb160e20a02305935bd7440e74fc27526d2f0916a2e4da1f73",
+        "raw": "Düzenleyicisi'nin",
+        "name": "Grup İlkesi Nesne Düzenleyicisi",
+        "observed": null,
+        "span_ok": false,
+        "reason": "yol_yok",
+        "candidates": 0,
+        "source_present": false,
+        "ready_tail": [],
+        "segments_match": false,
+        "rivals": {},
+        "scores": {},
+        "cues": [],
+        "applied": false
+      },
+      {
+        "position": "2.1.2107/6",
+        "phase": "P409",
+        "status": "empty",
+        "signature": "0e53d7e2e0745916037ba01803d3655491127ac59260449090f783ffad8a3a56",
+        "raw": "Düzenleyicisi'ni",
+        "name": "Grup İlkesi Nesne Düzenleyicisi",
+        "observed": null,
+        "span_ok": false,
+        "reason": "yol_yok",
+        "candidates": 0,
+        "source_present": false,
+        "ready_tail": [],
+        "segments_match": false,
+        "rivals": {},
+        "scores": {},
+        "cues": [],
+        "applied": false
+      },
+      {
+        "position": "2.1.2273/3",
+        "phase": "P409",
+        "status": "empty",
+        "signature": "95d84fb9cf608c885319dd718024e3a7d6588a39613731ecf211f0caeeaffca2",
+        "raw": "Düzenleyicisi'nde",
+        "name": "Grup İlkesi Nesne Düzenleyicisi",
+        "observed": null,
+        "span_ok": false,
+        "reason": "yol_yok",
+        "candidates": 0,
+        "source_present": false,
+        "ready_tail": [],
+        "segments_match": false,
+        "rivals": {},
+        "scores": {},
+        "cues": [],
+        "applied": false
+      },
+      {
+        "position": "2.1.2953/3",
+        "phase": "P409",
+        "status": "empty",
+        "signature": "76f91f04113c078825e75fad6e363dbb8020e94f39628d6399f8bd25af3c376e",
+        "raw": "Düzenleyicisi'ni",
+        "name": "Grup İlkesi Nesne Düzenleyicisi",
+        "observed": null,
+        "span_ok": false,
+        "reason": "yol_yok",
+        "candidates": 0,
+        "source_present": false,
+        "ready_tail": [],
+        "segments_match": false,
+        "rivals": {},
+        "scores": {},
+        "cues": [],
+        "applied": false
+      },
+      {
+        "position": "2.1.6007/18",
+        "phase": "P409",
+        "status": "empty",
+        "signature": "77c3c77df0ddf679ac0fcc37bcd395a204bc3309d9ba9706701d3871367061a3",
+        "raw": "Düzenleyicisi'ni",
+        "name": "Grup İlkesi Nesne Düzenleyicisi",
+        "observed": null,
+        "span_ok": false,
+        "reason": "yol_yok",
+        "candidates": 0,
+        "source_present": false,
+        "ready_tail": [],
+        "segments_match": false,
+        "rivals": {},
+        "scores": {},
+        "cues": [],
+        "applied": false
+      },
+      {
+        "position": "2.1.6010/3",
+        "phase": "P409",
+        "status": "empty",
+        "signature": "f5a92832132c5ec783c95dac72c4315f1409cfb1c6ddff3356095d6c08cd712a",
+        "raw": "Düzenleyicisi'ni",
+        "name": "Grup İlkesi Nesne Düzenleyicisi",
+        "observed": null,
+        "span_ok": false,
+        "reason": "yol_yok",
+        "candidates": 0,
+        "source_present": false,
+        "ready_tail": [],
+        "segments_match": false,
+        "rivals": {},
+        "scores": {},
+        "cues": [],
+        "applied": false
+      },
+      {
+        "position": "2.1.6011/3",
+        "phase": "P409",
+        "status": "empty",
+        "signature": "90166494a7a8844ff67a2a71674f1144fba9dd72dc493bf05f3fb1d2a27abed8",
+        "raw": "Düzenleyicisi'nde",
+        "name": "Grup İlkesi Nesne Düzenleyicisi",
+        "observed": null,
+        "span_ok": false,
+        "reason": "yol_yok",
+        "candidates": 0,
+        "source_present": false,
+        "ready_tail": [],
+        "segments_match": false,
+        "rivals": {},
+        "scores": {},
+        "cues": [],
+        "applied": false
+      },
+      {
+        "position": "2.1.5323/1",
+        "phase": "P412",
+        "status": "root_gap",
+        "signature": "33e00c92adebaccb6dd6b78eb945f0a80816c80175e1aa548c6c09874d2ade00",
+        "raw": "Okuyucusu'nun",
+        "name": "Ekran Okuyucusu",
+        "observed": "Ekran Okuyucusu",
+        "span_ok": true,
+        "reason": "fiil_yolu_yok",
+        "candidates": 1,
+        "source_present": false,
+        "ready_tail": [
+          "[\"okuyucu\",\"PROPN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"PROPN\"]"
+        ],
+        "segments_match": false,
+        "rivals": {},
+        "scores": {},
+        "cues": [],
+        "applied": false
+      },
+      {
+        "position": "2.1.5387/1",
+        "phase": "P412",
+        "status": "root_gap",
+        "signature": "423c27ebcf9f1384d5f158178eb0a306417a59454a57980e600ee93ec529659e",
+        "raw": "Okuyucusu'nun",
+        "name": "Ekran Okuyucusu",
+        "observed": "Ekran Okuyucusu",
+        "span_ok": true,
+        "reason": "fiil_yolu_yok",
+        "candidates": 1,
+        "source_present": false,
+        "ready_tail": [
+          "[\"okuyucu\",\"PROPN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"PROPN\"]"
+        ],
+        "segments_match": false,
+        "rivals": {},
+        "scores": {},
+        "cues": [],
+        "applied": false
+      },
+      {
+        "position": "2.1.904/12",
+        "phase": "P313",
+        "status": "empty",
+        "signature": "c07a8773c5477bb71b538ebd84e58733f7eaf9c6af7ea2c96c1d3ec7b8106784",
+        "raw": "Görüntüleyicisi'ndeki",
+        "name": "Olay Görüntüleyicisi",
+        "observed": null,
+        "span_ok": false,
+        "reason": "yol_yok",
+        "candidates": 0,
+        "source_present": false,
+        "ready_tail": [],
+        "segments_match": false,
+        "rivals": {},
+        "scores": {},
+        "cues": [],
+        "applied": false
+      },
+      {
+        "position": "2.1.907/7",
+        "phase": "P313",
+        "status": "empty",
+        "signature": "a194525c3a953a3cd2b290781c0722dab735dbd61db6065249a2119c0f219d0d",
+        "raw": "Görüntüleyicisi'nde",
+        "name": "Olay Görüntüleyicisi",
+        "observed": null,
+        "span_ok": false,
+        "reason": "yol_yok",
+        "candidates": 0,
+        "source_present": false,
+        "ready_tail": [],
+        "segments_match": false,
+        "rivals": {},
+        "scores": {},
+        "cues": [],
+        "applied": false
+      },
+      {
+        "position": "2.1.1808/5",
+        "phase": "P313",
+        "status": "empty",
+        "signature": "b35a05fa2790f323d3b7ed04c376921e573975d2052aabe0f8a8ce101ffa57cf",
+        "raw": "Görüntüleyicisi'ni",
+        "name": "Olay Görüntüleyicisi",
+        "observed": null,
+        "span_ok": false,
+        "reason": "yol_yok",
+        "candidates": 0,
+        "source_present": false,
+        "ready_tail": [],
+        "segments_match": false,
+        "rivals": {},
+        "scores": {},
+        "cues": [],
+        "applied": false
+      },
+      {
+        "position": "2.1.1818/1",
+        "phase": "P313",
+        "status": "empty",
+        "signature": "37a13d40aa191013750da31567cf030089ae60066443b399b3a9244b27826278",
+        "raw": "Görüntüleyicisi'ni",
+        "name": "Olay Görüntüleyicisi",
+        "observed": null,
+        "span_ok": false,
+        "reason": "yol_yok",
+        "candidates": 0,
+        "source_present": false,
+        "ready_tail": [],
+        "segments_match": false,
+        "rivals": {},
+        "scores": {},
+        "cues": [],
+        "applied": false
+      },
+      {
+        "position": "2.1.1829/6",
+        "phase": "P313",
+        "status": "empty",
+        "signature": "db4d43a90b2274c852b14e8a73944fcc380f284ae91d9bc1c4ca0fbeeb79dd2b",
+        "raw": "Görüntüleyicisi'nin",
+        "name": "Olay Görüntüleyicisi",
+        "observed": null,
+        "span_ok": false,
+        "reason": "yol_yok",
+        "candidates": 0,
+        "source_present": false,
+        "ready_tail": [],
+        "segments_match": false,
+        "rivals": {},
+        "scores": {},
+        "cues": [],
+        "applied": false
+      },
+      {
+        "position": "2.1.2003/7",
+        "phase": "P313",
+        "status": "empty",
+        "signature": "89f1f940be6b61609830c12b65a6c7115392c44dcb125f78d2cf074916335102",
+        "raw": "Görüntüleyicisi'ndeki",
+        "name": "Olay Görüntüleyicisi",
+        "observed": null,
+        "span_ok": false,
+        "reason": "yol_yok",
+        "candidates": 0,
+        "source_present": false,
+        "ready_tail": [],
+        "segments_match": false,
+        "rivals": {},
+        "scores": {},
+        "cues": [],
+        "applied": false
+      },
+      {
+        "position": "2.1.2842/7",
+        "phase": "P313",
+        "status": "empty",
+        "signature": "1df4dd809cfc87d5704492522f5204ffb12680bcb14fef013fb7678ee157a0a4",
+        "raw": "Görüntüleyicisi'nin",
+        "name": "Olay Görüntüleyicisi",
+        "observed": null,
+        "span_ok": false,
+        "reason": "yol_yok",
+        "candidates": 0,
+        "source_present": false,
+        "ready_tail": [],
+        "segments_match": false,
+        "rivals": {},
+        "scores": {},
+        "cues": [],
+        "applied": false
+      },
+      {
+        "position": "2.1.2855/7",
+        "phase": "P313",
+        "status": "empty",
+        "signature": "1d2471f2ba51a2949ec72472268890703387333f2ffceb5c4bf9d6b088005db7",
+        "raw": "Görüntüleyicisi'ni",
+        "name": "Olay Görüntüleyicisi",
+        "observed": null,
+        "span_ok": false,
+        "reason": "yol_yok",
+        "candidates": 0,
+        "source_present": false,
+        "ready_tail": [],
+        "segments_match": false,
+        "rivals": {},
+        "scores": {},
+        "cues": [],
+        "applied": false
+      },
+      {
+        "position": "2.1.2857/6",
+        "phase": "P313",
+        "status": "empty",
+        "signature": "bec7495ee2a77132b262be70424b5396188f2ffde66bc9da566a146d44e6d477",
+        "raw": "Görüntüleyicisi'nin",
+        "name": "Olay Görüntüleyicisi",
+        "observed": null,
+        "span_ok": false,
+        "reason": "yol_yok",
+        "candidates": 0,
+        "source_present": false,
+        "ready_tail": [],
+        "segments_match": false,
+        "rivals": {},
+        "scores": {},
+        "cues": [],
+        "applied": false
+      },
+      {
+        "position": "2.1.2925/1",
+        "phase": "P313",
+        "status": "empty",
+        "signature": "215517eb51d4100f30e11d6b9ebbfc431fd293cdc2a13acd1c57427a51b84f4a",
+        "raw": "Görüntüleyicisi'nin",
+        "name": "Olay Görüntüleyicisi",
+        "observed": null,
+        "span_ok": false,
+        "reason": "yol_yok",
+        "candidates": 0,
+        "source_present": false,
+        "ready_tail": [],
+        "segments_match": false,
+        "rivals": {},
+        "scores": {},
+        "cues": [],
+        "applied": false
+      },
+      {
+        "position": "2.1.2928/19",
+        "phase": "P313",
+        "status": "empty",
+        "signature": "effad2a558923ffa06c7d06bd2ec31fe02ed79fbf290a7d4b8411a47db34b451",
+        "raw": "Görüntüleyicisi'ni",
+        "name": "Olay Görüntüleyicisi",
+        "observed": null,
+        "span_ok": false,
+        "reason": "yol_yok",
+        "candidates": 0,
+        "source_present": false,
+        "ready_tail": [],
+        "segments_match": false,
+        "rivals": {},
+        "scores": {},
+        "cues": [],
+        "applied": false
+      },
+      {
+        "position": "2.1.5523/1",
+        "phase": "P313",
+        "status": "empty",
+        "signature": "b51cde55afd299e59d036661711e3613c25d350585a6c0169261d92acf52d679",
+        "raw": "Görüntüleyicisi'ni",
+        "name": "Olay Görüntüleyicisi",
+        "observed": null,
+        "span_ok": false,
+        "reason": "yol_yok",
+        "candidates": 0,
+        "source_present": false,
+        "ready_tail": [],
+        "segments_match": false,
+        "rivals": {},
+        "scores": {},
+        "cues": [],
+        "applied": false
+      },
+      {
+        "position": "2.1.5544/11",
+        "phase": "P313",
+        "status": "empty",
+        "signature": "5f5bd15f0f4f6409124e4fc703d075c590a68fd082d3492690d01ff01a218251",
+        "raw": "Görüntüleyicisi'nde",
+        "name": "Olay Görüntüleyicisi",
+        "observed": null,
+        "span_ok": false,
+        "reason": "yol_yok",
+        "candidates": 0,
+        "source_present": false,
+        "ready_tail": [],
+        "segments_match": false,
+        "rivals": {},
+        "scores": {},
+        "cues": [],
+        "applied": false
+      },
+      {
+        "position": "2.1.5849/7",
+        "phase": "P313",
+        "status": "empty",
+        "signature": "2c1b419d98d0e53a55a713bb201c9ce7e21115187771210217a04e0ddd137f4c",
+        "raw": "Görüntüleyicisi'nde",
+        "name": "Olay Görüntüleyicisi",
+        "observed": null,
+        "span_ok": false,
+        "reason": "yol_yok",
+        "candidates": 0,
+        "source_present": false,
+        "ready_tail": [],
+        "segments_match": false,
+        "rivals": {},
+        "scores": {},
+        "cues": [],
+        "applied": false
+      },
+      {
+        "position": "2.1.6044/1",
+        "phase": "P313",
+        "status": "empty",
+        "signature": "8fff6935c00ed4a069c994a7bc27bc13def45e5a26bfee93f5e3d44f73edf63b",
+        "raw": "Görüntüleyicisi'ni",
+        "name": "Olay Görüntüleyicisi",
+        "observed": null,
+        "span_ok": false,
+        "reason": "yol_yok",
+        "candidates": 0,
+        "source_present": false,
+        "ready_tail": [],
+        "segments_match": false,
+        "rivals": {},
+        "scores": {},
+        "cues": [],
+        "applied": false
+      },
+      {
+        "position": "2.1.6060/8",
+        "phase": "P313",
+        "status": "empty",
+        "signature": "5a0b8eec658fee93c222a8b453ca6c4e33c10481635a4f0c50dcd26f81cacf22",
+        "raw": "Görüntüleyicisi'nin",
+        "name": "Olay Görüntüleyicisi",
+        "observed": null,
+        "span_ok": false,
+        "reason": "yol_yok",
+        "candidates": 0,
+        "source_present": false,
+        "ready_tail": [],
+        "segments_match": false,
+        "rivals": {},
+        "scores": {},
+        "cues": [],
+        "applied": false
+      },
+      {
+        "position": "2.1.6079/7",
+        "phase": "P313",
+        "status": "empty",
+        "signature": "6f168fa27844e38131592867c91d05920c76e3e8636586456dd235a5c6bbeec5",
+        "raw": "Görüntüleyicisi'ni",
+        "name": "Olay Görüntüleyicisi",
+        "observed": null,
+        "span_ok": false,
+        "reason": "yol_yok",
+        "candidates": 0,
+        "source_present": false,
+        "ready_tail": [],
+        "segments_match": false,
+        "rivals": {},
+        "scores": {},
+        "cues": [],
+        "applied": false
+      },
+      {
+        "position": "2.1.6082/6",
+        "phase": "P313",
+        "status": "empty",
+        "signature": "2726068307126bf9449a11fba3c924bea7d8b2fe949c69ad61c54d766d8b4360",
+        "raw": "Görüntüleyicisi'nin",
+        "name": "Olay Görüntüleyicisi",
+        "observed": null,
+        "span_ok": false,
+        "reason": "yol_yok",
+        "candidates": 0,
+        "source_present": false,
+        "ready_tail": [],
+        "segments_match": false,
+        "rivals": {},
+        "scores": {},
+        "cues": [],
+        "applied": false
+      },
+      {
+        "position": "2.1.6109/1",
+        "phase": "P313",
+        "status": "empty",
+        "signature": "abe91f4345005bf69a8fda8fc57cb4d0748c2e07e90ec837ad2a296a7986fed9",
+        "raw": "Görüntüleyicisi'nin",
+        "name": "Olay Görüntüleyicisi",
+        "observed": null,
+        "span_ok": false,
+        "reason": "yol_yok",
+        "candidates": 0,
+        "source_present": false,
+        "ready_tail": [],
+        "segments_match": false,
+        "rivals": {},
+        "scores": {},
+        "cues": [],
+        "applied": false
+      },
+      {
+        "position": "2.1.2440/6",
+        "phase": "P314",
+        "status": "empty",
+        "signature": "9cc03e7bbac9d94016f36b7c0e92122a05c02bb106fad7e50aeb91b105361dd9",
+        "raw": "İzleyicisi'nin",
+        "name": "Kapanma Olayı İzleyicisi",
+        "observed": null,
+        "span_ok": false,
+        "reason": "yol_yok",
+        "candidates": 0,
+        "source_present": false,
+        "ready_tail": [],
+        "segments_match": false,
+        "rivals": {},
+        "scores": {},
+        "cues": [],
+        "applied": false
+      },
+      {
+        "position": "2.1.5514/6",
+        "phase": "P314",
+        "status": "empty",
+        "signature": "20d0d6de770147c80cb05cf865ac9c8fcf53b2b40b4f192359c4dfad40070920",
+        "raw": "İzleyicisi'ne",
+        "name": "Kapanma Olayı İzleyicisi",
+        "observed": null,
+        "span_ok": false,
+        "reason": "yol_yok",
+        "candidates": 0,
+        "source_present": false,
+        "ready_tail": [],
+        "segments_match": false,
+        "rivals": {},
+        "scores": {},
+        "cues": [],
+        "applied": false
+      },
+      {
+        "position": "2.1.5518/2",
+        "phase": "P314",
+        "status": "empty",
+        "signature": "839391457863db23aeff5cdb7dd7685fff04027d26f65d9dc06909c6a9d8f46c",
+        "raw": "İzleyicisi'nin",
+        "name": "Kapanma Olayı İzleyicisi",
+        "observed": null,
+        "span_ok": false,
+        "reason": "yol_yok",
+        "candidates": 0,
+        "source_present": false,
+        "ready_tail": [],
+        "segments_match": false,
+        "rivals": {},
+        "scores": {},
+        "cues": [],
+        "applied": false
+      },
+      {
+        "position": "2.1.5530/2",
+        "phase": "P314",
+        "status": "empty",
+        "signature": "fc1d5d436078f64fdaac71bd9749aada528fb71fef16c6fb90621b81558c3e00",
+        "raw": "İzleyicisi'nin",
+        "name": "Kapanma Olayı İzleyicisi",
+        "observed": null,
+        "span_ok": false,
+        "reason": "yol_yok",
+        "candidates": 0,
+        "source_present": false,
+        "ready_tail": [],
+        "segments_match": false,
+        "rivals": {},
+        "scores": {},
+        "cues": [],
+        "applied": false
+      },
+      {
+        "position": "2.1.5532/20",
+        "phase": "P314",
+        "status": "empty",
+        "signature": "7d5041d14f5319d7b57b2081859d5dca2a70b11e174655ad5be23cb83637a992",
+        "raw": "İzleyicisi'ne",
+        "name": "Kapanma Olayı İzleyicisi",
+        "observed": null,
+        "span_ok": false,
+        "reason": "yol_yok",
+        "candidates": 0,
+        "source_present": false,
+        "ready_tail": [],
+        "segments_match": false,
+        "rivals": {},
+        "scores": {},
+        "cues": [],
+        "applied": false
+      },
+      {
+        "position": "2.1.5533/2",
+        "phase": "P314",
+        "status": "empty",
+        "signature": "1f96d814666be1ee7a68b081d3a524328ec264e821caa2fc65311eaf77bf6b4a",
+        "raw": "İzleyicisi'ni",
+        "name": "Kapanma Olayı İzleyicisi",
+        "observed": null,
+        "span_ok": false,
+        "reason": "yol_yok",
+        "candidates": 0,
+        "source_present": false,
+        "ready_tail": [],
+        "segments_match": false,
+        "rivals": {},
+        "scores": {},
+        "cues": [],
+        "applied": false
+      },
+      {
+        "position": "2.1.5538/26",
+        "phase": "P314",
+        "status": "empty",
+        "signature": "f3827d7d4f1edb05bdf243dfac30be53f3a331406b594ce0c8466be164d5bdd8",
+        "raw": "İzleyicisi'ne",
+        "name": "Kapanma Olayı İzleyicisi",
+        "observed": null,
+        "span_ok": false,
+        "reason": "yol_yok",
+        "candidates": 0,
+        "source_present": false,
+        "ready_tail": [],
+        "segments_match": false,
+        "rivals": {},
+        "scores": {},
+        "cues": [],
+        "applied": false
+      },
+      {
+        "position": "2.1.5541/2",
+        "phase": "P314",
+        "status": "empty",
+        "signature": "756fc93b55ae74818c9b67e8af107053abd04bb67b7a715c1abe1cd94e6a6933",
+        "raw": "İzleyicisi'nin",
+        "name": "Kapanma Olayı İzleyicisi",
+        "observed": null,
+        "span_ok": false,
+        "reason": "yol_yok",
+        "candidates": 0,
+        "source_present": false,
+        "ready_tail": [],
+        "segments_match": false,
+        "rivals": {},
+        "scores": {},
+        "cues": [],
+        "applied": false
+      },
+      {
+        "position": "2.1.5524/1",
+        "phase": "P314",
+        "status": "empty",
+        "signature": "95337d4c0f52f68e5701d7323eed30a0706b890ce05f5442cd86dbe2e5a63559",
+        "raw": "İzleyicisi'ni",
+        "name": "Olay İzleyicisi",
+        "observed": null,
+        "span_ok": false,
+        "reason": "yol_yok",
+        "candidates": 0,
+        "source_present": false,
+        "ready_tail": [],
+        "segments_match": false,
+        "rivals": {},
+        "scores": {},
+        "cues": [],
+        "applied": false
+      },
+      {
+        "position": "2.1.379/1",
+        "phase": "P315",
+        "status": "empty",
+        "signature": "a1f758ca96ec194699b0e8f935f6f753233896fbbde112baef1daa166343c16f",
+        "raw": "İzleyicisi'nde",
+        "name": "Performans İzleyicisi",
+        "observed": null,
+        "span_ok": false,
+        "reason": "yol_yok",
+        "candidates": 0,
+        "source_present": false,
+        "ready_tail": [],
+        "segments_match": false,
+        "rivals": {},
+        "scores": {},
+        "cues": [],
+        "applied": false
+      },
+      {
+        "position": "2.1.5619/1",
+        "phase": "P315",
+        "status": "empty",
+        "signature": "6752f3426d329bbe9506eb6796c0eac42e58c8b55053cdead24c453666c946a6",
+        "raw": "İzleyicisi'nde",
+        "name": "Performans İzleyicisi",
+        "observed": null,
+        "span_ok": false,
+        "reason": "yol_yok",
+        "candidates": 0,
+        "source_present": false,
+        "ready_tail": [],
+        "segments_match": false,
+        "rivals": {},
+        "scores": {},
+        "cues": [],
+        "applied": false
+      },
+      {
+        "position": "2.1.5620/12",
+        "phase": "P315",
+        "status": "empty",
+        "signature": "6f95029f8ad491884f891ad108eaf0ae0ea31200469594eb967fdf5f2e7e87ec",
+        "raw": "İzleyicisi'nde",
+        "name": "Performans İzleyicisi",
+        "observed": null,
+        "span_ok": false,
+        "reason": "yol_yok",
+        "candidates": 0,
+        "source_present": false,
+        "ready_tail": [],
+        "segments_match": false,
+        "rivals": {},
+        "scores": {},
+        "cues": [],
+        "applied": false
+      },
+      {
+        "position": "2.1.5623/1",
+        "phase": "P315",
+        "status": "empty",
+        "signature": "18bce2e81cba415814bac25be9edcb262766ee23e993977f4b62780156977d1d",
+        "raw": "İzleyicisi'nde",
+        "name": "Performans İzleyicisi",
+        "observed": null,
+        "span_ok": false,
+        "reason": "yol_yok",
+        "candidates": 0,
+        "source_present": false,
+        "ready_tail": [],
+        "segments_match": false,
+        "rivals": {},
+        "scores": {},
+        "cues": [],
+        "applied": false
+      },
+      {
+        "position": "2.1.5662/13",
+        "phase": "P315",
+        "status": "empty",
+        "signature": "e48dcaf2ee3d19fd3930656f6c2c834bf81314f9aa9baf1d3aec482fd929b3ab",
+        "raw": "İzleyicisi'ndeki",
+        "name": "Performans İzleyicisi",
+        "observed": null,
+        "span_ok": false,
+        "reason": "yol_yok",
+        "candidates": 0,
+        "source_present": false,
+        "ready_tail": [],
+        "segments_match": false,
+        "rivals": {},
+        "scores": {},
+        "cues": [],
+        "applied": false
+      },
+      {
+        "position": "2.1.5663/13",
+        "phase": "P315",
+        "status": "empty",
+        "signature": "438f5b910605663993fc77b5ff3a8533343eb872e24e906a5df9d61a68361ccd",
+        "raw": "İzleyicisi'nde",
+        "name": "Performans İzleyicisi",
+        "observed": null,
+        "span_ok": false,
+        "reason": "yol_yok",
+        "candidates": 0,
+        "source_present": false,
+        "ready_tail": [],
+        "segments_match": false,
+        "rivals": {},
+        "scores": {},
+        "cues": [],
+        "applied": false
+      },
+      {
+        "position": "2.1.5664/13",
+        "phase": "P315",
+        "status": "empty",
+        "signature": "2e38f7357184a2226f370f28b83fa7063010d0d1ebddb6d4946fff3f5e7f0803",
+        "raw": "İzleyicisi'nde",
+        "name": "Performans İzleyicisi",
+        "observed": null,
+        "span_ok": false,
+        "reason": "yol_yok",
+        "candidates": 0,
+        "source_present": false,
+        "ready_tail": [],
+        "segments_match": false,
+        "rivals": {},
+        "scores": {},
+        "cues": [],
+        "applied": false
+      },
+      {
+        "position": "2.1.2458/1",
+        "phase": "P315",
+        "status": "empty",
+        "signature": "e69ea6ab063fc9d4ba198cb59776afe6812a0627387ffc5033fdd057d46efe89",
+        "raw": "İzleyicisi'nin",
+        "name": "Güvenilirlik İzleyicisi",
+        "observed": null,
+        "span_ok": false,
+        "reason": "yol_yok",
+        "candidates": 0,
+        "source_present": false,
+        "ready_tail": [],
+        "segments_match": false,
+        "rivals": {},
+        "scores": {},
+        "cues": [],
+        "applied": false
+      },
+      {
+        "position": "2.1.5687/11",
+        "phase": "P315",
+        "status": "empty",
+        "signature": "bf188228ec6226d6c7346bc54233fe722f992f756fd2705980eb7ae4e16b490a",
+        "raw": "İzleyicisi'nin",
+        "name": "Güvenilirlik İzleyicisi",
+        "observed": null,
+        "span_ok": false,
+        "reason": "yol_yok",
+        "candidates": 0,
+        "source_present": false,
+        "ready_tail": [],
+        "segments_match": false,
+        "rivals": {},
+        "scores": {},
+        "cues": [],
+        "applied": false
+      },
+      {
+        "position": "2.1.2607/1",
+        "phase": "P315",
+        "status": "empty",
+        "signature": "97e1f22078e2280755cc4f8bcb0186983df4d8f0d2d57c25ee94d31a65587166",
+        "raw": "İzleyicisi'ni",
+        "name": "Güvenlilirlik İzleyicisi",
+        "observed": null,
+        "span_ok": false,
+        "reason": "yol_yok",
+        "candidates": 0,
+        "source_present": false,
+        "ready_tail": [],
+        "segments_match": false,
+        "rivals": {},
+        "scores": {},
+        "cues": [],
+        "applied": false
+      }
+    ],
+    "counts": {
+      "empty": 47,
+      "root_gap": 2
+    },
+    "ready_tail": 2,
+    "proposals": [],
+    "nearby": "2.1.2607/0",
+    "reserved": {
+      "spelling": 3,
+      "no_native_path": 52
+    },
+    "included_in_main": false,
+    "checks": [
+      "Koşullu dal yalnız fiil köklü",
+      "İki uyumlu fiil yolu",
+      "Hazır kök rakibi",
+      "Addan ve sıfattan yollar korunur",
+      "Uygulama yok",
+      "İki sözcüklü ad",
+      "Teknik dayanak izi",
+      "Sıfır geçiş yüzey ekini kaydırmaz",
+      "Dış hâl sınırın dışında",
+      "Belirtme anahtarda korunur",
+      "Kök yolu yok",
+      "Türetim var, fiil kökü yok",
+      "Sıfattan ad",
+      "İyelik eksik",
+      "Yanlış iyelik",
+      "Aynı yolda buluşma",
+      "Aday kümesi boş",
+      "Arama yarım",
+      "Ön ad yok",
+      "Küçük başlangıç",
+      "Küçük baş",
+      "Korunmuş aralık",
+      "Fiil niteleyen yerine geçmez",
+      "Üç sözcüklü ad",
+      "Noktalama öbeği keser",
+      "Biçimden tek başına anlam çıkmaz",
+      "Niteleyen kendi kendini desteklemez",
+      "Kişi işareti",
+      "Çelişkili bağlam",
+      "Noktalama sonrası ipucu",
+      "Bağlaç sonrası ipucu",
+      "Sağdaki fiil",
+      "Soldaki dayanak",
+      "Uzak dayanak",
+      "Türkçe harf",
+      "Ayrı 55 adres"
+    ],
+    "applied": false
+  },
+  "agent_draft": true,
+  "independent_evaluation": false,
+  "training_applied": false,
+  "calibration_applied": false,
+  "production_changed": false,
+  "sealed_test_used": false,
+  "applied": false
+}

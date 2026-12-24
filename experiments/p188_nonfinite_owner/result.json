@@ -1,0 +1,327 @@
+{
+  "certificate": {
+    "id": "2.1.6367",
+    "unit": 10,
+    "word": "sertifikaları",
+    "kind": "fiilimsi_ve_nesne",
+    "P187": {
+      "key": "[\"sertifika\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]",
+      "route": "BPE",
+      "ids": [
+        900,
+        329,
+        1710,
+        288,
+        344
+      ],
+      "selected_id": 224134,
+      "reason": "P187_DIRECT_ABSTAIN",
+      "witness": {
+        "owner": "kuruluşların",
+        "owner_index": 4,
+        "group": "nominal/adjacent",
+        "key": "[\"sertifika\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "rival": "[\"sertifika\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]",
+        "singular_id": 224054,
+        "plural_id": 224134
+      }
+    },
+    "P188": {
+      "key": "[\"sertifika\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+      "route": "BPE",
+      "ids": [
+        900,
+        329,
+        1710,
+        288,
+        344
+      ],
+      "selected_id": 224054,
+      "reason": "P188_CALIB_ABSTAIN",
+      "witness": null
+    },
+    "unchanged": false,
+    "proof": {
+      "owner": "kuruluşların",
+      "owner_index": 4,
+      "target": "sertifikaları",
+      "object_index": 5,
+      "coordinated": [
+        "anahtarları"
+      ],
+      "predicate": "depola",
+      "predicate_word": "depolamalarını",
+      "predicate_index": 20,
+      "governor": "sağla",
+      "governor_index": 21,
+      "object_key": "[\"sertifika\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "original": "[\"sertifika\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]",
+      "restored": "[\"sertifika\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+    },
+    "reference": "[\"sertifika\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+    "object_selected": false,
+    "object_emitted": false
+  },
+  "bonus_withheld": true,
+  "disputed_target_admitted": false,
+  "hollywood_unchanged": true,
+  "local_kept": 40,
+  "regression": {
+    "P187": {
+      "correct": 19518,
+      "words": 23478,
+      "bpe": 3692,
+      "wrong": 155,
+      "partial_morph": 2,
+      "split": 110,
+      "unknown": 3
+    },
+    "P188": {
+      "correct": 19518,
+      "words": 23478,
+      "bpe": 3692,
+      "wrong": 155,
+      "partial_morph": 2,
+      "split": 110,
+      "unknown": 3
+    },
+    "transitions": {},
+    "switches": [],
+    "regressions": 0,
+    "partial_opened": 0,
+    "risk_opened": {},
+    "gains": [
+      {
+        "id": "3.194.58",
+        "unit": 10,
+        "word": "cüzdanı",
+        "before": [
+          130652,
+          224054
+        ],
+        "after": [
+          130652,
+          224054
+        ],
+        "kept": true
+      },
+      {
+        "id": "3.248.10",
+        "unit": 10,
+        "word": "komutanları",
+        "before": [
+          21536,
+          222970,
+          224054
+        ],
+        "after": [
+          21536,
+          222970,
+          224054
+        ],
+        "kept": true
+      },
+      {
+        "id": "3.248.18",
+        "unit": 26,
+        "word": "bayrakları",
+        "before": [
+          70586,
+          222970,
+          224054
+        ],
+        "after": [
+          70586,
+          222970,
+          224054
+        ],
+        "kept": true
+      }
+    ],
+    "calib": [
+      {
+        "id": "3.313.7",
+        "unit": 16,
+        "word": "birimleri",
+        "kept": true
+      },
+      {
+        "id": "3.333.9",
+        "unit": 48,
+        "word": "ihracı",
+        "kept": true
+      },
+      {
+        "id": "3.333.10",
+        "unit": 2,
+        "word": "koşulları",
+        "kept": true
+      },
+      {
+        "id": "3.333.19",
+        "unit": 12,
+        "word": "ihracı",
+        "kept": true
+      }
+    ],
+    "train18": [
+      {
+        "id": "bio_1520",
+        "unit": 54,
+        "word": "oyları",
+        "kept": true
+      },
+      {
+        "id": "bio_8",
+        "unit": 4,
+        "word": "şikâyetleri",
+        "kept": true
+      },
+      {
+        "id": "ess_177",
+        "unit": 7,
+        "word": "yaprakları",
+        "kept": true
+      },
+      {
+        "id": "news_114",
+        "unit": 19,
+        "word": "hükümetleri",
+        "kept": true
+      },
+      {
+        "id": "ins_1385",
+        "unit": 7,
+        "word": "talimatları",
+        "kept": true
+      },
+      {
+        "id": "ess_1596",
+        "unit": 2,
+        "word": "kalçaları",
+        "kept": true
+      },
+      {
+        "id": "ess_639",
+        "unit": 4,
+        "word": "yaşları",
+        "kept": true
+      },
+      {
+        "id": "ins_1687",
+        "unit": 4,
+        "word": "giderleri",
+        "kept": true
+      },
+      {
+        "id": "pop_1947",
+        "unit": 16,
+        "word": "tavırları",
+        "kept": true
+      },
+      {
+        "id": "ess_1825",
+        "unit": 13,
+        "word": "parçaları",
+        "kept": true
+      },
+      {
+        "id": "bio_389",
+        "unit": 52,
+        "word": "ayakları",
+        "kept": true
+      },
+      {
+        "id": "00006231_48",
+        "unit": 11,
+        "word": "suları",
+        "kept": true
+      },
+      {
+        "id": "00058111_24",
+        "unit": 2,
+        "word": "yanıtları",
+        "kept": true
+      },
+      {
+        "id": "00107111_1",
+        "unit": 39,
+        "word": "başarıları",
+        "kept": true
+      },
+      {
+        "id": "00119271_1",
+        "unit": 67,
+        "word": "sesleri",
+        "kept": true
+      },
+      {
+        "id": "00142211_143",
+        "unit": 8,
+        "word": "kıvrımları",
+        "kept": true
+      },
+      {
+        "id": "20200000_78",
+        "unit": 6,
+        "word": "eğilimleri",
+        "kept": true
+      },
+      {
+        "id": "20580000_59",
+        "unit": 24,
+        "word": "binaları",
+        "kept": true
+      }
+    ]
+  },
+  "calibration": {
+    "enabled": false,
+    "reason": "NO_FIT_SUPPORT",
+    "counts": {
+      "train": {},
+      "fit": {},
+      "threshold": {}
+    },
+    "excluded_documents": [
+      "1.1",
+      "1.4",
+      "1.5",
+      "1.7",
+      "1.9",
+      "2.1",
+      "3.1",
+      "3.10",
+      "3.111",
+      "3.119",
+      "3.153",
+      "3.159",
+      "3.173",
+      "3.185",
+      "3.193",
+      "3.195",
+      "3.214",
+      "3.218",
+      "3.22",
+      "3.220",
+      "3.24",
+      "3.244",
+      "3.247",
+      "3.25",
+      "3.29",
+      "3.344",
+      "3.64",
+      "3.82",
+      "3.95"
+    ],
+    "identity": {
+      "a1": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+      "a3": "P188:a307d0ec408a6a4a577990ddbfd96dbad1174ecd749c893176d3daa3c0cf8bd5:610fe79131f5ceb021c3f3f2fa93ff3e76f6c2394d3a549f8ab0c8e144c0ef4f:P187:c0aaa8dae4ca401cacfecb55ac4f437789948c9022f48d5f6daad32369349066:P181C:P21:66f32acc629b41b43dbc90b20c92fa09c587fcff06f368c90c9bbebe6173112b:90af1a6da18ec6e570263106f5c5e0d17b7d6bbbd2474511266991d1c76f71c6:294cac0e56c43242fbd0f9faf446f0a87a74d5300ac05a12d2fe540cd6649e81:0fbc653fe42f2689968f9694a69ed149caca489f18bd375d2351c61f749b9ae8:ce380cab054137985c3ec75ba67c2cf0d253d1c162379ee057ce1c12ec7d79b8:540ec3b4348f9fceaeb3e1f7f738ac2974da6d9527da5f017edefa4b77427f41:isaret:P185:68e221038b5d1375b4b2670d79c2df849fe80a632a2a53e0f7685546869f76ea:P184:09fcd83d85a181643c27c6c306255d66dd1e88560d93d842b28789e6a20490ee",
+      "parent_a2": "P187-A2:d735b4ccd720c04d2840bacde36a25d8ade292c5a682fd202ae72e24375b6778",
+      "calibration": "691efb0e2dbffdbb971a3ba31e4ab397d8a05be2716b28714fc11f1792c813e9"
+    },
+    "evidence": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+  },
+  "gate_id": "P188-A2:c2fc9ecff972fdc1e33a2630267f4eaa940a066816bc8480008d87aea9712c5a",
+  "structural_criterion_met": true
+}

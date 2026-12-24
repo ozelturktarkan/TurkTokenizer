@@ -1,0 +1,438 @@
+{
+  "targets": {
+    "old_wrong_accept": {
+      "total": 13,
+      "bpe": 9,
+      "a3_correct": 9,
+      "wrong_link": 0,
+      "wrong_accept": 4
+    },
+    "old_bpe": {
+      "total": 5,
+      "bpe": 5,
+      "a3_correct": 5,
+      "wrong_link": 0
+    }
+  },
+  "regression": {
+    "P185": {
+      "correct": 19522,
+      "words": 23478,
+      "bpe": 3688,
+      "wrong": 155,
+      "partial_morph": 2,
+      "split": 110,
+      "unknown": 3
+    },
+    "P187": {
+      "correct": 19518,
+      "words": 23478,
+      "bpe": 3692,
+      "wrong": 155,
+      "partial_morph": 2,
+      "split": 110,
+      "unknown": 3
+    },
+    "movements": {
+      "correct->bpe": 4
+    },
+    "protected": [
+      {
+        "id": "3.194.58",
+        "word": "cüzdanı",
+        "P185": {
+          "key": "[\"cüzdan\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+          "route": "MORPH",
+          "ids": [
+            130652,
+            224054
+          ],
+          "selected_id": 224054,
+          "reason": "P184_P180_BPE/linked_pair",
+          "witness": null
+        },
+        "P187": {
+          "key": "[\"cüzdan\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+          "route": "MORPH",
+          "ids": [
+            130652,
+            224054
+          ],
+          "selected_id": 224054,
+          "reason": "P184_P180_BPE/linked_pair",
+          "witness": null
+        },
+        "kept": true
+      },
+      {
+        "id": "3.248.10",
+        "word": "komutanları",
+        "P185": {
+          "key": "[\"komutan\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+          "route": "MORPH",
+          "ids": [
+            21536,
+            222970,
+            224054
+          ],
+          "selected_id": 224054,
+          "reason": "P184_P180_BPE/linked_pair",
+          "witness": null
+        },
+        "P187": {
+          "key": "[\"komutan\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+          "route": "MORPH",
+          "ids": [
+            21536,
+            222970,
+            224054
+          ],
+          "selected_id": 224054,
+          "reason": "P184_P180_BPE/linked_pair",
+          "witness": null
+        },
+        "kept": true
+      },
+      {
+        "id": "3.248.18",
+        "word": "bayrakları",
+        "P185": {
+          "key": "[\"bayrak\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+          "route": "MORPH",
+          "ids": [
+            70586,
+            222970,
+            224054
+          ],
+          "selected_id": 224054,
+          "reason": "P184_P180_BPE/linked_pair",
+          "witness": null
+        },
+        "P187": {
+          "key": "[\"bayrak\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+          "route": "MORPH",
+          "ids": [
+            70586,
+            222970,
+            224054
+          ],
+          "selected_id": 224054,
+          "reason": "P184_P180_BPE/linked_pair",
+          "witness": null
+        },
+        "kept": true
+      }
+    ],
+    "calib_controls": [
+      {
+        "word": "birimleri",
+        "kept": true
+      },
+      {
+        "word": "ihracı",
+        "kept": true
+      },
+      {
+        "word": "koşulları",
+        "kept": true
+      },
+      {
+        "word": "ihracı",
+        "kept": true
+      }
+    ],
+    "partial_openings": 0,
+    "review_accepts": {
+      "suspect": 0,
+      "open_reading": 0
+    },
+    "dev_path_changes": [
+      {
+        "id": "3.68.17",
+        "unit": 20,
+        "word": "dezavantajları",
+        "reference": "[\"dezavantaj\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]",
+        "P185": {
+          "key": "[\"dezavantaj\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+          "route": "BPE",
+          "ids": [
+            271,
+            524,
+            126,
+            1526,
+            114,
+            344
+          ],
+          "selected_id": 224054,
+          "reason": "P180_BPE",
+          "witness": null
+        },
+        "P187": {
+          "key": "[\"dezavantaj\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]",
+          "route": "BPE",
+          "ids": [
+            271,
+            524,
+            126,
+            1526,
+            114,
+            344
+          ],
+          "selected_id": 224134,
+          "reason": "P187_DIRECT_ABSTAIN",
+          "witness": {
+            "owner": "onların",
+            "owner_index": 10,
+            "group": "pronoun/adjacent",
+            "key": "[\"dezavantaj\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+            "rival": "[\"dezavantaj\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]",
+            "singular_id": 224054,
+            "plural_id": 224134
+          }
+        }
+      },
+      {
+        "id": "3.124.1",
+        "unit": 14,
+        "word": "liderleri",
+        "reference": "[\"lider\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "P185": {
+          "key": "[\"lider\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+          "route": "MORPH",
+          "ids": [
+            76093,
+            222967,
+            224055
+          ],
+          "selected_id": 224055,
+          "reason": "P181_PAIRED_ACCEPT",
+          "witness": null
+        },
+        "P187": {
+          "key": "[\"lider\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]",
+          "route": "BPE",
+          "ids": [
+            315,
+            456,
+            420
+          ],
+          "selected_id": 224135,
+          "reason": "P187_DIRECT_ABSTAIN",
+          "witness": {
+            "owner": "partilerin",
+            "owner_index": 6,
+            "group": "nominal/adjacent",
+            "key": "[\"lider\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+            "rival": "[\"lider\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]",
+            "singular_id": 224055,
+            "plural_id": 224135
+          }
+        }
+      },
+      {
+        "id": "3.124.3",
+        "unit": 4,
+        "word": "liderleri",
+        "reference": "[\"lider\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "P185": {
+          "key": "[\"lider\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+          "route": "MORPH",
+          "ids": [
+            76093,
+            222967,
+            224055
+          ],
+          "selected_id": 224055,
+          "reason": "P181_PAIRED_ACCEPT",
+          "witness": null
+        },
+        "P187": {
+          "key": "[\"lider\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]",
+          "route": "BPE",
+          "ids": [
+            315,
+            456,
+            420
+          ],
+          "selected_id": 224135,
+          "reason": "P187_DIRECT_ABSTAIN",
+          "witness": {
+            "owner": "partilerinin",
+            "owner_index": 1,
+            "group": "nominal/adjacent",
+            "key": "[\"lider\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+            "rival": "[\"lider\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]",
+            "singular_id": 224055,
+            "plural_id": 224135
+          }
+        }
+      },
+      {
+        "id": "3.137.52",
+        "unit": 20,
+        "word": "sözleri",
+        "reference": "[\"söz\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "P185": {
+          "key": "[\"söz\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+          "route": "MORPH",
+          "ids": [
+            54087,
+            222967,
+            224055
+          ],
+          "selected_id": 224055,
+          "reason": "P181_PAIRED_ACCEPT",
+          "witness": null
+        },
+        "P187": {
+          "key": "[\"söz\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]",
+          "route": "BPE",
+          "ids": [
+            657,
+            420
+          ],
+          "selected_id": 224135,
+          "reason": "P187_DIRECT_ABSTAIN",
+          "witness": {
+            "owner": "bestelerin",
+            "owner_index": 9,
+            "group": "nominal/adjacent",
+            "key": "[\"söz\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+            "rival": "[\"söz\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]",
+            "singular_id": 224055,
+            "plural_id": 224135
+          }
+        }
+      },
+      {
+        "id": "3.172.39",
+        "unit": 16,
+        "word": "ücretleri",
+        "reference": "[\"ücret\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "P185": {
+          "key": "[\"ücret\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+          "route": "MORPH",
+          "ids": [
+            66795,
+            222967,
+            224055
+          ],
+          "selected_id": 224055,
+          "reason": "P181_PAIRED_ACCEPT",
+          "witness": null
+        },
+        "P187": {
+          "key": "[\"ücret\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]",
+          "route": "BPE",
+          "ids": [
+            1951,
+            420
+          ],
+          "selected_id": 224135,
+          "reason": "P187_DIRECT_ABSTAIN",
+          "witness": {
+            "owner": "insanların",
+            "owner_index": 7,
+            "group": "nominal/adjacent",
+            "key": "[\"ücret\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+            "rival": "[\"ücret\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]",
+            "singular_id": 224055,
+            "plural_id": 224135
+          }
+        }
+      },
+      {
+        "id": "3.194.49",
+        "unit": 10,
+        "word": "gübreleri",
+        "reference": "[\"gübre\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "P185": {
+          "key": "[\"gübre\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+          "route": "BPE",
+          "ids": [
+            845,
+            106,
+            122,
+            887
+          ],
+          "selected_id": 224055,
+          "reason": "P180_BPE",
+          "witness": null
+        },
+        "P187": {
+          "key": "[\"gübre\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]",
+          "route": "BPE",
+          "ids": [
+            845,
+            106,
+            122,
+            887
+          ],
+          "selected_id": 224135,
+          "reason": "P187_DIRECT_ABSTAIN",
+          "witness": {
+            "owner": "hayvanların",
+            "owner_index": 4,
+            "group": "nominal/adjacent",
+            "key": "[\"gübre\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+            "rival": "[\"gübre\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]",
+            "singular_id": 224055,
+            "plural_id": 224135
+          }
+        }
+      }
+    ],
+    "dev_sentences_checked": 12,
+    "regressions": 4,
+    "wrong_published_replacements": 0
+  },
+  "calibration": {
+    "counts": {
+      "pronoun/adjacent": {
+        "train": {},
+        "fit": {},
+        "threshold": {}
+      },
+      "nominal/adjacent": {
+        "train": {
+          "wrong": 33
+        },
+        "fit": {
+          "correct": 2,
+          "wrong": 7
+        },
+        "threshold": {
+          "wrong": 2
+        }
+      },
+      "pronoun/clitic": {
+        "train": {},
+        "fit": {},
+        "threshold": {}
+      },
+      "nominal/clitic": {
+        "train": {},
+        "fit": {},
+        "threshold": {}
+      }
+    },
+    "reasons": {
+      "pronoun/adjacent": "NO_FIT_SUPPORT",
+      "nominal/adjacent": "FIT_CONFLICT",
+      "pronoun/clitic": "NO_FIT_SUPPORT",
+      "nominal/clitic": "NO_FIT_SUPPORT"
+    },
+    "enabled": [],
+    "excluded_overlap_documents": [],
+    "identity": {
+      "a1": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+      "scorer": "P187:c0aaa8dae4ca401cacfecb55ac4f437789948c9022f48d5f6daad32369349066:P181C:P21:66f32acc629b41b43dbc90b20c92fa09c587fcff06f368c90c9bbebe6173112b:90af1a6da18ec6e570263106f5c5e0d17b7d6bbbd2474511266991d1c76f71c6:294cac0e56c43242fbd0f9faf446f0a87a74d5300ac05a12d2fe540cd6649e81:0fbc653fe42f2689968f9694a69ed149caca489f18bd375d2351c61f749b9ae8:ce380cab054137985c3ec75ba67c2cf0d253d1c162379ee057ce1c12ec7d79b8:540ec3b4348f9fceaeb3e1f7f738ac2974da6d9527da5f017edefa4b77427f41:isaret:P185:68e221038b5d1375b4b2670d79c2df849fe80a632a2a53e0f7685546869f76ea:P184:09fcd83d85a181643c27c6c306255d66dd1e88560d93d842b28789e6a20490ee",
+      "parent_a3": "P181C:P21:66f32acc629b41b43dbc90b20c92fa09c587fcff06f368c90c9bbebe6173112b:90af1a6da18ec6e570263106f5c5e0d17b7d6bbbd2474511266991d1c76f71c6:294cac0e56c43242fbd0f9faf446f0a87a74d5300ac05a12d2fe540cd6649e81:0fbc653fe42f2689968f9694a69ed149caca489f18bd375d2351c61f749b9ae8:ce380cab054137985c3ec75ba67c2cf0d253d1c162379ee057ce1c12ec7d79b8:540ec3b4348f9fceaeb3e1f7f738ac2974da6d9527da5f017edefa4b77427f41:isaret",
+      "parent_a2": "P185:68e221038b5d1375b4b2670d79c2df849fe80a632a2a53e0f7685546869f76ea:P184:09fcd83d85a181643c27c6c306255d66dd1e88560d93d842b28789e6a20490ee",
+      "calibration": "caef51a542cc1d7a1d0c025779ca3adfffd6a988127fd6f8afae080d8c52ac8b"
+    },
+    "evidence": "e4ee46efb2aab91438a74787747e4ba84bbb4fa57fa9d99fcefb772f90a1c8ff"
+  },
+  "a2": "P187-A2:d735b4ccd720c04d2840bacde36a25d8ade292c5a682fd202ae72e24375b6778",
+  "pilot_criterion_met": false
+}

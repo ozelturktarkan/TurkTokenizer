@@ -1,0 +1,379 @@
+{
+  "stage": "P86",
+  "status": "COMPLETE",
+  "engineering": "PASS",
+  "created_utc": "2026-09-16T20:48:17.146680+00:00",
+  "benchmark_14": {
+    "baseline": {
+      "processes": 3,
+      "warm_samples": 9,
+      "positions": 755,
+      "serialized_bytes": 3850,
+      "load_plus_first_seconds": 4.185673300002236,
+      "first_total_seconds": 3.7477845000103116,
+      "warm_seconds": {
+        "total_seconds": 0.326511000021128,
+        "encoding_seconds": 0.31515819995547645,
+        "p82_analysis_seconds": 0.3033377,
+        "representation_seconds": 0.0085618,
+        "feature_tensor_seconds": 0.006304999988060445,
+        "model_seconds": 0.004870300006587058
+      },
+      "warm_total_range_seconds": [
+        0.3224624999857042,
+        0.3670169000106398
+      ],
+      "host_rss_mib": 34.0859375,
+      "rss_sum_mib": 48.6484375,
+      "native_memory": {
+        "rss_mib": 14.51171875,
+        "peak_rss_mib": 15.1171875,
+        "private_commit_mib": 10.96875,
+        "peak_private_commit_mib": 11.32421875
+      },
+      "warm_phase_seconds": [
+        0.0013339,
+        0.0221441,
+        0.197608,
+        0.0341809,
+        0.0233127
+      ],
+      "warm_cache": {
+        "entries": 382,
+        "hits": 1694,
+        "misses": 382,
+        "payload_bytes": 1158735,
+        "payload_limit": 4194304,
+        "serialized_bytes": 1140790
+      }
+    },
+    "mapped": {
+      "processes": 3,
+      "warm_samples": 9,
+      "positions": 755,
+      "serialized_bytes": 3850,
+      "load_plus_first_seconds": 3.868382200045744,
+      "first_total_seconds": 3.4225874000112526,
+      "warm_seconds": {
+        "total_seconds": 0.1822829000011552,
+        "encoding_seconds": 0.17059469994273968,
+        "p82_analysis_seconds": 0.1589148,
+        "representation_seconds": 0.008838300000000002,
+        "feature_tensor_seconds": 0.006401500082574785,
+        "model_seconds": 0.004736100003356114
+      },
+      "warm_total_range_seconds": [
+        0.1795960000017658,
+        0.18540430002030917
+      ],
+      "host_rss_mib": 34.0703125,
+      "rss_sum_mib": 74.90625,
+      "native_memory": {
+        "rss_mib": 40.8671875,
+        "peak_rss_mib": 41.36328125,
+        "private_commit_mib": 10.796875,
+        "peak_private_commit_mib": 11.07421875
+      },
+      "warm_phase_seconds": [
+        0.0012779,
+        0.0222052,
+        0.1140893,
+        0.0107843,
+        0.0032672
+      ],
+      "warm_cache": {
+        "entries": 382,
+        "hits": 1694,
+        "misses": 382,
+        "payload_bytes": 1158735,
+        "payload_limit": 4194304,
+        "serialized_bytes": 1140790
+      }
+    },
+    "fast": {
+      "processes": 3,
+      "warm_samples": 9,
+      "positions": 755,
+      "serialized_bytes": 3850,
+      "load_plus_first_seconds": 3.8672887999855448,
+      "first_total_seconds": 3.416721099987626,
+      "warm_seconds": {
+        "total_seconds": 0.17583530000410974,
+        "encoding_seconds": 0.16434630006551743,
+        "p82_analysis_seconds": 0.15938619999999998,
+        "representation_seconds": 0.0021352999999999997,
+        "feature_tensor_seconds": 0.006312800047453493,
+        "model_seconds": 0.004777900001499802
+      },
+      "warm_total_range_seconds": [
+        0.1740538000012748,
+        0.18257499998435378
+      ],
+      "host_rss_mib": 33.984375,
+      "rss_sum_mib": 74.66015625,
+      "native_memory": {
+        "rss_mib": 40.67578125,
+        "peak_rss_mib": 41.20703125,
+        "private_commit_mib": 10.55078125,
+        "peak_private_commit_mib": 10.8671875
+      },
+      "warm_phase_seconds": [
+        0.0012611,
+        0.0219369,
+        0.114902,
+        0.0109089,
+        0.0032859
+      ],
+      "warm_cache": {
+        "entries": 382,
+        "hits": 1694,
+        "misses": 382,
+        "payload_bytes": 1158735,
+        "payload_limit": 4194304,
+        "serialized_bytes": 1140790
+      }
+    },
+    "bpe": {
+      "processes": 3,
+      "warm_samples": 9,
+      "positions": 798,
+      "serialized_bytes": 3192,
+      "load_plus_first_seconds": 0.14890760002890602,
+      "first_total_seconds": 0.011427899997215718,
+      "warm_seconds": {
+        "total_seconds": 0.008375200006412342,
+        "encoding_seconds": 0.0023651999654248357,
+        "p82_analysis_seconds": 0.0,
+        "representation_seconds": 0.0,
+        "feature_tensor_seconds": 0.0016324000607710332,
+        "model_seconds": 0.004280300025129691
+      },
+      "warm_total_range_seconds": [
+        0.008153999981004745,
+        0.008708700013812631
+      ],
+      "host_rss_mib": 40.65625,
+      "rss_sum_mib": 40.65625
+    },
+    "bpe_rust": {
+      "processes": 3,
+      "warm_samples": 9,
+      "positions": 798,
+      "serialized_bytes": 3192,
+      "load_plus_first_seconds": 0.4446986000111792,
+      "first_total_seconds": 0.010955499979900196,
+      "warm_seconds": {
+        "total_seconds": 0.010286599979735911,
+        "encoding_seconds": 0.00392050005029887,
+        "p82_analysis_seconds": 0.0,
+        "representation_seconds": 0.0,
+        "feature_tensor_seconds": 0.0018025000172201544,
+        "model_seconds": 0.004535500018391758
+      },
+      "warm_total_range_seconds": [
+        0.010013999999500811,
+        0.01070300000719726
+      ],
+      "host_rss_mib": 33.77734375,
+      "rss_sum_mib": 40.20703125,
+      "native_memory": {
+        "rss_mib": 6.43359375,
+        "peak_rss_mib": 6.43359375,
+        "private_commit_mib": 3.37109375,
+        "peak_private_commit_mib": 3.375
+      }
+    }
+  },
+  "benchmark_84": {
+    "baseline": {
+      "first": {
+        "seconds": 58.249246599996695,
+        "seconds_range": [
+          58.22811850000289,
+          58.52979209998739
+        ],
+        "analysis_seconds": 58.074565199999995,
+        "representation_seconds": 0.15089859999999997,
+        "phase_seconds": [
+          0.0197444,
+          51.9790405,
+          4.4271976,
+          0.6661824,
+          0.5060902
+        ],
+        "memory": {
+          "rss_mib": 21.4296875,
+          "peak_rss_mib": 21.4296875,
+          "private_commit_mib": 17.8359375,
+          "peak_private_commit_mib": 17.8359375
+        },
+        "cache_hits": 3061,
+        "cache_misses": 5365
+      },
+      "repeat": {
+        "seconds": 57.587632100010524,
+        "seconds_range": [
+          57.33813249997911,
+          57.81567759998143
+        ],
+        "analysis_seconds": 57.41738260000001,
+        "representation_seconds": 0.1488346,
+        "phase_seconds": [
+          0.0192798,
+          51.349345,
+          4.4122739,
+          0.6614426,
+          0.5039654
+        ],
+        "memory": {
+          "rss_mib": 21.8984375,
+          "peak_rss_mib": 22.02734375,
+          "private_commit_mib": 18.2734375,
+          "peak_private_commit_mib": 18.29296875
+        },
+        "cache_hits": 3150,
+        "cache_misses": 5276
+      }
+    },
+    "fast": {
+      "first": {
+        "seconds": 52.28586189998896,
+        "seconds_range": [
+          52.204521899984684,
+          52.442224200000055
+        ],
+        "analysis_seconds": 52.23100289999999,
+        "representation_seconds": 0.03319890000000002,
+        "phase_seconds": [
+          0.0196753,
+          49.1483121,
+          2.6010949,
+          0.2442922,
+          0.074819
+        ],
+        "memory": {
+          "rss_mib": 76.5625,
+          "peak_rss_mib": 77.66015625,
+          "private_commit_mib": 17.03125,
+          "peak_private_commit_mib": 17.62109375
+        },
+        "cache_hits": 3061,
+        "cache_misses": 5365
+      },
+      "repeat": {
+        "seconds": 51.5774161000154,
+        "seconds_range": [
+          45.14461069999379,
+          51.65828070000862
+        ],
+        "analysis_seconds": 51.5226984,
+        "representation_seconds": 0.032253800000000006,
+        "phase_seconds": [
+          0.0190191,
+          48.468179,
+          2.5834664,
+          0.2332041,
+          0.072503
+        ],
+        "memory": {
+          "rss_mib": 78.19140625,
+          "peak_rss_mib": 78.30859375,
+          "private_commit_mib": 17.76171875,
+          "peak_private_commit_mib": 18.40234375
+        },
+        "cache_hits": 3150,
+        "cache_misses": 5276
+      }
+    }
+  },
+  "gains": {
+    "warm_e2e_speedup": 1.8569138279600088,
+    "warm_e2e_time_reduction_percent": 46.147204843716835,
+    "first_with_load_time_reduction_percent": 7.606530113483078,
+    "panel_first_speedup": 1.1140534837393394,
+    "panel_repeat_speedup": 1.1165280553864996,
+    "fast_vs_bpe_warm_time_ratio": 20.994758318545728
+  },
+  "validation": {
+    "exact_full_audits": 484,
+    "exact_physical_id_documents": 2084,
+    "exact_wire_documents": 2084,
+    "utf8_roundtrips": 2084,
+    "exact_unfuse_documents": 2084,
+    "full_smoke_analysis_checks": 48,
+    "extra_cache_audits": 56
+  },
+  "quality": {
+    "mean_macro_f1": {
+      "fused_sum": 0.787474758891029,
+      "fused_proj": 0.7708085632049279
+    },
+    "all_six_models_probability_difference": 0,
+    "scope": "Existing 400-comment development set; unchanged P85 predictions, no new accuracy evidence"
+  },
+  "preserved_positions": {
+    "panel": {
+      "documents": 84,
+      "p85_positions": 15940,
+      "p84_positions": 19346,
+      "bpe_positions": 18310,
+      "p85_wire_bytes": 77913,
+      "p84_wire_bytes": 81326,
+      "bpe_u32_bytes": 73240,
+      "bpe_varint_bytes": 34264,
+      "fewer_than_bpe": 84,
+      "equal_bpe": 0,
+      "more_than_bpe": 0,
+      "bpe_units": 9666,
+      "fused_root_suffix": 3406,
+      "local_suffix_atoms": 6344,
+      "prefix_flags": 5961,
+      "roots_without_attached_suffix": 2803,
+      "orphan_suffix_packets": 65
+    },
+    "train": {
+      "documents": 1600,
+      "p85_positions": 62918,
+      "p84_positions": 79698,
+      "bpe_positions": 66241,
+      "p85_wire_bytes": 364633,
+      "p84_wire_bytes": 381442,
+      "bpe_u32_bytes": 264964,
+      "bpe_varint_bytes": 130960,
+      "fewer_than_bpe": 1147,
+      "equal_bpe": 453,
+      "more_than_bpe": 0,
+      "roots_without_attached_suffix": 19253,
+      "prefix_flags": 34767,
+      "bpe_units": 26774,
+      "fused_root_suffix": 16780,
+      "local_suffix_atoms": 30322,
+      "orphan_suffix_packets": 111
+    },
+    "evaluation": {
+      "documents": 400,
+      "p85_positions": 15576,
+      "p84_positions": 19429,
+      "bpe_positions": 16957,
+      "p85_wire_bytes": 87118,
+      "p84_wire_bytes": 90978,
+      "bpe_u32_bytes": 67828,
+      "bpe_varint_bytes": 32940,
+      "fewer_than_bpe": 333,
+      "equal_bpe": 67,
+      "more_than_bpe": 0,
+      "fused_root_suffix": 3853,
+      "local_suffix_atoms": 6980,
+      "prefix_flags": 8029,
+      "roots_without_attached_suffix": 4479,
+      "bpe_units": 7219,
+      "orphan_suffix_packets": 25
+    }
+  },
+  "all_f32_weights_unchanged": true,
+  "public_default_changed": false,
+  "new_independent_accuracy_claim": false,
+  "accuracy_superiority_demonstrated": false,
+  "bpe_overall_superiority_demonstrated": false,
+  "closed_test_used": false
+}

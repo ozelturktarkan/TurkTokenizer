@@ -1,0 +1,98 @@
+{
+  "phase": "P587",
+  "source_run": "20261224T063944695607Z",
+  "reference_run": "20261224T062728668084Z",
+  "tie_run": "20261224T054402023572Z",
+  "pool_run": "20261224T042554030031Z",
+  "base": "baglam",
+  "review": "4b1fa9ac97c9f75b072a0458e7c745d9d7a427998bba3a61e4242ae3751d3ab2",
+  "arms": [
+    "yerel",
+    "ipucu"
+  ],
+  "primary": "yerel",
+  "comparison": "ipucu",
+  "scope": {
+    "dev": 1985,
+    "p225": 512,
+    "sentences": 2497,
+    "positions": 28450,
+    "slots": 28065,
+    "focus": 147,
+    "candidates": 949,
+    "focus_sentences": 139,
+    "focus_dev": 75,
+    "focus_p225": 72,
+    "accepted": 23708,
+    "aligned": 23706,
+    "unaligned": 2,
+    "ambiguous": 16392,
+    "all_candidates": 73014,
+    "gaps": 98,
+    "base_correct": 22164,
+    "base_wrong": 245,
+    "base_bpe": 4634
+  },
+  "groups": {
+    "tied": 94,
+    "behind": 44,
+    "same_ids": 2,
+    "prior": 7
+  },
+  "physical": {
+    "distinct": 126,
+    "shared": 12,
+    "multiple": 9
+  },
+  "protections": {
+    "correct": 22164,
+    "blocks": 27,
+    "history": 489,
+    "last5": 5,
+    "prior19": 19,
+    "prior143": 143,
+    "ne_correct": 76,
+    "ne_unknown": 5,
+    "gaps": 98,
+    "repeats": 10
+  },
+  "a1_contract_id": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "models": {
+    "P185": {
+      "a1": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+      "a3": "P181C:P21:66f32acc629b41b43dbc90b20c92fa09c587fcff06f368c90c9bbebe6173112b:90af1a6da18ec6e570263106f5c5e0d17b7d6bbbd2474511266991d1c76f71c6:294cac0e56c43242fbd0f9faf446f0a87a74d5300ac05a12d2fe540cd6649e81:0fbc653fe42f2689968f9694a69ed149caca489f18bd375d2351c61f749b9ae8:ce380cab054137985c3ec75ba67c2cf0d253d1c162379ee057ce1c12ec7d79b8:540ec3b4348f9fceaeb3e1f7f738ac2974da6d9527da5f017edefa4b77427f41:isaret",
+      "a2": "P185:68e221038b5d1375b4b2670d79c2df849fe80a632a2a53e0f7685546869f76ea:P184:09fcd83d85a181643c27c6c306255d66dd1e88560d93d842b28789e6a20490ee"
+    },
+    "A": {
+      "a1": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+      "a2": "P562:A:6e485f6da29417a2b6a7723e028e778368ff116091962ccc578b9f85ac5c45f5",
+      "a3": "P561:A:b568bc0e3f67e06058f10c74c9edacf512f62567a2d1f97e4111013a028d6a4b"
+    },
+    "B": {
+      "a1": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+      "a2": "P562:B:c8648665fad073fb2926bf347896daef8e68e39baf62124a3351111f87f8f4e4",
+      "a3": "P561:B:036479fdce368fc44681e0723fc5fc70269019c200affad47f92f816a56aa4e8"
+    }
+  },
+  "package": {
+    "__init__.py": "3fa479b30fe8a8312b3f19035149209b54671e8f02dd71b5dcdc54b2f9bec0b9",
+    "hazirla.py": "f0a3ebaa1d51deaa363a219b70e350e3faf47c6e709bc074048d76b282ad42e2",
+    "izler.py": "4854478dd88e532f50cd06a6931744171d3556ec9a67243a4aad026f1683ade2",
+    "kontrol.py": "1da060addc6906becc0d818fb58398b363dea7a3704c52cf53356e6849db9fe1",
+    "kural.py": "7312e10af0e6e26dcf2cc7afe11a0c653c9bb5661372738db5ff9497b71604de",
+    "olcum.py": "6caa781608310680ab0291320a08bb15ee0c547dc4924e1fda6808ea7f2684f7",
+    "rapor.py": "a5926de864f6bd7dbc0a3e8b08a9940af621f3db152880ce2384dba2b7884a73",
+    "run.py": "e36203c04f5aa431596574f11bfddf616b1b69920139e7bb9d17c7003c0d9fc0",
+    "BASLAT.cmd": "b2c8dbb338a6cfae8120bc72c39129ade17bf279dac4bca1ca6b6681b55bb323",
+    "README.md": "335829adbb882ea5aad4c87814a442d824f88b1f189e2156837be6f21047ffb7"
+  },
+  "runner": "BASLAT.cmd",
+  "experiment_started": false,
+  "training_applied": false,
+  "calibration_applied": false,
+  "production_changed": false,
+  "labels_changed": false,
+  "sealed_test_used": false,
+  "independent_result": false,
+  "shadow_only": true
+}

@@ -1,0 +1,509 @@
+{
+  "phase": "P424",
+  "totals": {
+    "sentences": 27512,
+    "tokens": 364498,
+    "documents": 271,
+    "unique_contents": 26957,
+    "duplicate_rows": 555,
+    "repeated_contents": 464
+  },
+  "inventory": {
+    "cache": {
+      "parent": 66417,
+      "delta": 6061,
+      "replaced": 5331
+    },
+    "positions": {
+      "ready": 295907,
+      "non_morph": 60996,
+      "no_keys": 5249,
+      "not_mapped": 2291,
+      "control": 55
+    },
+    "controls": {
+      "spelling": {
+        "total": 3,
+        "present": 3,
+        "absent": []
+      },
+      "no_native_path": {
+        "total": 52,
+        "present": 52,
+        "absent": []
+      }
+    }
+  },
+  "checks": [
+    "422/finite_is_not_proof",
+    "422/chain_only",
+    "422/short_repeat",
+    "422/shift",
+    "422/optional_note",
+    "422/no_shift",
+    "422/no_skipping",
+    "422/same_lemma",
+    "422/same_case",
+    "422/same_person",
+    "422/no_join",
+    "422/no_bare",
+    "422/no_bridge",
+    "422/alignment",
+    "422/reserved",
+    "422/same_key",
+    "422/prior_block",
+    "422/other",
+    "422/joint",
+    "422/preserve",
+    "423/parallel_acc",
+    "423/positions",
+    "423/finite_third",
+    "423/third_ambiguous",
+    "423/inf_cut",
+    "423/inf_finite",
+    "423/two_inf",
+    "423/no_crossing",
+    "423/immediate_only",
+    "423/stop_first",
+    "423/agreement_only",
+    "423/no_parallel",
+    "423/no_person",
+    "423/multi_person",
+    "423/mixed",
+    "423/multiple_paths",
+    "423/blocked",
+    "423/missing",
+    "423/not_plural",
+    "423/not_acc",
+    "423/local_scope",
+    "424/scope",
+    "424/no_parallel",
+    "424/control",
+    "424/no_cache",
+    "424/supported",
+    "424/diagnostic_only",
+    "424/hypothetical_delta",
+    "424/duplicate",
+    "424/zero"
+  ],
+  "counts": {
+    "p418": {
+      "n": 18376,
+      "unique": 18191,
+      "sentences": 9076,
+      "contents": 8963,
+      "documents": 271,
+      "gen": 2753,
+      "bare": 0,
+      "heads": 2792
+    },
+    "rf_open": {
+      "n": 3638,
+      "unique": 3594,
+      "sentences": 3440,
+      "contents": 3396,
+      "documents": 261,
+      "gen": 1405,
+      "bare": 0,
+      "heads": 1353
+    },
+    "tk_open": {
+      "n": 3509,
+      "unique": 3468,
+      "sentences": 3331,
+      "contents": 3290,
+      "documents": 260,
+      "gen": 1386,
+      "bare": 0,
+      "heads": 1321
+    },
+    "zed_open": {
+      "n": 3532,
+      "unique": 3491,
+      "sentences": 3352,
+      "contents": 3311,
+      "documents": 260,
+      "gen": 1387,
+      "bare": 0,
+      "heads": 1333
+    },
+    "ek_open": {
+      "n": 3532,
+      "unique": 3491,
+      "sentences": 3352,
+      "contents": 3311,
+      "documents": 260,
+      "gen": 1387,
+      "bare": 0,
+      "heads": 1333
+    },
+    "adjacent": {
+      "n": 81,
+      "unique": 81,
+      "sentences": 79,
+      "contents": 79,
+      "documents": 50,
+      "gen": 24,
+      "bare": 23,
+      "heads": 78
+    },
+    "linked": {
+      "n": 81,
+      "unique": 81,
+      "sentences": 79,
+      "contents": 79,
+      "documents": 50,
+      "gen": 24,
+      "bare": 23,
+      "heads": 78
+    },
+    "reviewable": {
+      "n": 24,
+      "unique": 24,
+      "sentences": 24,
+      "contents": 24,
+      "documents": 15,
+      "gen": 13,
+      "bare": 13,
+      "heads": 31
+    },
+    "eligible": {
+      "n": 24,
+      "unique": 24,
+      "sentences": 24,
+      "contents": 24,
+      "documents": 15,
+      "gen": 13,
+      "bare": 13,
+      "heads": 31
+    },
+    "open": {
+      "n": 23,
+      "unique": 23,
+      "sentences": 23,
+      "contents": 23,
+      "documents": 15,
+      "gen": 13,
+      "bare": 13,
+      "heads": 30
+    },
+    "parallel": {
+      "n": 0,
+      "unique": 0,
+      "sentences": 0,
+      "contents": 0,
+      "documents": 0,
+      "gen": 0,
+      "bare": 0,
+      "heads": 0
+    },
+    "person": {
+      "n": 0,
+      "unique": 0,
+      "sentences": 0,
+      "contents": 0,
+      "documents": 0,
+      "gen": 0,
+      "bare": 0,
+      "heads": 0
+    },
+    "changed": {
+      "n": 0,
+      "unique": 0,
+      "sentences": 0,
+      "contents": 0,
+      "documents": 0,
+      "gen": 0,
+      "bare": 0,
+      "heads": 0
+    },
+    "dual": {
+      "n": 887,
+      "unique": 875,
+      "sentences": 833,
+      "contents": 821,
+      "documents": 177,
+      "gen": 39,
+      "bare": 38,
+      "heads": 0
+    },
+    "signal": {
+      "n": 1,
+      "unique": 1,
+      "sentences": 1,
+      "contents": 1,
+      "documents": 1,
+      "gen": 1,
+      "bare": 1,
+      "heads": 1
+    },
+    "signal_blocked": {
+      "n": 1,
+      "unique": 1,
+      "sentences": 1,
+      "contents": 1,
+      "documents": 1,
+      "gen": 1,
+      "bare": 1,
+      "heads": 1
+    },
+    "signal_held": {
+      "n": 0,
+      "unique": 0,
+      "sentences": 0,
+      "contents": 0,
+      "documents": 0,
+      "gen": 0,
+      "bare": 0,
+      "heads": 0
+    },
+    "without_prior": {
+      "n": 78,
+      "unique": 78,
+      "sentences": 76,
+      "contents": 76,
+      "documents": 49,
+      "gen": 24,
+      "bare": 23,
+      "heads": 76
+    },
+    "without_cards": {
+      "n": 67,
+      "unique": 67,
+      "sentences": 65,
+      "contents": 65,
+      "documents": 44,
+      "gen": 24,
+      "bare": 23,
+      "heads": 68
+    },
+    "new_changed": {
+      "n": 0,
+      "unique": 0,
+      "sentences": 0,
+      "contents": 0,
+      "documents": 0,
+      "gen": 0,
+      "bare": 0,
+      "heads": 0
+    },
+    "new_change_no_card": {
+      "n": 0,
+      "unique": 0,
+      "sentences": 0,
+      "contents": 0,
+      "documents": 0,
+      "gen": 0,
+      "bare": 0,
+      "heads": 0
+    }
+  },
+  "states": {
+    "p418": {
+      "hypothesis": 1599,
+      "blocked": 16771,
+      "supported": 6
+    },
+    "rf": {
+      "hypothesis": 3632,
+      "blocked": 14738,
+      "supported": 6
+    },
+    "tk": {
+      "hypothesis": 3503,
+      "blocked": 14738,
+      "defer": 129,
+      "supported": 6
+    },
+    "zed": {
+      "hypothesis": 3526,
+      "blocked": 14738,
+      "defer": 106,
+      "supported": 6
+    },
+    "ek": {
+      "hypothesis": 3526,
+      "blocked": 14738,
+      "defer": 106,
+      "supported": 6
+    }
+  },
+  "stops": {
+    "blocked": 57,
+    "no_parallel": 14,
+    "unavailable": 9,
+    "held": 1
+  },
+  "reasons": {
+    "clause": 18,
+    "coordination": 37,
+    "multiple_owners": 17,
+    "overlap": 7,
+    "multiple_heads": 5,
+    "no_keys": 6,
+    "unaligned": 2
+  },
+  "signal_barriers": {
+    "coordination": 1
+  },
+  "signals": {
+    "unknown": 80,
+    "split_weaker": 1
+  },
+  "no_person": {},
+  "history": {
+    "owner_card": 12,
+    "head_card": 11,
+    "prior_sid": 3,
+    "prior_content": 3,
+    "old_pair": 1
+  },
+  "prior_sentences": 99,
+  "prior_contents": 96,
+  "regression": {
+    "reference": 196,
+    "observed": 196,
+    "missing": [],
+    "differences": [],
+    "exact": true
+  },
+  "anchors": {
+    "1.15.172": {
+      "sid": "1.15.172",
+      "i": 3,
+      "found": true,
+      "stop": "no_parallel",
+      "observed": {
+        "E": false,
+        "K": "possible",
+        "EK": "unknown"
+      },
+      "previous": {
+        "E": false,
+        "K": "possible",
+        "EK": "unknown"
+      },
+      "matches": true
+    },
+    "T+": {
+      "sid": "2.1.3367",
+      "i": 0,
+      "found": true,
+      "stop": "blocked",
+      "observed": {
+        "E": true,
+        "K": "conflict",
+        "EK": "split_weaker"
+      },
+      "previous": {
+        "E": true,
+        "K": "conflict",
+        "EK": "split_weaker"
+      },
+      "matches": true
+    },
+    "2.1.2004": {
+      "sid": "2.1.2004",
+      "i": 10,
+      "found": true,
+      "stop": "held",
+      "observed": {
+        "E": true,
+        "K": "unknown",
+        "EK": "unknown"
+      },
+      "previous": {
+        "E": true,
+        "K": "unknown",
+        "EK": "unknown"
+      },
+      "matches": true
+    }
+  },
+  "examples": {
+    "blocked": [
+      {
+        "address": [
+          "1.2.351/3",
+          "1.2.351/4"
+        ],
+        "phrase": "derin gözleri"
+      },
+      {
+        "address": [
+          "1.3.26/3",
+          "1.3.26/4"
+        ],
+        "phrase": "evin odası"
+      },
+      {
+        "address": [
+          "1.3.178/8",
+          "1.3.178/9"
+        ],
+        "phrase": "boyun eğmeleri"
+      }
+    ],
+    "no_parallel": [
+      {
+        "address": [
+          "1.3.169/0",
+          "1.3.169/1"
+        ],
+        "phrase": "Evin çatısı"
+      },
+      {
+        "address": [
+          "1.5.575/3",
+          "1.5.575/4"
+        ],
+        "phrase": "yarın yarını"
+      },
+      {
+        "address": [
+          "1.8.296/10",
+          "1.8.296/11"
+        ],
+        "phrase": "boyun bağı"
+      }
+    ],
+    "unavailable": [
+      {
+        "address": [
+          "2.1.1719/6",
+          "2.1.1719/7"
+        ],
+        "phrase": "izin değişiklikleri"
+      },
+      {
+        "address": [
+          "2.1.2117/9",
+          "2.1.2117/10"
+        ],
+        "phrase": "dizin yolları"
+      },
+      {
+        "address": [
+          "2.1.2476/0",
+          "2.1.2476/1"
+        ],
+        "phrase": "İzin kodları"
+      }
+    ],
+    "held": [
+      {
+        "address": [
+          "2.1.2004/10",
+          "2.1.2004/11"
+        ],
+        "phrase": "dizin hizmeti"
+      }
+    ]
+  },
+  "applied": false,
+  "production_changed": false,
+  "training_applied": false,
+  "agent_draft": true,
+  "independent_evaluation": false,
+  "sealed_test_used": false
+}

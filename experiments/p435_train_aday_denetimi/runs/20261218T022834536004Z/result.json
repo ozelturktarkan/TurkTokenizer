@@ -1,0 +1,435 @@
+{
+  "phase": "P435",
+  "totals": {
+    "sentences": 27512,
+    "tokens": 364498,
+    "cases": 863,
+    "metadata": 210096,
+    "proposals": 32385,
+    "words": 306349,
+    "contents": 26957,
+    "documents": 271
+  },
+  "agent_draft": true,
+  "independent_evaluation": false,
+  "applied": false,
+  "training_applied": false,
+  "calibration_applied": false,
+  "checks": [
+    "no_label",
+    "unsupported",
+    "incomplete",
+    "no_cache",
+    "empty",
+    "root_gap",
+    "pos_gap",
+    "path_gap",
+    "unique",
+    "multiple",
+    "absent",
+    "match",
+    "different",
+    "outside",
+    "no_choice",
+    "pair",
+    "left_only",
+    "right_only",
+    "neither",
+    "unavailable"
+  ],
+  "present": 287390,
+  "absent": 12669,
+  "cohorts": {
+    "main": {
+      "n": 3532,
+      "unique": 3491,
+      "pair": {
+        "pair": 2779,
+        "left_only": 276,
+        "right_only": 245,
+        "other_pair": 6,
+        "unavailable": 128,
+        "neither": 98
+      },
+      "left": {
+        "multiple": 3182,
+        "unique": 273,
+        "pos_gap": 43,
+        "root_gap": 24,
+        "no_label": 3,
+        "unsupported": 6,
+        "path_gap": 1
+      },
+      "right": {
+        "multiple": 3028,
+        "unique": 453,
+        "pos_gap": 32,
+        "root_gap": 16,
+        "no_label": 2,
+        "path_gap": 1
+      },
+      "pronoun": 18,
+      "modifier": 30,
+      "possessive": 3003
+    },
+    "alerts": {
+      "n": 34,
+      "unique": 32,
+      "pair": {
+        "neither": 8,
+        "left_only": 18,
+        "unavailable": 2,
+        "pair": 4,
+        "right_only": 2
+      },
+      "left": {
+        "multiple": 30,
+        "unique": 2,
+        "pos_gap": 1,
+        "root_gap": 1
+      },
+      "right": {
+        "multiple": 34
+      },
+      "pronoun": 8,
+      "modifier": 19,
+      "possessive": 6
+    },
+    "overlap": {
+      "n": 86,
+      "unique": 86,
+      "pair": {
+        "right_only": 79,
+        "neither": 3,
+        "pair": 4
+      },
+      "left": {
+        "multiple": 86
+      },
+      "right": {
+        "multiple": 62,
+        "unique": 24
+      },
+      "pronoun": 0,
+      "modifier": 0,
+      "possessive": 83
+    },
+    "regression": {
+      "n": 29,
+      "unique": 28,
+      "pair": {
+        "neither": 16,
+        "right_only": 13
+      },
+      "left": {
+        "multiple": 29
+      },
+      "right": {
+        "multiple": 25,
+        "unique": 4
+      },
+      "pronoun": 3,
+      "modifier": 4,
+      "possessive": 13
+    },
+    "later": {
+      "n": 1,
+      "unique": 1,
+      "pair": {
+        "left_only": 1
+      },
+      "left": {
+        "multiple": 1
+      },
+      "right": {
+        "multiple": 1
+      },
+      "pronoun": 0,
+      "modifier": 1,
+      "possessive": 0
+    },
+    "local": {
+      "n": 3,
+      "unique": 3,
+      "pair": {
+        "pair": 1,
+        "left_only": 2
+      },
+      "left": {
+        "multiple": 3
+      },
+      "right": {
+        "multiple": 3
+      },
+      "pronoun": 0,
+      "modifier": 1,
+      "possessive": 1
+    },
+    "modifier_open": {
+      "n": 6,
+      "unique": 6,
+      "pair": {
+        "left_only": 6
+      },
+      "left": {
+        "multiple": 6
+      },
+      "right": {
+        "multiple": 6
+      },
+      "pronoun": 0,
+      "modifier": 6,
+      "possessive": 0
+    },
+    "outer_case": {
+      "n": 3,
+      "unique": 3,
+      "pair": {
+        "pair": 3
+      },
+      "left": {
+        "unique": 1,
+        "multiple": 2
+      },
+      "right": {
+        "multiple": 3
+      },
+      "pronoun": 0,
+      "modifier": 0,
+      "possessive": 3
+    },
+    "owner_alt": {
+      "n": 8,
+      "unique": 6,
+      "pair": {
+        "neither": 6,
+        "right_only": 2
+      },
+      "left": {
+        "multiple": 8
+      },
+      "right": {
+        "multiple": 8
+      },
+      "pronoun": 0,
+      "modifier": 6,
+      "possessive": 2
+    },
+    "pronoun_open": {
+      "n": 2,
+      "unique": 2,
+      "pair": {
+        "neither": 2
+      },
+      "left": {
+        "multiple": 2
+      },
+      "right": {
+        "multiple": 2
+      },
+      "pronoun": 2,
+      "modifier": 0,
+      "possessive": 0
+    },
+    "quantifier": {
+      "n": 5,
+      "unique": 5,
+      "pair": {
+        "left_only": 4,
+        "unavailable": 1
+      },
+      "left": {
+        "multiple": 4,
+        "root_gap": 1
+      },
+      "right": {
+        "multiple": 5
+      },
+      "pronoun": 0,
+      "modifier": 5,
+      "possessive": 0
+    },
+    "verb_alt": {
+      "n": 6,
+      "unique": 6,
+      "pair": {
+        "left_only": 5,
+        "unavailable": 1
+      },
+      "left": {
+        "unique": 1,
+        "pos_gap": 1,
+        "multiple": 4
+      },
+      "right": {
+        "multiple": 6
+      },
+      "pronoun": 6,
+      "modifier": 0,
+      "possessive": 0
+    }
+  },
+  "reserved": {
+    "spelling": {
+      "no_label": 1,
+      "empty": 1,
+      "multiple": 1
+    },
+    "no_native_path": {
+      "empty": 52
+    }
+  },
+  "counts": {
+    "sentences": 27512,
+    "tokens": 364498,
+    "cases": 863,
+    "metadata": 210096,
+    "proposals": 32385,
+    "words": 306349,
+    "contents": 26957,
+    "documents": 271
+  },
+  "stats": {
+    "sentences": {
+      "ranker_fit": 24853,
+      "assessment": 855,
+      "fit": 835,
+      "threshold": 969
+    },
+    "metadata": {
+      "EXACT_WORD": 210010,
+      "PROJECTED_WORD": 86
+    },
+    "meta_rows": {
+      "candidate_rows": 944360
+    },
+    "all": {
+      "multiple": 210010,
+      "unique": 77380,
+      "non_word": 58149,
+      "non_morph": 4275,
+      "empty": 4619,
+      "root_gap": 2749,
+      "split": 863,
+      "pos_gap": 4427,
+      "unsupported": 232,
+      "no_label": 861,
+      "path_gap": 874,
+      "boundary": 59
+    },
+    "alignment": {
+      "exact": 301211,
+      "non_morph": 4275,
+      "split": 863
+    },
+    "words": {
+      "multiple": 210010,
+      "unique": 77380,
+      "non_morph": 4275,
+      "empty": 4619,
+      "root_gap": 2749,
+      "split": 863,
+      "pos_gap": 4427,
+      "unsupported": 232,
+      "no_label": 861,
+      "path_gap": 874,
+      "boundary": 59
+    },
+    "group_0": {
+      "multiple": 189092,
+      "unique": 68590,
+      "non_morph": 3412,
+      "empty": 4084,
+      "root_gap": 2360,
+      "split": 719,
+      "pos_gap": 3916,
+      "unsupported": 200,
+      "no_label": 780,
+      "path_gap": 770,
+      "boundary": 20
+    },
+    "target_origin": {
+      "EXACT_WORD": 300291,
+      "PROJECTED_WORD": 128
+    },
+    "quality": {
+      "ORIGINAL": 300364,
+      "P14_EXACT_CONTEXT_CORRECTION": 18,
+      "EXACT_REVIEWED_CORRECTION": 16,
+      "P15_REPAIR_CORRECTED_CONTEXT": 21
+    },
+    "meta_status": {
+      "multiple": 210010,
+      "split": 86
+    },
+    "history": {
+      "remaining": 11330,
+      "recovered": 205
+    },
+    "history_current": {
+      "empty": 4084,
+      "root_gap": 2360,
+      "pos_gap": 3916,
+      "unsupported": 200,
+      "multiple": 205,
+      "path_gap": 770
+    },
+    "split_review": {
+      "STRUCTURAL_GROUP_BPE": 677,
+      "REMAINS_WITHOUT_CERTIFIED_UNIT_TARGET": 18,
+      "SINGLE_CORE_PHYSICALLY_ALIGNED": 128,
+      "PROTECTED_OR_NON_MORPHOLOGICAL": 40
+    },
+    "projected": {
+      "multiple": 69,
+      "no_cache": 29,
+      "unique": 30
+    },
+    "group_-1": {
+      "multiple": 14,
+      "unique": 2,
+      "non_morph": 5
+    },
+    "proposals": {
+      "match": 28946,
+      "absent": 1539,
+      "different": 746,
+      "outside": 1154
+    },
+    "inner_status": {
+      "multiple": 20904,
+      "unique": 8788,
+      "empty": 535,
+      "pos_gap": 511,
+      "no_label": 81,
+      "root_gap": 389,
+      "non_morph": 858,
+      "split": 144,
+      "path_gap": 104,
+      "boundary": 39,
+      "unsupported": 32
+    },
+    "group_1": {
+      "multiple": 20904,
+      "unique": 8788,
+      "empty": 535,
+      "pos_gap": 511,
+      "no_label": 81,
+      "root_gap": 389,
+      "non_morph": 858,
+      "split": 144,
+      "path_gap": 104,
+      "boundary": 39,
+      "unsupported": 32
+    }
+  },
+  "cache": {
+    "parent": 66417,
+    "delta": 6061,
+    "replaced": 5331
+  },
+  "frequencies": {
+    "full": 300419,
+    "inner": 269104
+  }
+}

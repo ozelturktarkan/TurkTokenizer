@@ -1,0 +1,84 @@
+{
+  "phase": "P581",
+  "source_run": "20261224T051623183988Z",
+  "base_run": "20261224T045134600059Z",
+  "base": "baglam",
+  "review": "0dde1d6de2bd112847c7d9478df399979e188b34ffe0c80632b2020956f8f77a",
+  "arms": [
+    "ertele",
+    "kosul"
+  ],
+  "primary": "kosul",
+  "comparison": "ertele",
+  "scope": {
+    "dev": 1985,
+    "p225": 512,
+    "sentences": 2497,
+    "positions": 28450,
+    "slots": 28065,
+    "focus": 10,
+    "prior_gains": 8,
+    "prior_losses": 2,
+    "mixed": 3,
+    "other": 7,
+    "wide_only": 1,
+    "leaders": 1051,
+    "base_correct": 22070,
+    "base_wrong": 339,
+    "base_bpe": 4634
+  },
+  "protections": {
+    "correct": 22070,
+    "blocks": 27,
+    "history": 489,
+    "prior49": 49,
+    "last14": 14,
+    "spared9": 9,
+    "repeats": 10,
+    "comparison": 224,
+    "remaining7": 7,
+    "gaps": 98,
+    "same2": 2,
+    "human_phrase": 1,
+    "outside": 28440
+  },
+  "a1_contract_id": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "models": {
+    "P185": {
+      "a1": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+      "a3": "P181C:P21:66f32acc629b41b43dbc90b20c92fa09c587fcff06f368c90c9bbebe6173112b:90af1a6da18ec6e570263106f5c5e0d17b7d6bbbd2474511266991d1c76f71c6:294cac0e56c43242fbd0f9faf446f0a87a74d5300ac05a12d2fe540cd6649e81:0fbc653fe42f2689968f9694a69ed149caca489f18bd375d2351c61f749b9ae8:ce380cab054137985c3ec75ba67c2cf0d253d1c162379ee057ce1c12ec7d79b8:540ec3b4348f9fceaeb3e1f7f738ac2974da6d9527da5f017edefa4b77427f41:isaret",
+      "a2": "P185:68e221038b5d1375b4b2670d79c2df849fe80a632a2a53e0f7685546869f76ea:P184:09fcd83d85a181643c27c6c306255d66dd1e88560d93d842b28789e6a20490ee"
+    },
+    "A": {
+      "a1": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+      "a2": "P562:A:6e485f6da29417a2b6a7723e028e778368ff116091962ccc578b9f85ac5c45f5",
+      "a3": "P561:A:b568bc0e3f67e06058f10c74c9edacf512f62567a2d1f97e4111013a028d6a4b"
+    },
+    "B": {
+      "a1": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+      "a2": "P562:B:c8648665fad073fb2926bf347896daef8e68e39baf62124a3351111f87f8f4e4",
+      "a3": "P561:B:036479fdce368fc44681e0723fc5fc70269019c200affad47f92f816a56aa4e8"
+    }
+  },
+  "package": {
+    "__init__.py": "45794871460dde3417f68a30574069b8319219a3d116fe31747f71748123f958",
+    "hazirla.py": "21a1ba38a9ca43780b212a2fb1b5e48c81d2514d1074ba7573851ccb7d9136b3",
+    "izler.py": "1006ad20878ad0a9b6a2362e505ac81c41ffd4e588a6b5500b080328de4bf6f5",
+    "kontrol.py": "1edc56970a1cf0542bf706516cba5050bc5a62329cc1fde9f2dae6a88a340c54",
+    "kural.py": "721e0d5a7b28c12857d7f33c723718994dd240c4f0fd114ce55bad1880ec5fdc",
+    "olcum.py": "8e29d500fd4cee65a515b72e835e07e0539c63eb85f427ad948c093208985220",
+    "rapor.py": "c244c7706840426c0415eda38f4aa2472012944a01a2bde515b1b2650d71f357",
+    "run.py": "cbb3dd87a4d37686196d6da05f3471b5dc0a0fe4e59d2ca2a1959e04c79dd8e2",
+    "BASLAT.cmd": "0d6f41879137a198969ceb379ea42ccdb82cd496d8e555be1f760e1d6a3b71a7",
+    "README.md": "171ec572697573bc9c17d8aff8c858f3ffe1aa45fad825006550ddb0ef277423"
+  },
+  "runner": "BASLAT.cmd",
+  "experiment_started": false,
+  "training_applied": false,
+  "calibration_applied": false,
+  "production_changed": false,
+  "labels_changed": false,
+  "sealed_test_used": false,
+  "independent_result": false,
+  "shadow_only": true
+}

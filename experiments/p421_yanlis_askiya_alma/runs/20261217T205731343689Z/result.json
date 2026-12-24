@@ -1,0 +1,87 @@
+{
+  "phase": "P421",
+  "modes": {
+    "P419": {
+      "lost": [],
+      "kept": [
+        "A",
+        "B",
+        "C"
+      ],
+      "negative": "hypothesis",
+      "eligible": 3
+    },
+    "T": {
+      "lost": [
+        "A"
+      ],
+      "kept": [
+        "B",
+        "C"
+      ],
+      "negative": "hypothesis",
+      "eligible": 3
+    },
+    "K": {
+      "lost": [],
+      "kept": [
+        "A",
+        "B",
+        "C"
+      ],
+      "negative": "hypothesis",
+      "eligible": 3
+    },
+    "TK": {
+      "lost": [
+        "A"
+      ],
+      "kept": [
+        "B",
+        "C"
+      ],
+      "negative": "defer",
+      "eligible": 3
+    }
+  },
+  "checks": [
+    "Başlangıç",
+    "Yeni askıya alma",
+    "aligned · alignment",
+    "search_complete · incomplete",
+    "owner_paths · missing_role",
+    "head_paths · missing_role",
+    "pairs · no_pair",
+    "rf · scope",
+    "rf_pairs · pair_filtered",
+    "rf · supported",
+    "Kişi zamiri",
+    "Eş biçimli ad",
+    "İyelik",
+    "Yanlış kişi"
+  ],
+  "surfaces": {
+    "Evin": "P11",
+    "kapısı": "P11",
+    "açıldı": "P11",
+    "o": "P11",
+    "Benim": "P11",
+    "suç": "P11",
+    "duyurum": "P21_NATIVE",
+    "duyurusunda": "P11",
+    "bulunmamı": "P11"
+  },
+  "not_tested": [
+    "D"
+  ],
+  "projection_warnings": [
+    "C"
+  ],
+  "agent_draft": true,
+  "independent_evaluation": false,
+  "model_training": false,
+  "applied": false,
+  "sealed_test_used": false,
+  "production_changed": false,
+  "source_changes": 0
+}

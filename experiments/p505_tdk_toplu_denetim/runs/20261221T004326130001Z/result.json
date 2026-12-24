@@ -1,0 +1,207 @@
+{
+  "phase": "P505",
+  "source_run": "20261221T001750489811Z",
+  "checks": [
+    "Türkçe küçük harf",
+    "Birleşik Unicode",
+    "Yalın",
+    "Çoğul",
+    "Bulunma",
+    "Yönelme",
+    "İyelik",
+    "Belirtme",
+    "Çoğul ve iyelik rakipleri",
+    "Nesne olasılığı",
+    "Ek fiil",
+    "Kesme silinmez",
+    "Aksan silinmez",
+    "Kapsam dışı ek",
+    "Tür engeli",
+    "Kalın ünlü",
+    "Kesme denemesi",
+    "Yalın kesmesiz",
+    "Türkçe büyük harf",
+    "Baş harf",
+    "Yüzey korunur",
+    "Sağ kesme",
+    "Cümle başı",
+    "Aynı tür",
+    "Ayrı özel ad",
+    "Farklı son tür",
+    "Boş aday",
+    "Sorgu kodlaması",
+    "Sözcük sınırı",
+    "Adres sınırı",
+    "Sayılı biçim",
+    "Madde ve kimlik",
+    "Açık sonuçsuz",
+    "Ağ yanıtı",
+    "Boş dizi",
+    "Bilinmeyen hata",
+    "Eksik anlamlar",
+    "Bekleyen",
+    "Sonuçsuz",
+    "Yazım farkı",
+    "Tam madde",
+    "Tür farkı",
+    "Tür eşlemesi",
+    "Özel alan ayrı",
+    "Açık özel tür",
+    "Başka sorgu",
+    "Özel ad grubu",
+    "Özel işareti",
+    "Rakip tür grubu"
+  ],
+  "totals": {
+    "focus": 18,
+    "contrast": 10,
+    "positions": 573,
+    "pairs": 416,
+    "roots": 409,
+    "answered": 409,
+    "pending": 0,
+    "empty": 16,
+    "matched": 18,
+    "ambiguous": 1,
+    "proper": 2,
+    "quoted": 13,
+    "quote_suffix": 1,
+    "control_match": 0,
+    "before": 10,
+    "preserved": 10,
+    "incomplete": 0,
+    "variants": 125
+  },
+  "states": {
+    "eşleme yok": {
+      "pairs": 3,
+      "positions": 7,
+      "proper": 1,
+      "flagged": 1,
+      "multi_doc": 0
+    },
+    "sonuç yok": {
+      "pairs": 329,
+      "positions": 446,
+      "proper": 73,
+      "flagged": 73,
+      "multi_doc": 2
+    },
+    "tür destekli": {
+      "pairs": 42,
+      "positions": 49,
+      "proper": 0,
+      "flagged": 4,
+      "multi_doc": 1
+    },
+    "tür farklı": {
+      "pairs": 38,
+      "positions": 65,
+      "proper": 14,
+      "flagged": 17,
+      "multi_doc": 3
+    },
+    "yazım farklı": {
+      "pairs": 4,
+      "positions": 6,
+      "proper": 0,
+      "flagged": 0,
+      "multi_doc": 0
+    }
+  },
+  "review": {
+    "kaynak türü": {
+      "pairs": 21,
+      "positions": 24,
+      "proper": 0,
+      "flagged": 0,
+      "multi_doc": 2
+    },
+    "kök sınırı": {
+      "pairs": 30,
+      "positions": 33,
+      "proper": 0,
+      "flagged": 0,
+      "multi_doc": 0
+    },
+    "rakip tür": {
+      "pairs": 8,
+      "positions": 9,
+      "proper": 0,
+      "flagged": 0,
+      "multi_doc": 1
+    },
+    "tür eşlemesi": {
+      "pairs": 2,
+      "positions": 6,
+      "proper": 0,
+      "flagged": 0,
+      "multi_doc": 0
+    },
+    "yazım karşılaştırması": {
+      "pairs": 4,
+      "positions": 6,
+      "proper": 0,
+      "flagged": 0,
+      "multi_doc": 0
+    },
+    "yazım veya kapsam": {
+      "pairs": 256,
+      "positions": 335,
+      "proper": 0,
+      "flagged": 0,
+      "multi_doc": 2
+    },
+    "özel ad kaynağı": {
+      "pairs": 88,
+      "positions": 149,
+      "proper": 88,
+      "flagged": 88,
+      "multi_doc": 0
+    },
+    "özel ad ve tür": {
+      "pairs": 7,
+      "positions": 11,
+      "proper": 0,
+      "flagged": 7,
+      "multi_doc": 1
+    }
+  },
+  "local": {
+    "missing": {
+      "pairs": 302,
+      "positions": 402,
+      "proper": 85,
+      "flagged": 85,
+      "multi_doc": 1
+    },
+    "other_pos": {
+      "pairs": 114,
+      "positions": 171,
+      "proper": 3,
+      "flagged": 10,
+      "multi_doc": 5
+    }
+  },
+  "network": {
+    "online": true,
+    "cached": 0,
+    "added": 409,
+    "stop": null
+  },
+  "groups": {
+    "tür adı": 7,
+    "ad öbeği başı": 7,
+    "nesne incelemesi": 1,
+    "cümle başı": 1,
+    "sokak adı": 1,
+    "ad yüklemi": 1
+  },
+  "applied": false,
+  "production_changed": false,
+  "training_applied": false,
+  "calibration_applied": false,
+  "sealed_test_used": false,
+  "independent_evaluation": false,
+  "agent_draft": true
+}

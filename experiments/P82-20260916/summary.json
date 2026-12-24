@@ -1,0 +1,225 @@
+{
+  "stage": "P82",
+  "status": "PASS",
+  "accepted": true,
+  "created_utc": "2026-09-16T16:53:37.295173+00:00",
+  "benchmark": {
+    "P81": {
+      "first_14_s": {
+        "median": 16.931802200022503,
+        "minimum": 16.923032599996077,
+        "maximum": 16.999981999979354,
+        "samples": [
+          16.923032599996077,
+          16.931802200022503,
+          16.999981999979354
+        ]
+      },
+      "warm_28_s": {
+        "median": 3.223406999997678,
+        "minimum": 3.2131522999698063,
+        "maximum": 3.2331296000047587,
+        "samples": [
+          3.2131522999698063,
+          3.2331296000047587,
+          3.223406999997678
+        ]
+      },
+      "load_s": {
+        "median": 0.740033,
+        "minimum": 0.7351104,
+        "maximum": 0.7594338,
+        "samples": [
+          0.7594338,
+          0.740033,
+          0.7351104
+        ]
+      },
+      "rss_first_mib": {
+        "median": 17.76171875,
+        "minimum": 17.71875,
+        "maximum": 18.12109375,
+        "samples": [
+          17.76171875,
+          18.12109375,
+          17.71875
+        ]
+      },
+      "rss_warm_mib": {
+        "median": 18.13671875,
+        "minimum": 18.03125,
+        "maximum": 18.2578125,
+        "samples": [
+          18.03125,
+          18.2578125,
+          18.13671875
+        ]
+      },
+      "private_first_mib": {
+        "median": 14.51171875,
+        "minimum": 14.17578125,
+        "maximum": 14.953125,
+        "samples": [
+          14.51171875,
+          14.953125,
+          14.17578125
+        ]
+      },
+      "peak_mib": {
+        "median": 18.37890625,
+        "minimum": 18.13671875,
+        "maximum": 18.4609375,
+        "samples": [
+          18.37890625,
+          18.4609375,
+          18.13671875
+        ]
+      },
+      "process_counts": [
+        1,
+        1,
+        1
+      ],
+      "python_dll_counts": [
+        0,
+        0,
+        0
+      ],
+      "cache_after_first": {
+        "entries": 964,
+        "hits": 363,
+        "misses": 964,
+        "payload_bytes": 6773925,
+        "payload_limit": 8388608
+      }
+    },
+    "P82": {
+      "first_14_s": {
+        "median": 9.801315400007297,
+        "minimum": 9.799969299987424,
+        "maximum": 10.03106290003052,
+        "samples": [
+          10.03106290003052,
+          9.801315400007297,
+          9.799969299987424
+        ]
+      },
+      "warm_28_s": {
+        "median": 1.8627200999762863,
+        "minimum": 1.822394999951939,
+        "maximum": 1.888539099963964,
+        "samples": [
+          1.888539099963964,
+          1.822394999951939,
+          1.8627200999762863
+        ]
+      },
+      "load_s": {
+        "median": 0.7513703,
+        "minimum": 0.74309,
+        "maximum": 0.7521414,
+        "samples": [
+          0.74309,
+          0.7521414,
+          0.7513703
+        ]
+      },
+      "rss_first_mib": {
+        "median": 15.828125,
+        "minimum": 15.453125,
+        "maximum": 15.91015625,
+        "samples": [
+          15.453125,
+          15.91015625,
+          15.828125
+        ]
+      },
+      "rss_warm_mib": {
+        "median": 15.74609375,
+        "minimum": 15.5625,
+        "maximum": 15.96875,
+        "samples": [
+          15.5625,
+          15.96875,
+          15.74609375
+        ]
+      },
+      "private_first_mib": {
+        "median": 12.01171875,
+        "minimum": 11.41015625,
+        "maximum": 12.1171875,
+        "samples": [
+          11.41015625,
+          12.01171875,
+          12.1171875
+        ]
+      },
+      "peak_mib": {
+        "median": 15.94140625,
+        "minimum": 15.6796875,
+        "maximum": 16.11328125,
+        "samples": [
+          15.6796875,
+          16.11328125,
+          15.94140625
+        ]
+      },
+      "process_counts": [
+        1,
+        1,
+        1
+      ],
+      "python_dll_counts": [
+        0,
+        0,
+        0
+      ],
+      "cache_after_first": {
+        "entries": 964,
+        "hits": 363,
+        "misses": 964,
+        "payload_bytes": 3403454,
+        "payload_limit": 4194304,
+        "serialized_bytes": 3356975
+      }
+    }
+  },
+  "ratios": {
+    "first_speedup": 1.7275030451535003,
+    "warm_speedup": 1.7304838231136896,
+    "rss_reduction_percent": 10.886298658456129
+  },
+  "full_regression": {
+    "documents": 2084,
+    "occurrences": 67594,
+    "full_result_candidate_score_decision_ids_utf8_equal": true,
+    "peak_mib": 55.03515625
+  },
+  "full_encode": {
+    "documents": 2084,
+    "final_rss_mib": 19.046875,
+    "peak_mib": 19.8203125
+  },
+  "historical_P81_full_encode": {
+    "documents": 2084,
+    "final_rss_mib": 22.35546875,
+    "peak_rss_mib": 23.171875,
+    "python_dlls": 0,
+    "process_count": 1
+  },
+  "historical_P81_regression": {
+    "documents": 2084,
+    "word_occurrences": 67594,
+    "full_result_candidate_score_decision_ids_utf8_equal": true,
+    "peak_rss_mib": 58.06640625
+  },
+  "shared_data_path": "V:\\TurkTokenizer\\Deneyler\\P81-20260916\\data",
+  "data_copied": false,
+  "python_in_runtime": false,
+  "f32_packing": false,
+  "closed_test_used": false,
+  "new_independent_accuracy_claim": false,
+  "public_python_loader_changed": false,
+  "binary_sha256": "a200c1b4f4dfab72f31d4456791f158fc520263a378239ea19299f35cbc1c0ab",
+  "P81_reference_receipt_sha256": "1e4eb44b4302061d2bf4fb69cbff552efd8d8db3951e1b3bbb9d4074afa0a9e8"
+}

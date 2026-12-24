@@ -1,0 +1,570 @@
+{
+  "stage": "P94",
+  "status": "COMPLETE",
+  "engineering": "PASS",
+  "kind": "diagnostic_only",
+  "created_utc": "2026-09-16T23:01:09.303094+00:00",
+  "reference_stage": "P93",
+  "instrumented_inclusive_stages": {
+    "14_first": [
+      {
+        "name": "candidate_cache_parse",
+        "calls": 0,
+        "seconds": 0.0
+      },
+      {
+        "name": "candidate_provider",
+        "calls": 382,
+        "seconds": 0.4807676
+      },
+      {
+        "name": "candidate_serialization",
+        "calls": 382,
+        "seconds": 0.035351
+      },
+      {
+        "name": "candidate_build",
+        "calls": 382,
+        "seconds": 0.0264805
+      },
+      {
+        "name": "codec_encodable",
+        "calls": 1124,
+        "seconds": 0.0112099
+      },
+      {
+        "name": "ranking",
+        "calls": 519,
+        "seconds": 0.02935
+      },
+      {
+        "name": "context_prepare",
+        "calls": 519,
+        "seconds": 0.0041288
+      },
+      {
+        "name": "canonical_path_parse",
+        "calls": 2326,
+        "seconds": 0.0020906
+      },
+      {
+        "name": "feature_extract",
+        "calls": 1439,
+        "seconds": 0.017404
+      },
+      {
+        "name": "descriptor_build",
+        "calls": 1439,
+        "seconds": 0.0055384
+      },
+      {
+        "name": "local_crc",
+        "calls": 1439,
+        "seconds": 0.0019087
+      },
+      {
+        "name": "context_crc",
+        "calls": 1439,
+        "seconds": 0.0042568
+      },
+      {
+        "name": "feature_sort_unique",
+        "calls": 1439,
+        "seconds": 0.0044808
+      },
+      {
+        "name": "weight_lookup_sum",
+        "calls": 1439,
+        "seconds": 0.0011506
+      },
+      {
+        "name": "competition_evidence",
+        "calls": 449,
+        "seconds": 0.0029083
+      },
+      {
+        "name": "gate",
+        "calls": 519,
+        "seconds": 0.0140395
+      },
+      {
+        "name": "encode_path",
+        "calls": 356,
+        "seconds": 0.0028639
+      },
+      {
+        "name": "decode",
+        "calls": 370,
+        "seconds": 0.0011785
+      },
+      {
+        "name": "physical_bpe",
+        "calls": 793,
+        "seconds": 0.0011043
+      },
+      {
+        "name": "group_prepare",
+        "calls": 14,
+        "seconds": 0.0008904
+      },
+      {
+        "name": "search",
+        "calls": 382,
+        "seconds": 0.318175
+      },
+      {
+        "name": "replay",
+        "calls": 1014,
+        "seconds": 0.0535462
+      },
+      {
+        "name": "native_paths",
+        "calls": 1014,
+        "seconds": 0.032599
+      },
+      {
+        "name": "annotation",
+        "calls": 2356,
+        "seconds": 0.0056811
+      }
+    ],
+    "14_steady": [
+      {
+        "name": "candidate_cache_parse",
+        "calls": 0.0,
+        "seconds": 0.0
+      },
+      {
+        "name": "candidate_provider",
+        "calls": 0.0,
+        "seconds": 0.0
+      },
+      {
+        "name": "candidate_serialization",
+        "calls": 0.0,
+        "seconds": 0.0
+      },
+      {
+        "name": "candidate_build",
+        "calls": 0.0,
+        "seconds": 0.0
+      },
+      {
+        "name": "codec_encodable",
+        "calls": 0.0,
+        "seconds": 0.0
+      },
+      {
+        "name": "ranking",
+        "calls": 519.0,
+        "seconds": 0.0250837
+      },
+      {
+        "name": "context_prepare",
+        "calls": 519.0,
+        "seconds": 0.0031933
+      },
+      {
+        "name": "canonical_path_parse",
+        "calls": 2326.0,
+        "seconds": 0.00183265
+      },
+      {
+        "name": "feature_extract",
+        "calls": 1439.0,
+        "seconds": 0.01578785
+      },
+      {
+        "name": "descriptor_build",
+        "calls": 1439.0,
+        "seconds": 0.0047726999999999995
+      },
+      {
+        "name": "local_crc",
+        "calls": 1439.0,
+        "seconds": 0.0017557
+      },
+      {
+        "name": "context_crc",
+        "calls": 1439.0,
+        "seconds": 0.00398235
+      },
+      {
+        "name": "feature_sort_unique",
+        "calls": 1439.0,
+        "seconds": 0.0041033
+      },
+      {
+        "name": "weight_lookup_sum",
+        "calls": 1439.0,
+        "seconds": 0.00085195
+      },
+      {
+        "name": "competition_evidence",
+        "calls": 449.0,
+        "seconds": 0.00213985
+      },
+      {
+        "name": "gate",
+        "calls": 519.0,
+        "seconds": 0.0074411500000000005
+      },
+      {
+        "name": "encode_path",
+        "calls": 356.0,
+        "seconds": 0.0022036499999999997
+      },
+      {
+        "name": "decode",
+        "calls": 370.0,
+        "seconds": 0.00039265000000000003
+      },
+      {
+        "name": "physical_bpe",
+        "calls": 793.0,
+        "seconds": 0.0008247
+      },
+      {
+        "name": "group_prepare",
+        "calls": 14.0,
+        "seconds": 0.00089675
+      },
+      {
+        "name": "search",
+        "calls": 0.0,
+        "seconds": 0.0
+      },
+      {
+        "name": "replay",
+        "calls": 0.0,
+        "seconds": 0.0
+      },
+      {
+        "name": "native_paths",
+        "calls": 0.0,
+        "seconds": 0.0
+      },
+      {
+        "name": "annotation",
+        "calls": 0.0,
+        "seconds": 0.0
+      }
+    ],
+    "panel_first": [
+      {
+        "name": "candidate_cache_parse",
+        "calls": 0,
+        "seconds": 0.0
+      },
+      {
+        "name": "candidate_provider",
+        "calls": 5777,
+        "seconds": 7.5273044
+      },
+      {
+        "name": "candidate_serialization",
+        "calls": 5777,
+        "seconds": 0.5434597
+      },
+      {
+        "name": "candidate_build",
+        "calls": 5777,
+        "seconds": 0.3766132
+      },
+      {
+        "name": "codec_encodable",
+        "calls": 20129,
+        "seconds": 0.1361796
+      },
+      {
+        "name": "ranking",
+        "calls": 8426,
+        "seconds": 0.4136165
+      },
+      {
+        "name": "context_prepare",
+        "calls": 8426,
+        "seconds": 0.051962
+      },
+      {
+        "name": "canonical_path_parse",
+        "calls": 40426,
+        "seconds": 0.0303707
+      },
+      {
+        "name": "feature_extract",
+        "calls": 26321,
+        "seconds": 0.2561203
+      },
+      {
+        "name": "descriptor_build",
+        "calls": 26321,
+        "seconds": 0.0864349
+      },
+      {
+        "name": "local_crc",
+        "calls": 26321,
+        "seconds": 0.0264189
+      },
+      {
+        "name": "context_crc",
+        "calls": 26321,
+        "seconds": 0.0656936
+      },
+      {
+        "name": "feature_sort_unique",
+        "calls": 26321,
+        "seconds": 0.059164
+      },
+      {
+        "name": "weight_lookup_sum",
+        "calls": 26321,
+        "seconds": 0.0178634
+      },
+      {
+        "name": "competition_evidence",
+        "calls": 7448,
+        "seconds": 0.0351936
+      },
+      {
+        "name": "gate",
+        "calls": 8426,
+        "seconds": 0.1354056
+      },
+      {
+        "name": "encode_path",
+        "calls": 6209,
+        "seconds": 0.0348258
+      },
+      {
+        "name": "decode",
+        "calls": 6293,
+        "seconds": 0.0100108
+      },
+      {
+        "name": "physical_bpe",
+        "calls": 12967,
+        "seconds": 0.0135964
+      },
+      {
+        "name": "group_prepare",
+        "calls": 89,
+        "seconds": 0.0125561
+      },
+      {
+        "name": "search",
+        "calls": 5777,
+        "seconds": 5.1663581
+      },
+      {
+        "name": "replay",
+        "calls": 17552,
+        "seconds": 0.8922241
+      },
+      {
+        "name": "native_paths",
+        "calls": 17611,
+        "seconds": 0.4695392
+      },
+      {
+        "name": "annotation",
+        "calls": 36816,
+        "seconds": 0.0672159
+      }
+    ],
+    "panel_repeat": [
+      {
+        "name": "candidate_cache_parse",
+        "calls": 0,
+        "seconds": 0.0
+      },
+      {
+        "name": "candidate_provider",
+        "calls": 5745,
+        "seconds": 7.0995823
+      },
+      {
+        "name": "candidate_serialization",
+        "calls": 5745,
+        "seconds": 0.515411
+      },
+      {
+        "name": "candidate_build",
+        "calls": 5745,
+        "seconds": 0.3504871
+      },
+      {
+        "name": "codec_encodable",
+        "calls": 20042,
+        "seconds": 0.1225025
+      },
+      {
+        "name": "ranking",
+        "calls": 8426,
+        "seconds": 0.3893143
+      },
+      {
+        "name": "context_prepare",
+        "calls": 8426,
+        "seconds": 0.0484577
+      },
+      {
+        "name": "canonical_path_parse",
+        "calls": 40426,
+        "seconds": 0.0284892
+      },
+      {
+        "name": "feature_extract",
+        "calls": 26321,
+        "seconds": 0.2402775
+      },
+      {
+        "name": "descriptor_build",
+        "calls": 26321,
+        "seconds": 0.0811246
+      },
+      {
+        "name": "local_crc",
+        "calls": 26321,
+        "seconds": 0.0248718
+      },
+      {
+        "name": "context_crc",
+        "calls": 26321,
+        "seconds": 0.0617209
+      },
+      {
+        "name": "feature_sort_unique",
+        "calls": 26321,
+        "seconds": 0.0542045
+      },
+      {
+        "name": "weight_lookup_sum",
+        "calls": 26321,
+        "seconds": 0.0175511
+      },
+      {
+        "name": "competition_evidence",
+        "calls": 7448,
+        "seconds": 0.0328613
+      },
+      {
+        "name": "gate",
+        "calls": 8426,
+        "seconds": 0.1191597
+      },
+      {
+        "name": "encode_path",
+        "calls": 6209,
+        "seconds": 0.0314497
+      },
+      {
+        "name": "decode",
+        "calls": 6293,
+        "seconds": 0.0081419
+      },
+      {
+        "name": "physical_bpe",
+        "calls": 12967,
+        "seconds": 0.0127357
+      },
+      {
+        "name": "group_prepare",
+        "calls": 89,
+        "seconds": 0.0120638
+      },
+      {
+        "name": "search",
+        "calls": 5745,
+        "seconds": 4.8842428
+      },
+      {
+        "name": "replay",
+        "calls": 17465,
+        "seconds": 0.8452453
+      },
+      {
+        "name": "native_paths",
+        "calls": 17524,
+        "seconds": 0.4375528
+      },
+      {
+        "name": "annotation",
+        "calls": 36520,
+        "seconds": 0.0595491
+      }
+    ]
+  },
+  "paired_wall_controls": {
+    "14": {
+      "baseline": {
+        "first": {
+          "seconds": 0.6187695999979042,
+          "native_rss_mib": 39.9375,
+          "native_private_commit_mib": 11.6640625,
+          "samples": 3
+        },
+        "steady": {
+          "seconds": 0.0548240999924019,
+          "native_rss_mib": 39.95703125,
+          "native_private_commit_mib": 11.6640625,
+          "samples": 18
+        }
+      },
+      "profile": {
+        "first": {
+          "seconds": 0.619416600005934,
+          "native_rss_mib": 40.08984375,
+          "native_private_commit_mib": 11.78125,
+          "samples": 3
+        },
+        "steady": {
+          "seconds": 0.055723700002999976,
+          "native_rss_mib": 40.16015625,
+          "native_private_commit_mib": 11.84765625,
+          "samples": 18
+        }
+      }
+    },
+    "panel": {
+      "baseline": {
+        "first": {
+          "seconds": 9.443895999982487,
+          "native_rss_mib": 77.1015625,
+          "native_private_commit_mib": 17.91796875,
+          "samples": 3
+        },
+        "steady": {
+          "seconds": 8.971691500017187,
+          "native_rss_mib": 77.86328125,
+          "native_private_commit_mib": 18.9375,
+          "samples": 3
+        }
+      },
+      "profile": {
+        "first": {
+          "seconds": 9.42302699998254,
+          "native_rss_mib": 75.94140625,
+          "native_private_commit_mib": 17.15625,
+          "samples": 3
+        },
+        "steady": {
+          "seconds": 8.881630899995798,
+          "native_rss_mib": 76.6171875,
+          "native_private_commit_mib": 17.765625,
+          "samples": 3
+        }
+      }
+    }
+  },
+  "validation": {
+    "full_audits": 26,
+    "exact_encoded_documents": 2772,
+    "cache_statistics_equal": true
+  },
+  "p93_preceding_speedup_vs_p92": 1.1159760201247995,
+  "profile_wall_not_production_benchmark": true,
+  "public_default_changed": false,
+  "no_new_accuracy_or_bpe_superiority_claim": true,
+  "next_action": "P94 stages identify remaining work. Inspect search/provider allocation and descriptor/feature-sort costs. Implement one measured hypothesis in P95; preserve every candidate, score, gate and ID. Reuse exact oracles. Do not modify P93/P94."
+}

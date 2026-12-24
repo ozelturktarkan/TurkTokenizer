@@ -1,0 +1,13 @@
+# P160 — Gerçekten küçük, görev özel bağlam ve ek zinciri pilotu hazırlandı
+
+Son kullanıcı yönü: Kev-0.8B fazla büyük. Gönderdiği STM32Cube.AI videosu/altyazısı ve AliDmrcIo/MLOps_Project/2_handwritten_digits_project_with_DL eğitim kodu incelendi: 693.962 parametreli MNIST CNN'i, 48 bin eğitim örneği, 3 tur. Kullanıcı bunun gibi görev özel 200–500 bin parametreli motor istedi ve pilotu BASLAT.cmd ile kendisinin çalıştırmasını açıkça söyledi.
+
+P160 `experiments/p160_tiny_selector/`, `a23/model_p160.py`. Yeni iç temsil açıkça sürümlü: ortak sözcük/kök bayt BiLSTM, cümle BiLSTM, sıralı ek-işlev/hedef-tür embedding + BiGRU; kök türü ve son tür ayrıca korunur. Yaklaşık 235–244 bin parametre, kesin sayı kullanıcı koşusunda kontrol edilir. Amaç saf aday CE + 0.25 birleşik P21/rezidüel CE, rezidüel ±3. Kaynak etiketleri, kanonik yollar ve P21 fiziksel ID'ler değişmez. Özne/nesne altın etiketleri eklenmedi.
+
+En fazla 2048 kaynak-tutarlı TRAIN, iki tur/en fazla512adım, seed160. EXACT_WORD/ORIGINAL/değişmemişgold ve kanonik eşleşme filtresi; insan gold iddiası yok. P154 TRAIN, P155 ve P156 inceleme belgelerinin tamamı eğitim dışı; ajan kararları eğitim etiketi değil. 256 inner-group1 tanısı, inceleme tanıları, A2fit/eşik/DEV ayrı belgeler ve exact-context dışlaması. P157'deki bilinen -1 dışlama satırları doğru ele alınır. P21 zaten tarihsel TRAIN'i gördü; bağımsız test iddiası yapma. KapalıTEST/84metin yok.
+
+Kullanıcı normal BASLAT ile 8 ağır TRAIN adımı maliyet ölçümünü çalıştırır; bu güncellemeler atılıp sıfır başlangıç geri yüklenir. Tahmini/gerçek eğitim180sn, toplam1200sn sınırı; PyTorch ayırıcı4GiB. Uzun eğitime/otomatik tekrara geçiş yok. Mevcut P145 CUDA ortamı; yeni paket/model indirme yok. Yeni A2 sabitCALIBtarifiyle yalnız P160kimliğine bağlı; DEV sonuçlarıyla model/eşik seçimi yok. Maskeli bağlam/zincir kolları yalnız aynı-checkpoint duyarlılık tanısıdır, nedensel kanıt veya A2 kabul kolu değildir.
+
+P159 durum dosyası hazırlıkta FAILED gösterdi (uv komutu, 20261127T050519315008Z). Bu görevde P159 onarımı/yeniden çalışma yapılmadı; eski kaynak/sonuçlar korunur, önceki kökBASLAT `previous-root-BASLAT-P159.cmd` altında birebir saklı. Kök BASLAT artık P160'a gider. Eski P159 hazırlık makbuzundaki kökBASLAT doğal olarak yeni sürüme geçmiştir; eski kayıtları bunun için değiştirme.
+
+Hazırlıkta sadece AST/saf sözleşme/örnek veri şeması/kaynak-kilit hash denetimleri; model çıkarımı/eğitim/A2/DEV çalıştırılmadı. Kullanıcı P160 bitti deyince status/result/SONUC/cost ve son runs klasörünün makbuzlarını oku; gerçek parametre/süre/VRAM, seçim kazanım-kayıp, yanlış kabul ekleme/çıkarma, eski doğru kabul kaybı, Selanikli/karşı örnekleri ayrı değerlendir. Başarısız koşuyu tamamlanmış sayma, otomatik terfi/tekrar yapma.

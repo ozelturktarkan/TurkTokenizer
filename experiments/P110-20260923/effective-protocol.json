@@ -1,0 +1,31 @@
+{
+  "stage": "P110",
+  "baseline": "P108",
+  "baseline_experiment": "P108-20260923",
+  "mode": "diagnostic_only",
+  "created_utc": "2026-09-23T05:32:29.466743+00:00",
+  "hypothesis": "Most of the native working-set increase from init to first84 texts is accounted for by resident virtual pages in memory-mapped P81 model files.",
+  "unchanged": "Run original P108 fast.exe in place; no source/binary/model/candidate/score/ID/f32 changes. No closed TEST or BPE superiority/port benefit claim.",
+  "processes": 3,
+  "checkpoints": [
+    "ready",
+    "init",
+    "first84",
+    "repeat84",
+    "clear_candidate_cache",
+    "replay84"
+  ],
+  "expected_wire_sha256": "419b4613a3332b159a17cbda2d3ea887bde18c945875d51f34aa3934685a7353",
+  "expected_positions": 15940,
+  "expected_wire_bytes": 77913,
+  "observer": "Outside Rust process: GetProcessMemoryInfo EX2 or EX, VirtualQueryEx MEM_COMMIT regions, QueryWorkingSetEx Valid pages, GetMappedFileNameW. No target memory reads, touch, VirtualLock, EmptyWorkingSet, working-set limits or pressure.",
+  "accounting": "Report region type and Shared bit as separate dimensions. Shared means shareable, ShareCount is capped at7; no unique physical/PSS total. File totals count resident virtual pages across all views; duplicate allocation bases are disclosed.",
+  "scan_tolerance": "max(1MiB,2% of mean before/after working set). Drift and accounting residual must each be <= tolerance; EX2 private working set cross-check uses same tolerance when available.",
+  "decision": "Primary transition init->first84. Each run needs reliable snapshots and deltaWS>=4MiB. Error budget=sum(snapshot tolerances). Support only when mapped-model delta minus budget > 0.5*(deltaWS+budget) for all3 runs. Contrary only if MEM_PRIVATE region-resident delta passes same test for all3. Otherwise inconclusive. Region MEM_PRIVATE is not synonymous with all Shared=0 pages. If both dominance criteria pass within a run due to shrinking other regions, mark cancellation ambiguity and do not count that run as either support or contrary.",
+  "selftest": "Separate synthetic fixture:1MiB touched private; two read-only1MiB views of same file touched;16MiB file mapped untouched. Check region types, view separation, >=90% resident for touched ranges and <=64KiB resident for untouched; do not interpret views as unique physical RAM.",
+  "continuation": "Complete the authorized diagnostic, then review with Muhalif and report; no next hypothesis experiment without user direction.",
+  "raw_validation": "Recompute every region counter from raw page flags; cross-check region-type, file/view totals, model mapped and unknown mapped totals against snapshots.",
+  "recovery_of": "P109-20260923",
+  "recovery_reason": "P109 failed before Rust measurement: Windows venv launcher PID differs from fixture interpreter PID. Fixture now emits parent_pid; observer validates launcher/child relationship and queries actual fixture PID.",
+  "scope": "Corrected retry of the one authorized P109 memory attribution diagnostic; unchanged hypothesis, thresholds, Rust binary and model. No extra optimization."
+}

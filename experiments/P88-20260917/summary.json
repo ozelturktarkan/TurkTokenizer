@@ -1,0 +1,144 @@
+{
+  "stage": "P88",
+  "status": "COMPLETE",
+  "engineering": "PASS",
+  "created_utc": "2026-09-16T21:35:15.166184+00:00",
+  "validation": {
+    "exact_full_audits": 484,
+    "exact_physical_id_documents": 2084,
+    "exact_wire_documents": 2084,
+    "utf8_roundtrips": 2084,
+    "exact_unfuse_documents": 2084,
+    "full_smoke_analysis_checks": 48,
+    "extra_cache_audits": 56
+  },
+  "edge_validation": {
+    "status": "PASS",
+    "arms": [
+      {
+        "arm": "state",
+        "full_candidate_cases": 86,
+        "full_gold_analyses": 32,
+        "cache_limit": 0
+      },
+      {
+        "arm": "rows",
+        "full_candidate_cases": 86,
+        "full_gold_analyses": 32,
+        "cache_limit": 0
+      },
+      {
+        "arm": "fast",
+        "full_candidate_cases": 86,
+        "full_gold_analyses": 32,
+        "cache_limit": 0
+      }
+    ],
+    "source_sha256": "a45ab1a71e187282d54a2620add880412809e058cdf3d84ceb0675e08d4f011a"
+  },
+  "benchmark": {
+    "baseline": {
+      "warm_total_seconds": 0.09679919999325648,
+      "warm_encoding_seconds": 0.08629510004539043,
+      "first_encoding_seconds": 3.152479900018079,
+      "first_with_load_seconds": 3.60247199999867,
+      "rss_mib": 40.73828125,
+      "private_commit_mib": 10.69921875,
+      "warm_samples": 9,
+      "processes": 3,
+      "positions": 755,
+      "time_range_seconds": [
+        0.09317330000340007,
+        0.11085880000609905
+      ]
+    },
+    "state": {
+      "warm_total_seconds": 0.09511840000050142,
+      "warm_encoding_seconds": 0.08535580002353527,
+      "first_encoding_seconds": 2.7632689999591094,
+      "first_with_load_seconds": 3.210689400031697,
+      "rss_mib": 40.5859375,
+      "private_commit_mib": 10.69921875,
+      "warm_samples": 9,
+      "processes": 3,
+      "positions": 755,
+      "time_range_seconds": [
+        0.09216229998855852,
+        0.09793550000176765
+      ]
+    },
+    "rows": {
+      "warm_total_seconds": 0.09563779999734834,
+      "warm_encoding_seconds": 0.0859139000531286,
+      "first_encoding_seconds": 3.0080366000474896,
+      "first_with_load_seconds": 3.4565855000400916,
+      "rss_mib": 40.8359375,
+      "private_commit_mib": 10.75,
+      "warm_samples": 9,
+      "processes": 3,
+      "positions": 755,
+      "time_range_seconds": [
+        0.09356850001495332,
+        0.11107490002177656
+      ]
+    },
+    "fast": {
+      "warm_total_seconds": 0.09489700000267476,
+      "warm_encoding_seconds": 0.08568169994396158,
+      "first_encoding_seconds": 2.604078499949537,
+      "first_with_load_seconds": 3.0500074999872595,
+      "rss_mib": 40.78125,
+      "private_commit_mib": 10.7734375,
+      "warm_samples": 9,
+      "processes": 3,
+      "positions": 755,
+      "time_range_seconds": [
+        0.09293320000870153,
+        0.09721690000151284
+      ]
+    },
+    "bpe": {
+      "warm_total_seconds": 0.008068499999353662,
+      "warm_encoding_seconds": 0.0023478999210055918,
+      "first_encoding_seconds": 0.003910000057658181,
+      "first_with_load_seconds": 0.13665230001788586,
+      "rss_mib": 40.86328125,
+      "private_commit_mib": 61.3671875,
+      "warm_samples": 9,
+      "processes": 3,
+      "positions": 798,
+      "time_range_seconds": [
+        0.007767900009639561,
+        0.008314500009873882
+      ]
+    }
+  },
+  "panel": {
+    "baseline": {
+      "first_seconds": 40.49402199999895,
+      "repeat_seconds": 39.53747040001326,
+      "rss_mib": 77.60546875,
+      "private_commit_mib": 17.3671875,
+      "positions": 15940,
+      "wire_bytes": 77913
+    },
+    "fast": {
+      "first_seconds": 29.136176700005308,
+      "repeat_seconds": 29.0175048999954,
+      "rss_mib": 78.05859375,
+      "private_commit_mib": 18.2109375,
+      "positions": 15940,
+      "wire_bytes": 77913
+    }
+  },
+  "first_encoding_speedup_vs_p87": 1.2105932674760647,
+  "panel_repeat_speedup_vs_p87": 1.3625385964876506,
+  "warm_time_ratio_vs_bpe": 11.761417860851038,
+  "public_default_changed": false,
+  "all_f32_arithmetic_unchanged": true,
+  "accuracy_superiority_demonstrated": false,
+  "bpe_overall_superiority_demonstrated": false,
+  "new_independent_accuracy_claim": false,
+  "closed_test_used": false,
+  "next_hypothesis": "P89 conservative necessary suffix predicate: reject only rows that cannot satisfy existing surface prefix conditions; preserve candidates, traversal and limits, explicitly distinguish work counters."
+}

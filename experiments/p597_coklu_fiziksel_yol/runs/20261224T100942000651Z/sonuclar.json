@@ -1,0 +1,2158 @@
+{
+  "phase": "P597",
+  "preparation": "c7dd4bffd2bdb1c8248771262f78aded920e671c717cf87d669a08152162126d",
+  "source_run": "20261224T094433630406Z",
+  "base": "genis",
+  "checks": [
+    "doğrudan yüklem düzey",
+    "doğrudan yüklem kollar",
+    "doğrudan yüklem kilit",
+    "doğrudan yüklem sıra",
+    "üçüncü çoğul düzey",
+    "üçüncü çoğul kollar",
+    "üçüncü çoğul kilit",
+    "üçüncü çoğul sıra",
+    "kişi yok düzey",
+    "kişi yok kollar",
+    "kişi yok kilit",
+    "kişi yok sıra",
+    "zaman yok düzey",
+    "zaman yok kollar",
+    "zaman yok kilit",
+    "zaman yok sıra",
+    "yerleşik ad düzey",
+    "yerleşik ad kollar",
+    "yerleşik ad kilit",
+    "yerleşik ad sıra",
+    "zaman öbeği düzey",
+    "zaman öbeği kollar",
+    "zaman öbeği kilit",
+    "zaman öbeği sıra",
+    "öbek içi düzey",
+    "öbek içi kollar",
+    "öbek içi kilit",
+    "öbek içi sıra",
+    "belirtme ve yönelme düzey",
+    "belirtme ve yönelme kollar",
+    "belirtme ve yönelme kilit",
+    "belirtme ve yönelme sıra",
+    "yönelme yok düzey",
+    "yönelme yok kollar",
+    "yönelme yok kilit",
+    "yönelme yok sıra",
+    "belirtme yok düzey",
+    "belirtme yok kollar",
+    "belirtme yok kilit",
+    "belirtme yok sıra",
+    "nokta sınırı düzey",
+    "nokta sınırı kollar",
+    "nokta sınırı kilit",
+    "nokta sınırı sıra",
+    "boş düzey",
+    "boş kollar",
+    "boş kilit",
+    "boş sıra",
+    "iki özel ad düzey",
+    "iki özel ad kollar",
+    "iki özel ad kilit",
+    "iki özel ad sıra",
+    "baş harf düzey",
+    "baş harf kollar",
+    "baş harf kilit",
+    "baş harf sıra",
+    "niceleme düzey",
+    "niceleme kollar",
+    "niceleme kilit",
+    "niceleme sıra",
+    "terim düzey",
+    "terim kollar",
+    "terim kilit",
+    "terim sıra",
+    "sıfat-fiil yok düzey",
+    "sıfat-fiil yok kollar",
+    "sıfat-fiil yok kilit",
+    "sıfat-fiil yok sıra",
+    "küçük harf düzey",
+    "küçük harf kollar",
+    "küçük harf kilit",
+    "küçük harf sıra",
+    "çokluk 0",
+    "çokluk 1",
+    "çokluk 2",
+    "çokluk 3",
+    "rakip 0",
+    "rakip 1",
+    "rakip 2",
+    "seçim yok",
+    "yol yok",
+    "çoklu DEV",
+    "tekil DEV",
+    "açık web referansı",
+    "etiketsiz dizi",
+    "kısmi dizi",
+    "sıralı dizi",
+    "ikinci dizi",
+    "referanssız",
+    "sözlük sırası",
+    "iki ayrı payda",
+    "taban",
+    "temsilci"
+  ],
+  "arms": {
+    "dar": {
+      "gains": 1,
+      "losses": 0,
+      "net": 1,
+      "target_gains": 1,
+      "outside": 0,
+      "other_wrong": 0,
+      "other": 0,
+      "token_losses": 0,
+      "token_gains": 0,
+      "kept": {
+        "correct": 22255,
+        "token": 21680,
+        "gains": 2,
+        "pending": 6,
+        "prior6": 6,
+        "weak5": 5,
+        "same": 41,
+        "prior9": 9,
+        "prior12": 12,
+        "flagged7": 7,
+        "prior2": 2,
+        "prior19": 19,
+        "prior41": 41,
+        "recovered": 1,
+        "blocks": 27,
+        "history": 489,
+        "suspect": 41,
+        "gaps": 98,
+        "avoided": 8,
+        "same_form_correct": 62
+      },
+      "totals": {
+        "correct": 22256,
+        "bpe": 4634,
+        "wrong": 153,
+        "split": 110,
+        "unknown": 1297
+      },
+      "panels": {
+        "DEV": {
+          "gains": 1,
+          "losses": 0
+        },
+        "P225": {
+          "gains": 0,
+          "losses": 0
+        }
+      },
+      "unaligned": 0,
+      "preservation": true,
+      "focus": {
+        "scope": "focus",
+        "arm": "dar",
+        "total": 9,
+        "morph_total": 9,
+        "morph_ok": 1,
+        "token_total": 0,
+        "token_ok": 0,
+        "both": 0,
+        "morph_only": 0,
+        "token_only": 0,
+        "neither": 0,
+        "set_total": 9,
+        "set_ok": 1
+      }
+    },
+    "genis": {
+      "gains": 4,
+      "losses": 0,
+      "net": 4,
+      "target_gains": 4,
+      "outside": 0,
+      "other_wrong": 0,
+      "other": 0,
+      "token_losses": 0,
+      "token_gains": 0,
+      "kept": {
+        "correct": 22255,
+        "token": 21680,
+        "gains": 2,
+        "pending": 6,
+        "prior6": 6,
+        "weak5": 5,
+        "same": 41,
+        "prior9": 9,
+        "prior12": 12,
+        "flagged7": 7,
+        "prior2": 2,
+        "prior19": 19,
+        "prior41": 41,
+        "recovered": 1,
+        "blocks": 27,
+        "history": 489,
+        "suspect": 41,
+        "gaps": 98,
+        "avoided": 8,
+        "same_form_correct": 62
+      },
+      "totals": {
+        "correct": 22259,
+        "bpe": 4634,
+        "wrong": 150,
+        "split": 110,
+        "unknown": 1297
+      },
+      "panels": {
+        "DEV": {
+          "gains": 4,
+          "losses": 0
+        },
+        "P225": {
+          "gains": 0,
+          "losses": 0
+        }
+      },
+      "unaligned": 0,
+      "preservation": true,
+      "focus": {
+        "scope": "focus",
+        "arm": "genis",
+        "total": 9,
+        "morph_total": 9,
+        "morph_ok": 4,
+        "token_total": 0,
+        "token_ok": 0,
+        "both": 0,
+        "morph_only": 0,
+        "token_only": 0,
+        "neither": 0,
+        "set_total": 9,
+        "set_ok": 4
+      }
+    }
+  },
+  "positions": 28450,
+  "focus": 9,
+  "candidates": 39,
+  "physical_paths": 49,
+  "reference_paths": 19,
+  "groups": {
+    "o": 5,
+    "Bütün": 2,
+    "Açık": 1,
+    "Kırmızı": 1
+  },
+  "gaps": 98,
+  "accepted": 23708,
+  "reference_run": "20261224T090719887287Z",
+  "metrics": [
+    {
+      "scope": "focus",
+      "arm": "p596",
+      "total": 9,
+      "morph_total": 9,
+      "morph_ok": 0,
+      "token_total": 0,
+      "token_ok": 0,
+      "both": 0,
+      "morph_only": 0,
+      "token_only": 0,
+      "neither": 0,
+      "set_total": 9,
+      "set_ok": 0
+    },
+    {
+      "scope": "focus",
+      "arm": "dar",
+      "total": 9,
+      "morph_total": 9,
+      "morph_ok": 1,
+      "token_total": 0,
+      "token_ok": 0,
+      "both": 0,
+      "morph_only": 0,
+      "token_only": 0,
+      "neither": 0,
+      "set_total": 9,
+      "set_ok": 1
+    },
+    {
+      "scope": "focus",
+      "arm": "genis",
+      "total": 9,
+      "morph_total": 9,
+      "morph_ok": 4,
+      "token_total": 0,
+      "token_ok": 0,
+      "both": 0,
+      "morph_only": 0,
+      "token_only": 0,
+      "neither": 0,
+      "set_total": 9,
+      "set_ok": 4
+    },
+    {
+      "scope": "o",
+      "arm": "p596",
+      "total": 5,
+      "morph_total": 5,
+      "morph_ok": 0,
+      "token_total": 0,
+      "token_ok": 0,
+      "both": 0,
+      "morph_only": 0,
+      "token_only": 0,
+      "neither": 0,
+      "set_total": 5,
+      "set_ok": 0
+    },
+    {
+      "scope": "o",
+      "arm": "dar",
+      "total": 5,
+      "morph_total": 5,
+      "morph_ok": 1,
+      "token_total": 0,
+      "token_ok": 0,
+      "both": 0,
+      "morph_only": 0,
+      "token_only": 0,
+      "neither": 0,
+      "set_total": 5,
+      "set_ok": 1
+    },
+    {
+      "scope": "o",
+      "arm": "genis",
+      "total": 5,
+      "morph_total": 5,
+      "morph_ok": 3,
+      "token_total": 0,
+      "token_ok": 0,
+      "both": 0,
+      "morph_only": 0,
+      "token_only": 0,
+      "neither": 0,
+      "set_total": 5,
+      "set_ok": 3
+    },
+    {
+      "scope": "Bütün",
+      "arm": "p596",
+      "total": 2,
+      "morph_total": 2,
+      "morph_ok": 0,
+      "token_total": 0,
+      "token_ok": 0,
+      "both": 0,
+      "morph_only": 0,
+      "token_only": 0,
+      "neither": 0,
+      "set_total": 2,
+      "set_ok": 0
+    },
+    {
+      "scope": "Bütün",
+      "arm": "dar",
+      "total": 2,
+      "morph_total": 2,
+      "morph_ok": 0,
+      "token_total": 0,
+      "token_ok": 0,
+      "both": 0,
+      "morph_only": 0,
+      "token_only": 0,
+      "neither": 0,
+      "set_total": 2,
+      "set_ok": 0
+    },
+    {
+      "scope": "Bütün",
+      "arm": "genis",
+      "total": 2,
+      "morph_total": 2,
+      "morph_ok": 0,
+      "token_total": 0,
+      "token_ok": 0,
+      "both": 0,
+      "morph_only": 0,
+      "token_only": 0,
+      "neither": 0,
+      "set_total": 2,
+      "set_ok": 0
+    },
+    {
+      "scope": "Açık",
+      "arm": "p596",
+      "total": 1,
+      "morph_total": 1,
+      "morph_ok": 0,
+      "token_total": 0,
+      "token_ok": 0,
+      "both": 0,
+      "morph_only": 0,
+      "token_only": 0,
+      "neither": 0,
+      "set_total": 1,
+      "set_ok": 0
+    },
+    {
+      "scope": "Açık",
+      "arm": "dar",
+      "total": 1,
+      "morph_total": 1,
+      "morph_ok": 0,
+      "token_total": 0,
+      "token_ok": 0,
+      "both": 0,
+      "morph_only": 0,
+      "token_only": 0,
+      "neither": 0,
+      "set_total": 1,
+      "set_ok": 0
+    },
+    {
+      "scope": "Açık",
+      "arm": "genis",
+      "total": 1,
+      "morph_total": 1,
+      "morph_ok": 1,
+      "token_total": 0,
+      "token_ok": 0,
+      "both": 0,
+      "morph_only": 0,
+      "token_only": 0,
+      "neither": 0,
+      "set_total": 1,
+      "set_ok": 1
+    },
+    {
+      "scope": "Kırmızı",
+      "arm": "p596",
+      "total": 1,
+      "morph_total": 1,
+      "morph_ok": 0,
+      "token_total": 0,
+      "token_ok": 0,
+      "both": 0,
+      "morph_only": 0,
+      "token_only": 0,
+      "neither": 0,
+      "set_total": 1,
+      "set_ok": 0
+    },
+    {
+      "scope": "Kırmızı",
+      "arm": "dar",
+      "total": 1,
+      "morph_total": 1,
+      "morph_ok": 0,
+      "token_total": 0,
+      "token_ok": 0,
+      "both": 0,
+      "morph_only": 0,
+      "token_only": 0,
+      "neither": 0,
+      "set_total": 1,
+      "set_ok": 0
+    },
+    {
+      "scope": "Kırmızı",
+      "arm": "genis",
+      "total": 1,
+      "morph_total": 1,
+      "morph_ok": 0,
+      "token_total": 0,
+      "token_ok": 0,
+      "both": 0,
+      "morph_only": 0,
+      "token_only": 0,
+      "neither": 0,
+      "set_total": 1,
+      "set_ok": 0
+    },
+    {
+      "scope": "avoided",
+      "arm": "p596",
+      "total": 8,
+      "morph_total": 8,
+      "morph_ok": 8,
+      "token_total": 8,
+      "token_ok": 8,
+      "both": 8,
+      "morph_only": 0,
+      "token_only": 0,
+      "neither": 0,
+      "set_total": 0,
+      "set_ok": 0
+    },
+    {
+      "scope": "avoided",
+      "arm": "dar",
+      "total": 8,
+      "morph_total": 8,
+      "morph_ok": 8,
+      "token_total": 8,
+      "token_ok": 8,
+      "both": 8,
+      "morph_only": 0,
+      "token_only": 0,
+      "neither": 0,
+      "set_total": 0,
+      "set_ok": 0
+    },
+    {
+      "scope": "avoided",
+      "arm": "genis",
+      "total": 8,
+      "morph_total": 8,
+      "morph_ok": 8,
+      "token_total": 8,
+      "token_ok": 8,
+      "both": 8,
+      "morph_only": 0,
+      "token_only": 0,
+      "neither": 0,
+      "set_total": 0,
+      "set_ok": 0
+    },
+    {
+      "scope": "gains",
+      "arm": "p596",
+      "total": 2,
+      "morph_total": 2,
+      "morph_ok": 2,
+      "token_total": 2,
+      "token_ok": 2,
+      "both": 2,
+      "morph_only": 0,
+      "token_only": 0,
+      "neither": 0,
+      "set_total": 0,
+      "set_ok": 0
+    },
+    {
+      "scope": "gains",
+      "arm": "dar",
+      "total": 2,
+      "morph_total": 2,
+      "morph_ok": 2,
+      "token_total": 2,
+      "token_ok": 2,
+      "both": 2,
+      "morph_only": 0,
+      "token_only": 0,
+      "neither": 0,
+      "set_total": 0,
+      "set_ok": 0
+    },
+    {
+      "scope": "gains",
+      "arm": "genis",
+      "total": 2,
+      "morph_total": 2,
+      "morph_ok": 2,
+      "token_total": 2,
+      "token_ok": 2,
+      "both": 2,
+      "morph_only": 0,
+      "token_only": 0,
+      "neither": 0,
+      "set_total": 0,
+      "set_ok": 0
+    },
+    {
+      "scope": "pending",
+      "arm": "p596",
+      "total": 6,
+      "morph_total": 6,
+      "morph_ok": 0,
+      "token_total": 6,
+      "token_ok": 0,
+      "both": 0,
+      "morph_only": 0,
+      "token_only": 0,
+      "neither": 6,
+      "set_total": 0,
+      "set_ok": 0
+    },
+    {
+      "scope": "pending",
+      "arm": "dar",
+      "total": 6,
+      "morph_total": 6,
+      "morph_ok": 0,
+      "token_total": 6,
+      "token_ok": 0,
+      "both": 0,
+      "morph_only": 0,
+      "token_only": 0,
+      "neither": 6,
+      "set_total": 0,
+      "set_ok": 0
+    },
+    {
+      "scope": "pending",
+      "arm": "genis",
+      "total": 6,
+      "morph_total": 6,
+      "morph_ok": 0,
+      "token_total": 6,
+      "token_ok": 0,
+      "both": 0,
+      "morph_only": 0,
+      "token_only": 0,
+      "neither": 6,
+      "set_total": 0,
+      "set_ok": 0
+    },
+    {
+      "scope": "same",
+      "arm": "p596",
+      "total": 41,
+      "morph_total": 41,
+      "morph_ok": 41,
+      "token_total": 41,
+      "token_ok": 41,
+      "both": 41,
+      "morph_only": 0,
+      "token_only": 0,
+      "neither": 0,
+      "set_total": 0,
+      "set_ok": 0
+    },
+    {
+      "scope": "same",
+      "arm": "dar",
+      "total": 41,
+      "morph_total": 41,
+      "morph_ok": 41,
+      "token_total": 41,
+      "token_ok": 41,
+      "both": 41,
+      "morph_only": 0,
+      "token_only": 0,
+      "neither": 0,
+      "set_total": 0,
+      "set_ok": 0
+    },
+    {
+      "scope": "same",
+      "arm": "genis",
+      "total": 41,
+      "morph_total": 41,
+      "morph_ok": 41,
+      "token_total": 41,
+      "token_ok": 41,
+      "both": 41,
+      "morph_only": 0,
+      "token_only": 0,
+      "neither": 0,
+      "set_total": 0,
+      "set_ok": 0
+    },
+    {
+      "scope": "suspect",
+      "arm": "p596",
+      "total": 41,
+      "morph_total": 41,
+      "morph_ok": 0,
+      "token_total": 41,
+      "token_ok": 0,
+      "both": 0,
+      "morph_only": 0,
+      "token_only": 0,
+      "neither": 41,
+      "set_total": 0,
+      "set_ok": 0
+    },
+    {
+      "scope": "suspect",
+      "arm": "dar",
+      "total": 41,
+      "morph_total": 41,
+      "morph_ok": 0,
+      "token_total": 41,
+      "token_ok": 0,
+      "both": 0,
+      "morph_only": 0,
+      "token_only": 0,
+      "neither": 41,
+      "set_total": 0,
+      "set_ok": 0
+    },
+    {
+      "scope": "suspect",
+      "arm": "genis",
+      "total": 41,
+      "morph_total": 41,
+      "morph_ok": 0,
+      "token_total": 41,
+      "token_ok": 0,
+      "both": 0,
+      "morph_only": 0,
+      "token_only": 0,
+      "neither": 41,
+      "set_total": 0,
+      "set_ok": 0
+    },
+    {
+      "scope": "same_form_correct",
+      "arm": "p596",
+      "total": 62,
+      "morph_total": 62,
+      "morph_ok": 62,
+      "token_total": 58,
+      "token_ok": 58,
+      "both": 58,
+      "morph_only": 0,
+      "token_only": 0,
+      "neither": 0,
+      "set_total": 4,
+      "set_ok": 4
+    },
+    {
+      "scope": "same_form_correct",
+      "arm": "dar",
+      "total": 62,
+      "morph_total": 62,
+      "morph_ok": 62,
+      "token_total": 58,
+      "token_ok": 58,
+      "both": 58,
+      "morph_only": 0,
+      "token_only": 0,
+      "neither": 0,
+      "set_total": 4,
+      "set_ok": 4
+    },
+    {
+      "scope": "same_form_correct",
+      "arm": "genis",
+      "total": 62,
+      "morph_total": 62,
+      "morph_ok": 62,
+      "token_total": 58,
+      "token_ok": 58,
+      "both": 58,
+      "morph_only": 0,
+      "token_only": 0,
+      "neither": 0,
+      "set_total": 4,
+      "set_ok": 4
+    },
+    {
+      "scope": "other_same_form",
+      "arm": "p596",
+      "total": 73,
+      "morph_total": 63,
+      "morph_ok": 62,
+      "token_total": 59,
+      "token_ok": 58,
+      "both": 58,
+      "morph_only": 0,
+      "token_only": 0,
+      "neither": 1,
+      "set_total": 4,
+      "set_ok": 4
+    },
+    {
+      "scope": "other_same_form",
+      "arm": "dar",
+      "total": 73,
+      "morph_total": 63,
+      "morph_ok": 62,
+      "token_total": 59,
+      "token_ok": 58,
+      "both": 58,
+      "morph_only": 0,
+      "token_only": 0,
+      "neither": 1,
+      "set_total": 4,
+      "set_ok": 4
+    },
+    {
+      "scope": "other_same_form",
+      "arm": "genis",
+      "total": 73,
+      "morph_total": 63,
+      "morph_ok": 62,
+      "token_total": 59,
+      "token_ok": 58,
+      "both": 58,
+      "morph_only": 0,
+      "token_only": 0,
+      "neither": 1,
+      "set_total": 4,
+      "set_ok": 4
+    },
+    {
+      "scope": "DEV",
+      "arm": "p596",
+      "total": 23478,
+      "morph_total": 19706,
+      "morph_ok": 19619,
+      "token_total": 19078,
+      "token_ok": 19042,
+      "both": 19042,
+      "morph_only": 0,
+      "token_only": 0,
+      "neither": 36,
+      "set_total": 586,
+      "set_ok": 577
+    },
+    {
+      "scope": "DEV",
+      "arm": "dar",
+      "total": 23478,
+      "morph_total": 19706,
+      "morph_ok": 19620,
+      "token_total": 19078,
+      "token_ok": 19042,
+      "both": 19042,
+      "morph_only": 0,
+      "token_only": 0,
+      "neither": 36,
+      "set_total": 586,
+      "set_ok": 578
+    },
+    {
+      "scope": "DEV",
+      "arm": "genis",
+      "total": 23478,
+      "morph_total": 19706,
+      "morph_ok": 19623,
+      "token_total": 19078,
+      "token_ok": 19042,
+      "both": 19042,
+      "morph_only": 0,
+      "token_only": 0,
+      "neither": 36,
+      "set_total": 586,
+      "set_ok": 581
+    },
+    {
+      "scope": "P225",
+      "arm": "p596",
+      "total": 4972,
+      "morph_total": 2703,
+      "morph_ok": 2636,
+      "token_total": 2703,
+      "token_ok": 2638,
+      "both": 2636,
+      "morph_only": 0,
+      "token_only": 2,
+      "neither": 65,
+      "set_total": 0,
+      "set_ok": 0
+    },
+    {
+      "scope": "P225",
+      "arm": "dar",
+      "total": 4972,
+      "morph_total": 2703,
+      "morph_ok": 2636,
+      "token_total": 2703,
+      "token_ok": 2638,
+      "both": 2636,
+      "morph_only": 0,
+      "token_only": 2,
+      "neither": 65,
+      "set_total": 0,
+      "set_ok": 0
+    },
+    {
+      "scope": "P225",
+      "arm": "genis",
+      "total": 4972,
+      "morph_total": 2703,
+      "morph_ok": 2636,
+      "token_total": 2703,
+      "token_ok": 2638,
+      "both": 2636,
+      "morph_only": 0,
+      "token_only": 2,
+      "neither": 65,
+      "set_total": 0,
+      "set_ok": 0
+    },
+    {
+      "scope": "all_positions",
+      "arm": "p596",
+      "total": 28450,
+      "morph_total": 22409,
+      "morph_ok": 22255,
+      "token_total": 21781,
+      "token_ok": 21680,
+      "both": 21678,
+      "morph_only": 0,
+      "token_only": 2,
+      "neither": 101,
+      "set_total": 586,
+      "set_ok": 577
+    },
+    {
+      "scope": "all_positions",
+      "arm": "dar",
+      "total": 28450,
+      "morph_total": 22409,
+      "morph_ok": 22256,
+      "token_total": 21781,
+      "token_ok": 21680,
+      "both": 21678,
+      "morph_only": 0,
+      "token_only": 2,
+      "neither": 101,
+      "set_total": 586,
+      "set_ok": 578
+    },
+    {
+      "scope": "all_positions",
+      "arm": "genis",
+      "total": 28450,
+      "morph_total": 22409,
+      "morph_ok": 22259,
+      "token_total": 21781,
+      "token_ok": 21680,
+      "both": 21678,
+      "morph_only": 0,
+      "token_only": 2,
+      "neither": 101,
+      "set_total": 586,
+      "set_ok": 581
+    }
+  ],
+  "cases": [
+    {
+      "address": "DEV/0.1.10/30:34",
+      "panel": "DEV",
+      "sentence": "0.1.10",
+      "raw": "Açık",
+      "context": "17 Ocak'ta 158.5 trilyon olan [Açık] piyasa İşlemleri borcu 10 trilyon liralık artış",
+      "reference": "[\"açık\",\"PROPN\",[],\"PROPN\"]",
+      "a1": "present",
+      "subset": "",
+      "shadow_hit": "False",
+      "P185_state": "wrong",
+      "p571_state": "wrong",
+      "bucket": "yeni seçim kanıtı gerekli",
+      "phrase_id": "",
+      "tied": "2",
+      "target": true,
+      "group": "Açık",
+      "source_note": "",
+      "ref_ids": "",
+      "token_source": "DEV tekil yol yok",
+      "candidate_count": 6,
+      "sequence_count": 7,
+      "path_count": 8,
+      "category": "",
+      "review_note": "",
+      "prior_group": "",
+      "reference_paths": [
+        [
+          103727
+        ],
+        [
+          309595
+        ],
+        [
+          309803
+        ]
+      ],
+      "representative": [
+        103727
+      ],
+      "left": [
+        [
+          "olan",
+          "[\"ol\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]"
+        ],
+        [
+          "trilyon",
+          "[\"trilyon\",\"NUM\",[],\"NUM\"]"
+        ],
+        [
+          "158.5",
+          ""
+        ],
+        [
+          "Ocak'ta",
+          "[\"ocak\",\"PROPN\",[[\"CASE_LOC\",\"-\"]],\"PROPN\"]"
+        ],
+        [
+          "17",
+          ""
+        ]
+      ],
+      "right": [
+        [
+          "piyasa",
+          "[\"piyasa\",\"NOUN\",[],\"NOUN\"]"
+        ],
+        [
+          "İşlemleri",
+          "[\"işlem\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ],
+        [
+          "borcu",
+          "[\"borç\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+        ],
+        [
+          "10",
+          ""
+        ],
+        [
+          "trilyon",
+          "[\"trilyon\",\"NUM\",[],\"NUM\"]"
+        ],
+        [
+          "liralık",
+          "[\"lira\",\"NOUN\",[[\"N_NESS_PLACE\",\"NOUN\"]],\"NOUN\"]"
+        ],
+        [
+          "artışla",
+          "[\"art\",\"VERB\",[[\"VN_IS\",\"NOUN\"],[\"CASE_INS\",\"-\"]],\"NOUN\"]"
+        ]
+      ],
+      "p596_effect": "aynı",
+      "p596_mode": "erteleme",
+      "p596_reason": "ayırıcı kanıt yok",
+      "p587_state": "wrong",
+      "p588_state": "wrong",
+      "p589_state": "wrong",
+      "p590_state": "wrong",
+      "p591_state": "wrong",
+      "p592_state": "wrong",
+      "p593_state": "wrong",
+      "p594_state": "wrong",
+      "p587_effect": "aynı",
+      "p588_effect": "aynı",
+      "p589_effect": "aynı",
+      "p590_effect": "aynı",
+      "p591_effect": "aynı",
+      "p592_effect": "aynı",
+      "p593_effect": "aynı",
+      "p594_effect": "aynı",
+      "lock": "",
+      "alt": "[\"açık\",\"PROPN\",[],\"PROPN\"]",
+      "signal": "terim",
+      "level": 1,
+      "reason": "sıfat-fiilden sonra yalın ad ve büyük harfli iyelikli baş, özel ad yorumu tartışmalı",
+      "p596_state": "wrong",
+      "p596_choice": "[\"açık\",\"ADJ\",[],\"ADJ\"]",
+      "p596_ids": "[32414]",
+      "p596_morph": false,
+      "p596_token": null,
+      "p596_in_set": false,
+      "dar_state": "wrong",
+      "dar_choice": "[\"açık\",\"ADJ\",[],\"ADJ\"]",
+      "dar_ids": "[32414]",
+      "dar_morph": false,
+      "dar_token": null,
+      "dar_in_set": false,
+      "dar_effect": "aynı",
+      "genis_state": "correct",
+      "genis_choice": "[\"açık\",\"PROPN\",[],\"PROPN\"]",
+      "genis_ids": "[103727]",
+      "genis_morph": true,
+      "genis_token": null,
+      "genis_in_set": true,
+      "genis_effect": "kazanım"
+    },
+    {
+      "address": "DEV/3.137.38/22:23",
+      "panel": "DEV",
+      "sentence": "3.137.38",
+      "raw": "o",
+      "context": "Çocuğun hocası oldu , [o] elması parmağına taktı ve gönül verdiği o ay yü",
+      "reference": "[\"o\",\"PRON\",[],\"PRON\"]",
+      "a1": "present",
+      "subset": "",
+      "shadow_hit": "False",
+      "P185_state": "wrong",
+      "p571_state": "wrong",
+      "bucket": "yeni seçim kanıtı gerekli",
+      "phrase_id": "",
+      "tied": "2",
+      "target": true,
+      "group": "o",
+      "source_note": "",
+      "ref_ids": "",
+      "token_source": "DEV tekil yol yok",
+      "candidate_count": 4,
+      "sequence_count": 5,
+      "path_count": 5,
+      "category": "",
+      "review_note": "",
+      "prior_group": "",
+      "reference_paths": [
+        [
+          38116
+        ],
+        [
+          38121
+        ]
+      ],
+      "representative": [
+        38121
+      ],
+      "left": [
+        [
+          ",",
+          ""
+        ]
+      ],
+      "right": [
+        [
+          "elması",
+          "[\"elma\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ],
+        [
+          "parmağına",
+          "[\"parmak\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]"
+        ],
+        [
+          "taktı",
+          "[\"tak\",\"VERB\",[[\"TAM_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        [
+          "ve",
+          "[\"ve\",\"CONJ\",[],\"CONJ\"]"
+        ],
+        [
+          "gönül",
+          "[\"gönül\",\"NOUN\",[],\"NOUN\"]"
+        ],
+        [
+          "verdiği",
+          "[\"ver\",\"VERB\",[[\"PART_DIK\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]"
+        ],
+        [
+          "o",
+          "[\"o\",\"DET\",[],\"DET\"]"
+        ]
+      ],
+      "p596_effect": "aynı",
+      "p596_mode": "erteleme",
+      "p596_reason": "ayırıcı kanıt yok",
+      "p587_state": "wrong",
+      "p588_state": "wrong",
+      "p589_state": "wrong",
+      "p590_state": "wrong",
+      "p591_state": "wrong",
+      "p592_state": "wrong",
+      "p593_state": "wrong",
+      "p594_state": "wrong",
+      "p587_effect": "aynı",
+      "p588_effect": "aynı",
+      "p589_effect": "aynı",
+      "p590_effect": "aynı",
+      "p591_effect": "aynı",
+      "p592_effect": "aynı",
+      "p593_effect": "aynı",
+      "p594_effect": "aynı",
+      "lock": "",
+      "alt": "[\"o\",\"PRON\",[],\"PRON\"]",
+      "signal": "nesne",
+      "level": 1,
+      "reason": "öbek başı, belirtme adayı, yönelme ve üçüncü tekil yüklem",
+      "p596_state": "wrong",
+      "p596_choice": "[\"o\",\"DET\",[],\"DET\"]",
+      "p596_ids": "[38107]",
+      "p596_morph": false,
+      "p596_token": null,
+      "p596_in_set": false,
+      "dar_state": "wrong",
+      "dar_choice": "[\"o\",\"DET\",[],\"DET\"]",
+      "dar_ids": "[38107]",
+      "dar_morph": false,
+      "dar_token": null,
+      "dar_in_set": false,
+      "dar_effect": "aynı",
+      "genis_state": "correct",
+      "genis_choice": "[\"o\",\"PRON\",[],\"PRON\"]",
+      "genis_ids": "[38121]",
+      "genis_morph": true,
+      "genis_token": null,
+      "genis_in_set": true,
+      "genis_effect": "kazanım"
+    },
+    {
+      "address": "DEV/3.137.53/257:258",
+      "panel": "DEV",
+      "sentence": "3.137.53",
+      "raw": "o",
+      "context": "mındaki bestesi : ' Gelince hatt - ı mu - anber [o] meh - cemálimize ' ) . '",
+      "reference": "[\"o\",\"PRON\",[],\"PRON\"]",
+      "a1": "present",
+      "subset": "",
+      "shadow_hit": "False",
+      "P185_state": "wrong",
+      "p571_state": "wrong",
+      "bucket": "yeni seçim kanıtı gerekli",
+      "phrase_id": "",
+      "tied": "4",
+      "target": true,
+      "group": "o",
+      "source_note": "",
+      "ref_ids": "",
+      "token_source": "DEV tekil yol yok",
+      "candidate_count": 4,
+      "sequence_count": 5,
+      "path_count": 5,
+      "category": "",
+      "review_note": "",
+      "prior_group": "",
+      "reference_paths": [
+        [
+          38116
+        ],
+        [
+          38121
+        ]
+      ],
+      "representative": [
+        38121
+      ],
+      "left": [
+        [
+          "anber",
+          ""
+        ],
+        [
+          "-",
+          ""
+        ],
+        [
+          "mu",
+          "[\"mi\",\"PART\",[[\"COP_PRESENT\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        [
+          "ı",
+          ""
+        ],
+        [
+          "-",
+          ""
+        ],
+        [
+          "hatt",
+          ""
+        ],
+        [
+          "Gelince",
+          "[\"gel\",\"VERB\",[[\"CONV_INCA\",\"ADV\"]],\"ADV\"]"
+        ]
+      ],
+      "right": [
+        [
+          "meh",
+          ""
+        ],
+        [
+          "-",
+          ""
+        ],
+        [
+          "cemálimize",
+          ""
+        ],
+        [
+          "'",
+          ""
+        ],
+        [
+          ")",
+          ""
+        ]
+      ],
+      "p596_effect": "aynı",
+      "p596_mode": "erteleme",
+      "p596_reason": "ayırıcı kanıt yok",
+      "p587_state": "wrong",
+      "p588_state": "wrong",
+      "p589_state": "wrong",
+      "p590_state": "wrong",
+      "p591_state": "wrong",
+      "p592_state": "wrong",
+      "p593_state": "wrong",
+      "p594_state": "wrong",
+      "p587_effect": "aynı",
+      "p588_effect": "aynı",
+      "p589_effect": "aynı",
+      "p590_effect": "aynı",
+      "p591_effect": "aynı",
+      "p592_effect": "aynı",
+      "p593_effect": "aynı",
+      "p594_effect": "aynı",
+      "lock": "",
+      "alt": "[\"o\",\"PRON\",[],\"PRON\"]",
+      "signal": "sınır",
+      "level": 0,
+      "reason": "bağlı bir yüklem bulunmadı",
+      "p596_state": "wrong",
+      "p596_choice": "[\"o\",\"DET\",[],\"DET\"]",
+      "p596_ids": "[38107]",
+      "p596_morph": false,
+      "p596_token": null,
+      "p596_in_set": false,
+      "dar_state": "wrong",
+      "dar_choice": "[\"o\",\"DET\",[],\"DET\"]",
+      "dar_ids": "[38107]",
+      "dar_morph": false,
+      "dar_token": null,
+      "dar_in_set": false,
+      "dar_effect": "aynı",
+      "genis_state": "wrong",
+      "genis_choice": "[\"o\",\"DET\",[],\"DET\"]",
+      "genis_ids": "[38107]",
+      "genis_morph": false,
+      "genis_token": null,
+      "genis_in_set": false,
+      "genis_effect": "aynı"
+    },
+    {
+      "address": "DEV/3.137.8/327:328",
+      "panel": "DEV",
+      "sentence": "3.137.8",
+      "raw": "o",
+      "context": "maz , böyle bir iş bize utanç verir ' sözlerini [o] söylemişti .",
+      "reference": "[\"o\",\"PRON\",[],\"PRON\"]",
+      "a1": "present",
+      "subset": "",
+      "shadow_hit": "False",
+      "P185_state": "wrong",
+      "p571_state": "wrong",
+      "bucket": "yeni seçim kanıtı gerekli",
+      "phrase_id": "",
+      "tied": "4",
+      "target": true,
+      "group": "o",
+      "source_note": "",
+      "ref_ids": "",
+      "token_source": "DEV tekil yol yok",
+      "candidate_count": 4,
+      "sequence_count": 5,
+      "path_count": 5,
+      "category": "",
+      "review_note": "",
+      "prior_group": "",
+      "reference_paths": [
+        [
+          38116
+        ],
+        [
+          38121
+        ]
+      ],
+      "representative": [
+        38121
+      ],
+      "left": [
+        [
+          "sözlerini",
+          "[\"söz\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+        ],
+        [
+          "'",
+          ""
+        ],
+        [
+          "verir",
+          "[\"ver\",\"VERB\",[[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        [
+          "utanç",
+          "[\"utanç\",\"NOUN\",[],\"NOUN\"]"
+        ],
+        [
+          "bize",
+          "[\"biz\",\"PRON\",[[\"CASE_DAT\",\"-\"]],\"PRON\"]"
+        ],
+        [
+          "iş",
+          "[\"iş\",\"NOUN\",[],\"NOUN\"]"
+        ],
+        [
+          "bir",
+          "[\"bir\",\"DET\",[],\"DET\"]"
+        ]
+      ],
+      "right": [
+        [
+          "söylemişti",
+          "[\"söyle\",\"VERB\",[[\"TAM_EVID\",\"-\"],[\"COP_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        [
+          ".",
+          ""
+        ]
+      ],
+      "p596_effect": "aynı",
+      "p596_mode": "erteleme",
+      "p596_reason": "ayırıcı kanıt yok",
+      "p587_state": "wrong",
+      "p588_state": "wrong",
+      "p589_state": "wrong",
+      "p590_state": "wrong",
+      "p591_state": "wrong",
+      "p592_state": "wrong",
+      "p593_state": "wrong",
+      "p594_state": "wrong",
+      "p587_effect": "aynı",
+      "p588_effect": "aynı",
+      "p589_effect": "aynı",
+      "p590_effect": "aynı",
+      "p591_effect": "aynı",
+      "p592_effect": "aynı",
+      "p593_effect": "aynı",
+      "p594_effect": "aynı",
+      "lock": "",
+      "alt": "[\"o\",\"PRON\",[],\"PRON\"]",
+      "signal": "yüklem",
+      "level": 2,
+      "reason": "bitişik üçüncü tekil çekimli fiil",
+      "p596_state": "wrong",
+      "p596_choice": "[\"o\",\"DET\",[],\"DET\"]",
+      "p596_ids": "[38107]",
+      "p596_morph": false,
+      "p596_token": null,
+      "p596_in_set": false,
+      "dar_state": "correct",
+      "dar_choice": "[\"o\",\"PRON\",[],\"PRON\"]",
+      "dar_ids": "[38121]",
+      "dar_morph": true,
+      "dar_token": null,
+      "dar_in_set": true,
+      "dar_effect": "kazanım",
+      "genis_state": "correct",
+      "genis_choice": "[\"o\",\"PRON\",[],\"PRON\"]",
+      "genis_ids": "[38121]",
+      "genis_morph": true,
+      "genis_token": null,
+      "genis_in_set": true,
+      "genis_effect": "kazanım"
+    },
+    {
+      "address": "DEV/3.240.22/29:30",
+      "panel": "DEV",
+      "sentence": "3.240.22",
+      "raw": "o",
+      "context": "Aradan net iki gün geçti , \" [o] milletvekili benim \" diyen olmadı .",
+      "reference": "[\"o\",\"PRON\",[],\"PRON\"]",
+      "a1": "present",
+      "subset": "",
+      "shadow_hit": "False",
+      "P185_state": "wrong",
+      "p571_state": "wrong",
+      "bucket": "yeni seçim kanıtı gerekli",
+      "phrase_id": "",
+      "tied": "2",
+      "target": true,
+      "group": "o",
+      "source_note": "",
+      "ref_ids": "",
+      "token_source": "DEV tekil yol yok",
+      "candidate_count": 4,
+      "sequence_count": 5,
+      "path_count": 5,
+      "category": "",
+      "review_note": "",
+      "prior_group": "",
+      "reference_paths": [
+        [
+          38116
+        ],
+        [
+          38121
+        ]
+      ],
+      "representative": [
+        38121
+      ],
+      "left": [
+        [
+          "\"",
+          ""
+        ],
+        [
+          ",",
+          ""
+        ]
+      ],
+      "right": [
+        [
+          "milletvekili",
+          "[\"milletvekili\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ],
+        [
+          "benim",
+          "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]"
+        ],
+        [
+          "\"",
+          ""
+        ],
+        [
+          "diyen",
+          "[\"de\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]"
+        ],
+        [
+          "olmadı",
+          "[\"ol\",\"VERB\",[[\"POLARITY_NEG\",\"-\"],[\"TAM_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        [
+          ".",
+          ""
+        ]
+      ],
+      "p596_effect": "aynı",
+      "p596_mode": "erteleme",
+      "p596_reason": "ayırıcı kanıt yok",
+      "p587_state": "wrong",
+      "p588_state": "wrong",
+      "p589_state": "wrong",
+      "p590_state": "wrong",
+      "p591_state": "wrong",
+      "p592_state": "wrong",
+      "p593_state": "wrong",
+      "p594_state": "wrong",
+      "p587_effect": "aynı",
+      "p588_effect": "aynı",
+      "p589_effect": "aynı",
+      "p590_effect": "aynı",
+      "p591_effect": "aynı",
+      "p592_effect": "aynı",
+      "p593_effect": "aynı",
+      "p594_effect": "aynı",
+      "lock": "",
+      "alt": "[\"o\",\"PRON\",[],\"PRON\"]",
+      "signal": "ad",
+      "level": 0,
+      "reason": "sağda ad öbeği olası, zamir için bağımsız kanıt yok",
+      "p596_state": "wrong",
+      "p596_choice": "[\"o\",\"DET\",[],\"DET\"]",
+      "p596_ids": "[38107]",
+      "p596_morph": false,
+      "p596_token": null,
+      "p596_in_set": false,
+      "dar_state": "wrong",
+      "dar_choice": "[\"o\",\"DET\",[],\"DET\"]",
+      "dar_ids": "[38107]",
+      "dar_morph": false,
+      "dar_token": null,
+      "dar_in_set": false,
+      "dar_effect": "aynı",
+      "genis_state": "wrong",
+      "genis_choice": "[\"o\",\"DET\",[],\"DET\"]",
+      "genis_ids": "[38107]",
+      "genis_morph": false,
+      "genis_token": null,
+      "genis_in_set": false,
+      "genis_effect": "aynı"
+    },
+    {
+      "address": "DEV/3.270.37/4:9",
+      "panel": "DEV",
+      "sentence": "3.270.37",
+      "raw": "Bütün",
+      "context": "*** [Bütün] bunlar olurken sadece Türkiye de ün kazanmazsın",
+      "reference": "[\"bütün\",\"PROPN\",[],\"PROPN\"]",
+      "a1": "present",
+      "subset": "",
+      "shadow_hit": "False",
+      "P185_state": "wrong",
+      "p571_state": "wrong",
+      "bucket": "yeni seçim kanıtı gerekli",
+      "phrase_id": "",
+      "tied": "4",
+      "target": true,
+      "group": "Bütün",
+      "source_note": "",
+      "ref_ids": "",
+      "token_source": "DEV tekil yol yok",
+      "candidate_count": 4,
+      "sequence_count": 5,
+      "path_count": 5,
+      "category": "",
+      "review_note": "",
+      "prior_group": "",
+      "reference_paths": [
+        [
+          333686
+        ],
+        [
+          333688
+        ]
+      ],
+      "representative": [
+        333688
+      ],
+      "left": [
+        [
+          "*",
+          ""
+        ],
+        [
+          "*",
+          ""
+        ],
+        [
+          "*",
+          ""
+        ]
+      ],
+      "right": [
+        [
+          "bunlar",
+          "[\"bu\",\"PRON\",[[\"NUMBER_PL\",\"-\"]],\"PRON\"]"
+        ],
+        [
+          "olurken",
+          "[\"ol\",\"VERB\",[[\"TAM_AOR\",\"-\"],[\"CONV_KEN\",\"ADV\"]],\"ADV\"]"
+        ],
+        [
+          "sadece",
+          "[\"sadece\",\"ADV\",[],\"ADV\"]"
+        ],
+        [
+          "Türkiye",
+          "[\"türkiye\",\"PROPN\",[],\"PROPN\"]"
+        ],
+        [
+          "de",
+          "[\"de\",\"CONJ\",[],\"CONJ\"]"
+        ],
+        [
+          "ün",
+          "[\"ün\",\"NOUN\",[],\"NOUN\"]"
+        ],
+        [
+          "kazanmazsınız",
+          "[\"kazan\",\"VERB\",[[\"POLARITY_NEG\",\"-\"],[\"TAM_AOR\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]"
+        ]
+      ],
+      "p596_effect": "aynı",
+      "p596_mode": "erteleme",
+      "p596_reason": "ayırıcı kanıt yok",
+      "p587_state": "wrong",
+      "p588_state": "wrong",
+      "p589_state": "wrong",
+      "p590_state": "wrong",
+      "p591_state": "wrong",
+      "p592_state": "wrong",
+      "p593_state": "wrong",
+      "p594_state": "wrong",
+      "p587_effect": "aynı",
+      "p588_effect": "aynı",
+      "p589_effect": "aynı",
+      "p590_effect": "aynı",
+      "p591_effect": "aynı",
+      "p592_effect": "aynı",
+      "p593_effect": "aynı",
+      "p594_effect": "aynı",
+      "lock": "",
+      "alt": "[\"bütün\",\"PROPN\",[],\"PROPN\"]",
+      "signal": "niceleme",
+      "level": 0,
+      "reason": "sağdaki zamirle niceleme olası, özel ad kanıtı yetersiz",
+      "p596_state": "wrong",
+      "p596_choice": "[\"bütün\",\"ADJ\",[],\"ADJ\"]",
+      "p596_ids": "[113453]",
+      "p596_morph": false,
+      "p596_token": null,
+      "p596_in_set": false,
+      "dar_state": "wrong",
+      "dar_choice": "[\"bütün\",\"ADJ\",[],\"ADJ\"]",
+      "dar_ids": "[113453]",
+      "dar_morph": false,
+      "dar_token": null,
+      "dar_in_set": false,
+      "dar_effect": "aynı",
+      "genis_state": "wrong",
+      "genis_choice": "[\"bütün\",\"ADJ\",[],\"ADJ\"]",
+      "genis_ids": "[113453]",
+      "genis_morph": false,
+      "genis_token": null,
+      "genis_in_set": false,
+      "genis_effect": "aynı"
+    },
+    {
+      "address": "DEV/3.359.28/413:420",
+      "panel": "DEV",
+      "sentence": "3.359.28",
+      "raw": "Kırmızı",
+      "context": "şığı tuz , karabiber á 2 çay kaşığı toz şeker n [Kırmızı] lahananın varsa bozuk kısımlarını çıkarıp atın ",
+      "reference": "[\"kırmızı\",\"PROPN\",[],\"PROPN\"]",
+      "a1": "present",
+      "subset": "open",
+      "shadow_hit": "False",
+      "P185_state": "wrong",
+      "p571_state": "wrong",
+      "bucket": "yeni seçim kanıtı gerekli",
+      "phrase_id": "",
+      "tied": "",
+      "target": true,
+      "group": "Kırmızı",
+      "source_note": "",
+      "ref_ids": "",
+      "token_source": "DEV tekil yol yok",
+      "candidate_count": 5,
+      "sequence_count": 6,
+      "path_count": 6,
+      "category": "",
+      "review_note": "",
+      "prior_group": "",
+      "reference_paths": [
+        [
+          303277
+        ],
+        [
+          329774
+        ]
+      ],
+      "representative": [
+        329774
+      ],
+      "left": [
+        [
+          "n",
+          ""
+        ],
+        [
+          "şeker",
+          "[\"şeker\",\"NOUN\",[],\"NOUN\"]"
+        ],
+        [
+          "toz",
+          "[\"toz\",\"NOUN\",[],\"NOUN\"]"
+        ],
+        [
+          "kaşığı",
+          "[\"kaşık\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ],
+        [
+          "çay",
+          "[\"çay\",\"NOUN\",[],\"NOUN\"]"
+        ],
+        [
+          "2",
+          ""
+        ],
+        [
+          "á",
+          ""
+        ]
+      ],
+      "right": [
+        [
+          "lahananın",
+          "[\"lahana\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]"
+        ],
+        [
+          "varsa",
+          "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        [
+          "bozuk",
+          "[\"bozuk\",\"ADJ\",[],\"ADJ\"]"
+        ],
+        [
+          "kısımlarını",
+          ""
+        ],
+        [
+          "çıkarıp",
+          "[\"çık\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"CONV_IP\",\"ADV\"]],\"ADV\"]"
+        ],
+        [
+          "atın",
+          "[\"at\",\"VERB\",[[\"TAM_IMP\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]"
+        ],
+        [
+          ".",
+          ""
+        ]
+      ],
+      "p596_effect": "aynı",
+      "p596_mode": "erteleme",
+      "p596_reason": "ayırıcı kanıt yok",
+      "p587_state": "wrong",
+      "p588_state": "wrong",
+      "p589_state": "wrong",
+      "p590_state": "wrong",
+      "p591_state": "wrong",
+      "p592_state": "wrong",
+      "p593_state": "wrong",
+      "p594_state": "wrong",
+      "p587_effect": "aynı",
+      "p588_effect": "aynı",
+      "p589_effect": "aynı",
+      "p590_effect": "aynı",
+      "p591_effect": "aynı",
+      "p592_effect": "aynı",
+      "p593_effect": "aynı",
+      "p594_effect": "aynı",
+      "lock": "",
+      "alt": "[\"kırmızı\",\"PROPN\",[],\"PROPN\"]",
+      "signal": "niteleme",
+      "level": 0,
+      "reason": "baş harf tek başına özel adı doğrulamıyor",
+      "p596_state": "wrong",
+      "p596_choice": "[\"kırmızı\",\"ADJ\",[],\"ADJ\"]",
+      "p596_ids": "[19396]",
+      "p596_morph": false,
+      "p596_token": null,
+      "p596_in_set": false,
+      "dar_state": "wrong",
+      "dar_choice": "[\"kırmızı\",\"ADJ\",[],\"ADJ\"]",
+      "dar_ids": "[19396]",
+      "dar_morph": false,
+      "dar_token": null,
+      "dar_in_set": false,
+      "dar_effect": "aynı",
+      "genis_state": "wrong",
+      "genis_choice": "[\"kırmızı\",\"ADJ\",[],\"ADJ\"]",
+      "genis_ids": "[19396]",
+      "genis_morph": false,
+      "genis_token": null,
+      "genis_in_set": false,
+      "genis_effect": "aynı"
+    },
+    {
+      "address": "DEV/3.68.32/18:23",
+      "panel": "DEV",
+      "sentence": "3.68.32",
+      "raw": "Bütün",
+      "context": "Önce centilmenlik [Bütün] iş seyircinin maça gelip gelmesinde değil , sta",
+      "reference": "[\"bütün\",\"PROPN\",[],\"PROPN\"]",
+      "a1": "present",
+      "subset": "",
+      "shadow_hit": "False",
+      "P185_state": "wrong",
+      "p571_state": "wrong",
+      "bucket": "yeni seçim kanıtı gerekli",
+      "phrase_id": "",
+      "tied": "2",
+      "target": true,
+      "group": "Bütün",
+      "source_note": "",
+      "ref_ids": "",
+      "token_source": "DEV tekil yol yok",
+      "candidate_count": 4,
+      "sequence_count": 5,
+      "path_count": 5,
+      "category": "",
+      "review_note": "",
+      "prior_group": "",
+      "reference_paths": [
+        [
+          333686
+        ],
+        [
+          333688
+        ]
+      ],
+      "representative": [
+        333688
+      ],
+      "left": [
+        [
+          "centilmenlik",
+          ""
+        ],
+        [
+          "Önce",
+          "[\"önce\",\"ADV\",[],\"ADV\"]"
+        ]
+      ],
+      "right": [
+        [
+          "iş",
+          "[\"iş\",\"NOUN\",[],\"NOUN\"]"
+        ],
+        [
+          "seyircinin",
+          "[\"seyirci\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]"
+        ],
+        [
+          "maça",
+          "[\"maç\",\"NOUN\",[[\"CASE_DAT\",\"-\"]],\"NOUN\"]"
+        ],
+        [
+          "gelip",
+          "[\"gel\",\"VERB\",[[\"CONV_IP\",\"ADV\"]],\"ADV\"]"
+        ],
+        [
+          "gelmesinde",
+          "[\"gel\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]"
+        ],
+        [
+          "değil",
+          "[\"değil\",\"VERB\",[[\"COP_PRESENT\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        [
+          ",",
+          ""
+        ]
+      ],
+      "p596_effect": "aynı",
+      "p596_mode": "erteleme",
+      "p596_reason": "ayırıcı kanıt yok",
+      "p587_state": "wrong",
+      "p588_state": "wrong",
+      "p589_state": "wrong",
+      "p590_state": "wrong",
+      "p591_state": "wrong",
+      "p592_state": "wrong",
+      "p593_state": "wrong",
+      "p594_state": "wrong",
+      "p587_effect": "aynı",
+      "p588_effect": "aynı",
+      "p589_effect": "aynı",
+      "p590_effect": "aynı",
+      "p591_effect": "aynı",
+      "p592_effect": "aynı",
+      "p593_effect": "aynı",
+      "p594_effect": "aynı",
+      "lock": "",
+      "alt": "[\"bütün\",\"PROPN\",[],\"PROPN\"]",
+      "signal": "niteleme",
+      "level": 0,
+      "reason": "baş harf tek başına özel adı doğrulamıyor",
+      "p596_state": "wrong",
+      "p596_choice": "[\"bütün\",\"ADJ\",[],\"ADJ\"]",
+      "p596_ids": "[113453]",
+      "p596_morph": false,
+      "p596_token": null,
+      "p596_in_set": false,
+      "dar_state": "wrong",
+      "dar_choice": "[\"bütün\",\"ADJ\",[],\"ADJ\"]",
+      "dar_ids": "[113453]",
+      "dar_morph": false,
+      "dar_token": null,
+      "dar_in_set": false,
+      "dar_effect": "aynı",
+      "genis_state": "wrong",
+      "genis_choice": "[\"bütün\",\"ADJ\",[],\"ADJ\"]",
+      "genis_ids": "[113453]",
+      "genis_morph": false,
+      "genis_token": null,
+      "genis_in_set": false,
+      "genis_effect": "aynı"
+    },
+    {
+      "address": "DEV/3.68.65/35:36",
+      "panel": "DEV",
+      "sentence": "3.68.65",
+      "raw": "o",
+      "context": "Tayfur savunmaya yardım ediyor ama [o] oynadığında da Beşiktaş hücum edemiyor .",
+      "reference": "[\"o\",\"PRON\",[],\"PRON\"]",
+      "a1": "present",
+      "subset": "",
+      "shadow_hit": "False",
+      "P185_state": "wrong",
+      "p571_state": "wrong",
+      "bucket": "yeni seçim kanıtı gerekli",
+      "phrase_id": "",
+      "tied": "2",
+      "target": true,
+      "group": "o",
+      "source_note": "",
+      "ref_ids": "",
+      "token_source": "DEV tekil yol yok",
+      "candidate_count": 4,
+      "sequence_count": 5,
+      "path_count": 5,
+      "category": "",
+      "review_note": "",
+      "prior_group": "",
+      "reference_paths": [
+        [
+          38116
+        ],
+        [
+          38121
+        ]
+      ],
+      "representative": [
+        38121
+      ],
+      "left": [
+        [
+          "ama",
+          "[\"ama\",\"CONJ\",[],\"CONJ\"]"
+        ],
+        [
+          "ediyor",
+          "[\"et\",\"VERB\",[[\"TAM_PROG1\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        [
+          "yardım",
+          "[\"yardım\",\"NOUN\",[],\"NOUN\"]"
+        ],
+        [
+          "savunmaya",
+          "[\"savun\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]"
+        ],
+        [
+          "Tayfur",
+          "[\"tayfur\",\"PROPN\",[],\"PROPN\"]"
+        ]
+      ],
+      "right": [
+        [
+          "oynadığında",
+          "[\"oyna\",\"VERB\",[[\"PART_DIK\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]"
+        ],
+        [
+          "da",
+          "[\"da\",\"CONJ\",[],\"CONJ\"]"
+        ],
+        [
+          "Beşiktaş",
+          "[\"beşiktaş\",\"PROPN\",[],\"PROPN\"]"
+        ],
+        [
+          "hücum",
+          "[\"hücum\",\"NOUN\",[],\"NOUN\"]"
+        ],
+        [
+          "edemiyor",
+          "[\"et\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"TAM_PROG1\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        [
+          ".",
+          ""
+        ]
+      ],
+      "p596_effect": "aynı",
+      "p596_mode": "erteleme",
+      "p596_reason": "ayırıcı kanıt yok",
+      "p587_state": "wrong",
+      "p588_state": "wrong",
+      "p589_state": "wrong",
+      "p590_state": "wrong",
+      "p591_state": "wrong",
+      "p592_state": "wrong",
+      "p593_state": "wrong",
+      "p594_state": "wrong",
+      "p587_effect": "aynı",
+      "p588_effect": "aynı",
+      "p589_effect": "aynı",
+      "p590_effect": "aynı",
+      "p591_effect": "aynı",
+      "p592_effect": "aynı",
+      "p593_effect": "aynı",
+      "p594_effect": "aynı",
+      "lock": "",
+      "alt": "[\"o\",\"PRON\",[],\"PRON\"]",
+      "signal": "zaman",
+      "level": 1,
+      "reason": "öbek başında üçüncü tekil iyelikli zaman yan cümlesi",
+      "p596_state": "wrong",
+      "p596_choice": "[\"o\",\"DET\",[],\"DET\"]",
+      "p596_ids": "[38107]",
+      "p596_morph": false,
+      "p596_token": null,
+      "p596_in_set": false,
+      "dar_state": "wrong",
+      "dar_choice": "[\"o\",\"DET\",[],\"DET\"]",
+      "dar_ids": "[38107]",
+      "dar_morph": false,
+      "dar_token": null,
+      "dar_in_set": false,
+      "dar_effect": "aynı",
+      "genis_state": "correct",
+      "genis_choice": "[\"o\",\"PRON\",[],\"PRON\"]",
+      "genis_ids": "[38121]",
+      "genis_morph": true,
+      "genis_token": null,
+      "genis_in_set": true,
+      "genis_effect": "kazanım"
+    }
+  ],
+  "audit": {
+    "sentences": 2497,
+    "accepted": 23708,
+    "aligned": 23706,
+    "dar_unaligned": 0,
+    "genis_unaligned": 0,
+    "path_count": 49,
+    "ref_paths": 19,
+    "sequences": 48
+  },
+  "scope": {
+    "positions": 28450,
+    "sentences": 2497,
+    "slots": 28065,
+    "accepted": 23708,
+    "aligned": 23706,
+    "unaligned": 2,
+    "focus": 9,
+    "focus_sentences": 9,
+    "focus_dev": 9,
+    "focus_p225": 0,
+    "candidates": 39,
+    "paths": 49,
+    "ref_paths": 19,
+    "sequences": 48,
+    "other_same_form": 73,
+    "by_group": {
+      "o": [
+        20,
+        25,
+        10
+      ],
+      "Bütün": [
+        8,
+        10,
+        4
+      ],
+      "Açık": [
+        6,
+        8,
+        3
+      ],
+      "Kırmızı": [
+        5,
+        6,
+        2
+      ]
+    },
+    "token_total": 21781,
+    "token_ok": 21680,
+    "all_candidates": 73014,
+    "ambiguous": 16392
+  },
+  "pool_run": "20261224T042554030031Z",
+  "models": {
+    "P185": {
+      "a1": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+      "a3": "P181C:P21:66f32acc629b41b43dbc90b20c92fa09c587fcff06f368c90c9bbebe6173112b:90af1a6da18ec6e570263106f5c5e0d17b7d6bbbd2474511266991d1c76f71c6:294cac0e56c43242fbd0f9faf446f0a87a74d5300ac05a12d2fe540cd6649e81:0fbc653fe42f2689968f9694a69ed149caca489f18bd375d2351c61f749b9ae8:ce380cab054137985c3ec75ba67c2cf0d253d1c162379ee057ce1c12ec7d79b8:540ec3b4348f9fceaeb3e1f7f738ac2974da6d9527da5f017edefa4b77427f41:isaret",
+      "a2": "P185:68e221038b5d1375b4b2670d79c2df849fe80a632a2a53e0f7685546869f76ea:P184:09fcd83d85a181643c27c6c306255d66dd1e88560d93d842b28789e6a20490ee"
+    },
+    "A": {
+      "a1": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+      "a2": "P562:A:6e485f6da29417a2b6a7723e028e778368ff116091962ccc578b9f85ac5c45f5",
+      "a3": "P561:A:b568bc0e3f67e06058f10c74c9edacf512f62567a2d1f97e4111013a028d6a4b"
+    },
+    "B": {
+      "a1": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+      "a2": "P562:B:c8648665fad073fb2926bf347896daef8e68e39baf62124a3351111f87f8f4e4",
+      "a3": "P561:B:036479fdce368fc44681e0723fc5fc70269019c200affad47f92f816a56aa4e8"
+    }
+  },
+  "a1_contract_id": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "training_applied": false,
+  "calibration_applied": false,
+  "production_changed": false,
+  "labels_changed": false,
+  "sealed_test_used": false,
+  "independent_result": false,
+  "shadow_only": true
+}

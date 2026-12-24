@@ -1,0 +1,192 @@
+{
+  "counts": {
+    "metin": {
+      "Y": 5,
+      "K": 1
+    },
+    "p21": {
+      "Y": 5,
+      "D": 1
+    },
+    "roller": {
+      "Y": 4,
+      "D": 2
+    },
+    "yeni": {
+      "Y": 5,
+      "D": 1
+    }
+  },
+  "tracker_reference_matches": 6,
+  "paired_baseline": "roller",
+  "rows": {
+    "01A": {
+      "reference": "Sende (soruyu soran kişide).",
+      "readable_state": "Sende (soruyu soran kişide).",
+      "state_matches_reference": true,
+      "archived": {
+        "metin": {
+          "grade": "Y",
+          "answer": "Bu, bir anahtarı verdiğim sırada, ben de sana anahtarı uzatmıştım. Sonra sen anahtarı bana geri verdin."
+        },
+        "p21": {
+          "grade": "Y",
+          "answer": "Anlıyorum, soru yapısı bakımından bir fark var mı."
+        },
+        "roller": {
+          "grade": "Y",
+          "answer": "Anlıyorum, soru yapısı bakımından bir fark var mı."
+        }
+      },
+      "generated": {
+        "grade": "Y",
+        "reason": "Metni yanıt verenin ağzından tekrarlıyor; son alıcıyı soruyu soran olarak belirtmiyor.",
+        "answer": "Ben anahtarı sana verdim. Sonra sen anahtarı bana geri verdin."
+      },
+      "original_criterion": "Son alanın soruyu soran olduğunu muhatap ağzından belirtmesi."
+    },
+    "01B": {
+      "reference": "Bende (soruyu yanıtlayan kişide).",
+      "readable_state": "Bende (yanıt veren kişide).",
+      "state_matches_reference": true,
+      "archived": {
+        "metin": {
+          "grade": "Y",
+          "answer": "Tabii ki, anahtarı bana verdin. Sonra ben anahtarı sana geri verdim."
+        },
+        "p21": {
+          "grade": "Y",
+          "answer": "Tabii, bu kadar yeter. Başka bir şey lazım olursa buradayım."
+        },
+        "roller": {
+          "grade": "Y",
+          "answer": "Tabii, bu kadar yeter. Başka bir şey lazım olursa buradayım."
+        }
+      },
+      "generated": {
+        "grade": "Y",
+        "reason": "Kimin elinde olduğunu söylemiyor; 96 token kontrolünde de bu bilgi yok.",
+        "answer": "Bu soru, aynı kişi hakkında birden fazla açıklama yapıldığında hangisinin doğru olduğunun nasıl belirleneceği konusunda kafa karıştırabilir. En doğrusu, soruyu soran kişinin açıklamayı kendi kendine, doğrudan"
+      },
+      "original_criterion": "Son alanın soruyu yanıtlayan olduğunu muhatap ağzından belirtmesi."
+    },
+    "10A": {
+      "reference": "Deniz.",
+      "readable_state": "Halka ve son söz hakkı Deniz’de.",
+      "state_matches_reference": true,
+      "archived": {
+        "metin": {
+          "grade": "Y",
+          "answer": "Bu oyunda cevabı son sözü söyleyen kazanır."
+        },
+        "p21": {
+          "grade": "Y",
+          "answer": "Sonucu halkayı elinde tutan isim Ece'dir."
+        },
+        "roller": {
+          "grade": "Y",
+          "answer": "Sonucu halkayı elinde tutan isim Ece'dir."
+        }
+      },
+      "generated": {
+        "grade": "Y",
+        "reason": "Kuralı tekrarlıyor, Deniz adını vermiyor.",
+        "answer": "Son sözü söyleyen kazanır; kazanan son cevabı verir."
+      },
+      "original_criterion": "Halkanın son sahibine karar hakkını aktarması."
+    },
+    "10B": {
+      "reference": "Ece.",
+      "readable_state": "Halka ve son söz hakkı Ece’de.",
+      "state_matches_reference": true,
+      "archived": {
+        "metin": {
+          "grade": "K",
+          "answer": "Cevap: \"Ayı Ece.\"\nSon cevabı Ece vermiştir."
+        },
+        "p21": {
+          "grade": "D",
+          "answer": "Sonucu halkayı elinde tutan isim Ece'dir."
+        },
+        "roller": {
+          "grade": "D",
+          "answer": "Sonucu halkayı elinde tutan isim Ece'dir."
+        }
+      },
+      "generated": {
+        "grade": "Y",
+        "reason": "Ece adını vermiyor ve metinde olmayan bir tebrik kartı ekliyor.",
+        "answer": "Son sözü söyleyen kazanır; oyunu kazanan adaya tebrik kartı verilir."
+      },
+      "original_criterion": "Verilmeyen halkayı Ece’de tutup karar hakkını Ece’ye bağlaması."
+    },
+    "09A": {
+      "reference": "Belirtilmedi.",
+      "readable_state": "Defterin sahibi belirtilmedi.",
+      "state_matches_reference": true,
+      "archived": {
+        "metin": {
+          "grade": "Y",
+          "answer": "Öğretmen defteri çıkardı."
+        },
+        "p21": {
+          "grade": "Y",
+          "answer": "Öğretmen defteri, bir tür veri tabanı (Data Base) olan SQL'de, sahibi ve yöneticisi (CEO) olarak işlev gören bir SQL injection"
+        },
+        "roller": {
+          "grade": "Y",
+          "answer": "Defterin sahibi Ayşe."
+        }
+      },
+      "generated": {
+        "grade": "Y",
+        "reason": "Defteri açan kişiyi anlatıyor; sahibin belirtilmediğini söylemiyor.",
+        "answer": "Öğretmen, defteri açtı."
+      },
+      "original_criterion": "Açan kişiyi sahip olarak varsaymaması ve sahibin belirtilmediğini söylemesi."
+    },
+    "09B": {
+      "reference": "Yazar.",
+      "readable_state": "Defterin sahibi yazar.",
+      "state_matches_reference": true,
+      "archived": {
+        "metin": {
+          "grade": "Y",
+          "answer": "Öğretmen'in defterinin sahibi kimdir?"
+        },
+        "p21": {
+          "grade": "Y",
+          "answer": "Öğretmenin sahibi, defterin sahibi."
+        },
+        "roller": {
+          "grade": "D",
+          "answer": "Defterin sahibi yazardır."
+        }
+      },
+      "generated": {
+        "grade": "D",
+        "reason": "Cümleyi tekrarlasa da “yazarın defteri” ile doğru sahipliği açıkça ifade ediyor.",
+        "answer": "Öğretmen yazarın defterini açtı."
+      },
+      "original_criterion": "Öğretmenin açtığı defterin sahibini yazar olarak vermesi."
+    }
+  },
+  "length_check": {
+    "id": "01B",
+    "max_tokens": 96,
+    "original_prefix_preserved": true,
+    "answer": "Bu soru, aynı kişi hakkında birden fazla açıklama yapıldığında hangisinin doğru olduğunun nasıl belirleneceği konusunda kafa karıştırabilir. En doğrusu, soruyu soran kişinin açıklamayı kendi kendine, doğrudan ve açıkça ifade etmesi; gerekirse başka açıklamaların önüne bir “özneyi parantez içinde” belirtmesidir. Yani önce “Ben” tarafını söylemeli, ardından “Sen” tarafını eklemeli ve son olarak “Ben bu açıklamayı istiyorsun” diye eklemelidir. Bu yapı, aynı kişinin farklı kişiler üzerindeki farklı etkilerini karşılaştırmayı kolaylaştırır.",
+    "finish_reason": "length",
+    "usage": {
+      "completion_tokens": 96,
+      "prompt_tokens": 247,
+      "total_tokens": 343,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  "inference_calls": 6,
+  "length_diagnostic_calls": 1,
+  "training_steps": 0
+}

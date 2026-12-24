@@ -1,0 +1,193 @@
+{
+  "phase": "P302",
+  "archive_only": true,
+  "agent_draft": true,
+  "development_only": true,
+  "independent_human_review": false,
+  "production_changed": false,
+  "source_changes": 0,
+  "training_applied": false,
+  "a1_contract_id": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "prior_rows": 24651,
+  "combined": 24826,
+  "new_rows": 175,
+  "positions": 180,
+  "reused": [
+    "3.214.25/7",
+    "3.214.25/8",
+    "3.214.25/9",
+    "3.214.26/3",
+    "3.221.3/16"
+  ],
+  "card_count": 189,
+  "cards": {
+    "D180": 5,
+    "D181": 13,
+    "D182": 15,
+    "D183": 15,
+    "D184": 6,
+    "D185": 5,
+    "D186": 2,
+    "D187": 18,
+    "D188": 120,
+    "D189": 9
+  },
+  "train": {
+    "tokens": 364498,
+    "target_count": 5,
+    "target_documents": 3,
+    "target_sentences": 5,
+    "target_forms": {
+      "bayanların": 3,
+      "bayanları": 2
+    },
+    "source": {
+      "bayan+Noun+A3pl+Pnon+Gen": 3,
+      "bayan+Noun+A3pl+Pnon+Acc": 1,
+      "bayan+Noun+A3pl+P3pl+Nom": 1
+    },
+    "reading": {
+      "İlgi": 3,
+      "Belirtme": 2
+    },
+    "actions": {
+      "retain": 4,
+      "carry_p301": 1
+    },
+    "preserved": [
+      "1.2.68/10",
+      "3.91.27/14",
+      "3.91.34/9",
+      "3.91.35/1"
+    ],
+    "carried": [
+      "3.214.25/8"
+    ],
+    "new_proposals": [],
+    "inner_evaluation": [
+      "3.214.25/8"
+    ],
+    "inner_fit": [
+      "1.2.68/10",
+      "3.91.27/14",
+      "3.91.34/9",
+      "3.91.35/1"
+    ],
+    "genitive_relations": [
+      {
+        "target": "1.2.68/10",
+        "connection": "damlamayacaklarına",
+        "between": 7
+      },
+      {
+        "target": "3.91.27/14",
+        "connection": "şikayetini",
+        "between": 0
+      },
+      {
+        "target": "3.91.34/9",
+        "connection": "ayağı",
+        "between": 1
+      }
+    ],
+    "object_relations": [
+      {
+        "target": "3.91.35/1",
+        "connections": "gördüğünü, alıp, yapıyorlar"
+      },
+      {
+        "target": "3.214.25/8",
+        "connections": "korkuttuğunu"
+      }
+    ],
+    "family": {
+      "total": 117,
+      "sentence_ids": 112,
+      "documents": 16,
+      "raw": {
+        "Bayan": 82,
+        "bayanların": 3,
+        "bayan": 14,
+        "bayanlar": 8,
+        "bayanlara": 1,
+        "bayanı": 1,
+        "Bayanlarda": 1,
+        "bayanlı": 1,
+        "Bayanlar": 2,
+        "bayanları": 2,
+        "bayanım": 1,
+        "Bayanlar/Erkekler": 1
+      }
+    },
+    "context_added": 51
+  },
+  "aligned": {
+    "family": {
+      "CALIB": 2,
+      "DEV": 1,
+      "INNER": 9
+    },
+    "target": {
+      "INNER": 1
+    },
+    "selectable": [
+      "3.19.39/3",
+      "3.160.32/8",
+      "3.270.6/4",
+      "3.56.10/0",
+      "3.56.11/10",
+      "3.214.25/0",
+      "3.214.25/8",
+      "3.214.25/18",
+      "3.214.26/5",
+      "3.214.51/8",
+      "3.221.5/131"
+    ],
+    "source_match": [
+      "3.19.39/3",
+      "3.160.32/8",
+      "3.270.6/4",
+      "3.56.10/0",
+      "3.56.11/10",
+      "3.214.25/0",
+      "3.214.25/18",
+      "3.214.26/5",
+      "3.214.51/8",
+      "3.221.5/131"
+    ],
+    "split": [
+      "3.221.3/16"
+    ],
+    "dev_accepted": false,
+    "target_notes": {
+      "position": "3.214.25/8",
+      "source_key": "[\"bayan\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]",
+      "selected": "[\"bayan\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "margin": 0.25281524658203125,
+      "outcome": "multi_error",
+      "seen": true,
+      "support": "recombined",
+      "gold_path_count": 0,
+      "inner_counts": {
+        "[\"bayan\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]": 1
+      },
+      "prior_match": "3.91.35/1"
+    }
+  },
+  "external": {
+    "domains": {
+      "BOUN": 8,
+      "IMST": 1
+    },
+    "exact": []
+  },
+  "next_scope": "P303 · bayanı ve bayanım · belirtme, iyelik ve ad yüklemi",
+  "next_train": [
+    "1.10.54/5",
+    "3.148.27/9"
+  ],
+  "next_comparison": [
+    "3.270.6/4",
+    "00172176_260@26"
+  ]
+}

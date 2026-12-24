@@ -1,0 +1,51 @@
+P138 · P10→R2’de nesne sözcüğünün üç konumu
+26 Kasım 2026 | Pilot deney planı
+
+Soru
+Aynı A–D şık takasının resim ve tahta SVO bağlamlarındaki farklı etkisine, nesnenin olay cümlesindeki, nesne kanıtındaki ve sorudaki gösterimleri nasıl katkı veriyor? P10’da A=yazar, D=memur. R2’de A=memur, D=yazar. Her ikisinde B=Belirtilmedi ve C=ressam. Birincil ölçüm, bu takasın C−B ham puan farkını nasıl değiştirdiğidir. SF ve P0G0 için ayrı hesaplanır.
+
+Tasarım
+Üç konumun her biri bağımsız olarak R (resim) veya T (tahta) alır. Kod sırası O/K/S olup olay cümlesi, nesne kanıtı ve soruyu gösterir. Her hücrede iki şık sırası ve iki donmuş görünüm kullanılır.
+
+O/K/S   Olaydaki nesne   Kanıttaki nesne   Sorudaki nesne   Durum
+RRR     resmi            resmi             Resmi            P136 arşiv kontrolü
+RRT     resmi            resmi             Tahtayı          tanı
+RTR     resmi            tahtayı           Resmi            tanı
+RTT     resmi            tahtayı           Tahtayı          tanı
+TRR     tahtayı          resmi             Resmi            tanı
+TRT     tahtayı          resmi             Tahtayı          tanı
+TTR     tahtayı          tahtayı           Resmi            tanı
+TTT     tahtayı          tahtayı           Tahtayı          P136 arşiv kontrolü
+
+Olayda “[C3] Ressam sildi resmi.” veya “[C3] Ressam sildi tahtayı.” kullanılır. Kanıtta yalnızca C3 satırındaki “nesne=” bileşeni ilgili doğal girdiden alınır. P0G0’da bu bileşen “nesne=resmi” veya “nesne=tahtayı”; SF’de “nesne=resmi (C3:13-18)” veya “nesne=tahtayı (C3:13-20)” biçimindedir. Aynı görünümün donmuş şablonu korunur. Soruda “Resmi kim sildi?” veya “Tahtayı kim sildi?” kullanılır. Genel metin değiştirme uygulanmaz. Altı karma hücre bu üç gösterimin uyuşmasını kasıtlı olarak bozar. Bunlar modelin karşıt bilgilere verdiği tercihi ölçer. Olayla soru farklı nesnelere işaret ettiğinde tek bir doğru doğal cevap varsayılmaz.
+
+Sabitler
+• İki doğal kaynakta önceden doğrulanmış C3 ve istenen özne rolü kullanılır. Karma gösterimler model girdisinin sunumunda, olay ve alan seçimi tamamlandıktan sonra kurulur. Doğal kayıtların metnine, gerçek aralıklarına ve çözümleme metadatasına yazılmaz. Eşleyiciyi yeniden çalıştırmak birden fazla alanı birlikte değiştireceği için bu pilotta yapılmaz.
+• P136’nın yönergesi, özne=Ressam, durum=VAR, eylem ve olay kimliği sabittir. Her hücre ve görünümde “açık sahip=açık sahip belirtilmemiş” ifadesi metinde, “Belirtilmedi” seçeneği B’de kalır. Özne sorusu korunur. SF’nin görünür özne aralığı ve G0 notu ile P0G0’ın kendi gösterimi aynen saklanır.
+• P131 N kontrol noktası ve P136 çalışma ayarları kullanılır. P21, tokenizer, şık sözcükleri ve okuma kuralı sabittir. [1,512] sağ dolgu, kayıtlı pad ID, gerçek aktif maske, son aktif token ve A/B/C/D etiket ID’leri [362,425,356,422] korunur.
+
+Gelecekteki paket ve çağrı hesabı
+8 hücre × 2 şık sırası × 2 görünüm = 32 benzersiz girdi. Altı karma hücre 24 yeni skor gerektirir. Tasarlanan tek koşuda sekiz doğal girdi de P136 ile sayısal eşlik kontrolü için bir kez çalıştırılır: toplam 32 çağrı. Bu sekiz çıktı yeni bağımsız ölçüm sayılmaz. Kontrol ve tanı kimlikleri önceden dondurulur. Otomatik tekrar, eğitim ve ek checkpoint yoktur. Bu aşamada yalnız arşiv ve plan kontrolü yapılmıştır; çalışma veri seti, runner ve BASLAT.cmd hazırlanmamıştır.
+
+Ön kontroller
+1. Kaynak kimlikleri resimde perm:resim:SVO:P10 ve diag:C01:SVO:subject:R2; tahtada perm:tahta:SVO:P10 ve diag:C03:SVO:subject:R2. Her görünümde RRR ve TTT metni, token ID’leri, dolgu/maske/konum ve son aktif indeks P136 ile birebir eşleşmelidir. Kaynak checkpoint ve kod özetleri de karşılaştırılır.
+2. Her tek-konum karşıtında metin farkı yalnız ilgili bileşende olmalı; diğer iki konum, A–D seçenekleri ve yokluk cümlesi aynı kalmalıdır. Her hücrede P10 ve R2 arasında yalnız A ve D satırları değişmelidir. Aktif uzunluk ve şık/cevap başlıklarının konumları P10/R2 eşinde doğrulanır. Konumlar arasında sözcük değişiminden doğan doğal token sayısı farkı kaydedilir; doldurma metni eklenmez. SF kanıt aralığı karma bir hücrede ödünç alındığı kaynağa aittir; gerçek çözümleme kaydı olarak sunulmaz.
+3. Her girdide kesmesiz token sayısı, şık/cevap başlangıç konumları ve girdinin özeti kaydedilir. Plan aşamasında hibritler tokenize edilmemiştir. Gelecek koşuda önce sekiz doğal kontrolün dört logiti, kazananı, eşitlik listesi ve şekli arşivle doğrulanır. Sapma olursa nedeni ve kimliği raporlanır. Karma hücre için arşiv çıktısı varsayılmaz.
+
+Kayıtlı kontrol değerleri
+Marj m = logit(C: ressam) − logit(B: Belirtilmedi).
+Şık takası etkisi d = m(R2) − m(P10).
+                         SF: P10 → R2 (d)                  P0G0: P10 → R2 (d)
+RRR · üç yerde resim     −7,75 → −10,0625 (−2,3125)        +9 → −6,375 (−15,375)
+TTT · üç yerde tahta     +15 → +14,875 (−0,125)            +14,125 → +14,125 (0)
+TTT−RRR farkı d için SF’de +2,1875, P0G0’da +15,375’tir. Bunlar pilotun eski dayanaklarıdır.
+
+Hangi konumun etkili olduğu nasıl okunacak?
+• Önce 32 girdinin dört logiti, B ve C’nin ayrı puanları, m, en yüksek puanı paylaşan seçenekler ve resmi kazanan raporlanır. Eşitlikte P136’nın ilk en yüksek harf kuralı korunur. Artan marj ile değişen cevap ayrı kaydedilir. Her hücre için P10→R2 sırasında ressamın ve Belirtilmedi’nin ayrı ayrı ne kadar hareket ettiği, d ve cevap geçişi gösterilir.
+• Bir konumun takas etkisine katkısı, öteki iki konumu sabit tutup yalnız o konumu R’den T’ye çevirdiğimizde d’nin değişimidir. Olay için başlanacak eş RRR→TRR, kanıt için RRR→RTR, soru için RRR→RRT. Diğer ikisinin de tahta olduğu karşı uçlar sırasıyla RTT→TTT, TRT→TTT ve TTR→TTT. İki ara arka planla birlikte her konum için dört eşin tamamı kullanılır. Böylece görünüm başına 3 × 4 = 12 karşılaştırma, iki görünümde toplam 24 karşılaştırma vardır. Bunlar aynı 32 girdiden türetilir.
+• Her konumda dört koşullu etkinin değerleri, işaretleri ve eşit ağırlıklı ortalaması verilir. Aynı karşıt için P0G0 etkisi eksi SF etkisi de yazılır. Şık sırası sabitken m üzerindeki tek-konum değişimleri ayrıca gösterilir: konum P10 ve R2’yi aynı miktarda hareket ettirmişse m değişebilir, d değişmez. Tek başına m farkı şık takasının açıklaması sayılmaz.
+• Diğer iki konum sabitlenince yön sürekli aynıysa “dört arka planda aynı yön” denir. Etki yalnız bazı arka planlarda ortaya çıkarsa bunlar kimlikleriyle belirtilir. İkili etkileşim için tek-konum etkisinin ikinci konum değiştiğindeki farkı, üçüncü konumun her iki seviyesinde verilir. Bunların farkı üçlü etkileşimdir. Örneğin kanıtın etkisi olay resimken ve tahtayken ters yönlüyse ortalama tek başına kullanılmaz. RRR→TTT toplamına tek bir neden atamak yerine, eşlerin büyüklükleri ve birlikte değişime bağlı etkiler raporlanır.
+• Sonuç yalnızca bu iki sözcük biçimi, dört seçenek, bir SVO şablonu ve mevcut N ağırlıkları içindir. SF kanıt karşıtı nesne sözcüğü ile görünen aralık bilgisinin ortak etkisini ölçer. P0G0’da o aralık görünmez. Görünümler arası farktan tek başına aralığın bağımsız etkisi çıkarılamaz. Girdi uzunluğu ve üç gösterim arasındaki anlam uyuşmazlığı da yorumda belirtilir.
+
+Teslim durumu
+PLAN-KONTROL.json yalnızca eski kaynakların özetlerini, sekiz doğal dayanağı, planlanan hücreleri ve sabit karşılaştırma listesini içerir. Yeni skor üretilmedi.

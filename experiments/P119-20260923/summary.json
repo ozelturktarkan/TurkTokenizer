@@ -1,0 +1,229 @@
+{
+  "stage": "P119",
+  "status": "COMPLETE",
+  "engineering": "PASS",
+  "created_utc": "2026-09-23T10:53:25.116358+00:00",
+  "cache_limit_bytes": 4194304,
+  "entry_limit": 1024,
+  "timing": {
+    "baseline": {
+      "processes": 6,
+      "first_seconds": 6.7562723500304855,
+      "warm_seconds": 6.271848899952602,
+      "ready_seconds": 0.3939325000392273,
+      "init_seconds": 0.7465683500631712,
+      "ready_init_first_seconds": 7.903507400071248,
+      "final_native_memory": {
+        "rss_mib": 75.634765625,
+        "peak_rss_mib": 76.46484375,
+        "private_commit_mib": 18.986328125,
+        "peak_private_commit_mib": 19.451171875,
+        "page_faults": 40857.0
+      },
+      "first_native_memory": {
+        "rss_mib": 75.01953125,
+        "peak_rss_mib": 75.41796875,
+        "private_commit_mib": 18.3125,
+        "peak_private_commit_mib": 18.69921875,
+        "page_faults": 25598.0
+      },
+      "positions": 15940,
+      "serialized_bytes": 77913
+    },
+    "candidate": {
+      "processes": 6,
+      "first_seconds": 6.462993799999822,
+      "warm_seconds": 5.915182399970945,
+      "ready_seconds": 0.38782910007284954,
+      "init_seconds": 0.7469202999491245,
+      "ready_init_first_seconds": 7.5984320000279695,
+      "final_native_memory": {
+        "rss_mib": 76.0078125,
+        "peak_rss_mib": 76.669921875,
+        "private_commit_mib": 19.224609375,
+        "peak_private_commit_mib": 19.57421875,
+        "page_faults": 39351.5
+      },
+      "first_native_memory": {
+        "rss_mib": 75.42578125,
+        "peak_rss_mib": 75.498046875,
+        "private_commit_mib": 18.42578125,
+        "peak_private_commit_mib": 18.720703125,
+        "page_faults": 25287.0
+      },
+      "positions": 15940,
+      "serialized_bytes": 77913
+    },
+    "bpe": {
+      "processes": 3,
+      "first_seconds": 0.04876799997873604,
+      "warm_seconds": 0.04756670002825558,
+      "ready_seconds": 0.3938893999438733,
+      "init_seconds": 6.998889148235321e-07,
+      "ready_init_first_seconds": 0.44351369980722666,
+      "final_native_memory": {
+        "rss_mib": 7.22265625,
+        "peak_rss_mib": 7.5078125,
+        "private_commit_mib": 4.4296875,
+        "peak_private_commit_mib": 4.5859375,
+        "page_faults": 2224
+      },
+      "first_native_memory": {
+        "rss_mib": 6.5,
+        "peak_rss_mib": 6.5,
+        "private_commit_mib": 3.3828125,
+        "peak_private_commit_mib": 3.38671875,
+        "page_faults": 1714
+      },
+      "positions": 18310,
+      "serialized_bytes": 73240
+    }
+  },
+  "paired_candidate_over_baseline": {
+    "first": {
+      "paired_ratios": [
+        0.959592717221195,
+        0.9204373174147644,
+        0.9416701042985548,
+        0.9828963533635126,
+        1.0009620076536587,
+        0.9390450113582298
+      ],
+      "geometric_mean_ratio": 0.9570440889853415,
+      "bootstrap95": [
+        0.9367891144204783,
+        0.9800591067683403
+      ],
+      "local_gain": true
+    },
+    "warm": {
+      "paired_ratios": [
+        0.9495712894177822,
+        0.9851527830366388,
+        0.9381986845175958,
+        0.9734881432079833,
+        0.9438667000294553,
+        0.9511194327407766
+      ],
+      "geometric_mean_ratio": 0.9567542384274574,
+      "bootstrap95": [
+        0.9443801419454841,
+        0.9705051817928065
+      ],
+      "local_gain": true
+    },
+    "ready_init_first": {
+      "paired_ratios": [
+        0.9669441831300261,
+        0.9310180617307519,
+        0.9478216641569599,
+        0.9853470248080111,
+        1.0005637813970398,
+        0.945703268734892
+      ],
+      "geometric_mean_ratio": 0.962599954346459,
+      "bootstrap95": [
+        0.9446240639390029,
+        0.982298405235001
+      ],
+      "local_gain": true
+    }
+  },
+  "local_first_and_warm_gain": true,
+  "paired_final_native_memory_delta": {
+    "rss_mib": 0.31640625,
+    "peak_rss_mib": 0.16796875,
+    "private_commit_mib": 0.005859375,
+    "peak_private_commit_mib": 0.12109375,
+    "page_faults": -1516.0
+  },
+  "transition_key_warm_diagnostic": {
+    "put_calls": 1174460,
+    "new_keys": 1108320,
+    "replacements": 66140,
+    "initializer_calls": 23435,
+    "initializer_fields": 40275,
+    "oracle_checks": 0,
+    "direct_key_copy_bytes_avoided": 7548260
+  },
+  "transition_key_oracle": [
+    6864853,
+    6534243,
+    330610,
+    135162,
+    234995,
+    7000015,
+    44481107
+  ],
+  "suffix_oracle_cases": 48,
+  "executable_bytes": {
+    "baseline": 1393152,
+    "candidate": 1395200,
+    "profile": 1411584,
+    "baseline_profile": 1409024,
+    "oracle": 1400320,
+    "suffix_oracle": 1393152
+  },
+  "diagnostic_scopes_descriptive_only": {
+    "baseline": {
+      "SEARCH_PREFILTER": {
+        "inclusive_seconds": 0.1396643,
+        "calls": 5642
+      },
+      "SEARCH_API": {
+        "inclusive_seconds": 3.7437871,
+        "calls": 5665
+      },
+      "SEARCH_RULE_LOOP": {
+        "inclusive_seconds": 2.2183337,
+        "calls": 179293
+      }
+    },
+    "candidate": {
+      "SEARCH_PREFILTER": {
+        "inclusive_seconds": 0.1388344,
+        "calls": 5642
+      },
+      "SEARCH_API": {
+        "inclusive_seconds": 3.4976063,
+        "calls": 5665
+      },
+      "SEARCH_RULE_LOOP": {
+        "inclusive_seconds": 2.0526914,
+        "calls": 179293
+      }
+    }
+  },
+  "behavior_validation": {
+    "encode_only_wire_checks": 2084,
+    "encode_only_id_checks": 2084,
+    "exact_full_audits": 484,
+    "exact_physical_id_documents": 2084,
+    "exact_wire_documents": 2084,
+    "utf8_roundtrips": 2084,
+    "exact_unfuse_documents": 2084,
+    "full_smoke_analysis_checks": 48,
+    "extra_cache_audits": 56
+  },
+  "raw_output_stats_cases": 396,
+  "timing_cache_equalities": 24,
+  "diagnostic_work_cache_equalities": 4,
+  "source_scope": {
+    "status": "PASS",
+    "modified_files": [
+      "engine/lib.rs",
+      "engine/rule_transition.rs",
+      "main.rs"
+    ],
+    "new_files": [
+      "engine/transition_keys.rs"
+    ],
+    "all_other_sources_identical": true,
+    "original_possible_preserved": true
+  },
+  "public_default_changed": false,
+  "bpe_overall_superiority_demonstrated": false,
+  "closed_test_used": false,
+  "new_independent_accuracy_claim": false,
+  "next_action": "Muhalif review and report finite P118 diagnosis + P119 optimization; await user. No automatic P120."
+}

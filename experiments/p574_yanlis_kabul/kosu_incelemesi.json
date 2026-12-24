@@ -1,0 +1,209 @@
+{
+  "phase": "P574",
+  "run": "20261224T032430654959Z",
+  "source_run": "20261224T015500786974Z",
+  "author": "Codex",
+  "preparation_sha256": "45877c40f3d4dbaef06ec6596df60c7a1dbe845ffe7fc6638b3af2d0dd4e6a44",
+  "receipt_sha256": "d1c5de01f11798d2ee8945a5b675c6becf0bb224d960333ecd19848affc62265",
+  "review_utc": "2026-12-24T03:27:24.001113+00:00",
+  "rerun": false,
+  "training_applied": false,
+  "calibration_applied": false,
+  "production_changed": false,
+  "labels_changed": false,
+  "sealed_test_used": false,
+  "independent_result": false,
+  "shadow_only": true,
+  "positions": 28450,
+  "disagreements": 388,
+  "verified_alternatives": 42,
+  "missing": 98,
+  "arms": {
+    "dar": {
+      "gains": 15,
+      "losses": 1,
+      "matched_alternatives": 15,
+      "other": 0,
+      "other_wrong": 0,
+      "kept": {
+        "correct": 22020,
+        "blocks": 27,
+        "history": 489,
+        "previous_gains": 46,
+        "previous_recovered": 42,
+        "gaps": 98
+      },
+      "totals": {
+        "correct": 22035,
+        "bpe": 4634,
+        "wrong": 374,
+        "split": 110,
+        "unknown": 1297
+      },
+      "preservation": false,
+      "remaining": 27,
+      "net": 14,
+      "panels": {
+        "DEV": {
+          "gains": 7,
+          "losses": 1,
+          "wrong": 137
+        },
+        "P225": {
+          "gains": 8,
+          "losses": 0,
+          "wrong": 237
+        }
+      }
+    },
+    "iyelik": {
+      "gains": 15,
+      "losses": 0,
+      "matched_alternatives": 15,
+      "other": 0,
+      "other_wrong": 0,
+      "kept": {
+        "correct": 22021,
+        "blocks": 27,
+        "history": 489,
+        "previous_gains": 46,
+        "previous_recovered": 42,
+        "gaps": 98
+      },
+      "totals": {
+        "correct": 22036,
+        "bpe": 4634,
+        "wrong": 373,
+        "split": 110,
+        "unknown": 1297
+      },
+      "preservation": true,
+      "remaining": 27,
+      "net": 15,
+      "panels": {
+        "DEV": {
+          "gains": 7,
+          "losses": 0,
+          "wrong": 136
+        },
+        "P225": {
+          "gains": 8,
+          "losses": 0,
+          "wrong": 237
+        }
+      }
+    },
+    "ortak": {
+      "gains": 22,
+      "losses": 5,
+      "matched_alternatives": 22,
+      "other": 0,
+      "other_wrong": 0,
+      "kept": {
+        "correct": 22016,
+        "blocks": 27,
+        "history": 489,
+        "previous_gains": 46,
+        "previous_recovered": 42,
+        "gaps": 98
+      },
+      "totals": {
+        "correct": 22038,
+        "bpe": 4634,
+        "wrong": 371,
+        "split": 110,
+        "unknown": 1297
+      },
+      "preservation": false,
+      "remaining": 20,
+      "net": 17,
+      "panels": {
+        "DEV": {
+          "gains": 11,
+          "losses": 5,
+          "wrong": 137
+        },
+        "P225": {
+          "gains": 11,
+          "losses": 0,
+          "wrong": 234
+        }
+      }
+    }
+  },
+  "historical": {
+    "original_correct": 484,
+    "additional_bpe": 5
+  },
+  "shared_gain_count": 15,
+  "extra_vs_possessive": {
+    "soru öbeği önünde bağımsız gösterme": {
+      "gains": [
+        "Bu",
+        "bu"
+      ],
+      "losses": []
+    },
+    "zaman yan cümlesi önünde zarf": {
+      "gains": [
+        "İlk"
+      ],
+      "losses": [
+        "hafif",
+        "hazır"
+      ]
+    },
+    "aralıkta ortak ad başı": {
+      "gains": [
+        "ile"
+      ],
+      "losses": [
+        "ile",
+        "ile"
+      ]
+    },
+    "iyelikli özne ve açıklama sınırı": {
+      "gains": [
+        "şu"
+      ],
+      "losses": []
+    },
+    "zarf dizisi ve edilgen sıfat-fiil": {
+      "gains": [],
+      "losses": [
+        "kolay"
+      ]
+    },
+    "aralıkta paralel iyelik": {
+      "gains": [
+        "ile"
+      ],
+      "losses": []
+    },
+    "birinci veya ikinci kişi hareket yükleminde yönelme": {
+      "gains": [
+        "doktora"
+      ],
+      "losses": []
+    }
+  },
+  "additional_gains": [
+    "DEV/3.121.20/0:2",
+    "DEV/3.194.53/40:43",
+    "DEV/3.270.34/111:113",
+    "DEV/3.68.113/27:29",
+    "P225/tr-blog:00000775:S039/92:95",
+    "P225/tr-blog:00000926:S049/21:24",
+    "P225/tr-forum:00000213:S008/24:31"
+  ],
+  "additional_losses": [
+    "DEV/3.34.79/192:195",
+    "DEV/3.351.26/13:18",
+    "DEV/3.68.75/40:45",
+    "DEV/3.86.37/29:34",
+    "DEV/3.96.20/33:36"
+  ],
+  "base_recommended": "iyelik",
+  "applied": false,
+  "github_release_modified": false
+}

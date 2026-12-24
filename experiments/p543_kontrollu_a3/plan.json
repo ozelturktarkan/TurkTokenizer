@@ -1,0 +1,161 @@
+{
+  "phase": "P543",
+  "source_run": "20261223T013539949913Z",
+  "a1_contract_id": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "arms": {
+    "A": "P21 split",
+    "B": "P21 split + son biçim × aday yapısı ve en yakın ham komşular"
+  },
+  "features": [
+    "madan_bicimi",
+    "ca_bicimi"
+  ],
+  "optimizer": "L-BFGS-B",
+  "optimization": {
+    "l2": 1e-06,
+    "maxiter": 250,
+    "ftol": 1e-09,
+    "gtol": 1e-05,
+    "maxcor": 10
+  },
+  "initialization": "ZERO",
+  "settings": {
+    "context_ce": 0.02,
+    "paired": 0.0
+  },
+  "threads": 1,
+  "roles": {
+    "ranker_fit": {
+      "role": "ranker_fit",
+      "documents": 220,
+      "sentences": 24847,
+      "tokens": 326066,
+      "eligible": 265130,
+      "present": 257681,
+      "gap": 7046,
+      "outside": 403,
+      "held": 55,
+      "examples": 189155,
+      "rows": 853727,
+      "projected": 63,
+      "aligned": 189091,
+      "aligned_rows": 853431
+    },
+    "fit": {
+      "role": "fit",
+      "documents": 17,
+      "sentences": 834,
+      "tokens": 12254,
+      "eligible": 9854,
+      "present": 9511,
+      "gap": 332,
+      "outside": 11,
+      "held": 0,
+      "examples": 6754,
+      "rows": 29610,
+      "projected": 11,
+      "aligned": 6743,
+      "aligned_rows": 29577
+    },
+    "threshold": {
+      "role": "threshold",
+      "documents": 17,
+      "sentences": 966,
+      "tokens": 13251,
+      "eligible": 10583,
+      "present": 10224,
+      "gap": 318,
+      "outside": 41,
+      "held": 0,
+      "examples": 7120,
+      "rows": 29449,
+      "projected": 7,
+      "aligned": 7113,
+      "aligned_rows": 29390
+    },
+    "assessment": {
+      "role": "assessment",
+      "documents": 17,
+      "sentences": 854,
+      "tokens": 12895,
+      "eligible": 10324,
+      "present": 9957,
+      "gap": 354,
+      "outside": 13,
+      "held": 0,
+      "examples": 7053,
+      "rows": 31512,
+      "projected": 5,
+      "aligned": 7048,
+      "aligned_rows": 31491
+    },
+    "excluded": {
+      "role": "excluded",
+      "documents": 11,
+      "sentences": 11,
+      "tokens": 32,
+      "eligible": 16,
+      "present": 16,
+      "gap": 0,
+      "outside": 0,
+      "held": 0,
+      "examples": 14,
+      "rows": 62,
+      "projected": 0,
+      "aligned": 14,
+      "aligned_rows": 62
+    }
+  },
+  "expected": {
+    "natural": 189155,
+    "rows": 853727,
+    "auxiliary": 576,
+    "auxiliary_rows": 1494,
+    "evaluation": 20927,
+    "assessment": 7053,
+    "aligned_assessment": 7048,
+    "focus_assessment": 105,
+    "excluded": 14,
+    "reserved": 100,
+    "lost": 83,
+    "gain": 17,
+    "other": 808,
+    "unique": 209
+  },
+  "controls": {
+    "fit": {
+      "lost": 21,
+      "gain": 3
+    },
+    "threshold": {
+      "lost": 24,
+      "gain": 5
+    },
+    "assessment": {
+      "lost": 38,
+      "gain": 9
+    }
+  },
+  "features_from": [
+    "words",
+    "index",
+    "keys"
+  ],
+  "target_policy": "P21_UNCHANGED",
+  "metrics": [
+    "top1",
+    "paired_gain",
+    "paired_loss",
+    "mean_nll",
+    "document_delta",
+    "new_surface",
+    "latency"
+  ],
+  "primary": "assessment",
+  "independent_evaluation": false,
+  "automatic_selection": false,
+  "gate_training": false,
+  "sealed_test_used": false,
+  "production_changed": false,
+  "approval_required": true
+}

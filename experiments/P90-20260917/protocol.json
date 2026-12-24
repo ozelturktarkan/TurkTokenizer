@@ -1,0 +1,21 @@
+{
+  "stage": "P90",
+  "created_utc": "2026-09-16T21:41:04.363704+00:00",
+  "status": "PREPARED_NOT_RUNNING",
+  "depends_on": "P89 must pass and seal first",
+  "purpose": "Locate remaining warm-path cost before selecting optimization",
+  "profile_categories": 19,
+  "nested_timers": true,
+  "not_a_performance_comparison": true,
+  "hypotheses": [
+    "Typed candidate preparation",
+    "Reusable descriptor strings and parsed canonical paths",
+    "Context-independent local feature work"
+  ],
+  "not_allowed": [
+    "Sentence decision cache",
+    "Changed candidates/weights/scores",
+    "Closed TEST access"
+  ],
+  "baseline": "V:\\TurkTokenizer\\Deneyler\\P89-20260917"
+}

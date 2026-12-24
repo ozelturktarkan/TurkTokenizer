@@ -1,0 +1,69 @@
+{
+  "stage": "P80 measurement launcher environment correction",
+  "previous_protocol_sha256": "55590f1521a719283408e8c402fd45bfee78162fce35b3d82e92307e4a7b3657",
+  "files_sha256": {
+    "scripts/benchmark.py": "eea523f8fc4e27e1cd1b8fac46b67b6dba2f5a9836191098a60eb8d0500a54eb",
+    "scripts/build_adapter.py": "7cc4b0ee58579f6ec7f2a17c803bff3815d285211a3d7ad341abe2463cd42b2d",
+    "scripts/classifier_math.py": "8b529c9e6039ff1e7c5bd7004f83354f992204e568f1a14f8ea8e07e768199f9",
+    "scripts/classify.py": "d409a3ba1adda82a97ac313cb3759a44e967585cfe30bfac1f427c1a1762d030",
+    "scripts/components.py": "46e543254add840cdd2eb69490f2641e5e69fed3928f43343ce0f6dd1edd1ef7",
+    "scripts/freeze.py": "060a13cf02011c38182e529f4d298f59b787866a8a94a4e0f3097630d8fca00f",
+    "scripts/p80_bridge.py": "49bbc9adc510774d367db944dbaf4ec306845e524f59407494846edf8e05f6f9",
+    "scripts/p80_common.py": "0ddf2ea96a0d4440be6d7edbfaf6e6610937057c8d41ce0297353485852862c8",
+    "scripts/p80_data.py": "d0f55d733805914e6cd94863afa5eb682c3e22245732ac9585b73991643dabab",
+    "scripts/p80_native.py": "5d10b20ab6d3ca429fe4610f75ffbf3afbe24235322d0772c5cb7eb4a5a40fc3",
+    "scripts/p80_previous.py": "fb7862f4a9784dc4e89f3e35848c61229f96b724237ae8b27d601f724fb0e928",
+    "scripts/resources.py": "2eb2ac2cffa4082cef6c28a93bbcd48f16aa641f31bc6a9604e062697dbc25f7",
+    "scripts/run_all.py": "d0c5de6c7c4e04c8934f8e33b7a0a5d9684e2ad017fca2760bf16d229f88e0f2",
+    "scripts/run_all_v2.py": "26b82514035fbf18bb8ad08fe1da29981c23dbad98df25c02946d1a62592ee95",
+    "scripts/validate.py": "b5c54b87acec4a5f1008ce9b1d3e360834c4758ff31f35f6440efa8b6f0daf6e",
+    "data/p55-inputs.json": "24212fe5ad0e5d5024b74a9c72fcf801a02519861e519727c4f3cae1db2acdfa",
+    "data/reference-results.json": "70a0928e48426c6f528b706b78a4acb9d850e46671d7f48b662132f613844e62",
+    "data/resource-audit-plan.json": "2695f4711ef5f0a7af182e405843d6c3d979a6e0cae8fa3271ff3c20a8c4beda",
+    "data/setup.json": "e4d42ab58100dbfb2e2c13bd650d9a462bd8b4a59074e726c7437fbfadd6f3ff",
+    "data/task-eval.json": "a0b47104bd82840410dda98289c74ea5588f6a03e513856e33f356113338e4dc",
+    "data/task-train.json": "49836dad0fe7b5d22b680f663e4853ef7c386e0153fad2af7069b2f961c33461",
+    "data/verified-task-ids.json": "2057ef4aab5f4d13a9bc5ce05334fec387c3d7e5f7e039f3365c3d508dadacb4"
+  },
+  "interpreter": "C:/TurkTokenizer\\packaging\\p21_beta\\.validation\\venv\\Scripts\\python.exe",
+  "interpreter_sha256": "21bb438c0d4a6f1f164b9a646f6ee000340185e5871180aec06db8d3f07c0082",
+  "pyvenv_cfg_sha256": "f278c9a281594c5fcfdba4fc24903f1da4ed2728afc69632e2be447b74e2a561",
+  "amendment": "All benchmark, validation and classifier workers run with original P56 installed venv Python 3.11.9; its P21 subprocess can import its existing NumPy. Same interpreter for all arms. No model, algorithm, adapter, dataset or measurement change.",
+  "reason": "v1 legacy P21 failed during load with ModuleNotFoundError numpy under base Python; no timings or model outputs were collected.",
+  "failed_log_sha256": "51ff3f0e5705a7593fc1d4fd8851b1aa25f5750904b00c3e73401d301286f939",
+  "benchmark_order": [
+    [
+      "legacy_p21",
+      "p78",
+      "bpe32k",
+      "fallback2304"
+    ],
+    [
+      "fallback2304",
+      "bpe32k",
+      "p78",
+      "legacy_p21"
+    ],
+    [
+      "bpe32k",
+      "legacy_p21",
+      "fallback2304",
+      "p78"
+    ]
+  ],
+  "protected_counts": {
+    "P78": 83,
+    "P79": 80,
+    "P56": 72,
+    "c_source": 323,
+    "p69": 42,
+    "P70": 44,
+    "P71": 15,
+    "P72": 29,
+    "P73": 36,
+    "P74": 42,
+    "P75": 52,
+    "P76": 91,
+    "P77": 64
+  }
+}

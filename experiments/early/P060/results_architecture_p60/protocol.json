@@ -1,0 +1,86 @@
+{
+  "created_utc": "2026-09-11T06:45:51.467708+00:00",
+  "version": "P60",
+  "hypothesis": "Replace only repeated super transition lookup with the fixed next function; retain every guard and call frame.",
+  "source_sha256": {
+    "optimized_p60.py": "1952aaf1f66e352a8ed7a2a652baa34c359a7efc0e91ba9888d7605bf2276b18",
+    "training_controls/architecture_p60/p60_support.py": "70bdbf27d9771293a7450b139fd523993bc727e4bd6e0382bff12b88623cd813",
+    "training_controls/architecture_p60/preflight.py": "4d32413282e559f0717b25270f7f59288f4e6b0aefc876e4aafa449926ceaa77",
+    "training_controls/architecture_p60/profile_search.py": "3a76bf24c13050d561044bb896edab6418c1162735f59e16e6e51adc15f3e570",
+    "training_controls/architecture_p60/run.py": "aba1a1b4a7e56cf310e3e239e39a96f22d81aaf94a554edaeb393062f8e0281d",
+    "training_controls/architecture_p60/tests.py": "b0baaec3688e4b84466271f2d2573d5844972bc3a0717064830828704eeac932",
+    "training_controls/architecture_p60/worker.py": "ef9a739d223c1e35f6676a17c47ad01acc4f6cbc043bfa2b813fede18d021666"
+  },
+  "reference_sha256": {
+    "results_architecture_p59/release-receipt.json": "1e7c1bbc38be3783bccccc570d0f31e263cb3783a066d32b9d7984dbd3a33e88",
+    "optimized_p59.py": "fc9a6aa0e8aca604f14a404eeeb7be9ff3265c0994db5232bea9060e7d1c6736",
+    "releases/p21-stable/lock.json": "99ebf5ca4de9cadbabf7e19ca9d0c74a8eed6f9e2091ffbeec96e958d808abda",
+    "results_architecture_p56/p55-inputs.json": "24212fe5ad0e5d5024b74a9c72fcf801a02519861e519727c4f3cae1db2acdfa",
+    "results_architecture_p56/task-inputs.json": "d474314bdf00b40f8da0f53a8803cff3e9c116e1358f28e65118fb1a816eb0b4",
+    "results_architecture_p59/regression/all-baseline-0.jsonl": "576bcbdc8ceed61f2ea5d383ceefb0b92765b8a8ac049bf98c0995d785f68362",
+    "results_architecture_p59/regression/all-baseline-1.jsonl": "5be1f108c1c8e944fd5edd55ec5f1f6d16e470af2acc1fa40e52d64db963cfea",
+    "results_architecture_p59/regression/all-baseline-2.jsonl": "df3d53506e6ef87f241dc533c64915a2df4fa6823025b530a334feb96fc41f8e",
+    "results_architecture_p59/regression/all-baseline-3.jsonl": "e390459afd4f401aa57818aa54bf57f21aab07bc9e49c3fa353d4d7e6eae1ce4",
+    "results_architecture_p56/encoded/p21-0.jsonl": "73519bd2704ac2cec6bd4ef650940cf80dfafba875eb4226fcea9f9089a96e8e",
+    "results_architecture_p56/encoded/p21-1.jsonl": "2b746af268c09f89a942273857c8019b41de4ee24668447b5a117408d5ecbb71",
+    "results_architecture_p56/encoded/p21-2.jsonl": "735ff7bc472a915eb145ff34c7313fa024db101c0306c0fc73f2c048a04cba05",
+    "results_architecture_p56/encoded/p21-3.jsonl": "50d244728ee6710292ce223b6b6ea362a8849fd9cae0699f3e6ce08575d10304"
+  },
+  "preserved_p59_files": 75,
+  "stable_files": 166,
+  "benchmark": {
+    "ordinals": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      7,
+      10,
+      11,
+      15,
+      19,
+      20,
+      24,
+      32,
+      41
+    ],
+    "trials": 3,
+    "phases": [
+      "first14",
+      "repeat14",
+      "repeat14"
+    ],
+    "serial_orders": [
+      [
+        "p59",
+        "p60"
+      ],
+      [
+        "p60",
+        "p59"
+      ],
+      [
+        "p59",
+        "p60"
+      ]
+    ],
+    "profiler": false,
+    "audits": false,
+    "fresh_process_per_trial_arm": true,
+    "acceptance": "All differential checks exact; cold median improves >= 5%; warm median does not regress > 10%."
+  },
+  "regression": {
+    "documents": 2084,
+    "expected_candidate_calls": 67594,
+    "tolerance": 0,
+    "reference": "Sealed P59 fresh P21 baseline; exact float.hex and tuple/list-aware full result/trace hashes.",
+    "includes": "All candidates/order, search completeness and visited counts, all A3 scores, A2 decisions, IDs, UTF8.",
+    "classification": "Already-seen development/regression texts, not new gold or accuracy evidence."
+  },
+  "unchanged": [
+    "P21 source, all IDs and dictionary, rules, budgets, candidate order, A3/A2, BPE, selected beta package"
+  ],
+  "no_training": true,
+  "no_closed_test": true
+}

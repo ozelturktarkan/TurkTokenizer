@@ -1,0 +1,18 @@
+{
+  "version": "P24-FROZEN-P21-A23-DEVELOPMENT-1",
+  "stable_release": "S06E-P21-Stable-v1.0.0",
+  "a1_contract_id": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "A1_optimization": "CLOSED_BY_USER_DIRECTION",
+  "frozen": ["candidate_engine", "root_affix_representation", "lexicon", "morphotactics", "345127_IDs", "BPE", "raw_segmentation", "protected_spans", "boundary_guards"],
+  "runtime": "a23.runtime.Tokenizer(scorer, gate)",
+  "a3_contract": "Immutable raw word tuple and canonical candidate-key tuple in; finite score tuples out, one score per existing candidate. No path insertion or physical ID mutation. New scorer has a unique artifact identity and the pinned A1 contract identity.",
+  "a2_contract": "Gate must name its scorer and A1 identity. Receives a copy of the chosen decision; cannot mutate emission. Fixed eligibility and boundary guards apply after or outside learned acceptance. Scorer changes require a newly fitted/calibrated paired gate.",
+  "phase_1": "P25: hold P21 A3 and lattice fixed. Preregister one A2 recipe and data plan before fitting. Measure acceptance risk versus correct-source coverage and calibration; no acceptance or fallback quota.",
+  "phase_2": "Train A3 on broad TRAIN including easy, hard, correct and incorrect predictions, with fixed candidates and explicit target policy. Fit/calibrate its A2 using predictions from that exact scorer. Report conditional selection accuracy when gold is reachable and A1 missing separately.",
+  "splits": "Group by document, check content overlap, and separate scorer fit, gate fit, threshold selection and assessment. Previously observed DEV and inner assessments are development/regression data, not a fresh independent test. Newly collected assessment requires explicit provenance and annotation policy before use.",
+  "evaluation": ["exact_functional_path_selection", "correct_exact_source_acceptance", "accepted_mismatch_and_unknown", "risk_coverage_curve", "calibration_Brier_and_reliability_bins_on_valid_labels", "BPE_and_split_source_counts", "document_level_paired_uncertainty", "lossless_roundtrip", "ID_and_boundary_parity", "latency_and_output_length"],
+  "label_policy": "Keep frozen P21 targets for controlled baseline comparison. Do not silently inherit P23 relabels or change representation to match predictions. Record unresolved references; never count unknown accepted labels as confirmed success. Any future data revision is a separate measured change.",
+  "selection_policy": "Report tradeoffs and uncertainty. Long-term 90+ is not a quota or mandatory stopping condition. No feature or threshold tuning on sealed TEST. Experimental output does not automatically change the stable selection.",
+  "new_training_this_release": false,
+  "sealed_used": false
+}

@@ -1,0 +1,61 @@
+{
+  "experiment": "P224",
+  "baseline": "P185",
+  "parent": "P223",
+  "examples": [
+    {
+      "cohort": "target",
+      "source": "experiments/p177_document_train/material/conllu/ParlaMint-TR_2016-11-08-tbmm-T26.conllu",
+      "line": 5859,
+      "raw": "Menderes",
+      "phrase": "Adnan Menderes Üniversitesine",
+      "head": "Üniversitesine"
+    },
+    {
+      "cohort": "target",
+      "source": "experiments/p177_document_train/material/conllu/ParlaMint-TR_2021-11-16-tbmm-T27.conllu",
+      "line": 9012,
+      "raw": "Ertaş",
+      "phrase": "Neşet Ertaş Kültür Merkezi’nde",
+      "head": "Kültür Merkezi’nde"
+    },
+    {
+      "cohort": "extra",
+      "source": "experiments/p177_document_train/material/conllu/ParlaMint-TR_2013-02-14-tbmm-T24.conllu",
+      "line": 77944,
+      "raw": "Sinan",
+      "phrase": "Mimar Sinan Köprüsü’nün",
+      "head": "Köprüsü’nün"
+    },
+    {
+      "cohort": "extra",
+      "source": "experiments/p177_document_train/material/conllu/ParlaMint-TR_2011-12-11-tbmm-T24.conllu",
+      "line": 517,
+      "raw": "Sinan",
+      "phrase": "Mimar Sinan Güzel Sanatlar Üniversitesi",
+      "head": "Güzel Sanatlar Üniversitesi"
+    }
+  ],
+  "inputs": {
+    "experiments/p177_document_train/material/conllu/ParlaMint-TR_2011-12-11-tbmm-T24.conllu": "3c15678319c7568c93a3810eeb47a6ccb0ab87db4fab99d0e5a851cb0c24fe43",
+    "experiments/p177_document_train/material/conllu/ParlaMint-TR_2013-02-14-tbmm-T24.conllu": "33f3b6aab6a2dc259bd4d44f14f89c32dafceb4a76b76b97131ab9cb618b3325",
+    "experiments/p177_document_train/material/conllu/ParlaMint-TR_2016-11-08-tbmm-T26.conllu": "2a2b3782f1aa9ed13c741c1d51df9d604f9528d97951303c6f791122002f34dc",
+    "experiments/p177_document_train/material/conllu/ParlaMint-TR_2021-11-16-tbmm-T27.conllu": "03a4ea9caa687ffaaa99f2cb7f4bf3aab00c634acfaca8001c502147241d8341",
+    "experiments/p177_document_train/material/train.jsonl.gz": "ea899876d8b0efd1b088b83712ded697980ceb584962d0d71ad5fe397cd0e799",
+    "experiments/p208_context_signals/lexicon.py": "9927c40f7fe66483ac2e3c0c1969f5a47d6f3212110da20d36fe46811d0f5d88",
+    "experiments/p208_context_signals/signals.py": "1cd0f4902f91b109cf0a960ff60312585e480e4549bf73a3823cbd2c25ba3027",
+    "experiments/p221_surname_reference/gate.py": "adfe84ac594072b34cc0defc34497b15f992080a0193b7167a508f1eaa28a362",
+    "experiments/p223_three_documents/preparation.json": "d95bcd890d8fc09b9324d1f7f793ed1cdf61e93ce8050bc06592d0bc34ee2cb8",
+    "experiments/p223_three_documents/runs/20261209T201658181482Z/receipt.json": "1eb06c61af05a4153d90baf1e81cbe2a3510e3c8b6a39b4236f642b72ff4f5c3",
+    "experiments/p224_institution_heads/BASLAT.cmd": "1a8cfa4263d775c614e14abb4b76363e8cf53720e1e5e8ad9a236c930056e00f",
+    "experiments/p224_institution_heads/checks.py": "83990866aaf658dd291f148ae1b2e4f7fa7a90548f4948b4ac39f990c00b7fb7",
+    "experiments/p224_institution_heads/heads.py": "67f5ce43243d29608b937fb944a13968c0cc066b344c642e30199ff88049dd8a",
+    "experiments/p224_institution_heads/pilot.py": "4ee36e47023f4a0308ee5033058f1f678ff01d54f0eac16fcbd969d9c8aa7921",
+    "experiments/p224_institution_heads/report.py": "a5c409553620e3bfe61403b901951a31ab48b47740f396ce01796a71b48c7696",
+    "experiments/p224_institution_heads/run.py": "dc0215185126ba3b4e67fb32346ae4c8555f7646b880d2b8c0296022569a3377",
+    "releases/p21-stable/lock.json": "99ebf5ca4de9cadbabf7e19ca9d0c74a8eed6f9e2091ffbeec96e958d808abda",
+    "releases/selected.json": "7f607722a709d317274b6f01fcfced4c71c1c842b7c681013475d9809f1aec06",
+    "results_architecture_p25/document-plan.json": "9617130393c8b9ee280ce71932055eb57e08056e5691a3fd666bc1950d176c38",
+    "upstream/base/data/person-names.dict": "0f4bc4d607158266e0098a2b6c57eed661756056391a358f27bc4e2345b2fb14"
+  }
+}

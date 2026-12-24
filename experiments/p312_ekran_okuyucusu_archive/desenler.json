@@ -1,0 +1,305 @@
+[
+  {
+    "id": "D280",
+    "title": "Ekran Okuyucusu’nun · iki kullanım",
+    "layer": "İlgi ve kök seçimi",
+    "phases": [
+      8,
+      15,
+      21,
+      311,
+      312
+    ],
+    "positions": [
+      "2.1.5323/1",
+      "2.1.5387/1"
+    ],
+    "question": "Programın adı iki cümlede hangi görevi üstleniyor?",
+    "observation": "İki cümlede de program, alt cümledeki eylemi yapan özne. Biri okuma eylemini, diğeri sesin kullanılmasını anlatıyor. İkisi de “Ekran Okuyucusu” adının sonuna ilgi eki getiriyor.",
+    "limit": "İki konum aynı belge ve aynı yazılıştan geliyor. Kaynak etiketlerini korumayı öneriyoruz. Mevcut P21 adayıyla kök uyuşmazlığı iki konumda da sürüyor.",
+    "transfer": "Önce program adının sınırını ve hangi eyleme bağlandığını bul. Kök türünü, adın içindeki iyeliği ve dış hâli ayrı göster."
+  },
+  {
+    "id": "D281",
+    "title": "Bilgileri okumasını sağlayabilir",
+    "layer": "Adlaşmış eylem",
+    "phases": [
+      8,
+      15,
+      21,
+      312
+    ],
+    "positions": [
+      "2.1.5323/1",
+      "2.1.5323/0",
+      "2.1.5323/2",
+      "2.1.5323/3",
+      "2.1.5323/4",
+      "2.1.5323/5",
+      "2.1.5323/7",
+      "2.1.5323/10",
+      "2.1.5323/13",
+      "2.1.5323/14"
+    ],
+    "question": "Okuyucusu’nun hangi sözcükle iyelik bağı kuruyor?",
+    "observation": "“Okumasını” içindeki oku + ma + sı + nı dizisinde -sı, ilgi ekli özneye bağlanıyor. Okuyan Ekran Okuyucusu, okunan ise ekrandaki bilgiler. Sağlanabilen şey okuma eyleminin tamamı.",
+    "limit": "“Bilgileri” ve “okumasını” iki ayrı eyleme bağlanan nesneler. Daha sonra gelen “klavyenin” başka bir yan cümle başlatıyor.",
+    "transfer": "İlgi ekli adı hemen yanındaki sözcüğe bağlama. Araya sıfat ve nesne girse de adlaşmış eylemdeki iyeliği kontrol et."
+  },
+  {
+    "id": "D282",
+    "title": "Kullandığı sesin hızını",
+    "layer": "İç içe iki ilgi bağı",
+    "phases": [
+      8,
+      15,
+      21,
+      312
+    ],
+    "positions": [
+      "2.1.5387/1",
+      "2.1.5387/0",
+      "2.1.5387/2",
+      "2.1.5387/3",
+      "2.1.5387/4",
+      "2.1.5387/6",
+      "2.1.5387/8",
+      "2.1.5387/9"
+    ],
+    "question": "İki ilgi eki aynı cümlede nasıl ayrılıyor?",
+    "observation": "Program adı “kullandığı” içindeki -ı ile bağ kuruyor. “Kullandığı” sıfat-fiili ses adını niteliyor. “Sesin” ise hızını, şiddetini ve aralığını sözcüklerindeki iyeliğin tamlayanı.",
+    "limit": "Değiştirilen üç özellik sese ait. Program, o sesi kullanan özne. “Okuyucusu’nun” ile “sesin” farklı bağlar kuruyor.",
+    "transfer": "Önce sıfat-fiil öbeğini sınırla. Sonraki ilgi ekini birbirine bağlı tüm iyelikli adlarla eşleştir."
+  },
+  {
+    "id": "D283",
+    "title": "Ekran Okuyucusu ve diğer programlar",
+    "layer": "Kesmesiz karşılaştırma",
+    "phases": [
+      8,
+      11,
+      15,
+      21,
+      312
+    ],
+    "positions": [
+      "2.1.5383/3",
+      "2.1.5383/2",
+      "2.1.5383/4",
+      "2.1.5383/5",
+      "2.1.5383/6",
+      "2.1.5383/7",
+      "2.1.5383/8",
+      "2.1.5383/23",
+      "2.1.5383/24"
+    ],
+    "question": "İlgi eki olmadığında aynı araç adı nasıl çözümleniyor?",
+    "observation": "2.1.5383/3 konumunda “Ekran Okuyucusu” ve “diğer programlar” birlikte “okuyabilirler”in öznesi. Ad yalınken de -su var. P21’in üç yolundan biri kaynağın oku + yucu + su çözümlemesini karşılıyor.",
+    "limit": "Öbür iki yol aynı yazılışı farklı biçimde açıklıyor. Kaynakla uyumlu olan yolun sunulması, modelin bu yolu seçtiğini göstermiyor.",
+    "transfer": "Aynı araç adının yalın biçimini temel alarak adın içinde kalan -su ile sonradan gelen -nun ekini ayır."
+  },
+  {
+    "id": "D284",
+    "title": "Kaynak ve tek fiziksel yol",
+    "layer": "Kök uyuşmazlığı",
+    "phases": [
+      8,
+      11,
+      12,
+      15,
+      21,
+      312
+    ],
+    "positions": [
+      "2.1.5323/1",
+      "2.1.5383/3",
+      "2.1.5387/1"
+    ],
+    "question": "İki kesmeli örnekte hangi parçalar uyuşuyor?",
+    "observation": "P8 ve P15’te üçer seçenek var. İkisi oku- fiilinden türetimi Prop etiketinin farklı sıralarıyla veriyor. Biri Okuyucu özel adını kullanıyor. Kaynak her iki konumda türetimi seçmiş. Tek fiziksel yol Okuyucu + su + kesme + nun.",
+    "limit": "İki gösterimde de üçüncü tekil iyelik ve ilgi ortak. Kök, kök türü, türetim ve son sözcük türü farklı. P21’de kaynağın beklediği tam yol yok. İki ROOT_GAP kaydını seçici hatası saymadık.",
+    "transfer": "Kaynakta Prop bilgisi türetim sonrasında da bulunabiliyor. Kaynak etiketini, kanonik anahtarı ve yüzeydeki parçaları ayrı tut."
+  },
+  {
+    "id": "D285",
+    "title": "Okuyucu ailesi · 18 konum",
+    "layer": "Sözcük maddesi ve türetim",
+    "phases": [
+      11,
+      15,
+      21,
+      312
+    ],
+    "positions": [
+      "1.2.947/1",
+      "1.4.2/3",
+      "1.4.61/1",
+      "2.1.837/2",
+      "2.1.838/8",
+      "2.1.839/2",
+      "2.1.3228/0",
+      "2.1.4573/4",
+      "2.1.5323/1",
+      "2.1.5383/3",
+      "2.1.5387/1",
+      "2.1.6293/0",
+      "2.1.6297/4",
+      "3.171.21/10",
+      "3.182.4/3",
+      "3.220.78/1",
+      "3.281.3/10",
+      "3.281.35/5"
+    ],
+    "question": "Sözlük maddesi ve türetilmiş sözcük aynı ekleri alabiliyor mu?",
+    "observation": "Kesmesiz 15 konumun sekiz yazılışında hem oku + yucu yolu hem okuyucu ad kökü var. Kaynak her seferinde türetimi seçmiş. Türetimden sonraki ek kimlikleri iki yolda da aynı. Yedi konumda sonraki ek dizisi boş, sekizinde en az bir ek var.",
+    "limit": "İki yolun dış eklerinin eşleşmesi tüm çözümlemeyi eşitlemez. Örnekler yedi belgeden geliyor. İnsan, rol ve uygulama adları farklı bağlamlarda kullanılıyor.",
+    "transfer": "Gelecekte sözcük maddesi olarak okuyucu, türetim olarak oku + yucu, bağlama göre de adın görevi tutulabilir. Bu öneri eğitim etiketlerine uygulanmadı."
+  },
+  {
+    "id": "D286",
+    "title": "Yönetici’yi veya Okuyucu’yu",
+    "layer": "Rol adı",
+    "phases": [
+      8,
+      11,
+      15,
+      21,
+      312
+    ],
+    "positions": [
+      "2.1.837/2",
+      "2.1.837/0",
+      "2.1.837/1",
+      "2.1.837/3",
+      "2.1.837/5",
+      "2.1.837/6"
+    ],
+    "question": "Aynı sözlük girdisi kesmeli rol adında nasıl kullanılıyor?",
+    "observation": "“Okuyucu’yu” seçmek eyleminin nesnesi. P8’de ad kökü seçilmiş. Önbellekteki tek yol Okuyucu + kesme + yu. Bu yol ve “Okuyucusu’nun” aynı 113. satırdaki okuyucu girdisinden geliyor.",
+    "limit": "Rol adında -su yok ve kesme kökün hemen ardından geliyor. Program adında -su kesmeden önce. Rol adındaki “oku tıklatın” ifadesinde kaynak “oku” sözcüğünü ok + u olarak etiketliyor.",
+    "transfer": "Özel adın sözlük girdisini ve kesmenin yerini birlikte denetle. Bir rol adındaki kök seçimini aynı sözcükle kurulan bütün araç adlarına taşıma."
+  },
+  {
+    "id": "D287",
+    "title": "Okumasını ve kullandığı",
+    "layer": "Bağlantı sözcükleri",
+    "phases": [
+      15,
+      21,
+      312
+    ],
+    "positions": [
+      "1.8.180/2",
+      "1.13.479/10",
+      "1.17.317/17",
+      "2.1.83/5",
+      "2.1.572/9",
+      "2.1.2165/6",
+      "2.1.3193/11",
+      "2.1.3708/16",
+      "2.1.3900/5",
+      "2.1.5323/4",
+      "2.1.5387/2",
+      "2.1.5724/3",
+      "2.1.6342/8",
+      "2.1.6443/6",
+      "2.1.6498/15",
+      "3.17.60/9",
+      "3.35.30/14",
+      "3.151.34/8",
+      "3.203.2/6",
+      "3.203.5/6",
+      "3.277.51/6",
+      "3.356.7/14"
+    ],
+    "question": "Alt cümledeki eylemler başka yerlerde de aynı biçimde mi etiketlenmiş?",
+    "observation": "İki “okumasını” örneğinde de eylem adı, üçüncü tekil iyelik ve belirtme var. 20 “kullandığı” konumunun 15’inde kaynak sıfat, beşinde ad çözümlemesi vermiş. Hedef cümlede nitelediği “ses” açıkça yazılı.",
+    "limit": "P21’de “okumasını” tek yolla, “kullandığı” 15 yolla kayıtlı. 15 yol sayısı ile 15 sıfat etiketi ayrı sayımlardır. Üstverisi olmayan tek yollu konumlarda yazılışın tam sıklık kaydı ve önbellek karşılaştırıldı.",
+    "transfer": "Sıfat-fiilin nitelediği açık bir ad bulunup bulunmadığına bak. Salt biçim sıklığından sözcük türünü çıkarma."
+  },
+  {
+    "id": "D288",
+    "title": "Kesmeli ilgi biçimleri · 25 konum",
+    "layer": "P21 ayrımı",
+    "phases": [
+      11,
+      15,
+      21,
+      312
+    ],
+    "positions": [
+      "2.1.568/3",
+      "2.1.574/3",
+      "2.1.828/3",
+      "2.1.1691/1",
+      "2.1.1829/6",
+      "2.1.2106/7",
+      "2.1.2440/6",
+      "2.1.2458/1",
+      "2.1.2842/7",
+      "2.1.2857/6",
+      "2.1.2925/1",
+      "2.1.3257/4",
+      "2.1.5323/1",
+      "2.1.5387/1",
+      "2.1.5518/2",
+      "2.1.5530/2",
+      "2.1.5541/2",
+      "2.1.5687/11",
+      "2.1.6060/8",
+      "2.1.6082/6",
+      "2.1.6109/1",
+      "2.1.6164/20",
+      "2.1.6243/1",
+      "2.1.6496/3",
+      "2.1.6561/3"
+    ],
+    "question": "Türetimli ve ilgi ekli diğer özel adlarda da tek yol mu var?",
+    "observation": "Kaynakta Agt, Prop ve P3sg taşıyıp Gen ile biten 25 kesmeli TRAIN konumunun ikisi Ekran Okuyucusu’nun. Bu iki konumda birer yol ve ROOT_GAP, kalan 23 konumda sıfır yol ve NO_NATIVE_PATH var.",
+    "limit": "Küme kaynakta Agt etiketinin bulunmasına göre seçildi. Sonuçları tüm kesmeli adlara genelleyemeyiz. 25 sayısı hedefleri de içeriyor.",
+    "transfer": "Boş aday listesini, aday olduğu hâlde beklenen kökün bulunmadığı durumlardan ayrı say."
+  },
+  {
+    "id": "D289",
+    "title": "Olay Görüntüleyicisi ve Kapanma Olayı Görüntüleyicisi",
+    "layer": "Sonraki karşılaştırma",
+    "phases": [
+      15,
+      21,
+      312
+    ],
+    "positions": [
+      "2.1.904/12",
+      "2.1.907/7",
+      "2.1.1785/1",
+      "2.1.1808/5",
+      "2.1.1809/1",
+      "2.1.1815/1",
+      "2.1.1818/1",
+      "2.1.1819/1",
+      "2.1.1823/1",
+      "2.1.1829/6",
+      "2.1.1833/1",
+      "2.1.2003/7",
+      "2.1.2842/7",
+      "2.1.2855/7",
+      "2.1.2857/6",
+      "2.1.2925/1",
+      "2.1.2928/19",
+      "2.1.5523/1",
+      "2.1.5544/11",
+      "2.1.5849/7",
+      "2.1.6044/1",
+      "2.1.6060/8",
+      "2.1.6079/7",
+      "2.1.6082/6",
+      "2.1.6109/1",
+      "2.1.6636/3",
+      "2.1.5543/2"
+    ],
+    "question": "Görüntüleyicisi ile biten bütün adlar aynı aracı mı gösteriyor?",
+    "observation": "Teknik belgede 26 konumda “Olay Görüntüleyicisi”, birinde “Kapanma Olayı Görüntüleyicisi” geçiyor. 19 kesmeli konumda son yol yok. Sekiz kesmesiz konumda kaynak anahtarı mevcut.",
+    "limit": "Aynı son sözcüğü paylaşan iki ad, ayrı bağlamlarda incelenmeli. İki “Görüntüleyicisi’ndeki” örneğinde bulunma ekinden sonra -ki de var. Yedi ilgi örneği D288’de de yer alıyor.",
+    "transfer": "P313’te önce 26 adın çekimlerini eşleştir. Uzun adı ayrı karşılaştırma olarak tut ve -nde ile -ndeki biçimlerinin bağlandığı sözcükleri incele."
+  }
+]

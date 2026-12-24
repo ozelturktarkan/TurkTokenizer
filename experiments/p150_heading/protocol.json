@@ -1,0 +1,16 @@
+{
+  "version":"P150-1",
+  "status":"PREPARED_NOT_RUN",
+  "evaluation_change":"Versioned exact canonical expectations; match root, root POS, complete ordered events and final POS. P149 partial expectations remain preserved. No old CALIB/DEV labels are changed.",
+  "minimal_pairs":{"case_possessive":"Identical root/root POS/final POS and all earlier events; only last CASE_ACC versus POSS_3_SING may differ.","heading":"Explicit bare ADJ/PROPN lexical POS contrast with identical root and empty event chains. No ZERO_NOUN or derivational path is interchangeable."},
+  "scope":"Initial context segment before first colon or terminal punctuation; at least three alphabetic words; every word uppercase; no quotes, digits, hyphens or mixed case in segment.",
+  "a3":"Only existing bare ADJ/PROPN pair for current root; blend original and casing-neutral feature scores 0.5. No raw text or native candidates are lowercased. Cancel modification if original winner is outside pair or modified winner would leave pair.",
+  "a2":"Fresh fit on original CALIB, unchanged labels, original 24 fit/17 threshold documents and train_fixed recipe. No DEV threshold tuning.",
+  "a2_recipe":{"baseline_l2":0.001,"anchored_evidence_l2":0.01,"threshold_min_accepts":300,"threshold_min_documents":5,"wilson_lower":0.99},
+  "baseline":"Frozen P21; do not compose P147/P148 changes",
+  "p149_run":"experiments/p149_counterexamples/runs/20261127T021134007732Z",
+  "parameter_search":false,
+  "production_selected":false,
+  "sealed_test_used":false,
+  "diagnostic_labels_used_for_fit":false
+}

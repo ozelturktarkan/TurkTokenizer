@@ -1,0 +1,190 @@
+P132 — SORU → OLAY → ROL PİLOT PLANI
+25 Kasım 2026 · PLAN_ONLY · P21 sabit · Eğitim yok
+
+1. Amaç ve kapsam
+P131'de doğru özne/sahip kanıtı girdide olduğu halde cevap başka olayın kişisine
+kayabiliyordu. Uzun rol yönergesi dört model/tablo birleşiminde de toplam hata
+artırdı. N modeli açık yokluk ifadesine güçlü bağımlılık gösterdi. Dolgu genişliği
+tek başına bazı cevapları değiştirdi. Bu pilot, üç aşamayı ayrı kaydeder:
+sorulan rolün çıkarılması → hedef olayın eşlenmesi → o olayın istenen alanının
+okunması. Hangi aşamanın kaybettiği ölçülür; tek bir prompt düzeltmesine bağlanmaz.
+
+İlk pilot tamamen eğitimsizdir. Mevcut P131 N checkpoint'i kullanılır; P21/A1,
+345.127 ID, adaylar, A2/A3, P119/P128 kaynakları ve eski makbuzlar değişmez.
+Bu görev yalnız plan hazırlığıdır. Aşağıdaki veri, kod ve çıkarım işleri henüz
+yapılmadı. Yeni eğitim ilk pilotun bütçesinde de yok; ileride gerekirse ayrı plan.
+
+2. Dört koşul
+N — Mevcut N yönergesi, ham bağlam, bütün olay tablosu, soru ve seçenekler.
+    Bu referans yeni sabit [1,512] hesaplama düzeninde yeniden ölçülmelidir.
+R — N + sorunun metninden çıkarılan istenen_rol (SUBJECT / OVERT_OWNER / UNKNOWN).
+    Rol gold'dan, veri satırının role alanından veya cevap seçeneklerinden gelmez.
+T — R + hesaplanan eşleşen_olay ve eşleşme_durumu. Kaynakta üç olay da kalır;
+    doğru cevap ayrıca ipucuna kopyalanmaz. UNKNOWN/çoklu eşleşme açıkça gösterilir.
+D — T ile aynı rol/olayı kullanan kural tabanlı alan okuyucu; SLM çalışmaz.
+    SUBJECT özne alanını, OVERT_OWNER açık sahip alanını/durumunu okur.
+    D gerçek girdiden hesaplanır; doğru hedef olayı verilen oracle değildir.
+
+Birincil karşılaştırma T−N. R−N rol ipucunu; T−R olay ipucunu; D−T, doğru alanı
+SLM'ye okutmak ile doğrudan okumak arasındaki farkı betimler. Aynı model ve tam
+tablo korunur; ek izlerin biçim/token etkisi saf mantık katkısı diye sunulmaz.
+P131'de denenen uzun yeni yönerge kullanılmaz. Üç SLM koşulunda aynı eski yönerge
+korunur; izler soru satırından hemen önce tek sabit biçimde eklenir. Eski yönergenin
+genel sahiplik cümlesi N/R/T için ortak sınırlılıktır; R/T'nin işe yarayacağı
+varsayılmaz. D, sahip yokluğunun özneye taşınmasını yapısal olarak engeller.
+
+Örnek izler:
+R: Soru çözümlemesi: istenen_rol=özne.
+T: Soru çözümlemesi: istenen_rol=özne; eşleşen_olay=C2; eşleşme=tekil.
+Bunlar uygulama sözleşmesi örnekleridir; bu görevde gerçek ayrıştırıcı çalışmadı.
+
+3. Soru ve olay eşleştirme sözleşmesi
+P128 G0 yalnız desteklediği bildirme cümlelerine rol bağlar; bir Türkçe soru
+çözümleyicisi olduğu varsayılmayacak. Yeni, sınırlı bir tüketici ayrıştırıcısı:
+- “[tamlayan? nesne] kim [geçmiş fiil]?” → SUBJECT.
+- “[özne] kimin [nesne] [geçmiş fiil]?” → OVERT_OWNER.
+Birden çok/çelişkili kim-kimin, desteklenmeyen yapı veya eksik çözüm UNKNOWN olur.
+Bu küçük kalıp kapsamı genel Türkçe soru anlama başarısı diye sunulmaz.
+
+Özne sorusu fiil + nesne (+ soruda açık tamlayan varsa tamlayan) ile eşleşir.
+Sahiplik sorusu fiil + nesne + soruda verilen özne ile eşleşir. Yalnız fiile
+bakarak satır seçmek yasaktır. Ham kaynak aralıkları önce kullanılır; gerektiğinde
+donmuş native adaylardan kök+POS+türetim kimliği kümeleri üzerinden çekim farkı
+eşleştirilir. Aday anahtarları/ID'ler korunur; bu yeni karşılaştırma görünümü
+tüketici deneyi olarak açıkça sürümlenir, P21'e eklenmez.
+
+Önemli sınır: P128'de G0_CONSENSUS rol tokenlarını sabitleyebilir, fakat
+candidate_assignment_consensus_computed=False olabilir. Örneğin mevcut önbellekte
+“Kadının” için kadı/kadın yorumları bulunurken temsilci witness kadı seçebiliyor.
+Bu witness'ı tek doğru kök diye kullanmak yasak. Puanı en yüksek/ilk adayı da
+seçme. Tüm mevcut uygun yorumların kümeleri korunur. Tam morfolojik kesinlik
+olmadan aynı kaynak alanına ait olay eşleşmesi tekil olabilir; ikisini ayır.
+
+Her aday olay için bütün gerekli çapalar kontrol edilir. Eksik bir native satırı
+atıp kalan tek satıra UNIQUE denmez. Bütün geçerli yorumlar aynı olayda birleşirse
+UNIQUE; farklı olay/no-match olasılığı, eksik analiz veya çoklu eşleşme varsa
+AMBIGUOUS / NO_MATCH / ANALYSIS_UNKNOWN kaydedilir. Çözümsüz örnek atılmaz.
+
+Ara kayıt: requested_role, question_spans, anchor_candidate_sets,
+matching_event_ids, routing_state, selected_event_id_or_null.
+Eşleyicinin girdisine gold cevap, role etiketi, target_event_reference_only,
+üretici kişi/olay kimliği, family_id veya seçenekler verilemez.
+Referans hedef/rol yalnız bağımsız değerlendirme tarafında karşılaştırılır.
+
+4. Açık sahip yokluğunu koruma
+OVERT_OWNER / NO_OVERT_OWNER / ANALYSIS_UNKNOWN ayrı alan durumlarıdır.
+NO_OVERT_OWNER yalnız önceki tamlık/G0/kaynak koşullarıyla oluşur. N/R/T girdisinde
+tam metin “açık sahip belirtilmemiş” olarak kalır; — ile değiştirilmez.
+Bu durum gerçek dünyada “sahibi yok” demek değildir.
+
+D okuyucusu yalnız OVERT_OWNER sorusunda, tekil seçilmiş olayın
+NO_OVERT_OWNER durumunu Belirtilmedi cevabına çevirir. SUBJECT her zaman aynı
+olayın öznesini okur. UNKNOWN veya olay belirsizliği Belirtilmedi yapılmaz.
+Açık sahip/özne kaynak alanı seçildikten sonra seçenek eşlemesi yapılır. Tek bir
+seçenek desteklenirse cevap verilir; birden çok aday/hiç eşleşme varsa çekimserlik
+ve neden kaydı olur. Seçenekler olay seçimini değiştiremez.
+D'nin çekimserleri ana paydada kalır; kapsam artarken yanlış kabul saklanmaz.
+N/R/T dört seçenekli cevap vermeye devam eder; T'nin başarısız eşleştirmeleri de
+aynı değerlendirmede kalır. Dolayısıyla model ve kural okuyucunun kapsamları ayrı
+raporlanır; D yalnız çözdüğü sorularda yüksek doğrulukla övülmez.
+
+5. Küçük veri tasarımı
+DEV: 16 aile × 4 varyant × 2 soru = 128 soru; ayrıştırıcı/arayüz kontrolleri için.
+Yeni sentetik değerlendirme: 32 aile × 4 × 2 = 256 soru:
+64 açık sahip, 64 sahip belirtilmemiş, 128 özne.
+Eski P131: 512 sorunun tamamı ayrı regresyon bölümü. Eski 20/9 listesi alt döküm;
+yeni değerlendirmenin veya toplam kararın yerine geçmez.
+Ek 32 eğitimsiz sözleşme vakası: yokluk/belirsizlik, rol kalıpları, çoklu/eksik
+olay ve kaynak/seçenek eşlemesi; her grupta 8. Bunlar başarı ölçümü değil teknik
+hata enjeksiyonu kontrolleridir.
+
+Dört farklı kişi A,B,C,D ile üç olay:
+- Hedef: A, B'nin nesnesine eylem yapar.
+- Aynı fiilli rakip: B, C'nin başka nesnesine eylem yapar.
+- Üçüncü olay: D, A'nın nesnesine başka eylem yapar.
+Böylece diğer olayın sahibi C ile üçüncü olayın öznesi D farklıdır. Hedef sahibi
+B çıkarılsa bile B ikinci olayda görünür; yokluk cevabı kişinin bağlamdan tümüyle
+kaybolmasına bağlanmaz. Bu, önceki üç kişilik döngünün tanı karışmasını ayırır.
+
+Örnek:
+[C1] Şoförün bardağını ressam aldı.
+[C2] Şairin kalemini şoför aldı.
+[C3] Ressamın resmini doktor sildi.
+Soru: Şoförün bardağını kim aldı? → C1 / SUBJECT / ressam.
+Şair, diğer alma olayının sahibidir; doktor, silme olayının öznesidir.
+Hedef sahip çıkarılırsa “[C1] Bardağı ressam aldı.”:
+“Bardağı kim aldı?” yine ressam; “Ressam kimin bardağını aldı?” Belirtilmedi.
+Bu örnekler ajan tasarımıdır; native çalıştırılmış referans veya insan gold değildir.
+
+Her aile: sahip var/yok × iki cümle sırası. Altı sözcük sırası ve hedef konumu
+dengelenir. İki bağlam deseni (aynı fiil/farklı nesne; buna aynı nesne/farklı fiil
+rakibi eklenen desen) × iki seçenek paneli eşit aile sayısında kullanılır.
+SUBJECT panel 1 A,C,D,Belirtilmedi; panel 2 A,B,D,Belirtilmedi.
+OWNER panel 1 B,A,C,Belirtilmedi; panel 2 B,A,D,Belirtilmedi.
+Aile içinde seçenek sırası değişmez; aileler arasında doğru harf dengelenir.
+Dört seçenekle tüm dikkat dağıtıcılar aynı soruda yer alamadığından iki panelin
+sonuçları ayrı sayılır; eksik seçenekten mekanizma çıkarımı yapılmaz.
+
+Ailelerin bütün karşıtları aynı splitte kalır. Tam bağlam/olay-aile çakışması
+P129/P131 ve plan örnekleriyle denetlenir; tek cümle/kök/şablon paylaşımı ayrıca
+açıklanır. Model/native başarısız diye örnek silme veya yeniden üretme yok.
+DEV ile kurallar ve iz biçimi sabitlenir; model sonuçları görülmeden veri/kaynak
+makbuzu alınır. Yeni değerlendirmeyle prompt/seed/eşik seçilmez. Kapalı TEST açılmaz.
+
+6. Sabit hesaplama düzeni
+Her SLM çağrısı fiziksel olarak [batch=1, sequence=512]. Sağ dolgu, pad_id=151643;
+maskede yalnız etkin tokenlar true. Dinamik batching, batch'in en uzununa pad,
+paketleme ve koşula göre genişlik değişimi yok. Position ID maskenin kümülatif
+toplamından; cevap son etkin konumdan okunur. A/B/C/D logit okuması korunur.
+Soru sırası sabit ve kaydedilir. Üç koşulda aynı checkpoint ve bütün ağırlıklar
+donmuş. BF16 taban/FP32 LoRA, SDPA, TF32 kapalı, 4 CPU thread/2 inter-op;
+torch 2.10.0+cu128, transformers 4.57.6, peft 0.18.1. GPU/driver/CUDA da kaydedilir.
+
+Bütün gerçek girdiler çalıştırmadan önce <=512 token olmalı. Uzunsa kırpma,
+örnek atma veya genişliği dinamik artırma yok; önce yeni sürüm planı gerekir.
+Bu plandaki örneklerin token kontrolü bütün gelecek veri setinin sığdığını kanıtlamaz.
+
+16 önceden seçilmiş DEV sentinel × 3 koşul × başlangıç/son tekrar = 96 ileri hesap.
+Aynı geometride cevap ve olasılıklar birebir aynı olmalı; fark teknik kayıt
+oluşturur ve kazanç yorumu yapılmaz. Sabit geometri önceki dolgu hassasiyetinin
+sayısal kökünü çözdüğümüz anlamına gelmez. Eski değişken-dolgu P131 sayıları yeni
+baseline olarak kullanılmaz; 512 eski soru yeni geometride yeniden ölçülür.
+
+7. Ölçüm ve karar
+Önce şu hata zincirini ayrı say: native/aday kapsamı → soru rolü → olay seçimi →
+doğru olayın doğru alanı → seçenek eşlemesi/model cevabı. Doğru aday envanterde
+yoksa eşleyici hatası denmez. Koşullu alan doğruluğu, tüm paydadaki başarıyla
+birlikte gösterilir; UNKNOWN/çekimser sorular ana paydadan düşmez.
+
+Tek birincil ölçüm: yeni 256 soruda T−N uçtan uca doğruluk farkı.
+32 aileyi birim alan 10.000 eşlenmiş bootstrap, seed 13220261126, %95 aralık.
+R−N/T−R/D−T ve alt kümeler betimseldir. Üç soru kategorisinin hata sayıları,
+düzelen/bozulan/yanlış değişimi, aile karşıtlarının ortak doğruluğu, kapsam,
+yanlış cevap ve çekimserlik birlikte raporlanır. Aktif token, sabit fiziksel
+token, native/eşleyici/SLM süresi ve VRAM ayrı kaydedilir.
+
+Teknik sözleşme geçer, T−N pozitif ve aralığın alt sınırı >0 olur, ayrıca üç
+kategori içinde N'ye göre hata artışı olmazsa ayrı doğrulama için sınırlı sinyal.
+Aksi durumda teşhis kaydı çıkar; yöntem imkânsız denmez. %90 kota veya yeni +5
+puan zorunluluğu yok. P131'in eski +5 kuralı da sonradan değiştirilmez.
+Tavana yakın veride başarı farkı üretilemezse tavan teşhisi konur; eşik sonradan
+düşürülmez. 32 aile ve tek checkpoint güçlü genelleme garantisi değildir.
+
+8. Bütçe ve uygulama sırası — henüz uygulanmadı
+1) Sınırlı soru görünümü, eşleyici ve D okuyucusu; 128 DEV + 32 teknik vaka.
+2) Gerçek veri ve tüm N/R/T girdilerinin uzunluk/korunum/sızıntı kontrolü; makbuz.
+3) 16 sentinel başlangıç; 256 yeni + 512 eski soru için N/R/T; sentinel son.
+4) 768 soruda D; bütün ara aşamalar/cevaplar ve P21/eskilerin hash doğrulaması.
+5) Rapor ve sonlu duruş; otomatik ek deneme veya eğitim yok.
+
+Ana SLM: (256+512)×3=2.304; sentinel 96; toplam 2.400 ileri hesap.
+D: 768 ana soru; DEV 128 ve teknik 32 ayrıca. Eğitim adımı 0, yeni checkpoint 0.
+Duvar saati/VRAM garantisi verilmez; aynı donanımda hazırlıkta ölçülür.
+Mevcut checkpoint yeni iz biçimini kullanamayabilir; bu olası sonuç kayda değer
+bir tanıdır. İleride eğitim düşünülürse bu arayüz ve etiketler ayrı protokolde
+açıkça sürümlenir; bu plan eğitim yetkisi vermez.
+
+9. Bu görevde teslim edilenler
+DENEY-PLANI.txt/html, protocol.json, ajan tasarımı tasarim-ornekleri.json,
+kaynak-makbuzu.json, PLAN-KONTROL.json ve plan-makbuzu.json.
+Veri seti, çalışan eşleyici/eğitim paketi, model çıktısı veya yeni ağırlık yok.

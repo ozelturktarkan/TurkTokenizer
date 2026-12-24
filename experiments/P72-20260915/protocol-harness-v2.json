@@ -1,0 +1,11 @@
+{
+  "reason": "The generic harness common module occupied sys.modules['common'], blocking the frozen morphology module import. The renamed helper avoids the collision. Pilot v1 failed before native client creation; no result comparison ran. Unicode 3360482-case PASS and native binary are reused unchanged.",
+  "prior_protocol_sha256": "bdb03a6c8bd66b556858b5359c3baf9f7f221cc27a87f1db758959d478e04754",
+  "binary_sha256": "a975567d59a9a86442b9accd17a6ae0dc377e14bcc21e657060af8dfc4409c17",
+  "unicode_result_sha256": "a1023e7e6d7ba37dc0300006f6cb58223cd85f09b357d6467f0e117a0591d567",
+  "harness_files_sha256": {
+    "scripts/p72_common_v2.py": "6c4dd4958b13b058a776920c232d646cabf19c5a2bfcd0da58f1f0bc040114bc",
+    "scripts/experiment_v2.py": "d36dcdd5ce1f7a59f692f6a3b036290ff4597bf56ec1f33e6f9773111f81cbd6"
+  },
+  "frozen_v1_files_preserved": true
+}

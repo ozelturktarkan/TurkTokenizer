@@ -1,0 +1,115 @@
+{
+  "phase": "P263",
+  "agent_draft": true,
+  "scope": "P21_INNER_DEVELOPMENT_ARCHIVE",
+  "p262_numbers": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    11,
+    12,
+    14,
+    17,
+    26,
+    27,
+    28,
+    39,
+    44,
+    45,
+    48,
+    49
+  ],
+  "held": {
+    "units": 18,
+    "sentences": 17,
+    "documents": 11,
+    "both_candidates": 18,
+    "source_A": 18,
+    "chosen_A": 18,
+    "seen": 10,
+    "unseen": 8,
+    "unseen_with_verb_root_fit": 7,
+    "unseen_without_verb_root_fit": [
+      "1.18.135/22"
+    ]
+  },
+  "same_form_train": {
+    "forms": 10,
+    "tokens": 47,
+    "literal_matches": 46,
+    "sentences": 46,
+    "context_signatures": 46,
+    "documents": 24,
+    "both_candidates": 47,
+    "fit": {
+      "A": 47,
+      "Z": 0
+    },
+    "agent_reading": {
+      "Z": 32,
+      "T": 12,
+      "A": 0,
+      "K": 3
+    },
+    "Z_reading_forms": 8,
+    "original": 47,
+    "next_token_önce": 8
+  },
+  "other_form_same_root": {
+    "tokens": 8,
+    "fit": {
+      "A": 5,
+      "Z": 1
+    },
+    "absent_from_fit": [
+      "almaksızın",
+      "edilmeksizin"
+    ]
+  },
+  "p262_comparison": {
+    "held_units": 49,
+    "normalized_forms": 38,
+    "forms_with_matching_fit": 19,
+    "fit_tokens": 124,
+    "fit": {
+      "A": 69,
+      "Z": 55
+    },
+    "forms_by_fit_family": {
+      "A": 14,
+      "Z": 5
+    },
+    "forms_with_both_labels": 0,
+    "forms_with_one_example": 6,
+    "focus_included": true,
+    "next_token_önce": {
+      "A": 15,
+      "Z": 6
+    }
+  },
+  "training": {
+    "natural_mask": 0,
+    "natural_count": 189155,
+    "p17_authored_count": 576,
+    "p17_matching_pairs": 0
+  },
+  "sealed_test_used": false,
+  "model_training": false,
+  "production_changed": false,
+  "archived_margins": {
+    "pairs": 44,
+    "focus_local_A": 18,
+    "focus_context_A": 14,
+    "focus_context_Z_numbers": [
+      2,
+      26,
+      39,
+      44
+    ],
+    "unseen_local_and_context_A": 8,
+    "score_replay": false
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "P131-CAPRAZ-GIRDI-ROL-KAPSAMI-v1",
+  "date": "2026-11-25",
+  "authorization": {
+    "inference": true,
+    "training": false,
+    "modify_p21": false
+  },
+  "source": "V:/TurkTokenizer/Deneyler/P131-20261125",
+  "scope": "All 512 previously seen synthetic developmental assessment questions; not closed TEST or independent validation.",
+  "factors": {
+    "checkpoint": [
+      "E",
+      "N"
+    ],
+    "evidence_input": [
+      "E",
+      "N"
+    ],
+    "instruction": [
+      "O",
+      "S"
+    ]
+  },
+  "original_instruction": "Yalnız verilen bağlama göre cevapla. Sahibin kimliği açıkça belirtilmiyorsa Belirtilmedi seç. Yanıt olarak yalnız seçenek harfini ver.",
+  "scoped_instruction": "Yalnız verilen bağlama göre cevapla. Sorunun istediği rolü cevapla. Özne sorusunda eylemi yapan kişiyi belirt. Yalnız sahiplik sorusunda, sorulan olayın açık sahibi belirtilmemişse Belirtilmedi seç. Bir olayın sahip bilgisi diğer olayın öznesini belirlemez. Yanıt olarak yalnız seçenek harfini ver.",
+  "design": "Fixed 2x2x2; one predeclared scoped wording; no prompt search or training. Shared microbatch order and shared padding across all four inputs in factorial cells. Two extra original-padding anchor replays validate legacy outputs. 4096 factorial predictions +1024 anchor predictions.",
+  "invariants": [
+    "Same 512 questions, answers, evidence, choices and order",
+    "No label, role metadata or target-event reference supplied to model",
+    "Old E/N prompts and token IDs reproduced",
+    "256 owner-present rows E/N identical in each instruction scope",
+    "Original checkpoint hashes verified; all model parameters frozen",
+    "Original experiment and P21 hashes unchanged before/after",
+    "No optimizer construction, backward or training request"
+  ],
+  "metrics": [
+    "512-question exact accuracy and errors",
+    "128 owner-present /128 owner-absent /256 subject errors",
+    "equal-stratum macro accuracy separately",
+    "fixed, broken, same-wrong, wrong-to-other-wrong and all answer changes for each contrast",
+    "input, instruction, checkpoint contrasts and each cell vs own original baseline",
+    "all 20 P/N changed questions and 9 subject regressions"
+  ],
+  "interpretation": "Exploratory diagnosis on a previously inspected dataset. Same-checkpoint input effects are measured; scoped instruction changes several words and length, not a proof of an internal reasoning mechanism. No new independent success claim or revision of P131 acceptance thresholds.",
+  "max_input_tokens": 512,
+  "microbatch": 2,
+  "seed": 13111
+}

@@ -1,0 +1,182 @@
+{
+  "stage": "P93",
+  "baseline_stage": "P92",
+  "feature_oracle": {
+    "status": "PASS",
+    "cases": 5037,
+    "error_cases": 7,
+    "exact_crc_features": 466439,
+    "cases_sha256": "447cb1ecfe08e4a3a849e5341bc749726b2cfc5d246092ed6995d8b3e2390fae",
+    "old_source_sha256": "f784a257dec9e6b550e0e57207a02cdab409ad061faa4b9c8eff3c855cf1278c",
+    "new_source_sha256": "8f1df1cbc6d92e7d3673b8a523463d0af3b7aa80eb788dc2b11bbf0380d2c7fe",
+    "path_exercised": "group -> prepare_group_at -> extract_prepared vs P92 extract"
+  },
+  "status": "COMPLETE",
+  "engineering": "PASS",
+  "created_utc": "2026-09-16T22:57:52.015736+00:00",
+  "validation": {
+    "encode_only_wire_checks": 2084,
+    "encode_only_id_checks": 2084,
+    "exact_full_audits": 484,
+    "exact_physical_id_documents": 2084,
+    "exact_wire_documents": 2084,
+    "utf8_roundtrips": 2084,
+    "exact_unfuse_documents": 2084,
+    "full_smoke_analysis_checks": 48,
+    "extra_cache_audits": 56
+  },
+  "cache_validation": {
+    "exact_cross_context_audits": 444,
+    "clear_then_audit": 6,
+    "entry_limit_id_checks": 1100
+  },
+  "source_changes": [
+    "features.rs",
+    "ranking.rs",
+    "runtime.rs"
+  ],
+  "benchmark": {
+    "baseline": {
+      "early_warm_total_seconds": 0.07197639998048544,
+      "steady_warm_total_seconds": 0.06884974997956306,
+      "steady_encoding_seconds": 0.059775450034067035,
+      "first_encoding_seconds": 1.3019681999867316,
+      "first_with_load_seconds": 1.73296169997775,
+      "native_rss_mib": 40.0234375,
+      "native_private_commit_mib": 11.74609375,
+      "host_rss_mib": 34.2109375,
+      "host_private_commit_mib": 56.10546875,
+      "early_samples": 9,
+      "steady_samples": 18,
+      "processes": 3,
+      "positions": 755,
+      "wire_bytes": 3850,
+      "steady_range_seconds": [
+        0.05206629997701384,
+        0.07012759998906404
+      ],
+      "final_cache": {
+        "entries": 382,
+        "hits": 10517,
+        "misses": 382,
+        "payload_bytes": 2291091,
+        "payload_limit": 4194304,
+        "prepared_entries": 382,
+        "prepared_hits": 10517,
+        "prepared_misses": 382,
+        "prepared_payload_bytes": 1126244,
+        "serialized_bytes": 1140790
+      }
+    },
+    "fast": {
+      "early_warm_total_seconds": 0.062432500009890646,
+      "steady_warm_total_seconds": 0.06169465000857599,
+      "steady_encoding_seconds": 0.052306050041806884,
+      "first_encoding_seconds": 1.2839008000155445,
+      "first_with_load_seconds": 1.7170298999699298,
+      "native_rss_mib": 39.73046875,
+      "native_private_commit_mib": 11.328125,
+      "host_rss_mib": 34.27734375,
+      "host_private_commit_mib": 56.4140625,
+      "early_samples": 9,
+      "steady_samples": 18,
+      "processes": 3,
+      "positions": 755,
+      "wire_bytes": 3850,
+      "steady_range_seconds": [
+        0.05961340002249926,
+        0.06430030000046827
+      ],
+      "final_cache": {
+        "entries": 382,
+        "hits": 10517,
+        "misses": 382,
+        "payload_bytes": 2291091,
+        "payload_limit": 4194304,
+        "prepared_entries": 382,
+        "prepared_hits": 10517,
+        "prepared_misses": 382,
+        "prepared_payload_bytes": 1126244,
+        "serialized_bytes": 1140790
+      }
+    },
+    "bpe": {
+      "early_warm_total_seconds": 0.008055699989199638,
+      "steady_warm_total_seconds": 0.007836199991288595,
+      "steady_encoding_seconds": 0.0021733499597758055,
+      "first_encoding_seconds": 0.003953199979150668,
+      "first_with_load_seconds": 0.13606950000394136,
+      "native_rss_mib": null,
+      "native_private_commit_mib": null,
+      "host_rss_mib": 40.6796875,
+      "host_private_commit_mib": 61.06640625,
+      "early_samples": 9,
+      "steady_samples": 18,
+      "processes": 3,
+      "positions": 798,
+      "wire_bytes": 3192,
+      "steady_range_seconds": [
+        0.0076166999933775514,
+        0.00834139998187311
+      ],
+      "final_cache": null
+    }
+  },
+  "panel": {
+    "baseline": {
+      "first_seconds": 9.528549400012707,
+      "repeat_seconds": 8.919455499999458,
+      "rss_mib": 77.84375,
+      "private_commit_mib": 18.703125,
+      "repeat_cache_misses": 5745,
+      "repeat_cache_hits": 2681,
+      "positions": 15940,
+      "wire_bytes": 77913,
+      "final_cache": {
+        "entries": 552,
+        "hits": 5330,
+        "misses": 11522,
+        "payload_bytes": 4147952,
+        "payload_limit": 4194304,
+        "prepared_entries": 552,
+        "prepared_hits": 5330,
+        "prepared_misses": 11522,
+        "prepared_payload_bytes": 2071622,
+        "serialized_bytes": 2040872
+      }
+    },
+    "fast": {
+      "first_seconds": 9.405001100007212,
+      "repeat_seconds": 8.796513600012986,
+      "rss_mib": 77.8828125,
+      "private_commit_mib": 18.90234375,
+      "repeat_cache_misses": 5745,
+      "repeat_cache_hits": 2681,
+      "positions": 15940,
+      "wire_bytes": 77913,
+      "final_cache": {
+        "entries": 552,
+        "hits": 5330,
+        "misses": 11522,
+        "payload_bytes": 4147952,
+        "payload_limit": 4194304,
+        "prepared_entries": 552,
+        "prepared_hits": 5330,
+        "prepared_misses": 11522,
+        "prepared_payload_bytes": 2071622,
+        "serialized_bytes": 2040872
+      }
+    }
+  },
+  "steady_speedup_vs_baseline": 1.1159760201247995,
+  "panel_repeat_speedup_vs_baseline": 1.0139762075723149,
+  "steady_time_ratio_vs_bpe": 7.8730315812716825,
+  "public_default_changed": false,
+  "all_f32_arithmetic_unchanged": true,
+  "a1_gate_numeric_source_unchanged": true,
+  "ranker_arithmetic_unchanged": true,
+  "bpe_overall_superiority_demonstrated": false,
+  "new_independent_accuracy_claim": false,
+  "closed_test_used": false,
+  "next_hypothesis": "Inspect whether context reuse improves representative workloads. Keep or reject based on measurements; then profile remaining unchanged-score work (candidate path parsing/descriptors and local CRC preparation), without assuming success."
+}

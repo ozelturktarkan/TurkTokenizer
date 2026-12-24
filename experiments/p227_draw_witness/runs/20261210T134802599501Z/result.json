@@ -1,0 +1,1238 @@
+{
+  "a1": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "a3": "P227:P181C:P21:66f32acc629b41b43dbc90b20c92fa09c587fcff06f368c90c9bbebe6173112b:90af1a6da18ec6e570263106f5c5e0d17b7d6bbbd2474511266991d1c76f71c6:294cac0e56c43242fbd0f9faf446f0a87a74d5300ac05a12d2fe540cd6649e81:0fbc653fe42f2689968f9694a69ed149caca489f18bd375d2351c61f749b9ae8:ce380cab054137985c3ec75ba67c2cf0d253d1c162379ee057ce1c12ec7d79b8:540ec3b4348f9fceaeb3e1f7f738ac2974da6d9527da5f017edefa4b77427f41:isaret:b8d86ca4d3d8ec72b62755a09666bb7f2059e6f0238153e1134a733fa463a963",
+  "a2": "P227-A2:386a0d411643548d3a7645c15f33143414187933f2faa8e882d830c9641c3c92",
+  "a3_exact": 5,
+  "accepted": 0,
+  "wrong_accept": 0,
+  "bpe": 5,
+  "controls": 2,
+  "threshold": 0.8760244070353761,
+  "fit_docs": 24,
+  "cut_docs": 17,
+  "support": {
+    "fit": {
+      "rows": 15987
+    },
+    "threshold": {
+      "rows": 11349
+    }
+  },
+  "rows": [
+    {
+      "name": "Renault Twizy",
+      "role": "target",
+      "document": "wiki:c26d8e74163951671eddb888e230cbc3067926ead2acab6bd5d52fc2257a5fca",
+      "sentence": "1476721",
+      "source": "wiki-0.parquet / 1476721",
+      "text": "[Kaynak metin yerel arşivde]",
+      "following": "Kazananlar arabalarını 17 Şubat'ta teslim aldı.",
+      "raw": "çekiliş",
+      "gold": "[\"çekiliş\",\"NOUN\",[],\"NOUN\"]",
+      "ids": [
+        140315
+      ],
+      "baseline": {
+        "key": "[\"çek\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"VN_IS\",\"NOUN\"]],\"NOUN\"]",
+        "ids": [
+          141065,
+          222991,
+          223157
+        ],
+        "route": "MORPH",
+        "emitted": [
+          141065,
+          222991,
+          223157
+        ]
+      },
+      "P185": {
+        "key": "[\"çek\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"VN_IS\",\"NOUN\"]],\"NOUN\"]",
+        "ids": [
+          141065,
+          222991,
+          223157
+        ],
+        "correct": false,
+        "ranking": [
+          {
+            "key": "[\"çek\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"VN_IS\",\"NOUN\"]],\"NOUN\"]",
+            "local": 4.133118629455566,
+            "context": 3.1897029876708984,
+            "total": 7.322822570800781
+          },
+          {
+            "key": "[\"çekiliş\",\"NOUN\",[],\"NOUN\"]",
+            "local": 1.8970409631729126,
+            "context": 3.3859033584594727,
+            "total": 5.282944202423096
+          },
+          {
+            "key": "[\"çekil\",\"VERB\",[[\"VN_IS\",\"NOUN\"]],\"NOUN\"]",
+            "local": 1.4051222801208496,
+            "context": 2.9036526679992676,
+            "total": 4.308774948120117
+          }
+        ],
+        "route": "MORPH",
+        "emitted": [
+          141065,
+          222991,
+          223157
+        ],
+        "reason": "P181_PAIRED_ACCEPT",
+        "admission": {
+          "accepted": true,
+          "reason": "P181_PAIRED_ACCEPT",
+          "risk_score": 0.9847109789345274,
+          "calibrated_probability": null,
+          "threshold": 0.8818396283964888
+        }
+      },
+      "P227": {
+        "key": "[\"çekiliş\",\"NOUN\",[],\"NOUN\"]",
+        "ids": [
+          140315
+        ],
+        "correct": true,
+        "ranking": [
+          {
+            "key": "[\"çekiliş\",\"NOUN\",[],\"NOUN\"]",
+            "local": 1.8970409631729126,
+            "context": 5.4257816076278695,
+            "total": 7.322822570800782
+          },
+          {
+            "key": "[\"çek\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"VN_IS\",\"NOUN\"]],\"NOUN\"]",
+            "local": 4.133118629455566,
+            "context": 3.1897029876708984,
+            "total": 7.322822570800781
+          },
+          {
+            "key": "[\"çekil\",\"VERB\",[[\"VN_IS\",\"NOUN\"]],\"NOUN\"]",
+            "local": 1.4051222801208496,
+            "context": 2.9036526679992676,
+            "total": 4.308774948120117
+          }
+        ],
+        "route": "BPE",
+        "emitted": [
+          468,
+          934
+        ],
+        "reason": "P227_BPE",
+        "admission": {
+          "accepted": false,
+          "reason": "P227_BPE",
+          "risk_score": 0.029145813611443323,
+          "calibrated_probability": null,
+          "threshold": 0.8760244070353761,
+          "score_target": "SEMI_AUTOMATIC_CANONICAL_FUNCTIONAL_PATH_AGREEMENT"
+        }
+      },
+      "witness": "sonraki cümlede kazananlara aynı ürünün teslimi",
+      "preserved": false,
+      "accepted": false
+    },
+    {
+      "name": "HBB",
+      "role": "target",
+      "document": "wiki:4db86b80c968c00b8ad801a7bce94abf271c0c3412e349a151963b246cb1ec98",
+      "sentence": "153311",
+      "source": "wiki-0.parquet / 153311",
+      "text": "Ramazan ayında her gün çekilişle 50 kişiye kumanya vermiştir.",
+      "following": "Yabancı müzik programları: Cream, Led Zeppelin gibi gruplar ile Tesla (\"Five Man Acoustical Jam\" konserini Türkiye'de ilk kez yayınlamıştır), Jimi Hendrix gibi sanatçıların konserleri, cumartesi geceleri yayınlanan Golden Age of Rock'n'Roll adlı bir belgesel, bir Megadeth özel programı ve Serdar Öktem'in hazırladığı rock programıydı.",
+      "raw": "çekilişle",
+      "gold": "[\"çekiliş\",\"NOUN\",[[\"CASE_INS\",\"-\"]],\"NOUN\"]",
+      "ids": [
+        140315,
+        223978
+      ],
+      "baseline": {
+        "key": "[\"çek\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"VN_IS\",\"NOUN\"],[\"CASE_INS\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          141065,
+          222991,
+          223157,
+          223978
+        ],
+        "route": "MORPH",
+        "emitted": [
+          141065,
+          222991,
+          223157,
+          223978
+        ]
+      },
+      "P185": {
+        "key": "[\"çek\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"VN_IS\",\"NOUN\"],[\"CASE_INS\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          141065,
+          222991,
+          223157,
+          223978
+        ],
+        "correct": false,
+        "ranking": [
+          {
+            "key": "[\"çek\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"VN_IS\",\"NOUN\"],[\"CASE_INS\",\"-\"]],\"NOUN\"]",
+            "local": 4.512141227722168,
+            "context": 2.527315139770508,
+            "total": 7.039455890655518
+          },
+          {
+            "key": "[\"çekiliş\",\"NOUN\",[[\"CASE_INS\",\"-\"]],\"NOUN\"]",
+            "local": 1.5919957160949707,
+            "context": 2.4590001106262207,
+            "total": 4.050995826721191
+          },
+          {
+            "key": "[\"çekil\",\"VERB\",[[\"VN_IS\",\"NOUN\"],[\"CASE_INS\",\"-\"]],\"NOUN\"]",
+            "local": 0.4420359134674072,
+            "context": 2.0479226112365723,
+            "total": 2.4899585247039795
+          },
+          {
+            "key": "[\"çek\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"VN_IS\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"TAM_IMP\",\"-\"],[\"AGR_2_SING\",\"-\"]],\"VERB\"]",
+            "local": -3.918105363845825,
+            "context": -1.013566255569458,
+            "total": -4.9316725730896
+          },
+          {
+            "key": "[\"çekil\",\"VERB\",[[\"VN_IS\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"TAM_IMP\",\"-\"],[\"AGR_2_SING\",\"-\"]],\"VERB\"]",
+            "local": -8.953547477722168,
+            "context": -1.4929583072662354,
+            "total": -10.446505546569824
+          },
+          {
+            "key": "[\"çekiliş\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"TAM_IMP\",\"-\"],[\"AGR_2_SING\",\"-\"]],\"VERB\"]",
+            "local": -10.423345565795898,
+            "context": -1.0818812847137451,
+            "total": -11.50522518157959
+          }
+        ],
+        "route": "MORPH",
+        "emitted": [
+          141065,
+          222991,
+          223157,
+          223978
+        ],
+        "reason": "P181_PAIRED_ACCEPT",
+        "admission": {
+          "accepted": true,
+          "reason": "P181_PAIRED_ACCEPT",
+          "risk_score": 0.9168134740598191,
+          "calibrated_probability": null,
+          "threshold": 0.8818396283964888
+        }
+      },
+      "P227": {
+        "key": "[\"çekiliş\",\"NOUN\",[[\"CASE_INS\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          140315,
+          223978
+        ],
+        "correct": true,
+        "ranking": [
+          {
+            "key": "[\"çekiliş\",\"NOUN\",[[\"CASE_INS\",\"-\"]],\"NOUN\"]",
+            "local": 1.5919957160949707,
+            "context": 5.447460174560548,
+            "total": 7.0394558906555185
+          },
+          {
+            "key": "[\"çek\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"VN_IS\",\"NOUN\"],[\"CASE_INS\",\"-\"]],\"NOUN\"]",
+            "local": 4.512141227722168,
+            "context": 2.527315139770508,
+            "total": 7.039455890655518
+          },
+          {
+            "key": "[\"çekil\",\"VERB\",[[\"VN_IS\",\"NOUN\"],[\"CASE_INS\",\"-\"]],\"NOUN\"]",
+            "local": 0.4420359134674072,
+            "context": 2.0479226112365723,
+            "total": 2.4899585247039795
+          },
+          {
+            "key": "[\"çek\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"VN_IS\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"TAM_IMP\",\"-\"],[\"AGR_2_SING\",\"-\"]],\"VERB\"]",
+            "local": -3.918105363845825,
+            "context": -1.013566255569458,
+            "total": -4.9316725730896
+          },
+          {
+            "key": "[\"çekil\",\"VERB\",[[\"VN_IS\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"TAM_IMP\",\"-\"],[\"AGR_2_SING\",\"-\"]],\"VERB\"]",
+            "local": -8.953547477722168,
+            "context": -1.4929583072662354,
+            "total": -10.446505546569824
+          },
+          {
+            "key": "[\"çekiliş\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"TAM_IMP\",\"-\"],[\"AGR_2_SING\",\"-\"]],\"VERB\"]",
+            "local": -10.423345565795898,
+            "context": -1.0818812847137451,
+            "total": -11.50522518157959
+          }
+        ],
+        "route": "BPE",
+        "emitted": [
+          468,
+          934,
+          299
+        ],
+        "reason": "P227_BPE",
+        "admission": {
+          "accepted": false,
+          "reason": "P227_BPE",
+          "risk_score": 0.7302410352630854,
+          "calibrated_probability": null,
+          "threshold": 0.8760244070353761,
+          "score_target": "SEMI_AUTOMATIC_CANONICAL_FUNCTIONAL_PATH_AGREEMENT"
+        }
+      },
+      "witness": "çekilişle alıcıya verilen ödül",
+      "preserved": false,
+      "accepted": false
+    },
+    {
+      "name": "Grand Theft Auto IV",
+      "role": "target",
+      "document": "wiki:80bd536afa23163ef2e6390bbf3cf9521e4f949ead7e8b81eef2ef0c6d1949b8",
+      "sentence": "502428",
+      "source": "wiki-0.parquet / 502428",
+      "text": "[Kaynak metin yerel arşivde]",
+      "following": "Resmi Grand Theft Auto IV web sitesi, oyun dünyasındaki etkinliklerin ve yerel ayarların bir önizlemesini gösterecek şekilde 8 Şubat 2008'de yeniden tasarlandı.",
+      "raw": "çekiliş",
+      "gold": "[\"çekiliş\",\"NOUN\",[],\"NOUN\"]",
+      "ids": [
+        140315
+      ],
+      "baseline": {
+        "key": "[\"çek\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"VN_IS\",\"NOUN\"]],\"NOUN\"]",
+        "ids": [
+          141065,
+          222991,
+          223157
+        ],
+        "route": "MORPH",
+        "emitted": [
+          141065,
+          222991,
+          223157
+        ]
+      },
+      "P185": {
+        "key": "[\"çek\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"VN_IS\",\"NOUN\"]],\"NOUN\"]",
+        "ids": [
+          141065,
+          222991,
+          223157
+        ],
+        "correct": false,
+        "ranking": [
+          {
+            "key": "[\"çek\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"VN_IS\",\"NOUN\"]],\"NOUN\"]",
+            "local": 4.133118629455566,
+            "context": 3.585780382156372,
+            "total": 7.718899250030518
+          },
+          {
+            "key": "[\"çekiliş\",\"NOUN\",[],\"NOUN\"]",
+            "local": 1.8970409631729126,
+            "context": 3.3741633892059326,
+            "total": 5.271204471588135
+          },
+          {
+            "key": "[\"çekil\",\"VERB\",[[\"VN_IS\",\"NOUN\"]],\"NOUN\"]",
+            "local": 1.4051222801208496,
+            "context": 3.114300012588501,
+            "total": 4.51942253112793
+          }
+        ],
+        "route": "MORPH",
+        "emitted": [
+          141065,
+          222991,
+          223157
+        ],
+        "reason": "P181_PAIRED_ACCEPT",
+        "admission": {
+          "accepted": true,
+          "reason": "P181_PAIRED_ACCEPT",
+          "risk_score": 0.9868489718907233,
+          "calibrated_probability": null,
+          "threshold": 0.8818396283964888
+        }
+      },
+      "P227": {
+        "key": "[\"çekiliş\",\"NOUN\",[],\"NOUN\"]",
+        "ids": [
+          140315
+        ],
+        "correct": true,
+        "ranking": [
+          {
+            "key": "[\"çekiliş\",\"NOUN\",[],\"NOUN\"]",
+            "local": 1.8970409631729126,
+            "context": 5.821858286857606,
+            "total": 7.7188992500305185
+          },
+          {
+            "key": "[\"çek\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"VN_IS\",\"NOUN\"]],\"NOUN\"]",
+            "local": 4.133118629455566,
+            "context": 3.585780382156372,
+            "total": 7.718899250030518
+          },
+          {
+            "key": "[\"çekil\",\"VERB\",[[\"VN_IS\",\"NOUN\"]],\"NOUN\"]",
+            "local": 1.4051222801208496,
+            "context": 3.114300012588501,
+            "total": 4.51942253112793
+          }
+        ],
+        "route": "BPE",
+        "emitted": [
+          468,
+          934
+        ],
+        "reason": "P227_BPE",
+        "admission": {
+          "accepted": false,
+          "reason": "P227_BPE",
+          "risk_score": 0.0296850928884508,
+          "calibrated_probability": null,
+          "threshold": 0.8760244070353761,
+          "score_target": "SEMI_AUTOMATIC_CANONICAL_FUNCTIONAL_PATH_AGREEMENT"
+        }
+      },
+      "witness": "ödül sunan çekiliş yarışması",
+      "preserved": false,
+      "accepted": false
+    },
+    {
+      "name": "Dominic Purcell",
+      "role": "target",
+      "document": "wiki:29385a827b931e89beac2d8df0c6a7a45338ebdae8307fb3a21c11da284e3529",
+      "sentence": "3600946",
+      "source": "tr-wikipedia-001.conllu.xz / 3600946",
+      "text": "[Kaynak metin yerel arşivde]",
+      "following": "1999), Audrey (d.",
+      "raw": "çekilişini",
+      "gold": "[\"çekiliş\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "ids": [
+        140315,
+        224055,
+        223472
+      ],
+      "baseline": {
+        "key": "[\"çek\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"VN_IS\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          141065,
+          222991,
+          223157,
+          224055,
+          223472
+        ],
+        "route": "MORPH",
+        "emitted": [
+          141065,
+          222991,
+          223157,
+          224055,
+          223472
+        ]
+      },
+      "P185": {
+        "key": "[\"çek\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"VN_IS\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          141065,
+          222991,
+          223157,
+          224055,
+          223472
+        ],
+        "correct": false,
+        "ranking": [
+          {
+            "key": "[\"çek\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"VN_IS\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "local": 6.547800064086914,
+            "context": 0.5070219039916992,
+            "total": 7.054821014404297
+          },
+          {
+            "key": "[\"çekil\",\"VERB\",[[\"VN_IS\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "local": 3.0964279174804688,
+            "context": 0.2378983497619629,
+            "total": 3.3343265056610107
+          },
+          {
+            "key": "[\"çekiliş\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "local": 1.9747490882873535,
+            "context": 0.3434389531612396,
+            "total": 2.318188190460205
+          },
+          {
+            "key": "[\"çek\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"VN_IS\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "local": -0.06022000312805176,
+            "context": -0.2945232689380646,
+            "total": -0.3547433614730835
+          },
+          {
+            "key": "[\"çekil\",\"VERB\",[[\"VN_IS\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "local": -3.881992816925049,
+            "context": -0.5636470913887024,
+            "total": -4.4456400871276855
+          },
+          {
+            "key": "[\"çekiliş\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "local": -4.292962551116943,
+            "context": -0.4581063985824585,
+            "total": -4.751068592071533
+          }
+        ],
+        "route": "MORPH",
+        "emitted": [
+          141065,
+          222991,
+          223157,
+          224055,
+          223472
+        ],
+        "reason": "P181_PAIRED_ACCEPT",
+        "admission": {
+          "accepted": true,
+          "reason": "P181_PAIRED_ACCEPT",
+          "risk_score": 0.9401509504695096,
+          "calibrated_probability": null,
+          "threshold": 0.8818396283964888
+        }
+      },
+      "P227": {
+        "key": "[\"çekiliş\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          140315,
+          224055,
+          223472
+        ],
+        "correct": true,
+        "ranking": [
+          {
+            "key": "[\"çekiliş\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "local": 1.9747490882873535,
+            "context": 5.080071926116944,
+            "total": 7.054821014404298
+          },
+          {
+            "key": "[\"çek\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"VN_IS\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "local": 6.547800064086914,
+            "context": 0.5070219039916992,
+            "total": 7.054821014404297
+          },
+          {
+            "key": "[\"çekil\",\"VERB\",[[\"VN_IS\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "local": 3.0964279174804688,
+            "context": 0.2378983497619629,
+            "total": 3.3343265056610107
+          },
+          {
+            "key": "[\"çek\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"VN_IS\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "local": -0.06022000312805176,
+            "context": -0.2945232689380646,
+            "total": -0.3547433614730835
+          },
+          {
+            "key": "[\"çekil\",\"VERB\",[[\"VN_IS\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "local": -3.881992816925049,
+            "context": -0.5636470913887024,
+            "total": -4.4456400871276855
+          },
+          {
+            "key": "[\"çekiliş\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "local": -4.292962551116943,
+            "context": -0.4581063985824585,
+            "total": -4.751068592071533
+          }
+        ],
+        "route": "BPE",
+        "emitted": [
+          468,
+          934,
+          337
+        ],
+        "reason": "P227_BPE",
+        "admission": {
+          "accepted": false,
+          "reason": "P227_BPE",
+          "risk_score": 0.7835713283014643,
+          "calibrated_probability": null,
+          "threshold": 0.8760244070353761,
+          "score_target": "SEMI_AUTOMATIC_CANONICAL_FUNCTIONAL_PATH_AGREEMENT"
+        }
+      },
+      "witness": "çekilişi kazanan",
+      "preserved": false,
+      "accepted": false
+    },
+    {
+      "name": "TBMM",
+      "role": "target",
+      "document": "ParlaMint-TR_2018-12-18-tbmm-T27.conllu",
+      "sentence": "tbmm-2018-12-18sit01spe0013par0220-000020",
+      "source": "ParlaMint-TR_2018-12-18-tbmm-T27.conllu / tbmm-2018-12-18sit01spe0013par0220-000020",
+      "text": "Millî Piyango yılbaşı çekilişlerinde büyük ikramiye 70 milyon lira.",
+      "following": "İstanbul’da meşhur ablanın bilet gişesi önünde uzun kuyruklar oluşuyor.",
+      "raw": "çekilişlerinde",
+      "gold": "[\"çekiliş\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+      "ids": [
+        140315,
+        222967,
+        224055,
+        223512
+      ],
+      "baseline": {
+        "key": "[\"çek\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"VN_IS\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          141065,
+          222991,
+          223157,
+          222967,
+          224055,
+          223512
+        ],
+        "route": "BPE",
+        "emitted": [
+          468,
+          934,
+          922
+        ]
+      },
+      "P185": {
+        "key": "[\"çek\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"VN_IS\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          141065,
+          222991,
+          223157,
+          222967,
+          224055,
+          223512
+        ],
+        "correct": false,
+        "ranking": [
+          {
+            "key": "[\"çek\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"VN_IS\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+            "local": 8.017729759216309,
+            "context": 1.8088430166244507,
+            "total": 9.826571464538574
+          },
+          {
+            "key": "[\"çek\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"VN_IS\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+            "local": 6.99088191986084,
+            "context": 0.6640958786010742,
+            "total": 7.654977321624756
+          },
+          {
+            "key": "[\"çekiliş\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+            "local": 5.138934135437012,
+            "context": 1.130094289779663,
+            "total": 6.2690277099609375
+          },
+          {
+            "key": "[\"çek\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"VN_IS\",\"NOUN\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+            "local": 4.847514629364014,
+            "context": 0.8564833402633667,
+            "total": 5.703997611999512
+          },
+          {
+            "key": "[\"çekil\",\"VERB\",[[\"VN_IS\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+            "local": 3.911836624145508,
+            "context": 1.238320231437683,
+            "total": 5.1501569747924805
+          },
+          {
+            "key": "[\"çek\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"VN_IS\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+            "local": 3.4971048831939697,
+            "context": 1.2971889972686768,
+            "total": 4.794294357299805
+          },
+          {
+            "key": "[\"çekil\",\"VERB\",[[\"VN_IS\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+            "local": 2.9242982864379883,
+            "context": 0.09357308596372604,
+            "total": 3.017871618270874
+          },
+          {
+            "key": "[\"çekiliş\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+            "local": 2.285762310028076,
+            "context": -0.014652855694293976,
+            "total": 2.2711098194122314
+          },
+          {
+            "key": "[\"çekiliş\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+            "local": 1.1428877115249634,
+            "context": 0.17773479223251343,
+            "total": 1.320622444152832
+          },
+          {
+            "key": "[\"çekil\",\"VERB\",[[\"VN_IS\",\"NOUN\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+            "local": 0.9119362831115723,
+            "context": 0.28596067428588867,
+            "total": 1.197896957397461
+          },
+          {
+            "key": "[\"çekil\",\"VERB\",[[\"VN_IS\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+            "local": -0.514204204082489,
+            "context": 0.7266660928726196,
+            "total": 0.21246150135993958
+          },
+          {
+            "key": "[\"çekiliş\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+            "local": -1.2523524761199951,
+            "context": 0.6184402108192444,
+            "total": -0.6339122653007507
+          },
+          {
+            "key": "[\"çek\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"VN_IS\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+            "local": -5.899338245391846,
+            "context": 1.0026222467422485,
+            "total": -4.8967156410217285
+          },
+          {
+            "key": "[\"çek\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"VN_IS\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+            "local": -7.9222731590271,
+            "context": 0.44636791944503784,
+            "total": -7.47590446472168
+          },
+          {
+            "key": "[\"çek\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"VN_IS\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+            "local": -9.948637008666992,
+            "context": 1.1324245929718018,
+            "total": -8.816213607788086
+          },
+          {
+            "key": "[\"çekil\",\"VERB\",[[\"VN_IS\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+            "local": -9.800555229187012,
+            "context": 0.4320994019508362,
+            "total": -9.368456840515137
+          },
+          {
+            "key": "[\"çekiliş\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+            "local": -10.072053909301758,
+            "context": 0.3238736391067505,
+            "total": -9.74817943572998
+          },
+          {
+            "key": "[\"çek\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"VN_IS\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+            "local": -11.10957145690918,
+            "context": 0.5761701464653015,
+            "total": -10.533402442932129
+          },
+          {
+            "key": "[\"çekil\",\"VERB\",[[\"VN_IS\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+            "local": -11.691412925720215,
+            "context": -0.12415479123592377,
+            "total": -11.815566062927246
+          },
+          {
+            "key": "[\"çekiliş\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+            "local": -12.132981300354004,
+            "context": -0.23238062858581543,
+            "total": -12.365362167358398
+          },
+          {
+            "key": "[\"çekil\",\"VERB\",[[\"VN_IS\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+            "local": -13.843823432922363,
+            "context": 0.5619016885757446,
+            "total": -13.281920433044434
+          },
+          {
+            "key": "[\"çekiliş\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+            "local": -13.967951774597168,
+            "context": 0.453675776720047,
+            "total": -13.514275550842285
+          },
+          {
+            "key": "[\"çekil\",\"VERB\",[[\"VN_IS\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+            "local": -15.053617477416992,
+            "context": 0.005647390149533749,
+            "total": -15.047968864440918
+          },
+          {
+            "key": "[\"çekiliş\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+            "local": -15.296273231506348,
+            "context": -0.10257846862077713,
+            "total": -15.398850440979004
+          }
+        ],
+        "route": "BPE",
+        "emitted": [
+          468,
+          934,
+          922
+        ],
+        "reason": "P180_BPE",
+        "admission": {
+          "accepted": false,
+          "reason": "P180_BPE",
+          "risk_score": 0.879234022317603,
+          "calibrated_probability": null,
+          "threshold": 0.8818396283964888
+        }
+      },
+      "P227": {
+        "key": "[\"çekiliş\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          140315,
+          222967,
+          224055,
+          223512
+        ],
+        "correct": true,
+        "ranking": [
+          {
+            "key": "[\"çekiliş\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+            "local": 5.138934135437012,
+            "context": 4.687637329101564,
+            "total": 9.826571464538576
+          },
+          {
+            "key": "[\"çek\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"VN_IS\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+            "local": 8.017729759216309,
+            "context": 1.8088430166244507,
+            "total": 9.826571464538574
+          },
+          {
+            "key": "[\"çek\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"VN_IS\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+            "local": 6.99088191986084,
+            "context": 0.6640958786010742,
+            "total": 7.654977321624756
+          },
+          {
+            "key": "[\"çek\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"VN_IS\",\"NOUN\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+            "local": 4.847514629364014,
+            "context": 0.8564833402633667,
+            "total": 5.703997611999512
+          },
+          {
+            "key": "[\"çekil\",\"VERB\",[[\"VN_IS\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+            "local": 3.911836624145508,
+            "context": 1.238320231437683,
+            "total": 5.1501569747924805
+          },
+          {
+            "key": "[\"çek\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"VN_IS\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+            "local": 3.4971048831939697,
+            "context": 1.2971889972686768,
+            "total": 4.794294357299805
+          },
+          {
+            "key": "[\"çekil\",\"VERB\",[[\"VN_IS\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+            "local": 2.9242982864379883,
+            "context": 0.09357308596372604,
+            "total": 3.017871618270874
+          },
+          {
+            "key": "[\"çekiliş\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+            "local": 2.285762310028076,
+            "context": -0.014652855694293976,
+            "total": 2.2711098194122314
+          },
+          {
+            "key": "[\"çekiliş\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+            "local": 1.1428877115249634,
+            "context": 0.17773479223251343,
+            "total": 1.320622444152832
+          },
+          {
+            "key": "[\"çekil\",\"VERB\",[[\"VN_IS\",\"NOUN\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+            "local": 0.9119362831115723,
+            "context": 0.28596067428588867,
+            "total": 1.197896957397461
+          },
+          {
+            "key": "[\"çekil\",\"VERB\",[[\"VN_IS\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+            "local": -0.514204204082489,
+            "context": 0.7266660928726196,
+            "total": 0.21246150135993958
+          },
+          {
+            "key": "[\"çekiliş\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+            "local": -1.2523524761199951,
+            "context": 0.6184402108192444,
+            "total": -0.6339122653007507
+          },
+          {
+            "key": "[\"çek\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"VN_IS\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+            "local": -5.899338245391846,
+            "context": 1.0026222467422485,
+            "total": -4.8967156410217285
+          },
+          {
+            "key": "[\"çek\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"VN_IS\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+            "local": -7.9222731590271,
+            "context": 0.44636791944503784,
+            "total": -7.47590446472168
+          },
+          {
+            "key": "[\"çek\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"VN_IS\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+            "local": -9.948637008666992,
+            "context": 1.1324245929718018,
+            "total": -8.816213607788086
+          },
+          {
+            "key": "[\"çekil\",\"VERB\",[[\"VN_IS\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+            "local": -9.800555229187012,
+            "context": 0.4320994019508362,
+            "total": -9.368456840515137
+          },
+          {
+            "key": "[\"çekiliş\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+            "local": -10.072053909301758,
+            "context": 0.3238736391067505,
+            "total": -9.74817943572998
+          },
+          {
+            "key": "[\"çek\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"VN_IS\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+            "local": -11.10957145690918,
+            "context": 0.5761701464653015,
+            "total": -10.533402442932129
+          },
+          {
+            "key": "[\"çekil\",\"VERB\",[[\"VN_IS\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+            "local": -11.691412925720215,
+            "context": -0.12415479123592377,
+            "total": -11.815566062927246
+          },
+          {
+            "key": "[\"çekiliş\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+            "local": -12.132981300354004,
+            "context": -0.23238062858581543,
+            "total": -12.365362167358398
+          },
+          {
+            "key": "[\"çekil\",\"VERB\",[[\"VN_IS\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+            "local": -13.843823432922363,
+            "context": 0.5619016885757446,
+            "total": -13.281920433044434
+          },
+          {
+            "key": "[\"çekiliş\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+            "local": -13.967951774597168,
+            "context": 0.453675776720047,
+            "total": -13.514275550842285
+          },
+          {
+            "key": "[\"çekil\",\"VERB\",[[\"VN_IS\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+            "local": -15.053617477416992,
+            "context": 0.005647390149533749,
+            "total": -15.047968864440918
+          },
+          {
+            "key": "[\"çekiliş\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+            "local": -15.296273231506348,
+            "context": -0.10257846862077713,
+            "total": -15.398850440979004
+          }
+        ],
+        "route": "BPE",
+        "emitted": [
+          468,
+          934,
+          922
+        ],
+        "reason": "P227_BPE",
+        "admission": {
+          "accepted": false,
+          "reason": "P227_BPE",
+          "risk_score": 0.6714723371244578,
+          "calibrated_probability": null,
+          "threshold": 0.8760244070353761,
+          "score_target": "SEMI_AUTOMATIC_CANONICAL_FUNCTIONAL_PATH_AGREEMENT"
+        }
+      },
+      "witness": "çekilişte açıklanan ikramiye",
+      "preserved": false,
+      "accepted": false
+    },
+    {
+      "name": "Kabardiya",
+      "role": "control",
+      "document": "wiki:d04707755b8674bf4f0deecc0540ab777362b24c4251dd95ba2bc14217ed8ac9",
+      "sentence": "4638355",
+      "source": "tr-wikipedia-001.conllu.xz / 4638355",
+      "text": "[Kaynak metin yerel arşivde]",
+      "following": "Jineps, Eylül 2006, ek-1,s.",
+      "raw": "çekilişine",
+      "gold": "[\"çek\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"VN_IS\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+      "ids": [
+        141065,
+        222991,
+        223157,
+        224055,
+        223494
+      ],
+      "baseline": {
+        "key": "[\"çek\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"VN_IS\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          141065,
+          222991,
+          223157,
+          224055,
+          223494
+        ],
+        "route": "MORPH",
+        "emitted": [
+          141065,
+          222991,
+          223157,
+          224055,
+          223494
+        ]
+      },
+      "P185": {
+        "key": "[\"çek\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"VN_IS\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          141065,
+          222991,
+          223157,
+          224055,
+          223494
+        ],
+        "correct": true,
+        "ranking": [
+          {
+            "key": "[\"çek\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"VN_IS\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+            "local": 7.032939434051514,
+            "context": 1.0899734497070312,
+            "total": 8.122912406921387
+          },
+          {
+            "key": "[\"çekil\",\"VERB\",[[\"VN_IS\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+            "local": 3.2351317405700684,
+            "context": 1.6019940376281738,
+            "total": 4.837125778198242
+          },
+          {
+            "key": "[\"çekiliş\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+            "local": 3.014535903930664,
+            "context": 1.5938091278076172,
+            "total": 4.608345031738281
+          },
+          {
+            "key": "[\"çek\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"VN_IS\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+            "local": 0.5744576454162598,
+            "context": -1.1128149032592773,
+            "total": -0.5383572578430176
+          },
+          {
+            "key": "[\"çekil\",\"VERB\",[[\"VN_IS\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+            "local": -3.2776196002960205,
+            "context": -0.6007943749427795,
+            "total": -3.878413677215576
+          },
+          {
+            "key": "[\"çekiliş\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+            "local": -3.7724902629852295,
+            "context": -0.6089792847633362,
+            "total": -4.381469249725342
+          }
+        ],
+        "route": "MORPH",
+        "emitted": [
+          141065,
+          222991,
+          223157,
+          224055,
+          223494
+        ],
+        "reason": "P181_PAIRED_ACCEPT",
+        "admission": {
+          "accepted": true,
+          "reason": "P181_PAIRED_ACCEPT",
+          "risk_score": 0.9255742818378896,
+          "calibrated_probability": null,
+          "threshold": 0.8818396283964888
+        }
+      },
+      "P227": {
+        "key": "[\"çek\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"VN_IS\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          141065,
+          222991,
+          223157,
+          224055,
+          223494
+        ],
+        "correct": true,
+        "ranking": [
+          {
+            "key": "[\"çek\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"VN_IS\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+            "local": 7.032939434051514,
+            "context": 1.0899734497070312,
+            "total": 8.122912406921387
+          },
+          {
+            "key": "[\"çekil\",\"VERB\",[[\"VN_IS\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+            "local": 3.2351317405700684,
+            "context": 1.6019940376281738,
+            "total": 4.837125778198242
+          },
+          {
+            "key": "[\"çekiliş\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+            "local": 3.014535903930664,
+            "context": 1.5938091278076172,
+            "total": 4.608345031738281
+          },
+          {
+            "key": "[\"çek\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"VN_IS\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+            "local": 0.5744576454162598,
+            "context": -1.1128149032592773,
+            "total": -0.5383572578430176
+          },
+          {
+            "key": "[\"çekil\",\"VERB\",[[\"VN_IS\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+            "local": -3.2776196002960205,
+            "context": -0.6007943749427795,
+            "total": -3.878413677215576
+          },
+          {
+            "key": "[\"çekiliş\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+            "local": -3.7724902629852295,
+            "context": -0.6089792847633362,
+            "total": -4.381469249725342
+          }
+        ],
+        "route": "MORPH",
+        "emitted": [
+          141065,
+          222991,
+          223157,
+          224055,
+          223494
+        ],
+        "reason": "P181_PAIRED_ACCEPT",
+        "admission": {
+          "accepted": true,
+          "reason": "P181_PAIRED_ACCEPT",
+          "risk_score": 0.9255742818378896,
+          "calibrated_probability": null,
+          "threshold": 0.8818396283964888
+        }
+      },
+      "witness": null,
+      "preserved": true,
+      "accepted": true
+    },
+    {
+      "name": "Kütüphane",
+      "role": "control",
+      "document": "3.288",
+      "sentence": "3.288.23",
+      "source": "trmor2018.train / 465861",
+      "text": "[Kaynak metin yerel arşivde]",
+      "following": "Kadın Kütüphanesi'nde bundan böyle kadınlar için seminerler , paneller düzenliyeceğiz \" diyor Bekir Ödemiş .",
+      "raw": "açılışı",
+      "gold": "[\"aç\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"VN_IS\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+      "ids": [
+        41233,
+        222990,
+        223156,
+        224054
+      ],
+      "baseline": {
+        "key": "[\"aç\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"VN_IS\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          41233,
+          222990,
+          223156,
+          224054
+        ],
+        "route": "MORPH",
+        "emitted": [
+          41233,
+          222990,
+          223156,
+          224054
+        ]
+      },
+      "P185": {
+        "key": "[\"aç\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"VN_IS\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          41233,
+          222990,
+          223156,
+          224054
+        ],
+        "correct": true,
+        "ranking": [
+          {
+            "key": "[\"aç\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"VN_IS\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+            "local": 5.599836826324463,
+            "context": 4.8465189933776855,
+            "total": 10.446353912353516
+          },
+          {
+            "key": "[\"aç\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"VN_IS\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "local": 0.9518840312957764,
+            "context": 1.4631667137145996,
+            "total": 2.4150500297546387
+          }
+        ],
+        "route": "MORPH",
+        "emitted": [
+          41233,
+          222990,
+          223156,
+          224054
+        ],
+        "reason": "P181_PAIRED_ACCEPT",
+        "admission": {
+          "accepted": true,
+          "reason": "P181_PAIRED_ACCEPT",
+          "risk_score": 0.9969991274747092,
+          "calibrated_probability": null,
+          "threshold": 0.8818396283964888
+        }
+      },
+      "P227": {
+        "key": "[\"aç\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"VN_IS\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          41233,
+          222990,
+          223156,
+          224054
+        ],
+        "correct": true,
+        "ranking": [
+          {
+            "key": "[\"aç\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"VN_IS\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+            "local": 5.599836826324463,
+            "context": 4.8465189933776855,
+            "total": 10.446353912353516
+          },
+          {
+            "key": "[\"aç\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"VN_IS\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "local": 0.9518840312957764,
+            "context": 1.4631667137145996,
+            "total": 2.4150500297546387
+          }
+        ],
+        "route": "MORPH",
+        "emitted": [
+          41233,
+          222990,
+          223156,
+          224054
+        ],
+        "reason": "P181_PAIRED_ACCEPT",
+        "admission": {
+          "accepted": true,
+          "reason": "P181_PAIRED_ACCEPT",
+          "risk_score": 0.9969991274747092,
+          "calibrated_probability": null,
+          "threshold": 0.8818396283964888
+        }
+      },
+      "witness": null,
+      "preserved": true,
+      "accepted": true
+    }
+  ]
+}

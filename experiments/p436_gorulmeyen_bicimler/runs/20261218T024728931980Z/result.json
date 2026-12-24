@@ -1,0 +1,1447 @@
+{
+  "phase": "P436",
+  "training_applied": false,
+  "calibration_applied": false,
+  "applied": false,
+  "independent_evaluation": false,
+  "agent_draft": true,
+  "checks": [
+    "Türkçe I",
+    "NFC",
+    "yüzey exact",
+    "yüzey folded",
+    "yüzey unit",
+    "yüzey authored",
+    "yüzey new",
+    "Yol",
+    "Yeni desen",
+    "Yeni kök",
+    "Kökten bağımsız desen",
+    "Aynı kök başka tür",
+    "Sözlük türü",
+    "Sözlük",
+    "Yakın komşu",
+    "Uzak sınır",
+    "Sol komşu",
+    "Belge dışlama",
+    "Kök ayrı yol ayrı",
+    "Eksik aday"
+  ],
+  "groups": {
+    "all": {
+      "n": 32385,
+      "valid": 31231,
+      "forms": 12371,
+      "roots": 4347,
+      "documents": 51,
+      "unique": 31194,
+      "present": 29692,
+      "matched_roots": 30072,
+      "matched_typed": 29333,
+      "status": {
+        "multiple": 20904,
+        "unique": 8788,
+        "empty": 535,
+        "pos_gap": 511,
+        "no_label": 81,
+        "root_gap": 389,
+        "non_morph": 858,
+        "split": 144,
+        "path_gap": 104,
+        "boundary": 39,
+        "unsupported": 32
+      },
+      "choice": {
+        "match": 28946,
+        "absent": 1539,
+        "different": 746,
+        "outside": 1154
+      },
+      "lexicon": {
+        "typed": 29977,
+        "missing": 667,
+        "other_pos": 587
+      },
+      "types": {
+        "PRON": 966,
+        "ADP": 965,
+        "ADJ": 2278,
+        "VERB": 6740,
+        "CONJ": 1537,
+        "NOUN": 13619,
+        "DET": 1436,
+        "PROPN": 2000,
+        "NUM": 391,
+        "PART": 72,
+        "ADV": 1190,
+        "INTJ": 34,
+        "DUP": 3
+      },
+      "novelty": {
+        "known_path": 25394,
+        "known_pattern": 4119,
+        "new_pattern": 154,
+        "new_root": 1459,
+        "new_pos": 105
+      }
+    },
+    "new": {
+      "n": 6024,
+      "valid": 5733,
+      "forms": 4661,
+      "roots": 2655,
+      "documents": 51,
+      "unique": 5729,
+      "present": 4966,
+      "matched_roots": 5022,
+      "matched_typed": 4779,
+      "status": {
+        "unique": 1499,
+        "multiple": 3467,
+        "empty": 392,
+        "no_label": 63,
+        "pos_gap": 170,
+        "root_gap": 177,
+        "non_morph": 90,
+        "path_gap": 28,
+        "split": 90,
+        "boundary": 35,
+        "unsupported": 13
+      },
+      "choice": {
+        "match": 4620,
+        "absent": 767,
+        "different": 346,
+        "outside": 291
+      },
+      "lexicon": {
+        "typed": 5098,
+        "missing": 430,
+        "other_pos": 205
+      },
+      "types": {
+        "VERB": 1640,
+        "NOUN": 2989,
+        "PROPN": 818,
+        "ADJ": 238,
+        "ADV": 10,
+        "ADP": 5,
+        "INTJ": 5,
+        "NUM": 7,
+        "PRON": 20,
+        "DUP": 1
+      },
+      "novelty": {
+        "known_pattern": 3997,
+        "new_pattern": 148,
+        "new_root": 1445,
+        "new_pos": 85,
+        "known_path": 58
+      }
+    },
+    "seen": {
+      "n": 26361,
+      "valid": 25498,
+      "forms": 7710,
+      "roots": 2847,
+      "documents": 51,
+      "unique": 25465,
+      "present": 24726,
+      "matched_roots": 25050,
+      "matched_typed": 24554,
+      "status": {
+        "multiple": 17437,
+        "unique": 7289,
+        "empty": 143,
+        "pos_gap": 341,
+        "root_gap": 212,
+        "non_morph": 768,
+        "split": 54,
+        "path_gap": 76,
+        "no_label": 18,
+        "boundary": 4,
+        "unsupported": 19
+      },
+      "choice": {
+        "match": 24326,
+        "absent": 772,
+        "different": 400,
+        "outside": 863
+      },
+      "lexicon": {
+        "typed": 24879,
+        "missing": 237,
+        "other_pos": 382
+      },
+      "types": {
+        "PRON": 946,
+        "ADP": 960,
+        "ADJ": 2040,
+        "CONJ": 1537,
+        "NOUN": 10630,
+        "VERB": 5100,
+        "DET": 1436,
+        "PROPN": 1182,
+        "NUM": 384,
+        "PART": 72,
+        "ADV": 1180,
+        "INTJ": 29,
+        "DUP": 2
+      },
+      "novelty": {
+        "known_path": 25336,
+        "known_pattern": 122,
+        "new_pos": 20,
+        "new_root": 14,
+        "new_pattern": 6
+      }
+    },
+    "no_overlap": {
+      "n": 6024,
+      "valid": 5733,
+      "forms": 4661,
+      "roots": 2655,
+      "documents": 51,
+      "unique": 5729,
+      "present": 4966,
+      "matched_roots": 5022,
+      "matched_typed": 4779,
+      "status": {
+        "unique": 1499,
+        "multiple": 3467,
+        "empty": 392,
+        "no_label": 63,
+        "pos_gap": 170,
+        "root_gap": 177,
+        "non_morph": 90,
+        "path_gap": 28,
+        "split": 90,
+        "boundary": 35,
+        "unsupported": 13
+      },
+      "choice": {
+        "match": 4620,
+        "absent": 767,
+        "different": 346,
+        "outside": 291
+      },
+      "lexicon": {
+        "typed": 5098,
+        "missing": 430,
+        "other_pos": 205
+      },
+      "types": {
+        "VERB": 1640,
+        "NOUN": 2989,
+        "PROPN": 818,
+        "ADJ": 238,
+        "ADV": 10,
+        "ADP": 5,
+        "INTJ": 5,
+        "NUM": 7,
+        "PRON": 20,
+        "DUP": 1
+      },
+      "novelty": {
+        "known_pattern": 3997,
+        "new_pattern": 148,
+        "new_root": 1445,
+        "new_pos": 85,
+        "known_path": 58
+      }
+    },
+    "non_proper": {
+      "n": 4915,
+      "valid": 4915,
+      "forms": 4102,
+      "roots": 2262,
+      "documents": 51,
+      "unique": 4912,
+      "present": 4331,
+      "matched_roots": 4389,
+      "matched_typed": 4187,
+      "status": {
+        "unique": 1133,
+        "multiple": 3198,
+        "empty": 283,
+        "pos_gap": 162,
+        "root_gap": 116,
+        "path_gap": 23
+      },
+      "choice": {
+        "match": 4041,
+        "absent": 584,
+        "different": 290
+      },
+      "lexicon": {
+        "typed": 4429,
+        "missing": 284,
+        "other_pos": 202
+      },
+      "types": {
+        "VERB": 1640,
+        "NOUN": 2989,
+        "ADJ": 238,
+        "ADV": 10,
+        "ADP": 5,
+        "INTJ": 5,
+        "NUM": 7,
+        "PRON": 20,
+        "DUP": 1
+      },
+      "novelty": {
+        "known_pattern": 3791,
+        "new_pattern": 147,
+        "new_root": 929,
+        "new_pos": 14,
+        "known_path": 34
+      }
+    },
+    "no_feature": {
+      "n": 6085,
+      "valid": 5738,
+      "forms": 4665,
+      "roots": 2657,
+      "documents": 51,
+      "unique": 5734,
+      "present": 4971,
+      "matched_roots": 5027,
+      "matched_typed": 4784,
+      "status": {
+        "unique": 1504,
+        "multiple": 3467,
+        "empty": 392,
+        "no_label": 63,
+        "pos_gap": 170,
+        "root_gap": 177,
+        "non_morph": 92,
+        "split": 144,
+        "path_gap": 28,
+        "boundary": 35,
+        "unsupported": 13
+      },
+      "choice": {
+        "match": 4625,
+        "absent": 767,
+        "different": 346,
+        "outside": 347
+      },
+      "lexicon": {
+        "typed": 5103,
+        "missing": 430,
+        "other_pos": 205
+      },
+      "types": {
+        "VERB": 1642,
+        "NOUN": 2990,
+        "PROPN": 820,
+        "ADJ": 238,
+        "ADV": 10,
+        "ADP": 5,
+        "INTJ": 5,
+        "NUM": 7,
+        "PRON": 20,
+        "DUP": 1
+      },
+      "novelty": {
+        "known_pattern": 3997,
+        "new_pattern": 148,
+        "new_root": 1445,
+        "new_pos": 85,
+        "known_path": 63
+      }
+    },
+    "no_positive": {
+      "n": 12278,
+      "valid": 12278,
+      "forms": 6882,
+      "roots": 3418,
+      "documents": 51,
+      "unique": 12267,
+      "present": 10789,
+      "matched_roots": 11215,
+      "matched_typed": 10644,
+      "status": {
+        "unique": 7212,
+        "multiple": 3577,
+        "empty": 534,
+        "pos_gap": 501,
+        "root_gap": 353,
+        "path_gap": 101
+      },
+      "choice": {
+        "match": 10440,
+        "absent": 1489,
+        "different": 349
+      },
+      "lexicon": {
+        "typed": 11064,
+        "missing": 631,
+        "other_pos": 583
+      },
+      "types": {
+        "VERB": 3168,
+        "CONJ": 965,
+        "NOUN": 5270,
+        "PROPN": 1549,
+        "PART": 36,
+        "ADJ": 442,
+        "PRON": 169,
+        "ADV": 163,
+        "NUM": 300,
+        "ADP": 179,
+        "INTJ": 22,
+        "DUP": 3,
+        "DET": 12
+      },
+      "novelty": {
+        "known_pattern": 4011,
+        "known_path": 6579,
+        "new_pattern": 149,
+        "new_root": 1447,
+        "new_pos": 92
+      }
+    },
+    "new_positive_root": {
+      "n": 1829,
+      "valid": 1829,
+      "forms": 1308,
+      "roots": 1073,
+      "documents": 51,
+      "unique": 1826,
+      "present": 1161,
+      "matched_roots": 1299,
+      "matched_typed": 1114,
+      "status": {
+        "empty": 351,
+        "unique": 578,
+        "multiple": 583,
+        "pos_gap": 154,
+        "root_gap": 153,
+        "path_gap": 10
+      },
+      "choice": {
+        "absent": 668,
+        "match": 1081,
+        "different": 80
+      },
+      "lexicon": {
+        "missing": 430,
+        "typed": 1212,
+        "other_pos": 187
+      },
+      "types": {
+        "NOUN": 1072,
+        "PROPN": 616,
+        "VERB": 47,
+        "ADJ": 77,
+        "ADV": 8,
+        "ADP": 1,
+        "INTJ": 5,
+        "NUM": 2,
+        "DUP": 1
+      },
+      "novelty": {
+        "new_root": 1445,
+        "known_pattern": 355,
+        "new_pos": 22,
+        "new_pattern": 3,
+        "known_path": 4
+      }
+    },
+    "new_pool_root": {
+      "n": 1754,
+      "valid": 1754,
+      "forms": 1255,
+      "roots": 1036,
+      "documents": 51,
+      "unique": 1751,
+      "present": 1099,
+      "matched_roots": 1235,
+      "matched_typed": 1061,
+      "status": {
+        "empty": 351,
+        "unique": 552,
+        "multiple": 547,
+        "pos_gap": 142,
+        "root_gap": 152,
+        "path_gap": 10
+      },
+      "choice": {
+        "absent": 655,
+        "match": 1029,
+        "different": 70
+      },
+      "lexicon": {
+        "missing": 430,
+        "typed": 1147,
+        "other_pos": 177
+      },
+      "types": {
+        "NOUN": 1016,
+        "PROPN": 604,
+        "VERB": 43,
+        "ADJ": 74,
+        "ADV": 8,
+        "ADP": 1,
+        "INTJ": 5,
+        "NUM": 2,
+        "DUP": 1
+      },
+      "novelty": {
+        "new_root": 1421,
+        "known_pattern": 310,
+        "new_pos": 16,
+        "new_pattern": 3,
+        "known_path": 4
+      }
+    },
+    "new_pool_path": {
+      "n": 5710,
+      "valid": 5710,
+      "forms": 4640,
+      "roots": 2647,
+      "documents": 51,
+      "unique": 5706,
+      "present": 4963,
+      "matched_roots": 5015,
+      "matched_typed": 4772,
+      "status": {
+        "unique": 1499,
+        "multiple": 3464,
+        "empty": 382,
+        "pos_gap": 170,
+        "root_gap": 171,
+        "path_gap": 24
+      },
+      "choice": {
+        "match": 4617,
+        "absent": 747,
+        "different": 346
+      },
+      "lexicon": {
+        "typed": 5075,
+        "missing": 430,
+        "other_pos": 205
+      },
+      "types": {
+        "VERB": 1634,
+        "NOUN": 2981,
+        "PROPN": 818,
+        "ADJ": 236,
+        "ADV": 8,
+        "ADP": 5,
+        "INTJ": 5,
+        "NUM": 7,
+        "PRON": 15,
+        "DUP": 1
+      },
+      "novelty": {
+        "known_pattern": 3994,
+        "new_pattern": 148,
+        "new_root": 1445,
+        "new_pos": 85,
+        "known_path": 38
+      }
+    },
+    "new_root": {
+      "n": 1445,
+      "valid": 1445,
+      "forms": 1018,
+      "roots": 878,
+      "documents": 51,
+      "unique": 1442,
+      "present": 860,
+      "matched_roots": 991,
+      "matched_typed": 819,
+      "status": {
+        "empty": 326,
+        "unique": 462,
+        "multiple": 398,
+        "pos_gap": 137,
+        "root_gap": 115,
+        "path_gap": 7
+      },
+      "choice": {
+        "absent": 585,
+        "match": 797,
+        "different": 63
+      },
+      "lexicon": {
+        "missing": 383,
+        "typed": 896,
+        "other_pos": 166
+      },
+      "types": {
+        "NOUN": 825,
+        "PROPN": 516,
+        "ADJ": 63,
+        "ADV": 8,
+        "VERB": 28,
+        "INTJ": 4,
+        "DUP": 1
+      },
+      "novelty": {
+        "new_root": 1445
+      }
+    },
+    "new_pos": {
+      "n": 85,
+      "valid": 85,
+      "forms": 67,
+      "roots": 58,
+      "documents": 27,
+      "unique": 85,
+      "present": 71,
+      "matched_roots": 70,
+      "matched_typed": 64,
+      "status": {
+        "multiple": 45,
+        "empty": 10,
+        "unique": 26,
+        "root_gap": 3,
+        "pos_gap": 1
+      },
+      "choice": {
+        "match": 58,
+        "absent": 14,
+        "different": 13
+      },
+      "lexicon": {
+        "typed": 73,
+        "missing": 8,
+        "other_pos": 4
+      },
+      "types": {
+        "PROPN": 71,
+        "ADJ": 4,
+        "NOUN": 9,
+        "VERB": 1
+      },
+      "novelty": {
+        "new_pos": 85
+      }
+    },
+    "known_path": {
+      "n": 58,
+      "valid": 58,
+      "forms": 34,
+      "roots": 28,
+      "documents": 20,
+      "unique": 58,
+      "present": 30,
+      "matched_roots": 34,
+      "matched_typed": 34,
+      "status": {
+        "root_gap": 7,
+        "multiple": 20,
+        "empty": 17,
+        "path_gap": 4,
+        "unique": 10
+      },
+      "choice": {
+        "absent": 28,
+        "match": 30
+      },
+      "lexicon": {
+        "typed": 56,
+        "other_pos": 2
+      },
+      "types": {
+        "VERB": 7,
+        "NOUN": 17,
+        "PROPN": 24,
+        "PRON": 4,
+        "ADV": 2,
+        "ADJ": 3,
+        "INTJ": 1
+      },
+      "novelty": {
+        "known_path": 58
+      }
+    },
+    "known_pattern": {
+      "n": 3997,
+      "valid": 3997,
+      "forms": 3402,
+      "roots": 1711,
+      "documents": 51,
+      "unique": 3996,
+      "present": 3872,
+      "matched_roots": 3804,
+      "matched_typed": 3747,
+      "status": {
+        "unique": 991,
+        "multiple": 2881,
+        "empty": 39,
+        "root_gap": 45,
+        "pos_gap": 27,
+        "path_gap": 14
+      },
+      "choice": {
+        "match": 3631,
+        "different": 241,
+        "absent": 125
+      },
+      "lexicon": {
+        "typed": 3927,
+        "missing": 37,
+        "other_pos": 33
+      },
+      "types": {
+        "VERB": 1518,
+        "NOUN": 2102,
+        "ADJ": 151,
+        "PROPN": 206,
+        "ADP": 2,
+        "NUM": 5,
+        "PRON": 13
+      },
+      "novelty": {
+        "known_pattern": 3997
+      }
+    },
+    "new_pattern": {
+      "n": 148,
+      "valid": 148,
+      "forms": 142,
+      "roots": 109,
+      "documents": 43,
+      "unique": 148,
+      "present": 133,
+      "matched_roots": 123,
+      "matched_typed": 115,
+      "status": {
+        "multiple": 123,
+        "unique": 10,
+        "path_gap": 3,
+        "pos_gap": 5,
+        "root_gap": 7
+      },
+      "choice": {
+        "match": 104,
+        "different": 29,
+        "absent": 15
+      },
+      "lexicon": {
+        "typed": 146,
+        "missing": 2
+      },
+      "types": {
+        "VERB": 86,
+        "NOUN": 36,
+        "ADP": 3,
+        "ADJ": 17,
+        "NUM": 2,
+        "PRON": 3,
+        "PROPN": 1
+      },
+      "novelty": {
+        "new_pattern": 148
+      }
+    },
+    "registry_missing": {
+      "n": 430,
+      "valid": 430,
+      "forms": 338,
+      "roots": 305,
+      "documents": 46,
+      "unique": 429,
+      "present": 0,
+      "matched_roots": 0,
+      "matched_typed": 0,
+      "status": {
+        "empty": 291,
+        "root_gap": 139
+      },
+      "choice": {
+        "absent": 430
+      },
+      "lexicon": {
+        "missing": 430
+      },
+      "types": {
+        "NOUN": 274,
+        "PROPN": 146,
+        "ADJ": 10
+      },
+      "novelty": {
+        "new_root": 383,
+        "new_pos": 8,
+        "known_pattern": 37,
+        "new_pattern": 2
+      }
+    },
+    "root_missing": {
+      "n": 383,
+      "valid": 383,
+      "forms": 297,
+      "roots": 273,
+      "documents": 46,
+      "unique": 382,
+      "present": 0,
+      "matched_roots": 0,
+      "matched_typed": 0,
+      "status": {
+        "empty": 276,
+        "root_gap": 107
+      },
+      "choice": {
+        "absent": 383
+      },
+      "lexicon": {
+        "missing": 383
+      },
+      "types": {
+        "NOUN": 242,
+        "PROPN": 134,
+        "ADJ": 7
+      },
+      "novelty": {
+        "new_root": 383
+      }
+    },
+    "registry_other_pos": {
+      "n": 205,
+      "valid": 205,
+      "forms": 132,
+      "roots": 118,
+      "documents": 39,
+      "unique": 205,
+      "present": 0,
+      "matched_roots": 148,
+      "matched_typed": 0,
+      "status": {
+        "pos_gap": 154,
+        "root_gap": 5,
+        "empty": 46
+      },
+      "choice": {
+        "absent": 205
+      },
+      "lexicon": {
+        "other_pos": 205
+      },
+      "types": {
+        "ADJ": 32,
+        "NOUN": 168,
+        "PROPN": 3,
+        "NUM": 1,
+        "DUP": 1
+      },
+      "novelty": {
+        "new_root": 166,
+        "known_pattern": 33,
+        "new_pos": 4,
+        "known_path": 2
+      }
+    },
+    "root_other_pos": {
+      "n": 166,
+      "valid": 166,
+      "forms": 99,
+      "roots": 89,
+      "documents": 37,
+      "unique": 166,
+      "present": 0,
+      "matched_roots": 128,
+      "matched_typed": 0,
+      "status": {
+        "pos_gap": 130,
+        "empty": 35,
+        "root_gap": 1
+      },
+      "choice": {
+        "absent": 166
+      },
+      "lexicon": {
+        "other_pos": 166
+      },
+      "types": {
+        "ADJ": 23,
+        "NOUN": 140,
+        "PROPN": 2,
+        "DUP": 1
+      },
+      "novelty": {
+        "new_root": 166
+      }
+    },
+    "registry_typed": {
+      "n": 5098,
+      "valid": 5098,
+      "forms": 4192,
+      "roots": 2242,
+      "documents": 51,
+      "unique": 5095,
+      "present": 4966,
+      "matched_roots": 4874,
+      "matched_typed": 4779,
+      "status": {
+        "unique": 1499,
+        "multiple": 3467,
+        "empty": 55,
+        "path_gap": 28,
+        "root_gap": 33,
+        "pos_gap": 16
+      },
+      "choice": {
+        "match": 4620,
+        "different": 346,
+        "absent": 132
+      },
+      "lexicon": {
+        "typed": 5098
+      },
+      "types": {
+        "VERB": 1640,
+        "NOUN": 2547,
+        "PROPN": 669,
+        "ADJ": 196,
+        "ADV": 10,
+        "ADP": 5,
+        "INTJ": 5,
+        "NUM": 6,
+        "PRON": 20
+      },
+      "novelty": {
+        "known_pattern": 3927,
+        "new_pattern": 146,
+        "new_pos": 73,
+        "new_root": 896,
+        "known_path": 56
+      }
+    },
+    "root_typed": {
+      "n": 896,
+      "valid": 896,
+      "forms": 623,
+      "roots": 521,
+      "documents": 51,
+      "unique": 894,
+      "present": 860,
+      "matched_roots": 863,
+      "matched_typed": 819,
+      "status": {
+        "unique": 462,
+        "multiple": 398,
+        "empty": 15,
+        "root_gap": 7,
+        "path_gap": 7,
+        "pos_gap": 7
+      },
+      "choice": {
+        "match": 797,
+        "absent": 36,
+        "different": 63
+      },
+      "lexicon": {
+        "typed": 896
+      },
+      "types": {
+        "PROPN": 380,
+        "NOUN": 443,
+        "ADV": 8,
+        "VERB": 28,
+        "ADJ": 33,
+        "INTJ": 4
+      },
+      "novelty": {
+        "new_root": 896
+      }
+    },
+    "role_fit": {
+      "n": 1921,
+      "valid": 1828,
+      "forms": 1463,
+      "roots": 1023,
+      "documents": 17,
+      "unique": 1826,
+      "present": 1564,
+      "matched_roots": 1574,
+      "matched_typed": 1497,
+      "status": {
+        "multiple": 1111,
+        "unique": 453,
+        "empty": 143,
+        "pos_gap": 55,
+        "root_gap": 57,
+        "no_label": 16,
+        "non_morph": 41,
+        "split": 32,
+        "boundary": 2,
+        "path_gap": 9,
+        "unsupported": 2
+      },
+      "choice": {
+        "match": 1449,
+        "absent": 264,
+        "different": 115,
+        "outside": 93
+      },
+      "lexicon": {
+        "typed": 1608,
+        "missing": 141,
+        "other_pos": 79
+      },
+      "types": {
+        "NOUN": 1032,
+        "VERB": 442,
+        "PROPN": 263,
+        "ADJ": 73,
+        "ADV": 4,
+        "PRON": 9,
+        "INTJ": 1,
+        "NUM": 2,
+        "DUP": 1,
+        "ADP": 1
+      },
+      "novelty": {
+        "known_pattern": 1248,
+        "new_pattern": 39,
+        "new_root": 503,
+        "new_pos": 23,
+        "known_path": 15
+      }
+    },
+    "role_threshold": {
+      "n": 2043,
+      "valid": 1912,
+      "forms": 1634,
+      "roots": 1147,
+      "documents": 17,
+      "unique": 1911,
+      "present": 1657,
+      "matched_roots": 1673,
+      "matched_typed": 1602,
+      "status": {
+        "unique": 511,
+        "root_gap": 69,
+        "multiple": 1146,
+        "non_morph": 38,
+        "empty": 119,
+        "pos_gap": 55,
+        "no_label": 35,
+        "split": 37,
+        "path_gap": 12,
+        "boundary": 17,
+        "unsupported": 4
+      },
+      "choice": {
+        "match": 1544,
+        "absent": 255,
+        "outside": 131,
+        "different": 113
+      },
+      "lexicon": {
+        "typed": 1714,
+        "missing": 137,
+        "other_pos": 61
+      },
+      "types": {
+        "NOUN": 985,
+        "VERB": 532,
+        "PROPN": 307,
+        "ADJ": 72,
+        "ADP": 1,
+        "ADV": 1,
+        "NUM": 3,
+        "PRON": 8,
+        "INTJ": 3
+      },
+      "novelty": {
+        "known_pattern": 1291,
+        "new_root": 521,
+        "new_pattern": 42,
+        "new_pos": 48,
+        "known_path": 10
+      }
+    },
+    "role_assessment": {
+      "n": 2060,
+      "valid": 1993,
+      "forms": 1689,
+      "roots": 1124,
+      "documents": 17,
+      "unique": 1992,
+      "present": 1745,
+      "matched_roots": 1775,
+      "matched_typed": 1680,
+      "status": {
+        "unique": 535,
+        "multiple": 1210,
+        "empty": 130,
+        "no_label": 12,
+        "pos_gap": 60,
+        "root_gap": 51,
+        "non_morph": 11,
+        "path_gap": 7,
+        "split": 21,
+        "unsupported": 7,
+        "boundary": 16
+      },
+      "choice": {
+        "match": 1627,
+        "absent": 248,
+        "different": 118,
+        "outside": 67
+      },
+      "lexicon": {
+        "typed": 1776,
+        "missing": 152,
+        "other_pos": 65
+      },
+      "types": {
+        "VERB": 666,
+        "NOUN": 972,
+        "PROPN": 248,
+        "ADJ": 93,
+        "ADV": 5,
+        "ADP": 3,
+        "INTJ": 1,
+        "NUM": 2,
+        "PRON": 3
+      },
+      "novelty": {
+        "known_pattern": 1458,
+        "new_pattern": 67,
+        "new_root": 421,
+        "new_pos": 14,
+        "known_path": 33
+      }
+    },
+    "typed_new_root_pattern": {
+      "n": 895,
+      "valid": 895,
+      "forms": 622,
+      "roots": 520,
+      "documents": 51,
+      "unique": 893,
+      "present": 859,
+      "matched_roots": 862,
+      "matched_typed": 818,
+      "status": {
+        "unique": 462,
+        "multiple": 397,
+        "empty": 15,
+        "root_gap": 7,
+        "path_gap": 7,
+        "pos_gap": 7
+      },
+      "choice": {
+        "match": 796,
+        "absent": 36,
+        "different": 63
+      },
+      "lexicon": {
+        "typed": 895
+      },
+      "types": {
+        "PROPN": 380,
+        "NOUN": 442,
+        "ADV": 8,
+        "VERB": 28,
+        "ADJ": 33,
+        "INTJ": 4
+      },
+      "novelty": {
+        "new_root": 895
+      }
+    },
+    "typed_new_root_new_pattern": {
+      "n": 1,
+      "valid": 1,
+      "forms": 1,
+      "roots": 1,
+      "documents": 1,
+      "unique": 1,
+      "present": 1,
+      "matched_roots": 1,
+      "matched_typed": 1,
+      "status": {
+        "multiple": 1
+      },
+      "choice": {
+        "match": 1
+      },
+      "lexicon": {
+        "typed": 1
+      },
+      "types": {
+        "NOUN": 1
+      },
+      "novelty": {
+        "new_root": 1
+      }
+    },
+    "new_root_with_suffix": {
+      "n": 551,
+      "valid": 551,
+      "forms": 470,
+      "roots": 404,
+      "documents": 49,
+      "unique": 551,
+      "present": 334,
+      "matched_roots": 345,
+      "matched_typed": 337,
+      "status": {
+        "empty": 164,
+        "unique": 118,
+        "multiple": 216,
+        "root_gap": 39,
+        "pos_gap": 8,
+        "path_gap": 6
+      },
+      "choice": {
+        "absent": 217,
+        "match": 315,
+        "different": 19
+      },
+      "lexicon": {
+        "missing": 172,
+        "typed": 351,
+        "other_pos": 28
+      },
+      "types": {
+        "PROPN": 181,
+        "NOUN": 330,
+        "VERB": 28,
+        "ADJ": 12
+      },
+      "novelty": {
+        "new_root": 551
+      }
+    },
+    "new_root_non_proper": {
+      "n": 929,
+      "valid": 929,
+      "forms": 688,
+      "roots": 618,
+      "documents": 51,
+      "unique": 927,
+      "present": 502,
+      "matched_roots": 631,
+      "matched_typed": 498,
+      "status": {
+        "empty": 237,
+        "unique": 234,
+        "multiple": 268,
+        "pos_gap": 129,
+        "root_gap": 56,
+        "path_gap": 5
+      },
+      "choice": {
+        "absent": 427,
+        "match": 477,
+        "different": 25
+      },
+      "lexicon": {
+        "missing": 249,
+        "typed": 516,
+        "other_pos": 164
+      },
+      "types": {
+        "NOUN": 825,
+        "ADJ": 63,
+        "ADV": 8,
+        "VERB": 28,
+        "INTJ": 4,
+        "DUP": 1
+      },
+      "novelty": {
+        "new_root": 929
+      }
+    },
+    "new_pool_root_typed": {
+      "n": 1147,
+      "valid": 1147,
+      "forms": 809,
+      "roots": 638,
+      "documents": 51,
+      "unique": 1145,
+      "present": 1099,
+      "matched_roots": 1101,
+      "matched_typed": 1061,
+      "status": {
+        "unique": 552,
+        "multiple": 547,
+        "empty": 22,
+        "path_gap": 10,
+        "root_gap": 11,
+        "pos_gap": 5
+      },
+      "choice": {
+        "match": 1029,
+        "absent": 48,
+        "different": 70
+      },
+      "lexicon": {
+        "typed": 1147
+      },
+      "types": {
+        "VERB": 43,
+        "PROPN": 456,
+        "NOUN": 597,
+        "ADV": 8,
+        "ADJ": 36,
+        "ADP": 1,
+        "INTJ": 5,
+        "NUM": 1
+      },
+      "novelty": {
+        "known_pattern": 264,
+        "new_root": 873,
+        "new_pos": 5,
+        "known_path": 4,
+        "new_pattern": 1
+      }
+    }
+  },
+  "surface": {
+    "exact": 25528,
+    "new": 6024,
+    "folded": 832,
+    "unit": 1
+  },
+  "roles": {
+    "assessment": {
+      "sentences": 854,
+      "documents": 17,
+      "words": 10805
+    },
+    "fit": {
+      "sentences": 834,
+      "documents": 17,
+      "words": 10447
+    },
+    "ranker_fit": {
+      "sentences": 24847,
+      "documents": 220,
+      "words": 273943
+    },
+    "threshold": {
+      "sentences": 966,
+      "documents": 17,
+      "words": 11133
+    }
+  },
+  "exclusions": {
+    "n": 11,
+    "old": [
+      "1f23b4e2f47e7c3cdfb4cade99d6e686d8e4bef00c669be6dfda036c7c16f90d",
+      "83de3daf569bae4f2c3d144f5b2b22a98c4f1aa90fb118262e578fd8c692a1f2",
+      "df5f68c0cc5773eb46df73c677adae7b66eb6ad0ea17025e54ac0591b77f0e25",
+      "e701bd8e8ab73723e12a958789c989d210881b18fe462522bbd4df0d5e22d0fc"
+    ],
+    "current": [
+      "5eca98a3d4bb92594e701bbea1f837757622d82a6a979ad5ae788b45c1238d66",
+      "92b539e3c87cd12bba0f7e10a06bb35a400ba78ba94b9138b81a05a285a554a5",
+      "93e074d45ec5ed7ac1b73511fc8f7ed6f702b4daf4dd06788354bbe3551f03df",
+      "d25feb7a83081226268cbf812e87002f8ac0eac6fb43cdcfa5c9eb3eb0ed6e97"
+    ]
+  },
+  "overlap_counts": {
+    "assessment+fit": {
+      "document": 0,
+      "signature": 0,
+      "old": 0,
+      "folded": 0
+    },
+    "assessment+ranker_fit": {
+      "document": 0,
+      "signature": 0,
+      "old": 0,
+      "folded": 0
+    },
+    "assessment+threshold": {
+      "document": 0,
+      "signature": 0,
+      "old": 0,
+      "folded": 0
+    },
+    "fit+ranker_fit": {
+      "document": 0,
+      "signature": 0,
+      "old": 0,
+      "folded": 0
+    },
+    "fit+threshold": {
+      "document": 0,
+      "signature": 0,
+      "old": 0,
+      "folded": 0
+    },
+    "ranker_fit+threshold": {
+      "document": 0,
+      "signature": 0,
+      "old": 0,
+      "folded": 0
+    }
+  },
+  "authored_hits": 0,
+  "control_counts": {
+    "main": 686,
+    "alerts": 2,
+    "overlap": 14,
+    "regression": 0,
+    "spelling": 0,
+    "no_native_path": 0
+  },
+  "totals": {
+    "tokens": 364498,
+    "sentences": 27512,
+    "supervised": 189155,
+    "excluded": 21,
+    "source_targets": 269104,
+    "proposals": 32385,
+    "authored": 576
+  },
+  "inventory": {
+    "entries": 118668,
+    "typed": 89403,
+    "lemmas": 63090,
+    "reference": {
+      "lemma": 11352,
+      "typed": 12518,
+      "paths": 53458,
+      "forms": 52441,
+      "shapes": 3343
+    },
+    "natural": {
+      "positive": {
+        "lemma": 6312,
+        "typed": 6983,
+        "paths": 36606,
+        "forms": 35566,
+        "shapes": 2874
+      },
+      "pool": {
+        "lemma": 7772,
+        "typed": 12173,
+        "paths": 198210,
+        "forms": 35566,
+        "shapes": 27263
+      },
+      "features": 53802
+    },
+    "positive": {
+      "lemma": 6313,
+      "typed": 6984,
+      "paths": 36679,
+      "forms": 35592,
+      "shapes": 2874
+    },
+    "pool": {
+      "lemma": 7773,
+      "typed": 12174,
+      "paths": 198274,
+      "forms": 35592,
+      "shapes": 27263
+    },
+    "features": 53830,
+    "exact": 60781,
+    "folded": 54251,
+    "observed": 54000,
+    "authored": 66
+  }
+}

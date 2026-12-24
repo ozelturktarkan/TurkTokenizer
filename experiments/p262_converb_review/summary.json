@@ -1,0 +1,95 @@
+{
+  "phase": "P262",
+  "agent_draft": true,
+  "archive_only": true,
+  "development_only": true,
+  "case_set": "P259 eligible EXACT_WORD, literal surface ending madan or meden, Turkish lowercase. Seen and unseen together.",
+  "mAdAn": {
+    "positions": 49,
+    "raws": 39,
+    "documents": 23,
+    "paired_positions": 44,
+    "outcomes": {
+      "multi_error": 4,
+      "multi_ok": 38,
+      "absent": 2,
+      "single": 5
+    },
+    "path_groups": {
+      "Z -> A": 4,
+      "A -> A": 34,
+      "Z -> Z": 5,
+      "N -> A": 1,
+      "N -> N": 5
+    },
+    "agent_buckets": {
+      "Z": {
+        "label": "Eylem gerçekleşmiyor veya koşul bildiriyor",
+        "positions": 26,
+        "selected": {
+          "A": 21,
+          "Z": 5
+        },
+        "archived": {
+          "multi_error": 2,
+          "multi_ok": 23,
+          "absent": 1
+        }
+      },
+      "T": {
+        "label": "Zaman sınırı, etiket açık",
+        "positions": 13,
+        "selected": {
+          "A": 13
+        },
+        "archived": {
+          "multi_ok": 11,
+          "multi_error": 2
+        }
+      },
+      "A": {
+        "label": "Ad veya adlaşma ve ayrılma",
+        "positions": 4,
+        "selected": {
+          "A": 4
+        },
+        "archived": {
+          "absent": 1,
+          "multi_ok": 3
+        }
+      },
+      "N": {
+        "label": "Doğrudan ad ve ayrılma",
+        "positions": 5,
+        "selected": {
+          "N": 5
+        },
+        "archived": {
+          "single": 5
+        }
+      },
+      "K": {
+        "label": "Kalıp, yorum açık",
+        "positions": 1,
+        "selected": {
+          "A": 1
+        },
+        "archived": {
+          "multi_ok": 1
+        }
+      }
+    }
+  },
+  "inca_dat": {
+    "p260_targets": 3,
+    "different_raws": 2,
+    "train_witnesses": 13,
+    "train_no_paths": 11,
+    "train_only_other": 2,
+    "inner_bare_controls": 5,
+    "diagnosis": "STATIC_CODE_AND_ARCHIVE",
+    "runtime_trace": false
+  },
+  "train_control_count": 32,
+  "scope_excludes_closed_test": true
+}

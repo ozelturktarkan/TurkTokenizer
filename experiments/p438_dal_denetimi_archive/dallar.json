@@ -1,0 +1,5614 @@
+{
+  "phase": "P438",
+  "archive_only": true,
+  "agent_draft": true,
+  "training_ready": false,
+  "independent_evaluation": false,
+  "training_applied": false,
+  "calibration_applied": false,
+  "production_changed": false,
+  "applied": false,
+  "sealed_test_used": false,
+  "experiment_started": false,
+  "reference_changes": 0,
+  "a1_contract_id": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "branches": [
+    {
+      "id": "K01.1",
+      "family": "K01",
+      "title": "Sözcük türü ve derece",
+      "interpretation": "Adı niteleyen sıfat",
+      "requires": [
+        "ad_basi_var",
+        "nitelik_ada_bagli"
+      ],
+      "match": {
+        "final": [
+          "ADJ"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "ad_basi_var",
+          "nitelik_ada_bagli"
+        ],
+        "S": []
+      },
+      "missing_after_BAC": [
+        "ad_basi_var",
+        "nitelik_ada_bagli"
+      ],
+      "missing_after_B": [
+        "ad_basi_var",
+        "nitelik_ada_bagli"
+      ],
+      "missing_after_BA": [
+        "ad_basi_var",
+        "nitelik_ada_bagli"
+      ],
+      "needs_semantics": false,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false,
+      "status": "open",
+      "decision": "Çözülmemiş",
+      "fully_verified": false,
+      "evidence_level": "Doğrudan dal izi saptanmadı",
+      "direct": null,
+      "observation": "P429 ve P433 niteleyici rakiplerini ayırdı. “İşinin ehli firmalarla” örneğinde öbeğin tamamı da niteleyici olabiliyor.",
+      "next_check": "Sıfatın bağlandığı adı yerel iyelik başından ve adlaşmış sıfattan ayır.",
+      "observable": [],
+      "unverified_conditions": [
+        "ad_basi_var",
+        "nitelik_ada_bagli"
+      ],
+      "conditions": [
+        {
+          "feature": "ad_basi_var",
+          "level": "Y",
+          "label": "Ad başı var",
+          "guard": "Bir adın varlığı, hedefin ona bağlı olduğunu göstermez.",
+          "evidence": "Sağdaki ad ve adlaşma adaylarını yan cümle sınırına kadar listele."
+        },
+        {
+          "feature": "nitelik_ada_bagli",
+          "level": "Y",
+          "label": "Nitelik bir ada bağlı",
+          "guard": "Aynı söz bir eylemi de niteleyebiliyorsa bağ açık kalır.",
+          "evidence": "Niteleyici ile ad başı arasında kapsam ve bağ uyumu ara."
+        }
+      ],
+      "family_contrast": "“Çok taciz ediyorlar”da birleşik yüklemin derecesiyle “çekmekten çok” karşılaştırmasını ayır.",
+      "family_cards": [
+        "D01",
+        "D09",
+        "D25",
+        "D84",
+        "D425"
+      ],
+      "reviews": {
+        "P429": "../p429_sag_bas/KOSU-INCELEMESI.md",
+        "P433": "../p433_niteleyici_obek/KOSU-INCELEMESI.md"
+      },
+      "branch_link": "../p417_baglam_isaretleri_archive/DALLAR.md#K01-1",
+      "family_link": "../p416_ortak_morfolojik_kurallar_archive/ARSIV.html#K01"
+    },
+    {
+      "id": "K01.2",
+      "family": "K01",
+      "title": "Sözcük türü ve derece",
+      "interpretation": "Derece zarfı",
+      "requires": [
+        "derecelenebilir_bas",
+        "derece_ozellik_veya_eylemde"
+      ],
+      "match": {
+        "final": [
+          "ADV"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "derece_ozellik_veya_eylemde"
+        ],
+        "S": [
+          "derecelenebilir_bas"
+        ]
+      },
+      "missing_after_BAC": [
+        "derece_ozellik_veya_eylemde",
+        "derecelenebilir_bas"
+      ],
+      "missing_after_B": [
+        "derecelenebilir_bas",
+        "derece_ozellik_veya_eylemde"
+      ],
+      "missing_after_BA": [
+        "derece_ozellik_veya_eylemde",
+        "derecelenebilir_bas"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false,
+      "status": "semantic",
+      "decision": "Anlam veya gönderge gerekiyor",
+      "fully_verified": false,
+      "evidence_level": "Doğrudan dal izi saptanmadı",
+      "direct": null,
+      "observation": "Bir sözcüğün zarf adayı olması derecenin hangi özelliğe yayıldığını göstermiyor.",
+      "next_check": "Derece alan sıfatı, eylemi ve birleşik yüklemi ayrı işaretle. “Çok taciz ediyorlar” örneğini kontrol olarak tut.",
+      "observable": [],
+      "unverified_conditions": [
+        "derecelenebilir_bas",
+        "derece_ozellik_veya_eylemde"
+      ],
+      "conditions": [
+        {
+          "feature": "derecelenebilir_bas",
+          "level": "S",
+          "label": "Baş derecelenebilir",
+          "guard": "Bir sıfat adayı tek başına derece kabul ettiğini kanıtlamaz.",
+          "evidence": "Özellik veya eylem başını belirleyip derecelenebilirlik bilgisiyle karşılaştır."
+        },
+        {
+          "feature": "derece_ozellik_veya_eylemde",
+          "level": "Y",
+          "label": "Derece özellik veya eylem üzerinde",
+          "guard": "Miktar veya karşılaştırma okumasını elemeden bağ kurma.",
+          "evidence": "Derece sözü ile özellik ve eylem adaylarının yerini karşılaştır."
+        }
+      ],
+      "family_contrast": "“Çok taciz ediyorlar”da birleşik yüklemin derecesiyle “çekmekten çok” karşılaştırmasını ayır.",
+      "family_cards": [
+        "D01",
+        "D09",
+        "D25",
+        "D84",
+        "D425"
+      ],
+      "reviews": {},
+      "branch_link": "../p417_baglam_isaretleri_archive/DALLAR.md#K01-2",
+      "family_link": "../p416_ortak_morfolojik_kurallar_archive/ARSIV.html#K01"
+    },
+    {
+      "id": "K01.3",
+      "family": "K01",
+      "title": "Sözcük türü ve derece",
+      "interpretation": "Karşılaştırma bağı",
+      "requires": [
+        "ayrilma_obegi",
+        "iki_alternatif_karsilasiyor"
+      ],
+      "match": {},
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "ayrilma_obegi"
+        ],
+        "S": [
+          "iki_alternatif_karsilasiyor"
+        ]
+      },
+      "missing_after_BAC": [
+        "ayrilma_obegi",
+        "iki_alternatif_karsilasiyor"
+      ],
+      "missing_after_B": [
+        "ayrilma_obegi",
+        "iki_alternatif_karsilasiyor"
+      ],
+      "missing_after_BA": [
+        "ayrilma_obegi",
+        "iki_alternatif_karsilasiyor"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": true,
+      "focus": false,
+      "status": "semantic",
+      "decision": "Anlam veya gönderge gerekiyor",
+      "fully_verified": false,
+      "evidence_level": "Doğrudan dal izi saptanmadı",
+      "direct": null,
+      "observation": "Ayrılma eki kaynak, tümleç veya karşılaştırma öbeğinde bulunabilir.",
+      "next_check": "“Çekmekten çok” bağlamında iki seçeneği bul ve karşılaştırma olmayan ayrılma örnekleriyle sınırını ölç.",
+      "observable": [],
+      "unverified_conditions": [
+        "ayrilma_obegi",
+        "iki_alternatif_karsilasiyor"
+      ],
+      "conditions": [
+        {
+          "feature": "ayrilma_obegi",
+          "level": "Y",
+          "label": "Ayrılma öbeği var",
+          "guard": "Tek adayda ayrılma bulunması, tüm öbeğin görevini belirlemez.",
+          "evidence": "CASE_ABL olasılığı taşıyan sözcüğün bağlı olduğu başı ve öbek sınırını bul."
+        },
+        {
+          "feature": "iki_alternatif_karsilasiyor",
+          "level": "S",
+          "label": "İki seçenek karşılaştırılıyor",
+          "guard": "İkinci seçeneğin kapsamı ve anlam eşdeğerliği belirsiz olabilir.",
+          "evidence": "İki paralel öğe, ayrılma ve karşılaştırma kalıbı ara."
+        }
+      ],
+      "family_contrast": "“Çok taciz ediyorlar”da birleşik yüklemin derecesiyle “çekmekten çok” karşılaştırmasını ayır.",
+      "family_cards": [
+        "D01",
+        "D09",
+        "D25",
+        "D84",
+        "D425"
+      ],
+      "reviews": {},
+      "branch_link": "../p417_baglam_isaretleri_archive/DALLAR.md#K01-3",
+      "family_link": "../p416_ortak_morfolojik_kurallar_archive/ARSIV.html#K01"
+    },
+    {
+      "id": "K02.1",
+      "family": "K02",
+      "title": "Kişi ve kurum adları",
+      "interpretation": "Özel ad",
+      "requires": [
+        "belirli_gonderge",
+        "ad_veya_unvan_bagi"
+      ],
+      "match": {
+        "root": [
+          "PROPN"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "ad_veya_unvan_bagi"
+        ],
+        "S": [
+          "belirli_gonderge"
+        ]
+      },
+      "missing_after_BAC": [
+        "ad_veya_unvan_bagi",
+        "belirli_gonderge"
+      ],
+      "missing_after_B": [
+        "belirli_gonderge",
+        "ad_veya_unvan_bagi"
+      ],
+      "missing_after_BA": [
+        "ad_veya_unvan_bagi",
+        "belirli_gonderge"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false,
+      "status": "semantic",
+      "decision": "Anlam veya gönderge gerekiyor",
+      "fully_verified": false,
+      "evidence_level": "Doğrudan dal izi saptanmadı",
+      "direct": null,
+      "observation": "Baş harf ve unvan olasılığı tek başına belirli kişi ya da kurumu göstermiyor.",
+      "next_check": "Aynı metindeki göndergeyi unvan ve çok sözcüklü ad sınırıyla doğrula. Araç adını ayrı tut.",
+      "observable": [],
+      "unverified_conditions": [
+        "belirli_gonderge",
+        "ad_veya_unvan_bagi"
+      ],
+      "conditions": [
+        {
+          "feature": "belirli_gonderge",
+          "level": "S",
+          "label": "Belirli bir gönderge var",
+          "guard": "Büyük harf ve kesme tek başına kişiyi veya kurumu saptamaz.",
+          "evidence": "Özel ad, unvan ve metindeki tekrarları aynı varlığa bağla."
+        },
+        {
+          "feature": "ad_veya_unvan_bagi",
+          "level": "Y",
+          "label": "Ad veya unvan bağı var",
+          "guard": "Başlık ve tümce başı büyük harfi yanıltabilir.",
+          "evidence": "Olası ad dizisi ile unvanın sırasını ve ortak çekim sınırını incele."
+        }
+      ],
+      "family_contrast": "“Olayı” bir araç adının içinde de cümle başında da bulunuyor. İkinci kullanım kişi adı kanıtı sağlamıyor.",
+      "family_cards": [
+        "D04",
+        "D44",
+        "D46",
+        "D48",
+        "D153",
+        "D903"
+      ],
+      "reviews": {},
+      "branch_link": "../p417_baglam_isaretleri_archive/DALLAR.md#K02-1",
+      "family_link": "../p416_ortak_morfolojik_kurallar_archive/ARSIV.html#K02"
+    },
+    {
+      "id": "K02.2",
+      "family": "K02",
+      "title": "Kişi ve kurum adları",
+      "interpretation": "Tür adı",
+      "requires": [
+        "tur_gondergesi",
+        "ad_cekimi"
+      ],
+      "match": {
+        "root": [
+          "NOUN"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [
+          "ad_cekimi"
+        ],
+        "C": [],
+        "Y": [],
+        "S": [
+          "tur_gondergesi"
+        ]
+      },
+      "missing_after_BAC": [
+        "tur_gondergesi"
+      ],
+      "missing_after_B": [
+        "tur_gondergesi",
+        "ad_cekimi"
+      ],
+      "missing_after_BA": [
+        "tur_gondergesi"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false,
+      "status": "semantic",
+      "decision": "Anlam veya gönderge gerekiyor",
+      "fully_verified": false,
+      "evidence_level": "Doğrudan dal izi saptanmadı",
+      "direct": null,
+      "observation": "Ortak ad çekimi taslağı var. Aynı çekim özel adlarda da görülüyor.",
+      "next_check": "Cümle başındaki ortak adı gerçek kişi veya kurum göndergesinden ayır.",
+      "observable": [
+        "ad_cekimi"
+      ],
+      "unverified_conditions": [
+        "tur_gondergesi"
+      ],
+      "conditions": [
+        {
+          "feature": "tur_gondergesi",
+          "level": "S",
+          "label": "Tür adı kullanılıyor",
+          "guard": "NOUN seçeneği özel adla eş biçimli olabilir.",
+          "evidence": "Ortak adın sınıf bildiren bağlamlarını ve olası özel ad göndergesini karşılaştır."
+        },
+        {
+          "feature": "ad_cekimi",
+          "level": "A",
+          "label": "Ad çekimi var",
+          "guard": "Yalın sıfır çekim ve adlaşmış başka türler bu dar denetimin dışında.",
+          "evidence": "Her hedef yolunda ad tabanının açık sayı, iyelik veya hâl çekimi bulunmalı."
+        }
+      ],
+      "family_contrast": "“Olayı” bir araç adının içinde de cümle başında da bulunuyor. İkinci kullanım kişi adı kanıtı sağlamıyor.",
+      "family_cards": [
+        "D04",
+        "D44",
+        "D46",
+        "D48",
+        "D153",
+        "D903"
+      ],
+      "reviews": {},
+      "branch_link": "../p417_baglam_isaretleri_archive/DALLAR.md#K02-2",
+      "family_link": "../p416_ortak_morfolojik_kurallar_archive/ARSIV.html#K02"
+    },
+    {
+      "id": "K03.1",
+      "family": "K03",
+      "title": "Tamlayan ve tamlanan",
+      "interpretation": "İlgi ekli tamlayan",
+      "requires": [
+        "tamlanan_bulundu",
+        "ilgi_bagi_hedeften_basliyor"
+      ],
+      "match": {
+        "has": [
+          "CASE_GEN"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "tamlanan_bulundu",
+          "ilgi_bagi_hedeften_basliyor"
+        ],
+        "S": []
+      },
+      "missing_after_BAC": [
+        "tamlanan_bulundu",
+        "ilgi_bagi_hedeften_basliyor"
+      ],
+      "missing_after_B": [
+        "tamlanan_bulundu",
+        "ilgi_bagi_hedeften_basliyor"
+      ],
+      "missing_after_BA": [
+        "tamlanan_bulundu",
+        "ilgi_bagi_hedeften_basliyor"
+      ],
+      "needs_semantics": false,
+      "single_link": false,
+      "relation_only": false,
+      "focus": true,
+      "status": "partial",
+      "decision": "Kısmen çözülmüş",
+      "fully_verified": false,
+      "evidence_level": "Doğal metinde koşullu iz",
+      "direct": {
+        "synthetic": [
+          "yalın iyelik",
+          "çoğul ilgi ve dış belirtme"
+        ],
+        "natural": {
+          "P418": [
+            "2.1.3760/2",
+            "1.15.141/6",
+            "2.1.1128/3",
+            "2.1.3672/2",
+            "2.1.5291/17"
+          ],
+          "P419-P418": [
+            "2.1.3760/2",
+            "1.15.141/6",
+            "2.1.1128/3",
+            "2.1.3672/2",
+            "2.1.5291/17"
+          ],
+          "P419-R": [
+            "1.10.31/2",
+            "1.15.138/2",
+            "2.1.2004/3",
+            "2.1.3026/7",
+            "2.1.3760/2",
+            "3.171.29/2",
+            "1.15.141/6",
+            "2.1.1128/3",
+            "2.1.3672/2",
+            "2.1.4442/4",
+            "2.1.5291/17",
+            "3.140.90/22"
+          ],
+          "P419-F": [
+            "2.1.3760/2",
+            "3.36.42/2",
+            "3.352.2/2",
+            "1.15.141/6",
+            "2.1.1128/3",
+            "2.1.3672/2",
+            "2.1.4829/5",
+            "2.1.4856/5",
+            "2.1.5291/17",
+            "3.350.10/7",
+            "2.1.1405/4",
+            "2.1.1555/4",
+            "3.8.6/3",
+            "3.52.109/2"
+          ],
+          "P419-RF": [
+            "1.10.31/2",
+            "1.15.138/2",
+            "2.1.2004/3",
+            "2.1.3026/7",
+            "2.1.3760/2",
+            "3.36.42/2",
+            "3.171.29/2",
+            "3.352.2/2",
+            "3.352.6/4",
+            "1.15.141/6",
+            "2.1.1128/3",
+            "2.1.3672/2",
+            "2.1.4442/4",
+            "2.1.4829/5",
+            "2.1.4856/5",
+            "2.1.5291/17",
+            "3.350.10/7",
+            "2.1.1405/4",
+            "2.1.1555/4",
+            "3.8.6/3",
+            "3.52.109/2",
+            "3.140.90/22"
+          ]
+        },
+        "designed": [
+          {
+            "case": "A",
+            "end": "owner",
+            "status": "draft_only",
+            "reasons": [],
+            "edge": [
+              "P421-A/0",
+              "P421-A/1"
+            ]
+          },
+          {
+            "case": "B",
+            "end": "owner",
+            "status": "draft_only",
+            "reasons": [],
+            "edge": [
+              "P421-B/0",
+              "P421-B/2"
+            ]
+          },
+          {
+            "case": "C",
+            "end": "owner",
+            "status": "abstain",
+            "reasons": [
+              "multiple_candidates"
+            ],
+            "edge": [
+              "P421-C/0",
+              "P421-C/2"
+            ]
+          },
+          {
+            "case": "D",
+            "end": "owner",
+            "status": "abstain",
+            "reasons": [
+              "multiple_candidates"
+            ],
+            "edge": [
+              "P421-D/0",
+              "P421-D/2"
+            ]
+          }
+        ]
+      },
+      "observation": "P418’de 5, P419 RF’de aynı pilotta 22 koşullu eşleşme var. İlgi yönü ve tamlanan yönü tek bağa ait.",
+      "next_check": "Birden çok baş ve uzak fiilimsi varken tamlananı doğru adreste bul. İlgeç okuması olan solu zorla bağlama.",
+      "observable": [],
+      "unverified_conditions": [
+        "tamlanan_bulundu",
+        "ilgi_bagi_hedeften_basliyor"
+      ],
+      "conditions": [
+        {
+          "feature": "tamlanan_bulundu",
+          "level": "Y",
+          "label": "Tamlanan bulundu",
+          "guard": "En yakın iyelikli öğe başka bir tamlamanın içinde kalabilir.",
+          "evidence": "Hedefin ilgi olasılığını izleyen iyelikli ad veya adlaşmış eylem başlarını sırala."
+        },
+        {
+          "feature": "ilgi_bagi_hedeften_basliyor",
+          "level": "Y",
+          "label": "İlgi bağı hedefte başlıyor",
+          "guard": "-ın yüzeyi ikinci tekil iyelikle karışır. Sadece hedefe bakma.",
+          "evidence": "CASE_GEN olasılığı ile ilerideki uyumlu iyelik başı arasında bağ ara."
+        }
+      ],
+      "family_contrast": "“Gövdesinin alt bölümü”nde tamlayan gövdesinin. “Ekran Okuyucusu’nun kullandığı sesin …” dizisinde iki ayrı ilgi bağı var.",
+      "family_cards": [
+        "D173",
+        "D281",
+        "D871",
+        "D902",
+        "D1141",
+        "D1173",
+        "D1282"
+      ],
+      "reviews": {
+        "P418": "../p418_tamlayan_tamlanan/INCELEME.md",
+        "P419": "../p419_bas_ve_fiilimsi/KOSU-INCELEMESI.md",
+        "P432": "../p432_adil_fiilimsi/KOSU-INCELEMESI.md",
+        "P435": "../p435_train_aday_denetimi/KOSU-INCELEMESI.md"
+      },
+      "branch_link": "../p417_baglam_isaretleri_archive/DALLAR.md#K03-1",
+      "family_link": "../p416_ortak_morfolojik_kurallar_archive/ARSIV.html#K03"
+    },
+    {
+      "id": "K03.2",
+      "family": "K03",
+      "title": "Tamlayan ve tamlanan",
+      "interpretation": "İyelikli tamlanan",
+      "requires": [
+        "tamlayan_cozuldu",
+        "hedef_tamlanan"
+      ],
+      "match": {
+        "any": [
+          "POSS_1_SING",
+          "POSS_2_SING",
+          "POSS_3_SING",
+          "POSS_1_PLUR",
+          "POSS_2_PLUR",
+          "POSS_3_PLUR"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "tamlayan_cozuldu",
+          "hedef_tamlanan"
+        ],
+        "S": []
+      },
+      "missing_after_BAC": [
+        "tamlayan_cozuldu",
+        "hedef_tamlanan"
+      ],
+      "missing_after_B": [
+        "tamlayan_cozuldu",
+        "hedef_tamlanan"
+      ],
+      "missing_after_BA": [
+        "tamlayan_cozuldu",
+        "hedef_tamlanan"
+      ],
+      "needs_semantics": false,
+      "single_link": false,
+      "relation_only": false,
+      "focus": true,
+      "status": "partial",
+      "decision": "Kısmen çözülmüş",
+      "fully_verified": false,
+      "evidence_level": "Doğal metinde koşullu iz",
+      "direct": {
+        "synthetic": [
+          "yalın iyelik",
+          "çoğul ilgi ve dış belirtme"
+        ],
+        "natural": {
+          "P418": [
+            "2.1.3760/2",
+            "1.15.141/6",
+            "2.1.1128/3",
+            "2.1.3672/2",
+            "2.1.5291/17"
+          ],
+          "P419-P418": [
+            "2.1.3760/2",
+            "1.15.141/6",
+            "2.1.1128/3",
+            "2.1.3672/2",
+            "2.1.5291/17"
+          ],
+          "P419-R": [
+            "1.10.31/2",
+            "1.15.138/2",
+            "2.1.2004/3",
+            "2.1.3026/7",
+            "2.1.3760/2",
+            "3.171.29/2",
+            "1.15.141/6",
+            "2.1.1128/3",
+            "2.1.3672/2",
+            "2.1.4442/4",
+            "2.1.5291/17",
+            "3.140.90/22"
+          ],
+          "P419-F": [
+            "2.1.3760/2",
+            "3.36.42/2",
+            "3.352.2/2",
+            "1.15.141/6",
+            "2.1.1128/3",
+            "2.1.3672/2",
+            "2.1.4829/5",
+            "2.1.4856/5",
+            "2.1.5291/17",
+            "3.350.10/7",
+            "2.1.1405/4",
+            "2.1.1555/4",
+            "3.8.6/3",
+            "3.52.109/2"
+          ],
+          "P419-RF": [
+            "1.10.31/2",
+            "1.15.138/2",
+            "2.1.2004/3",
+            "2.1.3026/7",
+            "2.1.3760/2",
+            "3.36.42/2",
+            "3.171.29/2",
+            "3.352.2/2",
+            "3.352.6/4",
+            "1.15.141/6",
+            "2.1.1128/3",
+            "2.1.3672/2",
+            "2.1.4442/4",
+            "2.1.4829/5",
+            "2.1.4856/5",
+            "2.1.5291/17",
+            "3.350.10/7",
+            "2.1.1405/4",
+            "2.1.1555/4",
+            "3.8.6/3",
+            "3.52.109/2",
+            "3.140.90/22"
+          ]
+        },
+        "designed": [
+          {
+            "case": "A",
+            "end": "head",
+            "status": "draft_only",
+            "reasons": [],
+            "edge": [
+              "P421-A/0",
+              "P421-A/1"
+            ]
+          },
+          {
+            "case": "B",
+            "end": "head",
+            "status": "draft_only",
+            "reasons": [],
+            "edge": [
+              "P421-B/0",
+              "P421-B/2"
+            ]
+          },
+          {
+            "case": "C",
+            "end": "head",
+            "status": "unsupported_reading",
+            "reasons": [
+              "K04.2"
+            ],
+            "edge": [
+              "P421-C/0",
+              "P421-C/2"
+            ]
+          },
+          {
+            "case": "D",
+            "end": "head",
+            "status": "draft_only",
+            "reasons": [],
+            "edge": [
+              "P421-D/0",
+              "P421-D/2"
+            ]
+          }
+        ]
+      },
+      "observation": "P419’daki aynı 22 varsayımda ortak baş anahtarı önceki tercihle uyuştu. Destekli hedef sayısı sıfır kaldı.",
+      "next_check": "Tamlayanı olmayan iyelikleri ve yanlış tamlayanları ayır. İyeliğin varlığını bağlantı kanıtı olarak tek başına kullanma.",
+      "observable": [],
+      "unverified_conditions": [
+        "tamlayan_cozuldu",
+        "hedef_tamlanan"
+      ],
+      "conditions": [
+        {
+          "feature": "tamlayan_cozuldu",
+          "level": "Y",
+          "label": "Tamlayan çözüldü",
+          "guard": "Birden fazla açık veya örtük tamlayan varsa tek sahip seçme.",
+          "evidence": "Soldaki ilgi adayları ile iyelikli başın kişi uyumunu ve iç içe öbekleri incele."
+        },
+        {
+          "feature": "hedef_tamlanan",
+          "level": "Y",
+          "label": "Hedef tamlanan",
+          "guard": "POSS olasılığı hedefin tamlanan olduğunu tek başına göstermez.",
+          "evidence": "Açık ilgi öbeği veya ad tamlamasıyla hedefin birleşebildiği sınırları karşılaştır."
+        }
+      ],
+      "family_contrast": "“Gövdesinin alt bölümü”nde tamlayan gövdesinin. “Ekran Okuyucusu’nun kullandığı sesin …” dizisinde iki ayrı ilgi bağı var.",
+      "family_cards": [
+        "D173",
+        "D281",
+        "D871",
+        "D902",
+        "D1141",
+        "D1173",
+        "D1282"
+      ],
+      "reviews": {
+        "P419": "../p419_bas_ve_fiilimsi/KOSU-INCELEMESI.md",
+        "P434": "../p434_bag_ozeti/KOSU-INCELEMESI.md",
+        "P435": "../p435_train_aday_denetimi/KOSU-INCELEMESI.md"
+      },
+      "branch_link": "../p417_baglam_isaretleri_archive/DALLAR.md#K03-2",
+      "family_link": "../p416_ortak_morfolojik_kurallar_archive/ARSIV.html#K03"
+    },
+    {
+      "id": "K03.3",
+      "family": "K03",
+      "title": "Tamlayan ve tamlanan",
+      "interpretation": "Belirtisiz ad tamlaması",
+      "requires": [
+        "tur_bildiren_yalin_ad",
+        "birlesik_adi_bitiren_bas"
+      ],
+      "match": {
+        "any": [
+          "POSS_3_SING",
+          "POSS_3_PLUR"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "birlesik_adi_bitiren_bas"
+        ],
+        "S": [
+          "tur_bildiren_yalin_ad"
+        ]
+      },
+      "missing_after_BAC": [
+        "birlesik_adi_bitiren_bas",
+        "tur_bildiren_yalin_ad"
+      ],
+      "missing_after_B": [
+        "tur_bildiren_yalin_ad",
+        "birlesik_adi_bitiren_bas"
+      ],
+      "missing_after_BA": [
+        "birlesik_adi_bitiren_bas",
+        "tur_bildiren_yalin_ad"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": true,
+      "status": "semantic",
+      "decision": "Anlam veya gönderge gerekiyor",
+      "fully_verified": false,
+      "evidence_level": "Doğrudan dal izi saptanmadı",
+      "direct": null,
+      "observation": "P422 “Evin kapısı” ile “dizin hizmeti”ni ayırdı. Yalın adın tür bildirdiği otomatik olarak doğrulanmadı.",
+      "next_check": "Birleşik adın son başını belirle. Yalın tür adını biçimce benzer ilgi ekli rakiple karşılaştır.",
+      "observable": [],
+      "unverified_conditions": [
+        "tur_bildiren_yalin_ad",
+        "birlesik_adi_bitiren_bas"
+      ],
+      "conditions": [
+        {
+          "feature": "tur_bildiren_yalin_ad",
+          "level": "S",
+          "label": "Yalın ad tür bildiriyor",
+          "guard": "Yan yana iki ad, sıralama ya da özel ad da olabilir.",
+          "evidence": "Yalın ortak ad ile sağ başın bir alt tür veya terim adı kurup kurmadığına bak."
+        },
+        {
+          "feature": "birlesik_adi_bitiren_bas",
+          "level": "Y",
+          "label": "Birleşik adın son başı",
+          "guard": "Ad sınırını doğrulamadan yakındaki başı seçme.",
+          "evidence": "Son sözcüğe gelen dış hâl ve iç iyeliğin önceki adlarla ilişkisini kur."
+        }
+      ],
+      "family_contrast": "“Gövdesinin alt bölümü”nde tamlayan gövdesinin. “Ekran Okuyucusu’nun kullandığı sesin …” dizisinde iki ayrı ilgi bağı var.",
+      "family_cards": [
+        "D173",
+        "D281",
+        "D871",
+        "D902",
+        "D1141",
+        "D1173",
+        "D1282"
+      ],
+      "reviews": {
+        "P422": "../p422_belirtisiz_tamlama/KOSU-INCELEMESI.md",
+        "P423": "../p423_obek_siniri_kisi/KOSU-INCELEMESI.md"
+      },
+      "branch_link": "../p417_baglam_isaretleri_archive/DALLAR.md#K03-3",
+      "family_link": "../p416_ortak_morfolojik_kurallar_archive/ARSIV.html#K03"
+    },
+    {
+      "id": "K04.1",
+      "family": "K04",
+      "title": "İyelik ve belirtme hâli",
+      "interpretation": "Belirtili nesne",
+      "requires": [
+        "yerel_gecisli_eylem",
+        "hedef_belirtili_nesne"
+      ],
+      "match": {
+        "has": [
+          "CASE_ACC"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "hedef_belirtili_nesne"
+        ],
+        "S": [
+          "yerel_gecisli_eylem"
+        ]
+      },
+      "missing_after_BAC": [
+        "hedef_belirtili_nesne",
+        "yerel_gecisli_eylem"
+      ],
+      "missing_after_B": [
+        "yerel_gecisli_eylem",
+        "hedef_belirtili_nesne"
+      ],
+      "missing_after_BA": [
+        "hedef_belirtili_nesne",
+        "yerel_gecisli_eylem"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": true,
+      "status": "semantic",
+      "decision": "Anlam veya gönderge gerekiyor",
+      "fully_verified": false,
+      "evidence_level": "Doğrudan dal izi saptanmadı",
+      "direct": null,
+      "observation": "P432’deki belirtme hâlli adıl ve fiilimsi birlikteliği doğrudan nesne adresi vermiyor.",
+      "next_check": "Geçişli eylemi ve yönettiği nesneyi aynı yan cümlede bul. İyelikli özneyi karşı örnek olarak kullan.",
+      "observable": [],
+      "unverified_conditions": [
+        "yerel_gecisli_eylem",
+        "hedef_belirtili_nesne"
+      ],
+      "conditions": [
+        {
+          "feature": "yerel_gecisli_eylem",
+          "level": "S",
+          "label": "Yerel fiil geçişli",
+          "guard": "VERB türü geçişliliği kodlamaz. Birden çok anlam ve çatı mümkündür.",
+          "evidence": "Yerel fiil adayını ve çatı zincirini, kullanılan anlamın geçişlilik bilgisiyle eşleştir."
+        },
+        {
+          "feature": "hedef_belirtili_nesne",
+          "level": "Y",
+          "label": "Hedef belirtili nesne",
+          "guard": "Belirtme adayı veya son ünlü kanıt olarak kendi sonucunu doğrulayamaz.",
+          "evidence": "Yerel fiile bağlanan nesne öbeğini, özne ve tamlanan rakipleriyle karşılaştır."
+        }
+      ],
+      "family_contrast": "“Evin o bölümü” iyelikli özne. “O bölümü veya sürücüyü” ortak nesne. “Tekel’in içki bölümünü” iyelikli nesne.",
+      "family_cards": [
+        "D86",
+        "D90",
+        "D854",
+        "D1060",
+        "D1071",
+        "D1091",
+        "D1145"
+      ],
+      "reviews": {
+        "P432": "../p432_adil_fiilimsi/KOSU-INCELEMESI.md",
+        "P435": "../p435_train_aday_denetimi/KOSU-INCELEMESI.md"
+      },
+      "branch_link": "../p417_baglam_isaretleri_archive/DALLAR.md#K04-1",
+      "family_link": "../p416_ortak_morfolojik_kurallar_archive/ARSIV.html#K04"
+    },
+    {
+      "id": "K04.2",
+      "family": "K04",
+      "title": "İyelik ve belirtme hâli",
+      "interpretation": "Yalın iyelikli baş",
+      "requires": [
+        "hedef_tamlanan",
+        "dis_hal_yok"
+      ],
+      "match": {
+        "any": [
+          "POSS_3_SING",
+          "POSS_3_PLUR"
+        ],
+        "none": [
+          "CASE_ACC",
+          "CASE_DAT",
+          "CASE_LOC",
+          "CASE_ABL",
+          "CASE_GEN",
+          "CASE_INS"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [
+          "dis_hal_yok"
+        ],
+        "C": [],
+        "Y": [
+          "hedef_tamlanan"
+        ],
+        "S": []
+      },
+      "missing_after_BAC": [
+        "hedef_tamlanan"
+      ],
+      "missing_after_B": [
+        "hedef_tamlanan",
+        "dis_hal_yok"
+      ],
+      "missing_after_BA": [
+        "hedef_tamlanan"
+      ],
+      "needs_semantics": false,
+      "single_link": true,
+      "relation_only": false,
+      "focus": true,
+      "status": "partial",
+      "decision": "Kısmen çözülmüş",
+      "fully_verified": false,
+      "evidence_level": "Tasarlanmış cümle ve yapay sınama",
+      "direct": {
+        "synthetic": [
+          "yalın iyelik"
+        ],
+        "natural": {},
+        "designed": [
+          {
+            "case": "A",
+            "end": "head",
+            "status": "draft_only",
+            "reasons": [],
+            "edge": [
+              "P421-A/0",
+              "P421-A/1"
+            ]
+          },
+          {
+            "case": "B",
+            "end": "head",
+            "status": "draft_only",
+            "reasons": [],
+            "edge": [
+              "P421-B/0",
+              "P421-B/2"
+            ]
+          },
+          {
+            "case": "C",
+            "end": "head",
+            "status": "unsupported_reading",
+            "reasons": [
+              "K04.2"
+            ],
+            "edge": [
+              "P421-C/0",
+              "P421-C/2"
+            ]
+          }
+        ]
+      },
+      "observation": "P421 A ve B’de bağ varsayılınca aday çifti korundu. C’de “Benim suç duyurum” için üçüncü kişi kısıtı birinci tekil iyeliği dışladı. P422’de sorun sürdü.",
+      "next_check": "Yalın başta sahip kişisini ayrı doğrula. Birinci ve ikinci kişide doğru yolu korurken üçüncü kişi ve nesne kontrollerini yeniden karşılaştır.",
+      "observable": [
+        "dis_hal_yok"
+      ],
+      "unverified_conditions": [
+        "hedef_tamlanan"
+      ],
+      "conditions": [
+        {
+          "feature": "hedef_tamlanan",
+          "level": "Y",
+          "label": "Hedef tamlanan",
+          "guard": "POSS olasılığı hedefin tamlanan olduğunu tek başına göstermez.",
+          "evidence": "Açık ilgi öbeği veya ad tamlamasıyla hedefin birleşebildiği sınırları karşılaştır."
+        },
+        {
+          "feature": "dis_hal_yok",
+          "level": "A",
+          "label": "Dış hâl olayı yok",
+          "guard": "Eksik havuzda yokluk çıkarma. İç hâl veya türetim varsa bu dar ölçüt susar.",
+          "evidence": "Bütün yollar yalın ad çekiminde kalmalı ve hiçbirinde CASE olayı bulunmamalı."
+        }
+      ],
+      "family_contrast": "“Evin o bölümü” iyelikli özne. “O bölümü veya sürücüyü” ortak nesne. “Tekel’in içki bölümünü” iyelikli nesne.",
+      "family_cards": [
+        "D86",
+        "D90",
+        "D854",
+        "D1060",
+        "D1071",
+        "D1091",
+        "D1145"
+      ],
+      "reviews": {
+        "P418": "../p418_tamlayan_tamlanan/INCELEME.md",
+        "P421": "../p421_yanlis_askiya_alma/KOSU-INCELEMESI.md",
+        "P422": "../p422_belirtisiz_tamlama/KOSU-INCELEMESI.md"
+      },
+      "branch_link": "../p417_baglam_isaretleri_archive/DALLAR.md#K04-2",
+      "family_link": "../p416_ortak_morfolojik_kurallar_archive/ARSIV.html#K04"
+    },
+    {
+      "id": "K04.3",
+      "family": "K04",
+      "title": "İyelik ve belirtme hâli",
+      "interpretation": "İyelikten sonra belirtme",
+      "requires": [
+        "hedef_tamlanan",
+        "hedef_belirtili_nesne"
+      ],
+      "match": {
+        "any": [
+          "POSS_1_SING",
+          "POSS_2_SING",
+          "POSS_3_SING",
+          "POSS_1_PLUR",
+          "POSS_2_PLUR",
+          "POSS_3_PLUR"
+        ],
+        "has": [
+          "CASE_ACC"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "hedef_tamlanan",
+          "hedef_belirtili_nesne"
+        ],
+        "S": []
+      },
+      "missing_after_BAC": [
+        "hedef_tamlanan",
+        "hedef_belirtili_nesne"
+      ],
+      "missing_after_B": [
+        "hedef_tamlanan",
+        "hedef_belirtili_nesne"
+      ],
+      "missing_after_BA": [
+        "hedef_tamlanan",
+        "hedef_belirtili_nesne"
+      ],
+      "needs_semantics": false,
+      "single_link": false,
+      "relation_only": false,
+      "focus": true,
+      "status": "open",
+      "decision": "Çözülmemiş",
+      "fully_verified": false,
+      "evidence_level": "Doğrudan dal izi saptanmadı",
+      "direct": null,
+      "observation": "P431 dış hâli saptayabiliyor. Genel dış hâl bulunması, belirtme ve nesne görevinin birlikte gerçekleştiğini göstermiyor.",
+      "next_check": "“Tekel’in içki bölümünü … satmak” gibi bağlarda iyelik ve nesne ilişkilerinin ikisini de aynı aday üzerinde doğrula.",
+      "observable": [],
+      "unverified_conditions": [
+        "hedef_tamlanan",
+        "hedef_belirtili_nesne"
+      ],
+      "conditions": [
+        {
+          "feature": "hedef_tamlanan",
+          "level": "Y",
+          "label": "Hedef tamlanan",
+          "guard": "POSS olasılığı hedefin tamlanan olduğunu tek başına göstermez.",
+          "evidence": "Açık ilgi öbeği veya ad tamlamasıyla hedefin birleşebildiği sınırları karşılaştır."
+        },
+        {
+          "feature": "hedef_belirtili_nesne",
+          "level": "Y",
+          "label": "Hedef belirtili nesne",
+          "guard": "Belirtme adayı veya son ünlü kanıt olarak kendi sonucunu doğrulayamaz.",
+          "evidence": "Yerel fiile bağlanan nesne öbeğini, özne ve tamlanan rakipleriyle karşılaştır."
+        }
+      ],
+      "family_contrast": "“Evin o bölümü” iyelikli özne. “O bölümü veya sürücüyü” ortak nesne. “Tekel’in içki bölümünü” iyelikli nesne.",
+      "family_cards": [
+        "D86",
+        "D90",
+        "D854",
+        "D1060",
+        "D1071",
+        "D1091",
+        "D1145"
+      ],
+      "reviews": {
+        "P431": "../p431_iyelik_karsi_kanit/KOSU-INCELEMESI.md",
+        "P434": "../p434_bag_ozeti/KOSU-INCELEMESI.md"
+      },
+      "branch_link": "../p417_baglam_isaretleri_archive/DALLAR.md#K04-3",
+      "family_link": "../p416_ortak_morfolojik_kurallar_archive/ARSIV.html#K04"
+    },
+    {
+      "id": "K05.1",
+      "family": "K05",
+      "title": "Adın sayısı ve iyelik kişisi",
+      "interpretation": "Çoğul ad ve tekil iyelik",
+      "requires": [
+        "ad_cogul_kanitli",
+        "sahip_ucuncu_tekil"
+      ],
+      "match": {
+        "seq": [
+          "NUMBER_PL",
+          "POSS_3_SING"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [
+          "ad_cogul_kanitli"
+        ],
+        "C": [],
+        "Y": [],
+        "S": [
+          "sahip_ucuncu_tekil"
+        ]
+      },
+      "missing_after_BAC": [
+        "sahip_ucuncu_tekil"
+      ],
+      "missing_after_B": [
+        "ad_cogul_kanitli",
+        "sahip_ucuncu_tekil"
+      ],
+      "missing_after_BA": [
+        "sahip_ucuncu_tekil"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": true,
+      "status": "semantic",
+      "decision": "Anlam veya gönderge gerekiyor",
+      "fully_verified": false,
+      "evidence_level": "Doğrudan dal izi saptanmadı",
+      "direct": null,
+      "observation": "P436 dar kesitinde on öneri çoğul ad üzerinde üçüncü tekil iyeliği seçerken kaynak üçüncü çoğul taşıyor. Altısı aynı aileden.",
+      "next_check": "Sahibin tekilliğini adın çoğulluğundan ayrı kanıtla. İki yorumun da mümkün olduğu yerleri açık bırak.",
+      "observable": [
+        "ad_cogul_kanitli"
+      ],
+      "unverified_conditions": [
+        "sahip_ucuncu_tekil"
+      ],
+      "conditions": [
+        {
+          "feature": "ad_cogul_kanitli",
+          "level": "A",
+          "label": "Ad biçimsel olarak çoğul",
+          "guard": "POSS_3_PLUR tek başına ad çoğulu değildir. Anlamsal sayı çıkarma.",
+          "evidence": "Bütün yalın ad tabanlı çekim yollarında NUMBER_PL bulunmalı."
+        },
+        {
+          "feature": "sahip_ucuncu_tekil",
+          "level": "S",
+          "label": "Sahip üçüncü tekil kişi",
+          "guard": "POSS_3_SING biçimi çoğul tamlayanla da kullanılabilir.",
+          "evidence": "Açık tamlayan veya önceki tekil göndergeyi başa bağla."
+        }
+      ],
+      "family_contrast": "“Hataları kadar” için tek tutum ve çoğul sahip P414’te düşük güvenli. “Tüm iletilerin olayları” için P350 çoğul ad ve P3sg yolunu korudu.",
+      "family_cards": [
+        "D162",
+        "D175",
+        "D178",
+        "D660",
+        "D975",
+        "D1161",
+        "D1176",
+        "D1302"
+      ],
+      "reviews": {
+        "P436": "../p436_gorulmeyen_bicimler/KOSU-INCELEMESI.md"
+      },
+      "branch_link": "../p417_baglam_isaretleri_archive/DALLAR.md#K05-1",
+      "family_link": "../p416_ortak_morfolojik_kurallar_archive/ARSIV.html#K05"
+    },
+    {
+      "id": "K05.2",
+      "family": "K05",
+      "title": "Adın sayısı ve iyelik kişisi",
+      "interpretation": "Çoğul ad ve çoğul iyelik",
+      "requires": [
+        "ad_cogul_kanitli",
+        "sahip_ucuncu_cogul"
+      ],
+      "match": {
+        "seq": [
+          "NUMBER_PL",
+          "POSS_3_PLUR"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [
+          "ad_cogul_kanitli"
+        ],
+        "C": [],
+        "Y": [],
+        "S": [
+          "sahip_ucuncu_cogul"
+        ]
+      },
+      "missing_after_BAC": [
+        "sahip_ucuncu_cogul"
+      ],
+      "missing_after_B": [
+        "ad_cogul_kanitli",
+        "sahip_ucuncu_cogul"
+      ],
+      "missing_after_BA": [
+        "sahip_ucuncu_cogul"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": true,
+      "status": "semantic",
+      "decision": "Anlam veya gönderge gerekiyor",
+      "fully_verified": false,
+      "evidence_level": "Doğrudan dal izi saptanmadı",
+      "direct": null,
+      "observation": "Aynı on uyuşmazlık burada da ilgili. Kaynak etiketi tek başına sahibin çoğulluğunu doğrulamıyor.",
+      "next_check": "Çoğul tamlayan veya söylemdeki birden çok sahibi doğrula. Tekil sahip okumasıyla karşılaştır.",
+      "observable": [
+        "ad_cogul_kanitli"
+      ],
+      "unverified_conditions": [
+        "sahip_ucuncu_cogul"
+      ],
+      "conditions": [
+        {
+          "feature": "ad_cogul_kanitli",
+          "level": "A",
+          "label": "Ad biçimsel olarak çoğul",
+          "guard": "POSS_3_PLUR tek başına ad çoğulu değildir. Anlamsal sayı çıkarma.",
+          "evidence": "Bütün yalın ad tabanlı çekim yollarında NUMBER_PL bulunmalı."
+        },
+        {
+          "feature": "sahip_ucuncu_cogul",
+          "level": "S",
+          "label": "Sahip üçüncü çoğul kişi",
+          "guard": "Çoğul eyleyici veya -ları yüzeyi sahipliği kanıtlamaz.",
+          "evidence": "Bağlantılı kişi grubunu, tamlayanı ve eşgüdümlü göndergeyi doğrula."
+        }
+      ],
+      "family_contrast": "“Hataları kadar” için tek tutum ve çoğul sahip P414’te düşük güvenli. “Tüm iletilerin olayları” için P350 çoğul ad ve P3sg yolunu korudu.",
+      "family_cards": [
+        "D162",
+        "D175",
+        "D178",
+        "D660",
+        "D975",
+        "D1161",
+        "D1176",
+        "D1302"
+      ],
+      "reviews": {
+        "P431": "../p431_iyelik_karsi_kanit/KOSU-INCELEMESI.md",
+        "P436": "../p436_gorulmeyen_bicimler/KOSU-INCELEMESI.md"
+      },
+      "branch_link": "../p417_baglam_isaretleri_archive/DALLAR.md#K05-2",
+      "family_link": "../p416_ortak_morfolojik_kurallar_archive/ARSIV.html#K05"
+    },
+    {
+      "id": "K05.3",
+      "family": "K05",
+      "title": "Adın sayısı ve iyelik kişisi",
+      "interpretation": "Tekil ad ve çoğul iyelik",
+      "requires": [
+        "ad_tekil_kanitli",
+        "sahip_ucuncu_cogul"
+      ],
+      "match": {
+        "has": [
+          "POSS_3_PLUR"
+        ],
+        "none": [
+          "NUMBER_PL"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "ad_tekil_kanitli"
+        ],
+        "S": [
+          "sahip_ucuncu_cogul"
+        ]
+      },
+      "missing_after_BAC": [
+        "ad_tekil_kanitli",
+        "sahip_ucuncu_cogul"
+      ],
+      "missing_after_B": [
+        "ad_tekil_kanitli",
+        "sahip_ucuncu_cogul"
+      ],
+      "missing_after_BA": [
+        "ad_tekil_kanitli",
+        "sahip_ucuncu_cogul"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": true,
+      "status": "semantic",
+      "decision": "Anlam veya gönderge gerekiyor",
+      "fully_verified": false,
+      "evidence_level": "Doğrudan dal izi saptanmadı",
+      "direct": null,
+      "observation": "Tek bir varlığın birden çok sahibi ile birden çok varlığın tek sahibi aynı yüzeye gelebiliyor.",
+      "next_check": "Adın tekilliğini ve sahibin çoğulluğunu ayrı dayanaklarla denetle.",
+      "observable": [],
+      "unverified_conditions": [
+        "ad_tekil_kanitli",
+        "sahip_ucuncu_cogul"
+      ],
+      "conditions": [
+        {
+          "feature": "ad_tekil_kanitli",
+          "level": "Y",
+          "label": "Ad tekilliği destekleniyor",
+          "guard": "NUMBER_PL yokluğu tekil gönderge için yeterli olmaz.",
+          "evidence": "Yalnız bir varlığı belirten sözleri, topluluk ve ölçü öbeklerini incele."
+        },
+        {
+          "feature": "sahip_ucuncu_cogul",
+          "level": "S",
+          "label": "Sahip üçüncü çoğul kişi",
+          "guard": "Çoğul eyleyici veya -ları yüzeyi sahipliği kanıtlamaz.",
+          "evidence": "Bağlantılı kişi grubunu, tamlayanı ve eşgüdümlü göndergeyi doğrula."
+        }
+      ],
+      "family_contrast": "“Hataları kadar” için tek tutum ve çoğul sahip P414’te düşük güvenli. “Tüm iletilerin olayları” için P350 çoğul ad ve P3sg yolunu korudu.",
+      "family_cards": [
+        "D162",
+        "D175",
+        "D178",
+        "D660",
+        "D975",
+        "D1161",
+        "D1176",
+        "D1302"
+      ],
+      "reviews": {},
+      "branch_link": "../p417_baglam_isaretleri_archive/DALLAR.md#K05-3",
+      "family_link": "../p416_ortak_morfolojik_kurallar_archive/ARSIV.html#K05"
+    },
+    {
+      "id": "K05.4",
+      "family": "K05",
+      "title": "Adın sayısı ve iyelik kişisi",
+      "interpretation": "Çoğul ad ve ilgi",
+      "requires": [
+        "ad_cogul_kanitli",
+        "ilgi_bagi_hedeften_basliyor"
+      ],
+      "match": {
+        "seq": [
+          "NUMBER_PL",
+          "CASE_GEN"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [
+          "ad_cogul_kanitli"
+        ],
+        "C": [],
+        "Y": [
+          "ilgi_bagi_hedeften_basliyor"
+        ],
+        "S": []
+      },
+      "missing_after_BAC": [
+        "ilgi_bagi_hedeften_basliyor"
+      ],
+      "missing_after_B": [
+        "ad_cogul_kanitli",
+        "ilgi_bagi_hedeften_basliyor"
+      ],
+      "missing_after_BA": [
+        "ilgi_bagi_hedeften_basliyor"
+      ],
+      "needs_semantics": false,
+      "single_link": true,
+      "relation_only": false,
+      "focus": true,
+      "status": "partial",
+      "decision": "Kısmen çözülmüş",
+      "fully_verified": false,
+      "evidence_level": "Yalnız yapay sınama",
+      "direct": {
+        "synthetic": [
+          "çoğul ilgi ve dış belirtme"
+        ],
+        "natural": {},
+        "designed": []
+      },
+      "observation": "P418 yapay çoğul ilgi sınaması geçti. P418 ve P419 doğal pilot hedeflerinde bu dal etkinleşmedi.",
+      "next_check": "Çoğul ile ilgi zincirini doğal örnekte olası tamlananla karşılaştır. İkinci kişi iyelik rakibinin olduğu örnekleri de ölç.",
+      "observable": [
+        "ad_cogul_kanitli"
+      ],
+      "unverified_conditions": [
+        "ilgi_bagi_hedeften_basliyor"
+      ],
+      "conditions": [
+        {
+          "feature": "ad_cogul_kanitli",
+          "level": "A",
+          "label": "Ad biçimsel olarak çoğul",
+          "guard": "POSS_3_PLUR tek başına ad çoğulu değildir. Anlamsal sayı çıkarma.",
+          "evidence": "Bütün yalın ad tabanlı çekim yollarında NUMBER_PL bulunmalı."
+        },
+        {
+          "feature": "ilgi_bagi_hedeften_basliyor",
+          "level": "Y",
+          "label": "İlgi bağı hedefte başlıyor",
+          "guard": "-ın yüzeyi ikinci tekil iyelikle karışır. Sadece hedefe bakma.",
+          "evidence": "CASE_GEN olasılığı ile ilerideki uyumlu iyelik başı arasında bağ ara."
+        }
+      ],
+      "family_contrast": "“Hataları kadar” için tek tutum ve çoğul sahip P414’te düşük güvenli. “Tüm iletilerin olayları” için P350 çoğul ad ve P3sg yolunu korudu.",
+      "family_cards": [
+        "D162",
+        "D175",
+        "D178",
+        "D660",
+        "D975",
+        "D1161",
+        "D1176",
+        "D1302"
+      ],
+      "reviews": {
+        "P418": "../p418_tamlayan_tamlanan/INCELEME.md",
+        "P419": "../p419_bas_ve_fiilimsi/KOSU-INCELEMESI.md"
+      },
+      "branch_link": "../p417_baglam_isaretleri_archive/DALLAR.md#K05-4",
+      "family_link": "../p416_ortak_morfolojik_kurallar_archive/ARSIV.html#K05"
+    },
+    {
+      "id": "K05.5",
+      "family": "K05",
+      "title": "Adın sayısı ve iyelik kişisi",
+      "interpretation": "İkinci kişi iyeliği",
+      "requires": [
+        "ikinci_tekil_sahip",
+        "hedef_tamlanan"
+      ],
+      "match": {
+        "has": [
+          "POSS_2_SING"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "hedef_tamlanan"
+        ],
+        "S": [
+          "ikinci_tekil_sahip"
+        ]
+      },
+      "missing_after_BAC": [
+        "hedef_tamlanan",
+        "ikinci_tekil_sahip"
+      ],
+      "missing_after_B": [
+        "ikinci_tekil_sahip",
+        "hedef_tamlanan"
+      ],
+      "missing_after_BA": [
+        "hedef_tamlanan",
+        "ikinci_tekil_sahip"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": true,
+      "status": "semantic",
+      "decision": "Anlam veya gönderge gerekiyor",
+      "fully_verified": false,
+      "evidence_level": "Doğrudan dal izi saptanmadı",
+      "direct": null,
+      "observation": "P435’te “senin ışığını” için kişi uyumu ayırt edici olabilir. Muhatap bilgisi otomatik doğrulanmadı.",
+      "next_check": "Açık ikinci tekil sahibi ve örtük muhatabı ayır. Üçüncü kişi ve ilgi okumasını karşılaştır.",
+      "observable": [],
+      "unverified_conditions": [
+        "ikinci_tekil_sahip",
+        "hedef_tamlanan"
+      ],
+      "conditions": [
+        {
+          "feature": "ikinci_tekil_sahip",
+          "level": "S",
+          "label": "Sahip ikinci tekil kişi",
+          "guard": "Emrin muhatabı ile nesnenin sahibi farklı olabilir.",
+          "evidence": "Senin gibi bir tamlayanın veya muhatap göndergesinin bu ada bağlılığını ara."
+        },
+        {
+          "feature": "hedef_tamlanan",
+          "level": "Y",
+          "label": "Hedef tamlanan",
+          "guard": "POSS olasılığı hedefin tamlanan olduğunu tek başına göstermez.",
+          "evidence": "Açık ilgi öbeği veya ad tamlamasıyla hedefin birleşebildiği sınırları karşılaştır."
+        }
+      ],
+      "family_contrast": "“Hataları kadar” için tek tutum ve çoğul sahip P414’te düşük güvenli. “Tüm iletilerin olayları” için P350 çoğul ad ve P3sg yolunu korudu.",
+      "family_cards": [
+        "D162",
+        "D175",
+        "D178",
+        "D660",
+        "D975",
+        "D1161",
+        "D1176",
+        "D1302"
+      ],
+      "reviews": {
+        "P435": "../p435_train_aday_denetimi/KOSU-INCELEMESI.md"
+      },
+      "branch_link": "../p417_baglam_isaretleri_archive/DALLAR.md#K05-5",
+      "family_link": "../p416_ortak_morfolojik_kurallar_archive/ARSIV.html#K05"
+    },
+    {
+      "id": "K06.1",
+      "family": "K06",
+      "title": "Bütün ve parça",
+      "interpretation": "Bağlamdan tamamlanan iyelik",
+      "requires": [
+        "butun_tekil_gondergeli",
+        "parca_butune_bagli",
+        "hedef_tamlanan"
+      ],
+      "match": {
+        "has": [
+          "POSS_3_SING"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "hedef_tamlanan"
+        ],
+        "S": [
+          "butun_tekil_gondergeli",
+          "parca_butune_bagli"
+        ]
+      },
+      "missing_after_BAC": [
+        "hedef_tamlanan",
+        "butun_tekil_gondergeli",
+        "parca_butune_bagli"
+      ],
+      "missing_after_B": [
+        "butun_tekil_gondergeli",
+        "parca_butune_bagli",
+        "hedef_tamlanan"
+      ],
+      "missing_after_BA": [
+        "hedef_tamlanan",
+        "butun_tekil_gondergeli",
+        "parca_butune_bagli"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": true,
+      "status": "semantic",
+      "decision": "Anlam veya gönderge gerekiyor",
+      "fully_verified": false,
+      "evidence_level": "Doğrudan dal izi saptanmadı",
+      "direct": null,
+      "observation": "“Bankacıların bir bölümü” ile devamındaki “bir kısmı” aynı bütüne dönebilir. Yakın tamlayan her zaman yazılı değil.",
+      "next_check": "Örtük bütünün kimliğini ve parça ilişkisini metin boyunca izle.",
+      "observable": [],
+      "unverified_conditions": [
+        "butun_tekil_gondergeli",
+        "parca_butune_bagli",
+        "hedef_tamlanan"
+      ],
+      "conditions": [
+        {
+          "feature": "butun_tekil_gondergeli",
+          "level": "S",
+          "label": "Bütün tek bir gönderge",
+          "guard": "Dilbilgisel tekil sayı, tek bir bütünün seçildiğini göstermez.",
+          "evidence": "Önceki metinde aynı parçaya karşılık gelen bütünleri belirle."
+        },
+        {
+          "feature": "parca_butune_bagli",
+          "level": "S",
+          "label": "Parça bütüne bağlı",
+          "guard": "Bir bölümü dizisi hem nesne hem iyelikli baş olabilir.",
+          "evidence": "Parça ilişkisinin hangi açık veya örtük bütüne döndüğünü çöz."
+        },
+        {
+          "feature": "hedef_tamlanan",
+          "level": "Y",
+          "label": "Hedef tamlanan",
+          "guard": "POSS olasılığı hedefin tamlanan olduğunu tek başına göstermez.",
+          "evidence": "Açık ilgi öbeği veya ad tamlamasıyla hedefin birleşebildiği sınırları karşılaştır."
+        }
+      ],
+      "family_contrast": "“Bankacıların bir bölümü” ile “bir kısmı ise” aynı bütüne dönebilir. “Bir bölümü” örneklerinin 10’u iyelikli baş, 6’sı belirtili nesne.",
+      "family_cards": [
+        "D958",
+        "D1072",
+        "D1081",
+        "D1123",
+        "D1140",
+        "D1144"
+      ],
+      "reviews": {},
+      "branch_link": "../p417_baglam_isaretleri_archive/DALLAR.md#K06-1",
+      "family_link": "../p416_ortak_morfolojik_kurallar_archive/ARSIV.html#K06"
+    },
+    {
+      "id": "K06.2",
+      "family": "K06",
+      "title": "Bütün ve parça",
+      "interpretation": "Parçanın belirtme hâli",
+      "requires": [
+        "parca_ayri_nesne",
+        "hedef_belirtili_nesne"
+      ],
+      "match": {
+        "has": [
+          "CASE_ACC"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "parca_ayri_nesne",
+          "hedef_belirtili_nesne"
+        ],
+        "S": []
+      },
+      "missing_after_BAC": [
+        "parca_ayri_nesne",
+        "hedef_belirtili_nesne"
+      ],
+      "missing_after_B": [
+        "parca_ayri_nesne",
+        "hedef_belirtili_nesne"
+      ],
+      "missing_after_BA": [
+        "parca_ayri_nesne",
+        "hedef_belirtili_nesne"
+      ],
+      "needs_semantics": false,
+      "single_link": false,
+      "relation_only": false,
+      "focus": true,
+      "status": "open",
+      "decision": "Çözülmemiş",
+      "fully_verified": false,
+      "evidence_level": "Doğrudan dal izi saptanmadı",
+      "direct": null,
+      "observation": "“Bir bölümü” hem özne hem nesne olabiliyor. P419 açık tamlayana baktı.",
+      "next_check": "Ayrı parçayı yöneten fiili ve belirtme görevini bul. Özne olan parçayı koru.",
+      "observable": [],
+      "unverified_conditions": [
+        "parca_ayri_nesne",
+        "hedef_belirtili_nesne"
+      ],
+      "conditions": [
+        {
+          "feature": "parca_ayri_nesne",
+          "level": "Y",
+          "label": "Parça ayrı nesne",
+          "guard": "İyelikli bir parça da nesne olabilir. Tamlayanı otomatik düşürme.",
+          "evidence": "Parça adının bir yerel fiilin nesne alanında bağımsız baş olup olmadığını denetle."
+        },
+        {
+          "feature": "hedef_belirtili_nesne",
+          "level": "Y",
+          "label": "Hedef belirtili nesne",
+          "guard": "Belirtme adayı veya son ünlü kanıt olarak kendi sonucunu doğrulayamaz.",
+          "evidence": "Yerel fiile bağlanan nesne öbeğini, özne ve tamlanan rakipleriyle karşılaştır."
+        }
+      ],
+      "family_contrast": "“Bankacıların bir bölümü” ile “bir kısmı ise” aynı bütüne dönebilir. “Bir bölümü” örneklerinin 10’u iyelikli baş, 6’sı belirtili nesne.",
+      "family_cards": [
+        "D958",
+        "D1072",
+        "D1081",
+        "D1123",
+        "D1140",
+        "D1144"
+      ],
+      "reviews": {
+        "P419": "../p419_bas_ve_fiilimsi/KOSU-INCELEMESI.md"
+      },
+      "branch_link": "../p417_baglam_isaretleri_archive/DALLAR.md#K06-2",
+      "family_link": "../p416_ortak_morfolojik_kurallar_archive/ARSIV.html#K06"
+    },
+    {
+      "id": "K07.1",
+      "family": "K07",
+      "title": "Araç adı, düğme ve komut",
+      "interpretation": "Seçilen etiket",
+      "requires": [
+        "etiket_ad_siniri",
+        "hedef_belirtili_nesne"
+      ],
+      "match": {
+        "has": [
+          "CASE_ACC"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "etiket_ad_siniri",
+          "hedef_belirtili_nesne"
+        ],
+        "S": []
+      },
+      "missing_after_BAC": [
+        "etiket_ad_siniri",
+        "hedef_belirtili_nesne"
+      ],
+      "missing_after_B": [
+        "etiket_ad_siniri",
+        "hedef_belirtili_nesne"
+      ],
+      "missing_after_BA": [
+        "etiket_ad_siniri",
+        "hedef_belirtili_nesne"
+      ],
+      "needs_semantics": false,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false,
+      "status": "open",
+      "decision": "Çözülmemiş",
+      "fully_verified": false,
+      "evidence_level": "Doğrudan dal izi saptanmadı",
+      "direct": null,
+      "observation": "“Aç’ı tıklatın” bağlamında seçilen etiketin bitişiyle nesne bağı ayrı koşullar.",
+      "next_check": "Etiket aralığını işaretle. Tıklama eyleminin nesnesini doğrudan emirden ayır.",
+      "observable": [],
+      "unverified_conditions": [
+        "etiket_ad_siniri",
+        "hedef_belirtili_nesne"
+      ],
+      "conditions": [
+        {
+          "feature": "etiket_ad_siniri",
+          "level": "Y",
+          "label": "Etiket adının sınırı",
+          "guard": "Ham alıntı sınırı ile düğme adı sınırı aynı olmak zorunda değildir.",
+          "evidence": "Alıntı, kesme, etiket adayı ve tıklama fiili çevresinde olası aralığı belirle."
+        },
+        {
+          "feature": "hedef_belirtili_nesne",
+          "level": "Y",
+          "label": "Hedef belirtili nesne",
+          "guard": "Belirtme adayı veya son ünlü kanıt olarak kendi sonucunu doğrulayamaz.",
+          "evidence": "Yerel fiile bağlanan nesne öbeğini, özne ve tamlanan rakipleriyle karşılaştır."
+        }
+      ],
+      "family_contrast": "“Aç’ı tıklatın”da Aç düğme adı. “Açın” doğrudan yönerge. “Yöneticisi’nde” bir işlem ortamı.",
+      "family_cards": [
+        "D223",
+        "D254",
+        "D273",
+        "D1234",
+        "D1240",
+        "D1278"
+      ],
+      "reviews": {},
+      "branch_link": "../p417_baglam_isaretleri_archive/DALLAR.md#K07-1",
+      "family_link": "../p416_ortak_morfolojik_kurallar_archive/ARSIV.html#K07"
+    },
+    {
+      "id": "K07.2",
+      "family": "K07",
+      "title": "Araç adı, düğme ve komut",
+      "interpretation": "İşlem ortamı",
+      "requires": [
+        "arac_adi_sonu",
+        "ortam_bildiriyor"
+      ],
+      "match": {
+        "has": [
+          "CASE_LOC"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "arac_adi_sonu"
+        ],
+        "S": [
+          "ortam_bildiriyor"
+        ]
+      },
+      "missing_after_BAC": [
+        "arac_adi_sonu",
+        "ortam_bildiriyor"
+      ],
+      "missing_after_B": [
+        "arac_adi_sonu",
+        "ortam_bildiriyor"
+      ],
+      "missing_after_BA": [
+        "arac_adi_sonu",
+        "ortam_bildiriyor"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false,
+      "status": "semantic",
+      "decision": "Anlam veya gönderge gerekiyor",
+      "fully_verified": false,
+      "evidence_level": "Doğrudan dal izi saptanmadı",
+      "direct": null,
+      "observation": "“Yöneticisi’nde” bir işlem ortamı bildirebilir. Eski 52 kontrolün adayları boş.",
+      "next_check": "Önce aday varlığını ayır. Araç içinde yürütülen işlemi fiziksel yer yorumuyla karşılaştır.",
+      "observable": [],
+      "unverified_conditions": [
+        "arac_adi_sonu",
+        "ortam_bildiriyor"
+      ],
+      "conditions": [
+        {
+          "feature": "arac_adi_sonu",
+          "level": "Y",
+          "label": "Araç adının sonu",
+          "guard": "Kesme eksikliği veya birden çok olası ad sınırı kararı engeller.",
+          "evidence": "Tekrarlanan çok sözcüklü adı ve hâl ekini taşıyan son öğeyi hizala."
+        },
+        {
+          "feature": "ortam_bildiriyor",
+          "level": "S",
+          "label": "Ortam bildiriliyor",
+          "guard": "Konum, konu, sahiplik ve zaman okumaları aynı ekle gelebilir.",
+          "evidence": "Bulunma öbeğinin işlemin gerçekleştiği aracı gösterdiğini doğrula."
+        }
+      ],
+      "family_contrast": "“Aç’ı tıklatın”da Aç düğme adı. “Açın” doğrudan yönerge. “Yöneticisi’nde” bir işlem ortamı.",
+      "family_cards": [
+        "D223",
+        "D254",
+        "D273",
+        "D1234",
+        "D1240",
+        "D1278"
+      ],
+      "reviews": {
+        "P435": "../p435_train_aday_denetimi/KOSU-INCELEMESI.md"
+      },
+      "branch_link": "../p417_baglam_isaretleri_archive/DALLAR.md#K07-2",
+      "family_link": "../p416_ortak_morfolojik_kurallar_archive/ARSIV.html#K07"
+    },
+    {
+      "id": "K07.3",
+      "family": "K07",
+      "title": "Araç adı, düğme ve komut",
+      "interpretation": "Araca bağlı tamlayan",
+      "requires": [
+        "arac_adi_sonu",
+        "ilgi_bagi_hedeften_basliyor"
+      ],
+      "match": {
+        "has": [
+          "CASE_GEN"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "arac_adi_sonu",
+          "ilgi_bagi_hedeften_basliyor"
+        ],
+        "S": []
+      },
+      "missing_after_BAC": [
+        "arac_adi_sonu",
+        "ilgi_bagi_hedeften_basliyor"
+      ],
+      "missing_after_B": [
+        "arac_adi_sonu",
+        "ilgi_bagi_hedeften_basliyor"
+      ],
+      "missing_after_BA": [
+        "arac_adi_sonu",
+        "ilgi_bagi_hedeften_basliyor"
+      ],
+      "needs_semantics": false,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false,
+      "status": "open",
+      "decision": "Çözülmemiş",
+      "fully_verified": false,
+      "evidence_level": "Doğrudan dal izi saptanmadı",
+      "direct": null,
+      "observation": "İlgi yönü için koşullu bir yöntem var. Çok sözcüklü araç adının sonuna özgü dal izi yok.",
+      "next_check": "“Ekran Okuyucusu’nun” gibi bir adın bitişini tespit et ve sonraki başa ilgi yönünü bağla.",
+      "observable": [],
+      "unverified_conditions": [
+        "arac_adi_sonu",
+        "ilgi_bagi_hedeften_basliyor"
+      ],
+      "conditions": [
+        {
+          "feature": "arac_adi_sonu",
+          "level": "Y",
+          "label": "Araç adının sonu",
+          "guard": "Kesme eksikliği veya birden çok olası ad sınırı kararı engeller.",
+          "evidence": "Tekrarlanan çok sözcüklü adı ve hâl ekini taşıyan son öğeyi hizala."
+        },
+        {
+          "feature": "ilgi_bagi_hedeften_basliyor",
+          "level": "Y",
+          "label": "İlgi bağı hedefte başlıyor",
+          "guard": "-ın yüzeyi ikinci tekil iyelikle karışır. Sadece hedefe bakma.",
+          "evidence": "CASE_GEN olasılığı ile ilerideki uyumlu iyelik başı arasında bağ ara."
+        }
+      ],
+      "family_contrast": "“Aç’ı tıklatın”da Aç düğme adı. “Açın” doğrudan yönerge. “Yöneticisi’nde” bir işlem ortamı.",
+      "family_cards": [
+        "D223",
+        "D254",
+        "D273",
+        "D1234",
+        "D1240",
+        "D1278"
+      ],
+      "reviews": {
+        "P419": "../p419_bas_ve_fiilimsi/KOSU-INCELEMESI.md"
+      },
+      "branch_link": "../p417_baglam_isaretleri_archive/DALLAR.md#K07-3",
+      "family_link": "../p416_ortak_morfolojik_kurallar_archive/ARSIV.html#K07"
+    },
+    {
+      "id": "K07.4",
+      "family": "K07",
+      "title": "Araç adı, düğme ve komut",
+      "interpretation": "Doğrudan yönerge",
+      "requires": [
+        "muhataba_yonelik_is",
+        "hedef_komut_yuklemi"
+      ],
+      "match": {
+        "has": [
+          "TAM_IMP"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "hedef_komut_yuklemi"
+        ],
+        "S": [
+          "muhataba_yonelik_is"
+        ]
+      },
+      "missing_after_BAC": [
+        "hedef_komut_yuklemi",
+        "muhataba_yonelik_is"
+      ],
+      "missing_after_B": [
+        "muhataba_yonelik_is",
+        "hedef_komut_yuklemi"
+      ],
+      "missing_after_BA": [
+        "hedef_komut_yuklemi",
+        "muhataba_yonelik_is"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false,
+      "status": "semantic",
+      "decision": "Anlam veya gönderge gerekiyor",
+      "fully_verified": false,
+      "evidence_level": "Doğrudan dal izi saptanmadı",
+      "direct": null,
+      "observation": "“Açın” gibi bir çekim ile tıklanacak etiket aynı eylem kökünü paylaşabiliyor.",
+      "next_check": "Yönerge yükleminin muhatabını, tıklanacak düğmeyi ve alıntılanan komutu ayır.",
+      "observable": [],
+      "unverified_conditions": [
+        "muhataba_yonelik_is",
+        "hedef_komut_yuklemi"
+      ],
+      "conditions": [
+        {
+          "feature": "muhataba_yonelik_is",
+          "level": "S",
+          "label": "Muhataba yöneltilen iş",
+          "guard": "Alıntı içindeki komut veya düğme etiketi muhataba yöneltilmiş olmayabilir.",
+          "evidence": "İkinci kişi, yönerge dizisi, hitap biçimi ve alıntının konuşanını denetle."
+        },
+        {
+          "feature": "hedef_komut_yuklemi",
+          "level": "Y",
+          "label": "Hedef komut yüklemi",
+          "guard": "TAM_IMP varlığı olası adlaşmayı veya etiket kullanımını elemez.",
+          "evidence": "Emir adayı ile yerel nesneyi eşleştir, alıntı veya etiket sınırını denetle."
+        }
+      ],
+      "family_contrast": "“Aç’ı tıklatın”da Aç düğme adı. “Açın” doğrudan yönerge. “Yöneticisi’nde” bir işlem ortamı.",
+      "family_cards": [
+        "D223",
+        "D254",
+        "D273",
+        "D1234",
+        "D1240",
+        "D1278"
+      ],
+      "reviews": {},
+      "branch_link": "../p417_baglam_isaretleri_archive/DALLAR.md#K07-4",
+      "family_link": "../p416_ortak_morfolojik_kurallar_archive/ARSIV.html#K07"
+    },
+    {
+      "id": "K08.1",
+      "family": "K08",
+      "title": "Eylem adı ve olumsuz emir",
+      "interpretation": "Eylem adı",
+      "requires": [
+        "islem_adi_bagi",
+        "paralel_gorev_veya_aciklama"
+      ],
+      "match": {
+        "has": [
+          "VN_MA"
+        ],
+        "none": [
+          "TAM_IMP"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "islem_adi_bagi",
+          "paralel_gorev_veya_aciklama"
+        ],
+        "S": []
+      },
+      "missing_after_BAC": [
+        "islem_adi_bagi",
+        "paralel_gorev_veya_aciklama"
+      ],
+      "missing_after_B": [
+        "islem_adi_bagi",
+        "paralel_gorev_veya_aciklama"
+      ],
+      "missing_after_BA": [
+        "islem_adi_bagi",
+        "paralel_gorev_veya_aciklama"
+      ],
+      "needs_semantics": false,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false,
+      "status": "open",
+      "decision": "Çözülmemiş",
+      "fully_verified": false,
+      "evidence_level": "Doğrudan dal izi saptanmadı",
+      "direct": null,
+      "observation": "Adlaştırma adayı tek başına paralel işlem veya açıklama görevini göstermiyor.",
+      "next_check": "İşlem adını yanındaki paralel adla veya açıklamayla bağla. Yasak cümlesini ayrı tut.",
+      "observable": [],
+      "unverified_conditions": [
+        "islem_adi_bagi",
+        "paralel_gorev_veya_aciklama"
+      ],
+      "conditions": [
+        {
+          "feature": "islem_adi_bagi",
+          "level": "Y",
+          "label": "İşlem adı bağı",
+          "guard": "Satır sonu ve nokta işlem adı kanıtı değildir.",
+          "evidence": "Paralel işlem adlarıyla adlaşmış fiilin nesnesini ve başlık yerini karşılaştır."
+        },
+        {
+          "feature": "paralel_gorev_veya_aciklama",
+          "level": "Y",
+          "label": "Paralel görev veya açıklama",
+          "guard": "Tek sözcük grubunda satır düzeni ve komşu kayıtlar kaybolabilir.",
+          "evidence": "Görünür metinde eş biçimli satırlar ve izlekteki açıklayıcı yüklemleri ara."
+        }
+      ],
+      "family_contrast": "“Alay etme” bir yasak olabilir. “Sohbet etme yeteneği” ve iki “tanımlama” örneği bir işi adlandırıyor.",
+      "family_cards": [
+        "D206",
+        "D1206",
+        "D1309",
+        "D1310",
+        "D1311",
+        "D1314"
+      ],
+      "reviews": {},
+      "branch_link": "../p417_baglam_isaretleri_archive/DALLAR.md#K08-1",
+      "family_link": "../p416_ortak_morfolojik_kurallar_archive/ARSIV.html#K08"
+    },
+    {
+      "id": "K08.2",
+      "family": "K08",
+      "title": "Eylem adı ve olumsuz emir",
+      "interpretation": "Ad tamlamasında fiilimsi",
+      "requires": [
+        "ad_basi_var",
+        "eylem_adi_belirten"
+      ],
+      "match": {
+        "has": [
+          "VN_MA"
+        ],
+        "none": [
+          "TAM_IMP"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "ad_basi_var",
+          "eylem_adi_belirten"
+        ],
+        "S": []
+      },
+      "missing_after_BAC": [
+        "ad_basi_var",
+        "eylem_adi_belirten"
+      ],
+      "missing_after_B": [
+        "ad_basi_var",
+        "eylem_adi_belirten"
+      ],
+      "missing_after_BA": [
+        "ad_basi_var",
+        "eylem_adi_belirten"
+      ],
+      "needs_semantics": false,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false,
+      "status": "open",
+      "decision": "Çözülmemiş",
+      "fully_verified": false,
+      "evidence_level": "Doğrudan dal izi saptanmadı",
+      "direct": null,
+      "observation": "“Sohbet etme yeteneği” bir ad başına bağlanıyor. P432’nin daha sağdaki fiilimsi adayları bu bağı kurmuyor.",
+      "next_check": "Eylem adının nitelediği adı ve aradaki öbek sınırını birlikte doğrula.",
+      "observable": [],
+      "unverified_conditions": [
+        "ad_basi_var",
+        "eylem_adi_belirten"
+      ],
+      "conditions": [
+        {
+          "feature": "ad_basi_var",
+          "level": "Y",
+          "label": "Ad başı var",
+          "guard": "Bir adın varlığı, hedefin ona bağlı olduğunu göstermez.",
+          "evidence": "Sağdaki ad ve adlaşma adaylarını yan cümle sınırına kadar listele."
+        },
+        {
+          "feature": "eylem_adi_belirten",
+          "level": "Y",
+          "label": "Eylem adı belirten",
+          "guard": "Komşu ad yeni bir öbek başlatabilir.",
+          "evidence": "VN_MA adayı ardından gelen iyelikli başın türünü belirtiyor mu denetle."
+        }
+      ],
+      "family_contrast": "“Alay etme” bir yasak olabilir. “Sohbet etme yeteneği” ve iki “tanımlama” örneği bir işi adlandırıyor.",
+      "family_cards": [
+        "D206",
+        "D1206",
+        "D1309",
+        "D1310",
+        "D1311",
+        "D1314"
+      ],
+      "reviews": {
+        "P432": "../p432_adil_fiilimsi/KOSU-INCELEMESI.md"
+      },
+      "branch_link": "../p417_baglam_isaretleri_archive/DALLAR.md#K08-2",
+      "family_link": "../p416_ortak_morfolojik_kurallar_archive/ARSIV.html#K08"
+    },
+    {
+      "id": "K08.3",
+      "family": "K08",
+      "title": "Eylem adı ve olumsuz emir",
+      "interpretation": "Olumsuz emir",
+      "requires": [
+        "hedef_komut_yuklemi",
+        "yasak_hedef_eylemde"
+      ],
+      "match": {
+        "seq": [
+          "POLARITY_NEG",
+          "TAM_IMP"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "hedef_komut_yuklemi"
+        ],
+        "S": [
+          "yasak_hedef_eylemde"
+        ]
+      },
+      "missing_after_BAC": [
+        "hedef_komut_yuklemi",
+        "yasak_hedef_eylemde"
+      ],
+      "missing_after_B": [
+        "hedef_komut_yuklemi",
+        "yasak_hedef_eylemde"
+      ],
+      "missing_after_BA": [
+        "hedef_komut_yuklemi",
+        "yasak_hedef_eylemde"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false,
+      "status": "semantic",
+      "decision": "Anlam veya gönderge gerekiyor",
+      "fully_verified": false,
+      "evidence_level": "Doğrudan dal izi saptanmadı",
+      "direct": null,
+      "observation": "“Alay etme” bir yasak olabileceği gibi adlaşmış bir öbeğin başlangıcı olabilir.",
+      "next_check": "Olumsuzluğun hedef fiile ve muhataba yöneldiğini yüklem göreviyle birlikte belirle.",
+      "observable": [],
+      "unverified_conditions": [
+        "hedef_komut_yuklemi",
+        "yasak_hedef_eylemde"
+      ],
+      "conditions": [
+        {
+          "feature": "hedef_komut_yuklemi",
+          "level": "Y",
+          "label": "Hedef komut yüklemi",
+          "guard": "TAM_IMP varlığı olası adlaşmayı veya etiket kullanımını elemez.",
+          "evidence": "Emir adayı ile yerel nesneyi eşleştir, alıntı veya etiket sınırını denetle."
+        },
+        {
+          "feature": "yasak_hedef_eylemde",
+          "level": "S",
+          "label": "Yasak hedef eylemde",
+          "guard": "Olumsuz yan cümle, araç adı veya başlık yasak getirmeyebilir.",
+          "evidence": "Olumsuzluk ile emri aynı yargıya bağla, yasağın kime yöneldiğini belirle."
+        }
+      ],
+      "family_contrast": "“Alay etme” bir yasak olabilir. “Sohbet etme yeteneği” ve iki “tanımlama” örneği bir işi adlandırıyor.",
+      "family_cards": [
+        "D206",
+        "D1206",
+        "D1309",
+        "D1310",
+        "D1311",
+        "D1314"
+      ],
+      "reviews": {},
+      "branch_link": "../p417_baglam_isaretleri_archive/DALLAR.md#K08-3",
+      "family_link": "../p416_ortak_morfolojik_kurallar_archive/ARSIV.html#K08"
+    },
+    {
+      "id": "K08.4",
+      "family": "K08",
+      "title": "Eylem adı ve olumsuz emir",
+      "interpretation": "Olumsuz eylem adı",
+      "requires": [
+        "islem_adi_bagi",
+        "olumsuzluk_hedef_fiilde"
+      ],
+      "match": {
+        "seq": [
+          "POLARITY_NEG",
+          "VN_MA"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [
+          "olumsuzluk_hedef_fiilde"
+        ],
+        "C": [],
+        "Y": [
+          "islem_adi_bagi"
+        ],
+        "S": []
+      },
+      "missing_after_BAC": [
+        "islem_adi_bagi"
+      ],
+      "missing_after_B": [
+        "islem_adi_bagi",
+        "olumsuzluk_hedef_fiilde"
+      ],
+      "missing_after_BA": [
+        "islem_adi_bagi"
+      ],
+      "needs_semantics": false,
+      "single_link": true,
+      "relation_only": false,
+      "focus": false,
+      "status": "open",
+      "decision": "Çözülmemiş",
+      "fully_verified": false,
+      "evidence_level": "Doğrudan dal izi saptanmadı",
+      "direct": null,
+      "observation": "Olumsuzluk için biçim koşulu tanımlı. İşlem adı bağı henüz gösterilmedi.",
+      "next_check": "Olumsuzluk ve eylem adı zincirini aynı yolda ara. Olumsuz emirle karşılaştır.",
+      "observable": [
+        "olumsuzluk_hedef_fiilde"
+      ],
+      "unverified_conditions": [
+        "islem_adi_bagi"
+      ],
+      "conditions": [
+        {
+          "feature": "islem_adi_bagi",
+          "level": "Y",
+          "label": "İşlem adı bağı",
+          "guard": "Satır sonu ve nokta işlem adı kanıtı değildir.",
+          "evidence": "Paralel işlem adlarıyla adlaşmış fiilin nesnesini ve başlık yerini karşılaştır."
+        },
+        {
+          "feature": "olumsuzluk_hedef_fiilde",
+          "level": "A",
+          "label": "Hedef fiilin olumsuzluğu",
+          "guard": "Başka sözcükteki olumsuzluğu taşıma. Bu bilgi yasak anlamı vermez.",
+          "evidence": "Aynı doğrudan fiil tabanında bütün adaylarda POLARITY_NEG bulunmalı."
+        }
+      ],
+      "family_contrast": "“Alay etme” bir yasak olabilir. “Sohbet etme yeteneği” ve iki “tanımlama” örneği bir işi adlandırıyor.",
+      "family_cards": [
+        "D206",
+        "D1206",
+        "D1309",
+        "D1310",
+        "D1311",
+        "D1314"
+      ],
+      "reviews": {},
+      "branch_link": "../p417_baglam_isaretleri_archive/DALLAR.md#K08-4",
+      "family_link": "../p416_ortak_morfolojik_kurallar_archive/ARSIV.html#K08"
+    },
+    {
+      "id": "K09.1",
+      "family": "K09",
+      "title": "Kip, kişi ve ad yüklemi",
+      "interpretation": "Birinci tekil istek",
+      "requires": [
+        "konusan_eyleyici",
+        "istek_kipi_bagi"
+      ],
+      "match": {
+        "seq": [
+          "TAM_OPT",
+          "AGR_1_SING"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "istek_kipi_bagi"
+        ],
+        "S": [
+          "konusan_eyleyici"
+        ]
+      },
+      "missing_after_BAC": [
+        "istek_kipi_bagi",
+        "konusan_eyleyici"
+      ],
+      "missing_after_B": [
+        "konusan_eyleyici",
+        "istek_kipi_bagi"
+      ],
+      "missing_after_BA": [
+        "istek_kipi_bagi",
+        "konusan_eyleyici"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false,
+      "status": "semantic",
+      "decision": "Anlam veya gönderge gerekiyor",
+      "fully_verified": false,
+      "evidence_level": "Doğrudan dal izi saptanmadı",
+      "direct": null,
+      "observation": "“Kalayım” gibi biçimlerde kişi işareti anlatıcı ile aktarılan konuşmacıyı ayırmıyor.",
+      "next_check": "Konuşan eyleyiciyi istek yüklemine bağla. Ad yüklemi rakibini koru.",
+      "observable": [],
+      "unverified_conditions": [
+        "konusan_eyleyici",
+        "istek_kipi_bagi"
+      ],
+      "conditions": [
+        {
+          "feature": "konusan_eyleyici",
+          "level": "S",
+          "label": "Konuşan eyleyici",
+          "guard": "Konuşan, alıntılanan kişi veya eylemden etkilenen kişi farklı olabilir.",
+          "evidence": "Birinci kişiyi, aktarılan söz ve denetleyen özneyle ilişkilendir."
+        },
+        {
+          "feature": "istek_kipi_bagi",
+          "level": "Y",
+          "label": "İstek kipi bağı",
+          "guard": "-ayım biçimi tek başına kip ve taban seçtirmez.",
+          "evidence": "İstek ve birinci kişi olasılığını özne, kip ve yan tümceyle karşılaştır."
+        }
+      ],
+      "family_contrast": "“Kalayım” birinci tekil istek. “Ben … bir bayanım”da yüklem ad. “Benim” sözüyle kurulan iyelikte başka ilişki var.",
+      "family_cards": [
+        "D110",
+        "D121",
+        "D123",
+        "D135",
+        "D195",
+        "D1195"
+      ],
+      "reviews": {},
+      "branch_link": "../p417_baglam_isaretleri_archive/DALLAR.md#K09-1",
+      "family_link": "../p416_ortak_morfolojik_kurallar_archive/ARSIV.html#K09"
+    },
+    {
+      "id": "K09.2",
+      "family": "K09",
+      "title": "Kip, kişi ve ad yüklemi",
+      "interpretation": "Ad yüklemi",
+      "requires": [
+        "ad_yuklemi",
+        "ozne_birinci_tekil"
+      ],
+      "match": {
+        "root": [
+          "NOUN",
+          "ADJ",
+          "PROPN"
+        ],
+        "has": [
+          "AGR_1_SING"
+        ],
+        "any": [
+          "COP_PRESENT",
+          "COP_PAST",
+          "COP_EVID"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "ad_yuklemi",
+          "ozne_birinci_tekil"
+        ],
+        "S": []
+      },
+      "missing_after_BAC": [
+        "ad_yuklemi",
+        "ozne_birinci_tekil"
+      ],
+      "missing_after_B": [
+        "ad_yuklemi",
+        "ozne_birinci_tekil"
+      ],
+      "missing_after_BA": [
+        "ad_yuklemi",
+        "ozne_birinci_tekil"
+      ],
+      "needs_semantics": false,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false,
+      "status": "open",
+      "decision": "Çözülmemiş",
+      "fully_verified": false,
+      "evidence_level": "Doğrudan dal izi saptanmadı",
+      "direct": null,
+      "observation": "“Ben … bir bayanım” için ad yüklemi ile birinci tekil özne bağı birlikte gerekli.",
+      "next_check": "Özne ile ek fiili aynı tümcede eşleştir. Birinci tekil iyelikle karşılaştır.",
+      "observable": [],
+      "unverified_conditions": [
+        "ad_yuklemi",
+        "ozne_birinci_tekil"
+      ],
+      "conditions": [
+        {
+          "feature": "ad_yuklemi",
+          "level": "Y",
+          "label": "Ad yüklemi",
+          "guard": "Aynı kişi sonu iyelikte de görülebilir.",
+          "evidence": "Ad kökü ve bildirme adayını özne ve yüklem konumuyla karşılaştır."
+        },
+        {
+          "feature": "ozne_birinci_tekil",
+          "level": "Y",
+          "label": "Özne birinci tekil kişi",
+          "guard": "Örtük özne, başka yan cümle veya alıntı kapsamı belirsiz olabilir.",
+          "evidence": "Ben veya uyumlu kişi işaretinin yerel yüklemin öznesi olduğunu doğrula."
+        }
+      ],
+      "family_contrast": "“Kalayım” birinci tekil istek. “Ben … bir bayanım”da yüklem ad. “Benim” sözüyle kurulan iyelikte başka ilişki var.",
+      "family_cards": [
+        "D110",
+        "D121",
+        "D123",
+        "D135",
+        "D195",
+        "D1195"
+      ],
+      "reviews": {},
+      "branch_link": "../p417_baglam_isaretleri_archive/DALLAR.md#K09-2",
+      "family_link": "../p416_ortak_morfolojik_kurallar_archive/ARSIV.html#K09"
+    },
+    {
+      "id": "K09.3",
+      "family": "K09",
+      "title": "Kip, kişi ve ad yüklemi",
+      "interpretation": "Koşullu eylem",
+      "requires": [
+        "eylem_yuklemi",
+        "kosul_bagi"
+      ],
+      "match": {
+        "has": [
+          "TAM_COND"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "eylem_yuklemi",
+          "kosul_bagi"
+        ],
+        "S": []
+      },
+      "missing_after_BAC": [
+        "eylem_yuklemi",
+        "kosul_bagi"
+      ],
+      "missing_after_B": [
+        "eylem_yuklemi",
+        "kosul_bagi"
+      ],
+      "missing_after_BA": [
+        "eylem_yuklemi",
+        "kosul_bagi"
+      ],
+      "needs_semantics": false,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false,
+      "status": "open",
+      "decision": "Çözülmemiş",
+      "fully_verified": false,
+      "evidence_level": "Doğrudan dal izi saptanmadı",
+      "direct": null,
+      "observation": "P432’de “ise” tek çekim dayanağı olabiliyor. Koşul bağlantısı böylece doğrulanmıyor.",
+      "next_check": "Koşul yan cümlesinin yüklemini ve sonucunu ayır. Bağlayıcı kullanımları ayrıca izle.",
+      "observable": [],
+      "unverified_conditions": [
+        "eylem_yuklemi",
+        "kosul_bagi"
+      ],
+      "conditions": [
+        {
+          "feature": "eylem_yuklemi",
+          "level": "Y",
+          "label": "Fiil yüklemi",
+          "guard": "Bir önerinin VERB ile bitmesi ad yüklemi olasılığını kaldırmaz.",
+          "evidence": "Çekimli fiil adayının özneyle ilişkisini ve yargı sınırını ara."
+        },
+        {
+          "feature": "kosul_bagi",
+          "level": "Y",
+          "label": "Koşul bağı",
+          "guard": "-sa dilek de bildirebilir. Koşul her zaman açık ek taşımaz.",
+          "evidence": "Koşul biçimi ve sonuç yargısının sınırlarını, olumsuz önkoşulu birlikte çöz."
+        }
+      ],
+      "family_contrast": "“Kalayım” birinci tekil istek. “Ben … bir bayanım”da yüklem ad. “Benim” sözüyle kurulan iyelikte başka ilişki var.",
+      "family_cards": [
+        "D110",
+        "D121",
+        "D123",
+        "D135",
+        "D195",
+        "D1195"
+      ],
+      "reviews": {
+        "P432": "../p432_adil_fiilimsi/KOSU-INCELEMESI.md",
+        "P434": "../p434_bag_ozeti/KOSU-INCELEMESI.md"
+      },
+      "branch_link": "../p417_baglam_isaretleri_archive/DALLAR.md#K09-3",
+      "family_link": "../p416_ortak_morfolojik_kurallar_archive/ARSIV.html#K09"
+    },
+    {
+      "id": "K09.4",
+      "family": "K09",
+      "title": "Kip, kişi ve ad yüklemi",
+      "interpretation": "Geçmiş eylem",
+      "requires": [
+        "eylem_yuklemi",
+        "gecmis_olay"
+      ],
+      "match": {
+        "has": [
+          "TAM_PAST"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "eylem_yuklemi"
+        ],
+        "S": [
+          "gecmis_olay"
+        ]
+      },
+      "missing_after_BAC": [
+        "eylem_yuklemi",
+        "gecmis_olay"
+      ],
+      "missing_after_B": [
+        "eylem_yuklemi",
+        "gecmis_olay"
+      ],
+      "missing_after_BA": [
+        "eylem_yuklemi",
+        "gecmis_olay"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false,
+      "status": "semantic",
+      "decision": "Anlam veya gönderge gerekiyor",
+      "fully_verified": false,
+      "evidence_level": "Doğrudan dal izi saptanmadı",
+      "direct": null,
+      "observation": "Bir geçmiş zaman adayı anlatılan olayın geçmişte olduğunu tek başına kanıtlamıyor.",
+      "next_check": "Olayın zamanını ve yerel yüklemi birlikte doğrula. Ad ve ek fiil rakiplerini karşılaştır.",
+      "observable": [],
+      "unverified_conditions": [
+        "eylem_yuklemi",
+        "gecmis_olay"
+      ],
+      "conditions": [
+        {
+          "feature": "eylem_yuklemi",
+          "level": "Y",
+          "label": "Fiil yüklemi",
+          "guard": "Bir önerinin VERB ile bitmesi ad yüklemi olasılığını kaldırmaz.",
+          "evidence": "Çekimli fiil adayının özneyle ilişkisini ve yargı sınırını ara."
+        },
+        {
+          "feature": "gecmis_olay",
+          "level": "S",
+          "label": "Geçmiş olay",
+          "guard": "TAM_PAST ile geçmişte gerçekten olmuş bir olay aynı bilgi değildir.",
+          "evidence": "Geçmiş zaman biçimi ile olayın anlatıdaki zaman dayanağını karşılaştır."
+        }
+      ],
+      "family_contrast": "“Kalayım” birinci tekil istek. “Ben … bir bayanım”da yüklem ad. “Benim” sözüyle kurulan iyelikte başka ilişki var.",
+      "family_cards": [
+        "D110",
+        "D121",
+        "D123",
+        "D135",
+        "D195",
+        "D1195"
+      ],
+      "reviews": {},
+      "branch_link": "../p417_baglam_isaretleri_archive/DALLAR.md#K09-4",
+      "family_link": "../p416_ortak_morfolojik_kurallar_archive/ARSIV.html#K09"
+    },
+    {
+      "id": "K09.5",
+      "family": "K09",
+      "title": "Kip, kişi ve ad yüklemi",
+      "interpretation": "Birinci tekil iyelik",
+      "requires": [
+        "hedef_tamlanan",
+        "konusan_sahip"
+      ],
+      "match": {
+        "has": [
+          "POSS_1_SING"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "hedef_tamlanan"
+        ],
+        "S": [
+          "konusan_sahip"
+        ]
+      },
+      "missing_after_BAC": [
+        "hedef_tamlanan",
+        "konusan_sahip"
+      ],
+      "missing_after_B": [
+        "hedef_tamlanan",
+        "konusan_sahip"
+      ],
+      "missing_after_BA": [
+        "hedef_tamlanan",
+        "konusan_sahip"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false,
+      "status": "semantic",
+      "decision": "Anlam veya gönderge gerekiyor",
+      "fully_verified": false,
+      "evidence_level": "Doğrudan dal izi saptanmadı",
+      "direct": null,
+      "observation": "P421-C’de birinci tekil sahip açıkken başka bir dal doğru yolu dışladı. Bu dalın otomatik sahip çözümü yok.",
+      "next_check": "Konuşanı sahip olarak bağla. “Benim” ile “ben” ayrımını kişi ve yüklem düzeyinde denetle.",
+      "observable": [],
+      "unverified_conditions": [
+        "hedef_tamlanan",
+        "konusan_sahip"
+      ],
+      "conditions": [
+        {
+          "feature": "hedef_tamlanan",
+          "level": "Y",
+          "label": "Hedef tamlanan",
+          "guard": "POSS olasılığı hedefin tamlanan olduğunu tek başına göstermez.",
+          "evidence": "Açık ilgi öbeği veya ad tamlamasıyla hedefin birleşebildiği sınırları karşılaştır."
+        },
+        {
+          "feature": "konusan_sahip",
+          "level": "S",
+          "label": "Konuşan sahip",
+          "guard": "Birinci kişi yüklemi, konuşanın sahipliğini göstermez.",
+          "evidence": "Benim gibi bir tamlayanın işaret ettiği kişiyi ilgili adla eşleştir."
+        }
+      ],
+      "family_contrast": "“Kalayım” birinci tekil istek. “Ben … bir bayanım”da yüklem ad. “Benim” sözüyle kurulan iyelikte başka ilişki var.",
+      "family_cards": [
+        "D110",
+        "D121",
+        "D123",
+        "D135",
+        "D195",
+        "D1195"
+      ],
+      "reviews": {
+        "P421": "../p421_yanlis_askiya_alma/KOSU-INCELEMESI.md",
+        "P422": "../p422_belirtisiz_tamlama/KOSU-INCELEMESI.md"
+      },
+      "branch_link": "../p417_baglam_isaretleri_archive/DALLAR.md#K09-5",
+      "family_link": "../p416_ortak_morfolojik_kurallar_archive/ARSIV.html#K09"
+    },
+    {
+      "id": "K10.1",
+      "family": "K10",
+      "title": "Birleşik eylem ve zorunluluk",
+      "interpretation": "Zorunluluk ilişkisi",
+      "requires": [
+        "mastar_oznesi_uyumlu",
+        "zorunluluk_yuklemi"
+      ],
+      "match": {},
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "mastar_oznesi_uyumlu"
+        ],
+        "S": [
+          "zorunluluk_yuklemi"
+        ]
+      },
+      "missing_after_BAC": [
+        "mastar_oznesi_uyumlu",
+        "zorunluluk_yuklemi"
+      ],
+      "missing_after_B": [
+        "mastar_oznesi_uyumlu",
+        "zorunluluk_yuklemi"
+      ],
+      "missing_after_BA": [
+        "mastar_oznesi_uyumlu",
+        "zorunluluk_yuklemi"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": true,
+      "focus": false,
+      "status": "semantic",
+      "decision": "Anlam veya gönderge gerekiyor",
+      "fully_verified": false,
+      "evidence_level": "Doğrudan dal izi saptanmadı",
+      "direct": null,
+      "observation": "“Zorunda kalmak” ile “yalnız kalmak” farklı yüklem ilişkileri kuruyor.",
+      "next_check": "Mastarı, eyleyiciyi ve zorunluluk anlamını birlikte kaydet. Yalnız ilişki çıktısını değerlendir.",
+      "observable": [],
+      "unverified_conditions": [
+        "mastar_oznesi_uyumlu",
+        "zorunluluk_yuklemi"
+      ],
+      "conditions": [
+        {
+          "feature": "mastar_oznesi_uyumlu",
+          "level": "Y",
+          "label": "Mastarın özne uyumu",
+          "guard": "Amaç öbeği ve başka eyleyici olasılıkları denetimi engeller.",
+          "evidence": "Mastarın örtük öznesini denetleyen kişiyle ana fiilin katılımcısını eşleştir."
+        },
+        {
+          "feature": "zorunluluk_yuklemi",
+          "level": "S",
+          "label": "Zorunluluk yüklemi",
+          "guard": "Tek başına kalmak veya olmak zorunluluk bildirmez.",
+          "evidence": "Mastar, gereklilik ifadesi ve zorunda kalmak gibi yapıların yüklem ilişkisini denetle."
+        }
+      ],
+      "family_contrast": "“Yemek zorunda kalmak” ile “yalnız kalmak” aynı yapıyı kurmuyor. “Dikkate almak” ayrı iki sözcük.",
+      "family_cards": [
+        "D104",
+        "D114",
+        "D119",
+        "D357",
+        "D524",
+        "D645"
+      ],
+      "reviews": {},
+      "branch_link": "../p417_baglam_isaretleri_archive/DALLAR.md#K10-1",
+      "family_link": "../p416_ortak_morfolojik_kurallar_archive/ARSIV.html#K10"
+    },
+    {
+      "id": "K10.2",
+      "family": "K10",
+      "title": "Birleşik eylem ve zorunluluk",
+      "interpretation": "Birleşik yüklemin fiili",
+      "requires": [
+        "ad_ve_fiil_ortak_anlam",
+        "hedef_yardimci_fiil"
+      ],
+      "match": {
+        "root": [
+          "VERB"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [],
+        "S": [
+          "ad_ve_fiil_ortak_anlam",
+          "hedef_yardimci_fiil"
+        ]
+      },
+      "missing_after_BAC": [
+        "ad_ve_fiil_ortak_anlam",
+        "hedef_yardimci_fiil"
+      ],
+      "missing_after_B": [
+        "ad_ve_fiil_ortak_anlam",
+        "hedef_yardimci_fiil"
+      ],
+      "missing_after_BA": [
+        "ad_ve_fiil_ortak_anlam",
+        "hedef_yardimci_fiil"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false,
+      "status": "semantic",
+      "decision": "Anlam veya gönderge gerekiyor",
+      "fully_verified": false,
+      "evidence_level": "Doğrudan dal izi saptanmadı",
+      "direct": null,
+      "observation": "“Dikkate almak”ta ad ve yardımcı eylem ortak anlam taşıyor. İki komşu adayın varlığı yetersiz.",
+      "next_check": "Bütün yüklemi bağımsız ad ve fiil birleşiminden ayır. Tek tek yüzey ezberleme.",
+      "observable": [],
+      "unverified_conditions": [
+        "ad_ve_fiil_ortak_anlam",
+        "hedef_yardimci_fiil"
+      ],
+      "conditions": [
+        {
+          "feature": "ad_ve_fiil_ortak_anlam",
+          "level": "S",
+          "label": "Ad ve fiil ortak anlamda",
+          "guard": "Sık yan yanalık tek başına birleşik anlam kurmaz.",
+          "evidence": "Olası kalıbı ayrı nesne ve yüklem okumasıyla karşılaştır."
+        },
+        {
+          "feature": "hedef_yardimci_fiil",
+          "level": "S",
+          "label": "Hedef yardımcı fiil",
+          "guard": "Aynı fiil bağımsız sözlük anlamıyla da kullanılabilir.",
+          "evidence": "Fiilin eylem yükünü önceki ad veya mastarla nasıl paylaştığını değerlendir."
+        }
+      ],
+      "family_contrast": "“Yemek zorunda kalmak” ile “yalnız kalmak” aynı yapıyı kurmuyor. “Dikkate almak” ayrı iki sözcük.",
+      "family_cards": [
+        "D104",
+        "D114",
+        "D119",
+        "D357",
+        "D524",
+        "D645"
+      ],
+      "reviews": {},
+      "branch_link": "../p417_baglam_isaretleri_archive/DALLAR.md#K10-2",
+      "family_link": "../p416_ortak_morfolojik_kurallar_archive/ARSIV.html#K10"
+    },
+    {
+      "id": "K11.1",
+      "family": "K11",
+      "title": "Geniş zaman ikilemesi",
+      "interpretation": "İlk fiil",
+      "requires": [
+        "ayni_tabanli_karsit_cift",
+        "ortak_zaman_siniri",
+        "ilk_oge"
+      ],
+      "match": {
+        "root": [
+          "VERB"
+        ],
+        "has": [
+          "TAM_AOR"
+        ],
+        "none": [
+          "POLARITY_NEG"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [
+          "ayni_tabanli_karsit_cift",
+          "ilk_oge"
+        ],
+        "Y": [
+          "ortak_zaman_siniri"
+        ],
+        "S": []
+      },
+      "missing_after_BAC": [
+        "ortak_zaman_siniri"
+      ],
+      "missing_after_B": [
+        "ayni_tabanli_karsit_cift",
+        "ortak_zaman_siniri",
+        "ilk_oge"
+      ],
+      "missing_after_BA": [
+        "ortak_zaman_siniri",
+        "ayni_tabanli_karsit_cift",
+        "ilk_oge"
+      ],
+      "needs_semantics": false,
+      "single_link": true,
+      "relation_only": false,
+      "focus": false,
+      "status": "open",
+      "decision": "Çözülmemiş",
+      "fully_verified": false,
+      "evidence_level": "Doğrudan dal izi saptanmadı",
+      "direct": null,
+      "observation": "Karşıt çiftin ilk öğesi için biçim taslağı var. “Gelir” aynı zamanda ad olabilir.",
+      "next_check": "İki fiilin aynı zaman sınırını verdiğini ilk öğede doğrula. “Hazineye gelir getirmek” örneğini dışarıda tut.",
+      "observable": [
+        "ayni_tabanli_karsit_cift",
+        "ilk_oge"
+      ],
+      "unverified_conditions": [
+        "ortak_zaman_siniri"
+      ],
+      "conditions": [
+        {
+          "feature": "ayni_tabanli_karsit_cift",
+          "level": "C",
+          "label": "Aynı tabanlı karşıt çift",
+          "guard": "İki ayrı yargı da biçimce eşleşebilir. Ortak zaman sınırı ayrıca gerekir.",
+          "evidence": "Ardışık iki sözcüğün bütün yolları ortak fiil tabanlı, ilki olumlu ikincisi olumsuz geniş zamanlı olmalı."
+        },
+        {
+          "feature": "ortak_zaman_siniri",
+          "level": "Y",
+          "label": "Ortak zaman sınırı",
+          "guard": "Karşıt biçim çifti iki bağımsız yargı da bildirebilir.",
+          "evidence": "Çiftin bağlı olduğu ana olay ile zaman ilişkisini ve tümce ayrımını belirle."
+        },
+        {
+          "feature": "ilk_oge",
+          "level": "C",
+          "label": "Çiftin ilk öğesi",
+          "guard": "Cümle başındaki ilk sözcük anlamına gelmez. Çift belirsizse atama yapma.",
+          "evidence": "Doğrulanmış biçim çiftinin solundaki olumlu fiilin hedef olduğunu denetle."
+        }
+      ],
+      "family_contrast": "“Göreve gelir gelmez” zaman bağı kuruyor. “Hazineye gelir getirmek”te gelir ad.",
+      "family_cards": [
+        "D06",
+        "D07",
+        "D55",
+        "D56",
+        "D65"
+      ],
+      "reviews": {},
+      "branch_link": "../p417_baglam_isaretleri_archive/DALLAR.md#K11-1",
+      "family_link": "../p416_ortak_morfolojik_kurallar_archive/ARSIV.html#K11"
+    },
+    {
+      "id": "K11.2",
+      "family": "K11",
+      "title": "Geniş zaman ikilemesi",
+      "interpretation": "İkinci fiil",
+      "requires": [
+        "ayni_tabanli_karsit_cift",
+        "ortak_zaman_siniri",
+        "ikinci_oge"
+      ],
+      "match": {
+        "root": [
+          "VERB"
+        ],
+        "has": [
+          "POLARITY_NEG",
+          "TAM_AOR"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [
+          "ayni_tabanli_karsit_cift",
+          "ikinci_oge"
+        ],
+        "Y": [
+          "ortak_zaman_siniri"
+        ],
+        "S": []
+      },
+      "missing_after_BAC": [
+        "ortak_zaman_siniri"
+      ],
+      "missing_after_B": [
+        "ayni_tabanli_karsit_cift",
+        "ortak_zaman_siniri",
+        "ikinci_oge"
+      ],
+      "missing_after_BA": [
+        "ortak_zaman_siniri",
+        "ayni_tabanli_karsit_cift",
+        "ikinci_oge"
+      ],
+      "needs_semantics": false,
+      "single_link": true,
+      "relation_only": false,
+      "focus": false,
+      "status": "open",
+      "decision": "Çözülmemiş",
+      "fully_verified": false,
+      "evidence_level": "Doğrudan dal izi saptanmadı",
+      "direct": null,
+      "observation": "Olumsuz geniş zaman ikinci öğe olabilir. Bağımsız olumsuz yargı da mümkün.",
+      "next_check": "“Gelir gelmez” içindeki ikinci fiili ilkine bağla. İki konumu tek çift olarak say.",
+      "observable": [
+        "ayni_tabanli_karsit_cift",
+        "ikinci_oge"
+      ],
+      "unverified_conditions": [
+        "ortak_zaman_siniri"
+      ],
+      "conditions": [
+        {
+          "feature": "ayni_tabanli_karsit_cift",
+          "level": "C",
+          "label": "Aynı tabanlı karşıt çift",
+          "guard": "İki ayrı yargı da biçimce eşleşebilir. Ortak zaman sınırı ayrıca gerekir.",
+          "evidence": "Ardışık iki sözcüğün bütün yolları ortak fiil tabanlı, ilki olumlu ikincisi olumsuz geniş zamanlı olmalı."
+        },
+        {
+          "feature": "ortak_zaman_siniri",
+          "level": "Y",
+          "label": "Ortak zaman sınırı",
+          "guard": "Karşıt biçim çifti iki bağımsız yargı da bildirebilir.",
+          "evidence": "Çiftin bağlı olduğu ana olay ile zaman ilişkisini ve tümce ayrımını belirle."
+        },
+        {
+          "feature": "ikinci_oge",
+          "level": "C",
+          "label": "Çiftin ikinci öğesi",
+          "guard": "Bitişiklik ve aynı taban koşulu sağlanmadan sıra atama.",
+          "evidence": "Doğrulanmış biçim çiftinin sağındaki olumsuz fiilin hedef olduğunu denetle."
+        }
+      ],
+      "family_contrast": "“Göreve gelir gelmez” zaman bağı kuruyor. “Hazineye gelir getirmek”te gelir ad.",
+      "family_cards": [
+        "D06",
+        "D07",
+        "D55",
+        "D56",
+        "D65"
+      ],
+      "reviews": {},
+      "branch_link": "../p417_baglam_isaretleri_archive/DALLAR.md#K11-2",
+      "family_link": "../p416_ortak_morfolojik_kurallar_archive/ARSIV.html#K11"
+    },
+    {
+      "id": "K12.1",
+      "family": "K12",
+      "title": "-ken ve geniş zaman",
+      "interpretation": "Geniş zamanlı zarf-fiil",
+      "requires": [
+        "zaman_bagi",
+        "eylem_cercevesi_dogrulandi",
+        "genis_zaman_govdesi"
+      ],
+      "match": {
+        "root": [
+          "VERB"
+        ],
+        "seq": [
+          "TAM_AOR",
+          "CONV_KEN"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [
+          "genis_zaman_govdesi"
+        ],
+        "C": [],
+        "Y": [
+          "zaman_bagi"
+        ],
+        "S": [
+          "eylem_cercevesi_dogrulandi"
+        ]
+      },
+      "missing_after_BAC": [
+        "zaman_bagi",
+        "eylem_cercevesi_dogrulandi"
+      ],
+      "missing_after_B": [
+        "zaman_bagi",
+        "eylem_cercevesi_dogrulandi",
+        "genis_zaman_govdesi"
+      ],
+      "missing_after_BA": [
+        "zaman_bagi",
+        "eylem_cercevesi_dogrulandi"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false,
+      "status": "semantic",
+      "decision": "Anlam veya gönderge gerekiyor",
+      "fully_verified": false,
+      "evidence_level": "Doğrudan dal izi saptanmadı",
+      "direct": null,
+      "observation": "Geniş zaman gövdesi taslağı, eş biçimli ad ve sıfatların yarıştığı bütün aday kümelerini kapsamıyor.",
+      "next_check": "Eylemin gerektirdiği tamamlayıcılarla zaman bağını kur. “Sorunları giderken” yazım kontrolünü ayır.",
+      "observable": [
+        "genis_zaman_govdesi"
+      ],
+      "unverified_conditions": [
+        "zaman_bagi",
+        "eylem_cercevesi_dogrulandi"
+      ],
+      "conditions": [
+        {
+          "feature": "zaman_bagi",
+          "level": "Y",
+          "label": "Zaman bağı",
+          "guard": "-ken varlığı bağlandığı yargıyı belirlemez.",
+          "evidence": "Yan eylemi veya durum yüklemini zamanını belirlediği yargıya bağla."
+        },
+        {
+          "feature": "eylem_cercevesi_dogrulandi",
+          "level": "S",
+          "label": "Eylem çerçevesi doğrulandı",
+          "guard": "Gerekli katılımcılar örtük olabilir. Uyumlu sözcük sonu yeterli değildir.",
+          "evidence": "Kökün ilgili anlamının özne, nesne veya yönelme beklentisini bağlamla karşılaştır."
+        },
+        {
+          "feature": "genis_zaman_govdesi",
+          "level": "A",
+          "label": "Geniş zaman gövdesi",
+          "guard": "Ad veya sıfatla COP_WHILE alternatifi kaldığında gövdeyi kesinleştirme.",
+          "evidence": "K12 kapsamında bütün yollar aynı doğrudan fiil kökünden TAM_AOR ve CONV_KEN dizisini taşımalı."
+        }
+      ],
+      "family_contrast": "“Okurken”de neyin okunduğu yardımcı olur. “Sorunları giderken”de amaçlanan gövde için yazım incelemesi ayrı tutuldu.",
+      "family_cards": [
+        "D396",
+        "D421",
+        "D520",
+        "D560",
+        "D568",
+        "D717"
+      ],
+      "reviews": {},
+      "branch_link": "../p417_baglam_isaretleri_archive/DALLAR.md#K12-1",
+      "family_link": "../p416_ortak_morfolojik_kurallar_archive/ARSIV.html#K12"
+    },
+    {
+      "id": "K12.2",
+      "family": "K12",
+      "title": "-ken ve geniş zaman",
+      "interpretation": "Ad veya sıfatla durum",
+      "requires": [
+        "zaman_bagi",
+        "durum_yuklemi"
+      ],
+      "match": {
+        "root": [
+          "NOUN",
+          "ADJ",
+          "PROPN"
+        ],
+        "has": [
+          "COP_WHILE"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "zaman_bagi",
+          "durum_yuklemi"
+        ],
+        "S": []
+      },
+      "missing_after_BAC": [
+        "zaman_bagi",
+        "durum_yuklemi"
+      ],
+      "missing_after_B": [
+        "zaman_bagi",
+        "durum_yuklemi"
+      ],
+      "missing_after_BA": [
+        "zaman_bagi",
+        "durum_yuklemi"
+      ],
+      "needs_semantics": false,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false,
+      "status": "open",
+      "decision": "Çözülmemiş",
+      "fully_verified": false,
+      "evidence_level": "Doğrudan dal izi saptanmadı",
+      "direct": null,
+      "observation": "Ad veya sıfat köklü durum ile geniş zamanlı eylem aynı son harfleri taşıyabiliyor.",
+      "next_check": "Durum yüklemi ve zaman bağını doğrula. Eylem köklü zarf-fiille karşılaştır.",
+      "observable": [],
+      "unverified_conditions": [
+        "zaman_bagi",
+        "durum_yuklemi"
+      ],
+      "conditions": [
+        {
+          "feature": "zaman_bagi",
+          "level": "Y",
+          "label": "Zaman bağı",
+          "guard": "-ken varlığı bağlandığı yargıyı belirlemez.",
+          "evidence": "Yan eylemi veya durum yüklemini zamanını belirlediği yargıya bağla."
+        },
+        {
+          "feature": "durum_yuklemi",
+          "level": "Y",
+          "label": "Durum yüklemi",
+          "guard": "Ad seçeneği tek başına durum yüklemini kanıtlamaz.",
+          "evidence": "Ad veya sıfat tabanlı bildirme yolunu ve durumu taşıyan özneyi ara."
+        }
+      ],
+      "family_contrast": "“Okurken”de neyin okunduğu yardımcı olur. “Sorunları giderken”de amaçlanan gövde için yazım incelemesi ayrı tutuldu.",
+      "family_cards": [
+        "D396",
+        "D421",
+        "D520",
+        "D560",
+        "D568",
+        "D717"
+      ],
+      "reviews": {},
+      "branch_link": "../p417_baglam_isaretleri_archive/DALLAR.md#K12-2",
+      "family_link": "../p416_ortak_morfolojik_kurallar_archive/ARSIV.html#K12"
+    },
+    {
+      "id": "K13.1",
+      "family": "K13",
+      "title": "Zaman sınırı, ayrılma ve olumsuz zarf-fiil",
+      "interpretation": "Eylem adı ve ayrılma",
+      "requires": [
+        "eylem_zaman_dayanagi",
+        "once_kapsami_dogrulandi"
+      ],
+      "match": {
+        "seq": [
+          "VN_MA",
+          "CASE_ABL"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "once_kapsami_dogrulandi"
+        ],
+        "S": [
+          "eylem_zaman_dayanagi"
+        ]
+      },
+      "missing_after_BAC": [
+        "once_kapsami_dogrulandi",
+        "eylem_zaman_dayanagi"
+      ],
+      "missing_after_B": [
+        "eylem_zaman_dayanagi",
+        "once_kapsami_dogrulandi"
+      ],
+      "missing_after_BA": [
+        "once_kapsami_dogrulandi",
+        "eylem_zaman_dayanagi"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false,
+      "status": "semantic",
+      "decision": "Anlam veya gönderge gerekiyor",
+      "fully_verified": false,
+      "evidence_level": "Doğrudan dal izi saptanmadı",
+      "direct": null,
+      "observation": "“Silmeden önce” dizisinde önce sözcüğünün hangi eylem adını kapsadığı belirleyici.",
+      "next_check": "Zaman dayanağını ve önce sözcüğünün kapsamını aynı öbekte doğrula. Bağımsız zarf-fiille karşılaştır.",
+      "observable": [],
+      "unverified_conditions": [
+        "eylem_zaman_dayanagi",
+        "once_kapsami_dogrulandi"
+      ],
+      "conditions": [
+        {
+          "feature": "eylem_zaman_dayanagi",
+          "level": "S",
+          "label": "Eylem zaman dayanağı",
+          "guard": "Yapılmayan iş ve ayrılma kaynağı da aynı yazımı taşıyabilir.",
+          "evidence": "Bir eylemin zamanının diğerine göre kurulduğunu ve hangi işlemin sınır verdiğini belirle."
+        },
+        {
+          "feature": "once_kapsami_dogrulandi",
+          "level": "Y",
+          "label": "Önce sözcüğünün kapsamı",
+          "guard": "Sadece bitişik olan fiil kapsamda olmayabilir. Ortak bağ ayrıca gerekir.",
+          "evidence": "Önce için soldaki tümleç ve eşgüdümlü fiil adaylarını sırala."
+        }
+      ],
+      "family_contrast": "“Silmeden önce” eylem adı ve ayrılma, “silmeden gizlemek” zarf-fiil. “Düşünmeden edememek”te düşünce gerçekleşebilir.",
+      "family_cards": [
+        "D576",
+        "D580",
+        "D682",
+        "D686",
+        "D1294",
+        "D1295",
+        "D1296"
+      ],
+      "reviews": {},
+      "branch_link": "../p417_baglam_isaretleri_archive/DALLAR.md#K13-1",
+      "family_link": "../p416_ortak_morfolojik_kurallar_archive/ARSIV.html#K13"
+    },
+    {
+      "id": "K13.2",
+      "family": "K13",
+      "title": "Zaman sınırı, ayrılma ve olumsuz zarf-fiil",
+      "interpretation": "Ayrılma tümleci",
+      "requires": [
+        "ayrilma_isteyen_yuklem",
+        "eylem_adi_kaynak"
+      ],
+      "match": {
+        "seq": [
+          "VN_MA",
+          "CASE_ABL"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [],
+        "S": [
+          "ayrilma_isteyen_yuklem",
+          "eylem_adi_kaynak"
+        ]
+      },
+      "missing_after_BAC": [
+        "ayrilma_isteyen_yuklem",
+        "eylem_adi_kaynak"
+      ],
+      "missing_after_B": [
+        "ayrilma_isteyen_yuklem",
+        "eylem_adi_kaynak"
+      ],
+      "missing_after_BA": [
+        "ayrilma_isteyen_yuklem",
+        "eylem_adi_kaynak"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false,
+      "status": "semantic",
+      "decision": "Anlam veya gönderge gerekiyor",
+      "fully_verified": false,
+      "evidence_level": "Doğrudan dal izi saptanmadı",
+      "direct": null,
+      "observation": "Ayrılma tümleci ile zaman dayanağı aynı eylem adı ve ayrılma dizisini taşıyor.",
+      "next_check": "Ayrılma isteyen yüklemi ve eylem adının kaynak görevini birlikte denetle.",
+      "observable": [],
+      "unverified_conditions": [
+        "ayrilma_isteyen_yuklem",
+        "eylem_adi_kaynak"
+      ],
+      "conditions": [
+        {
+          "feature": "ayrilma_isteyen_yuklem",
+          "level": "S",
+          "label": "Yüklem ayrılma istiyor",
+          "guard": "Ayrılma eki serbest bir zarf öbeği de kurabilir.",
+          "evidence": "Fiil anlamına özgü hâl yönetimini CASE_ABL olasılığıyla karşılaştır."
+        },
+        {
+          "feature": "eylem_adi_kaynak",
+          "level": "S",
+          "label": "Eylem adı kaynak görevinde",
+          "guard": "Zaman ve neden okumalarını yalnız CASE_ABL ile ayırma.",
+          "evidence": "Adlaşmış işlem ile etkilenme veya uzaklaşma kaynağının ilişkisini belirle."
+        }
+      ],
+      "family_contrast": "“Silmeden önce” eylem adı ve ayrılma, “silmeden gizlemek” zarf-fiil. “Düşünmeden edememek”te düşünce gerçekleşebilir.",
+      "family_cards": [
+        "D576",
+        "D580",
+        "D682",
+        "D686",
+        "D1294",
+        "D1295",
+        "D1296"
+      ],
+      "reviews": {},
+      "branch_link": "../p417_baglam_isaretleri_archive/DALLAR.md#K13-2",
+      "family_link": "../p416_ortak_morfolojik_kurallar_archive/ARSIV.html#K13"
+    },
+    {
+      "id": "K13.3",
+      "family": "K13",
+      "title": "Zaman sınırı, ayrılma ve olumsuz zarf-fiil",
+      "interpretation": "Yapılmadan gerçekleşen iş",
+      "requires": [
+        "eylem_bagi",
+        "is_atlaniyor",
+        "madan_bicimi"
+      ],
+      "match": {
+        "has": [
+          "CONV_MADAN"
+        ]
+      },
+      "groups": {
+        "B": [
+          "madan_bicimi"
+        ],
+        "A": [],
+        "C": [],
+        "Y": [
+          "eylem_bagi"
+        ],
+        "S": [
+          "is_atlaniyor"
+        ]
+      },
+      "missing_after_BAC": [
+        "eylem_bagi",
+        "is_atlaniyor"
+      ],
+      "missing_after_B": [
+        "eylem_bagi",
+        "is_atlaniyor"
+      ],
+      "missing_after_BA": [
+        "eylem_bagi",
+        "is_atlaniyor"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false,
+      "status": "semantic",
+      "decision": "Anlam veya gönderge gerekiyor",
+      "fully_verified": false,
+      "evidence_level": "Doğrudan dal izi saptanmadı",
+      "direct": null,
+      "observation": "“Silmeden gizlemek” biçiminde hangi işin gerçekleşmediği bilgisi gerekiyor.",
+      "next_check": "Atlanan iş ile yapılan işi bağla. Zaman ve ön koşul okumalarını ayır.",
+      "observable": [
+        "madan_bicimi"
+      ],
+      "unverified_conditions": [
+        "eylem_bagi",
+        "is_atlaniyor"
+      ],
+      "conditions": [
+        {
+          "feature": "eylem_bagi",
+          "level": "Y",
+          "label": "Eylemler arası bağ",
+          "guard": "En son fiil her zaman yönetici değildir.",
+          "evidence": "Zarf-fiilin bağlanabileceği yakın ve uzak yüklemleri öbek sınırlarıyla karşılaştır."
+        },
+        {
+          "feature": "is_atlaniyor",
+          "level": "S",
+          "label": "İş atlanıyor",
+          "guard": "Zaman sırası veya kaçınılmazlık kalıbı aynı sonu taşıyabilir.",
+          "evidence": "Ana olay gerçekleşirken ikinci işin gerçekleşmediğini bağlamdan doğrula."
+        },
+        {
+          "feature": "madan_bicimi",
+          "level": "B",
+          "label": "-madan veya -meden görünümü",
+          "guard": "Son harfler ek sınırını, adlaşmayı veya atlanan işi kanıtlamaz.",
+          "evidence": "Türkçe küçük harfe çevrilen hedefte madan veya meden sonunu denetle."
+        }
+      ],
+      "family_contrast": "“Silmeden önce” eylem adı ve ayrılma, “silmeden gizlemek” zarf-fiil. “Düşünmeden edememek”te düşünce gerçekleşebilir.",
+      "family_cards": [
+        "D576",
+        "D580",
+        "D682",
+        "D686",
+        "D1294",
+        "D1295",
+        "D1296"
+      ],
+      "reviews": {},
+      "branch_link": "../p417_baglam_isaretleri_archive/DALLAR.md#K13-3",
+      "family_link": "../p416_ortak_morfolojik_kurallar_archive/ARSIV.html#K13"
+    },
+    {
+      "id": "K13.4",
+      "family": "K13",
+      "title": "Zaman sınırı, ayrılma ve olumsuz zarf-fiil",
+      "interpretation": "Olumsuz ön koşul",
+      "requires": [
+        "kosul_bagi",
+        "gerekli_is_yok",
+        "madan_bicimi"
+      ],
+      "match": {
+        "has": [
+          "CONV_MADAN"
+        ]
+      },
+      "groups": {
+        "B": [
+          "madan_bicimi"
+        ],
+        "A": [],
+        "C": [],
+        "Y": [
+          "kosul_bagi"
+        ],
+        "S": [
+          "gerekli_is_yok"
+        ]
+      },
+      "missing_after_BAC": [
+        "kosul_bagi",
+        "gerekli_is_yok"
+      ],
+      "missing_after_B": [
+        "kosul_bagi",
+        "gerekli_is_yok"
+      ],
+      "missing_after_BA": [
+        "kosul_bagi",
+        "gerekli_is_yok"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false,
+      "status": "semantic",
+      "decision": "Anlam veya gönderge gerekiyor",
+      "fully_verified": false,
+      "evidence_level": "Doğrudan dal izi saptanmadı",
+      "direct": null,
+      "observation": "Biçim, yapılmayan iş ile yapılması zorunlu ön koşulu ayırmıyor.",
+      "next_check": "Koşula bağlı sonucu ve gerekli eylemi bul. Olumsuzluğun kapsamını denetle.",
+      "observable": [
+        "madan_bicimi"
+      ],
+      "unverified_conditions": [
+        "kosul_bagi",
+        "gerekli_is_yok"
+      ],
+      "conditions": [
+        {
+          "feature": "kosul_bagi",
+          "level": "Y",
+          "label": "Koşul bağı",
+          "guard": "-sa dilek de bildirebilir. Koşul her zaman açık ek taşımaz.",
+          "evidence": "Koşul biçimi ve sonuç yargısının sınırlarını, olumsuz önkoşulu birlikte çöz."
+        },
+        {
+          "feature": "gerekli_is_yok",
+          "level": "S",
+          "label": "Gerekli iş yok",
+          "guard": "Olumsuzluk veya zaman bağı zorunlu koşul için yeterli değildir.",
+          "evidence": "Sonucun bir ön koşul yerine gelmedikçe mümkün olmadığını belirle."
+        },
+        {
+          "feature": "madan_bicimi",
+          "level": "B",
+          "label": "-madan veya -meden görünümü",
+          "guard": "Son harfler ek sınırını, adlaşmayı veya atlanan işi kanıtlamaz.",
+          "evidence": "Türkçe küçük harfe çevrilen hedefte madan veya meden sonunu denetle."
+        }
+      ],
+      "family_contrast": "“Silmeden önce” eylem adı ve ayrılma, “silmeden gizlemek” zarf-fiil. “Düşünmeden edememek”te düşünce gerçekleşebilir.",
+      "family_cards": [
+        "D576",
+        "D580",
+        "D682",
+        "D686",
+        "D1294",
+        "D1295",
+        "D1296"
+      ],
+      "reviews": {},
+      "branch_link": "../p417_baglam_isaretleri_archive/DALLAR.md#K13-4",
+      "family_link": "../p416_ortak_morfolojik_kurallar_archive/ARSIV.html#K13"
+    },
+    {
+      "id": "K13.5",
+      "family": "K13",
+      "title": "Zaman sınırı, ayrılma ve olumsuz zarf-fiil",
+      "interpretation": "Kaçınılmazlık kalıbı",
+      "requires": [
+        "kacinilmazlik_kalibi",
+        "madan_bicimi"
+      ],
+      "match": {
+        "has": [
+          "CONV_MADAN"
+        ]
+      },
+      "groups": {
+        "B": [
+          "madan_bicimi"
+        ],
+        "A": [],
+        "C": [],
+        "Y": [],
+        "S": [
+          "kacinilmazlik_kalibi"
+        ]
+      },
+      "missing_after_BAC": [
+        "kacinilmazlik_kalibi"
+      ],
+      "missing_after_B": [
+        "kacinilmazlik_kalibi"
+      ],
+      "missing_after_BA": [
+        "kacinilmazlik_kalibi"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false,
+      "status": "semantic",
+      "decision": "Anlam veya gönderge gerekiyor",
+      "fully_verified": false,
+      "evidence_level": "Doğrudan dal izi saptanmadı",
+      "direct": null,
+      "observation": "“Düşünmeden edememek”te düşünme gerçekleşebilir. Son ek olumsuzluğu tek başına belirlemiyor.",
+      "next_check": "İkinci yüklemin olumsuzluğunu ve kaçınılmazlık anlamını birlikte incele.",
+      "observable": [
+        "madan_bicimi"
+      ],
+      "unverified_conditions": [
+        "kacinilmazlik_kalibi"
+      ],
+      "conditions": [
+        {
+          "feature": "kacinilmazlik_kalibi",
+          "level": "S",
+          "label": "Kaçınılmazlık kalıbı",
+          "guard": "Aynı fiil gerçek durma veya yapabilme anlamı taşıyabilir.",
+          "evidence": "Olumsuz zarf-fiilin edememek veya duramamak gibi bir yüklemle ilişkisini değerlendir."
+        },
+        {
+          "feature": "madan_bicimi",
+          "level": "B",
+          "label": "-madan veya -meden görünümü",
+          "guard": "Son harfler ek sınırını, adlaşmayı veya atlanan işi kanıtlamaz.",
+          "evidence": "Türkçe küçük harfe çevrilen hedefte madan veya meden sonunu denetle."
+        }
+      ],
+      "family_contrast": "“Silmeden önce” eylem adı ve ayrılma, “silmeden gizlemek” zarf-fiil. “Düşünmeden edememek”te düşünce gerçekleşebilir.",
+      "family_cards": [
+        "D576",
+        "D580",
+        "D682",
+        "D686",
+        "D1294",
+        "D1295",
+        "D1296"
+      ],
+      "reviews": {},
+      "branch_link": "../p417_baglam_isaretleri_archive/DALLAR.md#K13-5",
+      "family_link": "../p416_ortak_morfolojik_kurallar_archive/ARSIV.html#K13"
+    },
+    {
+      "id": "K13.6",
+      "family": "K13",
+      "title": "Zaman sınırı, ayrılma ve olumsuz zarf-fiil",
+      "interpretation": "-maksızın zarf-fiili",
+      "requires": [
+        "eylem_bagi",
+        "maksizin_bicimi"
+      ],
+      "match": {
+        "has": [
+          "CONV_MAKSIZIN"
+        ]
+      },
+      "groups": {
+        "B": [
+          "maksizin_bicimi"
+        ],
+        "A": [],
+        "C": [],
+        "Y": [
+          "eylem_bagi"
+        ],
+        "S": []
+      },
+      "missing_after_BAC": [
+        "eylem_bagi"
+      ],
+      "missing_after_B": [
+        "eylem_bagi"
+      ],
+      "missing_after_BA": [
+        "eylem_bagi"
+      ],
+      "needs_semantics": false,
+      "single_link": true,
+      "relation_only": false,
+      "focus": false,
+      "status": "open",
+      "decision": "Çözülmemiş",
+      "fully_verified": false,
+      "evidence_level": "Doğrudan dal izi saptanmadı",
+      "direct": null,
+      "observation": "Son harfler tanımlı. Hedefin hangi eyleme bağlandığı henüz doğrulanmadı. “Kıpırdanmaksızın”da çatı sorunu da var.",
+      "next_check": "Yakın ve uzak yüklem adaylarını karşılaştır. Çatı eksiğini bağ başarısıyla karıştırma.",
+      "observable": [
+        "maksizin_bicimi"
+      ],
+      "unverified_conditions": [
+        "eylem_bagi"
+      ],
+      "conditions": [
+        {
+          "feature": "eylem_bagi",
+          "level": "Y",
+          "label": "Eylemler arası bağ",
+          "guard": "En son fiil her zaman yönetici değildir.",
+          "evidence": "Zarf-fiilin bağlanabileceği yakın ve uzak yüklemleri öbek sınırlarıyla karşılaştır."
+        },
+        {
+          "feature": "maksizin_bicimi",
+          "level": "B",
+          "label": "-maksızın veya -meksizin görünümü",
+          "guard": "Bu görünüm taban ve çatı yorumunu doğrulamaz.",
+          "evidence": "Türkçe küçük harfe çevrilen hedefte maksızın veya meksizin sonunu denetle."
+        }
+      ],
+      "family_contrast": "“Silmeden önce” eylem adı ve ayrılma, “silmeden gizlemek” zarf-fiil. “Düşünmeden edememek”te düşünce gerçekleşebilir.",
+      "family_cards": [
+        "D576",
+        "D580",
+        "D682",
+        "D686",
+        "D1294",
+        "D1295",
+        "D1296"
+      ],
+      "reviews": {},
+      "branch_link": "../p417_baglam_isaretleri_archive/DALLAR.md#K13-6",
+      "family_link": "../p416_ortak_morfolojik_kurallar_archive/ARSIV.html#K13"
+    },
+    {
+      "id": "K14.1",
+      "family": "K14",
+      "title": "-ıp / -ip ve eş biçimli ad",
+      "interpretation": "Eylem zinciri",
+      "requires": [
+        "iki_eylem_ayni_ozne",
+        "sirali_veya_birlesik_hareket"
+      ],
+      "match": {
+        "root": [
+          "VERB"
+        ],
+        "has": [
+          "CONV_IP"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "iki_eylem_ayni_ozne"
+        ],
+        "S": [
+          "sirali_veya_birlesik_hareket"
+        ]
+      },
+      "missing_after_BAC": [
+        "iki_eylem_ayni_ozne",
+        "sirali_veya_birlesik_hareket"
+      ],
+      "missing_after_B": [
+        "iki_eylem_ayni_ozne",
+        "sirali_veya_birlesik_hareket"
+      ],
+      "missing_after_BA": [
+        "iki_eylem_ayni_ozne",
+        "sirali_veya_birlesik_hareket"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false,
+      "status": "semantic",
+      "decision": "Anlam veya gönderge gerekiyor",
+      "fully_verified": false,
+      "evidence_level": "Doğrudan dal izi saptanmadı",
+      "direct": null,
+      "observation": "“Sessizce kayıp gidiyordu” ile aynı yazımdaki ad ortak bir yüzey taşıyor.",
+      "next_check": "İki eylemin öznesini ve ardışık veya birleşik hareket anlamını doğrula.",
+      "observable": [],
+      "unverified_conditions": [
+        "iki_eylem_ayni_ozne",
+        "sirali_veya_birlesik_hareket"
+      ],
+      "conditions": [
+        {
+          "feature": "iki_eylem_ayni_ozne",
+          "level": "Y",
+          "label": "İki eylemin öznesi ortak",
+          "guard": "Aynı kişi çekimi iki ayrı göndergeye ait olabilir.",
+          "evidence": "İki fiilin açık veya örtük öznelerini kişi uyumu ve yan cümle sınırıyla eşleştir."
+        },
+        {
+          "feature": "sirali_veya_birlesik_hareket",
+          "level": "S",
+          "label": "Sıralı veya birleşik hareket",
+          "guard": "İkinci fiil ve -ıp görünümü tek başına zincir kanıtı sağlamaz.",
+          "evidence": "İki olayın tek bir hareket mi, art arda işler mi kurduğunu bağlamdan değerlendir."
+        }
+      ],
+      "family_contrast": "“Sessizce kayıp gidiyordu” ile “ekonomik kayıp” ve tutarla belirtilmiş kayıp ayrı yapılar.",
+      "family_cards": [
+        "D730",
+        "D733",
+        "D736",
+        "D740",
+        "D753",
+        "D757"
+      ],
+      "reviews": {},
+      "branch_link": "../p417_baglam_isaretleri_archive/DALLAR.md#K14-1",
+      "family_link": "../p416_ortak_morfolojik_kurallar_archive/ARSIV.html#K14"
+    },
+    {
+      "id": "K14.2",
+      "family": "K14",
+      "title": "-ıp / -ip ve eş biçimli ad",
+      "interpretation": "Ad öbeği başı",
+      "requires": [
+        "olculen_veya_nitelenen_ad",
+        "ad_obegi_basi"
+      ],
+      "match": {
+        "root": [
+          "NOUN"
+        ],
+        "final": [
+          "NOUN"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "olculen_veya_nitelenen_ad",
+          "ad_obegi_basi"
+        ],
+        "S": []
+      },
+      "missing_after_BAC": [
+        "olculen_veya_nitelenen_ad",
+        "ad_obegi_basi"
+      ],
+      "missing_after_B": [
+        "olculen_veya_nitelenen_ad",
+        "ad_obegi_basi"
+      ],
+      "missing_after_BA": [
+        "olculen_veya_nitelenen_ad",
+        "ad_obegi_basi"
+      ],
+      "needs_semantics": false,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false,
+      "status": "open",
+      "decision": "Çözülmemiş",
+      "fully_verified": false,
+      "evidence_level": "Doğrudan dal izi saptanmadı",
+      "direct": null,
+      "observation": "“Ekonomik kayıp” veya tutarla belirtilmiş kayıp ad öbeğinde yer alıyor.",
+      "next_check": "Ölçü veya niteleyicinin hangi ad başına bağlandığını bul. Eylem zincirini karşı örnek olarak tut.",
+      "observable": [],
+      "unverified_conditions": [
+        "olculen_veya_nitelenen_ad",
+        "ad_obegi_basi"
+      ],
+      "conditions": [
+        {
+          "feature": "olculen_veya_nitelenen_ad",
+          "level": "Y",
+          "label": "Ölçülen veya nitelenen ad",
+          "guard": "Yakındaki sayı başka bir adı niteliyor olabilir.",
+          "evidence": "Sayı, ölçü öbeği veya sıfatın bağlandığı ad başını ara."
+        },
+        {
+          "feature": "ad_obegi_basi",
+          "level": "Y",
+          "label": "Ad öbeğinin başı",
+          "guard": "Baş adayının NOUN türü başlık veya adıl kullanımıyla karışabilir.",
+          "evidence": "İç niteleyicileri ve dış çekimi öbek sonuyla karşılaştır."
+        }
+      ],
+      "family_contrast": "“Sessizce kayıp gidiyordu” ile “ekonomik kayıp” ve tutarla belirtilmiş kayıp ayrı yapılar.",
+      "family_cards": [
+        "D730",
+        "D733",
+        "D736",
+        "D740",
+        "D753",
+        "D757"
+      ],
+      "reviews": {},
+      "branch_link": "../p417_baglam_isaretleri_archive/DALLAR.md#K14-2",
+      "family_link": "../p416_ortak_morfolojik_kurallar_archive/ARSIV.html#K14"
+    },
+    {
+      "id": "K15.1",
+      "family": "K15",
+      "title": "Yoksunluk ve -CA",
+      "interpretation": "Yoksunluk sıfatı",
+      "requires": [
+        "yoksunluk_anlami",
+        "durum_veya_ad_niteligi"
+      ],
+      "match": {
+        "has": [
+          "WITHOUT"
+        ],
+        "final": [
+          "ADJ"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "durum_veya_ad_niteligi"
+        ],
+        "S": [
+          "yoksunluk_anlami"
+        ]
+      },
+      "missing_after_BAC": [
+        "durum_veya_ad_niteligi",
+        "yoksunluk_anlami"
+      ],
+      "missing_after_B": [
+        "yoksunluk_anlami",
+        "durum_veya_ad_niteligi"
+      ],
+      "missing_after_BA": [
+        "durum_veya_ad_niteligi",
+        "yoksunluk_anlami"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false,
+      "status": "semantic",
+      "decision": "Anlam veya gönderge gerekiyor",
+      "fully_verified": false,
+      "evidence_level": "Doğrudan dal izi saptanmadı",
+      "direct": null,
+      "observation": "“Hareketsiz” bir varlığın durumunu veya eylemin tarzını bildirebilir.",
+      "next_check": "Yoksunluk anlamını ve niteliğin taşıyıcısını ayır. Aynı fiziksel yolun farklı yorumlarını koru.",
+      "observable": [],
+      "unverified_conditions": [
+        "yoksunluk_anlami",
+        "durum_veya_ad_niteligi"
+      ],
+      "conditions": [
+        {
+          "feature": "yoksunluk_anlami",
+          "level": "S",
+          "label": "Yoksunluk anlamı",
+          "guard": "WITHOUT, kalıplaşmış gövde ve başka -siz okumalarıyla karışabilir.",
+          "evidence": "Eksik olduğu söylenen özelliği ve bu özelliğin taşıyıcısını belirle."
+        },
+        {
+          "feature": "durum_veya_ad_niteligi",
+          "level": "Y",
+          "label": "Durum veya ad niteliği",
+          "guard": "Aynı fiziksel yol sıfat ve zarf anahtarı taşıyabilir.",
+          "evidence": "Niteliğin ad veya durum öznesine mi, eylemin yapılışına mı bağlandığını sınırla."
+        }
+      ],
+      "family_contrast": "“Hareketsiz” Gregor’un durumu, “sessizce” eylemin tarzı. “Düşmanca bir ifade” bir adı niteliyor.",
+      "family_cards": [
+        "D603",
+        "D616",
+        "D634",
+        "D643",
+        "D644",
+        "D1303",
+        "D1305"
+      ],
+      "reviews": {},
+      "branch_link": "../p417_baglam_isaretleri_archive/DALLAR.md#K15-1",
+      "family_link": "../p416_ortak_morfolojik_kurallar_archive/ARSIV.html#K15"
+    },
+    {
+      "id": "K15.2",
+      "family": "K15",
+      "title": "Yoksunluk ve -CA",
+      "interpretation": "Tarz zarfı",
+      "requires": [
+        "ca_bicimi",
+        "eylemin_tarzi"
+      ],
+      "match": {
+        "has": [
+          "DERIV_MANNER_CA"
+        ],
+        "final": [
+          "ADV"
+        ]
+      },
+      "groups": {
+        "B": [
+          "ca_bicimi"
+        ],
+        "A": [],
+        "C": [],
+        "Y": [
+          "eylemin_tarzi"
+        ],
+        "S": []
+      },
+      "missing_after_BAC": [
+        "eylemin_tarzi"
+      ],
+      "missing_after_B": [
+        "eylemin_tarzi"
+      ],
+      "missing_after_BA": [
+        "eylemin_tarzi"
+      ],
+      "needs_semantics": false,
+      "single_link": true,
+      "relation_only": false,
+      "focus": false,
+      "status": "open",
+      "decision": "Çözülmemiş",
+      "fully_verified": false,
+      "evidence_level": "Doğrudan dal izi saptanmadı",
+      "direct": null,
+      "observation": "“Sessizce” için son ek görülebiliyor. Eylemin tarzı bağı eksik.",
+      "next_check": "Eylem başını bul. Bir adı niteleyen ve eşitlik bildiren örnekleri karşılaştır.",
+      "observable": [
+        "ca_bicimi"
+      ],
+      "unverified_conditions": [
+        "eylemin_tarzi"
+      ],
+      "conditions": [
+        {
+          "feature": "ca_bicimi",
+          "level": "B",
+          "label": "-CA görünümü",
+          "guard": "Gece de ce ile biter. Bu yüzey bir ek ya da görev iddiası taşımaz.",
+          "evidence": "Son iki harfi ca, ce, ça veya çe olan hedefi işaretle."
+        },
+        {
+          "feature": "eylemin_tarzi",
+          "level": "Y",
+          "label": "Eylemin tarzı",
+          "guard": "Yakındaki ad ve eylem aynı ölçüde mümkünse bağ açık kalır.",
+          "evidence": "Tarz sözünün bağlı olduğu yerel fiili ve nitelenebilecek adları karşılaştır."
+        }
+      ],
+      "family_contrast": "“Hareketsiz” Gregor’un durumu, “sessizce” eylemin tarzı. “Düşmanca bir ifade” bir adı niteliyor.",
+      "family_cards": [
+        "D603",
+        "D616",
+        "D634",
+        "D643",
+        "D644",
+        "D1303",
+        "D1305"
+      ],
+      "reviews": {},
+      "branch_link": "../p417_baglam_isaretleri_archive/DALLAR.md#K15-2",
+      "family_link": "../p416_ortak_morfolojik_kurallar_archive/ARSIV.html#K15"
+    },
+    {
+      "id": "K15.3",
+      "family": "K15",
+      "title": "Yoksunluk ve -CA",
+      "interpretation": "Niteleyen -CA",
+      "requires": [
+        "ca_bicimi",
+        "nitelik_ada_bagli"
+      ],
+      "match": {
+        "any": [
+          "CONV_CASINA",
+          "DERIV_SIMILAR_CA"
+        ],
+        "final": [
+          "ADJ"
+        ]
+      },
+      "groups": {
+        "B": [
+          "ca_bicimi"
+        ],
+        "A": [],
+        "C": [],
+        "Y": [
+          "nitelik_ada_bagli"
+        ],
+        "S": []
+      },
+      "missing_after_BAC": [
+        "nitelik_ada_bagli"
+      ],
+      "missing_after_B": [
+        "nitelik_ada_bagli"
+      ],
+      "missing_after_BA": [
+        "nitelik_ada_bagli"
+      ],
+      "needs_semantics": false,
+      "single_link": true,
+      "relation_only": false,
+      "focus": false,
+      "status": "open",
+      "decision": "Çözülmemiş",
+      "fully_verified": false,
+      "evidence_level": "Doğrudan dal izi saptanmadı",
+      "direct": null,
+      "observation": "“Düşmanca bir ifade” ad nitelemesine örnek. P433 yerel iyeliği inceledi, bu dalı sınamadı.",
+      "next_check": "Niteliği ad başına bağla. Aynı yüzeyin eylemi nitelediği örnekle karşılaştır.",
+      "observable": [
+        "ca_bicimi"
+      ],
+      "unverified_conditions": [
+        "nitelik_ada_bagli"
+      ],
+      "conditions": [
+        {
+          "feature": "ca_bicimi",
+          "level": "B",
+          "label": "-CA görünümü",
+          "guard": "Gece de ce ile biter. Bu yüzey bir ek ya da görev iddiası taşımaz.",
+          "evidence": "Son iki harfi ca, ce, ça veya çe olan hedefi işaretle."
+        },
+        {
+          "feature": "nitelik_ada_bagli",
+          "level": "Y",
+          "label": "Nitelik bir ada bağlı",
+          "guard": "Aynı söz bir eylemi de niteleyebiliyorsa bağ açık kalır.",
+          "evidence": "Niteleyici ile ad başı arasında kapsam ve bağ uyumu ara."
+        }
+      ],
+      "family_contrast": "“Hareketsiz” Gregor’un durumu, “sessizce” eylemin tarzı. “Düşmanca bir ifade” bir adı niteliyor.",
+      "family_cards": [
+        "D603",
+        "D616",
+        "D634",
+        "D643",
+        "D644",
+        "D1303",
+        "D1305"
+      ],
+      "reviews": {
+        "P433": "../p433_niteleyici_obek/KOSU-INCELEMESI.md"
+      },
+      "branch_link": "../p417_baglam_isaretleri_archive/DALLAR.md#K15-3",
+      "family_link": "../p416_ortak_morfolojik_kurallar_archive/ARSIV.html#K15"
+    },
+    {
+      "id": "K15.4",
+      "family": "K15",
+      "title": "Yoksunluk ve -CA",
+      "interpretation": "Eşitlik hâli",
+      "requires": [
+        "ca_bicimi",
+        "esitlik_hal_bagi"
+      ],
+      "match": {
+        "has": [
+          "CASE_EQU"
+        ]
+      },
+      "groups": {
+        "B": [
+          "ca_bicimi"
+        ],
+        "A": [],
+        "C": [],
+        "Y": [],
+        "S": [
+          "esitlik_hal_bagi"
+        ]
+      },
+      "missing_after_BAC": [
+        "esitlik_hal_bagi"
+      ],
+      "missing_after_B": [
+        "esitlik_hal_bagi"
+      ],
+      "missing_after_BA": [
+        "esitlik_hal_bagi"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false,
+      "status": "semantic",
+      "decision": "Anlam veya gönderge gerekiyor",
+      "fully_verified": false,
+      "evidence_level": "Doğrudan dal izi saptanmadı",
+      "direct": null,
+      "observation": "Eşitlik hâli ve türetim aynı son harfleri paylaşabiliyor.",
+      "next_check": "Karşılaştırma ölçüsünü ve ilişkinin görevini doğrula. Türemiş zarf ve sıfatla karşılaştır.",
+      "observable": [
+        "ca_bicimi"
+      ],
+      "unverified_conditions": [
+        "esitlik_hal_bagi"
+      ],
+      "conditions": [
+        {
+          "feature": "ca_bicimi",
+          "level": "B",
+          "label": "-CA görünümü",
+          "guard": "Gece de ce ile biter. Bu yüzey bir ek ya da görev iddiası taşımaz.",
+          "evidence": "Son iki harfi ca, ce, ça veya çe olan hedefi işaretle."
+        },
+        {
+          "feature": "esitlik_hal_bagi",
+          "level": "S",
+          "label": "Eşitlik hâli bağı",
+          "guard": "CASE_EQU seçeneği yapım ve tarz okumalarını elemez.",
+          "evidence": "Adın benzerlik veya görecelik ilişkisini, tarz ve niteleme ile karşılaştır."
+        }
+      ],
+      "family_contrast": "“Hareketsiz” Gregor’un durumu, “sessizce” eylemin tarzı. “Düşmanca bir ifade” bir adı niteliyor.",
+      "family_cards": [
+        "D603",
+        "D616",
+        "D634",
+        "D643",
+        "D644",
+        "D1303",
+        "D1305"
+      ],
+      "reviews": {},
+      "branch_link": "../p417_baglam_isaretleri_archive/DALLAR.md#K15-4",
+      "family_link": "../p416_ortak_morfolojik_kurallar_archive/ARSIV.html#K15"
+    },
+    {
+      "id": "K16.1",
+      "family": "K16",
+      "title": "Gelecek zaman ve sıfat-fiil",
+      "interpretation": "Gelecek zaman yüklemi",
+      "requires": [
+        "bagimsiz_yargi",
+        "gelecek_zaman_bagi"
+      ],
+      "match": {
+        "has": [
+          "TAM_FUT"
+        ],
+        "final": [
+          "VERB"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "bagimsiz_yargi"
+        ],
+        "S": [
+          "gelecek_zaman_bagi"
+        ]
+      },
+      "missing_after_BAC": [
+        "bagimsiz_yargi",
+        "gelecek_zaman_bagi"
+      ],
+      "missing_after_B": [
+        "bagimsiz_yargi",
+        "gelecek_zaman_bagi"
+      ],
+      "missing_after_BA": [
+        "bagimsiz_yargi",
+        "gelecek_zaman_bagi"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false,
+      "status": "semantic",
+      "decision": "Anlam veya gönderge gerekiyor",
+      "fully_verified": false,
+      "evidence_level": "Doğrudan dal izi saptanmadı",
+      "direct": null,
+      "observation": "“Fiyatlar artacak”ta yüklem adayı var. Aynı biçim bir adı da niteleyebilir.",
+      "next_check": "Bağımsız yargı sınırını ve gelecek zaman anlamını birlikte doğrula.",
+      "observable": [],
+      "unverified_conditions": [
+        "bagimsiz_yargi",
+        "gelecek_zaman_bagi"
+      ],
+      "conditions": [
+        {
+          "feature": "bagimsiz_yargi",
+          "level": "Y",
+          "label": "Bağımsız yargı",
+          "guard": "Nokta, büyük harf ve satır sonu başlıkta da vardır.",
+          "evidence": "Özne, yüklem, soru ve yan cümle sınırlarını birlikte belirle."
+        },
+        {
+          "feature": "gelecek_zaman_bagi",
+          "level": "S",
+          "label": "Gelecek zaman bağı",
+          "guard": "Gelecek biçimi niyet, varsayım veya niteleme de taşıyabilir.",
+          "evidence": "Olayın zamanını söylemdeki referans noktasına göre çöz."
+        }
+      ],
+      "family_contrast": "“Oluşacak ciro”da sıfat-fiil, “fiyatlar artacak”ta çekimli fiil. “Artacağı beklentisi” bir içeriği adlandırıyor.",
+      "family_cards": [
+        "D770",
+        "D780",
+        "D794",
+        "D800",
+        "D810",
+        "D924"
+      ],
+      "reviews": {},
+      "branch_link": "../p417_baglam_isaretleri_archive/DALLAR.md#K16-1",
+      "family_link": "../p416_ortak_morfolojik_kurallar_archive/ARSIV.html#K16"
+    },
+    {
+      "id": "K16.2",
+      "family": "K16",
+      "title": "Gelecek zaman ve sıfat-fiil",
+      "interpretation": "Gelecekteki olayı niteleyen sıfat-fiil",
+      "requires": [
+        "nitelik_ada_bagli",
+        "gelecek_sifat_fiili"
+      ],
+      "match": {
+        "has": [
+          "PART_FUT"
+        ],
+        "final": [
+          "ADJ"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [
+          "gelecek_sifat_fiili"
+        ],
+        "C": [],
+        "Y": [
+          "nitelik_ada_bagli"
+        ],
+        "S": []
+      },
+      "missing_after_BAC": [
+        "nitelik_ada_bagli"
+      ],
+      "missing_after_B": [
+        "nitelik_ada_bagli",
+        "gelecek_sifat_fiili"
+      ],
+      "missing_after_BA": [
+        "nitelik_ada_bagli"
+      ],
+      "needs_semantics": false,
+      "single_link": true,
+      "relation_only": false,
+      "focus": false,
+      "status": "open",
+      "decision": "Çözülmemiş",
+      "fully_verified": false,
+      "evidence_level": "Doğrudan dal izi saptanmadı",
+      "direct": null,
+      "observation": "Gelecek sıfat-fiili biçim koşulu var. “Oluşacak ciro”daki ad bağı eksik.",
+      "next_check": "Sonraki ad başıyla niteliğin bağını kur. Cümle sonundaki çekimli fiil rakibini koru.",
+      "observable": [
+        "gelecek_sifat_fiili"
+      ],
+      "unverified_conditions": [
+        "nitelik_ada_bagli"
+      ],
+      "conditions": [
+        {
+          "feature": "nitelik_ada_bagli",
+          "level": "Y",
+          "label": "Nitelik bir ada bağlı",
+          "guard": "Aynı söz bir eylemi de niteleyebiliyorsa bağ açık kalır.",
+          "evidence": "Niteleyici ile ad başı arasında kapsam ve bağ uyumu ara."
+        },
+        {
+          "feature": "gelecek_sifat_fiili",
+          "level": "A",
+          "label": "Gelecek sıfat-fiil biçimi",
+          "guard": "TAM_FUT rakibi varsa sus. İşaret adlaşma ile nitelemeyi birbirinden ayırmaz.",
+          "evidence": "Bütün adaylar aynı fiil tabanında PART_FUT taşımalı ve son tür ad veya sıfat olmalı."
+        }
+      ],
+      "family_contrast": "“Oluşacak ciro”da sıfat-fiil, “fiyatlar artacak”ta çekimli fiil. “Artacağı beklentisi” bir içeriği adlandırıyor.",
+      "family_cards": [
+        "D770",
+        "D780",
+        "D794",
+        "D800",
+        "D810",
+        "D924"
+      ],
+      "reviews": {},
+      "branch_link": "../p417_baglam_isaretleri_archive/DALLAR.md#K16-2",
+      "family_link": "../p416_ortak_morfolojik_kurallar_archive/ARSIV.html#K16"
+    },
+    {
+      "id": "K16.3",
+      "family": "K16",
+      "title": "Gelecek zaman ve sıfat-fiil",
+      "interpretation": "Adlaşmış gelecek içerik",
+      "requires": [
+        "icerik_isteyen_ad",
+        "iyelikli_yan_cumle",
+        "gelecek_sifat_fiili"
+      ],
+      "match": {
+        "has": [
+          "PART_FUT"
+        ],
+        "final": [
+          "NOUN"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [
+          "gelecek_sifat_fiili"
+        ],
+        "C": [],
+        "Y": [
+          "iyelikli_yan_cumle"
+        ],
+        "S": [
+          "icerik_isteyen_ad"
+        ]
+      },
+      "missing_after_BAC": [
+        "iyelikli_yan_cumle",
+        "icerik_isteyen_ad"
+      ],
+      "missing_after_B": [
+        "icerik_isteyen_ad",
+        "iyelikli_yan_cumle",
+        "gelecek_sifat_fiili"
+      ],
+      "missing_after_BA": [
+        "iyelikli_yan_cumle",
+        "icerik_isteyen_ad"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false,
+      "status": "semantic",
+      "decision": "Anlam veya gönderge gerekiyor",
+      "fully_verified": false,
+      "evidence_level": "Doğrudan dal izi saptanmadı",
+      "direct": null,
+      "observation": "“Artacağı beklentisi”nde adlaşmış içerik ve iyelikli yan cümle birlikte aranıyor.",
+      "next_check": "İçerik isteyen adı ve yan cümlenin sahibini belirle. Bir adı niteleyen okumayla karşılaştır.",
+      "observable": [
+        "gelecek_sifat_fiili"
+      ],
+      "unverified_conditions": [
+        "icerik_isteyen_ad",
+        "iyelikli_yan_cumle"
+      ],
+      "conditions": [
+        {
+          "feature": "icerik_isteyen_ad",
+          "level": "S",
+          "label": "Ad içerik tümleci istiyor",
+          "guard": "Her yakın ad bir içerik yargısı yönetmez.",
+          "evidence": "Beklenti veya görüş gibi adın bir önermeyi içerik olarak alıp almadığını belirle."
+        },
+        {
+          "feature": "iyelikli_yan_cumle",
+          "level": "Y",
+          "label": "İyelikli yan cümle",
+          "guard": "Başka adın iç iyeliği veya adlaşmış nesne olasılığı kalabilir.",
+          "evidence": "İyelikli fiilimsi ile özne tamlayanı ve dış başı eşleştir."
+        },
+        {
+          "feature": "gelecek_sifat_fiili",
+          "level": "A",
+          "label": "Gelecek sıfat-fiil biçimi",
+          "guard": "TAM_FUT rakibi varsa sus. İşaret adlaşma ile nitelemeyi birbirinden ayırmaz.",
+          "evidence": "Bütün adaylar aynı fiil tabanında PART_FUT taşımalı ve son tür ad veya sıfat olmalı."
+        }
+      ],
+      "family_contrast": "“Oluşacak ciro”da sıfat-fiil, “fiyatlar artacak”ta çekimli fiil. “Artacağı beklentisi” bir içeriği adlandırıyor.",
+      "family_cards": [
+        "D770",
+        "D780",
+        "D794",
+        "D800",
+        "D810",
+        "D924"
+      ],
+      "reviews": {},
+      "branch_link": "../p417_baglam_isaretleri_archive/DALLAR.md#K16-3",
+      "family_link": "../p416_ortak_morfolojik_kurallar_archive/ARSIV.html#K16"
+    },
+    {
+      "id": "K16.4",
+      "family": "K16",
+      "title": "Gelecek zaman ve sıfat-fiil",
+      "interpretation": "Diğer sıfat-fiil",
+      "requires": [
+        "nitelik_ada_bagli",
+        "sifat_fiili_bagi"
+      ],
+      "match": {
+        "any": [
+          "PART_DIK",
+          "PART_AN",
+          "PART_MIS",
+          "PART_AOR"
+        ],
+        "final": [
+          "ADJ"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "nitelik_ada_bagli",
+          "sifat_fiili_bagi"
+        ],
+        "S": []
+      },
+      "missing_after_BAC": [
+        "nitelik_ada_bagli",
+        "sifat_fiili_bagi"
+      ],
+      "missing_after_B": [
+        "nitelik_ada_bagli",
+        "sifat_fiili_bagi"
+      ],
+      "missing_after_BA": [
+        "nitelik_ada_bagli",
+        "sifat_fiili_bagi"
+      ],
+      "needs_semantics": false,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false,
+      "status": "open",
+      "decision": "Çözülmemiş",
+      "fully_verified": false,
+      "evidence_level": "Doğrudan dal izi saptanmadı",
+      "direct": null,
+      "observation": "P432 kişi uyumlu fiilimsi olasılığı buldu. Sıfat-fiilin hangi adı nitelediği henüz doğrulanmadı.",
+      "next_check": "Sıfat-fiili ve nitelediği başı belirle. Adlaşmış bir fiilimsi ile ayrımı denetle.",
+      "observable": [],
+      "unverified_conditions": [
+        "nitelik_ada_bagli",
+        "sifat_fiili_bagi"
+      ],
+      "conditions": [
+        {
+          "feature": "nitelik_ada_bagli",
+          "level": "Y",
+          "label": "Nitelik bir ada bağlı",
+          "guard": "Aynı söz bir eylemi de niteleyebiliyorsa bağ açık kalır.",
+          "evidence": "Niteleyici ile ad başı arasında kapsam ve bağ uyumu ara."
+        },
+        {
+          "feature": "sifat_fiili_bagi",
+          "level": "Y",
+          "label": "Sıfat-fiil bağı",
+          "guard": "Adlaşmış sıfat-fiilin açık bir ad başı olmayabilir.",
+          "evidence": "PART adayı ile nitelenen adın ilişkisini ve araya giren ögeleri belirle."
+        }
+      ],
+      "family_contrast": "“Oluşacak ciro”da sıfat-fiil, “fiyatlar artacak”ta çekimli fiil. “Artacağı beklentisi” bir içeriği adlandırıyor.",
+      "family_cards": [
+        "D770",
+        "D780",
+        "D794",
+        "D800",
+        "D810",
+        "D924"
+      ],
+      "reviews": {
+        "P432": "../p432_adil_fiilimsi/KOSU-INCELEMESI.md"
+      },
+      "branch_link": "../p417_baglam_isaretleri_archive/DALLAR.md#K16-4",
+      "family_link": "../p416_ortak_morfolojik_kurallar_archive/ARSIV.html#K16"
+    },
+    {
+      "id": "K17.1",
+      "family": "K17",
+      "title": "Çatı ve eyleyen",
+      "interpretation": "Ettirgen",
+      "requires": [
+        "ettiren_katilimci",
+        "eylemi_yaptirma_veya_hareket_ettirme"
+      ],
+      "match": {
+        "has": [
+          "VOICE_CAUS"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [],
+        "S": [
+          "ettiren_katilimci",
+          "eylemi_yaptirma_veya_hareket_ettirme"
+        ]
+      },
+      "missing_after_BAC": [
+        "ettiren_katilimci",
+        "eylemi_yaptirma_veya_hareket_ettirme"
+      ],
+      "missing_after_B": [
+        "ettiren_katilimci",
+        "eylemi_yaptirma_veya_hareket_ettirme"
+      ],
+      "missing_after_BA": [
+        "ettiren_katilimci",
+        "eylemi_yaptirma_veya_hareket_ettirme"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false,
+      "status": "semantic",
+      "decision": "Anlam veya gönderge gerekiyor",
+      "fully_verified": false,
+      "evidence_level": "Doğrudan dal izi saptanmadı",
+      "direct": null,
+      "observation": "Çatı olayı ile ettiren kişinin belirmesi ayrı kanıtlar gerektiriyor.",
+      "next_check": "“Koltuğu kıpırdattı” gibi örneklerde ettireni ve etkilenen varlığı belirle.",
+      "observable": [],
+      "unverified_conditions": [
+        "ettiren_katilimci",
+        "eylemi_yaptirma_veya_hareket_ettirme"
+      ],
+      "conditions": [
+        {
+          "feature": "ettiren_katilimci",
+          "level": "S",
+          "label": "Ettiren katılımcı",
+          "guard": "Özne ve nesne sayısı tek başına ettiren kişiyi göstermez.",
+          "evidence": "İşi yaptıran ile gerçekleştirenin rollerini belirle."
+        },
+        {
+          "feature": "eylemi_yaptirma_veya_hareket_ettirme",
+          "level": "S",
+          "label": "Yaptırma veya hareket ettirme",
+          "guard": "VOICE_CAUS olasılığı kalıplaşmış bir gövdede de bulunabilir.",
+          "evidence": "Eylemi başlatan ile etkilenen arasındaki nedensel ilişkiyi incele."
+        }
+      ],
+      "family_contrast": "“Koltuğu kıpırdattı” ettirgen. “Kıpırdanmaksızın” için dönüşlü tercih ayrı kayıtta, mevcut P21 yolunda VOICE_PASS var.",
+      "family_cards": [
+        "D592",
+        "D593",
+        "D691",
+        "D804",
+        "D1301",
+        "D1305"
+      ],
+      "reviews": {},
+      "branch_link": "../p417_baglam_isaretleri_archive/DALLAR.md#K17-1",
+      "family_link": "../p416_ortak_morfolojik_kurallar_archive/ARSIV.html#K17"
+    },
+    {
+      "id": "K17.2",
+      "family": "K17",
+      "title": "Çatı ve eyleyen",
+      "interpretation": "Edilgen",
+      "requires": [
+        "edilgen_cerceve",
+        "etkilenen_one_cikiyor"
+      ],
+      "match": {
+        "has": [
+          "VOICE_PASS"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [],
+        "S": [
+          "edilgen_cerceve",
+          "etkilenen_one_cikiyor"
+        ]
+      },
+      "missing_after_BAC": [
+        "edilgen_cerceve",
+        "etkilenen_one_cikiyor"
+      ],
+      "missing_after_B": [
+        "edilgen_cerceve",
+        "etkilenen_one_cikiyor"
+      ],
+      "missing_after_BA": [
+        "edilgen_cerceve",
+        "etkilenen_one_cikiyor"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false,
+      "status": "semantic",
+      "decision": "Anlam veya gönderge gerekiyor",
+      "fully_verified": false,
+      "evidence_level": "Doğrudan dal izi saptanmadı",
+      "direct": null,
+      "observation": "Bir edilgen yol mevcut olsa bile bağlam dönüşlülüğü destekleyebilir.",
+      "next_check": "Etkilenen katılımcının öne çıkışını ve edilgen çerçeveyi incele. Aday eksikliğini ayır.",
+      "observable": [],
+      "unverified_conditions": [
+        "edilgen_cerceve",
+        "etkilenen_one_cikiyor"
+      ],
+      "conditions": [
+        {
+          "feature": "edilgen_cerceve",
+          "level": "S",
+          "label": "Edilgen çerçeve",
+          "guard": "VOICE_PASS etiketi kendiliğinden hareketi de temsil edebilir.",
+          "evidence": "Eyleyen, etkilenen ve söylenmeyen katılımcıları anlam ve çatıyla birlikte değerlendir."
+        },
+        {
+          "feature": "etkilenen_one_cikiyor",
+          "level": "S",
+          "label": "Etkilenen öne çıkıyor",
+          "guard": "Cümlenin ilk adı çoğu zaman konu olabilir. Diziliş yeterli olmaz.",
+          "evidence": "Yüzey öznesinin eylemi yapanı mı, etkileneni mi gösterdiğini belirle."
+        }
+      ],
+      "family_contrast": "“Koltuğu kıpırdattı” ettirgen. “Kıpırdanmaksızın” için dönüşlü tercih ayrı kayıtta, mevcut P21 yolunda VOICE_PASS var.",
+      "family_cards": [
+        "D592",
+        "D593",
+        "D691",
+        "D804",
+        "D1301",
+        "D1305"
+      ],
+      "reviews": {},
+      "branch_link": "../p417_baglam_isaretleri_archive/DALLAR.md#K17-2",
+      "family_link": "../p416_ortak_morfolojik_kurallar_archive/ARSIV.html#K17"
+    },
+    {
+      "id": "K17.3",
+      "family": "K17",
+      "title": "Çatı ve eyleyen",
+      "interpretation": "Dönüşlü",
+      "requires": [
+        "ozne_kendi_eyleminden_etkileniyor",
+        "donuslu_ek_siniri"
+      ],
+      "match": {
+        "has": [
+          "VOICE_REFL"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [],
+        "S": [
+          "ozne_kendi_eyleminden_etkileniyor",
+          "donuslu_ek_siniri"
+        ]
+      },
+      "missing_after_BAC": [
+        "ozne_kendi_eyleminden_etkileniyor",
+        "donuslu_ek_siniri"
+      ],
+      "missing_after_B": [
+        "ozne_kendi_eyleminden_etkileniyor",
+        "donuslu_ek_siniri"
+      ],
+      "missing_after_BA": [
+        "ozne_kendi_eyleminden_etkileniyor",
+        "donuslu_ek_siniri"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false,
+      "status": "semantic",
+      "decision": "Anlam veya gönderge gerekiyor",
+      "fully_verified": false,
+      "evidence_level": "Doğrudan dal izi saptanmadı",
+      "direct": null,
+      "observation": "“Kıpırdanmaksızın” örneğinde mevcut edilgen kaydı ile dönüşlü yorum ayrışıyor.",
+      "next_check": "Öznenin etkilenmesini ve ek sınırını denetle. Dönüşlü yol adaylarda yoksa seçiciden bekleme.",
+      "observable": [],
+      "unverified_conditions": [
+        "ozne_kendi_eyleminden_etkileniyor",
+        "donuslu_ek_siniri"
+      ],
+      "conditions": [
+        {
+          "feature": "ozne_kendi_eyleminden_etkileniyor",
+          "level": "S",
+          "label": "Özne kendi eyleminden etkileniyor",
+          "guard": "Dönüşlülük, edilgenlik ve kendiliğinden hareket birbirine karışabilir.",
+          "evidence": "Özne ve etkilenenin aynı gönderge olduğunu, eylemin anlamıyla birlikte belirle."
+        },
+        {
+          "feature": "donuslu_ek_siniri",
+          "level": "S",
+          "label": "Dönüşlü ek sınırı",
+          "guard": "Kanonik anahtar yüzeydeki ek konumunu tek başına vermez. Eksik yolu icat etme.",
+          "evidence": "Fiil ailesi, fiziksel ek sınırı ve VOICE_REFL alternatifini ayrı denetle."
+        }
+      ],
+      "family_contrast": "“Koltuğu kıpırdattı” ettirgen. “Kıpırdanmaksızın” için dönüşlü tercih ayrı kayıtta, mevcut P21 yolunda VOICE_PASS var.",
+      "family_cards": [
+        "D592",
+        "D593",
+        "D691",
+        "D804",
+        "D1301",
+        "D1305"
+      ],
+      "reviews": {},
+      "branch_link": "../p417_baglam_isaretleri_archive/DALLAR.md#K17-3",
+      "family_link": "../p416_ortak_morfolojik_kurallar_archive/ARSIV.html#K17"
+    },
+    {
+      "id": "K18.1",
+      "family": "K18",
+      "title": "Kapsam, eşgüdüm ve eksilti",
+      "interpretation": "Yerel bağ",
+      "requires": [
+        "yan_cumle_siniri",
+        "yerel_bas_tek"
+      ],
+      "match": {},
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "yan_cumle_siniri",
+          "yerel_bas_tek"
+        ],
+        "S": []
+      },
+      "missing_after_BAC": [
+        "yan_cumle_siniri",
+        "yerel_bas_tek"
+      ],
+      "missing_after_B": [
+        "yan_cumle_siniri",
+        "yerel_bas_tek"
+      ],
+      "missing_after_BA": [
+        "yan_cumle_siniri",
+        "yerel_bas_tek"
+      ],
+      "needs_semantics": false,
+      "single_link": false,
+      "relation_only": true,
+      "focus": true,
+      "status": "open",
+      "decision": "Çözülmemiş",
+      "fully_verified": false,
+      "evidence_level": "Doğrudan dal izi saptanmadı",
+      "direct": null,
+      "observation": "P420–P424 sınır ve rakip baş süzgeçlerini denedi. P421 D’de uzak fiilimsi ilk kapsamdan geçemedi.",
+      "next_check": "Yerel başın tekliğini ve yan cümle sınırını ayrı kaydet. Uzak doğru başların kaçırılmasını da ölç.",
+      "observable": [],
+      "unverified_conditions": [
+        "yan_cumle_siniri",
+        "yerel_bas_tek"
+      ],
+      "conditions": [
+        {
+          "feature": "yan_cumle_siniri",
+          "level": "Y",
+          "label": "Yan cümle sınırı",
+          "guard": "Tek virgül veya tek fiilimsi sınırın iki ucunu belirlemez.",
+          "evidence": "Fiilimsi, bağlayıcı, alıntı, noktalama ve çekimli yüklem konumlarını karşılaştır."
+        },
+        {
+          "feature": "yerel_bas_tek",
+          "level": "Y",
+          "label": "Yerel baş tek",
+          "guard": "Görünen tek fiil örtük veya uzaktaki başı dışlamaz.",
+          "evidence": "Aynı öbekteki rakip başları ve yönettikleri ilişkileri eledikten sonra kalanları say."
+        }
+      ],
+      "family_contrast": "“Hiç hareketsiz ve öyle korkutucu biçimde” iki derece öbeği içeriyor. “Yüklemeden veya … açmadan önce” ortak bir zaman sözü alabilir.",
+      "family_cards": [
+        "D13",
+        "D527",
+        "D702",
+        "D1001",
+        "D1083",
+        "D1295",
+        "D1303"
+      ],
+      "reviews": {
+        "P420": "../p420_tamlayan_turu_kisi/KOSU-INCELEMESI.md",
+        "P421": "../p421_yanlis_askiya_alma/KOSU-INCELEMESI.md",
+        "P424": "../p424_train_kapsam/KOSU-INCELEMESI.md"
+      },
+      "branch_link": "../p417_baglam_isaretleri_archive/DALLAR.md#K18-1",
+      "family_link": "../p416_ortak_morfolojik_kurallar_archive/ARSIV.html#K18"
+    },
+    {
+      "id": "K18.2",
+      "family": "K18",
+      "title": "Kapsam, eşgüdüm ve eksilti",
+      "interpretation": "Paylaşılan baş",
+      "requires": [
+        "esgudum_siniri",
+        "ortak_bas_kaniti"
+      ],
+      "match": {},
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "esgudum_siniri",
+          "ortak_bas_kaniti"
+        ],
+        "S": []
+      },
+      "missing_after_BAC": [
+        "esgudum_siniri",
+        "ortak_bas_kaniti"
+      ],
+      "missing_after_B": [
+        "esgudum_siniri",
+        "ortak_bas_kaniti"
+      ],
+      "missing_after_BA": [
+        "esgudum_siniri",
+        "ortak_bas_kaniti"
+      ],
+      "needs_semantics": false,
+      "single_link": false,
+      "relation_only": true,
+      "focus": true,
+      "status": "open",
+      "decision": "Çözülmemiş",
+      "fully_verified": false,
+      "evidence_level": "Doğrudan dal izi saptanmadı",
+      "direct": null,
+      "observation": "P425’te bağlaç engelinden kalan üç adaydan birini inceleme yanıltıcı buldu. Ortak baş için kesin kanıt yok.",
+      "next_check": "Eşgüdümlü öğelerin aynı başa aynı görevle bağlandığını ayrı başlı örneklerle karşılaştır.",
+      "observable": [],
+      "unverified_conditions": [
+        "esgudum_siniri",
+        "ortak_bas_kaniti"
+      ],
+      "conditions": [
+        {
+          "feature": "esgudum_siniri",
+          "level": "Y",
+          "label": "Eşgüdüm sınırı",
+          "guard": "“Ve” ile “veya” iki sözcük, iki öbek ya da iki cümleyi bağlayabilir.",
+          "evidence": "Bağlaç ile iki yanında yapıca paralel öbek aralıklarını bul."
+        },
+        {
+          "feature": "ortak_bas_kaniti",
+          "level": "Y",
+          "label": "Ortak baş kanıtı",
+          "guard": "Bir öğede eksik görünen baş diğer öğeden otomatik aktarılamaz.",
+          "evidence": "Eşgüdümlü ögelerin aynı başa ve aynı ilişkiye bağlanabildiğini doğrula."
+        }
+      ],
+      "family_contrast": "“Hiç hareketsiz ve öyle korkutucu biçimde” iki derece öbeği içeriyor. “Yüklemeden veya … açmadan önce” ortak bir zaman sözü alabilir.",
+      "family_cards": [
+        "D13",
+        "D527",
+        "D702",
+        "D1001",
+        "D1083",
+        "D1295",
+        "D1303"
+      ],
+      "reviews": {
+        "P425": "../p425_baglac_kapsami/KOSU-INCELEMESI.md"
+      },
+      "branch_link": "../p417_baglam_isaretleri_archive/DALLAR.md#K18-2",
+      "family_link": "../p416_ortak_morfolojik_kurallar_archive/ARSIV.html#K18"
+    },
+    {
+      "id": "K18.3",
+      "family": "K18",
+      "title": "Kapsam, eşgüdüm ve eksilti",
+      "interpretation": "Dar kapsam",
+      "requires": [
+        "ilk_ogede_derece",
+        "ikinci_ogede_ayri_derece"
+      ],
+      "match": {},
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "ilk_ogede_derece",
+          "ikinci_ogede_ayri_derece"
+        ],
+        "S": []
+      },
+      "missing_after_BAC": [
+        "ilk_ogede_derece",
+        "ikinci_ogede_ayri_derece"
+      ],
+      "missing_after_B": [
+        "ilk_ogede_derece",
+        "ikinci_ogede_ayri_derece"
+      ],
+      "missing_after_BA": [
+        "ilk_ogede_derece",
+        "ikinci_ogede_ayri_derece"
+      ],
+      "needs_semantics": false,
+      "single_link": false,
+      "relation_only": true,
+      "focus": true,
+      "status": "open",
+      "decision": "Çözülmemiş",
+      "fully_verified": false,
+      "evidence_level": "Doğrudan dal izi saptanmadı",
+      "direct": null,
+      "observation": "İki derecelendirici, aynı özelliği veya farklı ögeleri kapsayabilir.",
+      "next_check": "“Hiç hareketsiz ve öyle korkutucu biçimde” örneğinde iki derece ifadesinin kapsamlarını ayrı kaydet.",
+      "observable": [],
+      "unverified_conditions": [
+        "ilk_ogede_derece",
+        "ikinci_ogede_ayri_derece"
+      ],
+      "conditions": [
+        {
+          "feature": "ilk_ogede_derece",
+          "level": "Y",
+          "label": "İlk öğede derece",
+          "guard": "Hiç sözü geniş kapsama veya olumsuzluğa da bağlanabilir.",
+          "evidence": "Sol öbekte olası derece sözü ile ölçülen niteliğin yerini karşılaştır."
+        },
+        {
+          "feature": "ikinci_ogede_ayri_derece",
+          "level": "Y",
+          "label": "İkinci öğede ayrı derece",
+          "guard": "İki belirteç iki ayrı kapsamı tek başına kanıtlamaz.",
+          "evidence": "Sağ öbekte ayrı bir derece sözü ve nitelik bağı ara."
+        }
+      ],
+      "family_contrast": "“Hiç hareketsiz ve öyle korkutucu biçimde” iki derece öbeği içeriyor. “Yüklemeden veya … açmadan önce” ortak bir zaman sözü alabilir.",
+      "family_cards": [
+        "D13",
+        "D527",
+        "D702",
+        "D1001",
+        "D1083",
+        "D1295",
+        "D1303"
+      ],
+      "reviews": {},
+      "branch_link": "../p417_baglam_isaretleri_archive/DALLAR.md#K18-3",
+      "family_link": "../p416_ortak_morfolojik_kurallar_archive/ARSIV.html#K18"
+    },
+    {
+      "id": "K19.1",
+      "family": "K19",
+      "title": "Kök ve üretken türetim",
+      "interpretation": "Fiilden kişi veya araç adı",
+      "requires": [
+        "eyleyici_veya_arac_adi",
+        "fiilden_turetim_kaniti"
+      ],
+      "match": {
+        "root": [
+          "VERB"
+        ],
+        "has": [
+          "V_AGENT"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [],
+        "S": [
+          "eyleyici_veya_arac_adi",
+          "fiilden_turetim_kaniti"
+        ]
+      },
+      "missing_after_BAC": [
+        "eyleyici_veya_arac_adi",
+        "fiilden_turetim_kaniti"
+      ],
+      "missing_after_B": [
+        "eyleyici_veya_arac_adi",
+        "fiilden_turetim_kaniti"
+      ],
+      "missing_after_BA": [
+        "eyleyici_veya_arac_adi",
+        "fiilden_turetim_kaniti"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false,
+      "status": "semantic",
+      "decision": "Anlam veya gönderge gerekiyor",
+      "fully_verified": false,
+      "evidence_level": "Doğrudan dal izi saptanmadı",
+      "direct": null,
+      "observation": "“Yöneticisi” gibi kişi ve araç adlarında hazır kökle üretken türetim yarışır. 52 adaysız kontrol var.",
+      "next_check": "Eyleyici veya araç okumasını fiilden türetim kanıtıyla birleştir. Adayı olmayan yolu ayrı raporla.",
+      "observable": [],
+      "unverified_conditions": [
+        "eyleyici_veya_arac_adi",
+        "fiilden_turetim_kaniti"
+      ],
+      "conditions": [
+        {
+          "feature": "eyleyici_veya_arac_adi",
+          "level": "S",
+          "label": "Eyleyici veya araç adı",
+          "guard": "Yapım eki görünümü özel ad veya başka bir anlamla çakışabilir.",
+          "evidence": "Adın bir işi yapan kişiyi ya da bir aracı gösterdiğini izlekte doğrula."
+        },
+        {
+          "feature": "fiilden_turetim_kaniti",
+          "level": "S",
+          "label": "Fiilden türetim kanıtı",
+          "guard": "V_AGENT adayı hazır ad kökünden üstün sayılmaz.",
+          "evidence": "Fiil ailesi, yapım ekinin katkısı ve ilgili anlamı bağımsız biçimlerle doğrula."
+        }
+      ],
+      "family_contrast": "“Günlük” ve “Yöneticisi” ailelerinde hazır kök ve türetilmiş yol ayrımı var. “Tanımla + ma” ile “tanım + la + ma” da aynı işlevi karşılayabilir.",
+      "family_cards": [
+        "D35",
+        "D95",
+        "D326",
+        "D650",
+        "D1277",
+        "D1288",
+        "D1314"
+      ],
+      "reviews": {
+        "P435": "../p435_train_aday_denetimi/KOSU-INCELEMESI.md"
+      },
+      "branch_link": "../p417_baglam_isaretleri_archive/DALLAR.md#K19-1",
+      "family_link": "../p416_ortak_morfolojik_kurallar_archive/ARSIV.html#K19"
+    },
+    {
+      "id": "K19.2",
+      "family": "K19",
+      "title": "Kök ve üretken türetim",
+      "interpretation": "Addan fiil ve adlaşma",
+      "requires": [
+        "addan_fiil_kaniti",
+        "islem_adi_bagi"
+      ],
+      "match": {
+        "root": [
+          "NOUN"
+        ],
+        "seq": [
+          "MAKE",
+          "VN_MA"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "islem_adi_bagi"
+        ],
+        "S": [
+          "addan_fiil_kaniti"
+        ]
+      },
+      "missing_after_BAC": [
+        "islem_adi_bagi",
+        "addan_fiil_kaniti"
+      ],
+      "missing_after_B": [
+        "addan_fiil_kaniti",
+        "islem_adi_bagi"
+      ],
+      "missing_after_BA": [
+        "islem_adi_bagi",
+        "addan_fiil_kaniti"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false,
+      "status": "semantic",
+      "decision": "Anlam veya gönderge gerekiyor",
+      "fully_verified": false,
+      "evidence_level": "Doğrudan dal izi saptanmadı",
+      "direct": null,
+      "observation": "“Tanım + la + ma” ile doğrudan fiil tabanı aynı işi adlandırabilir.",
+      "next_check": "Addan fiile geçişi kök ve ek sınırında kanıtla. İşlem adı bağını ayrıca denetle.",
+      "observable": [],
+      "unverified_conditions": [
+        "addan_fiil_kaniti",
+        "islem_adi_bagi"
+      ],
+      "conditions": [
+        {
+          "feature": "addan_fiil_kaniti",
+          "level": "S",
+          "label": "Addan fiil türetme kanıtı",
+          "guard": "Aynı son tür hazır fiil tabanıyla da üretilebilir.",
+          "evidence": "Adın bağımsız kullanımı, fiil ailesi ve MAKE ekinin anlamını karşılaştır."
+        },
+        {
+          "feature": "islem_adi_bagi",
+          "level": "Y",
+          "label": "İşlem adı bağı",
+          "guard": "Satır sonu ve nokta işlem adı kanıtı değildir.",
+          "evidence": "Paralel işlem adlarıyla adlaşmış fiilin nesnesini ve başlık yerini karşılaştır."
+        }
+      ],
+      "family_contrast": "“Günlük” ve “Yöneticisi” ailelerinde hazır kök ve türetilmiş yol ayrımı var. “Tanımla + ma” ile “tanım + la + ma” da aynı işlevi karşılayabilir.",
+      "family_cards": [
+        "D35",
+        "D95",
+        "D326",
+        "D650",
+        "D1277",
+        "D1288",
+        "D1314"
+      ],
+      "reviews": {},
+      "branch_link": "../p417_baglam_isaretleri_archive/DALLAR.md#K19-2",
+      "family_link": "../p416_ortak_morfolojik_kurallar_archive/ARSIV.html#K19"
+    },
+    {
+      "id": "K19.3",
+      "family": "K19",
+      "title": "Kök ve üretken türetim",
+      "interpretation": "Doğrudan fiilden adlaşma",
+      "requires": [
+        "dogrudan_fiil_tabani_kaniti",
+        "islem_adi_bagi"
+      ],
+      "match": {
+        "root": [
+          "VERB"
+        ],
+        "has": [
+          "VN_MA"
+        ],
+        "none": [
+          "MAKE"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "islem_adi_bagi"
+        ],
+        "S": [
+          "dogrudan_fiil_tabani_kaniti"
+        ]
+      },
+      "missing_after_BAC": [
+        "islem_adi_bagi",
+        "dogrudan_fiil_tabani_kaniti"
+      ],
+      "missing_after_B": [
+        "dogrudan_fiil_tabani_kaniti",
+        "islem_adi_bagi"
+      ],
+      "missing_after_BA": [
+        "islem_adi_bagi",
+        "dogrudan_fiil_tabani_kaniti"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false,
+      "status": "semantic",
+      "decision": "Anlam veya gönderge gerekiyor",
+      "fully_verified": false,
+      "evidence_level": "Doğrudan dal izi saptanmadı",
+      "direct": null,
+      "observation": "“Tanımla + ma” yolunun yüzeye uyması doğrudan kökü tek başına göstermiyor.",
+      "next_check": "Doğrudan fiil tabanını ve işlem adı görevini karşılaştır. Eşdeğer yolları zorla tekilleştirme.",
+      "observable": [],
+      "unverified_conditions": [
+        "dogrudan_fiil_tabani_kaniti",
+        "islem_adi_bagi"
+      ],
+      "conditions": [
+        {
+          "feature": "dogrudan_fiil_tabani_kaniti",
+          "level": "S",
+          "label": "Doğrudan fiil tabanı kanıtı",
+          "guard": "Adayda hazır fiil bulunması diğer türetimi elemez.",
+          "evidence": "Türetimden bağımsız fiil tanıklarını, anlam devamını ve kök politikasını denetle."
+        },
+        {
+          "feature": "islem_adi_bagi",
+          "level": "Y",
+          "label": "İşlem adı bağı",
+          "guard": "Satır sonu ve nokta işlem adı kanıtı değildir.",
+          "evidence": "Paralel işlem adlarıyla adlaşmış fiilin nesnesini ve başlık yerini karşılaştır."
+        }
+      ],
+      "family_contrast": "“Günlük” ve “Yöneticisi” ailelerinde hazır kök ve türetilmiş yol ayrımı var. “Tanımla + ma” ile “tanım + la + ma” da aynı işlevi karşılayabilir.",
+      "family_cards": [
+        "D35",
+        "D95",
+        "D326",
+        "D650",
+        "D1277",
+        "D1288",
+        "D1314"
+      ],
+      "reviews": {},
+      "branch_link": "../p417_baglam_isaretleri_archive/DALLAR.md#K19-3",
+      "family_link": "../p416_ortak_morfolojik_kurallar_archive/ARSIV.html#K19"
+    }
+  ]
+}

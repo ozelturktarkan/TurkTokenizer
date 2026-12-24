@@ -1,0 +1,188 @@
+{
+  "phase": "P491",
+  "preparation": "236082007f19369d9320e67e846524a05d68aa7b5275f207792b237f1efc2e1e",
+  "a1_contract_id": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "split": "P491 · Dört grupta 36 erteleme ve 24 koruma · TRAIN",
+  "agent_draft": true,
+  "sealed_test_used": false,
+  "applied": false,
+  "production_changed": false,
+  "training_applied": false,
+  "calibration_applied": false,
+  "source_run": "20261220T204539572984Z",
+  "checkpoint": "7c715877c04b36523156de17c1e2fc7585d6dbfd3f35a3baf79d7ba2426abdbb",
+  "split_counts": {
+    "traces": 60,
+    "primary": {
+      "n": 7,
+      "exist": 6,
+      "arrive": 1,
+      "pending": 0,
+      "blocked": 0,
+      "additions": 0,
+      "different": 0,
+      "agree": 2,
+      "multiple": 6
+    },
+    "external": {
+      "n": 53,
+      "exist": 39,
+      "arrive": 1,
+      "pending": 13,
+      "blocked": 4,
+      "additions": 23,
+      "different": 0,
+      "agree": 8,
+      "multiple": 39
+    },
+    "combined": {
+      "n": 60,
+      "exist": 45,
+      "arrive": 2,
+      "pending": 13,
+      "blocked": 4,
+      "additions": 23,
+      "different": 0,
+      "agree": 10,
+      "multiple": 45
+    },
+    "focus": {
+      "n": 36,
+      "exist": 23,
+      "arrive": 0,
+      "pending": 13,
+      "blocked": 4,
+      "additions": 23,
+      "different": 0,
+      "agree": 0,
+      "multiple": 23
+    },
+    "preserved": {
+      "n": 24,
+      "exist": 22,
+      "arrive": 2,
+      "pending": 0,
+      "blocked": 0,
+      "additions": 0,
+      "different": 0,
+      "agree": 10,
+      "multiple": 22
+    },
+    "former": {
+      "n": 13,
+      "exist": 9,
+      "arrive": 0,
+      "pending": 4,
+      "blocked": 2,
+      "additions": 5,
+      "different": 0,
+      "agree": 2,
+      "multiple": 9
+    },
+    "groups": {
+      "soru ve adlaşma": {
+        "n": 6,
+        "exist": 4,
+        "arrive": 0,
+        "pending": 2,
+        "blocked": 2,
+        "additions": 4,
+        "different": 0,
+        "agree": 0,
+        "multiple": 4
+      },
+      "nicelik ve bir": {
+        "n": 10,
+        "exist": 9,
+        "arrive": 0,
+        "pending": 1,
+        "blocked": 1,
+        "additions": 9,
+        "different": 0,
+        "agree": 0,
+        "multiple": 9
+      },
+      "uzak bağ ve eksilti": {
+        "n": 11,
+        "exist": 4,
+        "arrive": 0,
+        "pending": 7,
+        "blocked": 1,
+        "additions": 4,
+        "different": 0,
+        "agree": 0,
+        "multiple": 4
+      },
+      "iyelik ve tamlama": {
+        "n": 9,
+        "exist": 6,
+        "arrive": 0,
+        "pending": 3,
+        "blocked": 0,
+        "additions": 6,
+        "different": 0,
+        "agree": 0,
+        "multiple": 6
+      }
+    },
+    "rules": {
+      "nicelik": {
+        "hits": 10,
+        "added": 9,
+        "only": 7,
+        "blocked": 1
+      },
+      "iyelik": {
+        "hits": 9,
+        "added": 8,
+        "only": 5,
+        "blocked": 1
+      },
+      "soru": {
+        "hits": 7,
+        "added": 5,
+        "only": 4,
+        "blocked": 2
+      },
+      "kapsam": {
+        "hits": 5,
+        "added": 4,
+        "only": 4,
+        "blocked": 1
+      }
+    },
+    "review": 4,
+    "questions": 389,
+    "addresses": 365,
+    "protected": 351,
+    "unresolved": 6,
+    "multiple": 6,
+    "source_checks": 122,
+    "paired": 24,
+    "rivals": 7,
+    "extra": 66
+  },
+  "finished_utc": "2026-12-20T20:57:12.850845+00:00",
+  "checks": 52,
+  "outputs": {
+    "izler.jsonl": "37c3ceadc49d047914b4ed4ec01b9ad5736ab82b85ab4008f71334cfea91488d",
+    "birimler.jsonl": "466b1f4ee6a466141983a1671b06add3838a65f69f4891f78e349d91d1a61aac",
+    "gruplar.tsv": "42be534b5c4b656cf40cd0a522fee5dec31fef04f5bc82f2b379810e87cd6ab5",
+    "adresler.tsv": "22ad9c3dc4643b966e0bfc3da0d4af010735cb1af39b30e2ad9b6648e51e9492",
+    "oneriler.tsv": "27570329bf950f34d1b0d9057fc51c9988147e7fc5c2034bea670c52d57b9ea9",
+    "ertelemeler.tsv": "5c6bb2a0b595b714e50bbcbefca47a9542b2f471e9bbb03385738f6c4adf9a06",
+    "korunan_24.tsv": "f7801347b52eec29e15192a6d42fc5c1a62a788de6110bfee2c0f304e79c89ef",
+    "eski_cekim.tsv": "1cd85c4d9422e65ebc7f1048e83ecef95608025574d5756974d2e39fc93412fb",
+    "cakismalar.tsv": "f3e38513f5358f1fa5c744762ada8109804ce750a32fb59f6058119db9b2ecec",
+    "inceleme.tsv": "5547f089fe6c154832f492a5b1b851104c86b0272510ed951d0627a8da6bf040",
+    "kaynak_kontrol.tsv": "5be1f07bde64a536ffdbdb43aa8b2c0a727b82669ddb849941b07d68d7b648e5",
+    "acik.tsv": "2acc06153e70aac1c210cd225b2eac3cded6a2fa692a6d28ff7ac7ace2c69048",
+    "coklu.tsv": "d2300b3eecf109c70ac621410d1da8062c2f559fcb178ae33b078a7cf047e23b",
+    "rakipler.tsv": "370f40193cddb78aba25b633dc8af7d99ead738c2423ff905b6c40d4c0699699",
+    "yan_etkiler.tsv": "03305e424f29f32e1897ce14533a66e339a1f8b99e7fdc3e9da4e16f9de3ad7e",
+    "karsilastirma.json": "223f2f2c312ced55e06fedb6cfecdf8e19f4a418c686e11d7575e3f2869fb7d2",
+    "kontroller.json": "294b851bafa2f398442679dd7853b9372fd7bdfe47ef35677fd15ca08d2f3f57",
+    "result.json": "6c607de06d32bdb54c4d3ed961b036c52b8a9a30ce040a502e2da20d4abf105f",
+    "SONUC.md": "ce85bb02cf0b412562475d629968b3d46145702b0e310831bec3a4f857727379"
+  }
+}

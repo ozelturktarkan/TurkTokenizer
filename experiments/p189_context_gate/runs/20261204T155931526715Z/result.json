@@ -1,0 +1,57 @@
+{
+  "source": {
+    "P185": {
+      "correct": 19522,
+      "words": 23478,
+      "partial_morph": 2,
+      "bpe": 3688,
+      "wrong": 155,
+      "split": 110,
+      "unknown": 3
+    },
+    "P189": {
+      "correct": 19524,
+      "words": 23478,
+      "partial_morph": 2,
+      "bpe": 3684,
+      "wrong": 157,
+      "split": 110,
+      "unknown": 3
+    }
+  },
+  "p185_bpe": {
+    "morfoloji_disi": 450,
+    "referans_A1_adaylarinda_yok": 1160,
+    "A3_referansi_secti_A2_retti": 1549,
+    "aday_var_A3_secmedi": 451,
+    "referans_belirsiz": 78
+  },
+  "training": {
+    "rows": 550000,
+    "replicated_contexts": 21630,
+    "reused_run": "20261204T154740975544Z"
+  },
+  "calibration": {
+    "POSS_3_SING": {
+      "fit": {
+        "correct": 2
+      },
+      "threshold": {
+        "correct": 5
+      }
+    },
+    "CASE_ACC": {
+      "fit": {},
+      "threshold": {}
+    }
+  },
+  "enabled": [
+    "POSS_3_SING"
+  ],
+  "review_openings": {
+    "supported_poss": 2
+  },
+  "unaligned_openings": 0,
+  "pilot_criterion_met": false,
+  "gate_sha256": "ee19d5610698cdacbea52fa36e6bba6a57d9f0feff5c42c7f9ab83348d2f263b"
+}

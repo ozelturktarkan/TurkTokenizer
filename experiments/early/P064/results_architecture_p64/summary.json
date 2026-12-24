@@ -1,0 +1,47 @@
+{
+  "stage": "p64",
+  "base": "p63",
+  "accepted": false,
+  "checks": {
+    "warm_decode_seconds": true,
+    "cold_encode_seconds": false,
+    "warm_encode_seconds": false,
+    "load_seconds": true,
+    "final_rss_mib": true
+  },
+  "medians": {
+    "p63": {
+      "load_seconds": 5.482622800001991,
+      "cold_encode_seconds": 31.464113199996063,
+      "warm_encode_seconds": 1.7908690999320243,
+      "warm_decode_seconds": 0.021979500030283816,
+      "loaded_rss_mib": 187.90234375,
+      "final_rss_mib": 227.37109375,
+      "peak_rss_mib": 227.37109375,
+      "private_commit_mib": 209.86328125
+    },
+    "p64": {
+      "load_seconds": 6.13034429999243,
+      "cold_encode_seconds": 39.19900930003496,
+      "warm_encode_seconds": 2.6096771999873454,
+      "warm_decode_seconds": 0.009136200053035282,
+      "loaded_rss_mib": 199.8203125,
+      "final_rss_mib": 235.97265625,
+      "peak_rss_mib": 235.97265625,
+      "private_commit_mib": 209.73828125
+    }
+  },
+  "change_percent": {
+    "load_seconds": 11.81408102688013,
+    "cold_encode_seconds": 24.58323249370926,
+    "warm_encode_seconds": 45.721270197045705,
+    "warm_decode_seconds": -58.433085190986,
+    "loaded_rss_mib": 6.342639752198398,
+    "final_rss_mib": 3.7830501486075585,
+    "peak_rss_mib": 3.7830501486075585,
+    "private_commit_mib": -0.05956258724988395
+  },
+  "regression_documents": 2084,
+  "candidate_calls": 67594,
+  "all_outputs_candidates_scores_routes_ids_equal": true
+}

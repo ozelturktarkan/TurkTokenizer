@@ -1,0 +1,144 @@
+{
+  "counts": {
+    "rows": 313,
+    "prior_single_preserved": 11,
+    "false_proper": 0,
+    "common_preserved": 208,
+    "wrong_changed": 0,
+    "controls": 308,
+    "controls_preserved": 308,
+    "targets": 5,
+    "targets_gained": 1,
+    "negative_abstains": 1
+  },
+  "totals": {
+    "P211": {
+      "NOUN": 208,
+      "NOUN/abstain": 206,
+      "PROPN": 105,
+      "PROPN/abstain": 93,
+      "PROPN/PROPN": 12,
+      "single_correct": 12,
+      "one_physical_proper_correct": 11,
+      "NOUN/conflict": 1,
+      "multiple": 1,
+      "multiple_with_reference": 1,
+      "NOUN/NOUN": 1
+    },
+    "P212": {
+      "NOUN": 208,
+      "NOUN/abstain": 206,
+      "PROPN": 105,
+      "PROPN/abstain": 92,
+      "PROPN/PROPN": 13,
+      "single_correct": 13,
+      "one_physical_proper_correct": 12,
+      "NOUN/conflict": 1,
+      "multiple": 1,
+      "multiple_with_reference": 1,
+      "NOUN/NOUN": 1
+    }
+  },
+  "focus": [
+    {
+      "name": "Rüzgarlı Sokak’ta",
+      "sentence": "3.17.2",
+      "stance": "abstain",
+      "reason": "uygun tam ad tanığı yok",
+      "documents": [],
+      "excluded": {
+        "panel_sentence": 1
+      },
+      "physical": {},
+      "positive": true
+    },
+    {
+      "name": "Garanti Bankası’na",
+      "sentence": "3.109.35",
+      "stance": "abstain",
+      "reason": "uygun tam ad tanığı yok",
+      "documents": [],
+      "excluded": {
+        "panel_sentence": 1
+      },
+      "physical": {},
+      "positive": true
+    },
+    {
+      "name": "sperm bankasına",
+      "sentence": "3.113.86",
+      "stance": "abstain",
+      "reason": "uygun tam ad tanığı yok",
+      "documents": [],
+      "excluded": {
+        "panel_sentence": 1
+      },
+      "physical": {},
+      "positive": false
+    },
+    {
+      "name": "Merkez Bankası’na",
+      "sentence": "3.154.12",
+      "stance": "PROPN",
+      "reason": "ayrı belgede tam ad",
+      "documents": [
+        "trmor/3.122",
+        "trmor/3.153",
+        "trmor/3.158",
+        "trmor/3.159",
+        "trmor/3.173",
+        "trmor/3.317",
+        "trmor/3.345",
+        "trmor/3.346"
+      ],
+      "excluded": {
+        "panel_sentence": 4,
+        "same_document": 3
+      },
+      "physical": {
+        "[\"banka\",\"PROPN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"PROPN\"]": [
+          [
+            111287,
+            224063,
+            223491
+          ]
+        ]
+      },
+      "positive": true
+    },
+    {
+      "name": "Sofyalı Sokak’ta",
+      "sentence": "3.199.2",
+      "stance": "abstain",
+      "reason": "uygun tam ad tanığı yok",
+      "documents": [],
+      "excluded": {
+        "panel_sentence": 1
+      },
+      "physical": {},
+      "positive": true
+    },
+    {
+      "name": "Ziraat Bankası’na",
+      "sentence": "3.263.21",
+      "stance": "abstain",
+      "reason": "uygun tam ad tanığı yok",
+      "documents": [],
+      "excluded": {
+        "panel_sentence": 1,
+        "missing_document": 1
+      },
+      "physical": {},
+      "positive": true
+    }
+  ],
+  "controls_passed": true,
+  "success": true,
+  "all_five": false,
+  "baseline": {
+    "a1": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+    "a3": "P181C:P21:66f32acc629b41b43dbc90b20c92fa09c587fcff06f368c90c9bbebe6173112b:90af1a6da18ec6e570263106f5c5e0d17b7d6bbbd2474511266991d1c76f71c6:294cac0e56c43242fbd0f9faf446f0a87a74d5300ac05a12d2fe540cd6649e81:0fbc653fe42f2689968f9694a69ed149caca489f18bd375d2351c61f749b9ae8:ce380cab054137985c3ec75ba67c2cf0d253d1c162379ee057ce1c12ec7d79b8:540ec3b4348f9fceaeb3e1f7f738ac2974da6d9527da5f017edefa4b77427f41:isaret",
+    "gate": "P185:68e221038b5d1375b4b2670d79c2df849fe80a632a2a53e0f7685546869f76ea:P184:09fcd83d85a181643c27c6c306255d66dd1e88560d93d842b28789e6a20490ee"
+  },
+  "p211_run": "20261206T175532982013Z"
+}

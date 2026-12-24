@@ -1,0 +1,12 @@
+{
+  "stage": "P119",
+  "baseline_experiment": "P118-20260923",
+  "created_utc": "2026-09-23T10:34:49.017943+00:00",
+  "hypothesis": "Borrow immutable static feature keys in TRANSITION instead of heap-copying their names on insertion/initialization. Preserve feature values, order, duplicate first-match semantics, serialization, hashes, candidates, budget, score/IDs/f32.",
+  "selection": "P118 completed: overhead first ratio1.005409 upper95=1.019565;warm1.013827 upper95=1.020291;both<=1.05. TRANSITION rank1 all6warmaggregates,median32.14% sampledroot. Static-key source writes are an avoidable allocation candidate; not asserted to explain all TRANSITION cost.",
+  "scope": "Both primary arms P117 feature set lookup_index+suffix_plan+allowed_rules; only candidate transition_keys. P118 rule_sample disabled in both. ps/put calls inside rule_transition and its fs only. Public ps and all other callers remain unchanged. No interning table or new persistent cache.",
+  "timing": "6 fresh AB/BA pairs;84first+3warm;BPE3fresh. Cache4MiB/1024; primary no profiler/audit/oracle/sampling. Same RPC; hashes/stats/memory outside timer. No OS flush/outlier deletion.",
+  "acceptance": "50000 paired bootstrap seed1192026. First and warm process-median ratios separately. Both upper95<1 required for joint local gain; no rerun to pass. Memory reported independently. P118 diagnosis not optimization baseline speed; baseline recompiled without sampler.",
+  "validation": "2084physicalID/wire/UTF8/unfuse;484fullaudit;396raw/budget/cache;mask/list/suffixoracle. Dedicated real2084feature-write/init oracle compares all values/order against original owned-key put/fs. Unit duplicate-first/owned-vs-borrowed/hash/serialization/clone independence/all Val types. Deep diagnostic pair old counters identical. clone_from with mixed ownership tested.",
+  "continuation": "Complete finite user-authorized diagnosis plus optimization, Muhalif review and report; no automatic P120."
+}

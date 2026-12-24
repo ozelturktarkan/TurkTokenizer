@@ -1,0 +1,114 @@
+{
+  "source": {
+    "P185": {
+      "correct": 19522,
+      "words": 23478,
+      "bpe": 3688,
+      "wrong": 155,
+      "partial_morph": 2,
+      "split": 110,
+      "unknown": 3
+    },
+    "P186": {
+      "correct": 19522,
+      "words": 23478,
+      "bpe": 3688,
+      "wrong": 155,
+      "partial_morph": 2,
+      "split": 110,
+      "unknown": 3
+    }
+  },
+  "target": {
+    "id": "3.194.53",
+    "unit": 6,
+    "token": 3,
+    "word": "cüzdanları",
+    "text": "ONLARIN elektronik nüfus cüzdanları var İlk doğduğunda kulağına takılan etikette 5 rakamlı bir numara yazılıyor .",
+    "reference": "[\"cüzdan\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]",
+    "P185": {
+      "key": "[\"cüzdan\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+      "route": "BPE",
+      "reason": "P185_PLURAL_OWNER_CONFLICT",
+      "ids": [
+        107,
+        334,
+        326,
+        344
+      ],
+      "selected_suffix": 224054,
+      "score": 5.905618667602539,
+      "margin": 3.6641786098480225,
+      "witness": null
+    },
+    "P186": {
+      "key": "[\"cüzdan\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]",
+      "route": "BPE",
+      "reason": "P186_CALIB_ABSTAIN",
+      "ids": [
+        107,
+        334,
+        326,
+        344
+      ],
+      "selected_suffix": 224134,
+      "score": 5.90561866760254,
+      "margin": 8.881784197001252e-16,
+      "witness": {
+        "owner": "ONLARIN",
+        "owner_index": 0,
+        "owner_type": "pronoun",
+        "frame": "existential",
+        "modifier": "elektronik",
+        "compound_left": "nüfus",
+        "key": "[\"cüzdan\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "singular_id": 224054,
+        "rival": "[\"cüzdan\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]",
+        "plural_id": 224134
+      }
+    },
+    "selected_id": 224134,
+    "emitted_id": null
+  },
+  "target_selected": true,
+  "target_emitted": false,
+  "three_kept": 3,
+  "calib_kept": 4,
+  "review_accepts": {
+    "supported_poss": 3,
+    "suspect": 0,
+    "supported_acc": 0,
+    "open_reading": 0
+  },
+  "changes": {},
+  "switch_count": 1,
+  "live_dev_sentences": 19,
+  "pilot_criterion_met": false,
+  "calibration": {
+    "counts": {
+      "pronoun": {
+        "train": {},
+        "fit": {},
+        "threshold": {}
+      },
+      "nominal": {
+        "train": {},
+        "fit": {},
+        "threshold": {}
+      }
+    },
+    "reasons": {
+      "pronoun": "NO_FIT_SUPPORT",
+      "nominal": "NO_FIT_SUPPORT"
+    },
+    "enabled": [],
+    "identity": {
+      "scorer_id": "P186:321d33d0a80c018c379902982b30b8e9f8e7d675a5df7900970557a0d1f8286a:P185:68e221038b5d1375b4b2670d79c2df849fe80a632a2a53e0f7685546869f76ea:P184:09fcd83d85a181643c27c6c306255d66dd1e88560d93d842b28789e6a20490ee:P181C:P21:66f32acc629b41b43dbc90b20c92fa09c587fcff06f368c90c9bbebe6173112b:90af1a6da18ec6e570263106f5c5e0d17b7d6bbbd2474511266991d1c76f71c6:294cac0e56c43242fbd0f9faf446f0a87a74d5300ac05a12d2fe540cd6649e81:0fbc653fe42f2689968f9694a69ed149caca489f18bd375d2351c61f749b9ae8:ce380cab054137985c3ec75ba67c2cf0d253d1c162379ee057ce1c12ec7d79b8:540ec3b4348f9fceaeb3e1f7f738ac2974da6d9527da5f017edefa4b77427f41:isaret",
+      "a1": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+      "parent_a3": "P181C:P21:66f32acc629b41b43dbc90b20c92fa09c587fcff06f368c90c9bbebe6173112b:90af1a6da18ec6e570263106f5c5e0d17b7d6bbbd2474511266991d1c76f71c6:294cac0e56c43242fbd0f9faf446f0a87a74d5300ac05a12d2fe540cd6649e81:0fbc653fe42f2689968f9694a69ed149caca489f18bd375d2351c61f749b9ae8:ce380cab054137985c3ec75ba67c2cf0d253d1c162379ee057ce1c12ec7d79b8:540ec3b4348f9fceaeb3e1f7f738ac2974da6d9527da5f017edefa4b77427f41:isaret",
+      "parent_gate": "P185:68e221038b5d1375b4b2670d79c2df849fe80a632a2a53e0f7685546869f76ea:P184:09fcd83d85a181643c27c6c306255d66dd1e88560d93d842b28789e6a20490ee",
+      "calibration_code": "60258e7558dc1e9f0b37d1d93d579d394bc3397f4a752ed245fd6b769bf9709f"
+    }
+  },
+  "gate_id": "P186-A2:9cba1db8a3b403bda128514c48c26792ecbd5ef4d5fd712110abafa1c1c0de99"
+}

@@ -1,0 +1,1053 @@
+{
+  "status": "ATOMIC_DIAGNOSIS_COMPLETE",
+  "configuration": "HR_0.25",
+  "scope": "OBSERVED_MISMATCHES_AND_PARTIAL_SELECTED_GRAPH_NOT_CAUSAL_ABLATION_OR_FULL_PARSER_SCORE",
+  "training_or_weight_changes": false,
+  "TEST_opened": false,
+  "totals": {
+    "words": 6336,
+    "lemma_pos_correct": 5270,
+    "strict_correct": 5002,
+    "lemma_pos_wrong": 1066,
+    "feature_only_wrong": 268
+  },
+  "by_split": {
+    "calib": {
+      "words": 2266,
+      "lemma_pos_correct": 1897,
+      "strict_correct": 1774,
+      "lemma_pos_wrong": 369,
+      "feature_only_wrong": 123
+    },
+    "dev": {
+      "words": 4070,
+      "lemma_pos_correct": 3373,
+      "strict_correct": 3228,
+      "lemma_pos_wrong": 697,
+      "feature_only_wrong": 145
+    }
+  },
+  "primary": {
+    "LEMMA_AND_POS": {
+      "words": 93,
+      "lemma_pos_correct": 0,
+      "strict_correct": 0,
+      "lemma_pos_wrong": 93,
+      "feature_only_wrong": 0
+    },
+    "LEMMA_ONLY": {
+      "words": 92,
+      "lemma_pos_correct": 0,
+      "strict_correct": 0,
+      "lemma_pos_wrong": 92,
+      "feature_only_wrong": 0
+    },
+    "LEMMA_POS_CORRECT": {
+      "words": 5270,
+      "lemma_pos_correct": 5270,
+      "strict_correct": 5002,
+      "lemma_pos_wrong": 0,
+      "feature_only_wrong": 268
+    },
+    "NO_SELECTED_ANALYSIS": {
+      "words": 190,
+      "lemma_pos_correct": 0,
+      "strict_correct": 0,
+      "lemma_pos_wrong": 190,
+      "feature_only_wrong": 0
+    },
+    "POS_ONLY": {
+      "words": 538,
+      "lemma_pos_correct": 0,
+      "strict_correct": 0,
+      "lemma_pos_wrong": 538,
+      "feature_only_wrong": 0
+    },
+    "REFERENCE_UNRESOLVED": {
+      "words": 135,
+      "lemma_pos_correct": 0,
+      "strict_correct": 0,
+      "lemma_pos_wrong": 135,
+      "feature_only_wrong": 0
+    },
+    "SPAN_UNALIGNED": {
+      "words": 18,
+      "lemma_pos_correct": 0,
+      "strict_correct": 0,
+      "lemma_pos_wrong": 18,
+      "feature_only_wrong": 0
+    }
+  },
+  "by_stage": {
+    "CORRECT": {
+      "words": 5270,
+      "lemma_pos_correct": 5270,
+      "strict_correct": 5002,
+      "lemma_pos_wrong": 0,
+      "feature_only_wrong": 268
+    },
+    "HEAD_BLOCKED": {
+      "words": 94,
+      "lemma_pos_correct": 0,
+      "strict_correct": 0,
+      "lemma_pos_wrong": 94,
+      "feature_only_wrong": 0
+    },
+    "NO_MATCH_OR_REFERENCE": {
+      "words": 537,
+      "lemma_pos_correct": 0,
+      "strict_correct": 0,
+      "lemma_pos_wrong": 537,
+      "feature_only_wrong": 0
+    },
+    "RANK_REACHABLE": {
+      "words": 435,
+      "lemma_pos_correct": 0,
+      "strict_correct": 0,
+      "lemma_pos_wrong": 435,
+      "feature_only_wrong": 0
+    }
+  },
+  "by_gold_relation": {
+    "REFERENCE_UNRESOLVED": {
+      "words": 135,
+      "lemma_pos_correct": 0,
+      "strict_correct": 0,
+      "lemma_pos_wrong": 135,
+      "feature_only_wrong": 0
+    },
+    "acl": {
+      "words": 285,
+      "lemma_pos_correct": 236,
+      "strict_correct": 228,
+      "lemma_pos_wrong": 49,
+      "feature_only_wrong": 8
+    },
+    "advcl": {
+      "words": 137,
+      "lemma_pos_correct": 120,
+      "strict_correct": 116,
+      "lemma_pos_wrong": 17,
+      "feature_only_wrong": 4
+    },
+    "advmod": {
+      "words": 361,
+      "lemma_pos_correct": 295,
+      "strict_correct": 295,
+      "lemma_pos_wrong": 66,
+      "feature_only_wrong": 0
+    },
+    "amod": {
+      "words": 419,
+      "lemma_pos_correct": 358,
+      "strict_correct": 354,
+      "lemma_pos_wrong": 61,
+      "feature_only_wrong": 4
+    },
+    "appos": {
+      "words": 15,
+      "lemma_pos_correct": 6,
+      "strict_correct": 6,
+      "lemma_pos_wrong": 9,
+      "feature_only_wrong": 0
+    },
+    "aux": {
+      "words": 26,
+      "lemma_pos_correct": 13,
+      "strict_correct": 13,
+      "lemma_pos_wrong": 13,
+      "feature_only_wrong": 0
+    },
+    "case": {
+      "words": 171,
+      "lemma_pos_correct": 148,
+      "strict_correct": 148,
+      "lemma_pos_wrong": 23,
+      "feature_only_wrong": 0
+    },
+    "cc": {
+      "words": 143,
+      "lemma_pos_correct": 136,
+      "strict_correct": 136,
+      "lemma_pos_wrong": 7,
+      "feature_only_wrong": 0
+    },
+    "ccomp": {
+      "words": 43,
+      "lemma_pos_correct": 36,
+      "strict_correct": 35,
+      "lemma_pos_wrong": 7,
+      "feature_only_wrong": 1
+    },
+    "clf": {
+      "words": 3,
+      "lemma_pos_correct": 3,
+      "strict_correct": 3,
+      "lemma_pos_wrong": 0,
+      "feature_only_wrong": 0
+    },
+    "compound": {
+      "words": 429,
+      "lemma_pos_correct": 346,
+      "strict_correct": 335,
+      "lemma_pos_wrong": 83,
+      "feature_only_wrong": 11
+    },
+    "conj": {
+      "words": 419,
+      "lemma_pos_correct": 344,
+      "strict_correct": 323,
+      "lemma_pos_wrong": 75,
+      "feature_only_wrong": 21
+    },
+    "cop": {
+      "words": 13,
+      "lemma_pos_correct": 11,
+      "strict_correct": 11,
+      "lemma_pos_wrong": 2,
+      "feature_only_wrong": 0
+    },
+    "csubj": {
+      "words": 9,
+      "lemma_pos_correct": 9,
+      "strict_correct": 8,
+      "lemma_pos_wrong": 0,
+      "feature_only_wrong": 1
+    },
+    "det": {
+      "words": 221,
+      "lemma_pos_correct": 213,
+      "strict_correct": 213,
+      "lemma_pos_wrong": 8,
+      "feature_only_wrong": 0
+    },
+    "discourse": {
+      "words": 42,
+      "lemma_pos_correct": 22,
+      "strict_correct": 22,
+      "lemma_pos_wrong": 20,
+      "feature_only_wrong": 0
+    },
+    "dislocated": {
+      "words": 1,
+      "lemma_pos_correct": 1,
+      "strict_correct": 1,
+      "lemma_pos_wrong": 0,
+      "feature_only_wrong": 0
+    },
+    "fixed": {
+      "words": 3,
+      "lemma_pos_correct": 3,
+      "strict_correct": 3,
+      "lemma_pos_wrong": 0,
+      "feature_only_wrong": 0
+    },
+    "flat": {
+      "words": 135,
+      "lemma_pos_correct": 89,
+      "strict_correct": 89,
+      "lemma_pos_wrong": 46,
+      "feature_only_wrong": 0
+    },
+    "iobj": {
+      "words": 44,
+      "lemma_pos_correct": 36,
+      "strict_correct": 30,
+      "lemma_pos_wrong": 8,
+      "feature_only_wrong": 6
+    },
+    "mark": {
+      "words": 6,
+      "lemma_pos_correct": 6,
+      "strict_correct": 6,
+      "lemma_pos_wrong": 0,
+      "feature_only_wrong": 0
+    },
+    "nmod": {
+      "words": 347,
+      "lemma_pos_correct": 304,
+      "strict_correct": 282,
+      "lemma_pos_wrong": 43,
+      "feature_only_wrong": 22
+    },
+    "nmod:poss": {
+      "words": 605,
+      "lemma_pos_correct": 521,
+      "strict_correct": 498,
+      "lemma_pos_wrong": 84,
+      "feature_only_wrong": 23
+    },
+    "nsubj": {
+      "words": 542,
+      "lemma_pos_correct": 456,
+      "strict_correct": 402,
+      "lemma_pos_wrong": 86,
+      "feature_only_wrong": 54
+    },
+    "nummod": {
+      "words": 94,
+      "lemma_pos_correct": 51,
+      "strict_correct": 51,
+      "lemma_pos_wrong": 43,
+      "feature_only_wrong": 0
+    },
+    "obj": {
+      "words": 462,
+      "lemma_pos_correct": 409,
+      "strict_correct": 342,
+      "lemma_pos_wrong": 53,
+      "feature_only_wrong": 67
+    },
+    "obl": {
+      "words": 526,
+      "lemma_pos_correct": 469,
+      "strict_correct": 437,
+      "lemma_pos_wrong": 57,
+      "feature_only_wrong": 32
+    },
+    "parataxis": {
+      "words": 21,
+      "lemma_pos_correct": 18,
+      "strict_correct": 18,
+      "lemma_pos_wrong": 3,
+      "feature_only_wrong": 0
+    },
+    "root": {
+      "words": 672,
+      "lemma_pos_correct": 605,
+      "strict_correct": 591,
+      "lemma_pos_wrong": 67,
+      "feature_only_wrong": 14
+    },
+    "vocative": {
+      "words": 1,
+      "lemma_pos_correct": 0,
+      "strict_correct": 0,
+      "lemma_pos_wrong": 1,
+      "feature_only_wrong": 0
+    },
+    "xcomp": {
+      "words": 6,
+      "lemma_pos_correct": 6,
+      "strict_correct": 6,
+      "lemma_pos_wrong": 0,
+      "feature_only_wrong": 0
+    }
+  },
+  "by_gold_pos": {
+    "ADJ": {
+      "words": 805,
+      "lemma_pos_correct": 636,
+      "strict_correct": 619,
+      "lemma_pos_wrong": 169,
+      "feature_only_wrong": 17
+    },
+    "ADP": {
+      "words": 175,
+      "lemma_pos_correct": 145,
+      "strict_correct": 145,
+      "lemma_pos_wrong": 30,
+      "feature_only_wrong": 0
+    },
+    "ADV": {
+      "words": 274,
+      "lemma_pos_correct": 203,
+      "strict_correct": 203,
+      "lemma_pos_wrong": 71,
+      "feature_only_wrong": 0
+    },
+    "AUX": {
+      "words": 41,
+      "lemma_pos_correct": 26,
+      "strict_correct": 26,
+      "lemma_pos_wrong": 15,
+      "feature_only_wrong": 0
+    },
+    "CCONJ": {
+      "words": 259,
+      "lemma_pos_correct": 248,
+      "strict_correct": 248,
+      "lemma_pos_wrong": 11,
+      "feature_only_wrong": 0
+    },
+    "DET": {
+      "words": 222,
+      "lemma_pos_correct": 218,
+      "strict_correct": 218,
+      "lemma_pos_wrong": 4,
+      "feature_only_wrong": 0
+    },
+    "INTJ": {
+      "words": 17,
+      "lemma_pos_correct": 8,
+      "strict_correct": 8,
+      "lemma_pos_wrong": 9,
+      "feature_only_wrong": 0
+    },
+    "NOUN": {
+      "words": 2264,
+      "lemma_pos_correct": 2084,
+      "strict_correct": 1927,
+      "lemma_pos_wrong": 180,
+      "feature_only_wrong": 157
+    },
+    "NUM": {
+      "words": 152,
+      "lemma_pos_correct": 83,
+      "strict_correct": 83,
+      "lemma_pos_wrong": 69,
+      "feature_only_wrong": 0
+    },
+    "PRON": {
+      "words": 176,
+      "lemma_pos_correct": 136,
+      "strict_correct": 65,
+      "lemma_pos_wrong": 40,
+      "feature_only_wrong": 71
+    },
+    "PROPN": {
+      "words": 358,
+      "lemma_pos_correct": 231,
+      "strict_correct": 231,
+      "lemma_pos_wrong": 127,
+      "feature_only_wrong": 0
+    },
+    "REFERENCE_UNRESOLVED": {
+      "words": 135,
+      "lemma_pos_correct": 0,
+      "strict_correct": 0,
+      "lemma_pos_wrong": 135,
+      "feature_only_wrong": 0
+    },
+    "VERB": {
+      "words": 1449,
+      "lemma_pos_correct": 1252,
+      "strict_correct": 1229,
+      "lemma_pos_wrong": 197,
+      "feature_only_wrong": 23
+    },
+    "X": {
+      "words": 9,
+      "lemma_pos_correct": 0,
+      "strict_correct": 0,
+      "lemma_pos_wrong": 9,
+      "feature_only_wrong": 0
+    }
+  },
+  "features": {
+    "Case": {
+      "annotated_with_selected_view": 3327,
+      "mismatch": 108,
+      "mismatch_lemma_pos_correct": 78,
+      "mismatch_with_strict_alternative": 75,
+      "confusions": {
+        "Acc → Nom": 61,
+        "Nom → Acc": 17,
+        "Dat → Nom": 5,
+        "Gen → Nom": 8,
+        "Nom → Gen": 8,
+        "Equ → Nom": 2,
+        "Loc → Nom": 1,
+        "Nom → Loc": 2,
+        "Abl → Nom": 4
+      }
+    },
+    "Person": {
+      "annotated_with_selected_view": 3808,
+      "mismatch": 97,
+      "mismatch_lemma_pos_correct": 58,
+      "mismatch_with_strict_alternative": 1,
+      "confusions": {
+        "2 → 3": 47,
+        "1 → 3": 47,
+        "3 → 2": 3
+      }
+    },
+    "Number": {
+      "annotated_with_selected_view": 3808,
+      "mismatch": 45,
+      "mismatch_lemma_pos_correct": 32,
+      "mismatch_with_strict_alternative": 21,
+      "confusions": {
+        "Plur → Sing": 18,
+        "Sing → Plur": 27
+      }
+    },
+    "Person[psor]": {
+      "annotated_with_selected_view": 1226,
+      "mismatch": 75,
+      "mismatch_lemma_pos_correct": 60,
+      "mismatch_with_strict_alternative": 35,
+      "confusions": {
+        "3 → MISSING": 41,
+        "2 → 3": 13,
+        "2 → MISSING": 8,
+        "1 → MISSING": 1,
+        "3 → 2": 11,
+        "1 → 3": 1
+      }
+    },
+    "Number[psor]": {
+      "annotated_with_selected_view": 1226,
+      "mismatch": 132,
+      "mismatch_lemma_pos_correct": 115,
+      "mismatch_with_strict_alternative": 96,
+      "confusions": {
+        "Plur → Sing": 78,
+        "Plur → MISSING": 5,
+        "Sing → Plur": 4,
+        "Sing → MISSING": 45
+      }
+    },
+    "VerbForm": {
+      "annotated_with_selected_view": 775,
+      "mismatch": 50,
+      "mismatch_lemma_pos_correct": 2,
+      "mismatch_with_strict_alternative": 2,
+      "confusions": {
+        "Part → Fin": 34,
+        "Conv → Vnoun": 1,
+        "Part → MISSING": 1,
+        "Vnoun → MISSING": 7,
+        "Fin → MISSING": 2,
+        "Vnoun → Fin": 3,
+        "Fin → Conv": 2
+      }
+    },
+    "Voice": {
+      "annotated_with_selected_view": 311,
+      "mismatch": 45,
+      "mismatch_lemma_pos_correct": 13,
+      "mismatch_with_strict_alternative": 0,
+      "confusions": {
+        "CauPass → Pass": 25,
+        "Cau → MISSING": 7,
+        "Pass → MISSING": 13
+      }
+    },
+    "Polarity": {
+      "annotated_with_selected_view": 1457,
+      "mismatch": 52,
+      "mismatch_lemma_pos_correct": 5,
+      "mismatch_with_strict_alternative": 0,
+      "confusions": {
+        "Pos → MISSING": 40,
+        "Neg → Pos": 6,
+        "Pos → Neg": 4,
+        "Neg → MISSING": 2
+      }
+    },
+    "ExplicitCopula": {
+      "annotated_with_selected_view": 50,
+      "mismatch": 7,
+      "mismatch_lemma_pos_correct": 2,
+      "mismatch_with_strict_alternative": 2,
+      "confusions": {
+        "PRESENT → MISSING": 7
+      }
+    }
+  },
+  "pos_confusions": {
+    "ADJ → NOUN": 86,
+    "VERB → ADJ": 68,
+    "NOUN → ADJ": 47,
+    "PROPN → NOUN": 41,
+    "VERB → VERB": 37,
+    "VERB → NOUN": 33,
+    "ADJ → PROPN": 29,
+    "ADV → NOUN": 28,
+    "NUM → DET": 20,
+    "ADJ → ADV": 18,
+    "NOUN → PROPN": 17,
+    "ADP → ADV": 15,
+    "ADV → ADJ": 15,
+    "AUX → NOUN": 13,
+    "PRON → NOUN": 10,
+    "CCONJ → VERB": 9,
+    "PRON → DET": 9,
+    "PROPN → ADJ": 9,
+    "ADJ → VERB": 8,
+    "NOUN → VERB": 8,
+    "X → ADV": 8,
+    "ADV → ADP": 7,
+    "PROPN → VERB": 6,
+    "ADP → ADJ": 5,
+    "ADP → CCONJ": 5,
+    "ADV → DET": 5,
+    "ADV → PRON": 5,
+    "PRON → ADJ": 5,
+    "INTJ → NOUN": 5,
+    "NUM → NOUN": 4,
+    "ADJ → ADP": 3,
+    "DET → ADJ": 3,
+    "NUM → ADJ": 3,
+    "PRON → NUM": 3,
+    "NOUN → NUM": 3,
+    "NUM → PRON": 3,
+    "ADP → NOUN": 3,
+    "NOUN → CCONJ": 3,
+    "ADJ → DET": 3,
+    "PRON → ADV": 3,
+    "ADV → CCONJ": 2,
+    "NOUN → PRON": 2,
+    "ADV → VERB": 2,
+    "PRON → CCONJ": 2,
+    "NOUN → ADV": 2,
+    "AUX → CCONJ": 2,
+    "INTJ → CCONJ": 2,
+    "ADJ → NUM": 1,
+    "ADJ → CCONJ": 1,
+    "ADP → PROPN": 1,
+    "CCONJ → ADV": 1,
+    "DET → PRON": 1,
+    "VERB → PROPN": 1,
+    "INTJ → VERB": 1,
+    "CCONJ → NOUN": 1,
+    "NOUN → INTJ": 1,
+    "ADV → NUM": 1,
+    "X → ADJ": 1,
+    "INTJ → PROPN": 1
+  },
+  "feature_combinations": {
+    "Case": 55,
+    "Number[psor]": 53,
+    "Person": 49,
+    "Case + Number[psor] + Person[psor]": 21,
+    "Number + Number[psor]": 21,
+    "Person[psor]": 19,
+    "Number[psor] + Person[psor]": 19,
+    "Voice": 12,
+    "Number + Person": 7,
+    "Polarity": 4,
+    "Number": 3,
+    "Polarity + Voice": 1,
+    "Number + Number[psor] + Person[psor]": 1,
+    "ExplicitCopula + VerbForm": 1,
+    "Case + Person": 1,
+    "Case + ExplicitCopula + Person + VerbForm": 1
+  },
+  "no_matching_view_partition": {
+    "LEMMA_PRESENT_POS_MISSING": 153,
+    "REFERENCE_UNRESOLVED": 135,
+    "NO_ANALYSIS": 190,
+    "SPAN_UNALIGNED": 18,
+    "LEMMA_ABSENT_WITH_OTHER_ANALYSES": 41
+  },
+  "partial_relations": {
+    "acl": {
+      "gold": 277,
+      "NO_EDGE": 131,
+      "gold_both_endpoints_lexically_correct": 200,
+      "exact_both_endpoints_lexically_correct": 0,
+      "miss_both_endpoints_lexically_correct": 200,
+      "gold_cross_block": 7,
+      "miss_head_not_selected_predicate_plan": 231,
+      "miss_with_selected_predicate_plan": 46,
+      "WRONG_HEAD_AND_RELATION": 55,
+      "RIGHT_HEAD_WRONG_RELATION": 91
+    },
+    "advcl": {
+      "gold": 129,
+      "EXACT": 27,
+      "gold_both_endpoints_lexically_correct": 108,
+      "exact_both_endpoints_lexically_correct": 27,
+      "miss_both_endpoints_lexically_correct": 81,
+      "gold_cross_block": 7,
+      "miss_head_not_selected_predicate_plan": 49,
+      "miss_with_selected_predicate_plan": 53,
+      "predicted": 81,
+      "true_positive": 27,
+      "WRONG_HEAD_AND_RELATION": 14,
+      "RIGHT_RELATION_WRONG_HEAD": 23,
+      "NO_EDGE": 58,
+      "RIGHT_HEAD_WRONG_RELATION": 7
+    },
+    "advmod": {
+      "gold": 346,
+      "NO_EDGE": 307,
+      "gold_both_endpoints_lexically_correct": 255,
+      "exact_both_endpoints_lexically_correct": 0,
+      "miss_both_endpoints_lexically_correct": 255,
+      "gold_cross_block": 2,
+      "miss_head_not_selected_predicate_plan": 222,
+      "miss_with_selected_predicate_plan": 124,
+      "WRONG_HEAD_AND_RELATION": 24,
+      "RIGHT_HEAD_WRONG_RELATION": 15
+    },
+    "amod": {
+      "gold": 390,
+      "WRONG_HEAD_AND_RELATION": 32,
+      "gold_both_endpoints_lexically_correct": 293,
+      "exact_both_endpoints_lexically_correct": 82,
+      "miss_both_endpoints_lexically_correct": 211,
+      "gold_cross_block": 6,
+      "miss_head_not_selected_predicate_plan": 232,
+      "miss_with_selected_predicate_plan": 69,
+      "NO_EDGE": 200,
+      "RIGHT_HEAD_WRONG_RELATION": 31,
+      "EXACT": 89,
+      "RIGHT_RELATION_WRONG_HEAD": 38,
+      "predicted": 329,
+      "true_positive": 89
+    },
+    "appos": {
+      "gold": 14,
+      "NO_EDGE": 13,
+      "gold_both_endpoints_lexically_correct": 6,
+      "exact_both_endpoints_lexically_correct": 0,
+      "miss_both_endpoints_lexically_correct": 6,
+      "gold_cross_block": 0,
+      "miss_head_not_selected_predicate_plan": 13,
+      "miss_with_selected_predicate_plan": 1,
+      "WRONG_HEAD_AND_RELATION": 1
+    },
+    "aux": {
+      "gold": 26,
+      "WRONG_HEAD_AND_RELATION": 3,
+      "gold_both_endpoints_lexically_correct": 11,
+      "exact_both_endpoints_lexically_correct": 0,
+      "miss_both_endpoints_lexically_correct": 11,
+      "gold_cross_block": 0,
+      "miss_head_not_selected_predicate_plan": 18,
+      "miss_with_selected_predicate_plan": 8,
+      "NO_EDGE": 22,
+      "RIGHT_HEAD_WRONG_RELATION": 1
+    },
+    "case": {
+      "gold": 167,
+      "NO_EDGE": 93,
+      "gold_both_endpoints_lexically_correct": 110,
+      "exact_both_endpoints_lexically_correct": 47,
+      "miss_both_endpoints_lexically_correct": 63,
+      "gold_cross_block": 6,
+      "miss_head_not_selected_predicate_plan": 100,
+      "miss_with_selected_predicate_plan": 6,
+      "EXACT": 61,
+      "predicted": 74,
+      "true_positive": 61,
+      "WRONG_HEAD_AND_RELATION": 6,
+      "RIGHT_RELATION_WRONG_HEAD": 7
+    },
+    "cc": {
+      "gold": 138,
+      "NO_EDGE": 137,
+      "gold_both_endpoints_lexically_correct": 112,
+      "exact_both_endpoints_lexically_correct": 0,
+      "miss_both_endpoints_lexically_correct": 112,
+      "gold_cross_block": 7,
+      "miss_head_not_selected_predicate_plan": 105,
+      "miss_with_selected_predicate_plan": 33,
+      "RIGHT_HEAD_WRONG_RELATION": 1
+    },
+    "ccomp": {
+      "gold": 40,
+      "NO_EDGE": 21,
+      "gold_both_endpoints_lexically_correct": 31,
+      "exact_both_endpoints_lexically_correct": 0,
+      "miss_both_endpoints_lexically_correct": 31,
+      "gold_cross_block": 9,
+      "miss_head_not_selected_predicate_plan": 18,
+      "miss_with_selected_predicate_plan": 22,
+      "RIGHT_HEAD_WRONG_RELATION": 8,
+      "WRONG_HEAD_AND_RELATION": 11
+    },
+    "clf": {
+      "gold": 3,
+      "RIGHT_HEAD_WRONG_RELATION": 1,
+      "gold_both_endpoints_lexically_correct": 2,
+      "exact_both_endpoints_lexically_correct": 0,
+      "miss_both_endpoints_lexically_correct": 2,
+      "gold_cross_block": 0,
+      "miss_head_not_selected_predicate_plan": 3,
+      "miss_with_selected_predicate_plan": 0,
+      "NO_EDGE": 1,
+      "WRONG_HEAD_AND_RELATION": 1
+    },
+    "compound": {
+      "gold": 426,
+      "NO_EDGE": 267,
+      "gold_both_endpoints_lexically_correct": 305,
+      "exact_both_endpoints_lexically_correct": 0,
+      "miss_both_endpoints_lexically_correct": 305,
+      "gold_cross_block": 0,
+      "miss_head_not_selected_predicate_plan": 401,
+      "miss_with_selected_predicate_plan": 25,
+      "RIGHT_RELATION_WRONG_HEAD": 28,
+      "WRONG_HEAD_AND_RELATION": 113,
+      "predicted": 350,
+      "true_positive": 0,
+      "RIGHT_HEAD_WRONG_RELATION": 18
+    },
+    "conj": {
+      "gold": 401,
+      "WRONG_HEAD_AND_RELATION": 122,
+      "gold_both_endpoints_lexically_correct": 270,
+      "exact_both_endpoints_lexically_correct": 0,
+      "miss_both_endpoints_lexically_correct": 270,
+      "gold_cross_block": 32,
+      "miss_head_not_selected_predicate_plan": 219,
+      "miss_with_selected_predicate_plan": 182,
+      "NO_EDGE": 275,
+      "RIGHT_HEAD_WRONG_RELATION": 4
+    },
+    "cop": {
+      "gold": 12,
+      "NO_EDGE": 12,
+      "gold_both_endpoints_lexically_correct": 10,
+      "exact_both_endpoints_lexically_correct": 0,
+      "miss_both_endpoints_lexically_correct": 10,
+      "gold_cross_block": 0,
+      "miss_head_not_selected_predicate_plan": 11,
+      "miss_with_selected_predicate_plan": 1
+    },
+    "csubj": {
+      "gold": 8,
+      "NO_EDGE": 4,
+      "gold_both_endpoints_lexically_correct": 7,
+      "exact_both_endpoints_lexically_correct": 0,
+      "miss_both_endpoints_lexically_correct": 7,
+      "gold_cross_block": 1,
+      "miss_head_not_selected_predicate_plan": 5,
+      "miss_with_selected_predicate_plan": 3,
+      "WRONG_HEAD_AND_RELATION": 4
+    },
+    "det": {
+      "gold": 215,
+      "EXACT": 106,
+      "gold_both_endpoints_lexically_correct": 192,
+      "exact_both_endpoints_lexically_correct": 103,
+      "miss_both_endpoints_lexically_correct": 89,
+      "gold_cross_block": 0,
+      "miss_head_not_selected_predicate_plan": 94,
+      "miss_with_selected_predicate_plan": 15,
+      "predicted": 167,
+      "true_positive": 106,
+      "NO_EDGE": 66,
+      "RIGHT_RELATION_WRONG_HEAD": 39,
+      "WRONG_HEAD_AND_RELATION": 3,
+      "RIGHT_HEAD_WRONG_RELATION": 1
+    },
+    "discourse": {
+      "gold": 37,
+      "NO_EDGE": 33,
+      "gold_both_endpoints_lexically_correct": 18,
+      "exact_both_endpoints_lexically_correct": 0,
+      "miss_both_endpoints_lexically_correct": 18,
+      "gold_cross_block": 3,
+      "miss_head_not_selected_predicate_plan": 22,
+      "miss_with_selected_predicate_plan": 15,
+      "WRONG_HEAD_AND_RELATION": 3,
+      "RIGHT_HEAD_WRONG_RELATION": 1
+    },
+    "dislocated": {
+      "gold": 1,
+      "WRONG_HEAD_AND_RELATION": 1,
+      "gold_both_endpoints_lexically_correct": 1,
+      "exact_both_endpoints_lexically_correct": 0,
+      "miss_both_endpoints_lexically_correct": 1,
+      "gold_cross_block": 0,
+      "miss_head_not_selected_predicate_plan": 1,
+      "miss_with_selected_predicate_plan": 0
+    },
+    "fixed": {
+      "gold": 3,
+      "NO_EDGE": 3,
+      "gold_both_endpoints_lexically_correct": 3,
+      "exact_both_endpoints_lexically_correct": 0,
+      "miss_both_endpoints_lexically_correct": 3,
+      "gold_cross_block": 0,
+      "miss_head_not_selected_predicate_plan": 3,
+      "miss_with_selected_predicate_plan": 0
+    },
+    "flat": {
+      "gold": 129,
+      "WRONG_HEAD_AND_RELATION": 40,
+      "gold_both_endpoints_lexically_correct": 70,
+      "exact_both_endpoints_lexically_correct": 0,
+      "miss_both_endpoints_lexically_correct": 70,
+      "gold_cross_block": 6,
+      "miss_head_not_selected_predicate_plan": 129,
+      "miss_with_selected_predicate_plan": 0,
+      "NO_EDGE": 89
+    },
+    "iobj": {
+      "gold": 43,
+      "NO_EDGE": 15,
+      "gold_both_endpoints_lexically_correct": 35,
+      "exact_both_endpoints_lexically_correct": 0,
+      "miss_both_endpoints_lexically_correct": 35,
+      "gold_cross_block": 1,
+      "miss_head_not_selected_predicate_plan": 17,
+      "miss_with_selected_predicate_plan": 26,
+      "RIGHT_HEAD_WRONG_RELATION": 17,
+      "WRONG_HEAD_AND_RELATION": 11
+    },
+    "mark": {
+      "gold": 6,
+      "NO_EDGE": 6,
+      "gold_both_endpoints_lexically_correct": 5,
+      "exact_both_endpoints_lexically_correct": 0,
+      "miss_both_endpoints_lexically_correct": 5,
+      "gold_cross_block": 0,
+      "miss_head_not_selected_predicate_plan": 4,
+      "miss_with_selected_predicate_plan": 2
+    },
+    "nmod": {
+      "gold": 334,
+      "RIGHT_HEAD_WRONG_RELATION": 46,
+      "gold_both_endpoints_lexically_correct": 267,
+      "exact_both_endpoints_lexically_correct": 0,
+      "miss_both_endpoints_lexically_correct": 267,
+      "gold_cross_block": 11,
+      "miss_head_not_selected_predicate_plan": 269,
+      "miss_with_selected_predicate_plan": 65,
+      "NO_EDGE": 170,
+      "WRONG_HEAD_AND_RELATION": 118
+    },
+    "nmod:poss": {
+      "gold": 584,
+      "RIGHT_HEAD_WRONG_RELATION": 164,
+      "gold_both_endpoints_lexically_correct": 470,
+      "exact_both_endpoints_lexically_correct": 72,
+      "miss_both_endpoints_lexically_correct": 398,
+      "gold_cross_block": 11,
+      "miss_head_not_selected_predicate_plan": 463,
+      "miss_with_selected_predicate_plan": 36,
+      "NO_EDGE": 220,
+      "EXACT": 85,
+      "predicted": 139,
+      "true_positive": 85,
+      "WRONG_HEAD_AND_RELATION": 103,
+      "RIGHT_RELATION_WRONG_HEAD": 12
+    },
+    "nsubj": {
+      "gold": 515,
+      "RIGHT_HEAD_WRONG_RELATION": 28,
+      "gold_both_endpoints_lexically_correct": 383,
+      "exact_both_endpoints_lexically_correct": 104,
+      "miss_both_endpoints_lexically_correct": 279,
+      "gold_cross_block": 27,
+      "miss_head_not_selected_predicate_plan": 258,
+      "miss_with_selected_predicate_plan": 131,
+      "NO_EDGE": 252,
+      "predicted": 659,
+      "true_positive": 126,
+      "EXACT": 126,
+      "RIGHT_RELATION_WRONG_HEAD": 58,
+      "WRONG_HEAD_AND_RELATION": 51
+    },
+    "nummod": {
+      "gold": 77,
+      "EXACT": 23,
+      "gold_both_endpoints_lexically_correct": 35,
+      "exact_both_endpoints_lexically_correct": 19,
+      "miss_both_endpoints_lexically_correct": 16,
+      "gold_cross_block": 5,
+      "miss_head_not_selected_predicate_plan": 49,
+      "miss_with_selected_predicate_plan": 5,
+      "predicted": 46,
+      "true_positive": 23,
+      "NO_EDGE": 42,
+      "RIGHT_HEAD_WRONG_RELATION": 5,
+      "WRONG_HEAD_AND_RELATION": 3,
+      "RIGHT_RELATION_WRONG_HEAD": 4
+    },
+    "obj": {
+      "gold": 456,
+      "WRONG_HEAD_AND_RELATION": 76,
+      "gold_both_endpoints_lexically_correct": 367,
+      "exact_both_endpoints_lexically_correct": 93,
+      "miss_both_endpoints_lexically_correct": 274,
+      "gold_cross_block": 6,
+      "miss_head_not_selected_predicate_plan": 208,
+      "miss_with_selected_predicate_plan": 144,
+      "NO_EDGE": 138,
+      "predicted": 215,
+      "true_positive": 104,
+      "EXACT": 104,
+      "RIGHT_HEAD_WRONG_RELATION": 92,
+      "RIGHT_RELATION_WRONG_HEAD": 46
+    },
+    "obl": {
+      "gold": 513,
+      "NO_EDGE": 222,
+      "gold_both_endpoints_lexically_correct": 399,
+      "exact_both_endpoints_lexically_correct": 101,
+      "miss_both_endpoints_lexically_correct": 298,
+      "gold_cross_block": 17,
+      "miss_head_not_selected_predicate_plan": 267,
+      "miss_with_selected_predicate_plan": 122,
+      "WRONG_HEAD_AND_RELATION": 26,
+      "predicted": 563,
+      "true_positive": 124,
+      "EXACT": 124,
+      "RIGHT_RELATION_WRONG_HEAD": 118,
+      "RIGHT_HEAD_WRONG_RELATION": 23
+    },
+    "parataxis": {
+      "gold": 19,
+      "NO_EDGE": 16,
+      "gold_both_endpoints_lexically_correct": 13,
+      "exact_both_endpoints_lexically_correct": 0,
+      "miss_both_endpoints_lexically_correct": 13,
+      "gold_cross_block": 4,
+      "miss_head_not_selected_predicate_plan": 11,
+      "miss_with_selected_predicate_plan": 8,
+      "RIGHT_HEAD_WRONG_RELATION": 1,
+      "WRONG_HEAD_AND_RELATION": 2
+    },
+    "vocative": {
+      "gold": 1,
+      "RIGHT_HEAD_WRONG_RELATION": 1,
+      "gold_both_endpoints_lexically_correct": 0,
+      "exact_both_endpoints_lexically_correct": 0,
+      "miss_both_endpoints_lexically_correct": 0,
+      "gold_cross_block": 0,
+      "miss_head_not_selected_predicate_plan": 0,
+      "miss_with_selected_predicate_plan": 1
+    },
+    "xcomp": {
+      "gold": 4,
+      "RIGHT_HEAD_WRONG_RELATION": 2,
+      "gold_both_endpoints_lexically_correct": 4,
+      "exact_both_endpoints_lexically_correct": 0,
+      "miss_both_endpoints_lexically_correct": 4,
+      "gold_cross_block": 0,
+      "miss_head_not_selected_predicate_plan": 0,
+      "miss_with_selected_predicate_plan": 4,
+      "NO_EDGE": 2
+    }
+  },
+  "relation_exclusions": {
+    "not_simple_aligned_words": 204,
+    "gold_head_not_simple_aligned": 183,
+    "root_nodes_without_head_edge": 635,
+    "predicted_edge_endpoint_not_simple_aligned": 136
+  },
+  "search": {
+    "aligned_words": 6317,
+    "incomplete_morphological_search_words": 0,
+    "no_analysis_words": 196,
+    "blocks": 907,
+    "outer_search_inexact_blocks": 907,
+    "selected_plans": 1069,
+    "generic_selected_plans": 978
+  },
+  "head_blocked_pos_confusions": {
+    "VERB → ADJ": 40,
+    "VERB → NOUN": 10,
+    "VERB → VERB": 10,
+    "NOUN → NOUN": 9,
+    "ADJ → NOUN": 9,
+    "PROPN → NOUN": 6,
+    "ADJ → PROPN": 5,
+    "NOUN → PROPN": 4,
+    "VERB → ADV": 1
+  },
+  "head_reachability_transitions": {
+    "True → True": 5685,
+    "False → True": 20,
+    "True → False": 59,
+    "False → False": 35
+  }
+}

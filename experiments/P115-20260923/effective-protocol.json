@@ -1,0 +1,27 @@
+{
+  "stage": "P115",
+  "baseline_experiment": "P113-20260923",
+  "previous_experiment": "P114-20260923",
+  "lookup_index_experiment": "P111-20260923",
+  "created_utc": "2026-09-23T07:38:24.450284+00:00",
+  "mode": "diagnostic_only",
+  "hypothesis": "At retained4MiB cache, deeper coarse Rust scopes can locate the dominant portion of search work while preserving exact outputs/workcounts and bounded profiler overhead.",
+  "scope": "P113 sources plus compile-time candidate_profile scopes only in search::search and fixed profiler labels/test. No replay/rule/model/score/ID/f32/limits/representation/cachepolicy change. Same4MiB/1024entry cap and P111index. Source edits exactly reversible toP113; stableP21/P107/P111 statuses retained. One cfg-only raw_analysis_profiled testRPC wraps existing rawsearch in explicitROOT, preserveslimitbounds, and is never used inencode/benchmarks.",
+  "scopes": [
+    "SEARCH_PREFILTER",
+    "SEARCH_SEED_ALLOWED",
+    "SEARCH_INITIAL_STATE",
+    "SEARCH_STATE_VISIT",
+    "SEARCH_FINAL_CHECK",
+    "SEARCH_RULE_LOOP",
+    "SEARCH_CHILDREN_PUSH",
+    "SEARCH_FOUND_INSERT",
+    "SEARCH_RESULT_SORT"
+  ],
+  "accounting": "STATE_VISIT starts after stack.pop and includes seen key/insertion, duplicate rejection,visited/limitcheck,node_reuse; ends immediately after node_reuse. Continue/break/error close viaRAII. RULE_LOOP starts after expansions counter before surface_node; ends atwhilebodyend; includes classes/filter/rules/apply/children/maxstack. CHILDREN_PUSH child captures stack.extend(s.children). Rule-loop self is not pure rules::apply. Sort captures sort_by only; collection/destruction elsewhere remains searchself. No perrule/predicate timers.",
+  "timing": "6fresh paired baseline/deep-profile processes at4MiB alternating AB/BA,84first+3warm, hash/stats/reset/profile/memory outsideclock. LocalRustBPE3fresh processes first+3warm. NoOS cacheflush or changes to original84order. Keep allpairs including variableones.",
+  "overhead": "FirstRPC and warmperprocessmedian3 treated separately; geometricmean6paired profile/baseline ratios; pairedbootstrap50000 seed1152026. Timing attribution usable only if upper95%<=1.05 BOTHfirstandwarm. Otherwise engineering/counters maypass but timingsprovisional; no retuning or rerun to pass, no guessed correction. Aggregate gate doesnotboundeverytinycategory error.",
+  "decision": "If engineering+overheadpass, report inclusive/self fractions perprocess relative toSEARCH_API and phase1. A named directSEARCHchild is robust localmajority only if inclusive/SEARCH_API>0.5 in all6processwarmmedians. Parent/childinclusive notadded. Largest share neednotbe majority. No optimization or intrinsicsearchspeedup claim.",
+  "validation": "Compileactualengine tests withcandidate_profile::tests:: filter, preserve existing5tests and addcontinue/breakloop test. Sameupdatedsourcewithoutcfg isbaseline, reference84vsP113original.2084profileID/wire/roundtrip+484audits,396rawsearch/limit outputsandworkcounts,cacheedges. Fullstacktree/call equations eachpass, profileworkcounters/cache state match P113atcorrespondingpass andcurrentbaseline. ClosedTESTunused. Active rawsearch root on small normal/raw/zero/tiny-budget cases plus rejectionofoutofrange limit; comparebaseline outputs/Stats, validate alternate ROOT->SEARCH_API tree (notencodecachetree).",
+  "continuation": "One P115 explicitly authorized; wrapper run, Muhalif review, report then awaituser. NoautomaticP116."
+}

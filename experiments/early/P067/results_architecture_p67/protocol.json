@@ -1,0 +1,29 @@
+{
+  "stage": "P67",
+  "package_version": "0.1.0b3",
+  "optimized_entry": "optimized_p66.load",
+  "default_entry": "frozen P21 reference",
+  "wheel_tag": "cp311-cp311-win_amd64",
+  "equality": "2084 old regression documents; full results, candidates, scores, routes, IDs and UTF-8 exactly equal.",
+  "long_stream": {
+    "passes": 3,
+    "documents_per_pass": 2084,
+    "order": "Original corpus order, identical each pass; full candidate trace only on pass 1.",
+    "retained_outputs": false,
+    "sample_every_documents": 200,
+    "bounds": "Provider caches and compact lookup must obey their declared entry/charged-byte budgets.",
+    "plateau_diagnostic": "PASS if final private commit growth from pass 2 to pass 3 is at most 8 MiB; not a total RAM limit or general leak proof.",
+    "timing": "Diagnostic only; audit/trace present, no speed comparison or acceptance threshold."
+  },
+  "acceptance": [
+    "Offline fresh install and package integrity pass",
+    "API/CLI/reference compatibility pass",
+    "Full regression exact",
+    "All three stream passes preserve outputs and cache bounds"
+  ],
+  "plateau_required_for_general_memory_claim": true,
+  "corpus_role": "Previously used development/regression inputs; no independent accuracy claim.",
+  "closed_test_used": false,
+  "model_changed": false,
+  "stable_selection_changed": false
+}

@@ -1,0 +1,295 @@
+{
+  "phase": "P306",
+  "archive_only": true,
+  "agent_draft": true,
+  "development_only": true,
+  "independent_human_review": false,
+  "production_changed": false,
+  "source_changes": 0,
+  "training_applied": false,
+  "a1_contract_id": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "prior_rows": 25179,
+  "combined": 25412,
+  "new_rows": 233,
+  "positions": 264,
+  "reused": [
+    "2.1.1013/12",
+    "2.1.104/13",
+    "2.1.1087/10",
+    "2.1.1206/1",
+    "2.1.1207/1",
+    "2.1.1209/1",
+    "2.1.2570/5",
+    "2.1.2583/9",
+    "2.1.2584/9",
+    "2.1.2640/10",
+    "2.1.3045/0",
+    "2.1.3049/0",
+    "2.1.3164/16",
+    "2.1.3305/21",
+    "2.1.3436/0",
+    "2.1.3507/7",
+    "2.1.377/7",
+    "2.1.3808/10",
+    "2.1.3819/1",
+    "2.1.3825/1",
+    "2.1.3827/1",
+    "2.1.3828/1",
+    "2.1.3830/1",
+    "2.1.3831/8",
+    "2.1.3833/5",
+    "2.1.3836/7",
+    "2.1.4062/10",
+    "2.1.4064/17",
+    "2.1.4286/7",
+    "2.1.4747/2",
+    "3.328.32/23"
+  ],
+  "card_count": 229,
+  "cards": {
+    "D220": 9,
+    "D221": 34,
+    "D222": 14,
+    "D223": 28,
+    "D224": 14,
+    "D225": 9,
+    "D226": 26,
+    "D227": 169,
+    "D228": 24,
+    "D229": 6
+  },
+  "train": {
+    "tokens": 364498,
+    "targets": [
+      "2.1.1209/1",
+      "2.1.3819/1",
+      "2.1.3827/1",
+      "2.1.3828/1",
+      "2.1.3830/1",
+      "2.1.3831/8",
+      "2.1.3833/5",
+      "2.1.4062/10",
+      "2.1.4064/17"
+    ],
+    "combined": {
+      "positions": 9,
+      "sentence_ids": 9,
+      "texts": 9,
+      "documents": 1
+    },
+    "forms": {
+      "Tanıma'yı": 5,
+      "Tanıma'da": 1,
+      "Tanıma'nın": 1,
+      "Tanımla'yı": 2
+    },
+    "source": {
+      "tanı+Verb+Pos^DB+Noun+Inf2+A3sg+Pnon+Prop+Acc": 5,
+      "tanı+Verb+Pos^DB+Noun+Inf2+A3sg+Pnon+Prop+Loc": 1,
+      "tanı+Verb+Pos^DB+Noun+Inf2+A3sg+Pnon+Prop+Gen": 1,
+      "Tanımla+Noun+Prop+A3sg+Pnon+Acc": 2
+    },
+    "feature": [
+      "2.1.1209/1",
+      "2.1.3819/1",
+      "2.1.3827/1",
+      "2.1.3828/1",
+      "2.1.3830/1",
+      "2.1.3831/8",
+      "2.1.3833/5"
+    ],
+    "button": [
+      "2.1.4062/10",
+      "2.1.4064/17"
+    ],
+    "cases": {
+      "CASE_ACC": 7,
+      "CASE_LOC": 1,
+      "CASE_GEN": 1
+    },
+    "candidate_gaps": {
+      "NO_NATIVE_PATH": 9
+    },
+    "retained": [
+      "2.1.1209/1",
+      "2.1.3819/1",
+      "2.1.3827/1",
+      "2.1.3828/1",
+      "2.1.3830/1",
+      "2.1.3831/8",
+      "2.1.3833/5",
+      "2.1.4062/10",
+      "2.1.4064/17"
+    ],
+    "new_proposals": [],
+    "contexts": 32,
+    "all_inner_fit": true,
+    "selector_errors_counted": 0
+  },
+  "comparisons": {
+    "train_total": 264,
+    "bare": [
+      "2.1.1206/1",
+      "2.1.1207/1",
+      "2.1.3808/10",
+      "2.1.3825/1",
+      "2.1.3836/7"
+    ],
+    "plain": [
+      "2.1.4286/7",
+      "2.1.4747/2"
+    ],
+    "imperative": "2.1.377/7",
+    "inf2_prop": {
+      "NO_NATIVE_PATH": 23,
+      "ROOT_GAP": 2,
+      "no_metadata": 1
+    },
+    "inf2_tech": {
+      "NO_NATIVE_PATH": 23,
+      "ROOT_GAP": 2
+    },
+    "inf2_without_targets": {
+      "NO_NATIVE_PATH": 16,
+      "ROOT_GAP": 2,
+      "no_metadata": 1
+    },
+    "inf2_forms": {
+      "Doğrulama'yı": {
+        "NO_NATIVE_PATH": 2
+      },
+      "Tanıma'yı": {
+        "NO_NATIVE_PATH": 5
+      },
+      "Güncelleştirmeler'i": {
+        "NO_NATIVE_PATH": 1
+      },
+      "Yönlendirme'yi": {
+        "NO_NATIVE_PATH": 2
+      },
+      "Yapılandırması'nı": {
+        "NO_NATIVE_PATH": 1
+      },
+      "Yapılandırma'yı": {
+        "NO_NATIVE_PATH": 1
+      },
+      "Tanıma'da": {
+        "NO_NATIVE_PATH": 1
+      },
+      "Tanıma'nın": {
+        "NO_NATIVE_PATH": 1
+      },
+      "Kişiselleştirme'yi": {
+        "NO_NATIVE_PATH": 1
+      },
+      "Sıralama'yı": {
+        "NO_NATIVE_PATH": 6
+      },
+      "Temizleme'yi": {
+        "NO_NATIVE_PATH": 1
+      },
+      "Şifrelemesi'ni": {
+        "NO_NATIVE_PATH": 1
+      },
+      "Açma'nın": {
+        "ROOT_GAP": 1
+      },
+      "Açma'yı": {
+        "ROOT_GAP": 1
+      },
+      "Ertelenmesi'ne": {
+        "no_metadata": 1
+      }
+    },
+    "click": {
+      "NO_NATIVE_PATH": 87,
+      "no_metadata": 18,
+      "metadata": 63,
+      "ROOT_POS_GAP": 1
+    },
+    "click_without_targets": {
+      "NO_NATIVE_PATH": 84,
+      "no_metadata": 18,
+      "metadata": 63,
+      "ROOT_POS_GAP": 1
+    },
+    "click_followers": {
+      "tıklatın": 135,
+      "tıklatarak": 15,
+      "tıklatıp": 12,
+      "tıklattığınızda": 2,
+      "tıklatmadan": 2,
+      "tıklatırsanız": 2,
+      "tıklatabilirsiniz": 1
+    },
+    "click_by_label": {
+      "Tanımla'yı": {
+        "NO_NATIVE_PATH": 2
+      },
+      "Ekle'yi": {
+        "NO_NATIVE_PATH": 7
+      },
+      "Tamam'ı": {
+        "metadata": 9
+      },
+      "Kaldır'ı": {
+        "NO_NATIVE_PATH": 3
+      },
+      "Aç'ı": {
+        "metadata": 2
+      },
+      "kaldır'ı": {
+        "NO_NATIVE_PATH": 1
+      }
+    },
+    "click_acc": 160
+  },
+  "aligned": {
+    "INNER": [
+      "3.328.32/23"
+    ],
+    "CALIB": [],
+    "DEV": []
+  },
+  "external": {
+    "BOUN": [],
+    "IMST": []
+  },
+  "next_scope": "P307 · Tek Oturum Açma, Adsız Oturum Açma ve Aç düğmesi",
+  "next_train": [
+    "2.1.5749/2",
+    "2.1.6683/5",
+    "2.1.3045/0",
+    "2.1.3049/0"
+  ],
+  "later_review": {
+    "person_cards": [
+      "D196",
+      "D198"
+    ],
+    "also": [
+      "D212",
+      "D213",
+      "D216",
+      "D219"
+    ],
+    "inf2_other": [
+      "2.1.862/10",
+      "2.1.2072/1",
+      "2.1.2257/13",
+      "2.1.2258/2",
+      "2.1.2321/1",
+      "2.1.2336/3",
+      "2.1.3365/18",
+      "2.1.4018/0",
+      "2.1.4620/10",
+      "2.1.4624/18",
+      "2.1.4814/5",
+      "2.1.4815/5",
+      "2.1.4931/1",
+      "2.1.5042/3",
+      "2.1.5042/7",
+      "2.1.5355/2"
+    ]
+  }
+}

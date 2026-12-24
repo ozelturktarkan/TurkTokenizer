@@ -1,0 +1,5 @@
+{
+  "at": "2026-11-25T06:48:34.025571+00:00",
+  "error": "AssertionError('tests/preflight.json')",
+  "traceback": "Traceback (most recent call last):\n  File \"V:\\TurkTokenizer\\Deneyler\\P131-20261125\\scripts\\run.py\", line 123, in <module>\n    try:raise SystemExit(main(mode))\n                         ^^^^^^^^^^\n  File \"V:\\TurkTokenizer\\Deneyler\\P131-20261125\\scripts\\run.py\", line 107, in main\n    preflight(gpu=True);verify_data();verify_ready()\n                                      ^^^^^^^^^^^^^^\n  File \"V:\\TurkTokenizer\\Deneyler\\P131-20261125\\scripts\\run.py\", line 39, in verify_ready\n    for rel,h in ready[\"checks_sha256\"].items():assert sha(BASE/rel)==h,rel\n                                                       ^^^^^^^^^^^^^^^^\nAssertionError: tests/preflight.json\n"
+}

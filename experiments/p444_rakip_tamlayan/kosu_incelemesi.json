@@ -1,0 +1,1454 @@
+{
+  "phase": "P444",
+  "run": "20261218T173212437616Z",
+  "agent_draft": true,
+  "rerun": false,
+  "independent_evaluation": false,
+  "production_changed": false,
+  "applied": false,
+  "training_applied": false,
+  "calibration_applied": false,
+  "sealed_test_used": false,
+  "source_count": 727,
+  "package_count": 19,
+  "output_count": 5,
+  "checks": 26,
+  "totals": {
+    "all": 26,
+    "questions": 33,
+    "modes": {
+      "person": {
+        "ready": 33,
+        "unavailable": 0,
+        "positive": 26,
+        "missing": 0,
+        "target": 26,
+        "path": 26,
+        "exclusive": 21,
+        "extra": 8,
+        "spill": 12,
+        "negative": 7,
+        "false_head": 3,
+        "same": 16,
+        "rivals": 8
+      },
+      "owner": {
+        "ready": 33,
+        "unavailable": 0,
+        "positive": 26,
+        "missing": 0,
+        "target": 26,
+        "path": 26,
+        "exclusive": 22,
+        "extra": 6,
+        "spill": 6,
+        "negative": 7,
+        "false_head": 2,
+        "same": 16,
+        "rivals": 8
+      },
+      "scope": {
+        "ready": 33,
+        "unavailable": 0,
+        "positive": 26,
+        "missing": 0,
+        "target": 26,
+        "path": 26,
+        "exclusive": 26,
+        "extra": 1,
+        "spill": 1,
+        "negative": 7,
+        "false_head": 1,
+        "same": 17,
+        "rivals": 6
+      },
+      "joint": {
+        "ready": 33,
+        "unavailable": 0,
+        "positive": 26,
+        "missing": 0,
+        "target": 26,
+        "path": 26,
+        "exclusive": 26,
+        "extra": 1,
+        "spill": 1,
+        "negative": 7,
+        "false_head": 1,
+        "same": 17,
+        "rivals": 6
+      },
+      "context": {
+        "ready": 33,
+        "unavailable": 0,
+        "positive": 26,
+        "missing": 0,
+        "target": 26,
+        "path": 26,
+        "exclusive": 26,
+        "extra": 0,
+        "spill": 0,
+        "negative": 7,
+        "false_head": 0,
+        "same": 17,
+        "rivals": 6
+      }
+    }
+  },
+  "recount": {
+    "person": {
+      "unscored_pairs": 7,
+      "prior_same": 16,
+      "questions": 33,
+      "scored_pairs": 61,
+      "all_pairs": 172,
+      "excluded_left": 111,
+      "target_present": 26,
+      "with_expected_path": 26,
+      "only_expected": 21,
+      "scored_extra": 8,
+      "scored_spill": 12,
+      "scored_empty_target_false": 3,
+      "old_single": 10,
+      "all_single": 0,
+      "all_positive_extra": 11,
+      "all_negative_open": 7,
+      "old_active": 8,
+      "all_extra_questions": [
+        "N1/0",
+        "N2/0",
+        "N3/0",
+        "K2/0",
+        "G07/0",
+        "T08/0",
+        "T33/0",
+        "A1/0",
+        "A3/0",
+        "A4/0",
+        "A5/0",
+        "G39/0",
+        "D1/0",
+        "D2/0",
+        "D3/0",
+        "D4/0",
+        "D5/0",
+        "D6/0"
+      ]
+    },
+    "owner": {
+      "unscored_pairs": 3,
+      "prior_same": 16,
+      "questions": 33,
+      "scored_pairs": 52,
+      "all_pairs": 137,
+      "excluded_left": 85,
+      "target_present": 26,
+      "with_expected_path": 26,
+      "only_expected": 22,
+      "scored_extra": 6,
+      "scored_spill": 6,
+      "scored_empty_target_false": 2,
+      "old_single": 11,
+      "all_single": 0,
+      "all_positive_extra": 10,
+      "all_negative_open": 6,
+      "old_active": 8,
+      "all_extra_questions": [
+        "N1/0",
+        "N2/0",
+        "N3/0",
+        "K2/0",
+        "G07/0",
+        "T08/0",
+        "T33/0",
+        "A1/0",
+        "A3/0",
+        "A4/0",
+        "A5/0",
+        "G39/0",
+        "D1/0",
+        "D2/0",
+        "D4/0",
+        "D5/0"
+      ]
+    },
+    "scope": {
+      "unscored_pairs": 3,
+      "prior_same": 17,
+      "questions": 33,
+      "scored_pairs": 45,
+      "all_pairs": 118,
+      "excluded_left": 73,
+      "target_present": 26,
+      "with_expected_path": 26,
+      "only_expected": 26,
+      "scored_extra": 1,
+      "scored_spill": 1,
+      "scored_empty_target_false": 1,
+      "old_single": 15,
+      "all_single": 3,
+      "all_positive_extra": 2,
+      "all_negative_open": 4,
+      "old_active": 6,
+      "all_extra_questions": [
+        "G07/0",
+        "T08/0",
+        "T33/0",
+        "A1/0",
+        "A5/0",
+        "G39/0"
+      ]
+    },
+    "joint": {
+      "unscored_pairs": 3,
+      "prior_same": 17,
+      "questions": 33,
+      "scored_pairs": 43,
+      "all_pairs": 116,
+      "excluded_left": 73,
+      "target_present": 26,
+      "with_expected_path": 26,
+      "only_expected": 26,
+      "scored_extra": 1,
+      "scored_spill": 1,
+      "scored_empty_target_false": 1,
+      "old_single": 15,
+      "all_single": 3,
+      "all_positive_extra": 2,
+      "all_negative_open": 4,
+      "old_active": 6,
+      "all_extra_questions": [
+        "G07/0",
+        "T08/0",
+        "T33/0",
+        "A1/0",
+        "A5/0",
+        "G39/0"
+      ]
+    },
+    "context": {
+      "unscored_pairs": 3,
+      "prior_same": 17,
+      "questions": 33,
+      "scored_pairs": 41,
+      "all_pairs": 114,
+      "excluded_left": 73,
+      "target_present": 26,
+      "with_expected_path": 26,
+      "only_expected": 26,
+      "scored_extra": 0,
+      "scored_spill": 0,
+      "scored_empty_target_false": 0,
+      "old_single": 15,
+      "all_single": 3,
+      "all_positive_extra": 2,
+      "all_negative_open": 3,
+      "old_active": 6,
+      "all_extra_questions": [
+        "G07/0",
+        "T08/0",
+        "T33/0",
+        "A1/0",
+        "A5/0"
+      ]
+    }
+  },
+  "questions": [
+    {
+      "code": "N1",
+      "owner": 0,
+      "expected": 2,
+      "words": [
+        "Senin",
+        "kendisini",
+        "çizdiğin",
+        "portre"
+      ],
+      "scored_heads": [
+        2
+      ],
+      "all_heads": [
+        2
+      ],
+      "extra_heads": [],
+      "scored_pairs": 3,
+      "all_pairs": 3,
+      "expected_paths": 3,
+      "source": true,
+      "prior_same": true,
+      "extra_head_pairs": []
+    },
+    {
+      "code": "N2",
+      "owner": 0,
+      "expected": null,
+      "words": [
+        "Senin",
+        "şu",
+        "muhteşem",
+        "kız",
+        "beni",
+        "heyecanlandırabilir"
+      ],
+      "scored_heads": [],
+      "all_heads": [],
+      "extra_heads": [],
+      "scored_pairs": 0,
+      "all_pairs": 0,
+      "expected_paths": 0,
+      "source": null,
+      "prior_same": true,
+      "extra_head_pairs": []
+    },
+    {
+      "code": "N3",
+      "owner": 0,
+      "expected": 3,
+      "words": [
+        "senin",
+        "kendi",
+        "iç",
+        "niyetin",
+        "önemli",
+        "zaten"
+      ],
+      "scored_heads": [
+        3
+      ],
+      "all_heads": [
+        3
+      ],
+      "extra_heads": [],
+      "scored_pairs": 1,
+      "all_pairs": 1,
+      "expected_paths": 1,
+      "source": false,
+      "prior_same": true,
+      "extra_head_pairs": []
+    },
+    {
+      "code": "K1",
+      "owner": 0,
+      "expected": 1,
+      "words": [
+        "benim",
+        "elimi",
+        "tutarak",
+        "gitmek",
+        "üzere",
+        "ayağa",
+        "kalktı"
+      ],
+      "scored_heads": [
+        1
+      ],
+      "all_heads": [
+        1
+      ],
+      "extra_heads": [],
+      "scored_pairs": 1,
+      "all_pairs": 2,
+      "expected_paths": 1,
+      "source": true,
+      "prior_same": true,
+      "extra_head_pairs": []
+    },
+    {
+      "code": "K2",
+      "owner": 0,
+      "expected": 1,
+      "words": [
+        "senin",
+        "ismini",
+        "vermem",
+        "için",
+        "bana",
+        "baskı",
+        "yaptı"
+      ],
+      "scored_heads": [
+        1
+      ],
+      "all_heads": [
+        1
+      ],
+      "extra_heads": [],
+      "scored_pairs": 1,
+      "all_pairs": 3,
+      "expected_paths": 1,
+      "source": true,
+      "prior_same": true,
+      "extra_head_pairs": []
+    },
+    {
+      "code": "K3",
+      "owner": 0,
+      "expected": 1,
+      "words": [
+        "senin",
+        "ışığını",
+        "kapatır"
+      ],
+      "scored_heads": [
+        1
+      ],
+      "all_heads": [
+        1
+      ],
+      "extra_heads": [],
+      "scored_pairs": 1,
+      "all_pairs": 3,
+      "expected_paths": 1,
+      "source": true,
+      "prior_same": true,
+      "extra_head_pairs": []
+    },
+    {
+      "code": "K4",
+      "owner": 0,
+      "expected": 1,
+      "words": [
+        "senin",
+        "başına",
+        "geliyor",
+        "da",
+        "benim",
+        "başıma",
+        "gelmiyor"
+      ],
+      "scored_heads": [
+        1
+      ],
+      "all_heads": [
+        1
+      ],
+      "extra_heads": [],
+      "scored_pairs": 1,
+      "all_pairs": 3,
+      "expected_paths": 1,
+      "source": true,
+      "prior_same": true,
+      "extra_head_pairs": []
+    },
+    {
+      "code": "K5",
+      "owner": 0,
+      "expected": 1,
+      "words": [
+        "senin",
+        "yaşında",
+        "olurdu",
+        "demişti"
+      ],
+      "scored_heads": [
+        1
+      ],
+      "all_heads": [
+        1
+      ],
+      "extra_heads": [],
+      "scored_pairs": 2,
+      "all_pairs": 6,
+      "expected_paths": 2,
+      "source": true,
+      "prior_same": true,
+      "extra_head_pairs": []
+    },
+    {
+      "code": "G07",
+      "owner": 0,
+      "expected": null,
+      "words": [
+        "Senin",
+        "suç",
+        "duyurusu"
+      ],
+      "scored_heads": [],
+      "all_heads": [
+        2
+      ],
+      "extra_heads": [
+        2
+      ],
+      "scored_pairs": 0,
+      "all_pairs": 2,
+      "expected_paths": 0,
+      "source": null,
+      "prior_same": true,
+      "extra_head_pairs": [
+        [
+          0,
+          2,
+          "[\"se\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"duyuru\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ],
+        [
+          0,
+          2,
+          "[\"se\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"duyuru\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ]
+      ]
+    },
+    {
+      "code": "T08",
+      "owner": 0,
+      "expected": null,
+      "words": [
+        "Senin",
+        "Zina'sı"
+      ],
+      "scored_heads": [],
+      "all_heads": [
+        1
+      ],
+      "extra_heads": [
+        1
+      ],
+      "scored_pairs": 0,
+      "all_pairs": 2,
+      "expected_paths": 0,
+      "source": null,
+      "prior_same": true,
+      "extra_head_pairs": [
+        [
+          0,
+          1,
+          "[\"se\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"zina\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+        ],
+        [
+          0,
+          1,
+          "[\"se\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"zina\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+        ]
+      ]
+    },
+    {
+      "code": "T33",
+      "owner": 0,
+      "expected": null,
+      "words": [
+        "Senin",
+        "Nadya'sı"
+      ],
+      "scored_heads": [],
+      "all_heads": [
+        1
+      ],
+      "extra_heads": [
+        1
+      ],
+      "scored_pairs": 0,
+      "all_pairs": 2,
+      "expected_paths": 0,
+      "source": null,
+      "prior_same": true,
+      "extra_head_pairs": [
+        [
+          0,
+          1,
+          "[\"se\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"nadya\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+        ],
+        [
+          0,
+          1,
+          "[\"se\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"nadya\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+        ]
+      ]
+    },
+    {
+      "code": "G33",
+      "owner": 0,
+      "expected": 1,
+      "words": [
+        "Senin",
+        "evini",
+        "gördüm"
+      ],
+      "scored_heads": [
+        1
+      ],
+      "all_heads": [
+        1
+      ],
+      "extra_heads": [],
+      "scored_pairs": 1,
+      "all_pairs": 5,
+      "expected_paths": 1,
+      "source": null,
+      "prior_same": true,
+      "extra_head_pairs": []
+    },
+    {
+      "code": "A1",
+      "owner": 0,
+      "expected": 2,
+      "words": [
+        "Senin",
+        "yeni",
+        "evini",
+        "gördüm"
+      ],
+      "scored_heads": [
+        2
+      ],
+      "all_heads": [
+        1,
+        2
+      ],
+      "extra_heads": [
+        1
+      ],
+      "scored_pairs": 1,
+      "all_pairs": 7,
+      "expected_paths": 1,
+      "source": null,
+      "prior_same": true,
+      "extra_head_pairs": [
+        [
+          0,
+          1,
+          "[\"se\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"yen\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ],
+        [
+          0,
+          1,
+          "[\"se\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"yen\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ]
+      ]
+    },
+    {
+      "code": "A2",
+      "owner": 0,
+      "expected": 2,
+      "words": [
+        "Senin",
+        "ev",
+        "adresini",
+        "gördüm"
+      ],
+      "scored_heads": [
+        2
+      ],
+      "all_heads": [
+        2
+      ],
+      "extra_heads": [],
+      "scored_pairs": 1,
+      "all_pairs": 3,
+      "expected_paths": 1,
+      "source": null,
+      "prior_same": true,
+      "extra_head_pairs": []
+    },
+    {
+      "code": "A3",
+      "owner": 0,
+      "expected": 2,
+      "words": [
+        "Senin",
+        "kendi",
+        "evini",
+        "gördüm"
+      ],
+      "scored_heads": [
+        2
+      ],
+      "all_heads": [
+        2
+      ],
+      "extra_heads": [],
+      "scored_pairs": 1,
+      "all_pairs": 5,
+      "expected_paths": 1,
+      "source": null,
+      "prior_same": true,
+      "extra_head_pairs": []
+    },
+    {
+      "code": "A4",
+      "owner": 0,
+      "expected": 3,
+      "words": [
+        "Senin",
+        "kendi",
+        "iç",
+        "sesini",
+        "dinledim"
+      ],
+      "scored_heads": [
+        3
+      ],
+      "all_heads": [
+        3
+      ],
+      "extra_heads": [],
+      "scored_pairs": 1,
+      "all_pairs": 5,
+      "expected_paths": 1,
+      "source": null,
+      "prior_same": true,
+      "extra_head_pairs": []
+    },
+    {
+      "code": "A5",
+      "owner": 0,
+      "expected": 2,
+      "words": [
+        "Senin",
+        "beni",
+        "çizdiğin",
+        "portre"
+      ],
+      "scored_heads": [
+        2
+      ],
+      "all_heads": [
+        1,
+        2
+      ],
+      "extra_heads": [
+        1
+      ],
+      "scored_pairs": 3,
+      "all_pairs": 5,
+      "expected_paths": 3,
+      "source": null,
+      "prior_same": true,
+      "extra_head_pairs": [
+        [
+          0,
+          1,
+          "[\"se\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"ben\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ],
+        [
+          0,
+          1,
+          "[\"se\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"ben\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ]
+      ]
+    },
+    {
+      "code": "G34",
+      "owner": 0,
+      "expected": 1,
+      "words": [
+        "Onun",
+        "evini",
+        "gördüm"
+      ],
+      "scored_heads": [
+        1
+      ],
+      "all_heads": [
+        1
+      ],
+      "extra_heads": [],
+      "scored_pairs": 2,
+      "all_pairs": 8,
+      "expected_paths": 1,
+      "source": null,
+      "prior_same": null,
+      "extra_head_pairs": []
+    },
+    {
+      "code": "G39",
+      "owner": 0,
+      "expected": null,
+      "words": [
+        "Senin",
+        "için",
+        "kitabı",
+        "getirdim"
+      ],
+      "scored_heads": [],
+      "all_heads": [],
+      "extra_heads": [],
+      "scored_pairs": 0,
+      "all_pairs": 0,
+      "expected_paths": 0,
+      "source": null,
+      "prior_same": null,
+      "extra_head_pairs": []
+    },
+    {
+      "code": "D1",
+      "owner": 0,
+      "expected": null,
+      "words": [
+        "Senin",
+        "değil",
+        "onun",
+        "evini",
+        "gördüm"
+      ],
+      "scored_heads": [],
+      "all_heads": [],
+      "extra_heads": [],
+      "scored_pairs": 0,
+      "all_pairs": 0,
+      "expected_paths": 0,
+      "source": null,
+      "prior_same": null,
+      "extra_head_pairs": []
+    },
+    {
+      "code": "D1",
+      "owner": 2,
+      "expected": 3,
+      "words": [
+        "Senin",
+        "değil",
+        "onun",
+        "evini",
+        "gördüm"
+      ],
+      "scored_heads": [
+        3
+      ],
+      "all_heads": [
+        3
+      ],
+      "extra_heads": [],
+      "scored_pairs": 2,
+      "all_pairs": 8,
+      "expected_paths": 1,
+      "source": null,
+      "prior_same": null,
+      "extra_head_pairs": []
+    },
+    {
+      "code": "D2",
+      "owner": 0,
+      "expected": 1,
+      "words": [
+        "Senin",
+        "arkadaşın",
+        "onun",
+        "evini",
+        "gördü"
+      ],
+      "scored_heads": [
+        1
+      ],
+      "all_heads": [
+        1
+      ],
+      "extra_heads": [],
+      "scored_pairs": 1,
+      "all_pairs": 1,
+      "expected_paths": 1,
+      "source": null,
+      "prior_same": null,
+      "extra_head_pairs": []
+    },
+    {
+      "code": "D2",
+      "owner": 2,
+      "expected": 3,
+      "words": [
+        "Senin",
+        "arkadaşın",
+        "onun",
+        "evini",
+        "gördü"
+      ],
+      "scored_heads": [
+        3
+      ],
+      "all_heads": [
+        3
+      ],
+      "extra_heads": [],
+      "scored_pairs": 2,
+      "all_pairs": 8,
+      "expected_paths": 1,
+      "source": null,
+      "prior_same": null,
+      "extra_head_pairs": []
+    },
+    {
+      "code": "D3",
+      "owner": 0,
+      "expected": null,
+      "words": [
+        "Onun",
+        "değil",
+        "senin",
+        "evini",
+        "gördüm"
+      ],
+      "scored_heads": [],
+      "all_heads": [],
+      "extra_heads": [],
+      "scored_pairs": 0,
+      "all_pairs": 0,
+      "expected_paths": 0,
+      "source": null,
+      "prior_same": null,
+      "extra_head_pairs": []
+    },
+    {
+      "code": "D3",
+      "owner": 2,
+      "expected": 3,
+      "words": [
+        "Onun",
+        "değil",
+        "senin",
+        "evini",
+        "gördüm"
+      ],
+      "scored_heads": [
+        3
+      ],
+      "all_heads": [
+        3
+      ],
+      "extra_heads": [],
+      "scored_pairs": 1,
+      "all_pairs": 5,
+      "expected_paths": 1,
+      "source": null,
+      "prior_same": null,
+      "extra_head_pairs": []
+    },
+    {
+      "code": "D4",
+      "owner": 0,
+      "expected": 1,
+      "words": [
+        "Senin",
+        "evini",
+        "değil",
+        "onun",
+        "evini",
+        "gördüm"
+      ],
+      "scored_heads": [
+        1
+      ],
+      "all_heads": [
+        1
+      ],
+      "extra_heads": [],
+      "scored_pairs": 1,
+      "all_pairs": 5,
+      "expected_paths": 1,
+      "source": null,
+      "prior_same": null,
+      "extra_head_pairs": []
+    },
+    {
+      "code": "D4",
+      "owner": 3,
+      "expected": 4,
+      "words": [
+        "Senin",
+        "evini",
+        "değil",
+        "onun",
+        "evini",
+        "gördüm"
+      ],
+      "scored_heads": [
+        4
+      ],
+      "all_heads": [
+        4
+      ],
+      "extra_heads": [],
+      "scored_pairs": 2,
+      "all_pairs": 8,
+      "expected_paths": 1,
+      "source": null,
+      "prior_same": null,
+      "extra_head_pairs": []
+    },
+    {
+      "code": "D5",
+      "owner": 0,
+      "expected": 1,
+      "words": [
+        "Senin",
+        "arkadaşın",
+        "Ali'nin",
+        "evini",
+        "gördü"
+      ],
+      "scored_heads": [
+        1
+      ],
+      "all_heads": [
+        1
+      ],
+      "extra_heads": [],
+      "scored_pairs": 1,
+      "all_pairs": 1,
+      "expected_paths": 1,
+      "source": null,
+      "prior_same": null,
+      "extra_head_pairs": []
+    },
+    {
+      "code": "D5",
+      "owner": 2,
+      "expected": 3,
+      "words": [
+        "Senin",
+        "arkadaşın",
+        "Ali'nin",
+        "evini",
+        "gördü"
+      ],
+      "scored_heads": [
+        3
+      ],
+      "all_heads": [
+        3
+      ],
+      "extra_heads": [],
+      "scored_pairs": 4,
+      "all_pairs": 4,
+      "expected_paths": 2,
+      "source": null,
+      "prior_same": null,
+      "extra_head_pairs": []
+    },
+    {
+      "code": "D6",
+      "owner": 0,
+      "expected": 1,
+      "words": [
+        "Senin",
+        "arkadaşının",
+        "evini",
+        "gördüm"
+      ],
+      "scored_heads": [
+        1
+      ],
+      "all_heads": [
+        1
+      ],
+      "extra_heads": [],
+      "scored_pairs": 1,
+      "all_pairs": 3,
+      "expected_paths": 1,
+      "source": null,
+      "prior_same": null,
+      "extra_head_pairs": []
+    },
+    {
+      "code": "D6",
+      "owner": 1,
+      "expected": 2,
+      "words": [
+        "Senin",
+        "arkadaşının",
+        "evini",
+        "gördüm"
+      ],
+      "scored_heads": [
+        2
+      ],
+      "all_heads": [
+        2
+      ],
+      "extra_heads": [],
+      "scored_pairs": 2,
+      "all_pairs": 2,
+      "expected_paths": 1,
+      "source": null,
+      "prior_same": null,
+      "extra_head_pairs": []
+    },
+    {
+      "code": "D7",
+      "owner": 0,
+      "expected": 1,
+      "words": [
+        "Senin",
+        "için",
+        "rahat",
+        "ama",
+        "benim",
+        "içim",
+        "değil"
+      ],
+      "scored_heads": [
+        1
+      ],
+      "all_heads": [
+        1
+      ],
+      "extra_heads": [],
+      "scored_pairs": 2,
+      "all_pairs": 2,
+      "expected_paths": 1,
+      "source": null,
+      "prior_same": null,
+      "extra_head_pairs": []
+    },
+    {
+      "code": "D7",
+      "owner": 4,
+      "expected": 5,
+      "words": [
+        "Senin",
+        "için",
+        "rahat",
+        "ama",
+        "benim",
+        "içim",
+        "değil"
+      ],
+      "scored_heads": [
+        5
+      ],
+      "all_heads": [
+        5
+      ],
+      "extra_heads": [],
+      "scored_pairs": 2,
+      "all_pairs": 2,
+      "expected_paths": 1,
+      "source": null,
+      "prior_same": null,
+      "extra_head_pairs": []
+    }
+  ],
+  "other_anchors": [
+    {
+      "code": "K4",
+      "words": [
+        "senin",
+        "başına",
+        "geliyor",
+        "da",
+        "benim",
+        "başıma",
+        "gelmiyor"
+      ],
+      "pairs": [
+        [
+          4,
+          5,
+          "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"baş\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]"
+        ]
+      ]
+    },
+    {
+      "code": "G39",
+      "words": [
+        "Senin",
+        "için",
+        "kitabı",
+        "getirdim"
+      ],
+      "pairs": [
+        [
+          1,
+          2,
+          "[\"iç\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"kitap\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ],
+        [
+          1,
+          2,
+          "[\"iç\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"kitap\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ]
+      ]
+    }
+  ],
+  "tracked": [
+    {
+      "code": "N2",
+      "active": false,
+      "pair": [
+        0,
+        4,
+        "[\"se\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"ben\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "reason": {
+        "pair": [
+          0,
+          4,
+          "[\"se\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"ben\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ],
+        "via": null,
+        "blockers": [],
+        "mixed": false,
+        "adp": false
+      },
+      "modes": [
+        "person",
+        "owner"
+      ]
+    },
+    {
+      "code": "N2",
+      "active": false,
+      "pair": [
+        0,
+        4,
+        "[\"se\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"ben\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "reason": {
+        "pair": [
+          0,
+          4,
+          "[\"se\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"ben\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ],
+        "via": null,
+        "blockers": [],
+        "mixed": false,
+        "adp": false
+      },
+      "modes": [
+        "person",
+        "owner"
+      ]
+    },
+    {
+      "code": "G07",
+      "active": true,
+      "pair": [
+        0,
+        2,
+        "[\"se\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"duyuru\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "reason": {
+        "pair": [
+          0,
+          2,
+          "[\"se\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"duyuru\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ],
+        "via": "plain",
+        "blockers": [],
+        "mixed": false,
+        "adp": false
+      },
+      "modes": [
+        "person",
+        "owner",
+        "scope",
+        "joint",
+        "context"
+      ]
+    },
+    {
+      "code": "G07",
+      "active": true,
+      "pair": [
+        0,
+        2,
+        "[\"se\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"duyuru\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "reason": {
+        "pair": [
+          0,
+          2,
+          "[\"se\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"duyuru\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ],
+        "via": "plain",
+        "blockers": [],
+        "mixed": false,
+        "adp": false
+      },
+      "modes": [
+        "person",
+        "owner",
+        "scope",
+        "joint",
+        "context"
+      ]
+    },
+    {
+      "code": "T08",
+      "active": true,
+      "pair": [
+        0,
+        1,
+        "[\"se\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"zina\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+      ],
+      "reason": {
+        "pair": [
+          0,
+          1,
+          "[\"se\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"zina\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+        ],
+        "via": "direct",
+        "blockers": [],
+        "mixed": false,
+        "adp": false
+      },
+      "modes": [
+        "person",
+        "owner",
+        "scope",
+        "joint",
+        "context"
+      ]
+    },
+    {
+      "code": "T08",
+      "active": true,
+      "pair": [
+        0,
+        1,
+        "[\"se\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"zina\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+      ],
+      "reason": {
+        "pair": [
+          0,
+          1,
+          "[\"se\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"zina\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+        ],
+        "via": "direct",
+        "blockers": [],
+        "mixed": false,
+        "adp": false
+      },
+      "modes": [
+        "person",
+        "owner",
+        "scope",
+        "joint",
+        "context"
+      ]
+    },
+    {
+      "code": "T33",
+      "active": true,
+      "pair": [
+        0,
+        1,
+        "[\"se\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"nadya\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+      ],
+      "reason": {
+        "pair": [
+          0,
+          1,
+          "[\"se\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"nadya\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+        ],
+        "via": "direct",
+        "blockers": [],
+        "mixed": false,
+        "adp": false
+      },
+      "modes": [
+        "person",
+        "owner",
+        "scope",
+        "joint",
+        "context"
+      ]
+    },
+    {
+      "code": "T33",
+      "active": true,
+      "pair": [
+        0,
+        1,
+        "[\"se\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"nadya\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+      ],
+      "reason": {
+        "pair": [
+          0,
+          1,
+          "[\"se\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"nadya\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+        ],
+        "via": "direct",
+        "blockers": [],
+        "mixed": false,
+        "adp": false
+      },
+      "modes": [
+        "person",
+        "owner",
+        "scope",
+        "joint",
+        "context"
+      ]
+    }
+  ],
+  "chains": {
+    "person": {
+      "consistent": 1,
+      "mixed": 1
+    },
+    "owner": {
+      "consistent": 1,
+      "mixed": 0
+    },
+    "scope": {
+      "consistent": 1,
+      "mixed": 1
+    },
+    "joint": {
+      "consistent": 1,
+      "mixed": 0
+    },
+    "context": {
+      "consistent": 1,
+      "mixed": 0
+    }
+  },
+  "previous_branch_counts": {
+    "verified": 0,
+    "partial": 4,
+    "open": 22,
+    "semantic": 36
+  },
+  "next_proposed": {
+    "phase": "P445",
+    "branches": [
+      "K15.3",
+      "K16.2"
+    ],
+    "signal": "nitelik_ada_bagli",
+    "contrast": [
+      "K15.2",
+      "K16.1"
+    ],
+    "archives": [
+      348,
+      361,
+      362
+    ],
+    "keep_separate": [
+      "G07",
+      "T08",
+      "T33",
+      "A1",
+      "A5",
+      "G39"
+    ]
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "phase": "P572",
+  "run": "20261224T024152062219Z",
+  "author": "Codex",
+  "preparation_sha256": "84e32f67bad2cb3690670164f2c6a9b7b7eda7c25a58b9e9c13cbcc522dd1780",
+  "receipt_sha256": "bb6f4ffe1128ec43801239457c851c86738b06f7bc55fe001120ffe67f17ce8b",
+  "review_utc": "2026-12-24T03:09:34.178459+00:00",
+  "rerun": false,
+  "report_recovered": true,
+  "stable": "P21",
+  "training_applied": false,
+  "calibration_applied": false,
+  "threshold_search": false,
+  "production_changed": false,
+  "labels_changed": false,
+  "sealed_test_used": false,
+  "independent_result": false,
+  "published": false,
+  "development_only": true,
+  "source_run": "20261224T015500786974Z",
+  "original_error": "KeyError: reused",
+  "patch_sha256": "a1fac2fe6d16e1b990042c9354f5f6c6b8a7b1bfc391577c6cb902dd3e4344a8",
+  "archive": "TurkTokenizer-P571-0.2.0rc1-win64.zip",
+  "sha256": "de2ff9d0adc768ae1b360547fa0257e3b207506d9d4246e1cee0bbdc8299c009",
+  "wheel": "turktokenizer_p571-0.2.0rc1-cp311-cp311-win_amd64.whl",
+  "wheel_sha256": "cea909b560ea454531df6db25b7e19cdc5dc03c8bd2fd91d8d360bd2c41281f9",
+  "batches": 51,
+  "totals": {
+    "sentences": 2497,
+    "units": 65129,
+    "tokens": 99685,
+    "matched": 2497,
+    "DEV": 1985,
+    "P225": 512
+  },
+  "reused": 0,
+  "exact": true,
+  "comparison": {
+    "sizes": {
+      "all": 28450,
+      "correct": 22021,
+      "blocks": 27,
+      "panel": 515,
+      "gain": 46,
+      "recovery": 42,
+      "diff": 0,
+      "loss": 0,
+      "delta": 73
+    },
+    "same": {
+      "all": 28450,
+      "correct": 22021,
+      "blocks": 27,
+      "panel": 515,
+      "gain": 46,
+      "recovery": 42,
+      "diff": 0,
+      "loss": 0,
+      "delta": 73
+    },
+    "states": {
+      "P185": {
+        "correct": 21975,
+        "bpe": 4653,
+        "wrong": 415,
+        "split": 110,
+        "unknown": 1297
+      },
+      "p568": {
+        "correct": 22021,
+        "bpe": 4634,
+        "wrong": 388,
+        "split": 110,
+        "unknown": 1297
+      },
+      "p571": {
+        "correct": 22021,
+        "bpe": 4634,
+        "wrong": 388,
+        "split": 110,
+        "unknown": 1297
+      }
+    },
+    "sentences": 2497,
+    "slots": 28065,
+    "same_sentences": 2497,
+    "arms": {
+      "P185": 2497,
+      "A": 2497,
+      "B": 2497
+    },
+    "historical": 489,
+    "panel_correct": 484,
+    "external_bpe": 5,
+    "gains": 46,
+    "blocks": 27,
+    "losses": 0,
+    "seconds": 997.9014061004273,
+    "tokens": 99685
+  },
+  "independent_install_repeated": false,
+  "labels_rescored": false
+}

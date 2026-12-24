@@ -1,0 +1,139 @@
+{
+  "created_at": "2026-09-10T04:56:12.016206+00:00",
+  "parent_candidates": 502,
+  "new_captured_sources": 104,
+  "added_candidates": 72,
+  "candidate_documents": 574,
+  "candidate_words": 55135,
+  "panels": {
+    "ordinary_tr": {
+      "pool": 215,
+      "added": 0,
+      "after_agent_screen": 215,
+      "publishers": {
+        "globalvoices": 52,
+        "journo": 34,
+        "wikimedia": 104,
+        "cc_turkey": 25
+      },
+      "feasibility_with_p36_order_and_caps": 12,
+      "missing_to12": 0
+    },
+    "chat": {
+      "pool": 68,
+      "added": 25,
+      "after_agent_screen": 54,
+      "publishers": {
+        "document_foundation": 43,
+        "wikimedia": 11
+      },
+      "feasibility_with_p36_order_and_caps": 6,
+      "missing_to12": 6
+    },
+    "technical": {
+      "pool": 83,
+      "added": 25,
+      "after_agent_screen": 70,
+      "publishers": {
+        "pardus_gonullu": 33,
+        "ubuntu_tr": 25,
+        "mozilla": 9,
+        "python": 3
+      },
+      "feasibility_with_p36_order_and_caps": 10,
+      "missing_to12": 2
+    },
+    "names_brands": {
+      "pool": 103,
+      "added": 7,
+      "after_agent_screen": 99,
+      "publishers": {
+        "globalvoices": 16,
+        "journo": 25,
+        "pardus_gonullu": 18,
+        "wikimedia": 20,
+        "ubuntu_tr": 12,
+        "cc_turkey": 4,
+        "mozilla": 1,
+        "python": 3
+      },
+      "feasibility_with_p36_order_and_caps": 12,
+      "missing_to12": 0
+    },
+    "foreign_words": {
+      "pool": 29,
+      "added": 1,
+      "after_agent_screen": 3,
+      "publishers": {
+        "globalvoices": 1,
+        "pardus_gonullu": 1,
+        "ubuntu_tr": 1
+      },
+      "feasibility_with_p36_order_and_caps": 3,
+      "missing_to12": 9
+    },
+    "code_url": {
+      "pool": 33,
+      "added": 14,
+      "after_agent_screen": 26,
+      "publishers": {
+        "pardus_gonullu": 10,
+        "ubuntu_tr": 8,
+        "mozilla": 4,
+        "python": 4
+      },
+      "feasibility_with_p36_order_and_caps": 10,
+      "missing_to12": 2
+    },
+    "compounds": {
+      "pool": 43,
+      "added": 0,
+      "after_agent_screen": 42,
+      "publishers": {
+        "globalvoices": 7,
+        "journo": 10,
+        "pardus_gonullu": 11,
+        "wikimedia": 12,
+        "ubuntu_tr": 2
+      },
+      "feasibility_with_p36_order_and_caps": 12,
+      "missing_to12": 0
+    }
+  },
+  "agent_screen_candidates": 509,
+  "blocked_candidates": 65,
+  "blockers": {
+    "SPECIALIST_FOREIGN_FOCUS_INSUFFICIENT_AFTER_BOUNDARY_REVIEW": 25,
+    "RENDERED_UI_OR_SHORTCODE_REQUIRES_REEXTRACTION": 3,
+    "REPEATED_CONTEXT_WITHIN_DOCUMENT_REQUIRES_REVIEW": 1,
+    "UNEXPANDED_SOURCE_MACRO_PENDING_RENDERING": 22,
+    "UNRESOLVED_OVERLAP": 3,
+    "ADMINISTRATIVE_ANNOUNCEMENT_NOT_DIALOGUE": 1,
+    "SOURCE_USAGE_RIGHTS_PENDING": 13
+  },
+  "pair_decisions": {
+    "SHARED_SOURCE_FAMILY_AT_MOST_ONE_SELECTED": 30,
+    "DISMISSED_NON_DIAGNOSTIC_COMMON_CONTENT": 164,
+    "UNRESOLVED_CONTEXT_REVIEW": 3
+  },
+  "history_hit_records": 17,
+  "new_full_source_hit_records": 98,
+  "feasibility_total": 65,
+  "feasibility_is_not_corpus_selection": true,
+  "human_gold_units": 0,
+  "final_selected_documents": 0,
+  "model_inference": false,
+  "sealed_test_read": false,
+  "status": "SOURCE_REVIEW_AND_TARGETED_EXPANSION_COMPLETE_FINAL_CORPUS_PENDING",
+  "pre_final_review_report": "readiness.json",
+  "unresolved_overlap_candidate_ids": [
+    "p38-b82ce3dfc26241d3d4d6",
+    "p38-ceaf54a29d341fb26c23",
+    "p38-eb963c1c108c2420faa8"
+  ],
+  "canonical_pool": "reviewed-candidate-pool.jsonl.gz",
+  "canonical_registry": "reviewed-registry.jsonl.gz",
+  "software_tests": 16,
+  "source_history_independence_proven": false,
+  "reviewer": "Codex agent; no human gold claimed"
+}

@@ -1,0 +1,6133 @@
+{
+  "phase": "P495",
+  "source_run": "20261220T213746504348Z",
+  "totals": {
+    "base": {
+      "addresses": {
+        "n": 5966,
+        "one": 228,
+        "multi": 65,
+        "proposed": 293,
+        "changed": 0
+      },
+      "traces": {
+        "n": 6887,
+        "one": 278,
+        "multi": 68,
+        "proposed": 346,
+        "changed": 0
+      },
+      "other": {
+        "n": 12,
+        "one": 0,
+        "multi": 12,
+        "proposed": 12,
+        "changed": 0
+      },
+      "main": {
+        "n": 53,
+        "one": 0,
+        "multi": 53,
+        "proposed": 53,
+        "changed": 0,
+        "source": 52,
+        "lost": 0
+      },
+      "controls": {
+        "n": 7,
+        "one": 2,
+        "multi": 0,
+        "proposed": 2,
+        "changed": 0,
+        "source": 2,
+        "lost": 0
+      },
+      "past": {
+        "n": 32,
+        "one": 0,
+        "multi": 32,
+        "proposed": 32,
+        "changed": 0,
+        "source": 31,
+        "lost": 0
+      },
+      "cond": {
+        "n": 21,
+        "one": 0,
+        "multi": 21,
+        "proposed": 21,
+        "changed": 0,
+        "source": 21,
+        "lost": 0
+      }
+    },
+    "adj": {
+      "addresses": {
+        "n": 5966,
+        "one": 281,
+        "multi": 12,
+        "proposed": 293,
+        "changed": 53
+      },
+      "traces": {
+        "n": 6887,
+        "one": 333,
+        "multi": 13,
+        "proposed": 346,
+        "changed": 55
+      },
+      "other": {
+        "n": 12,
+        "one": 0,
+        "multi": 12,
+        "proposed": 12,
+        "changed": 0
+      },
+      "main": {
+        "n": 53,
+        "one": 53,
+        "multi": 0,
+        "proposed": 53,
+        "changed": 53,
+        "source": 52,
+        "lost": 0
+      },
+      "controls": {
+        "n": 7,
+        "one": 2,
+        "multi": 0,
+        "proposed": 2,
+        "changed": 0,
+        "source": 2,
+        "lost": 0
+      },
+      "past": {
+        "n": 32,
+        "one": 32,
+        "multi": 0,
+        "proposed": 32,
+        "changed": 32,
+        "source": 31,
+        "lost": 0
+      },
+      "cond": {
+        "n": 21,
+        "one": 21,
+        "multi": 0,
+        "proposed": 21,
+        "changed": 21,
+        "source": 21,
+        "lost": 0
+      }
+    },
+    "noun": {
+      "addresses": {
+        "n": 5966,
+        "one": 281,
+        "multi": 12,
+        "proposed": 293,
+        "changed": 53
+      },
+      "traces": {
+        "n": 6887,
+        "one": 333,
+        "multi": 13,
+        "proposed": 346,
+        "changed": 55
+      },
+      "other": {
+        "n": 12,
+        "one": 0,
+        "multi": 12,
+        "proposed": 12,
+        "changed": 0
+      },
+      "main": {
+        "n": 53,
+        "one": 53,
+        "multi": 0,
+        "proposed": 53,
+        "changed": 53,
+        "source": 0,
+        "lost": 52
+      },
+      "controls": {
+        "n": 7,
+        "one": 2,
+        "multi": 0,
+        "proposed": 2,
+        "changed": 0,
+        "source": 2,
+        "lost": 0
+      },
+      "past": {
+        "n": 32,
+        "one": 32,
+        "multi": 0,
+        "proposed": 32,
+        "changed": 32,
+        "source": 0,
+        "lost": 31
+      },
+      "cond": {
+        "n": 21,
+        "one": 21,
+        "multi": 0,
+        "proposed": 21,
+        "changed": 21,
+        "source": 0,
+        "lost": 21
+      }
+    },
+    "verified": 53,
+    "equal_records": 53,
+    "source_types": {
+      "vardı": {
+        "ADJ": 31,
+        "VERB": 1
+      },
+      "varsa": {
+        "ADJ": 21
+      },
+      "varmıştı": {}
+    },
+    "other_types": {
+      "vardı": {
+        "ADJ": 185
+      },
+      "varsa": {
+        "ADJ": 68
+      },
+      "varmıştı": {
+        "VERB": 3
+      }
+    },
+    "other_count": 256,
+    "excluded": {
+      "tekrar": 5
+    },
+    "documents": 40,
+    "other_documents": 53,
+    "both_documents": 5,
+    "unchanged_tasks": 389
+  },
+  "checks": [
+    "Çift korunur",
+    "Sıfat seçeneği",
+    "Ad seçeneği",
+    "Sıra bağımsız",
+    "Aynı ek kayıtları",
+    "Farklı kök kimlikleri",
+    "Önbellek korunur",
+    "Koşul",
+    "Boş",
+    "Tek",
+    "Üçüncü okuma",
+    "Fiil",
+    "Özel ad",
+    "Aynı tür",
+    "Kök ayrımı",
+    "Kip ayrımı",
+    "Şimdiki zaman",
+    "Kişi",
+    "Son tür",
+    "Ek sınırı",
+    "Eksik önbellek",
+    "Eksik arama",
+    "Eksik fiziksel aday",
+    "Yanlış yüzey",
+    "Bozuk sözlük kaydı",
+    "Çakışan kimlik",
+    "Bozuk ek kaydı",
+    "Farklı fiziksel ek kaydı",
+    "Bozuk morfem",
+    "Yüzey aynı sınır farklı",
+    "Boş kayıt"
+  ],
+  "rows": [
+    {
+      "position": "1.15.395/2",
+      "document": "1.15",
+      "raw": "varmıştı",
+      "form": "varmıştı",
+      "type": "VERB",
+      "source": "[\"var\",\"VERB\",[[\"TAM_EVID\",\"-\"],[\"COP_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "hareket",
+      "origin": "ana",
+      "words": "Şimdi hole [varmıştı] bile ve ayağını oturma odasından çekerken yaptığı ani hareketi gören , ayağının altında ateş olduğunu sanırdı .",
+      "proof": null,
+      "modes": {
+        "base": [
+          "[\"var\",\"VERB\",[[\"TAM_EVID\",\"-\"],[\"COP_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "adj": [
+          "[\"var\",\"VERB\",[[\"TAM_EVID\",\"-\"],[\"COP_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "noun": [
+          "[\"var\",\"VERB\",[[\"TAM_EVID\",\"-\"],[\"COP_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      "scores": {
+        "base": true,
+        "adj": true,
+        "noun": true
+      }
+    },
+    {
+      "position": "1.9.356/13",
+      "document": "1.9",
+      "raw": "vardı",
+      "form": "vardı",
+      "type": "ADJ",
+      "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "varlık",
+      "origin": "ana",
+      "words": "Beyaz kravatlı siyah bir öküz - benim uyanmış vicdanıma göre dindar bir havası [vardı] - gözlerime o kadar ısrarlı baktı , ben yanından geçerken başını öyle suçlayıcı bir şekilde salladı ki , ağlayarak \" Yapmak zorundaydım efendim !",
+      "proof": {
+        "lexemes": {
+          "ADJ": [
+            "ZL:25147"
+          ],
+          "NOUN": [
+            "ZL:27520"
+          ]
+        },
+        "records": {
+          "ADJ": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ],
+          "NOUN": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ]
+        },
+        "equal_records": true
+      },
+      "modes": {
+        "base": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "adj": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "noun": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      "scores": {
+        "base": true,
+        "adj": true,
+        "noun": false
+      }
+    },
+    {
+      "position": "1.9.390/2",
+      "document": "1.9",
+      "raw": "varsa",
+      "form": "varsa",
+      "type": "ADJ",
+      "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "varlık",
+      "origin": "ana",
+      "words": "Üstümde ne [varsa] almak için beni ters yüz etmedi bu sefer , ama ben çıkını açarken ve ceplerimi boşaltırken beni yine yukarı kaldırdı . \"",
+      "proof": {
+        "lexemes": {
+          "ADJ": [
+            "ZL:25147"
+          ],
+          "NOUN": [
+            "ZL:27520"
+          ]
+        },
+        "records": {
+          "ADJ": [
+            [
+              "bfE0021",
+              "ksE0000"
+            ]
+          ],
+          "NOUN": [
+            [
+              "bfE0021",
+              "ksE0000"
+            ]
+          ]
+        },
+        "equal_records": true
+      },
+      "modes": {
+        "base": [
+          "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "adj": [
+          "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "noun": [
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      "scores": {
+        "base": true,
+        "adj": true,
+        "noun": false
+      }
+    },
+    {
+      "position": "2.1.2783/4",
+      "document": "2.1",
+      "raw": "varsa",
+      "form": "varsa",
+      "type": "ADJ",
+      "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "varlık",
+      "origin": "ana",
+      "words": "Görüntülenen bir kısayol menüsü [varsa] , komut uygulamadan menüyü kapatır .",
+      "proof": {
+        "lexemes": {
+          "ADJ": [
+            "ZL:25147"
+          ],
+          "NOUN": [
+            "ZL:27520"
+          ]
+        },
+        "records": {
+          "ADJ": [
+            [
+              "bfE0021",
+              "ksE0000"
+            ]
+          ],
+          "NOUN": [
+            [
+              "bfE0021",
+              "ksE0000"
+            ]
+          ]
+        },
+        "equal_records": true
+      },
+      "modes": {
+        "base": [
+          "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "adj": [
+          "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "noun": [
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      "scores": {
+        "base": true,
+        "adj": true,
+        "noun": false
+      }
+    },
+    {
+      "position": "1.6.272/16",
+      "document": "1.6",
+      "raw": "vardı",
+      "form": "vardı",
+      "type": "ADJ",
+      "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "varlık",
+      "origin": "ana",
+      "words": "Eski tarz nemli şöminede yakınlarda bir ateş yakılmıştı ve yanmaktan çok sönmek istiyor gibi bir hali [vardı] .",
+      "proof": {
+        "lexemes": {
+          "ADJ": [
+            "ZL:25147"
+          ],
+          "NOUN": [
+            "ZL:27520"
+          ]
+        },
+        "records": {
+          "ADJ": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ],
+          "NOUN": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ]
+        },
+        "equal_records": true
+      },
+      "modes": {
+        "base": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "adj": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "noun": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      "scores": {
+        "base": true,
+        "adj": true,
+        "noun": false
+      }
+    },
+    {
+      "position": "1.7.72/5",
+      "document": "1.7",
+      "raw": "vardı",
+      "form": "vardı",
+      "type": "ADJ",
+      "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "varlık",
+      "origin": "ana",
+      "words": "Renkli pencerelerde Kur'an'dan alınmış yazılar [vardı] .",
+      "proof": {
+        "lexemes": {
+          "ADJ": [
+            "ZL:25147"
+          ],
+          "NOUN": [
+            "ZL:27520"
+          ]
+        },
+        "records": {
+          "ADJ": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ],
+          "NOUN": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ]
+        },
+        "equal_records": true
+      },
+      "modes": {
+        "base": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "adj": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "noun": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      "scores": {
+        "base": true,
+        "adj": true,
+        "noun": false
+      }
+    },
+    {
+      "position": "1.14.90/6",
+      "document": "1.14",
+      "raw": "vardı",
+      "form": "vardı",
+      "type": "ADJ",
+      "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "varlık",
+      "origin": "ana",
+      "words": "Yağmur yağıyordu , zifiri bir karanlık [vardı] .",
+      "proof": {
+        "lexemes": {
+          "ADJ": [
+            "ZL:25147"
+          ],
+          "NOUN": [
+            "ZL:27520"
+          ]
+        },
+        "records": {
+          "ADJ": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ],
+          "NOUN": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ]
+        },
+        "equal_records": true
+      },
+      "modes": {
+        "base": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "adj": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "noun": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      "scores": {
+        "base": true,
+        "adj": true,
+        "noun": false
+      }
+    },
+    {
+      "position": "3.16.21/14",
+      "document": "3.16",
+      "raw": "varsa",
+      "form": "varsa",
+      "type": "ADJ",
+      "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "varlık",
+      "origin": "ek",
+      "words": "Öte yandan , gemiyi basanlar , personelin özel eşyaları dahil , kıymetli buldukları ne [varsa] alıp götürdüler .",
+      "proof": {
+        "lexemes": {
+          "ADJ": [
+            "ZL:25147"
+          ],
+          "NOUN": [
+            "ZL:27520"
+          ]
+        },
+        "records": {
+          "ADJ": [
+            [
+              "bfE0021",
+              "ksE0000"
+            ]
+          ],
+          "NOUN": [
+            [
+              "bfE0021",
+              "ksE0000"
+            ]
+          ]
+        },
+        "equal_records": true
+      },
+      "modes": {
+        "base": [
+          "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "adj": [
+          "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "noun": [
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      "scores": {
+        "base": true,
+        "adj": true,
+        "noun": false
+      }
+    },
+    {
+      "position": "3.25.15/11",
+      "document": "3.25",
+      "raw": "vardı",
+      "form": "vardı",
+      "type": "ADJ",
+      "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "varlık",
+      "origin": "ek",
+      "words": "Boyu 15 metreyi bulan kauçuk ağacının üzerinde sanki büyük bir bulut [vardı] .",
+      "proof": {
+        "lexemes": {
+          "ADJ": [
+            "ZL:25147"
+          ],
+          "NOUN": [
+            "ZL:27520"
+          ]
+        },
+        "records": {
+          "ADJ": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ],
+          "NOUN": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ]
+        },
+        "equal_records": true
+      },
+      "modes": {
+        "base": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "adj": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "noun": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      "scores": {
+        "base": true,
+        "adj": true,
+        "noun": false
+      }
+    },
+    {
+      "position": "3.25.52/6",
+      "document": "3.25",
+      "raw": "vardı",
+      "form": "vardı",
+      "type": "ADJ",
+      "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "varlık",
+      "origin": "ek",
+      "words": "Sanki bir bacağında iki diz kapağı [vardı] .",
+      "proof": {
+        "lexemes": {
+          "ADJ": [
+            "ZL:25147"
+          ],
+          "NOUN": [
+            "ZL:27520"
+          ]
+        },
+        "records": {
+          "ADJ": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ],
+          "NOUN": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ]
+        },
+        "equal_records": true
+      },
+      "modes": {
+        "base": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "adj": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "noun": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      "scores": {
+        "base": true,
+        "adj": true,
+        "noun": false
+      }
+    },
+    {
+      "position": "3.25.59/3",
+      "document": "3.25",
+      "raw": "vardı",
+      "form": "vardı",
+      "type": "ADJ",
+      "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "varlık",
+      "origin": "ek",
+      "words": "Çok fazla kırık [vardı] .",
+      "proof": {
+        "lexemes": {
+          "ADJ": [
+            "ZL:25147"
+          ],
+          "NOUN": [
+            "ZL:27520"
+          ]
+        },
+        "records": {
+          "ADJ": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ],
+          "NOUN": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ]
+        },
+        "equal_records": true
+      },
+      "modes": {
+        "base": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "adj": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "noun": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      "scores": {
+        "base": true,
+        "adj": true,
+        "noun": false
+      }
+    },
+    {
+      "position": "3.33.2/8",
+      "document": "3.33",
+      "raw": "vardı",
+      "form": "vardı",
+      "type": "ADJ",
+      "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "varlık",
+      "origin": "ek",
+      "words": "Ve bunları bulmak için , sadece 12 saatim [vardı] ...",
+      "proof": {
+        "lexemes": {
+          "ADJ": [
+            "ZL:25147"
+          ],
+          "NOUN": [
+            "ZL:27520"
+          ]
+        },
+        "records": {
+          "ADJ": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ],
+          "NOUN": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ]
+        },
+        "equal_records": true
+      },
+      "modes": {
+        "base": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "adj": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "noun": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      "scores": {
+        "base": true,
+        "adj": true,
+        "noun": false
+      }
+    },
+    {
+      "position": "3.39.64/9",
+      "document": "3.39",
+      "raw": "vardı",
+      "form": "vardı",
+      "type": "ADJ",
+      "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "ertele",
+      "origin": "ek",
+      "words": "1978 - 1980'li yıllarda , tren istasyonunun köşesinde'disco ' [vardı] .",
+      "proof": null,
+      "modes": {
+        "base": [],
+        "adj": [],
+        "noun": []
+      },
+      "scores": {
+        "base": false,
+        "adj": false,
+        "noun": false
+      }
+    },
+    {
+      "position": "3.50.14/7",
+      "document": "3.50",
+      "raw": "varsa",
+      "form": "varsa",
+      "type": "ADJ",
+      "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "varlık",
+      "origin": "ek",
+      "words": "Çıkan yasada FIFA'nın statüsüne aykırı bir madde [varsa] , o madde de devlet yetkilisi tarafından kullanılmak istenirse o zaman sorun olur .",
+      "proof": {
+        "lexemes": {
+          "ADJ": [
+            "ZL:25147"
+          ],
+          "NOUN": [
+            "ZL:27520"
+          ]
+        },
+        "records": {
+          "ADJ": [
+            [
+              "bfE0021",
+              "ksE0000"
+            ]
+          ],
+          "NOUN": [
+            [
+              "bfE0021",
+              "ksE0000"
+            ]
+          ]
+        },
+        "equal_records": true
+      },
+      "modes": {
+        "base": [
+          "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "adj": [
+          "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "noun": [
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      "scores": {
+        "base": true,
+        "adj": true,
+        "noun": false
+      }
+    },
+    {
+      "position": "3.50.31/2",
+      "document": "3.50",
+      "raw": "vardı",
+      "form": "vardı",
+      "type": "ADJ",
+      "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "ertele",
+      "origin": "ek",
+      "words": "G.Saray'la maçı [vardı] .",
+      "proof": null,
+      "modes": {
+        "base": [],
+        "adj": [],
+        "noun": []
+      },
+      "scores": {
+        "base": false,
+        "adj": false,
+        "noun": false
+      }
+    },
+    {
+      "position": "3.53.2/16",
+      "document": "3.53",
+      "raw": "vardı",
+      "form": "vardı",
+      "type": "ADJ",
+      "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "varlık",
+      "origin": "ek",
+      "words": "Hürriyet BÜYÜK bir derginin ( Tempo ) son sayılarından birinde tenisle ilgili geniş boyutlu bir yazı [vardı] .",
+      "proof": {
+        "lexemes": {
+          "ADJ": [
+            "ZL:25147"
+          ],
+          "NOUN": [
+            "ZL:27520"
+          ]
+        },
+        "records": {
+          "ADJ": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ],
+          "NOUN": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ]
+        },
+        "equal_records": true
+      },
+      "modes": {
+        "base": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "adj": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "noun": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      "scores": {
+        "base": true,
+        "adj": true,
+        "noun": false
+      }
+    },
+    {
+      "position": "3.57.27/3",
+      "document": "3.57",
+      "raw": "varsa",
+      "form": "varsa",
+      "type": "ADJ",
+      "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "varlık",
+      "origin": "ek",
+      "words": "Ama bir suç [varsa] yasa gereği karşılığı da vardır .",
+      "proof": {
+        "lexemes": {
+          "ADJ": [
+            "ZL:25147"
+          ],
+          "NOUN": [
+            "ZL:27520"
+          ]
+        },
+        "records": {
+          "ADJ": [
+            [
+              "bfE0021",
+              "ksE0000"
+            ]
+          ],
+          "NOUN": [
+            [
+              "bfE0021",
+              "ksE0000"
+            ]
+          ]
+        },
+        "equal_records": true
+      },
+      "modes": {
+        "base": [
+          "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "adj": [
+          "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "noun": [
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      "scores": {
+        "base": true,
+        "adj": true,
+        "noun": false
+      }
+    },
+    {
+      "position": "3.69.24/13",
+      "document": "3.69",
+      "raw": "varsa",
+      "form": "varsa",
+      "type": "ADJ",
+      "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "ertele",
+      "origin": "ek",
+      "words": "Yerden çakıp elden karonuzu atarsanız herhangi bir rakipte tek veya ikili trefl ası [varsa] kontratınızı yapar , diğer durumlarda batarsınız .",
+      "proof": null,
+      "modes": {
+        "base": [],
+        "adj": [],
+        "noun": []
+      },
+      "scores": {
+        "base": false,
+        "adj": false,
+        "noun": false
+      }
+    },
+    {
+      "position": "3.75.9/5",
+      "document": "3.75",
+      "raw": "vardı",
+      "form": "vardı",
+      "type": "ADJ",
+      "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "varlık",
+      "origin": "ek",
+      "words": "Bu konuda gösterilen tek adres [vardı] : İMKB Sosyal Tesisleri .",
+      "proof": {
+        "lexemes": {
+          "ADJ": [
+            "ZL:25147"
+          ],
+          "NOUN": [
+            "ZL:27520"
+          ]
+        },
+        "records": {
+          "ADJ": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ],
+          "NOUN": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ]
+        },
+        "equal_records": true
+      },
+      "modes": {
+        "base": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "adj": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "noun": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      "scores": {
+        "base": true,
+        "adj": true,
+        "noun": false
+      }
+    },
+    {
+      "position": "3.75.27/13",
+      "document": "3.75",
+      "raw": "varsa",
+      "form": "varsa",
+      "type": "ADJ",
+      "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "varlık",
+      "origin": "ek",
+      "words": "Bu nedenle size sosyal tesislere üye olan tanıdık , eş ya da dostunuz [varsa] , onlarla en azından bir hafta sonunuzu sosyal tesilerde , özellikle de havuz başında geçirmenizi tavsiye ederiz .",
+      "proof": {
+        "lexemes": {
+          "ADJ": [
+            "ZL:25147"
+          ],
+          "NOUN": [
+            "ZL:27520"
+          ]
+        },
+        "records": {
+          "ADJ": [
+            [
+              "bfE0021",
+              "ksE0000"
+            ]
+          ],
+          "NOUN": [
+            [
+              "bfE0021",
+              "ksE0000"
+            ]
+          ]
+        },
+        "equal_records": true
+      },
+      "modes": {
+        "base": [
+          "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "adj": [
+          "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "noun": [
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      "scores": {
+        "base": true,
+        "adj": true,
+        "noun": false
+      }
+    },
+    {
+      "position": "3.84.90/4",
+      "document": "3.84",
+      "raw": "vardı",
+      "form": "vardı",
+      "type": "ADJ",
+      "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "varlık",
+      "origin": "ek",
+      "words": "İlk reklamın bir esprisi [vardı] .",
+      "proof": {
+        "lexemes": {
+          "ADJ": [
+            "ZL:25147"
+          ],
+          "NOUN": [
+            "ZL:27520"
+          ]
+        },
+        "records": {
+          "ADJ": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ],
+          "NOUN": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ]
+        },
+        "equal_records": true
+      },
+      "modes": {
+        "base": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "adj": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "noun": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      "scores": {
+        "base": true,
+        "adj": true,
+        "noun": false
+      }
+    },
+    {
+      "position": "3.85.16/2",
+      "document": "3.85",
+      "raw": "varsa",
+      "form": "varsa",
+      "type": "ADJ",
+      "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "varlık",
+      "origin": "ek",
+      "words": "Aksini savunan [varsa] , belge ve bilgilerini ortaya koyar .",
+      "proof": {
+        "lexemes": {
+          "ADJ": [
+            "ZL:25147"
+          ],
+          "NOUN": [
+            "ZL:27520"
+          ]
+        },
+        "records": {
+          "ADJ": [
+            [
+              "bfE0021",
+              "ksE0000"
+            ]
+          ],
+          "NOUN": [
+            [
+              "bfE0021",
+              "ksE0000"
+            ]
+          ]
+        },
+        "equal_records": true
+      },
+      "modes": {
+        "base": [
+          "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "adj": [
+          "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "noun": [
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      "scores": {
+        "base": true,
+        "adj": true,
+        "noun": false
+      }
+    },
+    {
+      "position": "3.87.11/7",
+      "document": "3.87",
+      "raw": "vardı",
+      "form": "vardı",
+      "type": "ADJ",
+      "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "varlık",
+      "origin": "ek",
+      "words": "Her Galatasaraylı taraftarın aklında tek bir soru [vardı] . ''",
+      "proof": {
+        "lexemes": {
+          "ADJ": [
+            "ZL:25147"
+          ],
+          "NOUN": [
+            "ZL:27520"
+          ]
+        },
+        "records": {
+          "ADJ": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ],
+          "NOUN": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ]
+        },
+        "equal_records": true
+      },
+      "modes": {
+        "base": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "adj": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "noun": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      "scores": {
+        "base": true,
+        "adj": true,
+        "noun": false
+      }
+    },
+    {
+      "position": "3.89.15/6",
+      "document": "3.89",
+      "raw": "varsa",
+      "form": "varsa",
+      "type": "ADJ",
+      "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "varlık",
+      "origin": "ek",
+      "words": "Ancak kesimden sonra örneğin karaciğerde kist [varsa] , bu ancak veteriner hekimin anlayabileceği bir şey .",
+      "proof": {
+        "lexemes": {
+          "ADJ": [
+            "ZL:25147"
+          ],
+          "NOUN": [
+            "ZL:27520"
+          ]
+        },
+        "records": {
+          "ADJ": [
+            [
+              "bfE0021",
+              "ksE0000"
+            ]
+          ],
+          "NOUN": [
+            [
+              "bfE0021",
+              "ksE0000"
+            ]
+          ]
+        },
+        "equal_records": true
+      },
+      "modes": {
+        "base": [
+          "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "adj": [
+          "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "noun": [
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      "scores": {
+        "base": true,
+        "adj": true,
+        "noun": false
+      }
+    },
+    {
+      "position": "3.95.41/15",
+      "document": "3.95",
+      "raw": "varsa",
+      "form": "varsa",
+      "type": "ADJ",
+      "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "varlık",
+      "origin": "ek",
+      "words": "Cezaevinde örgütsel faaliyetlere iştirak etmeyenler , uyarı olarak darp edilmekte veya hakkında öldürülme kararı alınanlar [varsa] şahsın tahliye olmasından sonraya bırakılmaktadır .",
+      "proof": {
+        "lexemes": {
+          "ADJ": [
+            "ZL:25147"
+          ],
+          "NOUN": [
+            "ZL:27520"
+          ]
+        },
+        "records": {
+          "ADJ": [
+            [
+              "bfE0021",
+              "ksE0000"
+            ]
+          ],
+          "NOUN": [
+            [
+              "bfE0021",
+              "ksE0000"
+            ]
+          ]
+        },
+        "equal_records": true
+      },
+      "modes": {
+        "base": [
+          "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "adj": [
+          "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "noun": [
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      "scores": {
+        "base": true,
+        "adj": true,
+        "noun": false
+      }
+    },
+    {
+      "position": "3.102.69/3",
+      "document": "3.102",
+      "raw": "vardı",
+      "form": "vardı",
+      "type": "ADJ",
+      "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "varlık",
+      "origin": "ek",
+      "words": "Atatürk'ün zamanında da [vardı] , başlarını kaldıramadıkları için saman altından su yürütürlerdi .",
+      "proof": {
+        "lexemes": {
+          "ADJ": [
+            "ZL:25147"
+          ],
+          "NOUN": [
+            "ZL:27520"
+          ]
+        },
+        "records": {
+          "ADJ": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ],
+          "NOUN": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ]
+        },
+        "equal_records": true
+      },
+      "modes": {
+        "base": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "adj": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "noun": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      "scores": {
+        "base": true,
+        "adj": true,
+        "noun": false
+      }
+    },
+    {
+      "position": "3.102.72/3",
+      "document": "3.102",
+      "raw": "vardı",
+      "form": "vardı",
+      "type": "ADJ",
+      "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "ertele",
+      "origin": "ek",
+      "words": "İrtica her zaman [vardı] ama , hiç bugünlerdeki boyutlarına varmamıştı .",
+      "proof": null,
+      "modes": {
+        "base": [],
+        "adj": [],
+        "noun": []
+      },
+      "scores": {
+        "base": false,
+        "adj": false,
+        "noun": false
+      }
+    },
+    {
+      "position": "3.104.24/7",
+      "document": "3.104",
+      "raw": "varsa",
+      "form": "varsa",
+      "type": "ADJ",
+      "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "varlık",
+      "origin": "ek",
+      "words": "Ama eğer çekilen çubukların arasında değişim çizgileri [varsa] bu soruyla ilgili ilerki günlerde bir değişim olacağı anlamına geliyor .",
+      "proof": {
+        "lexemes": {
+          "ADJ": [
+            "ZL:25147"
+          ],
+          "NOUN": [
+            "ZL:27520"
+          ]
+        },
+        "records": {
+          "ADJ": [
+            [
+              "bfE0021",
+              "ksE0000"
+            ]
+          ],
+          "NOUN": [
+            [
+              "bfE0021",
+              "ksE0000"
+            ]
+          ]
+        },
+        "equal_records": true
+      },
+      "modes": {
+        "base": [
+          "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "adj": [
+          "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "noun": [
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      "scores": {
+        "base": true,
+        "adj": true,
+        "noun": false
+      }
+    },
+    {
+      "position": "3.119.58/1",
+      "document": "3.119",
+      "raw": "vardı",
+      "form": "vardı",
+      "type": "ADJ",
+      "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "varlık",
+      "origin": "ek",
+      "words": "Cenazem [vardı] , 100 milyon yardım edin dedim , 10 milyon verilmedi ...",
+      "proof": {
+        "lexemes": {
+          "ADJ": [
+            "ZL:25147"
+          ],
+          "NOUN": [
+            "ZL:27520"
+          ]
+        },
+        "records": {
+          "ADJ": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ],
+          "NOUN": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ]
+        },
+        "equal_records": true
+      },
+      "modes": {
+        "base": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "adj": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "noun": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      "scores": {
+        "base": true,
+        "adj": true,
+        "noun": false
+      }
+    },
+    {
+      "position": "3.135.12/6",
+      "document": "3.135",
+      "raw": "vardı",
+      "form": "vardı",
+      "type": "ADJ",
+      "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "varlık",
+      "origin": "ek",
+      "words": "En az 30 takım Vakko elbise [vardı] .",
+      "proof": {
+        "lexemes": {
+          "ADJ": [
+            "ZL:25147"
+          ],
+          "NOUN": [
+            "ZL:27520"
+          ]
+        },
+        "records": {
+          "ADJ": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ],
+          "NOUN": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ]
+        },
+        "equal_records": true
+      },
+      "modes": {
+        "base": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "adj": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "noun": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      "scores": {
+        "base": true,
+        "adj": true,
+        "noun": false
+      }
+    },
+    {
+      "position": "3.135.67/3",
+      "document": "3.135",
+      "raw": "vardı",
+      "form": "vardı",
+      "type": "ADJ",
+      "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "varlık",
+      "origin": "ek",
+      "words": "İki de kızkardeşi [vardı] .",
+      "proof": {
+        "lexemes": {
+          "ADJ": [
+            "ZL:25147"
+          ],
+          "NOUN": [
+            "ZL:27520"
+          ]
+        },
+        "records": {
+          "ADJ": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ],
+          "NOUN": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ]
+        },
+        "equal_records": true
+      },
+      "modes": {
+        "base": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "adj": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "noun": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      "scores": {
+        "base": true,
+        "adj": true,
+        "noun": false
+      }
+    },
+    {
+      "position": "3.135.85/6",
+      "document": "3.135",
+      "raw": "varsa",
+      "form": "varsa",
+      "type": "ADJ",
+      "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "varlık",
+      "origin": "ek",
+      "words": "Altıparmak'taki büroyu görmeye mahalleden tanıdık kim [varsa] gidiyor ve her giden büronun ihtişamından söz ediyordu .",
+      "proof": {
+        "lexemes": {
+          "ADJ": [
+            "ZL:25147"
+          ],
+          "NOUN": [
+            "ZL:27520"
+          ]
+        },
+        "records": {
+          "ADJ": [
+            [
+              "bfE0021",
+              "ksE0000"
+            ]
+          ],
+          "NOUN": [
+            [
+              "bfE0021",
+              "ksE0000"
+            ]
+          ]
+        },
+        "equal_records": true
+      },
+      "modes": {
+        "base": [
+          "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "adj": [
+          "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "noun": [
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      "scores": {
+        "base": true,
+        "adj": true,
+        "noun": false
+      }
+    },
+    {
+      "position": "3.140.18/6",
+      "document": "3.140",
+      "raw": "vardı",
+      "form": "vardı",
+      "type": "ADJ",
+      "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "varlık",
+      "origin": "ek",
+      "words": "Şaşırtıcı ama kafasını yememiş iki kişi [vardı] .",
+      "proof": {
+        "lexemes": {
+          "ADJ": [
+            "ZL:25147"
+          ],
+          "NOUN": [
+            "ZL:27520"
+          ]
+        },
+        "records": {
+          "ADJ": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ],
+          "NOUN": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ]
+        },
+        "equal_records": true
+      },
+      "modes": {
+        "base": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "adj": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "noun": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      "scores": {
+        "base": true,
+        "adj": true,
+        "noun": false
+      }
+    },
+    {
+      "position": "3.140.27/7",
+      "document": "3.140",
+      "raw": "vardı",
+      "form": "vardı",
+      "type": "ADJ",
+      "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "varlık",
+      "origin": "ek",
+      "words": "Karcılılar'ın eski kayınvalidesine telefon etmenin ne manası [vardı] ?",
+      "proof": {
+        "lexemes": {
+          "ADJ": [
+            "ZL:25147"
+          ],
+          "NOUN": [
+            "ZL:27520"
+          ]
+        },
+        "records": {
+          "ADJ": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ],
+          "NOUN": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ]
+        },
+        "equal_records": true
+      },
+      "modes": {
+        "base": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "adj": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "noun": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      "scores": {
+        "base": true,
+        "adj": true,
+        "noun": false
+      }
+    },
+    {
+      "position": "3.143.71/7",
+      "document": "3.143",
+      "raw": "varsa",
+      "form": "varsa",
+      "type": "ADJ",
+      "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "varlık",
+      "origin": "ek",
+      "words": "Mesela , bir devlet memuru beş çocuğu [varsa] , bunun ikisini bordrosuna yazabiliyor .",
+      "proof": {
+        "lexemes": {
+          "ADJ": [
+            "ZL:25147"
+          ],
+          "NOUN": [
+            "ZL:27520"
+          ]
+        },
+        "records": {
+          "ADJ": [
+            [
+              "bfE0021",
+              "ksE0000"
+            ]
+          ],
+          "NOUN": [
+            [
+              "bfE0021",
+              "ksE0000"
+            ]
+          ]
+        },
+        "equal_records": true
+      },
+      "modes": {
+        "base": [
+          "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "adj": [
+          "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "noun": [
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      "scores": {
+        "base": true,
+        "adj": true,
+        "noun": false
+      }
+    },
+    {
+      "position": "3.152.85/16",
+      "document": "3.152",
+      "raw": "varsa",
+      "form": "varsa",
+      "type": "ADJ",
+      "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "varlık",
+      "origin": "ek",
+      "words": "Zaten bu'lüksü ! ' yaşamayı kim ister ? n Çok sayıda bekar kadının bulunduğu bir çevreniz [varsa] geleceğe yönelik hedefler , beklentiler , umutların büyük değişiklik gösterdiğini fark edersiniz. n Çoğunluğu için yarını planlamanın bir manası yokken , siz indirimden bir sonraki kış için kaban , çizme , kazak satın alırsınız. n Onlar plan yapıp ertesi gün tatile çıkma şansına sahipken , siz ödeme planının okul dönemine denk gelmemesi için parasal bir strateji uygularsınız. n İş çıkışında çoğu ' eve gidip ne yapacağım ' derken , sizi bekleyen bir çocuk olduğu için koştura koştura eve gidersiniz. n Çocuk sahibi olanlar , sorunlara yaklaşımlarını belirlerken yalnız olmadıklarını unutmamaları gerekir .",
+      "proof": {
+        "lexemes": {
+          "ADJ": [
+            "ZL:25147"
+          ],
+          "NOUN": [
+            "ZL:27520"
+          ]
+        },
+        "records": {
+          "ADJ": [
+            [
+              "bfE0021",
+              "ksE0000"
+            ]
+          ],
+          "NOUN": [
+            [
+              "bfE0021",
+              "ksE0000"
+            ]
+          ]
+        },
+        "equal_records": true
+      },
+      "modes": {
+        "base": [
+          "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "adj": [
+          "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "noun": [
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      "scores": {
+        "base": true,
+        "adj": true,
+        "noun": false
+      }
+    },
+    {
+      "position": "3.153.8/13",
+      "document": "3.153",
+      "raw": "vardı",
+      "form": "vardı",
+      "type": "ADJ",
+      "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "varlık",
+      "origin": "ek",
+      "words": "Aslında , Türkiye'nin dış mali destek gereksinimi 11 Eylül olayları olmasaydı da , [vardı] .",
+      "proof": {
+        "lexemes": {
+          "ADJ": [
+            "ZL:25147"
+          ],
+          "NOUN": [
+            "ZL:27520"
+          ]
+        },
+        "records": {
+          "ADJ": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ],
+          "NOUN": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ]
+        },
+        "equal_records": true
+      },
+      "modes": {
+        "base": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "adj": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "noun": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      "scores": {
+        "base": true,
+        "adj": true,
+        "noun": false
+      }
+    },
+    {
+      "position": "3.153.21/13",
+      "document": "3.153",
+      "raw": "vardı",
+      "form": "vardı",
+      "type": "ADJ",
+      "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "varlık",
+      "origin": "ek",
+      "words": "Enflasyonun bu denli artmasının arkasında yaşadığımız yüksek oranlı devalüasyon ve döviz kurlarındaki belirsizlik [vardı] .",
+      "proof": {
+        "lexemes": {
+          "ADJ": [
+            "ZL:25147"
+          ],
+          "NOUN": [
+            "ZL:27520"
+          ]
+        },
+        "records": {
+          "ADJ": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ],
+          "NOUN": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ]
+        },
+        "equal_records": true
+      },
+      "modes": {
+        "base": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "adj": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "noun": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      "scores": {
+        "base": true,
+        "adj": true,
+        "noun": false
+      }
+    },
+    {
+      "position": "3.155.26/4",
+      "document": "3.155",
+      "raw": "vardı",
+      "form": "vardı",
+      "type": "ADJ",
+      "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "varlık",
+      "origin": "ek",
+      "words": "Birçok da can kaybı [vardı] .",
+      "proof": {
+        "lexemes": {
+          "ADJ": [
+            "ZL:25147"
+          ],
+          "NOUN": [
+            "ZL:27520"
+          ]
+        },
+        "records": {
+          "ADJ": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ],
+          "NOUN": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ]
+        },
+        "equal_records": true
+      },
+      "modes": {
+        "base": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "adj": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "noun": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      "scores": {
+        "base": true,
+        "adj": true,
+        "noun": false
+      }
+    },
+    {
+      "position": "3.164.5/33",
+      "document": "3.164",
+      "raw": "vardı",
+      "form": "vardı",
+      "type": "ADJ",
+      "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "ertele",
+      "origin": "ek",
+      "words": "10 - 17 Aralık arasında kutlanan Mevlânâ'yı Anma Haftası dolayısıyla , İstanbul'da bir kültür gezisine çıkıyoruz. n Emre ERDOĞAN İstanbul'da eskiden , Eyüp ( Bahariye ) , Yenikapı , Galata ve Beşiktaş'ta mevlevihaneler [vardı] .",
+      "proof": null,
+      "modes": {
+        "base": [],
+        "adj": [],
+        "noun": []
+      },
+      "scores": {
+        "base": false,
+        "adj": false,
+        "noun": false
+      }
+    },
+    {
+      "position": "3.169.5/48",
+      "document": "3.169",
+      "raw": "vardı",
+      "form": "vardı",
+      "type": "ADJ",
+      "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "varlık",
+      "origin": "ek",
+      "words": "Türk - İtalyan İş Konseyi tarafından , İtalya Başbakanı Silvio Berlusconi onuruna verilen yemekte konuşan Başbakan Erdoğan , \" Böyle güzel , anlamlı bir toplantıda , bugün noktalanmış olan bir müjdeyi özellikle vermek istediğini \" söyleyerek şunları kaydetti : \" Bildiğiniz gibi , Türkiye'de Aria'nın ciddi bir yatırımı [vardı] ve Aycell , Aria ile İş Bankası üçlü olarak birleşmek suretiyle yeni bir dönemi başlatmış olacaklar .",
+      "proof": {
+        "lexemes": {
+          "ADJ": [
+            "ZL:25147"
+          ],
+          "NOUN": [
+            "ZL:27520"
+          ]
+        },
+        "records": {
+          "ADJ": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ],
+          "NOUN": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ]
+        },
+        "equal_records": true
+      },
+      "modes": {
+        "base": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "adj": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "noun": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      "scores": {
+        "base": true,
+        "adj": true,
+        "noun": false
+      }
+    },
+    {
+      "position": "3.180.7/11",
+      "document": "3.180",
+      "raw": "varsa",
+      "form": "varsa",
+      "type": "ADJ",
+      "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "varlık",
+      "origin": "ek",
+      "words": "Siz arabanızı kullanırken anında aracınızdaki problem saptanacak ve ciddi bir sorun [varsa] hemen uyarılacaksınız .",
+      "proof": {
+        "lexemes": {
+          "ADJ": [
+            "ZL:25147"
+          ],
+          "NOUN": [
+            "ZL:27520"
+          ]
+        },
+        "records": {
+          "ADJ": [
+            [
+              "bfE0021",
+              "ksE0000"
+            ]
+          ],
+          "NOUN": [
+            [
+              "bfE0021",
+              "ksE0000"
+            ]
+          ]
+        },
+        "equal_records": true
+      },
+      "modes": {
+        "base": [
+          "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "adj": [
+          "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "noun": [
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      "scores": {
+        "base": true,
+        "adj": true,
+        "noun": false
+      }
+    },
+    {
+      "position": "3.190.42/6",
+      "document": "3.190",
+      "raw": "vardı",
+      "form": "vardı",
+      "type": "ADJ",
+      "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "varlık",
+      "origin": "ek",
+      "words": "İkimizi de birer oyunda izleyip görmüşlüğü [vardı] , o kadar .",
+      "proof": {
+        "lexemes": {
+          "ADJ": [
+            "ZL:25147"
+          ],
+          "NOUN": [
+            "ZL:27520"
+          ]
+        },
+        "records": {
+          "ADJ": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ],
+          "NOUN": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ]
+        },
+        "equal_records": true
+      },
+      "modes": {
+        "base": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "adj": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "noun": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      "scores": {
+        "base": true,
+        "adj": true,
+        "noun": false
+      }
+    },
+    {
+      "position": "3.192.59/5",
+      "document": "3.192",
+      "raw": "varsa",
+      "form": "varsa",
+      "type": "ADJ",
+      "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "varlık",
+      "origin": "ek",
+      "words": "Ancak iyi bir yerde araziniz [varsa] bağcılık kÆrlı bir hale gelebiliyor .",
+      "proof": {
+        "lexemes": {
+          "ADJ": [
+            "ZL:25147"
+          ],
+          "NOUN": [
+            "ZL:27520"
+          ]
+        },
+        "records": {
+          "ADJ": [
+            [
+              "bfE0021",
+              "ksE0000"
+            ]
+          ],
+          "NOUN": [
+            [
+              "bfE0021",
+              "ksE0000"
+            ]
+          ]
+        },
+        "equal_records": true
+      },
+      "modes": {
+        "base": [
+          "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "adj": [
+          "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "noun": [
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      "scores": {
+        "base": true,
+        "adj": true,
+        "noun": false
+      }
+    },
+    {
+      "position": "3.200.9/7",
+      "document": "3.200",
+      "raw": "varsa",
+      "form": "varsa",
+      "type": "ADJ",
+      "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "varlık",
+      "origin": "ek",
+      "words": "Sizin değişik , farklı , iyi hikayeleriniz [varsa] , onları da beklerim ...",
+      "proof": {
+        "lexemes": {
+          "ADJ": [
+            "ZL:25147"
+          ],
+          "NOUN": [
+            "ZL:27520"
+          ]
+        },
+        "records": {
+          "ADJ": [
+            [
+              "bfE0021",
+              "ksE0000"
+            ]
+          ],
+          "NOUN": [
+            [
+              "bfE0021",
+              "ksE0000"
+            ]
+          ]
+        },
+        "equal_records": true
+      },
+      "modes": {
+        "base": [
+          "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "adj": [
+          "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "noun": [
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      "scores": {
+        "base": true,
+        "adj": true,
+        "noun": false
+      }
+    },
+    {
+      "position": "3.200.85/2",
+      "document": "3.200",
+      "raw": "varmıştı",
+      "form": "varmıştı",
+      "type": "VERB",
+      "source": "[\"var\",\"VERB\",[[\"TAM_EVID\",\"-\"],[\"COP_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "hareket",
+      "origin": "ek",
+      "words": "Otobüsümüz Emirgan'a [varmıştı] .",
+      "proof": null,
+      "modes": {
+        "base": [
+          "[\"var\",\"VERB\",[[\"TAM_EVID\",\"-\"],[\"COP_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "adj": [
+          "[\"var\",\"VERB\",[[\"TAM_EVID\",\"-\"],[\"COP_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "noun": [
+          "[\"var\",\"VERB\",[[\"TAM_EVID\",\"-\"],[\"COP_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      "scores": {
+        "base": true,
+        "adj": true,
+        "noun": true
+      }
+    },
+    {
+      "position": "3.218.35/10",
+      "document": "3.218",
+      "raw": "vardı",
+      "form": "vardı",
+      "type": "ADJ",
+      "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "varlık",
+      "origin": "ek",
+      "words": "Karşımda - televizyondaki görüntüsünün aksine - çok sıcakkanlı bir insan [vardı] .",
+      "proof": {
+        "lexemes": {
+          "ADJ": [
+            "ZL:25147"
+          ],
+          "NOUN": [
+            "ZL:27520"
+          ]
+        },
+        "records": {
+          "ADJ": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ],
+          "NOUN": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ]
+        },
+        "equal_records": true
+      },
+      "modes": {
+        "base": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "adj": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "noun": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      "scores": {
+        "base": true,
+        "adj": true,
+        "noun": false
+      }
+    },
+    {
+      "position": "3.223.1/10",
+      "document": "3.223",
+      "raw": "vardı",
+      "form": "vardı",
+      "type": "ADJ",
+      "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "varlık",
+      "origin": "ek",
+      "words": "Gerets in kafası karıştı Hürriyet Gerets'in kafası karıştı BİR Gökdeniz [vardı] takımını ayağa kaldıran ...",
+      "proof": {
+        "lexemes": {
+          "ADJ": [
+            "ZL:25147"
+          ],
+          "NOUN": [
+            "ZL:27520"
+          ]
+        },
+        "records": {
+          "ADJ": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ],
+          "NOUN": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ]
+        },
+        "equal_records": true
+      },
+      "modes": {
+        "base": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "adj": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "noun": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      "scores": {
+        "base": true,
+        "adj": true,
+        "noun": false
+      }
+    },
+    {
+      "position": "3.223.31/3",
+      "document": "3.223",
+      "raw": "vardı",
+      "form": "vardı",
+      "type": "ADJ",
+      "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "varlık",
+      "origin": "ek",
+      "words": "Galatasaray'da bir Arda [vardı] , Trabzon defansını karıştıracak .",
+      "proof": {
+        "lexemes": {
+          "ADJ": [
+            "ZL:25147"
+          ],
+          "NOUN": [
+            "ZL:27520"
+          ]
+        },
+        "records": {
+          "ADJ": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ],
+          "NOUN": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ]
+        },
+        "equal_records": true
+      },
+      "modes": {
+        "base": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "adj": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "noun": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      "scores": {
+        "base": true,
+        "adj": true,
+        "noun": false
+      }
+    },
+    {
+      "position": "3.232.10/12",
+      "document": "3.232",
+      "raw": "vardı",
+      "form": "vardı",
+      "type": "ADJ",
+      "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "varlık",
+      "origin": "ek",
+      "words": "* * * BİZİM gittiğimiz cuma günü , uzun bir öğrenci kuyruğu [vardı] .",
+      "proof": {
+        "lexemes": {
+          "ADJ": [
+            "ZL:25147"
+          ],
+          "NOUN": [
+            "ZL:27520"
+          ]
+        },
+        "records": {
+          "ADJ": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ],
+          "NOUN": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ]
+        },
+        "equal_records": true
+      },
+      "modes": {
+        "base": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "adj": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "noun": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      "scores": {
+        "base": true,
+        "adj": true,
+        "noun": false
+      }
+    },
+    {
+      "position": "3.255.38/2",
+      "document": "3.255",
+      "raw": "varsa",
+      "form": "varsa",
+      "type": "ADJ",
+      "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "varlık",
+      "origin": "ek",
+      "words": "Eğer akılları [varsa] , Irak'ın toprak bütünlüğünü düşünüyorlarsa Türkiye'nin dostluğunu kazanmaya baksınlar .",
+      "proof": {
+        "lexemes": {
+          "ADJ": [
+            "ZL:25147"
+          ],
+          "NOUN": [
+            "ZL:27520"
+          ]
+        },
+        "records": {
+          "ADJ": [
+            [
+              "bfE0021",
+              "ksE0000"
+            ]
+          ],
+          "NOUN": [
+            [
+              "bfE0021",
+              "ksE0000"
+            ]
+          ]
+        },
+        "equal_records": true
+      },
+      "modes": {
+        "base": [
+          "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "adj": [
+          "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "noun": [
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      "scores": {
+        "base": true,
+        "adj": true,
+        "noun": false
+      }
+    },
+    {
+      "position": "3.283.11/14",
+      "document": "3.283",
+      "raw": "vardı",
+      "form": "vardı",
+      "type": "ADJ",
+      "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "varlık",
+      "origin": "ek",
+      "words": "O dönemde ' Türkiye'nin liderlik kaynakları var mı ? ' diye kafamızda soru işaretleri [vardı] ama denemeye karar verdik .",
+      "proof": {
+        "lexemes": {
+          "ADJ": [
+            "ZL:25147"
+          ],
+          "NOUN": [
+            "ZL:27520"
+          ]
+        },
+        "records": {
+          "ADJ": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ],
+          "NOUN": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ]
+        },
+        "equal_records": true
+      },
+      "modes": {
+        "base": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "adj": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "noun": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      "scores": {
+        "base": true,
+        "adj": true,
+        "noun": false
+      }
+    },
+    {
+      "position": "3.334.5/22",
+      "document": "3.334",
+      "raw": "vardı",
+      "form": "vardı",
+      "type": "ADJ",
+      "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "varlık",
+      "origin": "ek",
+      "words": "Dün özellikle fon yöneticilerinin kendi aralarında konuştukları konuların , yanıt aradıkları soruların başında \" Hazine kağıtlarına bu talebin nereden geldiği ? \" [vardı] .",
+      "proof": {
+        "lexemes": {
+          "ADJ": [
+            "ZL:25147"
+          ],
+          "NOUN": [
+            "ZL:27520"
+          ]
+        },
+        "records": {
+          "ADJ": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ],
+          "NOUN": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ]
+        },
+        "equal_records": true
+      },
+      "modes": {
+        "base": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "adj": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "noun": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      "scores": {
+        "base": true,
+        "adj": true,
+        "noun": false
+      }
+    },
+    {
+      "position": "3.334.21/2",
+      "document": "3.334",
+      "raw": "varsa",
+      "form": "varsa",
+      "type": "ADJ",
+      "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "varlık",
+      "origin": "ek",
+      "words": "Şimdi müdahale [varsa] bu müdahale ilelebet süremeyeceği için , ileride piyasalar asıl faiz dengesini bulacaktır .",
+      "proof": {
+        "lexemes": {
+          "ADJ": [
+            "ZL:25147"
+          ],
+          "NOUN": [
+            "ZL:27520"
+          ]
+        },
+        "records": {
+          "ADJ": [
+            [
+              "bfE0021",
+              "ksE0000"
+            ]
+          ],
+          "NOUN": [
+            [
+              "bfE0021",
+              "ksE0000"
+            ]
+          ]
+        },
+        "equal_records": true
+      },
+      "modes": {
+        "base": [
+          "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "adj": [
+          "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "noun": [
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      "scores": {
+        "base": true,
+        "adj": true,
+        "noun": false
+      }
+    },
+    {
+      "position": "3.334.22/4",
+      "document": "3.334",
+      "raw": "varsa",
+      "form": "varsa",
+      "type": "ADJ",
+      "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "varlık",
+      "origin": "ek",
+      "words": "Ama böyle bir oyun [varsa] , oyunu oynayanlara güven de kalmaz .",
+      "proof": {
+        "lexemes": {
+          "ADJ": [
+            "ZL:25147"
+          ],
+          "NOUN": [
+            "ZL:27520"
+          ]
+        },
+        "records": {
+          "ADJ": [
+            [
+              "bfE0021",
+              "ksE0000"
+            ]
+          ],
+          "NOUN": [
+            [
+              "bfE0021",
+              "ksE0000"
+            ]
+          ]
+        },
+        "equal_records": true
+      },
+      "modes": {
+        "base": [
+          "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "adj": [
+          "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "noun": [
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      "scores": {
+        "base": true,
+        "adj": true,
+        "noun": false
+      }
+    },
+    {
+      "position": "3.355.21/2",
+      "document": "3.355",
+      "raw": "VARDI",
+      "form": "vardı",
+      "type": "VERB",
+      "source": "[\"var\",\"VERB\",[[\"TAM_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "varlık",
+      "origin": "ek",
+      "words": "BİR ANLAMI [VARDI] Said Rüstem : Heykel kaldırmak kolay değildir .",
+      "proof": {
+        "lexemes": {
+          "ADJ": [
+            "ZL:25147"
+          ],
+          "NOUN": [
+            "ZL:27520"
+          ]
+        },
+        "records": {
+          "ADJ": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ],
+          "NOUN": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ]
+        },
+        "equal_records": true
+      },
+      "modes": {
+        "base": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "adj": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "noun": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      "scores": {
+        "base": false,
+        "adj": false,
+        "noun": false
+      }
+    },
+    {
+      "position": "3.357.28/10",
+      "document": "3.357",
+      "raw": "vardı",
+      "form": "vardı",
+      "type": "ADJ",
+      "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "varlık",
+      "origin": "ek",
+      "words": "Asena nın Zincirlikuyu da toprağa verilmesi sırasında da sadece kadınlar [vardı] .",
+      "proof": {
+        "lexemes": {
+          "ADJ": [
+            "ZL:25147"
+          ],
+          "NOUN": [
+            "ZL:27520"
+          ]
+        },
+        "records": {
+          "ADJ": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ],
+          "NOUN": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ]
+        },
+        "equal_records": true
+      },
+      "modes": {
+        "base": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "adj": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "noun": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      "scores": {
+        "base": true,
+        "adj": true,
+        "noun": false
+      }
+    },
+    {
+      "position": "3.357.31/12",
+      "document": "3.357",
+      "raw": "vardı",
+      "form": "vardı",
+      "type": "ADJ",
+      "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "varlık",
+      "origin": "ek",
+      "words": "Mustafa KÜÇÜK - Selçuk YAŞAR - Yeliz ÖZ İSTANBUL Teşvikiye de kimler [vardı] Duygu Asena ile Ergil Tezerdi nin cenazesine İstanbul Valisi Muammer Güler , Mehmet Ali Yalçındağ , Vuslat Doğan Sabancı , Ertuğrul Özkök , Doğan Hızlan , Hanzade Doğan , Sedat Ergin , Fikret Ercan , Mehmet Yılmaz , Hasan Kılıç , Orhan Gencebay , Leman Sam , İzzet Günay , Mehmet Ali Erbil , Mehmet Ali Yılmaz , Mehmet Sevigen , Cavit Çağlar , Bülent Eczacıbaşı , Türkan Saylan , Erol Evgin , Emel Sayın , Derya Tuna , Dinç Bilgin , Zeynep Tunuslu , Semahat Arsel , Sezen Aksu , Ferhat Tunç , Hıncal Uluç , Fatih Altaylı , Hale Soygazi , Haldun Dormen , Berna Yılmaz , Mustafa Sarıgül katıldı .",
+      "proof": {
+        "lexemes": {
+          "ADJ": [
+            "ZL:25147"
+          ],
+          "NOUN": [
+            "ZL:27520"
+          ]
+        },
+        "records": {
+          "ADJ": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ],
+          "NOUN": [
+            [
+              "bfE0001",
+              "ksE0000"
+            ]
+          ]
+        },
+        "equal_records": true
+      },
+      "modes": {
+        "base": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "adj": [
+          "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "noun": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      "scores": {
+        "base": true,
+        "adj": true,
+        "noun": false
+      }
+    },
+    {
+      "position": "3.362.15/7",
+      "document": "3.362",
+      "raw": "Varsa",
+      "form": "varsa",
+      "type": "ADJ",
+      "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "varlık",
+      "origin": "ek",
+      "words": "1 çay kaşığı tuz , karabiber · [Varsa] 2 yemek kaşığı narekşisi Süslemek için · Taze nane yaprakları Yapılışı Aşurelik buğdayı bir gece önceden bol suyla ıslatıp ertesi gün suyunu süzdükten sonra tekrar yıkayın .",
+      "proof": {
+        "lexemes": {
+          "ADJ": [
+            "ZL:25147"
+          ],
+          "NOUN": [
+            "ZL:27520"
+          ]
+        },
+        "records": {
+          "ADJ": [
+            [
+              "bfE0021",
+              "ksE0000"
+            ]
+          ],
+          "NOUN": [
+            [
+              "bfE0021",
+              "ksE0000"
+            ]
+          ]
+        },
+        "equal_records": true
+      },
+      "modes": {
+        "base": [
+          "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "adj": [
+          "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "noun": [
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      "scores": {
+        "base": true,
+        "adj": true,
+        "noun": false
+      }
+    },
+    {
+      "position": "3.362.23/0",
+      "document": "3.362",
+      "raw": "Varsa",
+      "form": "varsa",
+      "type": "ADJ",
+      "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "varlık",
+      "origin": "ek",
+      "words": "[Varsa] nar ekşisini de ilave edin .",
+      "proof": {
+        "lexemes": {
+          "ADJ": [
+            "ZL:25147"
+          ],
+          "NOUN": [
+            "ZL:27520"
+          ]
+        },
+        "records": {
+          "ADJ": [
+            [
+              "bfE0021",
+              "ksE0000"
+            ]
+          ],
+          "NOUN": [
+            [
+              "bfE0021",
+              "ksE0000"
+            ]
+          ]
+        },
+        "equal_records": true
+      },
+      "modes": {
+        "base": [
+          "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "adj": [
+          "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "noun": [
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      "scores": {
+        "base": true,
+        "adj": true,
+        "noun": false
+      }
+    }
+  ],
+  "controls": [
+    {
+      "position": "1.15.395/2",
+      "document": "1.15",
+      "raw": "varmıştı",
+      "form": "varmıştı",
+      "type": "VERB",
+      "source": "[\"var\",\"VERB\",[[\"TAM_EVID\",\"-\"],[\"COP_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "hareket",
+      "origin": "ana",
+      "words": "Şimdi hole [varmıştı] bile ve ayağını oturma odasından çekerken yaptığı ani hareketi gören , ayağının altında ateş olduğunu sanırdı .",
+      "proof": null,
+      "modes": {
+        "base": [
+          "[\"var\",\"VERB\",[[\"TAM_EVID\",\"-\"],[\"COP_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "adj": [
+          "[\"var\",\"VERB\",[[\"TAM_EVID\",\"-\"],[\"COP_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "noun": [
+          "[\"var\",\"VERB\",[[\"TAM_EVID\",\"-\"],[\"COP_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      "scores": {
+        "base": true,
+        "adj": true,
+        "noun": true
+      }
+    },
+    {
+      "position": "3.39.64/9",
+      "document": "3.39",
+      "raw": "vardı",
+      "form": "vardı",
+      "type": "ADJ",
+      "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "ertele",
+      "origin": "ek",
+      "words": "1978 - 1980'li yıllarda , tren istasyonunun köşesinde'disco ' [vardı] .",
+      "proof": null,
+      "modes": {
+        "base": [],
+        "adj": [],
+        "noun": []
+      },
+      "scores": {
+        "base": false,
+        "adj": false,
+        "noun": false
+      }
+    },
+    {
+      "position": "3.50.31/2",
+      "document": "3.50",
+      "raw": "vardı",
+      "form": "vardı",
+      "type": "ADJ",
+      "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "ertele",
+      "origin": "ek",
+      "words": "G.Saray'la maçı [vardı] .",
+      "proof": null,
+      "modes": {
+        "base": [],
+        "adj": [],
+        "noun": []
+      },
+      "scores": {
+        "base": false,
+        "adj": false,
+        "noun": false
+      }
+    },
+    {
+      "position": "3.69.24/13",
+      "document": "3.69",
+      "raw": "varsa",
+      "form": "varsa",
+      "type": "ADJ",
+      "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "ertele",
+      "origin": "ek",
+      "words": "Yerden çakıp elden karonuzu atarsanız herhangi bir rakipte tek veya ikili trefl ası [varsa] kontratınızı yapar , diğer durumlarda batarsınız .",
+      "proof": null,
+      "modes": {
+        "base": [],
+        "adj": [],
+        "noun": []
+      },
+      "scores": {
+        "base": false,
+        "adj": false,
+        "noun": false
+      }
+    },
+    {
+      "position": "3.102.72/3",
+      "document": "3.102",
+      "raw": "vardı",
+      "form": "vardı",
+      "type": "ADJ",
+      "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "ertele",
+      "origin": "ek",
+      "words": "İrtica her zaman [vardı] ama , hiç bugünlerdeki boyutlarına varmamıştı .",
+      "proof": null,
+      "modes": {
+        "base": [],
+        "adj": [],
+        "noun": []
+      },
+      "scores": {
+        "base": false,
+        "adj": false,
+        "noun": false
+      }
+    },
+    {
+      "position": "3.164.5/33",
+      "document": "3.164",
+      "raw": "vardı",
+      "form": "vardı",
+      "type": "ADJ",
+      "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "ertele",
+      "origin": "ek",
+      "words": "10 - 17 Aralık arasında kutlanan Mevlânâ'yı Anma Haftası dolayısıyla , İstanbul'da bir kültür gezisine çıkıyoruz. n Emre ERDOĞAN İstanbul'da eskiden , Eyüp ( Bahariye ) , Yenikapı , Galata ve Beşiktaş'ta mevlevihaneler [vardı] .",
+      "proof": null,
+      "modes": {
+        "base": [],
+        "adj": [],
+        "noun": []
+      },
+      "scores": {
+        "base": false,
+        "adj": false,
+        "noun": false
+      }
+    },
+    {
+      "position": "3.200.85/2",
+      "document": "3.200",
+      "raw": "varmıştı",
+      "form": "varmıştı",
+      "type": "VERB",
+      "source": "[\"var\",\"VERB\",[[\"TAM_EVID\",\"-\"],[\"COP_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+      "kind": "hareket",
+      "origin": "ek",
+      "words": "Otobüsümüz Emirgan'a [varmıştı] .",
+      "proof": null,
+      "modes": {
+        "base": [
+          "[\"var\",\"VERB\",[[\"TAM_EVID\",\"-\"],[\"COP_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "adj": [
+          "[\"var\",\"VERB\",[[\"TAM_EVID\",\"-\"],[\"COP_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "noun": [
+          "[\"var\",\"VERB\",[[\"TAM_EVID\",\"-\"],[\"COP_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      "scores": {
+        "base": true,
+        "adj": true,
+        "noun": true
+      }
+    }
+  ],
+  "comparison": {
+    "totals": {
+      "base": {
+        "addresses": {
+          "n": 5966,
+          "one": 228,
+          "multi": 65,
+          "proposed": 293,
+          "changed": 0
+        },
+        "traces": {
+          "n": 6887,
+          "one": 278,
+          "multi": 68,
+          "proposed": 346,
+          "changed": 0
+        },
+        "other": {
+          "n": 12,
+          "one": 0,
+          "multi": 12,
+          "proposed": 12,
+          "changed": 0
+        },
+        "main": {
+          "n": 53,
+          "one": 0,
+          "multi": 53,
+          "proposed": 53,
+          "changed": 0,
+          "source": 52,
+          "lost": 0
+        },
+        "controls": {
+          "n": 7,
+          "one": 2,
+          "multi": 0,
+          "proposed": 2,
+          "changed": 0,
+          "source": 2,
+          "lost": 0
+        },
+        "past": {
+          "n": 32,
+          "one": 0,
+          "multi": 32,
+          "proposed": 32,
+          "changed": 0,
+          "source": 31,
+          "lost": 0
+        },
+        "cond": {
+          "n": 21,
+          "one": 0,
+          "multi": 21,
+          "proposed": 21,
+          "changed": 0,
+          "source": 21,
+          "lost": 0
+        }
+      },
+      "adj": {
+        "addresses": {
+          "n": 5966,
+          "one": 281,
+          "multi": 12,
+          "proposed": 293,
+          "changed": 53
+        },
+        "traces": {
+          "n": 6887,
+          "one": 333,
+          "multi": 13,
+          "proposed": 346,
+          "changed": 55
+        },
+        "other": {
+          "n": 12,
+          "one": 0,
+          "multi": 12,
+          "proposed": 12,
+          "changed": 0
+        },
+        "main": {
+          "n": 53,
+          "one": 53,
+          "multi": 0,
+          "proposed": 53,
+          "changed": 53,
+          "source": 52,
+          "lost": 0
+        },
+        "controls": {
+          "n": 7,
+          "one": 2,
+          "multi": 0,
+          "proposed": 2,
+          "changed": 0,
+          "source": 2,
+          "lost": 0
+        },
+        "past": {
+          "n": 32,
+          "one": 32,
+          "multi": 0,
+          "proposed": 32,
+          "changed": 32,
+          "source": 31,
+          "lost": 0
+        },
+        "cond": {
+          "n": 21,
+          "one": 21,
+          "multi": 0,
+          "proposed": 21,
+          "changed": 21,
+          "source": 21,
+          "lost": 0
+        }
+      },
+      "noun": {
+        "addresses": {
+          "n": 5966,
+          "one": 281,
+          "multi": 12,
+          "proposed": 293,
+          "changed": 53
+        },
+        "traces": {
+          "n": 6887,
+          "one": 333,
+          "multi": 13,
+          "proposed": 346,
+          "changed": 55
+        },
+        "other": {
+          "n": 12,
+          "one": 0,
+          "multi": 12,
+          "proposed": 12,
+          "changed": 0
+        },
+        "main": {
+          "n": 53,
+          "one": 53,
+          "multi": 0,
+          "proposed": 53,
+          "changed": 53,
+          "source": 0,
+          "lost": 52
+        },
+        "controls": {
+          "n": 7,
+          "one": 2,
+          "multi": 0,
+          "proposed": 2,
+          "changed": 0,
+          "source": 2,
+          "lost": 0
+        },
+        "past": {
+          "n": 32,
+          "one": 32,
+          "multi": 0,
+          "proposed": 32,
+          "changed": 32,
+          "source": 0,
+          "lost": 31
+        },
+        "cond": {
+          "n": 21,
+          "one": 21,
+          "multi": 0,
+          "proposed": 21,
+          "changed": 21,
+          "source": 0,
+          "lost": 21
+        }
+      },
+      "verified": 53,
+      "equal_records": 53,
+      "source_types": {
+        "vardı": {
+          "ADJ": 31,
+          "VERB": 1
+        },
+        "varsa": {
+          "ADJ": 21
+        },
+        "varmıştı": {}
+      },
+      "other_types": {
+        "vardı": {
+          "ADJ": 185
+        },
+        "varsa": {
+          "ADJ": 68
+        },
+        "varmıştı": {
+          "VERB": 3
+        }
+      },
+      "other_count": 256,
+      "excluded": {
+        "tekrar": 5
+      },
+      "documents": 40,
+      "other_documents": 53,
+      "both_documents": 5,
+      "unchanged_tasks": 389
+    },
+    "losses": [
+      {
+        "position": "1.9.356/13",
+        "raw": "vardı",
+        "mode": "noun",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "kept": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      {
+        "position": "1.9.390/2",
+        "raw": "varsa",
+        "mode": "noun",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "kept": [
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      {
+        "position": "2.1.2783/4",
+        "raw": "varsa",
+        "mode": "noun",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "kept": [
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      {
+        "position": "1.6.272/16",
+        "raw": "vardı",
+        "mode": "noun",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "kept": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      {
+        "position": "1.7.72/5",
+        "raw": "vardı",
+        "mode": "noun",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "kept": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      {
+        "position": "1.14.90/6",
+        "raw": "vardı",
+        "mode": "noun",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "kept": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      {
+        "position": "3.16.21/14",
+        "raw": "varsa",
+        "mode": "noun",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "kept": [
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      {
+        "position": "3.25.15/11",
+        "raw": "vardı",
+        "mode": "noun",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "kept": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      {
+        "position": "3.25.52/6",
+        "raw": "vardı",
+        "mode": "noun",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "kept": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      {
+        "position": "3.25.59/3",
+        "raw": "vardı",
+        "mode": "noun",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "kept": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      {
+        "position": "3.33.2/8",
+        "raw": "vardı",
+        "mode": "noun",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "kept": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      {
+        "position": "3.50.14/7",
+        "raw": "varsa",
+        "mode": "noun",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "kept": [
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      {
+        "position": "3.53.2/16",
+        "raw": "vardı",
+        "mode": "noun",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "kept": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      {
+        "position": "3.57.27/3",
+        "raw": "varsa",
+        "mode": "noun",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "kept": [
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      {
+        "position": "3.75.9/5",
+        "raw": "vardı",
+        "mode": "noun",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "kept": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      {
+        "position": "3.75.27/13",
+        "raw": "varsa",
+        "mode": "noun",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "kept": [
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      {
+        "position": "3.84.90/4",
+        "raw": "vardı",
+        "mode": "noun",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "kept": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      {
+        "position": "3.85.16/2",
+        "raw": "varsa",
+        "mode": "noun",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "kept": [
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      {
+        "position": "3.87.11/7",
+        "raw": "vardı",
+        "mode": "noun",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "kept": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      {
+        "position": "3.89.15/6",
+        "raw": "varsa",
+        "mode": "noun",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "kept": [
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      {
+        "position": "3.95.41/15",
+        "raw": "varsa",
+        "mode": "noun",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "kept": [
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      {
+        "position": "3.102.69/3",
+        "raw": "vardı",
+        "mode": "noun",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "kept": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      {
+        "position": "3.104.24/7",
+        "raw": "varsa",
+        "mode": "noun",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "kept": [
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      {
+        "position": "3.119.58/1",
+        "raw": "vardı",
+        "mode": "noun",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "kept": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      {
+        "position": "3.135.12/6",
+        "raw": "vardı",
+        "mode": "noun",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "kept": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      {
+        "position": "3.135.67/3",
+        "raw": "vardı",
+        "mode": "noun",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "kept": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      {
+        "position": "3.135.85/6",
+        "raw": "varsa",
+        "mode": "noun",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "kept": [
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      {
+        "position": "3.140.18/6",
+        "raw": "vardı",
+        "mode": "noun",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "kept": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      {
+        "position": "3.140.27/7",
+        "raw": "vardı",
+        "mode": "noun",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "kept": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      {
+        "position": "3.143.71/7",
+        "raw": "varsa",
+        "mode": "noun",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "kept": [
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      {
+        "position": "3.152.85/16",
+        "raw": "varsa",
+        "mode": "noun",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "kept": [
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      {
+        "position": "3.153.8/13",
+        "raw": "vardı",
+        "mode": "noun",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "kept": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      {
+        "position": "3.153.21/13",
+        "raw": "vardı",
+        "mode": "noun",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "kept": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      {
+        "position": "3.155.26/4",
+        "raw": "vardı",
+        "mode": "noun",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "kept": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      {
+        "position": "3.169.5/48",
+        "raw": "vardı",
+        "mode": "noun",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "kept": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      {
+        "position": "3.180.7/11",
+        "raw": "varsa",
+        "mode": "noun",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "kept": [
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      {
+        "position": "3.190.42/6",
+        "raw": "vardı",
+        "mode": "noun",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "kept": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      {
+        "position": "3.192.59/5",
+        "raw": "varsa",
+        "mode": "noun",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "kept": [
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      {
+        "position": "3.200.9/7",
+        "raw": "varsa",
+        "mode": "noun",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "kept": [
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      {
+        "position": "3.218.35/10",
+        "raw": "vardı",
+        "mode": "noun",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "kept": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      {
+        "position": "3.223.1/10",
+        "raw": "vardı",
+        "mode": "noun",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "kept": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      {
+        "position": "3.223.31/3",
+        "raw": "vardı",
+        "mode": "noun",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "kept": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      {
+        "position": "3.232.10/12",
+        "raw": "vardı",
+        "mode": "noun",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "kept": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      {
+        "position": "3.255.38/2",
+        "raw": "varsa",
+        "mode": "noun",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "kept": [
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      {
+        "position": "3.283.11/14",
+        "raw": "vardı",
+        "mode": "noun",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "kept": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      {
+        "position": "3.334.5/22",
+        "raw": "vardı",
+        "mode": "noun",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "kept": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      {
+        "position": "3.334.21/2",
+        "raw": "varsa",
+        "mode": "noun",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "kept": [
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      {
+        "position": "3.334.22/4",
+        "raw": "varsa",
+        "mode": "noun",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "kept": [
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      {
+        "position": "3.357.28/10",
+        "raw": "vardı",
+        "mode": "noun",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "kept": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      {
+        "position": "3.357.31/12",
+        "raw": "vardı",
+        "mode": "noun",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "kept": [
+          "[\"var\",\"NOUN\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      {
+        "position": "3.362.15/7",
+        "raw": "Varsa",
+        "mode": "noun",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "kept": [
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      {
+        "position": "3.362.23/0",
+        "raw": "Varsa",
+        "mode": "noun",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "kept": [
+          "[\"var\",\"NOUN\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ]
+      }
+    ],
+    "other": [
+      {
+        "position": "1.1.31/18",
+        "document": "1.1",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.1.33/4",
+        "document": "1.1",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.1.201/32",
+        "document": "1.1",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.1.309/5",
+        "document": "1.1",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.1.349/3",
+        "document": "1.1",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.1.357/17",
+        "document": "1.1",
+        "raw": "varmıştı",
+        "form": "varmıştı",
+        "type": "VERB",
+        "source": "[\"var\",\"VERB\",[[\"TAM_EVID\",\"-\"],[\"COP_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.1.394/8",
+        "document": "1.1",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.2.2/6",
+        "document": "1.2",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.2.9/6",
+        "document": "1.2",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.2.15/8",
+        "document": "1.2",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.2.63/7",
+        "document": "1.2",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.2.95/11",
+        "document": "1.2",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.2.217/5",
+        "document": "1.2",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.2.294/10",
+        "document": "1.2",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.2.300/9",
+        "document": "1.2",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.2.325/3",
+        "document": "1.2",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.2.405/8",
+        "document": "1.2",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.2.505/10",
+        "document": "1.2",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.2.535/3",
+        "document": "1.2",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.2.548/5",
+        "document": "1.2",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.2.613/5",
+        "document": "1.2",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.2.645/4",
+        "document": "1.2",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.2.663/10",
+        "document": "1.2",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.2.741/4",
+        "document": "1.2",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.2.746/4",
+        "document": "1.2",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.2.765/9",
+        "document": "1.2",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.2.941/3",
+        "document": "1.2",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.2.967/5",
+        "document": "1.2",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.3.5/9",
+        "document": "1.3",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.3.9/7",
+        "document": "1.3",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.3.196/11",
+        "document": "1.3",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.3.207/9",
+        "document": "1.3",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.3.212/4",
+        "document": "1.3",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.3.213/6",
+        "document": "1.3",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.3.214/8",
+        "document": "1.3",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.3.215/11",
+        "document": "1.3",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.3.217/16",
+        "document": "1.3",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.3.250/3",
+        "document": "1.3",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.3.264/14",
+        "document": "1.3",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.3.267/7",
+        "document": "1.3",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.3.343/10",
+        "document": "1.3",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.4.8/11",
+        "document": "1.4",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.4.81/20",
+        "document": "1.4",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.4.103/20",
+        "document": "1.4",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.4.133/17",
+        "document": "1.4",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.4.163/8",
+        "document": "1.4",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.4.182/8",
+        "document": "1.4",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.5.32/3",
+        "document": "1.5",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.5.38/13",
+        "document": "1.5",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.5.43/14",
+        "document": "1.5",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.5.48/7",
+        "document": "1.5",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.5.52/3",
+        "document": "1.5",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.5.63/9",
+        "document": "1.5",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.5.69/3",
+        "document": "1.5",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.5.192/12",
+        "document": "1.5",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.5.192/24",
+        "document": "1.5",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.5.206/37",
+        "document": "1.5",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.5.210/2",
+        "document": "1.5",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.5.259/6",
+        "document": "1.5",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.5.264/4",
+        "document": "1.5",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.5.322/3",
+        "document": "1.5",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.6.2/6",
+        "document": "1.6",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.6.6/3",
+        "document": "1.6",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.6.41/5",
+        "document": "1.6",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.6.86/22",
+        "document": "1.6",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.6.131/4",
+        "document": "1.6",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.6.144/20",
+        "document": "1.6",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.6.147/2",
+        "document": "1.6",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.6.163/6",
+        "document": "1.6",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.6.166/12",
+        "document": "1.6",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.6.217/7",
+        "document": "1.6",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.6.236/8",
+        "document": "1.6",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.6.238/16",
+        "document": "1.6",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.6.280/12",
+        "document": "1.6",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.6.284/7",
+        "document": "1.6",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.6.288/5",
+        "document": "1.6",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.6.291/5",
+        "document": "1.6",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.6.407/17",
+        "document": "1.6",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.6.421/10",
+        "document": "1.6",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.6.445/4",
+        "document": "1.6",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.6.487/10",
+        "document": "1.6",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.6.488/7",
+        "document": "1.6",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.6.515/10",
+        "document": "1.6",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.6.534/7",
+        "document": "1.6",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.6.565/9",
+        "document": "1.6",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.6.578/7",
+        "document": "1.6",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.7.120/4",
+        "document": "1.7",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.8.200/8",
+        "document": "1.8",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.8.255/19",
+        "document": "1.8",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.8.261/2",
+        "document": "1.8",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.8.268/9",
+        "document": "1.8",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.8.273/11",
+        "document": "1.8",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.8.293/9",
+        "document": "1.8",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.8.308/11",
+        "document": "1.8",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.8.340/4",
+        "document": "1.8",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.8.383/10",
+        "document": "1.8",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.9.152/6",
+        "document": "1.9",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.9.208/8",
+        "document": "1.9",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.9.340/5",
+        "document": "1.9",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.9.347/12",
+        "document": "1.9",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.9.372/4",
+        "document": "1.9",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.9.372/11",
+        "document": "1.9",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.9.375/11",
+        "document": "1.9",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.11.288/7",
+        "document": "1.11",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.11.292/10",
+        "document": "1.11",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.11.396/14",
+        "document": "1.11",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.13.35/2",
+        "document": "1.13",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.13.53/3",
+        "document": "1.13",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.13.178/7",
+        "document": "1.13",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.13.285/11",
+        "document": "1.13",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.13.293/25",
+        "document": "1.13",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.13.385/6",
+        "document": "1.13",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.14.107/8",
+        "document": "1.14",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.14.132/6",
+        "document": "1.14",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.14.155/3",
+        "document": "1.14",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.14.286/3",
+        "document": "1.14",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.14.328/3",
+        "document": "1.14",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.14.351/5",
+        "document": "1.14",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.15.44/7",
+        "document": "1.15",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.15.62/14",
+        "document": "1.15",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.15.95/13",
+        "document": "1.15",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.15.99/14",
+        "document": "1.15",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.15.132/23",
+        "document": "1.15",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.15.178/2",
+        "document": "1.15",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.15.182/7",
+        "document": "1.15",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.15.262/10",
+        "document": "1.15",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.15.293/3",
+        "document": "1.15",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.15.323/7",
+        "document": "1.15",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.15.397/8",
+        "document": "1.15",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.15.427/4",
+        "document": "1.15",
+        "raw": "varmıştı",
+        "form": "varmıştı",
+        "type": "VERB",
+        "source": "[\"var\",\"VERB\",[[\"TAM_EVID\",\"-\"],[\"COP_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.15.445/19",
+        "document": "1.15",
+        "raw": "varmıştı",
+        "form": "varmıştı",
+        "type": "VERB",
+        "source": "[\"var\",\"VERB\",[[\"TAM_EVID\",\"-\"],[\"COP_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.15.456/13",
+        "document": "1.15",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.15.478/15",
+        "document": "1.15",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.15.501/15",
+        "document": "1.15",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.15.509/23",
+        "document": "1.15",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.15.643/10",
+        "document": "1.15",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.17.50/12",
+        "document": "1.17",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.17.102/5",
+        "document": "1.17",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.17.107/9",
+        "document": "1.17",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.17.130/9",
+        "document": "1.17",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.17.132/12",
+        "document": "1.17",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.17.134/19",
+        "document": "1.17",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.17.151/7",
+        "document": "1.17",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.17.232/8",
+        "document": "1.17",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.17.288/54",
+        "document": "1.17",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.17.325/13",
+        "document": "1.17",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.17.362/20",
+        "document": "1.17",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.17.409/24",
+        "document": "1.17",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.17.455/9",
+        "document": "1.17",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "1.18.122/8",
+        "document": "1.18",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "2.1.201/11",
+        "document": "2.1",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "2.1.213/6",
+        "document": "2.1",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "2.1.215/12",
+        "document": "2.1",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "2.1.230/12",
+        "document": "2.1",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "2.1.326/11",
+        "document": "2.1",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "2.1.344/11",
+        "document": "2.1",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "2.1.498/1",
+        "document": "2.1",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "2.1.677/14",
+        "document": "2.1",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "2.1.695/3",
+        "document": "2.1",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "2.1.744/4",
+        "document": "2.1",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "2.1.809/7",
+        "document": "2.1",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "2.1.911/12",
+        "document": "2.1",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "2.1.972/3",
+        "document": "2.1",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "2.1.1214/9",
+        "document": "2.1",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "2.1.1336/3",
+        "document": "2.1",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "2.1.1423/5",
+        "document": "2.1",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "2.1.1491/10",
+        "document": "2.1",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "2.1.1536/12",
+        "document": "2.1",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "2.1.1653/6",
+        "document": "2.1",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "2.1.2025/12",
+        "document": "2.1",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "2.1.2414/0",
+        "document": "2.1",
+        "raw": "Varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "2.1.2500/5",
+        "document": "2.1",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "2.1.2833/11",
+        "document": "2.1",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "2.1.3232/7",
+        "document": "2.1",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "2.1.3374/5",
+        "document": "2.1",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "2.1.3456/6",
+        "document": "2.1",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "2.1.3457/15",
+        "document": "2.1",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "2.1.3504/1",
+        "document": "2.1",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "2.1.3725/14",
+        "document": "2.1",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "2.1.3762/4",
+        "document": "2.1",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "2.1.4165/18",
+        "document": "2.1",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "2.1.4187/4",
+        "document": "2.1",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "2.1.4242/4",
+        "document": "2.1",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "2.1.4285/5",
+        "document": "2.1",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "2.1.4348/13",
+        "document": "2.1",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "2.1.4381/9",
+        "document": "2.1",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "2.1.4481/6",
+        "document": "2.1",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "2.1.4682/5",
+        "document": "2.1",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "2.1.4741/4",
+        "document": "2.1",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "2.1.4919/4",
+        "document": "2.1",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "2.1.5043/9",
+        "document": "2.1",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "2.1.5112/14",
+        "document": "2.1",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "2.1.5215/9",
+        "document": "2.1",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "2.1.5608/4",
+        "document": "2.1",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "2.1.5774/3",
+        "document": "2.1",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "2.1.5899/0",
+        "document": "2.1",
+        "raw": "Varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "2.1.5904/7",
+        "document": "2.1",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "2.1.6227/16",
+        "document": "2.1",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "2.1.6284/8",
+        "document": "2.1",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "2.1.6372/5",
+        "document": "2.1",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "2.1.6642/16",
+        "document": "2.1",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "3.3.33/14",
+        "document": "3.3",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "3.5.41/4",
+        "document": "3.5",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "3.5.52/3",
+        "document": "3.5",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "3.5.59/3",
+        "document": "3.5",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "3.12.11/23",
+        "document": "3.12",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "3.28.11/6",
+        "document": "3.28",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "3.28.75/3",
+        "document": "3.28",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "3.28.98/6",
+        "document": "3.28",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "3.28.100/4",
+        "document": "3.28",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "3.32.3/13",
+        "document": "3.32",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "3.32.5/21",
+        "document": "3.32",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "3.46.1/10",
+        "document": "3.46",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "3.49.45/2",
+        "document": "3.49",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "3.49.61/12",
+        "document": "3.49",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "3.49.67/7",
+        "document": "3.49",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "3.65.18/6",
+        "document": "3.65",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "3.79.6/4",
+        "document": "3.79",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "3.92.21/36",
+        "document": "3.92",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "3.108.48/2",
+        "document": "3.108",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "3.109.30/11",
+        "document": "3.109",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "3.109.31/7",
+        "document": "3.109",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "3.113.46/10",
+        "document": "3.113",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "3.120.19/3",
+        "document": "3.120",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "3.122.29/12",
+        "document": "3.122",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "3.134.148/18",
+        "document": "3.134",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "3.148.14/5",
+        "document": "3.148",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "3.158.15/26",
+        "document": "3.158",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "3.173.14/6",
+        "document": "3.173",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "3.173.64/5",
+        "document": "3.173",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "3.188.29/15",
+        "document": "3.188",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "3.193.6/8",
+        "document": "3.193",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "3.197.36/20",
+        "document": "3.197",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "3.198.27/15",
+        "document": "3.198",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "3.198.33/8",
+        "document": "3.198",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "3.207.33/9",
+        "document": "3.207",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "3.210.20/5",
+        "document": "3.210",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "3.214.12/9",
+        "document": "3.214",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "3.217.41/5",
+        "document": "3.217",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "3.217.42/7",
+        "document": "3.217",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "3.217.95/16",
+        "document": "3.217",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "3.220.93/2",
+        "document": "3.220",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "3.224.3/8",
+        "document": "3.224",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "3.263.22/3",
+        "document": "3.263",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "3.282.8/5",
+        "document": "3.282",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "3.282.18/3",
+        "document": "3.282",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "3.306.17/17",
+        "document": "3.306",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "3.306.19/12",
+        "document": "3.306",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "3.308.23/10",
+        "document": "3.308",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "3.308.27/6",
+        "document": "3.308",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "3.316.10/10",
+        "document": "3.316",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "3.319.52/13",
+        "document": "3.319",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "3.319.57/2",
+        "document": "3.319",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "3.319.59/12",
+        "document": "3.319",
+        "raw": "varsa",
+        "form": "varsa",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "3.330.51/14",
+        "document": "3.330",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      },
+      {
+        "position": "3.363.9/12",
+        "document": "3.363",
+        "raw": "vardı",
+        "form": "vardı",
+        "type": "ADJ",
+        "source": "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      }
+    ],
+    "applied": false
+  },
+  "agent_draft": true,
+  "relation_gold": false,
+  "independent_evaluation": false,
+  "applied": false,
+  "training_applied": false,
+  "calibration_applied": false,
+  "production_changed": false,
+  "sealed_test_used": false
+}

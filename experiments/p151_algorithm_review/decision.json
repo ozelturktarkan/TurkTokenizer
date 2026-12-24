@@ -1,0 +1,28 @@
+{
+  "version":"P151-ALGORITHM-REVIEW-1",
+  "date":"2026-11-27",
+  "status":"RESEARCH_COMPLETE_IMPLEMENTATION_NOT_STARTED",
+  "recommended_first_experiment":"Small bidirectional context encoder plus ordered canonical-analysis encoder, scoring existing frozen P21 candidates",
+  "controlled_variant":"Keep P21 local score, learn a zero-initialized context residual; train on unchanged reachable exact P21 targets",
+  "a3_contract":"One finite total/local/context score per existing canonical key; no physical path edits or new candidates",
+  "a2_requirement":"New scorer-specific gate fitted on predictions from the exact new scorer; document-disjoint fit/threshold/evaluation; report all acceptance changes",
+  "first_experiment_excludes":["new A1 candidates","silent relabeling","independent suffix-head outputs","headline-specific forced label rules","CRF added simultaneously","large model training","hyperparameter sweep","sealed TEST","automatic promotion"],
+  "important_prior_results":["P27 marginal POS/roles chain was not a neural full-context encoder","P33 changed A2 ranking loss, not A3 analysis embeddings","P150 casing mixture did not improve natural DEV A3 selection and reduced correct acceptance"],
+  "references":[
+    {"url":"https://aclanthology.org/C16-1018/","use":"context and candidate neural representations","read":"abstract and PDF method"},
+    {"url":"https://arxiv.org/pdf/1702.03654","use":"morphology-aware neural scores plus Viterbi","read":"PDF method"},
+    {"url":"https://raw.githubusercontent.com/ahmetaa/zemberek-nlp/master/morphology/src/main/java/zemberek/morphology/ambiguity/PerceptronAmbiguityResolver.java","use":"perceptron feature extraction and Viterbi decoding","read":"source"},
+    {"url":"https://journals.tubitak.gov.tr/elektrik/vol30/iss5/15/","use":"transformer encoder-decoder alternative","read":"publisher abstract"},
+    {"url":"https://github.com/dbmdz/berts","use":"optional Turkish pretrained encoders","read":"developer README"},
+    {"url":"https://acikerisim.btu.edu.tr/items/8dba95a8-8b22-4b3c-b6f0-db95d4b5f559","use":"2025 unsupervised graph-ranking alternative","read":"institutional abstract only"},
+    {"url":"https://proceedings.mlr.press/v70/guo17a.html","use":"calibration is separate from candidate selection","read":"publisher abstract"},
+    {"url":"https://proceedings.neurips.cc/paper/2017/hash/4a8423d5e91fda00bb7e46540e2b0cf1-Abstract.html","use":"risk and coverage of rejection","read":"publisher abstract"}
+  ],
+  "access_limitations":["TurkishMorpheus HF card unavailable through web tool; not used as verified architectural evidence"],
+  "new_model_downloaded":false,
+  "new_training_started":false,
+  "experiment_started":false,
+  "production_changed":false,
+  "sealed_test_used":false,
+  "user_runs_all_experiments":true
+}

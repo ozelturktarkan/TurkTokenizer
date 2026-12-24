@@ -1,0 +1,138 @@
+{
+  "phase": "P289",
+  "archive_only": true,
+  "agent_draft": true,
+  "development_only": true,
+  "independent_human_review": false,
+  "production_changed": false,
+  "source_changes": 0,
+  "training_applied": false,
+  "a1_contract_id": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "prior_rows": 21148,
+  "combined": 21196,
+  "new_rows": 48,
+  "previously_indexed": [
+    "tr-wikipedia-003.conllu.xz/3382986@29",
+    "tr-wikipedia-000.conllu.xz/7892961@30",
+    "tr-wikipedia-000.conllu.xz/18448429@27",
+    "tr-wikipedia-001.conllu.xz/14810095@24",
+    "tr-wikipedia-001.conllu.xz/14810109@39"
+  ],
+  "positions": 53,
+  "card_count": 69,
+  "positions_by_card": {
+    "D61": 16,
+    "D62": 15,
+    "D63": 41,
+    "D64": 23,
+    "D65": 4,
+    "D66": 5,
+    "D67": 17,
+    "D68": 10,
+    "D69": 15
+  },
+  "p244": {
+    "sentences": 16,
+    "commas": 45,
+    "letters_both_sides": 21,
+    "other_commas": 24,
+    "roundtrips": 16,
+    "direct": 41,
+    "opened": 30,
+    "stayed_bpe": 11,
+    "open_sides_per_comma": {
+      "1": 9,
+      "2": 11,
+      "0": 1
+    },
+    "non_adjacent_change": "gelir",
+    "original_id_total": 1101,
+    "revised_id_total": 1079,
+    "review": {
+      "eighteen": {
+        "exact": 11,
+        "context": 5,
+        "reference_path_missing": 1,
+        "review": 1
+      },
+      "five": {
+        "context": 4,
+        "reference_path_missing": 1
+      }
+    },
+    "review_status": {
+      "exact": "Kaynak kök, tür ve tam ek yolunu destekliyor.",
+      "context": "Bağlam yayımlanan yolu destekliyor. Kaynakta etiket/hizalama farkı veya farklı temsil ayrıntısı var.",
+      "reference_path_missing": "Kök türü veya kanonik başlangıç/türetim referansla uyuşmuyor ve kaynak yolu A1'de bulunmuyor.",
+      "review": "Kaynak kaydı sorunlu; mevcut adaylar arasında olası gerçek tür seçimi hatası."
+    }
+  },
+  "right_controls": {
+    "count": 15,
+    "p243_bpe": 15,
+    "one_space_morph": 10,
+    "p244_morph": 11,
+    "matched_one_space": 14,
+    "same_proposals": 15,
+    "strict": [
+      "ess_1103@42",
+      "bio_5@34",
+      "pop_1832@58",
+      "tr-wikipedia-000.conllu.xz/2544872@39",
+      "tr-wikipedia-000.conllu.xz/2675416@15",
+      "tr-wikipedia-000.conllu.xz/3492816@23"
+    ],
+    "low_score": [
+      "TÜKETİM",
+      "çarpıktır"
+    ],
+    "no_proposal": [
+      "glomerulusa",
+      "trona"
+    ]
+  },
+  "frequency": {
+    "scope": "P20_BOUNDARY_ELIGIBLE_KNOWN_NATURAL_FULL",
+    "case_fold_absent": [
+      "ess_856@107",
+      "bio_5@34",
+      "pop_1832@58",
+      "tr-wikipedia-000.conllu.xz/2006931@90",
+      "tr-wikipedia-000.conllu.xz/2544872@39",
+      "tr-wikipedia-000.conllu.xz/2607463@177",
+      "tr-wikipedia-000.conllu.xz/3241947@132"
+    ],
+    "confirmed_surface_absent": [
+      "bio_5@34",
+      "pop_1832@58",
+      "tr-wikipedia-000.conllu.xz/2544872@39"
+    ],
+    "confirmed_root_pos_absent": [
+      "pop_1832@58"
+    ]
+  },
+  "regression": {
+    "p250_focus": 16,
+    "p250_sentence": 15,
+    "p251_focus": 16,
+    "p251_sentence": 4,
+    "p251_adjacent_id_match": 40,
+    "p251_adjacent_total": 41,
+    "p251_different": [
+      "tr-wikipedia-000.conllu.xz/1910675@24"
+    ],
+    "p251_nonlocal_sentences": 11,
+    "p251_adjacent_bpe_reason": {
+      "low_score": 5,
+      "no_proposal": 6
+    }
+  },
+  "outside": {
+    "texts": 5,
+    "positions": 10,
+    "dev_source_split": 1,
+    "p246_reused": 4
+  },
+  "proposal_ids": [],
+  "next_scope": "P290_YUKUMLU_ROOT_REVIEW"
+}

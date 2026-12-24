@@ -1,0 +1,560 @@
+{
+  "phase": "P578",
+  "run": "20261224T042554030031Z",
+  "source_run": "20261224T040956009675Z",
+  "author": "Codex",
+  "preparation_sha256": "30c96b9082b649de8960d6fbc054f9ac52a6a73cb994af516ec5ddb731785d7e",
+  "receipt_sha256": "aaa851940547a87f541899cdf46fb9ea80a467f3131a0cdeb94398ffeaf1d64d",
+  "review_utc": "2026-12-24T04:41:27.781632+00:00",
+  "rerun": false,
+  "training_applied": false,
+  "calibration_applied": false,
+  "production_changed": false,
+  "labels_changed": false,
+  "sealed_test_used": false,
+  "independent_result": false,
+  "shadow_only": true,
+  "positions": 28450,
+  "arms": {
+    "dar": {
+      "totals": {
+        "correct": 22060,
+        "bpe": 4634,
+        "wrong": 349,
+        "split": 110,
+        "unknown": 1297
+      },
+      "kept": {
+        "correct": 22054,
+        "blocks": 27,
+        "history": 489,
+        "prior35": 35,
+        "last7": 7,
+        "repeats": 10,
+        "remaining7": 7,
+        "gaps": 98,
+        "old46": 46,
+        "recovered42": 42
+      },
+      "panels": {
+        "DEV": {
+          "gains": 0,
+          "losses": 2
+        },
+        "P225": {
+          "gains": 6,
+          "losses": 0
+        }
+      },
+      "gains": 6,
+      "losses": 2,
+      "target_gains": 6,
+      "remaining": 242,
+      "other_wrong": 0,
+      "other": 0,
+      "outside": 2,
+      "unaligned": 0,
+      "preservation": false
+    },
+    "genis": {
+      "totals": {
+        "correct": 22061,
+        "bpe": 4634,
+        "wrong": 348,
+        "split": 110,
+        "unknown": 1297
+      },
+      "kept": {
+        "correct": 22047,
+        "blocks": 27,
+        "history": 489,
+        "prior35": 35,
+        "last7": 7,
+        "repeats": 10,
+        "remaining7": 7,
+        "gaps": 98,
+        "old46": 46,
+        "recovered42": 42
+      },
+      "panels": {
+        "DEV": {
+          "gains": 1,
+          "losses": 6
+        },
+        "P225": {
+          "gains": 13,
+          "losses": 3
+        }
+      },
+      "gains": 14,
+      "losses": 9,
+      "target_gains": 14,
+      "remaining": 234,
+      "other_wrong": 0,
+      "other": 0,
+      "outside": 9,
+      "unaligned": 0,
+      "preservation": false
+    }
+  },
+  "base": "P577 ek",
+  "arm_recommended": null,
+  "continue_from": "P577 ek",
+  "historical": {
+    "original_correct": 484,
+    "additional_bpe": 5
+  },
+  "checks": 100,
+  "groups": [
+    {
+      "group": "kök",
+      "positions": 70,
+      "candidates": 369,
+      "physical": 70,
+      "same_ids": 0,
+      "unique_top": 2,
+      "tied_top": 59,
+      "behind": 9,
+      "dar_won": 1,
+      "dar_wrong": 0,
+      "dar_same": 69,
+      "genis_won": 1,
+      "genis_wrong": 0,
+      "genis_same": 69
+    },
+    {
+      "group": "kök türü",
+      "positions": 98,
+      "candidates": 367,
+      "physical": 98,
+      "same_ids": 0,
+      "unique_top": 16,
+      "tied_top": 56,
+      "behind": 26,
+      "dar_won": 4,
+      "dar_wrong": 0,
+      "dar_same": 94,
+      "genis_won": 10,
+      "genis_wrong": 0,
+      "genis_same": 88
+    },
+    {
+      "group": "son tür",
+      "positions": 21,
+      "candidates": 151,
+      "physical": 21,
+      "same_ids": 10,
+      "unique_top": 3,
+      "tied_top": 10,
+      "behind": 8,
+      "dar_won": 0,
+      "dar_wrong": 0,
+      "dar_same": 21,
+      "genis_won": 0,
+      "genis_wrong": 0,
+      "genis_same": 21
+    },
+    {
+      "group": "ek zinciri",
+      "positions": 59,
+      "candidates": 414,
+      "physical": 59,
+      "same_ids": 0,
+      "unique_top": 3,
+      "tied_top": 53,
+      "behind": 3,
+      "dar_won": 1,
+      "dar_wrong": 0,
+      "dar_same": 58,
+      "genis_won": 3,
+      "genis_wrong": 0,
+      "genis_same": 56
+    }
+  ],
+  "audit": {
+    "accepted_units": 23708,
+    "canonical": 73014,
+    "native": 76513,
+    "unencodable": 0,
+    "protected": 35
+  },
+  "ranking": {
+    "positions": 248,
+    "candidates": 1301,
+    "physical": 248,
+    "same_ids": 10,
+    "unique_top": 24,
+    "tied_top": 178,
+    "behind": 46
+  },
+  "gains": {
+    "dar": [
+      "P225/tr-forum:00001713:S030/21:28",
+      "P225/tr-forum:00002406:S038/31:36",
+      "P225/tr-forum:00002668:S035/49:54",
+      "P225/tr-forum:00002908:S018/53:60",
+      "P225/tr-guide:00000386:S035/18:23",
+      "P225/tr-howto:00000065:S038/26:32"
+    ],
+    "genis": [
+      "DEV/3.139.256/76:81",
+      "P225/tr-blog:00000398:S054/10:15",
+      "P225/tr-blog:00000775:S039/0:5",
+      "P225/tr-forum:00000717:S009/32:41",
+      "P225/tr-forum:00001713:S030/21:28",
+      "P225/tr-forum:00002231:S060/25:30",
+      "P225/tr-forum:00002406:S038/31:36",
+      "P225/tr-forum:00002433:S033/57:64",
+      "P225/tr-forum:00002668:S035/49:54",
+      "P225/tr-forum:00002908:S018/53:60",
+      "P225/tr-guide:00000386:S035/18:23",
+      "P225/tr-howto:00000065:S038/26:32",
+      "P225/tr-review:00000081:S005/14:18",
+      "P225/tr-review:00000448:S045/39:45"
+    ]
+  },
+  "losses": {
+    "dar": [
+      "DEV/3.139.297/15:20",
+      "DEV/3.297.41/23:28"
+    ],
+    "genis": [
+      "DEV/3.124.39/71:73",
+      "DEV/3.124.39/84:86",
+      "DEV/3.139.297/15:20",
+      "DEV/3.246.18/133:138",
+      "DEV/3.297.41/23:28",
+      "DEV/3.58.60/50:58",
+      "P225/tr-forum:00000514:S016/17:26",
+      "P225/tr-forum:00000888:S053/50:52",
+      "P225/tr-forum:00002716:S041/39:47"
+    ]
+  },
+  "decisions": [
+    {
+      "address": "DEV/3.124.39/71:73",
+      "panel": "DEV",
+      "raw": "şu",
+      "group": "",
+      "target": "False",
+      "why": "belirleyiciden sonra ad başı yerine çekimli fiil",
+      "dar_effect": "aynı",
+      "genis_effect": "kayıp"
+    },
+    {
+      "address": "DEV/3.124.39/84:86",
+      "panel": "DEV",
+      "raw": "bu",
+      "group": "",
+      "target": "False",
+      "why": "belirleyiciden sonra ad başı yerine çekimli fiil",
+      "dar_effect": "aynı",
+      "genis_effect": "kayıp"
+    },
+    {
+      "address": "DEV/3.139.256/76:81",
+      "panel": "DEV",
+      "raw": "böyle",
+      "group": "kök türü",
+      "target": "True",
+      "why": "niteleyici, sıfat-fiil ve ad başı",
+      "dar_effect": "aynı",
+      "genis_effect": "kazanım"
+    },
+    {
+      "address": "DEV/3.139.297/15:20",
+      "panel": "DEV",
+      "raw": "yoksa",
+      "group": "",
+      "target": "False",
+      "why": "seçenek sınırı ve sağdaki soru parçacığı",
+      "dar_effect": "kayıp",
+      "genis_effect": "kayıp"
+    },
+    {
+      "address": "DEV/3.246.18/133:138",
+      "panel": "DEV",
+      "raw": "fazla",
+      "group": "",
+      "target": "False",
+      "why": "ayrılma veya olumsuz zarf-fiil ardından zaman öbeği",
+      "dar_effect": "aynı",
+      "genis_effect": "kayıp"
+    },
+    {
+      "address": "DEV/3.297.41/23:28",
+      "panel": "DEV",
+      "raw": "yoksa",
+      "group": "",
+      "target": "False",
+      "why": "seçenek sınırı ve sağdaki soru parçacığı",
+      "dar_effect": "kayıp",
+      "genis_effect": "kayıp"
+    },
+    {
+      "address": "DEV/3.58.60/50:58",
+      "panel": "DEV",
+      "raw": "hakkında",
+      "group": "",
+      "target": "False",
+      "why": "kişi uyumlu açık tamlayan",
+      "dar_effect": "aynı",
+      "genis_effect": "kayıp"
+    },
+    {
+      "address": "P225/tr-blog:00000398:S054/10:15",
+      "panel": "P225",
+      "raw": "doğru",
+      "group": "kök türü",
+      "target": "True",
+      "why": "yönelme olmadan iki ad ve eylem",
+      "dar_effect": "aynı",
+      "genis_effect": "kazanım"
+    },
+    {
+      "address": "P225/tr-blog:00000775:S039/0:5",
+      "panel": "P225",
+      "raw": "Bütün",
+      "group": "kök türü",
+      "target": "True",
+      "why": "belirleyiciler, yönelme ve niteleyici",
+      "dar_effect": "aynı",
+      "genis_effect": "kazanım"
+    },
+    {
+      "address": "P225/tr-forum:00000514:S016/17:26",
+      "panel": "P225",
+      "raw": "doktoruna",
+      "group": "",
+      "target": "False",
+      "why": "yönelme ve ikinci tekil emir",
+      "dar_effect": "aynı",
+      "genis_effect": "kayıp"
+    },
+    {
+      "address": "P225/tr-forum:00000717:S009/32:41",
+      "panel": "P225",
+      "raw": "doktoruna",
+      "group": "ek zinciri",
+      "target": "True",
+      "why": "yönelme ve ikinci tekil emir",
+      "dar_effect": "aynı",
+      "genis_effect": "kazanım"
+    },
+    {
+      "address": "P225/tr-forum:00000888:S053/50:52",
+      "panel": "P225",
+      "raw": "bu",
+      "group": "",
+      "target": "False",
+      "why": "belirleyiciden sonra ad başı yerine çekimli fiil",
+      "dar_effect": "aynı",
+      "genis_effect": "kayıp"
+    },
+    {
+      "address": "P225/tr-forum:00001713:S030/21:28",
+      "panel": "P225",
+      "raw": "buradan",
+      "group": "kök türü",
+      "target": "True",
+      "why": "hâlli tümleç ve ikinci kişi yüklemi arasında yer zamiri",
+      "dar_effect": "kazanım",
+      "genis_effect": "kazanım"
+    },
+    {
+      "address": "P225/tr-forum:00002231:S060/25:30",
+      "panel": "P225",
+      "raw": "bütün",
+      "group": "kök türü",
+      "target": "True",
+      "why": "iyelikli çoğul ad ve yüklem",
+      "dar_effect": "aynı",
+      "genis_effect": "kazanım"
+    },
+    {
+      "address": "P225/tr-forum:00002406:S038/31:36",
+      "panel": "P225",
+      "raw": "doğru",
+      "group": "kök türü",
+      "target": "True",
+      "why": "zarf ve belirleyici arasında ad nitelemesi",
+      "dar_effect": "kazanım",
+      "genis_effect": "kazanım"
+    },
+    {
+      "address": "P225/tr-forum:00002433:S033/57:64",
+      "panel": "P225",
+      "raw": "buradan",
+      "group": "kök türü",
+      "target": "True",
+      "why": "ikinci kişi yükleminden önce ayrılma hâlli zamir",
+      "dar_effect": "aynı",
+      "genis_effect": "kazanım"
+    },
+    {
+      "address": "P225/tr-forum:00002668:S035/49:54",
+      "panel": "P225",
+      "raw": "yoksa",
+      "group": "kök",
+      "target": "True",
+      "why": "seçenek sınırı ve sağdaki soru parçacığı",
+      "dar_effect": "kazanım",
+      "genis_effect": "kazanım"
+    },
+    {
+      "address": "P225/tr-forum:00002716:S041/39:47",
+      "panel": "P225",
+      "raw": "butonuna",
+      "group": "",
+      "target": "False",
+      "why": "yönelme ve ikinci tekil emir",
+      "dar_effect": "aynı",
+      "genis_effect": "kayıp"
+    },
+    {
+      "address": "P225/tr-forum:00002908:S018/53:60",
+      "panel": "P225",
+      "raw": "buradan",
+      "group": "kök türü",
+      "target": "True",
+      "why": "hâlli tümleç ve ikinci kişi yüklemi arasında yer zamiri",
+      "dar_effect": "kazanım",
+      "genis_effect": "kazanım"
+    },
+    {
+      "address": "P225/tr-guide:00000386:S035/18:23",
+      "panel": "P225",
+      "raw": "doğru",
+      "group": "kök türü",
+      "target": "True",
+      "why": "üstünlük zarfı, ad başı ve yüklem",
+      "dar_effect": "kazanım",
+      "genis_effect": "kazanım"
+    },
+    {
+      "address": "P225/tr-howto:00000065:S038/26:32",
+      "panel": "P225",
+      "raw": "soğanı",
+      "group": "ek zinciri",
+      "target": "True",
+      "why": "sıralı nesne, birleşik eylem ve emir",
+      "dar_effect": "kazanım",
+      "genis_effect": "kazanım"
+    },
+    {
+      "address": "P225/tr-review:00000081:S005/14:18",
+      "panel": "P225",
+      "raw": "önce",
+      "group": "kök türü",
+      "target": "True",
+      "why": "ayrılma veya olumsuz zarf-fiil ardından zaman öbeği",
+      "dar_effect": "aynı",
+      "genis_effect": "kazanım"
+    },
+    {
+      "address": "P225/tr-review:00000448:S045/39:45",
+      "panel": "P225",
+      "raw": "hesabı",
+      "group": "ek zinciri",
+      "target": "True",
+      "why": "eksiz tamlayan, eylem adı ve yüklem",
+      "dar_effect": "aynı",
+      "genis_effect": "kazanım"
+    }
+  ],
+  "rule_counts": {
+    "ayrılma veya olumsuz zarf-fiil ardından zaman öbeği": {
+      "kazanım": 1,
+      "kayıp": 1
+    },
+    "belirleyiciden sonra ad başı yerine çekimli fiil": {
+      "kayıp": 3
+    },
+    "belirleyiciler, yönelme ve niteleyici": {
+      "kazanım": 1
+    },
+    "eksiz tamlayan, eylem adı ve yüklem": {
+      "kazanım": 1
+    },
+    "hâlli tümleç ve ikinci kişi yüklemi arasında yer zamiri": {
+      "kazanım": 2
+    },
+    "ikinci kişi yükleminden önce ayrılma hâlli zamir": {
+      "kazanım": 1
+    },
+    "iyelikli çoğul ad ve yüklem": {
+      "kazanım": 1
+    },
+    "kişi uyumlu açık tamlayan": {
+      "kayıp": 1
+    },
+    "niteleyici, sıfat-fiil ve ad başı": {
+      "kazanım": 1
+    },
+    "seçenek sınırı ve sağdaki soru parçacığı": {
+      "kayıp": 2,
+      "kazanım": 1
+    },
+    "sıralı nesne, birleşik eylem ve emir": {
+      "kazanım": 1
+    },
+    "yönelme olmadan iki ad ve eylem": {
+      "kazanım": 1
+    },
+    "yönelme ve ikinci tekil emir": {
+      "kayıp": 2,
+      "kazanım": 1
+    },
+    "zarf ve belirleyici arasında ad nitelemesi": {
+      "kazanım": 1
+    },
+    "üstünlük zarfı, ad başı ve yüklem": {
+      "kazanım": 1
+    }
+  },
+  "decision_groups": {
+    "only_gains": [
+      "DEV/3.139.256/76:81",
+      "P225/tr-blog:00000398:S054/10:15",
+      "P225/tr-blog:00000775:S039/0:5",
+      "P225/tr-forum:00001713:S030/21:28",
+      "P225/tr-forum:00002231:S060/25:30",
+      "P225/tr-forum:00002406:S038/31:36",
+      "P225/tr-forum:00002433:S033/57:64",
+      "P225/tr-forum:00002908:S018/53:60",
+      "P225/tr-guide:00000386:S035/18:23",
+      "P225/tr-howto:00000065:S038/26:32",
+      "P225/tr-review:00000448:S045/39:45"
+    ],
+    "mixed": [
+      "DEV/3.139.297/15:20",
+      "DEV/3.246.18/133:138",
+      "DEV/3.297.41/23:28",
+      "P225/tr-forum:00000514:S016/17:26",
+      "P225/tr-forum:00000717:S009/32:41",
+      "P225/tr-forum:00002668:S035/49:54",
+      "P225/tr-forum:00002716:S041/39:47",
+      "P225/tr-review:00000081:S005/14:18"
+    ],
+    "only_losses": [
+      "DEV/3.124.39/71:73",
+      "DEV/3.124.39/84:86",
+      "DEV/3.58.60/50:58",
+      "P225/tr-forum:00000888:S053/50:52"
+    ]
+  },
+  "weak_unique_leaders": [
+    "P225/tr-blog:00000057:S006/29:31",
+    "P225/tr-blog:00000477:S024/3:5",
+    "P225/tr-blog:00000567:S021/26:30",
+    "P225/tr-forum:00000710:S002/40:46",
+    "P225/tr-forum:00002210:S030/27:41",
+    "P225/tr-guide:00000129:S037/15:19",
+    "P225/tr-guide:00000224:S031/79:88",
+    "P225/tr-guide:00000264:S024/0:7",
+    "P225/tr-guide:00000557:S007/13:24",
+    "P225/tr-review:00000281:S007/71:76"
+  ],
+  "applied": false,
+  "github_release_modified": false
+}

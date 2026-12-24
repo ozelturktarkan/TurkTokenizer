@@ -1,0 +1,149 @@
+"""P522 hazırlığı. Yalnız kayıt, sözdizimi ve girdi yapısı denetlenir."""
+import ast
+
+from pathlib import Path
+import sys
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[1]
+if not __package__:
+    sys.path.insert(0, str(ROOT))
+from experiments.p463_yerel_bag.hazirla import (
+    A1, read, require, digest, rel,
+)
+from experiments.p522_dar_baglam_denetimi.dosya import save
+
+
+PREV = HERE.parent / "p521_dort_dal_uyumu"
+RUN = PREV / "runs/20261222T130521180288Z"
+TRAIN = ROOT / "results_architecture_p15/repaired-train.jsonl.gz"
+CACHE = ROOT / "experiments/p508_train_lik_aktarimi/runs/20261221T195124814305Z/izler.jsonl.gz"
+LEDGER = ROOT / "experiments/p435_train_aday_denetimi/runs/20261218T022834536004Z/konumlar.jsonl.gz"
+RULES = ROOT / "experiments/p417_baglam_isaretleri_archive/dallar.json"
+OBS = ROOT / "experiments/p501_isaret_erisimi/runs/20261220T230533412489Z"
+FORM = ROOT / "experiments/p502_ortak_isaret_maliyeti/runs/20261220T232853451625Z"
+STAGES = (
+    ROOT / "experiments/p514_iyelik_train_aktarimi/runs/20261221T223605852768Z",
+    ROOT / "experiments/p515_iyelik_uzak_bag/runs/20261221T225239468930Z",
+    ROOT / "experiments/p516_iyelik_obek_siniri/runs/20261221T230812078153Z",
+    ROOT / "experiments/p517_tamlayan_tek_yol/runs/20261221T232548213188Z",
+    ROOT / "experiments/p518_iyelik_zarf_ayrimi/runs/20261221T234534987685Z",
+    ROOT / "experiments/p519_obek_yuklem_bagi/runs/20261222T000614371671Z",
+)
+BASE = STAGES[0]
+PIN = "fdc0fe3fa8591fa2b34e82d61fbadc030a5cc80570d23a2bd26c4d6993ac7af3"
+SPLIT = "P522 · TRAIN · Dar koşulun 1.036 değişikliği"
+FILES = ("__init__.py","BASLAT.cmd","run.py","dosya.py","hazirla.py","izler.py",
+         "bag.py","kontrol.py","olcum.py","rapor.py","kosu_denetimi.py","README.md","YONTEM.md",
+         "hedefler.json")
+
+
+def pinned():
+    sources = {}
+    def pin(f, h):
+        require(f.resolve().is_relative_to(ROOT) and digest(f) == h, rel(f))
+        sources[rel(f)] = h
+    note = PREV / "kosu_inceleme_makbuzu.json"
+    pin(note, PIN)
+    proof = read(note)
+    pin(RUN / "receipt.json", proof["receipt_sha256"])
+    pin(PREV / "preparation.json", proof["preparation_sha256"])
+    prep, rc = read(PREV / "preparation.json"), read(RUN / "receipt.json")
+    require(proof["phase"] == prep["phase"] == rc["phase"] == "P521" and proof["run"] == RUN.name
+            and rc["preparation"] == proof["preparation_sha256"] and rc["checks"] == 48
+            and rc["a1_contract_id"] == prep["a1_contract_id"] == A1 and not proof["applied"]
+            and not any(rc[n] for n in ("training_applied", "calibration_applied", "production_changed",
+                                        "sealed_test_used", "applied")), "P521 makbuzu")
+    status = read(PREV / "status.json")
+    require(status["state"] == "COMPLETE" and status["run"] == "runs/" + RUN.name and
+            (PREV / "LATEST_COMPLETE.txt").read_text(encoding="utf8").strip() == RUN.name, "P521 durumu")
+    for folder, table in ((ROOT, prep["sources"]), (ROOT, prep["package"]), (RUN, rc["outputs"]),
+                          (ROOT, proof["additional_sources"]), (PREV, proof["outputs"])):
+        for name, h in table.items():
+            pin(folder / name, h)
+    lock = ROOT / "releases/p21-stable/lock.json"
+    meta=read(lock)
+    for name in ("upstream/base/data/lexicon-combined.dict","data/s04/lexicon-additions.dict",
+                 "data/s06e-r5/lexical-readings.json","registry/s05-v0.3.1.json","surface_search_p9.py","projection_p11.py","projection_paths_p21.py","morphology_p11.py",
+                 "typed_candidates_p21.py","surface_candidates_p21.py","upstream/base/src/r5/lexicon.py",
+                 "pipeline_p21.py","path_ranker_p21.py","context_p19.py","context_p21.py",
+                 "boundary_p20.py","boundary_p21.py","candidates_p21.py","candidates_p11.py"):
+        pin(ROOT/name,meta["files_sha256"][name])
+    for f in (lock,TRAIN,CACHE,LEDGER,RULES,PREV/"bag.py",PREV/"izler.py",PREV/"kosu_incelemesi.json",
+              PREV/"dar_eslesme_947.tsv", PREV/"dar_uyusmazlik_89.tsv", RUN/"celiski_100.tsv",RUN/"result.json",
+              RUN/"izler.jsonl.gz",BASE/"girdiler.json",BASE.parents[1]/"hedefler.json",
+              OBS/"izler.jsonl",FORM.parents[1]/"izler.py",FORM.parents[1]/"bag.py",
+              BASE/"kisiler.tsv",STAGES[-1]/"koruma_1834.tsv",STAGES[-1]/"ana_2339.tsv"):
+        require(rel(f) in sources,rel(f))
+    require(meta["a1_contract_id"]==A1 and meta["vocabulary_size"]==345127,"P21")
+    return sources
+
+
+def table(file):
+    import csv
+    with file.open(encoding="utf-8-sig",newline="") as f:
+        return list(csv.DictReader(f,delimiter="\t"))
+
+
+def inputs():
+    review=read(PREV/"kosu_incelemesi.json")
+    result=read(RUN/"result.json")
+    source=read(PREV/"hedefler.json")
+    info=review["narrow"]
+    require(review["run"]==RUN.name and review["totals"]==result["totals"] and
+            review["recommended_for_followup"]=="dar" and not review["labels_changed"]
+            and not review["applied"],"P521 incelemesi")
+    bad=table(PREV/"dar_uyusmazlik_89.tsv")
+    good=table(PREV/"dar_eslesme_947.tsv")
+    both=bad+good
+    new=set(info["new_risks"])
+    lost=set(info["lost_multi"])
+    require(len(bad)==89 and len(good)==947 and len({r["adres"] for r in both})==1036 and
+            len(new)==len(lost)==9 and len(new|lost)==17 and
+            new|lost<={r["adres"] for r in bad} and
+            all(r["yeni_durum"]=="yanlış" for r in bad) and
+            all(r["yeni_durum"]=="doğru" for r in good),"Önceki izleme grupları")
+    require({r["address"] for r in table(RUN/"degisimler.tsv") if r["E"]!=r["dar"]}==
+            {r["adres"] for r in both},"P521 dar kapsamı")
+    require(len(table(RUN/"celiski_100.tsv"))==100 and
+            set(review["source_review_examples"])<={r["adres"] for r in both},"Çelişki ve kaynak")
+    expected={k:v for k,v in source["expected"].items() if k not in ("protected","wrong")}
+    expected.update(focus=89,protected=947,examined=1036,risks=9,lost_multi=9,union=17,
+                    unchanged_primary=10577,unchanged_wrong=1580)
+    return dict(phase="P522",previous_run=RUN.name,applied=False,branches=source["branches"],
+                expected=expected,modes=["dar","yapi","baglam"])
+
+
+def build():
+    sources = pinned()
+    notes = inputs()
+    started = (HERE/"LATEST_RUN.txt").exists()
+    if started:
+        require(read(HERE/"hedefler.json")==notes, "Başlamış koşunun verileri")
+    else:
+        save(HERE/"hedefler.json",notes)
+    files = [HERE / f for f in FILES] + [ROOT / "DEVAM-NOKTASI-P522.md", ROOT / "YOL-HARITASI-P500.md"]
+    for f in files:
+        if f.suffix == ".py":
+            compile(f.read_text(encoding="utf8"), rel(f), "exec")
+    tree = ast.parse((HERE / "kontrol.py").read_text(encoding="utf8"))
+    labels = [n.args[0].value for n in ast.walk(tree) if isinstance(n, ast.Call)
+              and isinstance(n.func, ast.Name) and n.func.id == "check"]
+    require(len(labels) == len(set(labels)) and labels, "Sınama adları")
+    inv = dict(**notes["expected"],checks=len(labels))
+    manifest = dict(phase="P522", split=SPLIT, source_run=RUN.name, a1_contract_id=A1, inventory=inv,
+                    sources=sources, package={rel(f): digest(f) for f in files}, agent_draft=True,
+                    model_training=False, production_changed=False, training_applied=False,
+                    calibration_applied=False, sealed_test_used=False, applied=False)
+    tag = HERE / "preparation.json"
+    if started:
+        require(read(tag) == manifest, "Başlamış koşunun hazırlığı değiştirilemez")
+    else:
+        save(tag,manifest)
+        save(HERE/"status.json", dict(phase="P522", state="READY", experiment_started=False,
+             preparation=digest(tag), run=None, message="P522 hazır. BASLAT.cmd ile başlatılır."))
+    print("P522", inv, len(sources), "kaynak", len(files), "paket dosyası")
+
+
+if __name__ == "__main__":
+    build()

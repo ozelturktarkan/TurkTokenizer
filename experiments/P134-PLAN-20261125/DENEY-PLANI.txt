@@ -1,0 +1,82 @@
+P134 — SF referanslı kısa rol-kapsam ve sözcük karşıtları pilot planı
+25 Kasım 2026 · YALNIZ PLAN
+
+1. Karar ve sınır
+Bu klasör yalnız P134 planı, sekiz tasarım hücresi, eski soru kimlikleri ve CPU kontrollerini içerir. Çalışan 128 soruluk veri seti, eşleyici paketi veya BASLAT.cmd hazırlanmadı. Yeni model/native çağrısı, eğitim adımı ve checkpoint: 0.
+P21, 345.127 ID, A1/A2/A3, sözlük/ekler/BPE, P132 eşleyici, SF gövdesi ve mevcut N ağırlıkları sabittir. İleride aynı N modeli üç girdi koşulunda okunacak; üç ayrı model eğitilmeyecek.
+
+2. Dayanak ve hipotez
+P133-R1 SF: 284/288; sahip-var 72/72, sahip-yok 72/72, özne 140/144. Kalan dört hata iki ailenin A/B karşıtıdır. Hepsinde “Resmi kim sildi?” sorusuna ressam yerine Belirtilmedi gelir; doğru olay/özne ve VAR alanı girdidedir. Aynı ailelerdeki diğer 12 soru doğrudur.
+İncelenen N eğitiminde ressam–resim–sil birleşimi yoktur; temel modelin önceki eğitimi hakkında bu sonuç çıkarılamaz. Hipotez, rol kapsamı ile sözcük birleşiminin etkileşimidir; iç mekanizma kanıtlanmış değildir. Eski uzun yönergenin sahip-yok kayıpları nedeniyle tek kısa aday seçildi. Sonuç gördükten sonra yönerge araması yapılmayacak.
+
+3. Üç koşul: yalnız ilk satır değişir
+SF — Yalnız verilen bağlama göre cevapla. Sahibin kimliği açıkça belirtilmiyorsa Belirtilmedi seç. Yanıt olarak yalnız seçenek harfini ver.
+Tek başına yönerge: 43 token.
+
+K — Yalnız verilen bağlama göre cevapla. Yalnız sahiplik sorusunda, sorulan olayın açık sahibi belirtilmemişse Belirtilmedi seç. Yanıt olarak yalnız seçenek harfini ver.
+Tek başına yönerge: 54 token.
+
+U — Yalnız verilen bağlama göre cevapla. Sahibin kimliği açıkça belirtilmiyorsa Belirtilmedi seç. Verilen bilgileri dikkate al. Yanıt olarak yalnız seçenek harfini ver.
+Tek başına yönerge: 54 token.
+
+SF donmuş referanstır. K kısa rol/olay kapsamı adayıdır. U, SF'nin kapsamlandırılmamış yokluk cümlesini koruyan ve “Verilen bilgileri dikkate al.” eklenmiş uzunluk kontrolüdür.
+K−SF toplam uygulama farkını; U−SF bu ekleme/uzunluk farkını; K−U aynı uzunluktaki iki yönergenin farkını ölçer. U anlamsız plasebo değildir; yalnız uzunluk eşitliğiyle saf anlam nedenselliği iddia edilmeyecek. Seçim yalnız tokenizer uzunluğuna dayanır; model çıktısı kullanılmadı.
+Ham olay, olay kanıtı, rol/olay izi, alan satırı, açık sahip yokluğu, soru ve şıklar üç kolda aynıdır. Her soruya aynı K satırı uygulanır; doğru role bakarak dışarıdan yönerge seçilmez.
+
+4. Karşıt tasarım: 128 tanı kaydı
+ressam/yazar × resim/tahta × sahip-var/yok = 8 anlamsal hücre.
+Her hücre: 2 sözcük dizilişi × 2 soru rolü × 4 şık döndürmesi = 16 kayıt.
+Toplam: 16 kaynak bağlam, 32 anlamsal soru, 128 şıklı tanı kaydı. Özne 64 (sahip-var 32, sahip-yok 32); sahip-var sorusu 32; sahip-yok sorusu 32.
+Fiil sildi; açık sahip memur/memurun. Dizilişler “Sildi {özne} {nesne öbeği}.” ve “{Özne} sildi {nesne öbeği}.” Resim: resmi / memurun resmini. Tahta: tahtayı / memurun tahtasını.
+Özne soruları “Resmi kim sildi?” / “Memurun resmini kim sildi?” ve tahta karşıtlarıdır. Sahip sorusu var/yokta aynı: “Ressam kimin resmini sildi?” ve kişi/nesne karşıtları. Beklenen özne ressam/yazar; açık sahip varsa memur, yoksa Belirtilmedi.
+Sabit şık kümesi [ressam, yazar, memur, Belirtilmedi], dört sola döndürme. Her anlamsal soru bloğunda doğru cevap A/B/C/D'de birer kez bulunur. 24 permütasyon taraması veya yeni C-kimliği ekseni yoktur.
+Diziliş ve döndürmeler bağımsız aile değildir. Sözcük değişimi token, aralık, uzunluk ve morfolojiyi; sahiplik karşıtı tamlayan, nesne çekimi ve özne sorusunu değiştirir. Bunlar kontrollü metin karşıtları olarak raporlanır.
+
+5. Olay–alan sınırı ve açık yokluk
+Tam kamu girdisi:
+[C1] Öğrencinin kitabını doktor okudu.
+[C2] Doktorun bardağını öğrenci aldı.
+[C3] Matrisin hedef cümlesi.
+İlk iki olay sabittir. Ayrı fiil/nesneler bu küçük tanıda eşleme belirsizliğini azaltır; zor olay eşlemesi başarımı iddiası yoktur.
+Donmuş P132 çözücü üç olay üzerinden önce soru/olay/alanı hesaplar. Üretecin C3 bilgisi eşleyiciye verilmez. P133 valid_source sağlanırsa SF görünümü hesaplanan olayı tutar; ham C kimliği ve yerel karakter aralıkları korunur. Kaynak veya eşleşme doğrulanamazsa eski tam-bağlam geri dönüşü korunur; örnek atılmaz, olay zorlanmaz.
+Özne VAR iken aynı olayın sahibi açıkça belirtilmemiş olabilir. Sahip-yok kanıtı özne sorusunda da silinmez. EXPLICIT_ABSENCE, ANALYSIS_UNKNOWN ve çoklu G0 kimliği birbirine çevrilmez. D yalnız tanıdır; cevabı modele yazılmaz, şıklar maskelenmez. Henüz yeni native kanıt çıkarılmadı.
+
+6. Regresyon ve gelecek çalışma bütçesi
+Eski 288 soru aynen korunur: 160 stres + 128 kontrol, 36 aile; sahip-var 72, sahip-yok 72, özne 144. Kimlik/sıra secim-listesi.json içindedir. Yeni 128 ile eski 288 ayrı raporlanır; tek bir bağımsız başarı yüzdesi üretilmez.
+Özel izleme: dört SF hatası, T'nin dokuz sahip-var kaybı, S'nin assessment:F028:present:A:owner kaybı, tüm sahip-yok örnekleri ve belirsiz eşleşmeler. Arşiv N sonuçları yalnız eski 288'de ikincil karşılaştırmadır; yeni N girdi kolu yoktur.
+İleride çalıştırılırsa: 128×3=384 tanı + 288×3=864 regresyon = 1.248 ana çağrı. Başta/sonda aynı 16 DEV sorusu ×3 = 96 sentinel çağrısı (48 çift). Kesin toplam 1.344. Eğitim, yeni checkpoint ve otomatik tekrar 0. Şimdi yapılan model çağrısı 0.
+
+7. Dolgu ve son seçenek okuması
+P133-R1 sözleşmesi: [1,512], sağ dolgu, pad 151643, gerçek aktif token maskesi (aktif EOS korunur), position_ids=(mask.cumsum−1).clamp_min(0), son aktif konum. BF16 taban/FP32 N LoRA, eval/inference_mode, SDPA, TF32 kapalı, CPU 4/inter-op 2. Paket sürümleri protocol.json içindedir.
+Etiketler baştaki boşlukla “ A”, “ B”, “ C”, “ D”; ID [362,425,356,422]. İlk geçersiz P133 denemesindeki [32,33,34,35] hatasına karşı tokenizer/manifeste ek olarak gerçek readout buffer ayrı doğrulanır.
+Sıra: başlangıç sentinelleri; önce 288 regresyon; sonra aktör, nesne, sahiplik, diziliş, rol, döndürme sırasında 128 tanı; bitiş sentinelleri. Her kayıtta SF,K,U. SF'nin 288 arşiv çıktısı ve 48 başlangıç/bitiş çifti cevap/logit/olasılık/şekil bakımından tam eşit olmalı. SF sentinelleri eski arşivle de karşılaştırılır.
+1.248 ana ve 48 farklı sentinel promptu model yüklenmeden ≤512 olmalı; her eşlenmiş K/U girdisinin uzunluğu aynı olmalı. Kesme, satır atma veya genişletme yoktur. Teknik sapmada kısmi kayıt korunur; başarı iddiası veya otomatik tekrar yapılmaz.
+
+8. Ayrı ölçümler ve karar
+K−SF, U−SF, K−U için düzelen/bozulan/değişmeyen kimlikler, cevap metni/harfi, dört logit/olasılık ve doğru-cevap marjları raporlanır. Özne/sahip-var için Belirtilmedi'ye karşı marj ayrıca izlenir; olasılık kalibre güven sayılmaz.
+Her kol içinde tek-faktör eşleri: yazar−ressam, tahta−resim, sahip-var−yok. Diğer faktörler, rol, diziliş ve döndürme sabitlenir. Sahip sorusunun var/yok karşıtı doğru cevabı değiştirir; aynı harfte kalmak tek başına başarı değildir.
+Özne/sahip-yok sözlüksel etkileşimi: [yazar-resim doğruluğu − ressam-resim doğruluğu] − [yazar-tahta doğruluğu − ressam-tahta doğruluğu]. Sahip-var özne diliminde de hesaplanır. Bu farkların K−SF/K−U değişimi yönerge×sözcük birleşimini ölçer. Ayrıca her kişi/nesne/rol için yönerge kazancının sahip-yok ile sahip-var arasındaki farkı çıkarılır. Hücre sayıları, dizilişler ve döndürmeler görünür kalır.
+Regresyonda eşli aile bootstrap (10.000, seed 13420261125; stres/kontrol × eski/yeni kaynak tabakaları) yalnız görülmüş aile değişkenliğidir. Tanının 128 tekrarına bağımsız Bernoulli güven aralığı/p-değeri uygulanmaz.
+Geniş regresyona adaylık sinyali: teknik kontroller geçer; K eski dört hatadan en az birini düzeltir; SF'nin doğru bildiği 284 regresyon sorusunu bozmaz; yeni tanıda iki sahip kategorisinde SF'ye göre yeni hata üretmez. Yeni özne kayıpları da açıkça gösterilir. Bu üretime kabul veya %90 kotası değildir.
+Kapsam hipotezine destek için ayrıca K, önceden belirlenen 32 özne/sahip-yok tanı kaydında U'dan iyi olmalıdır; hücreler ve eski dört sonuç birlikte sunulur. U eşit/iyiyse düzelme rol kapsamına mal edilmez. U otomatik aday olmaz; çıktıdan sonra metin seçilmez.
+
+9. Sonraki hazırlık ve yol haritası
+İstenirse ayrı klasörde veri/çalıştırma paketi hazırlanır. Kanıtlar donmuş adaylardan türetilir; doğrulanmış önbellek kullanılır, eksik native sorgular önceden listelenir. Bu planda native çalıştırılmadı. Gerçek yeni 128 promptun eşleme/aralık/uzunluk kontrolü henüz yapılmış sayılmaz.
+Hazırlıkta kamu girdi–referans ayrımı, sekiz hücre dengesi, tek-faktör eşleri, harfler, rol/olay/alan, belirsiz kaynak geri dönüşü, başlık dışı gövde eşitliği, readout/maske/arşiv sözleşmeleri doğrulanır. READY girdileri değişmez olmalı; çalışma sırasında yazılan preflight sonucu değişmez girdi hash'i olarak kilitlenmemeli.
+P129/P131 eğitim-DEV/P132/P133 ile bağlam/soru/hedef cümle/prompt örtüşmesi ölçülür. Örtüşenler etiketlenir; bağımsız başarı sayılmaz. Buradaki örnekler bilinen hatadan türetilmiş ajan taslağıdır; kapalı TEST açılmaz.
+Paket kontrolünden sonra ayrıca istenirse yalnız 1.344 çağrılık pilot çalıştırılır. Yararlı aday dondurulursa ayrı aşamada P132'nin 768 görülmüş sorusunda regresyon; ardından tasarımda kullanılmamış, örtüşmesi denetlenmiş yeni ailelerde bağımsız doğrulama gelir. Bunlar bu bütçede değildir ve otomatik başlamaz. Eğitim ayrı istek/protokol konusudur.
+
+10. Bu planın gerçekleşmiş kontrolleri
+P21 kilidindeki 166 dosya ve 390 dış kaynak pini başta/sonda doğrulanır. P133-R1 geçerli çağrı sayısı 1.600; ilk geçersiz deneme dahil tarihsel P133 sayısı 1.681 olarak kalır.
+CPU tokenizer ile mevcut 288 ana +16 sentinel SF girdisinin arşiv tokenları, üç başlıkta gövde eşitliği, K/U tam girdi uzunluğu ve 512 sınırı denetlendi. Başlıklar SF=43, K=U=54 token; mevcut örneklerde K/U, SF'den 11 token uzun. Yeni matrisin henüz üretilmemiş promptları kontrol edilmiş sayılmaz.
+128 faktör/rol/diziliş/rotasyon tanımı, 64/32/32 kategori dengesi, A/B/C/D başına 32 doğru harf, 416 ana soru ve 1.344 gelecek çağrı aritmetiği doğrulandı. Çalışan veri seti/model çalıştırıcısı yoktur.
+
+Sekiz tasarım hücresi (her biri 16 planlı kayıt):
+ressam × resim × present: Sildi ressam memurun resmini. / Ressam sildi memurun resmini. | özne=ressam, sahip=memur
+ressam × resim × absent: Sildi ressam resmi. / Ressam sildi resmi. | özne=ressam, sahip=Belirtilmedi
+ressam × tahta × present: Sildi ressam memurun tahtasını. / Ressam sildi memurun tahtasını. | özne=ressam, sahip=memur
+ressam × tahta × absent: Sildi ressam tahtayı. / Ressam sildi tahtayı. | özne=ressam, sahip=Belirtilmedi
+yazar × resim × present: Sildi yazar memurun resmini. / Yazar sildi memurun resmini. | özne=yazar, sahip=memur
+yazar × resim × absent: Sildi yazar resmi. / Yazar sildi resmi. | özne=yazar, sahip=Belirtilmedi
+yazar × tahta × present: Sildi yazar memurun tahtasını. / Yazar sildi memurun tahtasını. | özne=yazar, sahip=memur
+yazar × tahta × absent: Sildi yazar tahtayı. / Yazar sildi tahtayı. | özne=yazar, sahip=Belirtilmedi

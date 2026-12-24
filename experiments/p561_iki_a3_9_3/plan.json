@@ -1,0 +1,164 @@
+{
+  "phase": "P561",
+  "source_phase": "P560",
+  "source_preparation": "3f7ef4622d4f18f34374518c9faf6adaac2e6ae30b84463a729b8202f53c5bba",
+  "a1_contract_id": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "scope": "P561_A3_AB_9_3_ONLY",
+  "a3": {
+    "arms": {
+      "A": {
+        "features": "P21 split",
+        "dimensions": 1048576
+      },
+      "B": {
+        "features": "P21 split plus four bounded contextual interactions",
+        "families": [
+          "VN_MA_NUMBER_PL_POSS",
+          "POSS_vs_CASE_ACC",
+          "PART_DIK_NOUN_vs_ADJ",
+          "PASSIVE_TAM_FUT_vs_PART_FUT"
+        ],
+        "columns": "fixed schema in OZELLIKLER.md, joint indicators only, context channel, zero for unmatched, no vocabulary learned on held data",
+        "extra_dimensions": 52,
+        "dimensions": 1048628,
+        "block_widths": [
+          15,
+          12,
+          10,
+          15
+        ]
+      }
+    },
+    "inputs": [
+      "words",
+      "index",
+      "keys"
+    ],
+    "outputs": [
+      "total",
+      "local",
+      "context"
+    ],
+    "forbidden": [
+      "gold_or_good_in_features",
+      "address",
+      "document",
+      "split_or_control_flag",
+      "selected_neighbor_parse",
+      "reference_links",
+      "full_search_flag",
+      "P185_decision",
+      "previous_model_weights"
+    ],
+    "natural_examples": 174247,
+    "natural_rows": 787621,
+    "helper_examples": 576,
+    "helper_rows": 1494,
+    "validation_examples": 10247,
+    "validation_rows": 44790,
+    "optimizer": "L-BFGS-B",
+    "init": "zeros_float64",
+    "objective": "mean_natural_CE + 0.02*mean_helper_CE + 1e-6*dot(w,w)",
+    "paired": 0,
+    "maxiter": 250,
+    "maxfun": 500,
+    "ftol": 1e-09,
+    "gtol": 1e-05,
+    "maxcor": 10,
+    "export_dtype": "float32",
+    "threads": 1,
+    "sequential": true,
+    "context_ce": 0.02,
+    "l2": 1e-06
+  },
+  "stop": {
+    "mode": "9/3_proposed",
+    "unit": "accepted_optimizer_iteration",
+    "validate_every": 5,
+    "validate_last_once": true,
+    "warm_start_validation": false,
+    "metric": "mean_over_documents_of_mean_natural_NLL",
+    "min_delta": 0.0001,
+    "min_delta_inclusive": true,
+    "patience": 9,
+    "joker_patience": 3,
+    "joker_conditions": [
+      "train_CE lower than previous evaluation",
+      "macro_val_NLL up by at least 0.0001 from previous evaluation",
+      "macro_val_NLL >= best + max(0.001,0.01*best)",
+      "at least 9 of 17 documents worse than at best by at least 0.0001"
+    ],
+    "new_best": "save atomic best and reset both",
+    "no_improvement": "increment normal, increment joker if all conditions else reset joker",
+    "priority": [
+      "invalid_numeric_or_contract",
+      "new_best",
+      "joker",
+      "normal",
+      "optimizer_exit_or_budget"
+    ],
+    "restore": "best meaningful validated float32 weights, replay NLL before any gate fit",
+    "failure": "no gate or promotion on invalid run",
+    "metric_weights": "float32 archived copy",
+    "include_stop_in_gradients": false
+  },
+  "roles": {
+    "a3_fit": {
+      "a3_examples": 174247,
+      "a3_train_or_stop_rows": 787621,
+      "a2_known_prepool": 0,
+      "a2_outside": 0,
+      "documents": 203
+    },
+    "a3_stop": {
+      "a3_examples": 10247,
+      "a3_train_or_stop_rows": 44790,
+      "a2_known_prepool": 0,
+      "a2_outside": 0,
+      "documents": 17
+    },
+    "a2_fit": {
+      "a3_examples": 4181,
+      "a3_train_or_stop_rows": 0,
+      "a2_known_prepool": 6165,
+      "a2_outside": 9,
+      "documents": 17
+    },
+    "a2_threshold": {
+      "a3_examples": 4626,
+      "a3_train_or_stop_rows": 0,
+      "a2_known_prepool": 7024,
+      "a2_outside": 32,
+      "documents": 17
+    },
+    "assessment": {
+      "a3_examples": 3347,
+      "a3_train_or_stop_rows": 0,
+      "a2_known_prepool": 4989,
+      "a2_outside": 6,
+      "documents": 17
+    }
+  },
+  "evaluation": "exact canonical choice and NLL on 3347 screened assessment examples, full historical 7053 reported separately",
+  "bootstrap": {
+    "unit": "document",
+    "replicates": 2000,
+    "seed": 560,
+    "interval_percentiles": [
+      2.5,
+      97.5
+    ]
+  },
+  "gate_training": false,
+  "calibration_authorized": false,
+  "calibration_applied": false,
+  "gate_applied": false,
+  "threshold_search": false,
+  "production_changed": false,
+  "labels_changed": false,
+  "applied": false,
+  "bpe_applied": false,
+  "sealed_test_used": false,
+  "independent_result": false,
+  "automatic_selection": false
+}

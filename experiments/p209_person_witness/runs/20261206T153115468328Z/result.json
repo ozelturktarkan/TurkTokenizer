@@ -1,0 +1,253 @@
+{
+  "metrics": {
+    "P208": {
+      "NOUN": 208,
+      "NOUN/abstain": 205,
+      "PROPN": 105,
+      "PROPN/abstain": 101,
+      "NOUN/PROPN": 3,
+      "multiple": 5,
+      "multiple_with_reference": 3,
+      "single_wrong": 1,
+      "PROPN/PROPN": 4,
+      "single_correct": 1,
+      "one_physical_proper_correct": 1
+    },
+    "same_sentence": {
+      "NOUN": 208,
+      "NOUN/abstain": 208,
+      "PROPN": 105,
+      "PROPN/abstain": 103,
+      "PROPN/PROPN": 2,
+      "multiple": 1,
+      "multiple_with_reference": 1,
+      "single_correct": 1,
+      "one_physical_proper_correct": 1
+    },
+    "other_document": {
+      "NOUN": 208,
+      "NOUN/abstain": 208,
+      "PROPN": 105,
+      "PROPN/abstain": 103,
+      "PROPN/PROPN": 2,
+      "multiple": 2,
+      "multiple_with_reference": 2
+    },
+    "P209": {
+      "NOUN": 208,
+      "NOUN/abstain": 208,
+      "PROPN": 105,
+      "PROPN/abstain": 101,
+      "PROPN/PROPN": 4,
+      "multiple": 3,
+      "multiple_with_reference": 3,
+      "single_correct": 1,
+      "one_physical_proper_correct": 1
+    },
+    "including_unassigned": {
+      "NOUN": 208,
+      "NOUN/abstain": 208,
+      "PROPN": 105,
+      "PROPN/abstain": 101,
+      "PROPN/PROPN": 4,
+      "multiple": 3,
+      "multiple_with_reference": 3,
+      "single_correct": 1,
+      "one_physical_proper_correct": 1
+    },
+    "combined_before": {
+      "NOUN": 208,
+      "NOUN/abstain": 203,
+      "PROPN": 105,
+      "PROPN/abstain": 100,
+      "NOUN/PROPN": 3,
+      "multiple": 6,
+      "multiple_with_reference": 4,
+      "single_wrong": 1,
+      "PROPN/PROPN": 5,
+      "single_correct": 2,
+      "one_physical_proper_correct": 1,
+      "NOUN/conflict": 1,
+      "NOUN/NOUN": 1
+    },
+    "combined_after": {
+      "NOUN": 208,
+      "NOUN/abstain": 206,
+      "PROPN": 105,
+      "PROPN/abstain": 100,
+      "PROPN/PROPN": 5,
+      "multiple": 4,
+      "multiple_with_reference": 4,
+      "single_correct": 2,
+      "one_physical_proper_correct": 1,
+      "NOUN/conflict": 1,
+      "NOUN/NOUN": 1
+    }
+  },
+  "checks": {
+    "controls": 306,
+    "controls_preserved": 306,
+    "false_before": 3,
+    "false_abstained": 3,
+    "correct_before": 4,
+    "correct_retained": 4
+  },
+  "focus": [
+    {
+      "document": "2.1",
+      "sentence": "2.1.810",
+      "target": "grupları",
+      "anchor": "Yerel",
+      "tag": "NOUN",
+      "stance": "abstain",
+      "supplemental": "abstain",
+      "paths": 0,
+      "reference_present": false,
+      "evidence": {
+        "local": [],
+        "other_document": [],
+        "no_document_id": []
+      }
+    },
+    {
+      "document": "2.1",
+      "sentence": "2.1.3295",
+      "target": "aralıkta",
+      "anchor": "Hedef",
+      "tag": "NOUN",
+      "stance": "abstain",
+      "supplemental": "abstain",
+      "paths": 0,
+      "reference_present": false,
+      "evidence": {
+        "local": [],
+        "other_document": [],
+        "no_document_id": []
+      }
+    },
+    {
+      "document": "3.33",
+      "sentence": "3.33.7",
+      "target": "gruplarını",
+      "anchor": "Türk",
+      "tag": "NOUN",
+      "stance": "abstain",
+      "supplemental": "abstain",
+      "paths": 0,
+      "reference_present": false,
+      "evidence": {
+        "local": [],
+        "other_document": [],
+        "no_document_id": []
+      }
+    },
+    {
+      "document": "3.40",
+      "sentence": "3.40.41",
+      "target": "belgenin",
+      "anchor": "Murat",
+      "tag": "PROPN",
+      "stance": "PROPN",
+      "supplemental": "PROPN",
+      "paths": 2,
+      "reference_present": true,
+      "evidence": {
+        "local": [],
+        "other_document": [
+          {
+            "corpus": "IMST",
+            "document": "20710000",
+            "group": "IMST:20710000",
+            "sentence": "20710000_25",
+            "role": "öğretmen",
+            "phrase": "Öğretmen Murat Karamutlu"
+          }
+        ],
+        "no_document_id": []
+      }
+    },
+    {
+      "document": "3.101",
+      "sentence": "3.101.16",
+      "target": "terimi",
+      "anchor": "Fatih",
+      "tag": "PROPN",
+      "stance": "PROPN",
+      "supplemental": "PROPN",
+      "paths": 2,
+      "reference_present": true,
+      "evidence": {
+        "local": [],
+        "other_document": [
+          {
+            "corpus": "trmor",
+            "document": "3.131",
+            "group": "trmor:3.131",
+            "sentence": "3.131.1",
+            "role": "yönetmen",
+            "phrase": "Yönetmeni Fatih Altaylı"
+          }
+        ],
+        "no_document_id": [
+          {
+            "corpus": "BOUN",
+            "document": null,
+            "group": "BOUN:*",
+            "sentence": "news_1249",
+            "role": "ekonomist",
+            "phrase": "Ekonomisti Fatih Birol"
+          }
+        ]
+      }
+    },
+    {
+      "document": "3.108",
+      "sentence": "3.108.27",
+      "target": "kalenin",
+      "anchor": "Tarık",
+      "tag": "PROPN",
+      "stance": "PROPN",
+      "supplemental": "PROPN",
+      "paths": 2,
+      "reference_present": true,
+      "evidence": {
+        "local": [
+          {
+            "role": "Albay",
+            "phrase": "Albay Tarık kalenin"
+          }
+        ],
+        "other_document": [],
+        "no_document_id": []
+      }
+    },
+    {
+      "document": "3.108",
+      "sentence": "3.108.41",
+      "target": "kaleye",
+      "anchor": "Tarık",
+      "tag": "PROPN",
+      "stance": "PROPN",
+      "supplemental": "PROPN",
+      "paths": 1,
+      "reference_present": true,
+      "evidence": {
+        "local": [
+          {
+            "role": "Albay",
+            "phrase": "Albay Tarık kaleye"
+          }
+        ],
+        "other_document": [],
+        "no_document_id": []
+      }
+    }
+  ],
+  "passed": true,
+  "archive": "20261206T151537566978Z",
+  "baseline": {
+    "a1": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+    "a3": "P181C:P21:66f32acc629b41b43dbc90b20c92fa09c587fcff06f368c90c9bbebe6173112b:90af1a6da18ec6e570263106f5c5e0d17b7d6bbbd2474511266991d1c76f71c6:294cac0e56c43242fbd0f9faf446f0a87a74d5300ac05a12d2fe540cd6649e81:0fbc653fe42f2689968f9694a69ed149caca489f18bd375d2351c61f749b9ae8:ce380cab054137985c3ec75ba67c2cf0d253d1c162379ee057ce1c12ec7d79b8:540ec3b4348f9fceaeb3e1f7f738ac2974da6d9527da5f017edefa4b77427f41:isaret",
+    "gate": "P185:68e221038b5d1375b4b2670d79c2df849fe80a632a2a53e0f7685546869f76ea:P184:09fcd83d85a181643c27c6c306255d66dd1e88560d93d842b28789e6a20490ee"
+  }
+}

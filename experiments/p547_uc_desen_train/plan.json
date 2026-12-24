@@ -1,0 +1,86 @@
+{
+  "phase": "P547",
+  "source_run": "20261223T042144430688Z",
+  "train_run": "20261223T013539949913Z",
+  "models": {
+    "a1": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+    "a3": "P181C:P21:66f32acc629b41b43dbc90b20c92fa09c587fcff06f368c90c9bbebe6173112b:90af1a6da18ec6e570263106f5c5e0d17b7d6bbbd2474511266991d1c76f71c6:294cac0e56c43242fbd0f9faf446f0a87a74d5300ac05a12d2fe540cd6649e81:0fbc653fe42f2689968f9694a69ed149caca489f18bd375d2351c61f749b9ae8:ce380cab054137985c3ec75ba67c2cf0d253d1c162379ee057ce1c12ec7d79b8:540ec3b4348f9fceaeb3e1f7f738ac2974da6d9527da5f017edefa4b77427f41:isaret",
+    "a2": "P185:68e221038b5d1375b4b2670d79c2df849fe80a632a2a53e0f7685546869f76ea:P184:09fcd83d85a181643c27c6c306255d66dd1e88560d93d842b28789e6a20490ee"
+  },
+  "train": {
+    "sentences": 27512,
+    "counts": {
+      "uygun": 295907,
+      "sözcük dışı": 60996,
+      "aday yok": 5190,
+      "eşlenmedi": 2291,
+      "kontrol": 55,
+      "sınır": 59
+    },
+    "cache": {
+      "parent": 66417,
+      "delta": 6061,
+      "replaced": 5331
+    },
+    "flags": [
+      "madan_bicimi",
+      "maksizin_bicimi",
+      "ca_bicimi",
+      "ad_cekimi",
+      "dis_hal_yok",
+      "ad_cogul_kanitli",
+      "olumsuzluk_hedef_fiilde",
+      "genis_zaman_govdesi",
+      "gelecek_sifat_fiili",
+      "ayni_tabanli_karsit_cift",
+      "ilk_oge",
+      "ikinci_oge"
+    ],
+    "fields": [
+      "surface",
+      "conditional",
+      "length",
+      "varied",
+      "key_sha256"
+    ],
+    "model_scored": false
+  },
+  "panels": {
+    "DEV": {
+      "n": 412,
+      "protect": 390
+    },
+    "P225": {
+      "n": 103,
+      "protect": 99
+    }
+  },
+  "n": 515,
+  "protected": 489,
+  "near": 25,
+  "missing": 15,
+  "rules": {
+    "head": "Sıfat-fiil ve sağ ad başı",
+    "quality": "Değerlendirme yüklemi",
+    "voice": "Etkin kök ve edilgen çatı"
+  },
+  "diagnostics": [
+    "DEV/3.194.32/124:135",
+    "DEV/3.124.41/181:193",
+    "P225/tr-guide:00000691:S038/24:29"
+  ],
+  "baseline": "P185 A3",
+  "selection": "P546 fixed three comparisons only",
+  "new_root": "lemma outside all 515 candidate lists",
+  "development_only": true,
+  "applied": false,
+  "training_applied": false,
+  "calibration_applied": false,
+  "production_changed": false,
+  "threshold_search": false,
+  "labels_changed": false,
+  "sealed_test_used": false,
+  "independent_result": false,
+  "gate_applied": false,
+  "bpe_applied": false
+}

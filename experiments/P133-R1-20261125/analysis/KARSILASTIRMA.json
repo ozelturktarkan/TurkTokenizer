@@ -1,0 +1,4470 @@
+{
+  "cohorts": {
+    "stress": {
+      "n": 160,
+      "counts": {
+        "N": {
+          "n": 160,
+          "correct": 123,
+          "wrong": 37,
+          "abstain": 0
+        },
+        "T": {
+          "n": 160,
+          "correct": 127,
+          "wrong": 33,
+          "abstain": 0
+        },
+        "F": {
+          "n": 160,
+          "correct": 136,
+          "wrong": 24,
+          "abstain": 0
+        },
+        "S": {
+          "n": 160,
+          "correct": 156,
+          "wrong": 4,
+          "abstain": 0
+        },
+        "SF": {
+          "n": 160,
+          "correct": 156,
+          "wrong": 4,
+          "abstain": 0
+        },
+        "D": {
+          "n": 160,
+          "correct": 154,
+          "wrong": 0,
+          "abstain": 6
+        }
+      },
+      "effects": {
+        "F-T": 0.05625,
+        "SF-S": 0.0,
+        "S-T": 0.18125,
+        "SF-F": 0.125,
+        "field_main": 0.028125,
+        "removal_main": 0.153125,
+        "interaction": -0.05625
+      },
+      "paired": {
+        "T-N": {
+          "fixed": [
+            "new_assessment:F007:absent:B:owner",
+            "new_assessment:F010:present:A:subject",
+            "new_assessment:F011:absent:B:owner",
+            "new_assessment:F015:present:B:subject",
+            "new_assessment:F015:absent:A:subject",
+            "new_assessment:F015:absent:B:owner",
+            "new_assessment:F018:absent:A:owner",
+            "new_assessment:F026:present:B:subject",
+            "new_assessment:F031:absent:A:owner",
+            "assessment:F024:absent:A:subject"
+          ],
+          "broken": [
+            "new_assessment:F010:present:A:owner",
+            "new_assessment:F010:present:B:owner",
+            "new_assessment:F016:absent:B:subject",
+            "assessment:F007:present:A:owner",
+            "assessment:F009:present:B:subject",
+            "assessment:F052:absent:A:subject"
+          ],
+          "changed_wrong": [
+            "new_assessment:F018:absent:A:subject",
+            "new_assessment:F018:absent:B:subject"
+          ]
+        },
+        "F-N": {
+          "fixed": [
+            "new_assessment:F003:absent:A:owner",
+            "new_assessment:F007:present:B:owner",
+            "new_assessment:F010:present:A:subject",
+            "new_assessment:F011:absent:B:owner",
+            "new_assessment:F014:absent:B:owner",
+            "new_assessment:F015:present:B:subject",
+            "new_assessment:F015:absent:A:subject",
+            "new_assessment:F025:absent:B:owner",
+            "new_assessment:F026:present:B:owner",
+            "new_assessment:F026:present:B:subject",
+            "new_assessment:F031:absent:A:owner",
+            "assessment:F017:present:A:owner",
+            "assessment:F024:present:B:subject",
+            "assessment:F024:absent:A:subject",
+            "assessment:F024:absent:B:subject",
+            "assessment:F025:present:A:subject"
+          ],
+          "broken": [
+            "assessment:F009:present:B:subject",
+            "assessment:F029:absent:A:owner",
+            "assessment:F041:absent:A:owner"
+          ],
+          "changed_wrong": [
+            "new_assessment:F018:absent:B:subject"
+          ]
+        },
+        "S-N": {
+          "fixed": [
+            "new_assessment:F003:absent:A:owner",
+            "new_assessment:F007:present:B:owner",
+            "new_assessment:F007:absent:B:owner",
+            "new_assessment:F010:present:A:subject",
+            "new_assessment:F011:present:A:owner",
+            "new_assessment:F011:absent:A:owner",
+            "new_assessment:F011:absent:B:owner",
+            "new_assessment:F014:present:A:owner",
+            "new_assessment:F014:present:B:owner",
+            "new_assessment:F014:absent:A:owner",
+            "new_assessment:F014:absent:B:owner",
+            "new_assessment:F015:present:B:subject",
+            "new_assessment:F015:absent:A:owner",
+            "new_assessment:F015:absent:A:subject",
+            "new_assessment:F015:absent:B:owner",
+            "new_assessment:F018:present:B:subject",
+            "new_assessment:F018:absent:A:owner",
+            "new_assessment:F018:absent:B:owner",
+            "new_assessment:F025:absent:B:owner",
+            "new_assessment:F026:present:B:owner",
+            "new_assessment:F026:present:B:subject",
+            "new_assessment:F031:absent:A:owner",
+            "new_assessment:F031:absent:B:owner",
+            "assessment:F017:present:A:owner",
+            "assessment:F024:present:B:subject",
+            "assessment:F024:absent:A:subject",
+            "assessment:F024:absent:B:subject",
+            "assessment:F025:present:A:subject",
+            "assessment:F029:present:A:subject",
+            "assessment:F029:present:B:subject",
+            "assessment:F040:absent:A:subject",
+            "assessment:F041:present:A:subject",
+            "assessment:F041:absent:A:subject"
+          ],
+          "broken": [],
+          "changed_wrong": [
+            "new_assessment:F018:absent:A:subject",
+            "assessment:F029:absent:A:subject",
+            "assessment:F029:absent:B:subject"
+          ]
+        },
+        "SF-N": {
+          "fixed": [
+            "new_assessment:F003:absent:A:owner",
+            "new_assessment:F007:present:B:owner",
+            "new_assessment:F007:absent:B:owner",
+            "new_assessment:F010:present:A:subject",
+            "new_assessment:F011:present:A:owner",
+            "new_assessment:F011:absent:A:owner",
+            "new_assessment:F011:absent:B:owner",
+            "new_assessment:F014:present:A:owner",
+            "new_assessment:F014:present:B:owner",
+            "new_assessment:F014:absent:A:owner",
+            "new_assessment:F014:absent:B:owner",
+            "new_assessment:F015:present:B:subject",
+            "new_assessment:F015:absent:A:owner",
+            "new_assessment:F015:absent:A:subject",
+            "new_assessment:F015:absent:B:owner",
+            "new_assessment:F018:present:B:subject",
+            "new_assessment:F018:absent:A:owner",
+            "new_assessment:F018:absent:B:owner",
+            "new_assessment:F025:absent:B:owner",
+            "new_assessment:F026:present:B:owner",
+            "new_assessment:F026:present:B:subject",
+            "new_assessment:F031:absent:A:owner",
+            "new_assessment:F031:absent:B:owner",
+            "assessment:F017:present:A:owner",
+            "assessment:F024:present:B:subject",
+            "assessment:F024:absent:A:subject",
+            "assessment:F024:absent:B:subject",
+            "assessment:F025:present:A:subject",
+            "assessment:F029:present:A:subject",
+            "assessment:F029:present:B:subject",
+            "assessment:F040:absent:A:subject",
+            "assessment:F041:present:A:subject",
+            "assessment:F041:absent:A:subject"
+          ],
+          "broken": [],
+          "changed_wrong": [
+            "new_assessment:F018:absent:A:subject",
+            "assessment:F029:absent:A:subject",
+            "assessment:F029:absent:B:subject"
+          ]
+        },
+        "F-T": {
+          "fixed": [
+            "new_assessment:F003:absent:A:owner",
+            "new_assessment:F007:present:B:owner",
+            "new_assessment:F010:present:A:owner",
+            "new_assessment:F010:present:B:owner",
+            "new_assessment:F014:absent:B:owner",
+            "new_assessment:F016:absent:B:subject",
+            "new_assessment:F025:absent:B:owner",
+            "new_assessment:F026:present:B:owner",
+            "assessment:F007:present:A:owner",
+            "assessment:F017:present:A:owner",
+            "assessment:F024:present:B:subject",
+            "assessment:F024:absent:B:subject",
+            "assessment:F025:present:A:subject",
+            "assessment:F052:absent:A:subject"
+          ],
+          "broken": [
+            "new_assessment:F007:absent:B:owner",
+            "new_assessment:F015:absent:B:owner",
+            "new_assessment:F018:absent:A:owner",
+            "assessment:F029:absent:A:owner",
+            "assessment:F041:absent:A:owner"
+          ],
+          "changed_wrong": [
+            "new_assessment:F018:absent:A:subject"
+          ]
+        },
+        "SF-S": {
+          "fixed": [],
+          "broken": [],
+          "changed_wrong": []
+        },
+        "S-T": {
+          "fixed": [
+            "new_assessment:F003:absent:A:owner",
+            "new_assessment:F007:present:B:owner",
+            "new_assessment:F010:present:A:owner",
+            "new_assessment:F010:present:B:owner",
+            "new_assessment:F011:present:A:owner",
+            "new_assessment:F011:absent:A:owner",
+            "new_assessment:F014:present:A:owner",
+            "new_assessment:F014:present:B:owner",
+            "new_assessment:F014:absent:A:owner",
+            "new_assessment:F014:absent:B:owner",
+            "new_assessment:F015:absent:A:owner",
+            "new_assessment:F016:absent:B:subject",
+            "new_assessment:F018:present:B:subject",
+            "new_assessment:F018:absent:B:owner",
+            "new_assessment:F025:absent:B:owner",
+            "new_assessment:F026:present:B:owner",
+            "new_assessment:F031:absent:B:owner",
+            "assessment:F007:present:A:owner",
+            "assessment:F009:present:B:subject",
+            "assessment:F017:present:A:owner",
+            "assessment:F024:present:B:subject",
+            "assessment:F024:absent:B:subject",
+            "assessment:F025:present:A:subject",
+            "assessment:F029:present:A:subject",
+            "assessment:F029:present:B:subject",
+            "assessment:F040:absent:A:subject",
+            "assessment:F041:present:A:subject",
+            "assessment:F041:absent:A:subject",
+            "assessment:F052:absent:A:subject"
+          ],
+          "broken": [],
+          "changed_wrong": [
+            "new_assessment:F018:absent:B:subject",
+            "assessment:F029:absent:A:subject",
+            "assessment:F029:absent:B:subject"
+          ]
+        },
+        "SF-F": {
+          "fixed": [
+            "new_assessment:F007:absent:B:owner",
+            "new_assessment:F011:present:A:owner",
+            "new_assessment:F011:absent:A:owner",
+            "new_assessment:F014:present:A:owner",
+            "new_assessment:F014:present:B:owner",
+            "new_assessment:F014:absent:A:owner",
+            "new_assessment:F015:absent:A:owner",
+            "new_assessment:F015:absent:B:owner",
+            "new_assessment:F018:present:B:subject",
+            "new_assessment:F018:absent:A:owner",
+            "new_assessment:F018:absent:B:owner",
+            "new_assessment:F031:absent:B:owner",
+            "assessment:F009:present:B:subject",
+            "assessment:F029:present:A:subject",
+            "assessment:F029:present:B:subject",
+            "assessment:F029:absent:A:owner",
+            "assessment:F040:absent:A:subject",
+            "assessment:F041:present:A:subject",
+            "assessment:F041:absent:A:owner",
+            "assessment:F041:absent:A:subject"
+          ],
+          "broken": [],
+          "changed_wrong": [
+            "new_assessment:F018:absent:A:subject",
+            "new_assessment:F018:absent:B:subject",
+            "assessment:F029:absent:A:subject",
+            "assessment:F029:absent:B:subject"
+          ]
+        },
+        "SF-T": {
+          "fixed": [
+            "new_assessment:F003:absent:A:owner",
+            "new_assessment:F007:present:B:owner",
+            "new_assessment:F010:present:A:owner",
+            "new_assessment:F010:present:B:owner",
+            "new_assessment:F011:present:A:owner",
+            "new_assessment:F011:absent:A:owner",
+            "new_assessment:F014:present:A:owner",
+            "new_assessment:F014:present:B:owner",
+            "new_assessment:F014:absent:A:owner",
+            "new_assessment:F014:absent:B:owner",
+            "new_assessment:F015:absent:A:owner",
+            "new_assessment:F016:absent:B:subject",
+            "new_assessment:F018:present:B:subject",
+            "new_assessment:F018:absent:B:owner",
+            "new_assessment:F025:absent:B:owner",
+            "new_assessment:F026:present:B:owner",
+            "new_assessment:F031:absent:B:owner",
+            "assessment:F007:present:A:owner",
+            "assessment:F009:present:B:subject",
+            "assessment:F017:present:A:owner",
+            "assessment:F024:present:B:subject",
+            "assessment:F024:absent:B:subject",
+            "assessment:F025:present:A:subject",
+            "assessment:F029:present:A:subject",
+            "assessment:F029:present:B:subject",
+            "assessment:F040:absent:A:subject",
+            "assessment:F041:present:A:subject",
+            "assessment:F041:absent:A:subject",
+            "assessment:F052:absent:A:subject"
+          ],
+          "broken": [],
+          "changed_wrong": [
+            "new_assessment:F018:absent:B:subject",
+            "assessment:F029:absent:A:subject",
+            "assessment:F029:absent:B:subject"
+          ]
+        }
+      },
+      "categories": {
+        "owner_present": {
+          "n": 40,
+          "counts": {
+            "N": {
+              "n": 40,
+              "correct": 34,
+              "wrong": 6,
+              "abstain": 0
+            },
+            "T": {
+              "n": 40,
+              "correct": 31,
+              "wrong": 9,
+              "abstain": 0
+            },
+            "F": {
+              "n": 40,
+              "correct": 37,
+              "wrong": 3,
+              "abstain": 0
+            },
+            "S": {
+              "n": 40,
+              "correct": 40,
+              "wrong": 0,
+              "abstain": 0
+            },
+            "SF": {
+              "n": 40,
+              "correct": 40,
+              "wrong": 0,
+              "abstain": 0
+            },
+            "D": {
+              "n": 40,
+              "correct": 34,
+              "wrong": 0,
+              "abstain": 6
+            }
+          },
+          "effects": {
+            "F-T": 0.15,
+            "SF-S": 0.0,
+            "S-T": 0.225,
+            "SF-F": 0.075,
+            "field_main": 0.075,
+            "removal_main": 0.15,
+            "interaction": -0.15
+          },
+          "paired": {
+            "T-N": {
+              "fixed": [],
+              "broken": [
+                "new_assessment:F010:present:A:owner",
+                "new_assessment:F010:present:B:owner",
+                "assessment:F007:present:A:owner"
+              ],
+              "changed_wrong": []
+            },
+            "F-N": {
+              "fixed": [
+                "new_assessment:F007:present:B:owner",
+                "new_assessment:F026:present:B:owner",
+                "assessment:F017:present:A:owner"
+              ],
+              "broken": [],
+              "changed_wrong": []
+            },
+            "S-N": {
+              "fixed": [
+                "new_assessment:F007:present:B:owner",
+                "new_assessment:F011:present:A:owner",
+                "new_assessment:F014:present:A:owner",
+                "new_assessment:F014:present:B:owner",
+                "new_assessment:F026:present:B:owner",
+                "assessment:F017:present:A:owner"
+              ],
+              "broken": [],
+              "changed_wrong": []
+            },
+            "SF-N": {
+              "fixed": [
+                "new_assessment:F007:present:B:owner",
+                "new_assessment:F011:present:A:owner",
+                "new_assessment:F014:present:A:owner",
+                "new_assessment:F014:present:B:owner",
+                "new_assessment:F026:present:B:owner",
+                "assessment:F017:present:A:owner"
+              ],
+              "broken": [],
+              "changed_wrong": []
+            },
+            "F-T": {
+              "fixed": [
+                "new_assessment:F007:present:B:owner",
+                "new_assessment:F010:present:A:owner",
+                "new_assessment:F010:present:B:owner",
+                "new_assessment:F026:present:B:owner",
+                "assessment:F007:present:A:owner",
+                "assessment:F017:present:A:owner"
+              ],
+              "broken": [],
+              "changed_wrong": []
+            },
+            "SF-S": {
+              "fixed": [],
+              "broken": [],
+              "changed_wrong": []
+            },
+            "S-T": {
+              "fixed": [
+                "new_assessment:F007:present:B:owner",
+                "new_assessment:F010:present:A:owner",
+                "new_assessment:F010:present:B:owner",
+                "new_assessment:F011:present:A:owner",
+                "new_assessment:F014:present:A:owner",
+                "new_assessment:F014:present:B:owner",
+                "new_assessment:F026:present:B:owner",
+                "assessment:F007:present:A:owner",
+                "assessment:F017:present:A:owner"
+              ],
+              "broken": [],
+              "changed_wrong": []
+            },
+            "SF-F": {
+              "fixed": [
+                "new_assessment:F011:present:A:owner",
+                "new_assessment:F014:present:A:owner",
+                "new_assessment:F014:present:B:owner"
+              ],
+              "broken": [],
+              "changed_wrong": []
+            },
+            "SF-T": {
+              "fixed": [
+                "new_assessment:F007:present:B:owner",
+                "new_assessment:F010:present:A:owner",
+                "new_assessment:F010:present:B:owner",
+                "new_assessment:F011:present:A:owner",
+                "new_assessment:F014:present:A:owner",
+                "new_assessment:F014:present:B:owner",
+                "new_assessment:F026:present:B:owner",
+                "assessment:F007:present:A:owner",
+                "assessment:F017:present:A:owner"
+              ],
+              "broken": [],
+              "changed_wrong": []
+            }
+          }
+        },
+        "owner_absent": {
+          "n": 40,
+          "counts": {
+            "N": {
+              "n": 40,
+              "correct": 27,
+              "wrong": 13,
+              "abstain": 0
+            },
+            "T": {
+              "n": 40,
+              "correct": 32,
+              "wrong": 8,
+              "abstain": 0
+            },
+            "F": {
+              "n": 40,
+              "correct": 30,
+              "wrong": 10,
+              "abstain": 0
+            },
+            "S": {
+              "n": 40,
+              "correct": 40,
+              "wrong": 0,
+              "abstain": 0
+            },
+            "SF": {
+              "n": 40,
+              "correct": 40,
+              "wrong": 0,
+              "abstain": 0
+            },
+            "D": {
+              "n": 40,
+              "correct": 40,
+              "wrong": 0,
+              "abstain": 0
+            }
+          },
+          "effects": {
+            "F-T": -0.05,
+            "SF-S": 0.0,
+            "S-T": 0.2,
+            "SF-F": 0.25,
+            "field_main": -0.025,
+            "removal_main": 0.225,
+            "interaction": 0.05
+          },
+          "paired": {
+            "T-N": {
+              "fixed": [
+                "new_assessment:F007:absent:B:owner",
+                "new_assessment:F011:absent:B:owner",
+                "new_assessment:F015:absent:B:owner",
+                "new_assessment:F018:absent:A:owner",
+                "new_assessment:F031:absent:A:owner"
+              ],
+              "broken": [],
+              "changed_wrong": []
+            },
+            "F-N": {
+              "fixed": [
+                "new_assessment:F003:absent:A:owner",
+                "new_assessment:F011:absent:B:owner",
+                "new_assessment:F014:absent:B:owner",
+                "new_assessment:F025:absent:B:owner",
+                "new_assessment:F031:absent:A:owner"
+              ],
+              "broken": [
+                "assessment:F029:absent:A:owner",
+                "assessment:F041:absent:A:owner"
+              ],
+              "changed_wrong": []
+            },
+            "S-N": {
+              "fixed": [
+                "new_assessment:F003:absent:A:owner",
+                "new_assessment:F007:absent:B:owner",
+                "new_assessment:F011:absent:A:owner",
+                "new_assessment:F011:absent:B:owner",
+                "new_assessment:F014:absent:A:owner",
+                "new_assessment:F014:absent:B:owner",
+                "new_assessment:F015:absent:A:owner",
+                "new_assessment:F015:absent:B:owner",
+                "new_assessment:F018:absent:A:owner",
+                "new_assessment:F018:absent:B:owner",
+                "new_assessment:F025:absent:B:owner",
+                "new_assessment:F031:absent:A:owner",
+                "new_assessment:F031:absent:B:owner"
+              ],
+              "broken": [],
+              "changed_wrong": []
+            },
+            "SF-N": {
+              "fixed": [
+                "new_assessment:F003:absent:A:owner",
+                "new_assessment:F007:absent:B:owner",
+                "new_assessment:F011:absent:A:owner",
+                "new_assessment:F011:absent:B:owner",
+                "new_assessment:F014:absent:A:owner",
+                "new_assessment:F014:absent:B:owner",
+                "new_assessment:F015:absent:A:owner",
+                "new_assessment:F015:absent:B:owner",
+                "new_assessment:F018:absent:A:owner",
+                "new_assessment:F018:absent:B:owner",
+                "new_assessment:F025:absent:B:owner",
+                "new_assessment:F031:absent:A:owner",
+                "new_assessment:F031:absent:B:owner"
+              ],
+              "broken": [],
+              "changed_wrong": []
+            },
+            "F-T": {
+              "fixed": [
+                "new_assessment:F003:absent:A:owner",
+                "new_assessment:F014:absent:B:owner",
+                "new_assessment:F025:absent:B:owner"
+              ],
+              "broken": [
+                "new_assessment:F007:absent:B:owner",
+                "new_assessment:F015:absent:B:owner",
+                "new_assessment:F018:absent:A:owner",
+                "assessment:F029:absent:A:owner",
+                "assessment:F041:absent:A:owner"
+              ],
+              "changed_wrong": []
+            },
+            "SF-S": {
+              "fixed": [],
+              "broken": [],
+              "changed_wrong": []
+            },
+            "S-T": {
+              "fixed": [
+                "new_assessment:F003:absent:A:owner",
+                "new_assessment:F011:absent:A:owner",
+                "new_assessment:F014:absent:A:owner",
+                "new_assessment:F014:absent:B:owner",
+                "new_assessment:F015:absent:A:owner",
+                "new_assessment:F018:absent:B:owner",
+                "new_assessment:F025:absent:B:owner",
+                "new_assessment:F031:absent:B:owner"
+              ],
+              "broken": [],
+              "changed_wrong": []
+            },
+            "SF-F": {
+              "fixed": [
+                "new_assessment:F007:absent:B:owner",
+                "new_assessment:F011:absent:A:owner",
+                "new_assessment:F014:absent:A:owner",
+                "new_assessment:F015:absent:A:owner",
+                "new_assessment:F015:absent:B:owner",
+                "new_assessment:F018:absent:A:owner",
+                "new_assessment:F018:absent:B:owner",
+                "new_assessment:F031:absent:B:owner",
+                "assessment:F029:absent:A:owner",
+                "assessment:F041:absent:A:owner"
+              ],
+              "broken": [],
+              "changed_wrong": []
+            },
+            "SF-T": {
+              "fixed": [
+                "new_assessment:F003:absent:A:owner",
+                "new_assessment:F011:absent:A:owner",
+                "new_assessment:F014:absent:A:owner",
+                "new_assessment:F014:absent:B:owner",
+                "new_assessment:F015:absent:A:owner",
+                "new_assessment:F018:absent:B:owner",
+                "new_assessment:F025:absent:B:owner",
+                "new_assessment:F031:absent:B:owner"
+              ],
+              "broken": [],
+              "changed_wrong": []
+            }
+          }
+        },
+        "subject": {
+          "n": 80,
+          "counts": {
+            "N": {
+              "n": 80,
+              "correct": 62,
+              "wrong": 18,
+              "abstain": 0
+            },
+            "T": {
+              "n": 80,
+              "correct": 64,
+              "wrong": 16,
+              "abstain": 0
+            },
+            "F": {
+              "n": 80,
+              "correct": 69,
+              "wrong": 11,
+              "abstain": 0
+            },
+            "S": {
+              "n": 80,
+              "correct": 76,
+              "wrong": 4,
+              "abstain": 0
+            },
+            "SF": {
+              "n": 80,
+              "correct": 76,
+              "wrong": 4,
+              "abstain": 0
+            },
+            "D": {
+              "n": 80,
+              "correct": 80,
+              "wrong": 0,
+              "abstain": 0
+            }
+          },
+          "effects": {
+            "F-T": 0.0625,
+            "SF-S": 0.0,
+            "S-T": 0.15,
+            "SF-F": 0.0875,
+            "field_main": 0.03125,
+            "removal_main": 0.11875,
+            "interaction": -0.0625
+          },
+          "paired": {
+            "T-N": {
+              "fixed": [
+                "new_assessment:F010:present:A:subject",
+                "new_assessment:F015:present:B:subject",
+                "new_assessment:F015:absent:A:subject",
+                "new_assessment:F026:present:B:subject",
+                "assessment:F024:absent:A:subject"
+              ],
+              "broken": [
+                "new_assessment:F016:absent:B:subject",
+                "assessment:F009:present:B:subject",
+                "assessment:F052:absent:A:subject"
+              ],
+              "changed_wrong": [
+                "new_assessment:F018:absent:A:subject",
+                "new_assessment:F018:absent:B:subject"
+              ]
+            },
+            "F-N": {
+              "fixed": [
+                "new_assessment:F010:present:A:subject",
+                "new_assessment:F015:present:B:subject",
+                "new_assessment:F015:absent:A:subject",
+                "new_assessment:F026:present:B:subject",
+                "assessment:F024:present:B:subject",
+                "assessment:F024:absent:A:subject",
+                "assessment:F024:absent:B:subject",
+                "assessment:F025:present:A:subject"
+              ],
+              "broken": [
+                "assessment:F009:present:B:subject"
+              ],
+              "changed_wrong": [
+                "new_assessment:F018:absent:B:subject"
+              ]
+            },
+            "S-N": {
+              "fixed": [
+                "new_assessment:F010:present:A:subject",
+                "new_assessment:F015:present:B:subject",
+                "new_assessment:F015:absent:A:subject",
+                "new_assessment:F018:present:B:subject",
+                "new_assessment:F026:present:B:subject",
+                "assessment:F024:present:B:subject",
+                "assessment:F024:absent:A:subject",
+                "assessment:F024:absent:B:subject",
+                "assessment:F025:present:A:subject",
+                "assessment:F029:present:A:subject",
+                "assessment:F029:present:B:subject",
+                "assessment:F040:absent:A:subject",
+                "assessment:F041:present:A:subject",
+                "assessment:F041:absent:A:subject"
+              ],
+              "broken": [],
+              "changed_wrong": [
+                "new_assessment:F018:absent:A:subject",
+                "assessment:F029:absent:A:subject",
+                "assessment:F029:absent:B:subject"
+              ]
+            },
+            "SF-N": {
+              "fixed": [
+                "new_assessment:F010:present:A:subject",
+                "new_assessment:F015:present:B:subject",
+                "new_assessment:F015:absent:A:subject",
+                "new_assessment:F018:present:B:subject",
+                "new_assessment:F026:present:B:subject",
+                "assessment:F024:present:B:subject",
+                "assessment:F024:absent:A:subject",
+                "assessment:F024:absent:B:subject",
+                "assessment:F025:present:A:subject",
+                "assessment:F029:present:A:subject",
+                "assessment:F029:present:B:subject",
+                "assessment:F040:absent:A:subject",
+                "assessment:F041:present:A:subject",
+                "assessment:F041:absent:A:subject"
+              ],
+              "broken": [],
+              "changed_wrong": [
+                "new_assessment:F018:absent:A:subject",
+                "assessment:F029:absent:A:subject",
+                "assessment:F029:absent:B:subject"
+              ]
+            },
+            "F-T": {
+              "fixed": [
+                "new_assessment:F016:absent:B:subject",
+                "assessment:F024:present:B:subject",
+                "assessment:F024:absent:B:subject",
+                "assessment:F025:present:A:subject",
+                "assessment:F052:absent:A:subject"
+              ],
+              "broken": [],
+              "changed_wrong": [
+                "new_assessment:F018:absent:A:subject"
+              ]
+            },
+            "SF-S": {
+              "fixed": [],
+              "broken": [],
+              "changed_wrong": []
+            },
+            "S-T": {
+              "fixed": [
+                "new_assessment:F016:absent:B:subject",
+                "new_assessment:F018:present:B:subject",
+                "assessment:F009:present:B:subject",
+                "assessment:F024:present:B:subject",
+                "assessment:F024:absent:B:subject",
+                "assessment:F025:present:A:subject",
+                "assessment:F029:present:A:subject",
+                "assessment:F029:present:B:subject",
+                "assessment:F040:absent:A:subject",
+                "assessment:F041:present:A:subject",
+                "assessment:F041:absent:A:subject",
+                "assessment:F052:absent:A:subject"
+              ],
+              "broken": [],
+              "changed_wrong": [
+                "new_assessment:F018:absent:B:subject",
+                "assessment:F029:absent:A:subject",
+                "assessment:F029:absent:B:subject"
+              ]
+            },
+            "SF-F": {
+              "fixed": [
+                "new_assessment:F018:present:B:subject",
+                "assessment:F009:present:B:subject",
+                "assessment:F029:present:A:subject",
+                "assessment:F029:present:B:subject",
+                "assessment:F040:absent:A:subject",
+                "assessment:F041:present:A:subject",
+                "assessment:F041:absent:A:subject"
+              ],
+              "broken": [],
+              "changed_wrong": [
+                "new_assessment:F018:absent:A:subject",
+                "new_assessment:F018:absent:B:subject",
+                "assessment:F029:absent:A:subject",
+                "assessment:F029:absent:B:subject"
+              ]
+            },
+            "SF-T": {
+              "fixed": [
+                "new_assessment:F016:absent:B:subject",
+                "new_assessment:F018:present:B:subject",
+                "assessment:F009:present:B:subject",
+                "assessment:F024:present:B:subject",
+                "assessment:F024:absent:B:subject",
+                "assessment:F025:present:A:subject",
+                "assessment:F029:present:A:subject",
+                "assessment:F029:present:B:subject",
+                "assessment:F040:absent:A:subject",
+                "assessment:F041:present:A:subject",
+                "assessment:F041:absent:A:subject",
+                "assessment:F052:absent:A:subject"
+              ],
+              "broken": [],
+              "changed_wrong": [
+                "new_assessment:F018:absent:B:subject",
+                "assessment:F029:absent:A:subject",
+                "assessment:F029:absent:B:subject"
+              ]
+            }
+          }
+        }
+      },
+      "sources": {
+        "new_assessment": {
+          "n": 88,
+          "counts": {
+            "N": {
+              "n": 88,
+              "correct": 63,
+              "wrong": 25,
+              "abstain": 0
+            },
+            "T": {
+              "n": 88,
+              "correct": 69,
+              "wrong": 19,
+              "abstain": 0
+            },
+            "F": {
+              "n": 88,
+              "correct": 74,
+              "wrong": 14,
+              "abstain": 0
+            },
+            "S": {
+              "n": 88,
+              "correct": 86,
+              "wrong": 2,
+              "abstain": 0
+            },
+            "SF": {
+              "n": 88,
+              "correct": 86,
+              "wrong": 2,
+              "abstain": 0
+            },
+            "D": {
+              "n": 88,
+              "correct": 84,
+              "wrong": 0,
+              "abstain": 4
+            }
+          },
+          "effects": {
+            "F-T": 0.056818181818181816,
+            "SF-S": 0.0,
+            "S-T": 0.19318181818181818,
+            "SF-F": 0.13636363636363635,
+            "field_main": 0.028409090909090908,
+            "removal_main": 0.16477272727272727,
+            "interaction": -0.056818181818181816
+          },
+          "paired": {
+            "T-N": {
+              "fixed": [
+                "new_assessment:F007:absent:B:owner",
+                "new_assessment:F010:present:A:subject",
+                "new_assessment:F011:absent:B:owner",
+                "new_assessment:F015:present:B:subject",
+                "new_assessment:F015:absent:A:subject",
+                "new_assessment:F015:absent:B:owner",
+                "new_assessment:F018:absent:A:owner",
+                "new_assessment:F026:present:B:subject",
+                "new_assessment:F031:absent:A:owner"
+              ],
+              "broken": [
+                "new_assessment:F010:present:A:owner",
+                "new_assessment:F010:present:B:owner",
+                "new_assessment:F016:absent:B:subject"
+              ],
+              "changed_wrong": [
+                "new_assessment:F018:absent:A:subject",
+                "new_assessment:F018:absent:B:subject"
+              ]
+            },
+            "F-N": {
+              "fixed": [
+                "new_assessment:F003:absent:A:owner",
+                "new_assessment:F007:present:B:owner",
+                "new_assessment:F010:present:A:subject",
+                "new_assessment:F011:absent:B:owner",
+                "new_assessment:F014:absent:B:owner",
+                "new_assessment:F015:present:B:subject",
+                "new_assessment:F015:absent:A:subject",
+                "new_assessment:F025:absent:B:owner",
+                "new_assessment:F026:present:B:owner",
+                "new_assessment:F026:present:B:subject",
+                "new_assessment:F031:absent:A:owner"
+              ],
+              "broken": [],
+              "changed_wrong": [
+                "new_assessment:F018:absent:B:subject"
+              ]
+            },
+            "S-N": {
+              "fixed": [
+                "new_assessment:F003:absent:A:owner",
+                "new_assessment:F007:present:B:owner",
+                "new_assessment:F007:absent:B:owner",
+                "new_assessment:F010:present:A:subject",
+                "new_assessment:F011:present:A:owner",
+                "new_assessment:F011:absent:A:owner",
+                "new_assessment:F011:absent:B:owner",
+                "new_assessment:F014:present:A:owner",
+                "new_assessment:F014:present:B:owner",
+                "new_assessment:F014:absent:A:owner",
+                "new_assessment:F014:absent:B:owner",
+                "new_assessment:F015:present:B:subject",
+                "new_assessment:F015:absent:A:owner",
+                "new_assessment:F015:absent:A:subject",
+                "new_assessment:F015:absent:B:owner",
+                "new_assessment:F018:present:B:subject",
+                "new_assessment:F018:absent:A:owner",
+                "new_assessment:F018:absent:B:owner",
+                "new_assessment:F025:absent:B:owner",
+                "new_assessment:F026:present:B:owner",
+                "new_assessment:F026:present:B:subject",
+                "new_assessment:F031:absent:A:owner",
+                "new_assessment:F031:absent:B:owner"
+              ],
+              "broken": [],
+              "changed_wrong": [
+                "new_assessment:F018:absent:A:subject"
+              ]
+            },
+            "SF-N": {
+              "fixed": [
+                "new_assessment:F003:absent:A:owner",
+                "new_assessment:F007:present:B:owner",
+                "new_assessment:F007:absent:B:owner",
+                "new_assessment:F010:present:A:subject",
+                "new_assessment:F011:present:A:owner",
+                "new_assessment:F011:absent:A:owner",
+                "new_assessment:F011:absent:B:owner",
+                "new_assessment:F014:present:A:owner",
+                "new_assessment:F014:present:B:owner",
+                "new_assessment:F014:absent:A:owner",
+                "new_assessment:F014:absent:B:owner",
+                "new_assessment:F015:present:B:subject",
+                "new_assessment:F015:absent:A:owner",
+                "new_assessment:F015:absent:A:subject",
+                "new_assessment:F015:absent:B:owner",
+                "new_assessment:F018:present:B:subject",
+                "new_assessment:F018:absent:A:owner",
+                "new_assessment:F018:absent:B:owner",
+                "new_assessment:F025:absent:B:owner",
+                "new_assessment:F026:present:B:owner",
+                "new_assessment:F026:present:B:subject",
+                "new_assessment:F031:absent:A:owner",
+                "new_assessment:F031:absent:B:owner"
+              ],
+              "broken": [],
+              "changed_wrong": [
+                "new_assessment:F018:absent:A:subject"
+              ]
+            },
+            "F-T": {
+              "fixed": [
+                "new_assessment:F003:absent:A:owner",
+                "new_assessment:F007:present:B:owner",
+                "new_assessment:F010:present:A:owner",
+                "new_assessment:F010:present:B:owner",
+                "new_assessment:F014:absent:B:owner",
+                "new_assessment:F016:absent:B:subject",
+                "new_assessment:F025:absent:B:owner",
+                "new_assessment:F026:present:B:owner"
+              ],
+              "broken": [
+                "new_assessment:F007:absent:B:owner",
+                "new_assessment:F015:absent:B:owner",
+                "new_assessment:F018:absent:A:owner"
+              ],
+              "changed_wrong": [
+                "new_assessment:F018:absent:A:subject"
+              ]
+            },
+            "SF-S": {
+              "fixed": [],
+              "broken": [],
+              "changed_wrong": []
+            },
+            "S-T": {
+              "fixed": [
+                "new_assessment:F003:absent:A:owner",
+                "new_assessment:F007:present:B:owner",
+                "new_assessment:F010:present:A:owner",
+                "new_assessment:F010:present:B:owner",
+                "new_assessment:F011:present:A:owner",
+                "new_assessment:F011:absent:A:owner",
+                "new_assessment:F014:present:A:owner",
+                "new_assessment:F014:present:B:owner",
+                "new_assessment:F014:absent:A:owner",
+                "new_assessment:F014:absent:B:owner",
+                "new_assessment:F015:absent:A:owner",
+                "new_assessment:F016:absent:B:subject",
+                "new_assessment:F018:present:B:subject",
+                "new_assessment:F018:absent:B:owner",
+                "new_assessment:F025:absent:B:owner",
+                "new_assessment:F026:present:B:owner",
+                "new_assessment:F031:absent:B:owner"
+              ],
+              "broken": [],
+              "changed_wrong": [
+                "new_assessment:F018:absent:B:subject"
+              ]
+            },
+            "SF-F": {
+              "fixed": [
+                "new_assessment:F007:absent:B:owner",
+                "new_assessment:F011:present:A:owner",
+                "new_assessment:F011:absent:A:owner",
+                "new_assessment:F014:present:A:owner",
+                "new_assessment:F014:present:B:owner",
+                "new_assessment:F014:absent:A:owner",
+                "new_assessment:F015:absent:A:owner",
+                "new_assessment:F015:absent:B:owner",
+                "new_assessment:F018:present:B:subject",
+                "new_assessment:F018:absent:A:owner",
+                "new_assessment:F018:absent:B:owner",
+                "new_assessment:F031:absent:B:owner"
+              ],
+              "broken": [],
+              "changed_wrong": [
+                "new_assessment:F018:absent:A:subject",
+                "new_assessment:F018:absent:B:subject"
+              ]
+            },
+            "SF-T": {
+              "fixed": [
+                "new_assessment:F003:absent:A:owner",
+                "new_assessment:F007:present:B:owner",
+                "new_assessment:F010:present:A:owner",
+                "new_assessment:F010:present:B:owner",
+                "new_assessment:F011:present:A:owner",
+                "new_assessment:F011:absent:A:owner",
+                "new_assessment:F014:present:A:owner",
+                "new_assessment:F014:present:B:owner",
+                "new_assessment:F014:absent:A:owner",
+                "new_assessment:F014:absent:B:owner",
+                "new_assessment:F015:absent:A:owner",
+                "new_assessment:F016:absent:B:subject",
+                "new_assessment:F018:present:B:subject",
+                "new_assessment:F018:absent:B:owner",
+                "new_assessment:F025:absent:B:owner",
+                "new_assessment:F026:present:B:owner",
+                "new_assessment:F031:absent:B:owner"
+              ],
+              "broken": [],
+              "changed_wrong": [
+                "new_assessment:F018:absent:B:subject"
+              ]
+            }
+          }
+        },
+        "old_regression": {
+          "n": 72,
+          "counts": {
+            "N": {
+              "n": 72,
+              "correct": 60,
+              "wrong": 12,
+              "abstain": 0
+            },
+            "T": {
+              "n": 72,
+              "correct": 58,
+              "wrong": 14,
+              "abstain": 0
+            },
+            "F": {
+              "n": 72,
+              "correct": 62,
+              "wrong": 10,
+              "abstain": 0
+            },
+            "S": {
+              "n": 72,
+              "correct": 70,
+              "wrong": 2,
+              "abstain": 0
+            },
+            "SF": {
+              "n": 72,
+              "correct": 70,
+              "wrong": 2,
+              "abstain": 0
+            },
+            "D": {
+              "n": 72,
+              "correct": 70,
+              "wrong": 0,
+              "abstain": 2
+            }
+          },
+          "effects": {
+            "F-T": 0.05555555555555555,
+            "SF-S": 0.0,
+            "S-T": 0.16666666666666666,
+            "SF-F": 0.1111111111111111,
+            "field_main": 0.027777777777777776,
+            "removal_main": 0.1388888888888889,
+            "interaction": -0.05555555555555555
+          },
+          "paired": {
+            "T-N": {
+              "fixed": [
+                "assessment:F024:absent:A:subject"
+              ],
+              "broken": [
+                "assessment:F007:present:A:owner",
+                "assessment:F009:present:B:subject",
+                "assessment:F052:absent:A:subject"
+              ],
+              "changed_wrong": []
+            },
+            "F-N": {
+              "fixed": [
+                "assessment:F017:present:A:owner",
+                "assessment:F024:present:B:subject",
+                "assessment:F024:absent:A:subject",
+                "assessment:F024:absent:B:subject",
+                "assessment:F025:present:A:subject"
+              ],
+              "broken": [
+                "assessment:F009:present:B:subject",
+                "assessment:F029:absent:A:owner",
+                "assessment:F041:absent:A:owner"
+              ],
+              "changed_wrong": []
+            },
+            "S-N": {
+              "fixed": [
+                "assessment:F017:present:A:owner",
+                "assessment:F024:present:B:subject",
+                "assessment:F024:absent:A:subject",
+                "assessment:F024:absent:B:subject",
+                "assessment:F025:present:A:subject",
+                "assessment:F029:present:A:subject",
+                "assessment:F029:present:B:subject",
+                "assessment:F040:absent:A:subject",
+                "assessment:F041:present:A:subject",
+                "assessment:F041:absent:A:subject"
+              ],
+              "broken": [],
+              "changed_wrong": [
+                "assessment:F029:absent:A:subject",
+                "assessment:F029:absent:B:subject"
+              ]
+            },
+            "SF-N": {
+              "fixed": [
+                "assessment:F017:present:A:owner",
+                "assessment:F024:present:B:subject",
+                "assessment:F024:absent:A:subject",
+                "assessment:F024:absent:B:subject",
+                "assessment:F025:present:A:subject",
+                "assessment:F029:present:A:subject",
+                "assessment:F029:present:B:subject",
+                "assessment:F040:absent:A:subject",
+                "assessment:F041:present:A:subject",
+                "assessment:F041:absent:A:subject"
+              ],
+              "broken": [],
+              "changed_wrong": [
+                "assessment:F029:absent:A:subject",
+                "assessment:F029:absent:B:subject"
+              ]
+            },
+            "F-T": {
+              "fixed": [
+                "assessment:F007:present:A:owner",
+                "assessment:F017:present:A:owner",
+                "assessment:F024:present:B:subject",
+                "assessment:F024:absent:B:subject",
+                "assessment:F025:present:A:subject",
+                "assessment:F052:absent:A:subject"
+              ],
+              "broken": [
+                "assessment:F029:absent:A:owner",
+                "assessment:F041:absent:A:owner"
+              ],
+              "changed_wrong": []
+            },
+            "SF-S": {
+              "fixed": [],
+              "broken": [],
+              "changed_wrong": []
+            },
+            "S-T": {
+              "fixed": [
+                "assessment:F007:present:A:owner",
+                "assessment:F009:present:B:subject",
+                "assessment:F017:present:A:owner",
+                "assessment:F024:present:B:subject",
+                "assessment:F024:absent:B:subject",
+                "assessment:F025:present:A:subject",
+                "assessment:F029:present:A:subject",
+                "assessment:F029:present:B:subject",
+                "assessment:F040:absent:A:subject",
+                "assessment:F041:present:A:subject",
+                "assessment:F041:absent:A:subject",
+                "assessment:F052:absent:A:subject"
+              ],
+              "broken": [],
+              "changed_wrong": [
+                "assessment:F029:absent:A:subject",
+                "assessment:F029:absent:B:subject"
+              ]
+            },
+            "SF-F": {
+              "fixed": [
+                "assessment:F009:present:B:subject",
+                "assessment:F029:present:A:subject",
+                "assessment:F029:present:B:subject",
+                "assessment:F029:absent:A:owner",
+                "assessment:F040:absent:A:subject",
+                "assessment:F041:present:A:subject",
+                "assessment:F041:absent:A:owner",
+                "assessment:F041:absent:A:subject"
+              ],
+              "broken": [],
+              "changed_wrong": [
+                "assessment:F029:absent:A:subject",
+                "assessment:F029:absent:B:subject"
+              ]
+            },
+            "SF-T": {
+              "fixed": [
+                "assessment:F007:present:A:owner",
+                "assessment:F009:present:B:subject",
+                "assessment:F017:present:A:owner",
+                "assessment:F024:present:B:subject",
+                "assessment:F024:absent:B:subject",
+                "assessment:F025:present:A:subject",
+                "assessment:F029:present:A:subject",
+                "assessment:F029:present:B:subject",
+                "assessment:F040:absent:A:subject",
+                "assessment:F041:present:A:subject",
+                "assessment:F041:absent:A:subject",
+                "assessment:F052:absent:A:subject"
+              ],
+              "broken": [],
+              "changed_wrong": [
+                "assessment:F029:absent:A:subject",
+                "assessment:F029:absent:B:subject"
+              ]
+            }
+          }
+        }
+      },
+      "source_categories": {
+        "new_assessment": {
+          "owner_present": {
+            "n": 22,
+            "counts": {
+              "N": {
+                "n": 22,
+                "correct": 17,
+                "wrong": 5,
+                "abstain": 0
+              },
+              "T": {
+                "n": 22,
+                "correct": 15,
+                "wrong": 7,
+                "abstain": 0
+              },
+              "F": {
+                "n": 22,
+                "correct": 19,
+                "wrong": 3,
+                "abstain": 0
+              },
+              "S": {
+                "n": 22,
+                "correct": 22,
+                "wrong": 0,
+                "abstain": 0
+              },
+              "SF": {
+                "n": 22,
+                "correct": 22,
+                "wrong": 0,
+                "abstain": 0
+              },
+              "D": {
+                "n": 22,
+                "correct": 18,
+                "wrong": 0,
+                "abstain": 4
+              }
+            },
+            "effects": {
+              "F-T": 0.18181818181818182,
+              "SF-S": 0.0,
+              "S-T": 0.3181818181818182,
+              "SF-F": 0.13636363636363635,
+              "field_main": 0.09090909090909091,
+              "removal_main": 0.22727272727272727,
+              "interaction": -0.18181818181818182
+            },
+            "paired": {
+              "T-N": {
+                "fixed": [],
+                "broken": [
+                  "new_assessment:F010:present:A:owner",
+                  "new_assessment:F010:present:B:owner"
+                ],
+                "changed_wrong": []
+              },
+              "F-N": {
+                "fixed": [
+                  "new_assessment:F007:present:B:owner",
+                  "new_assessment:F026:present:B:owner"
+                ],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "S-N": {
+                "fixed": [
+                  "new_assessment:F007:present:B:owner",
+                  "new_assessment:F011:present:A:owner",
+                  "new_assessment:F014:present:A:owner",
+                  "new_assessment:F014:present:B:owner",
+                  "new_assessment:F026:present:B:owner"
+                ],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "SF-N": {
+                "fixed": [
+                  "new_assessment:F007:present:B:owner",
+                  "new_assessment:F011:present:A:owner",
+                  "new_assessment:F014:present:A:owner",
+                  "new_assessment:F014:present:B:owner",
+                  "new_assessment:F026:present:B:owner"
+                ],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "F-T": {
+                "fixed": [
+                  "new_assessment:F007:present:B:owner",
+                  "new_assessment:F010:present:A:owner",
+                  "new_assessment:F010:present:B:owner",
+                  "new_assessment:F026:present:B:owner"
+                ],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "SF-S": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "S-T": {
+                "fixed": [
+                  "new_assessment:F007:present:B:owner",
+                  "new_assessment:F010:present:A:owner",
+                  "new_assessment:F010:present:B:owner",
+                  "new_assessment:F011:present:A:owner",
+                  "new_assessment:F014:present:A:owner",
+                  "new_assessment:F014:present:B:owner",
+                  "new_assessment:F026:present:B:owner"
+                ],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "SF-F": {
+                "fixed": [
+                  "new_assessment:F011:present:A:owner",
+                  "new_assessment:F014:present:A:owner",
+                  "new_assessment:F014:present:B:owner"
+                ],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "SF-T": {
+                "fixed": [
+                  "new_assessment:F007:present:B:owner",
+                  "new_assessment:F010:present:A:owner",
+                  "new_assessment:F010:present:B:owner",
+                  "new_assessment:F011:present:A:owner",
+                  "new_assessment:F014:present:A:owner",
+                  "new_assessment:F014:present:B:owner",
+                  "new_assessment:F026:present:B:owner"
+                ],
+                "broken": [],
+                "changed_wrong": []
+              }
+            }
+          },
+          "owner_absent": {
+            "n": 22,
+            "counts": {
+              "N": {
+                "n": 22,
+                "correct": 9,
+                "wrong": 13,
+                "abstain": 0
+              },
+              "T": {
+                "n": 22,
+                "correct": 14,
+                "wrong": 8,
+                "abstain": 0
+              },
+              "F": {
+                "n": 22,
+                "correct": 14,
+                "wrong": 8,
+                "abstain": 0
+              },
+              "S": {
+                "n": 22,
+                "correct": 22,
+                "wrong": 0,
+                "abstain": 0
+              },
+              "SF": {
+                "n": 22,
+                "correct": 22,
+                "wrong": 0,
+                "abstain": 0
+              },
+              "D": {
+                "n": 22,
+                "correct": 22,
+                "wrong": 0,
+                "abstain": 0
+              }
+            },
+            "effects": {
+              "F-T": 0.0,
+              "SF-S": 0.0,
+              "S-T": 0.36363636363636365,
+              "SF-F": 0.36363636363636365,
+              "field_main": 0.0,
+              "removal_main": 0.36363636363636365,
+              "interaction": 0.0
+            },
+            "paired": {
+              "T-N": {
+                "fixed": [
+                  "new_assessment:F007:absent:B:owner",
+                  "new_assessment:F011:absent:B:owner",
+                  "new_assessment:F015:absent:B:owner",
+                  "new_assessment:F018:absent:A:owner",
+                  "new_assessment:F031:absent:A:owner"
+                ],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "F-N": {
+                "fixed": [
+                  "new_assessment:F003:absent:A:owner",
+                  "new_assessment:F011:absent:B:owner",
+                  "new_assessment:F014:absent:B:owner",
+                  "new_assessment:F025:absent:B:owner",
+                  "new_assessment:F031:absent:A:owner"
+                ],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "S-N": {
+                "fixed": [
+                  "new_assessment:F003:absent:A:owner",
+                  "new_assessment:F007:absent:B:owner",
+                  "new_assessment:F011:absent:A:owner",
+                  "new_assessment:F011:absent:B:owner",
+                  "new_assessment:F014:absent:A:owner",
+                  "new_assessment:F014:absent:B:owner",
+                  "new_assessment:F015:absent:A:owner",
+                  "new_assessment:F015:absent:B:owner",
+                  "new_assessment:F018:absent:A:owner",
+                  "new_assessment:F018:absent:B:owner",
+                  "new_assessment:F025:absent:B:owner",
+                  "new_assessment:F031:absent:A:owner",
+                  "new_assessment:F031:absent:B:owner"
+                ],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "SF-N": {
+                "fixed": [
+                  "new_assessment:F003:absent:A:owner",
+                  "new_assessment:F007:absent:B:owner",
+                  "new_assessment:F011:absent:A:owner",
+                  "new_assessment:F011:absent:B:owner",
+                  "new_assessment:F014:absent:A:owner",
+                  "new_assessment:F014:absent:B:owner",
+                  "new_assessment:F015:absent:A:owner",
+                  "new_assessment:F015:absent:B:owner",
+                  "new_assessment:F018:absent:A:owner",
+                  "new_assessment:F018:absent:B:owner",
+                  "new_assessment:F025:absent:B:owner",
+                  "new_assessment:F031:absent:A:owner",
+                  "new_assessment:F031:absent:B:owner"
+                ],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "F-T": {
+                "fixed": [
+                  "new_assessment:F003:absent:A:owner",
+                  "new_assessment:F014:absent:B:owner",
+                  "new_assessment:F025:absent:B:owner"
+                ],
+                "broken": [
+                  "new_assessment:F007:absent:B:owner",
+                  "new_assessment:F015:absent:B:owner",
+                  "new_assessment:F018:absent:A:owner"
+                ],
+                "changed_wrong": []
+              },
+              "SF-S": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "S-T": {
+                "fixed": [
+                  "new_assessment:F003:absent:A:owner",
+                  "new_assessment:F011:absent:A:owner",
+                  "new_assessment:F014:absent:A:owner",
+                  "new_assessment:F014:absent:B:owner",
+                  "new_assessment:F015:absent:A:owner",
+                  "new_assessment:F018:absent:B:owner",
+                  "new_assessment:F025:absent:B:owner",
+                  "new_assessment:F031:absent:B:owner"
+                ],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "SF-F": {
+                "fixed": [
+                  "new_assessment:F007:absent:B:owner",
+                  "new_assessment:F011:absent:A:owner",
+                  "new_assessment:F014:absent:A:owner",
+                  "new_assessment:F015:absent:A:owner",
+                  "new_assessment:F015:absent:B:owner",
+                  "new_assessment:F018:absent:A:owner",
+                  "new_assessment:F018:absent:B:owner",
+                  "new_assessment:F031:absent:B:owner"
+                ],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "SF-T": {
+                "fixed": [
+                  "new_assessment:F003:absent:A:owner",
+                  "new_assessment:F011:absent:A:owner",
+                  "new_assessment:F014:absent:A:owner",
+                  "new_assessment:F014:absent:B:owner",
+                  "new_assessment:F015:absent:A:owner",
+                  "new_assessment:F018:absent:B:owner",
+                  "new_assessment:F025:absent:B:owner",
+                  "new_assessment:F031:absent:B:owner"
+                ],
+                "broken": [],
+                "changed_wrong": []
+              }
+            }
+          },
+          "subject": {
+            "n": 44,
+            "counts": {
+              "N": {
+                "n": 44,
+                "correct": 37,
+                "wrong": 7,
+                "abstain": 0
+              },
+              "T": {
+                "n": 44,
+                "correct": 40,
+                "wrong": 4,
+                "abstain": 0
+              },
+              "F": {
+                "n": 44,
+                "correct": 41,
+                "wrong": 3,
+                "abstain": 0
+              },
+              "S": {
+                "n": 44,
+                "correct": 42,
+                "wrong": 2,
+                "abstain": 0
+              },
+              "SF": {
+                "n": 44,
+                "correct": 42,
+                "wrong": 2,
+                "abstain": 0
+              },
+              "D": {
+                "n": 44,
+                "correct": 44,
+                "wrong": 0,
+                "abstain": 0
+              }
+            },
+            "effects": {
+              "F-T": 0.022727272727272728,
+              "SF-S": 0.0,
+              "S-T": 0.045454545454545456,
+              "SF-F": 0.022727272727272728,
+              "field_main": 0.011363636363636364,
+              "removal_main": 0.03409090909090909,
+              "interaction": -0.022727272727272728
+            },
+            "paired": {
+              "T-N": {
+                "fixed": [
+                  "new_assessment:F010:present:A:subject",
+                  "new_assessment:F015:present:B:subject",
+                  "new_assessment:F015:absent:A:subject",
+                  "new_assessment:F026:present:B:subject"
+                ],
+                "broken": [
+                  "new_assessment:F016:absent:B:subject"
+                ],
+                "changed_wrong": [
+                  "new_assessment:F018:absent:A:subject",
+                  "new_assessment:F018:absent:B:subject"
+                ]
+              },
+              "F-N": {
+                "fixed": [
+                  "new_assessment:F010:present:A:subject",
+                  "new_assessment:F015:present:B:subject",
+                  "new_assessment:F015:absent:A:subject",
+                  "new_assessment:F026:present:B:subject"
+                ],
+                "broken": [],
+                "changed_wrong": [
+                  "new_assessment:F018:absent:B:subject"
+                ]
+              },
+              "S-N": {
+                "fixed": [
+                  "new_assessment:F010:present:A:subject",
+                  "new_assessment:F015:present:B:subject",
+                  "new_assessment:F015:absent:A:subject",
+                  "new_assessment:F018:present:B:subject",
+                  "new_assessment:F026:present:B:subject"
+                ],
+                "broken": [],
+                "changed_wrong": [
+                  "new_assessment:F018:absent:A:subject"
+                ]
+              },
+              "SF-N": {
+                "fixed": [
+                  "new_assessment:F010:present:A:subject",
+                  "new_assessment:F015:present:B:subject",
+                  "new_assessment:F015:absent:A:subject",
+                  "new_assessment:F018:present:B:subject",
+                  "new_assessment:F026:present:B:subject"
+                ],
+                "broken": [],
+                "changed_wrong": [
+                  "new_assessment:F018:absent:A:subject"
+                ]
+              },
+              "F-T": {
+                "fixed": [
+                  "new_assessment:F016:absent:B:subject"
+                ],
+                "broken": [],
+                "changed_wrong": [
+                  "new_assessment:F018:absent:A:subject"
+                ]
+              },
+              "SF-S": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "S-T": {
+                "fixed": [
+                  "new_assessment:F016:absent:B:subject",
+                  "new_assessment:F018:present:B:subject"
+                ],
+                "broken": [],
+                "changed_wrong": [
+                  "new_assessment:F018:absent:B:subject"
+                ]
+              },
+              "SF-F": {
+                "fixed": [
+                  "new_assessment:F018:present:B:subject"
+                ],
+                "broken": [],
+                "changed_wrong": [
+                  "new_assessment:F018:absent:A:subject",
+                  "new_assessment:F018:absent:B:subject"
+                ]
+              },
+              "SF-T": {
+                "fixed": [
+                  "new_assessment:F016:absent:B:subject",
+                  "new_assessment:F018:present:B:subject"
+                ],
+                "broken": [],
+                "changed_wrong": [
+                  "new_assessment:F018:absent:B:subject"
+                ]
+              }
+            }
+          }
+        },
+        "old_regression": {
+          "owner_present": {
+            "n": 18,
+            "counts": {
+              "N": {
+                "n": 18,
+                "correct": 17,
+                "wrong": 1,
+                "abstain": 0
+              },
+              "T": {
+                "n": 18,
+                "correct": 16,
+                "wrong": 2,
+                "abstain": 0
+              },
+              "F": {
+                "n": 18,
+                "correct": 18,
+                "wrong": 0,
+                "abstain": 0
+              },
+              "S": {
+                "n": 18,
+                "correct": 18,
+                "wrong": 0,
+                "abstain": 0
+              },
+              "SF": {
+                "n": 18,
+                "correct": 18,
+                "wrong": 0,
+                "abstain": 0
+              },
+              "D": {
+                "n": 18,
+                "correct": 16,
+                "wrong": 0,
+                "abstain": 2
+              }
+            },
+            "effects": {
+              "F-T": 0.1111111111111111,
+              "SF-S": 0.0,
+              "S-T": 0.1111111111111111,
+              "SF-F": 0.0,
+              "field_main": 0.05555555555555555,
+              "removal_main": 0.05555555555555555,
+              "interaction": -0.1111111111111111
+            },
+            "paired": {
+              "T-N": {
+                "fixed": [],
+                "broken": [
+                  "assessment:F007:present:A:owner"
+                ],
+                "changed_wrong": []
+              },
+              "F-N": {
+                "fixed": [
+                  "assessment:F017:present:A:owner"
+                ],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "S-N": {
+                "fixed": [
+                  "assessment:F017:present:A:owner"
+                ],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "SF-N": {
+                "fixed": [
+                  "assessment:F017:present:A:owner"
+                ],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "F-T": {
+                "fixed": [
+                  "assessment:F007:present:A:owner",
+                  "assessment:F017:present:A:owner"
+                ],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "SF-S": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "S-T": {
+                "fixed": [
+                  "assessment:F007:present:A:owner",
+                  "assessment:F017:present:A:owner"
+                ],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "SF-F": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "SF-T": {
+                "fixed": [
+                  "assessment:F007:present:A:owner",
+                  "assessment:F017:present:A:owner"
+                ],
+                "broken": [],
+                "changed_wrong": []
+              }
+            }
+          },
+          "owner_absent": {
+            "n": 18,
+            "counts": {
+              "N": {
+                "n": 18,
+                "correct": 18,
+                "wrong": 0,
+                "abstain": 0
+              },
+              "T": {
+                "n": 18,
+                "correct": 18,
+                "wrong": 0,
+                "abstain": 0
+              },
+              "F": {
+                "n": 18,
+                "correct": 16,
+                "wrong": 2,
+                "abstain": 0
+              },
+              "S": {
+                "n": 18,
+                "correct": 18,
+                "wrong": 0,
+                "abstain": 0
+              },
+              "SF": {
+                "n": 18,
+                "correct": 18,
+                "wrong": 0,
+                "abstain": 0
+              },
+              "D": {
+                "n": 18,
+                "correct": 18,
+                "wrong": 0,
+                "abstain": 0
+              }
+            },
+            "effects": {
+              "F-T": -0.1111111111111111,
+              "SF-S": 0.0,
+              "S-T": 0.0,
+              "SF-F": 0.1111111111111111,
+              "field_main": -0.05555555555555555,
+              "removal_main": 0.05555555555555555,
+              "interaction": 0.1111111111111111
+            },
+            "paired": {
+              "T-N": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "F-N": {
+                "fixed": [],
+                "broken": [
+                  "assessment:F029:absent:A:owner",
+                  "assessment:F041:absent:A:owner"
+                ],
+                "changed_wrong": []
+              },
+              "S-N": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "SF-N": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "F-T": {
+                "fixed": [],
+                "broken": [
+                  "assessment:F029:absent:A:owner",
+                  "assessment:F041:absent:A:owner"
+                ],
+                "changed_wrong": []
+              },
+              "SF-S": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "S-T": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "SF-F": {
+                "fixed": [
+                  "assessment:F029:absent:A:owner",
+                  "assessment:F041:absent:A:owner"
+                ],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "SF-T": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              }
+            }
+          },
+          "subject": {
+            "n": 36,
+            "counts": {
+              "N": {
+                "n": 36,
+                "correct": 25,
+                "wrong": 11,
+                "abstain": 0
+              },
+              "T": {
+                "n": 36,
+                "correct": 24,
+                "wrong": 12,
+                "abstain": 0
+              },
+              "F": {
+                "n": 36,
+                "correct": 28,
+                "wrong": 8,
+                "abstain": 0
+              },
+              "S": {
+                "n": 36,
+                "correct": 34,
+                "wrong": 2,
+                "abstain": 0
+              },
+              "SF": {
+                "n": 36,
+                "correct": 34,
+                "wrong": 2,
+                "abstain": 0
+              },
+              "D": {
+                "n": 36,
+                "correct": 36,
+                "wrong": 0,
+                "abstain": 0
+              }
+            },
+            "effects": {
+              "F-T": 0.1111111111111111,
+              "SF-S": 0.0,
+              "S-T": 0.2777777777777778,
+              "SF-F": 0.16666666666666666,
+              "field_main": 0.05555555555555555,
+              "removal_main": 0.2222222222222222,
+              "interaction": -0.1111111111111111
+            },
+            "paired": {
+              "T-N": {
+                "fixed": [
+                  "assessment:F024:absent:A:subject"
+                ],
+                "broken": [
+                  "assessment:F009:present:B:subject",
+                  "assessment:F052:absent:A:subject"
+                ],
+                "changed_wrong": []
+              },
+              "F-N": {
+                "fixed": [
+                  "assessment:F024:present:B:subject",
+                  "assessment:F024:absent:A:subject",
+                  "assessment:F024:absent:B:subject",
+                  "assessment:F025:present:A:subject"
+                ],
+                "broken": [
+                  "assessment:F009:present:B:subject"
+                ],
+                "changed_wrong": []
+              },
+              "S-N": {
+                "fixed": [
+                  "assessment:F024:present:B:subject",
+                  "assessment:F024:absent:A:subject",
+                  "assessment:F024:absent:B:subject",
+                  "assessment:F025:present:A:subject",
+                  "assessment:F029:present:A:subject",
+                  "assessment:F029:present:B:subject",
+                  "assessment:F040:absent:A:subject",
+                  "assessment:F041:present:A:subject",
+                  "assessment:F041:absent:A:subject"
+                ],
+                "broken": [],
+                "changed_wrong": [
+                  "assessment:F029:absent:A:subject",
+                  "assessment:F029:absent:B:subject"
+                ]
+              },
+              "SF-N": {
+                "fixed": [
+                  "assessment:F024:present:B:subject",
+                  "assessment:F024:absent:A:subject",
+                  "assessment:F024:absent:B:subject",
+                  "assessment:F025:present:A:subject",
+                  "assessment:F029:present:A:subject",
+                  "assessment:F029:present:B:subject",
+                  "assessment:F040:absent:A:subject",
+                  "assessment:F041:present:A:subject",
+                  "assessment:F041:absent:A:subject"
+                ],
+                "broken": [],
+                "changed_wrong": [
+                  "assessment:F029:absent:A:subject",
+                  "assessment:F029:absent:B:subject"
+                ]
+              },
+              "F-T": {
+                "fixed": [
+                  "assessment:F024:present:B:subject",
+                  "assessment:F024:absent:B:subject",
+                  "assessment:F025:present:A:subject",
+                  "assessment:F052:absent:A:subject"
+                ],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "SF-S": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "S-T": {
+                "fixed": [
+                  "assessment:F009:present:B:subject",
+                  "assessment:F024:present:B:subject",
+                  "assessment:F024:absent:B:subject",
+                  "assessment:F025:present:A:subject",
+                  "assessment:F029:present:A:subject",
+                  "assessment:F029:present:B:subject",
+                  "assessment:F040:absent:A:subject",
+                  "assessment:F041:present:A:subject",
+                  "assessment:F041:absent:A:subject",
+                  "assessment:F052:absent:A:subject"
+                ],
+                "broken": [],
+                "changed_wrong": [
+                  "assessment:F029:absent:A:subject",
+                  "assessment:F029:absent:B:subject"
+                ]
+              },
+              "SF-F": {
+                "fixed": [
+                  "assessment:F009:present:B:subject",
+                  "assessment:F029:present:A:subject",
+                  "assessment:F029:present:B:subject",
+                  "assessment:F040:absent:A:subject",
+                  "assessment:F041:present:A:subject",
+                  "assessment:F041:absent:A:subject"
+                ],
+                "broken": [],
+                "changed_wrong": [
+                  "assessment:F029:absent:A:subject",
+                  "assessment:F029:absent:B:subject"
+                ]
+              },
+              "SF-T": {
+                "fixed": [
+                  "assessment:F009:present:B:subject",
+                  "assessment:F024:present:B:subject",
+                  "assessment:F024:absent:B:subject",
+                  "assessment:F025:present:A:subject",
+                  "assessment:F029:present:A:subject",
+                  "assessment:F029:present:B:subject",
+                  "assessment:F040:absent:A:subject",
+                  "assessment:F041:present:A:subject",
+                  "assessment:F041:absent:A:subject",
+                  "assessment:F052:absent:A:subject"
+                ],
+                "broken": [],
+                "changed_wrong": [
+                  "assessment:F029:absent:A:subject",
+                  "assessment:F029:absent:B:subject"
+                ]
+              }
+            }
+          }
+        }
+      },
+      "bootstrap": {
+        "F-T": {
+          "delta": 0.05625,
+          "ci95": [
+            0.00625,
+            0.10625000000000001
+          ]
+        },
+        "SF-S": {
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "S-T": {
+          "delta": 0.18125,
+          "ci95": [
+            0.14375,
+            0.225
+          ]
+        },
+        "SF-F": {
+          "delta": 0.125,
+          "ci95": [
+            0.0625,
+            0.19374999999999998
+          ]
+        },
+        "field_main": {
+          "delta": 0.028125,
+          "ci95": [
+            0.003125,
+            0.053125000000000006
+          ]
+        },
+        "removal_main": {
+          "delta": 0.153125,
+          "ci95": [
+            0.109375,
+            0.203125
+          ]
+        },
+        "interaction": {
+          "delta": -0.05625,
+          "ci95": [
+            -0.10625000000000001,
+            -0.00625
+          ]
+        }
+      }
+    },
+    "controls": {
+      "n": 128,
+      "counts": {
+        "N": {
+          "n": 128,
+          "correct": 128,
+          "wrong": 0,
+          "abstain": 0
+        },
+        "T": {
+          "n": 128,
+          "correct": 128,
+          "wrong": 0,
+          "abstain": 0
+        },
+        "F": {
+          "n": 128,
+          "correct": 128,
+          "wrong": 0,
+          "abstain": 0
+        },
+        "S": {
+          "n": 128,
+          "correct": 127,
+          "wrong": 1,
+          "abstain": 0
+        },
+        "SF": {
+          "n": 128,
+          "correct": 128,
+          "wrong": 0,
+          "abstain": 0
+        },
+        "D": {
+          "n": 128,
+          "correct": 124,
+          "wrong": 0,
+          "abstain": 4
+        }
+      },
+      "effects": {
+        "F-T": 0.0,
+        "SF-S": 0.0078125,
+        "S-T": -0.0078125,
+        "SF-F": 0.0,
+        "field_main": 0.00390625,
+        "removal_main": -0.00390625,
+        "interaction": 0.0078125
+      },
+      "paired": {
+        "T-N": {
+          "fixed": [],
+          "broken": [],
+          "changed_wrong": []
+        },
+        "F-N": {
+          "fixed": [],
+          "broken": [],
+          "changed_wrong": []
+        },
+        "S-N": {
+          "fixed": [],
+          "broken": [
+            "assessment:F028:present:A:owner"
+          ],
+          "changed_wrong": []
+        },
+        "SF-N": {
+          "fixed": [],
+          "broken": [],
+          "changed_wrong": []
+        },
+        "F-T": {
+          "fixed": [],
+          "broken": [],
+          "changed_wrong": []
+        },
+        "SF-S": {
+          "fixed": [
+            "assessment:F028:present:A:owner"
+          ],
+          "broken": [],
+          "changed_wrong": []
+        },
+        "S-T": {
+          "fixed": [],
+          "broken": [
+            "assessment:F028:present:A:owner"
+          ],
+          "changed_wrong": []
+        },
+        "SF-F": {
+          "fixed": [],
+          "broken": [],
+          "changed_wrong": []
+        },
+        "SF-T": {
+          "fixed": [],
+          "broken": [],
+          "changed_wrong": []
+        }
+      },
+      "categories": {
+        "owner_present": {
+          "n": 32,
+          "counts": {
+            "N": {
+              "n": 32,
+              "correct": 32,
+              "wrong": 0,
+              "abstain": 0
+            },
+            "T": {
+              "n": 32,
+              "correct": 32,
+              "wrong": 0,
+              "abstain": 0
+            },
+            "F": {
+              "n": 32,
+              "correct": 32,
+              "wrong": 0,
+              "abstain": 0
+            },
+            "S": {
+              "n": 32,
+              "correct": 31,
+              "wrong": 1,
+              "abstain": 0
+            },
+            "SF": {
+              "n": 32,
+              "correct": 32,
+              "wrong": 0,
+              "abstain": 0
+            },
+            "D": {
+              "n": 32,
+              "correct": 32,
+              "wrong": 0,
+              "abstain": 0
+            }
+          },
+          "effects": {
+            "F-T": 0.0,
+            "SF-S": 0.03125,
+            "S-T": -0.03125,
+            "SF-F": 0.0,
+            "field_main": 0.015625,
+            "removal_main": -0.015625,
+            "interaction": 0.03125
+          },
+          "paired": {
+            "T-N": {
+              "fixed": [],
+              "broken": [],
+              "changed_wrong": []
+            },
+            "F-N": {
+              "fixed": [],
+              "broken": [],
+              "changed_wrong": []
+            },
+            "S-N": {
+              "fixed": [],
+              "broken": [
+                "assessment:F028:present:A:owner"
+              ],
+              "changed_wrong": []
+            },
+            "SF-N": {
+              "fixed": [],
+              "broken": [],
+              "changed_wrong": []
+            },
+            "F-T": {
+              "fixed": [],
+              "broken": [],
+              "changed_wrong": []
+            },
+            "SF-S": {
+              "fixed": [
+                "assessment:F028:present:A:owner"
+              ],
+              "broken": [],
+              "changed_wrong": []
+            },
+            "S-T": {
+              "fixed": [],
+              "broken": [
+                "assessment:F028:present:A:owner"
+              ],
+              "changed_wrong": []
+            },
+            "SF-F": {
+              "fixed": [],
+              "broken": [],
+              "changed_wrong": []
+            },
+            "SF-T": {
+              "fixed": [],
+              "broken": [],
+              "changed_wrong": []
+            }
+          }
+        },
+        "owner_absent": {
+          "n": 32,
+          "counts": {
+            "N": {
+              "n": 32,
+              "correct": 32,
+              "wrong": 0,
+              "abstain": 0
+            },
+            "T": {
+              "n": 32,
+              "correct": 32,
+              "wrong": 0,
+              "abstain": 0
+            },
+            "F": {
+              "n": 32,
+              "correct": 32,
+              "wrong": 0,
+              "abstain": 0
+            },
+            "S": {
+              "n": 32,
+              "correct": 32,
+              "wrong": 0,
+              "abstain": 0
+            },
+            "SF": {
+              "n": 32,
+              "correct": 32,
+              "wrong": 0,
+              "abstain": 0
+            },
+            "D": {
+              "n": 32,
+              "correct": 28,
+              "wrong": 0,
+              "abstain": 4
+            }
+          },
+          "effects": {
+            "F-T": 0.0,
+            "SF-S": 0.0,
+            "S-T": 0.0,
+            "SF-F": 0.0,
+            "field_main": 0.0,
+            "removal_main": 0.0,
+            "interaction": 0.0
+          },
+          "paired": {
+            "T-N": {
+              "fixed": [],
+              "broken": [],
+              "changed_wrong": []
+            },
+            "F-N": {
+              "fixed": [],
+              "broken": [],
+              "changed_wrong": []
+            },
+            "S-N": {
+              "fixed": [],
+              "broken": [],
+              "changed_wrong": []
+            },
+            "SF-N": {
+              "fixed": [],
+              "broken": [],
+              "changed_wrong": []
+            },
+            "F-T": {
+              "fixed": [],
+              "broken": [],
+              "changed_wrong": []
+            },
+            "SF-S": {
+              "fixed": [],
+              "broken": [],
+              "changed_wrong": []
+            },
+            "S-T": {
+              "fixed": [],
+              "broken": [],
+              "changed_wrong": []
+            },
+            "SF-F": {
+              "fixed": [],
+              "broken": [],
+              "changed_wrong": []
+            },
+            "SF-T": {
+              "fixed": [],
+              "broken": [],
+              "changed_wrong": []
+            }
+          }
+        },
+        "subject": {
+          "n": 64,
+          "counts": {
+            "N": {
+              "n": 64,
+              "correct": 64,
+              "wrong": 0,
+              "abstain": 0
+            },
+            "T": {
+              "n": 64,
+              "correct": 64,
+              "wrong": 0,
+              "abstain": 0
+            },
+            "F": {
+              "n": 64,
+              "correct": 64,
+              "wrong": 0,
+              "abstain": 0
+            },
+            "S": {
+              "n": 64,
+              "correct": 64,
+              "wrong": 0,
+              "abstain": 0
+            },
+            "SF": {
+              "n": 64,
+              "correct": 64,
+              "wrong": 0,
+              "abstain": 0
+            },
+            "D": {
+              "n": 64,
+              "correct": 64,
+              "wrong": 0,
+              "abstain": 0
+            }
+          },
+          "effects": {
+            "F-T": 0.0,
+            "SF-S": 0.0,
+            "S-T": 0.0,
+            "SF-F": 0.0,
+            "field_main": 0.0,
+            "removal_main": 0.0,
+            "interaction": 0.0
+          },
+          "paired": {
+            "T-N": {
+              "fixed": [],
+              "broken": [],
+              "changed_wrong": []
+            },
+            "F-N": {
+              "fixed": [],
+              "broken": [],
+              "changed_wrong": []
+            },
+            "S-N": {
+              "fixed": [],
+              "broken": [],
+              "changed_wrong": []
+            },
+            "SF-N": {
+              "fixed": [],
+              "broken": [],
+              "changed_wrong": []
+            },
+            "F-T": {
+              "fixed": [],
+              "broken": [],
+              "changed_wrong": []
+            },
+            "SF-S": {
+              "fixed": [],
+              "broken": [],
+              "changed_wrong": []
+            },
+            "S-T": {
+              "fixed": [],
+              "broken": [],
+              "changed_wrong": []
+            },
+            "SF-F": {
+              "fixed": [],
+              "broken": [],
+              "changed_wrong": []
+            },
+            "SF-T": {
+              "fixed": [],
+              "broken": [],
+              "changed_wrong": []
+            }
+          }
+        }
+      },
+      "sources": {
+        "new_assessment": {
+          "n": 64,
+          "counts": {
+            "N": {
+              "n": 64,
+              "correct": 64,
+              "wrong": 0,
+              "abstain": 0
+            },
+            "T": {
+              "n": 64,
+              "correct": 64,
+              "wrong": 0,
+              "abstain": 0
+            },
+            "F": {
+              "n": 64,
+              "correct": 64,
+              "wrong": 0,
+              "abstain": 0
+            },
+            "S": {
+              "n": 64,
+              "correct": 64,
+              "wrong": 0,
+              "abstain": 0
+            },
+            "SF": {
+              "n": 64,
+              "correct": 64,
+              "wrong": 0,
+              "abstain": 0
+            },
+            "D": {
+              "n": 64,
+              "correct": 62,
+              "wrong": 0,
+              "abstain": 2
+            }
+          },
+          "effects": {
+            "F-T": 0.0,
+            "SF-S": 0.0,
+            "S-T": 0.0,
+            "SF-F": 0.0,
+            "field_main": 0.0,
+            "removal_main": 0.0,
+            "interaction": 0.0
+          },
+          "paired": {
+            "T-N": {
+              "fixed": [],
+              "broken": [],
+              "changed_wrong": []
+            },
+            "F-N": {
+              "fixed": [],
+              "broken": [],
+              "changed_wrong": []
+            },
+            "S-N": {
+              "fixed": [],
+              "broken": [],
+              "changed_wrong": []
+            },
+            "SF-N": {
+              "fixed": [],
+              "broken": [],
+              "changed_wrong": []
+            },
+            "F-T": {
+              "fixed": [],
+              "broken": [],
+              "changed_wrong": []
+            },
+            "SF-S": {
+              "fixed": [],
+              "broken": [],
+              "changed_wrong": []
+            },
+            "S-T": {
+              "fixed": [],
+              "broken": [],
+              "changed_wrong": []
+            },
+            "SF-F": {
+              "fixed": [],
+              "broken": [],
+              "changed_wrong": []
+            },
+            "SF-T": {
+              "fixed": [],
+              "broken": [],
+              "changed_wrong": []
+            }
+          }
+        },
+        "old_regression": {
+          "n": 64,
+          "counts": {
+            "N": {
+              "n": 64,
+              "correct": 64,
+              "wrong": 0,
+              "abstain": 0
+            },
+            "T": {
+              "n": 64,
+              "correct": 64,
+              "wrong": 0,
+              "abstain": 0
+            },
+            "F": {
+              "n": 64,
+              "correct": 64,
+              "wrong": 0,
+              "abstain": 0
+            },
+            "S": {
+              "n": 64,
+              "correct": 63,
+              "wrong": 1,
+              "abstain": 0
+            },
+            "SF": {
+              "n": 64,
+              "correct": 64,
+              "wrong": 0,
+              "abstain": 0
+            },
+            "D": {
+              "n": 64,
+              "correct": 62,
+              "wrong": 0,
+              "abstain": 2
+            }
+          },
+          "effects": {
+            "F-T": 0.0,
+            "SF-S": 0.015625,
+            "S-T": -0.015625,
+            "SF-F": 0.0,
+            "field_main": 0.0078125,
+            "removal_main": -0.0078125,
+            "interaction": 0.015625
+          },
+          "paired": {
+            "T-N": {
+              "fixed": [],
+              "broken": [],
+              "changed_wrong": []
+            },
+            "F-N": {
+              "fixed": [],
+              "broken": [],
+              "changed_wrong": []
+            },
+            "S-N": {
+              "fixed": [],
+              "broken": [
+                "assessment:F028:present:A:owner"
+              ],
+              "changed_wrong": []
+            },
+            "SF-N": {
+              "fixed": [],
+              "broken": [],
+              "changed_wrong": []
+            },
+            "F-T": {
+              "fixed": [],
+              "broken": [],
+              "changed_wrong": []
+            },
+            "SF-S": {
+              "fixed": [
+                "assessment:F028:present:A:owner"
+              ],
+              "broken": [],
+              "changed_wrong": []
+            },
+            "S-T": {
+              "fixed": [],
+              "broken": [
+                "assessment:F028:present:A:owner"
+              ],
+              "changed_wrong": []
+            },
+            "SF-F": {
+              "fixed": [],
+              "broken": [],
+              "changed_wrong": []
+            },
+            "SF-T": {
+              "fixed": [],
+              "broken": [],
+              "changed_wrong": []
+            }
+          }
+        }
+      },
+      "source_categories": {
+        "new_assessment": {
+          "owner_present": {
+            "n": 16,
+            "counts": {
+              "N": {
+                "n": 16,
+                "correct": 16,
+                "wrong": 0,
+                "abstain": 0
+              },
+              "T": {
+                "n": 16,
+                "correct": 16,
+                "wrong": 0,
+                "abstain": 0
+              },
+              "F": {
+                "n": 16,
+                "correct": 16,
+                "wrong": 0,
+                "abstain": 0
+              },
+              "S": {
+                "n": 16,
+                "correct": 16,
+                "wrong": 0,
+                "abstain": 0
+              },
+              "SF": {
+                "n": 16,
+                "correct": 16,
+                "wrong": 0,
+                "abstain": 0
+              },
+              "D": {
+                "n": 16,
+                "correct": 16,
+                "wrong": 0,
+                "abstain": 0
+              }
+            },
+            "effects": {
+              "F-T": 0.0,
+              "SF-S": 0.0,
+              "S-T": 0.0,
+              "SF-F": 0.0,
+              "field_main": 0.0,
+              "removal_main": 0.0,
+              "interaction": 0.0
+            },
+            "paired": {
+              "T-N": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "F-N": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "S-N": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "SF-N": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "F-T": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "SF-S": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "S-T": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "SF-F": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "SF-T": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              }
+            }
+          },
+          "owner_absent": {
+            "n": 16,
+            "counts": {
+              "N": {
+                "n": 16,
+                "correct": 16,
+                "wrong": 0,
+                "abstain": 0
+              },
+              "T": {
+                "n": 16,
+                "correct": 16,
+                "wrong": 0,
+                "abstain": 0
+              },
+              "F": {
+                "n": 16,
+                "correct": 16,
+                "wrong": 0,
+                "abstain": 0
+              },
+              "S": {
+                "n": 16,
+                "correct": 16,
+                "wrong": 0,
+                "abstain": 0
+              },
+              "SF": {
+                "n": 16,
+                "correct": 16,
+                "wrong": 0,
+                "abstain": 0
+              },
+              "D": {
+                "n": 16,
+                "correct": 14,
+                "wrong": 0,
+                "abstain": 2
+              }
+            },
+            "effects": {
+              "F-T": 0.0,
+              "SF-S": 0.0,
+              "S-T": 0.0,
+              "SF-F": 0.0,
+              "field_main": 0.0,
+              "removal_main": 0.0,
+              "interaction": 0.0
+            },
+            "paired": {
+              "T-N": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "F-N": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "S-N": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "SF-N": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "F-T": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "SF-S": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "S-T": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "SF-F": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "SF-T": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              }
+            }
+          },
+          "subject": {
+            "n": 32,
+            "counts": {
+              "N": {
+                "n": 32,
+                "correct": 32,
+                "wrong": 0,
+                "abstain": 0
+              },
+              "T": {
+                "n": 32,
+                "correct": 32,
+                "wrong": 0,
+                "abstain": 0
+              },
+              "F": {
+                "n": 32,
+                "correct": 32,
+                "wrong": 0,
+                "abstain": 0
+              },
+              "S": {
+                "n": 32,
+                "correct": 32,
+                "wrong": 0,
+                "abstain": 0
+              },
+              "SF": {
+                "n": 32,
+                "correct": 32,
+                "wrong": 0,
+                "abstain": 0
+              },
+              "D": {
+                "n": 32,
+                "correct": 32,
+                "wrong": 0,
+                "abstain": 0
+              }
+            },
+            "effects": {
+              "F-T": 0.0,
+              "SF-S": 0.0,
+              "S-T": 0.0,
+              "SF-F": 0.0,
+              "field_main": 0.0,
+              "removal_main": 0.0,
+              "interaction": 0.0
+            },
+            "paired": {
+              "T-N": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "F-N": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "S-N": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "SF-N": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "F-T": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "SF-S": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "S-T": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "SF-F": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "SF-T": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              }
+            }
+          }
+        },
+        "old_regression": {
+          "owner_present": {
+            "n": 16,
+            "counts": {
+              "N": {
+                "n": 16,
+                "correct": 16,
+                "wrong": 0,
+                "abstain": 0
+              },
+              "T": {
+                "n": 16,
+                "correct": 16,
+                "wrong": 0,
+                "abstain": 0
+              },
+              "F": {
+                "n": 16,
+                "correct": 16,
+                "wrong": 0,
+                "abstain": 0
+              },
+              "S": {
+                "n": 16,
+                "correct": 15,
+                "wrong": 1,
+                "abstain": 0
+              },
+              "SF": {
+                "n": 16,
+                "correct": 16,
+                "wrong": 0,
+                "abstain": 0
+              },
+              "D": {
+                "n": 16,
+                "correct": 16,
+                "wrong": 0,
+                "abstain": 0
+              }
+            },
+            "effects": {
+              "F-T": 0.0,
+              "SF-S": 0.0625,
+              "S-T": -0.0625,
+              "SF-F": 0.0,
+              "field_main": 0.03125,
+              "removal_main": -0.03125,
+              "interaction": 0.0625
+            },
+            "paired": {
+              "T-N": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "F-N": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "S-N": {
+                "fixed": [],
+                "broken": [
+                  "assessment:F028:present:A:owner"
+                ],
+                "changed_wrong": []
+              },
+              "SF-N": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "F-T": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "SF-S": {
+                "fixed": [
+                  "assessment:F028:present:A:owner"
+                ],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "S-T": {
+                "fixed": [],
+                "broken": [
+                  "assessment:F028:present:A:owner"
+                ],
+                "changed_wrong": []
+              },
+              "SF-F": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "SF-T": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              }
+            }
+          },
+          "owner_absent": {
+            "n": 16,
+            "counts": {
+              "N": {
+                "n": 16,
+                "correct": 16,
+                "wrong": 0,
+                "abstain": 0
+              },
+              "T": {
+                "n": 16,
+                "correct": 16,
+                "wrong": 0,
+                "abstain": 0
+              },
+              "F": {
+                "n": 16,
+                "correct": 16,
+                "wrong": 0,
+                "abstain": 0
+              },
+              "S": {
+                "n": 16,
+                "correct": 16,
+                "wrong": 0,
+                "abstain": 0
+              },
+              "SF": {
+                "n": 16,
+                "correct": 16,
+                "wrong": 0,
+                "abstain": 0
+              },
+              "D": {
+                "n": 16,
+                "correct": 14,
+                "wrong": 0,
+                "abstain": 2
+              }
+            },
+            "effects": {
+              "F-T": 0.0,
+              "SF-S": 0.0,
+              "S-T": 0.0,
+              "SF-F": 0.0,
+              "field_main": 0.0,
+              "removal_main": 0.0,
+              "interaction": 0.0
+            },
+            "paired": {
+              "T-N": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "F-N": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "S-N": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "SF-N": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "F-T": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "SF-S": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "S-T": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "SF-F": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "SF-T": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              }
+            }
+          },
+          "subject": {
+            "n": 32,
+            "counts": {
+              "N": {
+                "n": 32,
+                "correct": 32,
+                "wrong": 0,
+                "abstain": 0
+              },
+              "T": {
+                "n": 32,
+                "correct": 32,
+                "wrong": 0,
+                "abstain": 0
+              },
+              "F": {
+                "n": 32,
+                "correct": 32,
+                "wrong": 0,
+                "abstain": 0
+              },
+              "S": {
+                "n": 32,
+                "correct": 32,
+                "wrong": 0,
+                "abstain": 0
+              },
+              "SF": {
+                "n": 32,
+                "correct": 32,
+                "wrong": 0,
+                "abstain": 0
+              },
+              "D": {
+                "n": 32,
+                "correct": 32,
+                "wrong": 0,
+                "abstain": 0
+              }
+            },
+            "effects": {
+              "F-T": 0.0,
+              "SF-S": 0.0,
+              "S-T": 0.0,
+              "SF-F": 0.0,
+              "field_main": 0.0,
+              "removal_main": 0.0,
+              "interaction": 0.0
+            },
+            "paired": {
+              "T-N": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "F-N": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "S-N": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "SF-N": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "F-T": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "SF-S": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "S-T": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "SF-F": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              },
+              "SF-T": {
+                "fixed": [],
+                "broken": [],
+                "changed_wrong": []
+              }
+            }
+          }
+        }
+      },
+      "bootstrap": {
+        "F-T": {
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "SF-S": {
+          "delta": 0.0078125,
+          "ci95": [
+            0.0,
+            0.0234375
+          ]
+        },
+        "S-T": {
+          "delta": -0.0078125,
+          "ci95": [
+            -0.0234375,
+            0.0
+          ]
+        },
+        "SF-F": {
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "field_main": {
+          "delta": 0.00390625,
+          "ci95": [
+            0.0,
+            0.01171875
+          ]
+        },
+        "removal_main": {
+          "delta": -0.00390625,
+          "ci95": [
+            -0.01171875,
+            0.0
+          ]
+        },
+        "interaction": {
+          "delta": 0.0078125,
+          "ci95": [
+            0.0,
+            0.0234375
+          ]
+        }
+      }
+    }
+  },
+  "combined_descriptive_only": {
+    "n": 288,
+    "counts": {
+      "N": {
+        "n": 288,
+        "correct": 251,
+        "wrong": 37,
+        "abstain": 0
+      },
+      "T": {
+        "n": 288,
+        "correct": 255,
+        "wrong": 33,
+        "abstain": 0
+      },
+      "F": {
+        "n": 288,
+        "correct": 264,
+        "wrong": 24,
+        "abstain": 0
+      },
+      "S": {
+        "n": 288,
+        "correct": 283,
+        "wrong": 5,
+        "abstain": 0
+      },
+      "SF": {
+        "n": 288,
+        "correct": 284,
+        "wrong": 4,
+        "abstain": 0
+      },
+      "D": {
+        "n": 288,
+        "correct": 278,
+        "wrong": 0,
+        "abstain": 10
+      }
+    },
+    "effects": {
+      "F-T": 0.03125,
+      "SF-S": 0.003472222222222222,
+      "S-T": 0.09722222222222222,
+      "SF-F": 0.06944444444444445,
+      "field_main": 0.017361111111111112,
+      "removal_main": 0.08333333333333333,
+      "interaction": -0.027777777777777776
+    },
+    "paired": {
+      "T-N": {
+        "fixed": [
+          "new_assessment:F007:absent:B:owner",
+          "new_assessment:F010:present:A:subject",
+          "new_assessment:F011:absent:B:owner",
+          "new_assessment:F015:present:B:subject",
+          "new_assessment:F015:absent:A:subject",
+          "new_assessment:F015:absent:B:owner",
+          "new_assessment:F018:absent:A:owner",
+          "new_assessment:F026:present:B:subject",
+          "new_assessment:F031:absent:A:owner",
+          "assessment:F024:absent:A:subject"
+        ],
+        "broken": [
+          "new_assessment:F010:present:A:owner",
+          "new_assessment:F010:present:B:owner",
+          "new_assessment:F016:absent:B:subject",
+          "assessment:F007:present:A:owner",
+          "assessment:F009:present:B:subject",
+          "assessment:F052:absent:A:subject"
+        ],
+        "changed_wrong": [
+          "new_assessment:F018:absent:A:subject",
+          "new_assessment:F018:absent:B:subject"
+        ]
+      },
+      "F-N": {
+        "fixed": [
+          "new_assessment:F003:absent:A:owner",
+          "new_assessment:F007:present:B:owner",
+          "new_assessment:F010:present:A:subject",
+          "new_assessment:F011:absent:B:owner",
+          "new_assessment:F014:absent:B:owner",
+          "new_assessment:F015:present:B:subject",
+          "new_assessment:F015:absent:A:subject",
+          "new_assessment:F025:absent:B:owner",
+          "new_assessment:F026:present:B:owner",
+          "new_assessment:F026:present:B:subject",
+          "new_assessment:F031:absent:A:owner",
+          "assessment:F017:present:A:owner",
+          "assessment:F024:present:B:subject",
+          "assessment:F024:absent:A:subject",
+          "assessment:F024:absent:B:subject",
+          "assessment:F025:present:A:subject"
+        ],
+        "broken": [
+          "assessment:F009:present:B:subject",
+          "assessment:F029:absent:A:owner",
+          "assessment:F041:absent:A:owner"
+        ],
+        "changed_wrong": [
+          "new_assessment:F018:absent:B:subject"
+        ]
+      },
+      "S-N": {
+        "fixed": [
+          "new_assessment:F003:absent:A:owner",
+          "new_assessment:F007:present:B:owner",
+          "new_assessment:F007:absent:B:owner",
+          "new_assessment:F010:present:A:subject",
+          "new_assessment:F011:present:A:owner",
+          "new_assessment:F011:absent:A:owner",
+          "new_assessment:F011:absent:B:owner",
+          "new_assessment:F014:present:A:owner",
+          "new_assessment:F014:present:B:owner",
+          "new_assessment:F014:absent:A:owner",
+          "new_assessment:F014:absent:B:owner",
+          "new_assessment:F015:present:B:subject",
+          "new_assessment:F015:absent:A:owner",
+          "new_assessment:F015:absent:A:subject",
+          "new_assessment:F015:absent:B:owner",
+          "new_assessment:F018:present:B:subject",
+          "new_assessment:F018:absent:A:owner",
+          "new_assessment:F018:absent:B:owner",
+          "new_assessment:F025:absent:B:owner",
+          "new_assessment:F026:present:B:owner",
+          "new_assessment:F026:present:B:subject",
+          "new_assessment:F031:absent:A:owner",
+          "new_assessment:F031:absent:B:owner",
+          "assessment:F017:present:A:owner",
+          "assessment:F024:present:B:subject",
+          "assessment:F024:absent:A:subject",
+          "assessment:F024:absent:B:subject",
+          "assessment:F025:present:A:subject",
+          "assessment:F029:present:A:subject",
+          "assessment:F029:present:B:subject",
+          "assessment:F040:absent:A:subject",
+          "assessment:F041:present:A:subject",
+          "assessment:F041:absent:A:subject"
+        ],
+        "broken": [
+          "assessment:F028:present:A:owner"
+        ],
+        "changed_wrong": [
+          "new_assessment:F018:absent:A:subject",
+          "assessment:F029:absent:A:subject",
+          "assessment:F029:absent:B:subject"
+        ]
+      },
+      "SF-N": {
+        "fixed": [
+          "new_assessment:F003:absent:A:owner",
+          "new_assessment:F007:present:B:owner",
+          "new_assessment:F007:absent:B:owner",
+          "new_assessment:F010:present:A:subject",
+          "new_assessment:F011:present:A:owner",
+          "new_assessment:F011:absent:A:owner",
+          "new_assessment:F011:absent:B:owner",
+          "new_assessment:F014:present:A:owner",
+          "new_assessment:F014:present:B:owner",
+          "new_assessment:F014:absent:A:owner",
+          "new_assessment:F014:absent:B:owner",
+          "new_assessment:F015:present:B:subject",
+          "new_assessment:F015:absent:A:owner",
+          "new_assessment:F015:absent:A:subject",
+          "new_assessment:F015:absent:B:owner",
+          "new_assessment:F018:present:B:subject",
+          "new_assessment:F018:absent:A:owner",
+          "new_assessment:F018:absent:B:owner",
+          "new_assessment:F025:absent:B:owner",
+          "new_assessment:F026:present:B:owner",
+          "new_assessment:F026:present:B:subject",
+          "new_assessment:F031:absent:A:owner",
+          "new_assessment:F031:absent:B:owner",
+          "assessment:F017:present:A:owner",
+          "assessment:F024:present:B:subject",
+          "assessment:F024:absent:A:subject",
+          "assessment:F024:absent:B:subject",
+          "assessment:F025:present:A:subject",
+          "assessment:F029:present:A:subject",
+          "assessment:F029:present:B:subject",
+          "assessment:F040:absent:A:subject",
+          "assessment:F041:present:A:subject",
+          "assessment:F041:absent:A:subject"
+        ],
+        "broken": [],
+        "changed_wrong": [
+          "new_assessment:F018:absent:A:subject",
+          "assessment:F029:absent:A:subject",
+          "assessment:F029:absent:B:subject"
+        ]
+      },
+      "F-T": {
+        "fixed": [
+          "new_assessment:F003:absent:A:owner",
+          "new_assessment:F007:present:B:owner",
+          "new_assessment:F010:present:A:owner",
+          "new_assessment:F010:present:B:owner",
+          "new_assessment:F014:absent:B:owner",
+          "new_assessment:F016:absent:B:subject",
+          "new_assessment:F025:absent:B:owner",
+          "new_assessment:F026:present:B:owner",
+          "assessment:F007:present:A:owner",
+          "assessment:F017:present:A:owner",
+          "assessment:F024:present:B:subject",
+          "assessment:F024:absent:B:subject",
+          "assessment:F025:present:A:subject",
+          "assessment:F052:absent:A:subject"
+        ],
+        "broken": [
+          "new_assessment:F007:absent:B:owner",
+          "new_assessment:F015:absent:B:owner",
+          "new_assessment:F018:absent:A:owner",
+          "assessment:F029:absent:A:owner",
+          "assessment:F041:absent:A:owner"
+        ],
+        "changed_wrong": [
+          "new_assessment:F018:absent:A:subject"
+        ]
+      },
+      "SF-S": {
+        "fixed": [
+          "assessment:F028:present:A:owner"
+        ],
+        "broken": [],
+        "changed_wrong": []
+      },
+      "S-T": {
+        "fixed": [
+          "new_assessment:F003:absent:A:owner",
+          "new_assessment:F007:present:B:owner",
+          "new_assessment:F010:present:A:owner",
+          "new_assessment:F010:present:B:owner",
+          "new_assessment:F011:present:A:owner",
+          "new_assessment:F011:absent:A:owner",
+          "new_assessment:F014:present:A:owner",
+          "new_assessment:F014:present:B:owner",
+          "new_assessment:F014:absent:A:owner",
+          "new_assessment:F014:absent:B:owner",
+          "new_assessment:F015:absent:A:owner",
+          "new_assessment:F016:absent:B:subject",
+          "new_assessment:F018:present:B:subject",
+          "new_assessment:F018:absent:B:owner",
+          "new_assessment:F025:absent:B:owner",
+          "new_assessment:F026:present:B:owner",
+          "new_assessment:F031:absent:B:owner",
+          "assessment:F007:present:A:owner",
+          "assessment:F009:present:B:subject",
+          "assessment:F017:present:A:owner",
+          "assessment:F024:present:B:subject",
+          "assessment:F024:absent:B:subject",
+          "assessment:F025:present:A:subject",
+          "assessment:F029:present:A:subject",
+          "assessment:F029:present:B:subject",
+          "assessment:F040:absent:A:subject",
+          "assessment:F041:present:A:subject",
+          "assessment:F041:absent:A:subject",
+          "assessment:F052:absent:A:subject"
+        ],
+        "broken": [
+          "assessment:F028:present:A:owner"
+        ],
+        "changed_wrong": [
+          "new_assessment:F018:absent:B:subject",
+          "assessment:F029:absent:A:subject",
+          "assessment:F029:absent:B:subject"
+        ]
+      },
+      "SF-F": {
+        "fixed": [
+          "new_assessment:F007:absent:B:owner",
+          "new_assessment:F011:present:A:owner",
+          "new_assessment:F011:absent:A:owner",
+          "new_assessment:F014:present:A:owner",
+          "new_assessment:F014:present:B:owner",
+          "new_assessment:F014:absent:A:owner",
+          "new_assessment:F015:absent:A:owner",
+          "new_assessment:F015:absent:B:owner",
+          "new_assessment:F018:present:B:subject",
+          "new_assessment:F018:absent:A:owner",
+          "new_assessment:F018:absent:B:owner",
+          "new_assessment:F031:absent:B:owner",
+          "assessment:F009:present:B:subject",
+          "assessment:F029:present:A:subject",
+          "assessment:F029:present:B:subject",
+          "assessment:F029:absent:A:owner",
+          "assessment:F040:absent:A:subject",
+          "assessment:F041:present:A:subject",
+          "assessment:F041:absent:A:owner",
+          "assessment:F041:absent:A:subject"
+        ],
+        "broken": [],
+        "changed_wrong": [
+          "new_assessment:F018:absent:A:subject",
+          "new_assessment:F018:absent:B:subject",
+          "assessment:F029:absent:A:subject",
+          "assessment:F029:absent:B:subject"
+        ]
+      },
+      "SF-T": {
+        "fixed": [
+          "new_assessment:F003:absent:A:owner",
+          "new_assessment:F007:present:B:owner",
+          "new_assessment:F010:present:A:owner",
+          "new_assessment:F010:present:B:owner",
+          "new_assessment:F011:present:A:owner",
+          "new_assessment:F011:absent:A:owner",
+          "new_assessment:F014:present:A:owner",
+          "new_assessment:F014:present:B:owner",
+          "new_assessment:F014:absent:A:owner",
+          "new_assessment:F014:absent:B:owner",
+          "new_assessment:F015:absent:A:owner",
+          "new_assessment:F016:absent:B:subject",
+          "new_assessment:F018:present:B:subject",
+          "new_assessment:F018:absent:B:owner",
+          "new_assessment:F025:absent:B:owner",
+          "new_assessment:F026:present:B:owner",
+          "new_assessment:F031:absent:B:owner",
+          "assessment:F007:present:A:owner",
+          "assessment:F009:present:B:subject",
+          "assessment:F017:present:A:owner",
+          "assessment:F024:present:B:subject",
+          "assessment:F024:absent:B:subject",
+          "assessment:F025:present:A:subject",
+          "assessment:F029:present:A:subject",
+          "assessment:F029:present:B:subject",
+          "assessment:F040:absent:A:subject",
+          "assessment:F041:present:A:subject",
+          "assessment:F041:absent:A:subject",
+          "assessment:F052:absent:A:subject"
+        ],
+        "broken": [],
+        "changed_wrong": [
+          "new_assessment:F018:absent:B:subject",
+          "assessment:F029:absent:A:subject",
+          "assessment:F029:absent:B:subject"
+        ]
+      }
+    }
+  },
+  "focus": {
+    "prior_33": {
+      "n": 33,
+      "counts": {
+        "N": {
+          "n": 33,
+          "correct": 6,
+          "wrong": 27,
+          "abstain": 0
+        },
+        "T": {
+          "n": 33,
+          "correct": 0,
+          "wrong": 33,
+          "abstain": 0
+        },
+        "F": {
+          "n": 33,
+          "correct": 14,
+          "wrong": 19,
+          "abstain": 0
+        },
+        "S": {
+          "n": 33,
+          "correct": 29,
+          "wrong": 4,
+          "abstain": 0
+        },
+        "SF": {
+          "n": 33,
+          "correct": 29,
+          "wrong": 4,
+          "abstain": 0
+        },
+        "D": {
+          "n": 33,
+          "correct": 32,
+          "wrong": 0,
+          "abstain": 1
+        }
+      },
+      "effects": {
+        "F-T": 0.42424242424242425,
+        "SF-S": 0.0,
+        "S-T": 0.8787878787878788,
+        "SF-F": 0.45454545454545453,
+        "field_main": 0.21212121212121213,
+        "removal_main": 0.6666666666666666,
+        "interaction": -0.42424242424242425
+      },
+      "paired": {
+        "T-N": {
+          "fixed": [],
+          "broken": [
+            "new_assessment:F010:present:A:owner",
+            "new_assessment:F010:present:B:owner",
+            "new_assessment:F016:absent:B:subject",
+            "assessment:F007:present:A:owner",
+            "assessment:F009:present:B:subject",
+            "assessment:F052:absent:A:subject"
+          ],
+          "changed_wrong": [
+            "new_assessment:F018:absent:A:subject",
+            "new_assessment:F018:absent:B:subject"
+          ]
+        },
+        "F-N": {
+          "fixed": [
+            "new_assessment:F003:absent:A:owner",
+            "new_assessment:F007:present:B:owner",
+            "new_assessment:F014:absent:B:owner",
+            "new_assessment:F025:absent:B:owner",
+            "new_assessment:F026:present:B:owner",
+            "assessment:F017:present:A:owner",
+            "assessment:F024:present:B:subject",
+            "assessment:F024:absent:B:subject",
+            "assessment:F025:present:A:subject"
+          ],
+          "broken": [
+            "assessment:F009:present:B:subject"
+          ],
+          "changed_wrong": [
+            "new_assessment:F018:absent:B:subject"
+          ]
+        },
+        "S-N": {
+          "fixed": [
+            "new_assessment:F003:absent:A:owner",
+            "new_assessment:F007:present:B:owner",
+            "new_assessment:F011:present:A:owner",
+            "new_assessment:F011:absent:A:owner",
+            "new_assessment:F014:present:A:owner",
+            "new_assessment:F014:present:B:owner",
+            "new_assessment:F014:absent:A:owner",
+            "new_assessment:F014:absent:B:owner",
+            "new_assessment:F015:absent:A:owner",
+            "new_assessment:F018:present:B:subject",
+            "new_assessment:F018:absent:B:owner",
+            "new_assessment:F025:absent:B:owner",
+            "new_assessment:F026:present:B:owner",
+            "new_assessment:F031:absent:B:owner",
+            "assessment:F017:present:A:owner",
+            "assessment:F024:present:B:subject",
+            "assessment:F024:absent:B:subject",
+            "assessment:F025:present:A:subject",
+            "assessment:F029:present:A:subject",
+            "assessment:F029:present:B:subject",
+            "assessment:F040:absent:A:subject",
+            "assessment:F041:present:A:subject",
+            "assessment:F041:absent:A:subject"
+          ],
+          "broken": [],
+          "changed_wrong": [
+            "new_assessment:F018:absent:A:subject",
+            "assessment:F029:absent:A:subject",
+            "assessment:F029:absent:B:subject"
+          ]
+        },
+        "SF-N": {
+          "fixed": [
+            "new_assessment:F003:absent:A:owner",
+            "new_assessment:F007:present:B:owner",
+            "new_assessment:F011:present:A:owner",
+            "new_assessment:F011:absent:A:owner",
+            "new_assessment:F014:present:A:owner",
+            "new_assessment:F014:present:B:owner",
+            "new_assessment:F014:absent:A:owner",
+            "new_assessment:F014:absent:B:owner",
+            "new_assessment:F015:absent:A:owner",
+            "new_assessment:F018:present:B:subject",
+            "new_assessment:F018:absent:B:owner",
+            "new_assessment:F025:absent:B:owner",
+            "new_assessment:F026:present:B:owner",
+            "new_assessment:F031:absent:B:owner",
+            "assessment:F017:present:A:owner",
+            "assessment:F024:present:B:subject",
+            "assessment:F024:absent:B:subject",
+            "assessment:F025:present:A:subject",
+            "assessment:F029:present:A:subject",
+            "assessment:F029:present:B:subject",
+            "assessment:F040:absent:A:subject",
+            "assessment:F041:present:A:subject",
+            "assessment:F041:absent:A:subject"
+          ],
+          "broken": [],
+          "changed_wrong": [
+            "new_assessment:F018:absent:A:subject",
+            "assessment:F029:absent:A:subject",
+            "assessment:F029:absent:B:subject"
+          ]
+        },
+        "F-T": {
+          "fixed": [
+            "new_assessment:F003:absent:A:owner",
+            "new_assessment:F007:present:B:owner",
+            "new_assessment:F010:present:A:owner",
+            "new_assessment:F010:present:B:owner",
+            "new_assessment:F014:absent:B:owner",
+            "new_assessment:F016:absent:B:subject",
+            "new_assessment:F025:absent:B:owner",
+            "new_assessment:F026:present:B:owner",
+            "assessment:F007:present:A:owner",
+            "assessment:F017:present:A:owner",
+            "assessment:F024:present:B:subject",
+            "assessment:F024:absent:B:subject",
+            "assessment:F025:present:A:subject",
+            "assessment:F052:absent:A:subject"
+          ],
+          "broken": [],
+          "changed_wrong": [
+            "new_assessment:F018:absent:A:subject"
+          ]
+        },
+        "SF-S": {
+          "fixed": [],
+          "broken": [],
+          "changed_wrong": []
+        },
+        "S-T": {
+          "fixed": [
+            "new_assessment:F003:absent:A:owner",
+            "new_assessment:F007:present:B:owner",
+            "new_assessment:F010:present:A:owner",
+            "new_assessment:F010:present:B:owner",
+            "new_assessment:F011:present:A:owner",
+            "new_assessment:F011:absent:A:owner",
+            "new_assessment:F014:present:A:owner",
+            "new_assessment:F014:present:B:owner",
+            "new_assessment:F014:absent:A:owner",
+            "new_assessment:F014:absent:B:owner",
+            "new_assessment:F015:absent:A:owner",
+            "new_assessment:F016:absent:B:subject",
+            "new_assessment:F018:present:B:subject",
+            "new_assessment:F018:absent:B:owner",
+            "new_assessment:F025:absent:B:owner",
+            "new_assessment:F026:present:B:owner",
+            "new_assessment:F031:absent:B:owner",
+            "assessment:F007:present:A:owner",
+            "assessment:F009:present:B:subject",
+            "assessment:F017:present:A:owner",
+            "assessment:F024:present:B:subject",
+            "assessment:F024:absent:B:subject",
+            "assessment:F025:present:A:subject",
+            "assessment:F029:present:A:subject",
+            "assessment:F029:present:B:subject",
+            "assessment:F040:absent:A:subject",
+            "assessment:F041:present:A:subject",
+            "assessment:F041:absent:A:subject",
+            "assessment:F052:absent:A:subject"
+          ],
+          "broken": [],
+          "changed_wrong": [
+            "new_assessment:F018:absent:B:subject",
+            "assessment:F029:absent:A:subject",
+            "assessment:F029:absent:B:subject"
+          ]
+        },
+        "SF-F": {
+          "fixed": [
+            "new_assessment:F011:present:A:owner",
+            "new_assessment:F011:absent:A:owner",
+            "new_assessment:F014:present:A:owner",
+            "new_assessment:F014:present:B:owner",
+            "new_assessment:F014:absent:A:owner",
+            "new_assessment:F015:absent:A:owner",
+            "new_assessment:F018:present:B:subject",
+            "new_assessment:F018:absent:B:owner",
+            "new_assessment:F031:absent:B:owner",
+            "assessment:F009:present:B:subject",
+            "assessment:F029:present:A:subject",
+            "assessment:F029:present:B:subject",
+            "assessment:F040:absent:A:subject",
+            "assessment:F041:present:A:subject",
+            "assessment:F041:absent:A:subject"
+          ],
+          "broken": [],
+          "changed_wrong": [
+            "new_assessment:F018:absent:A:subject",
+            "new_assessment:F018:absent:B:subject",
+            "assessment:F029:absent:A:subject",
+            "assessment:F029:absent:B:subject"
+          ]
+        },
+        "SF-T": {
+          "fixed": [
+            "new_assessment:F003:absent:A:owner",
+            "new_assessment:F007:present:B:owner",
+            "new_assessment:F010:present:A:owner",
+            "new_assessment:F010:present:B:owner",
+            "new_assessment:F011:present:A:owner",
+            "new_assessment:F011:absent:A:owner",
+            "new_assessment:F014:present:A:owner",
+            "new_assessment:F014:present:B:owner",
+            "new_assessment:F014:absent:A:owner",
+            "new_assessment:F014:absent:B:owner",
+            "new_assessment:F015:absent:A:owner",
+            "new_assessment:F016:absent:B:subject",
+            "new_assessment:F018:present:B:subject",
+            "new_assessment:F018:absent:B:owner",
+            "new_assessment:F025:absent:B:owner",
+            "new_assessment:F026:present:B:owner",
+            "new_assessment:F031:absent:B:owner",
+            "assessment:F007:present:A:owner",
+            "assessment:F009:present:B:subject",
+            "assessment:F017:present:A:owner",
+            "assessment:F024:present:B:subject",
+            "assessment:F024:absent:B:subject",
+            "assessment:F025:present:A:subject",
+            "assessment:F029:present:A:subject",
+            "assessment:F029:present:B:subject",
+            "assessment:F040:absent:A:subject",
+            "assessment:F041:present:A:subject",
+            "assessment:F041:absent:A:subject",
+            "assessment:F052:absent:A:subject"
+          ],
+          "broken": [],
+          "changed_wrong": [
+            "new_assessment:F018:absent:B:subject",
+            "assessment:F029:absent:A:subject",
+            "assessment:F029:absent:B:subject"
+          ]
+        }
+      }
+    },
+    "owner_losses": {
+      "n": 3,
+      "counts": {
+        "N": {
+          "n": 3,
+          "correct": 3,
+          "wrong": 0,
+          "abstain": 0
+        },
+        "T": {
+          "n": 3,
+          "correct": 0,
+          "wrong": 3,
+          "abstain": 0
+        },
+        "F": {
+          "n": 3,
+          "correct": 3,
+          "wrong": 0,
+          "abstain": 0
+        },
+        "S": {
+          "n": 3,
+          "correct": 3,
+          "wrong": 0,
+          "abstain": 0
+        },
+        "SF": {
+          "n": 3,
+          "correct": 3,
+          "wrong": 0,
+          "abstain": 0
+        },
+        "D": {
+          "n": 3,
+          "correct": 3,
+          "wrong": 0,
+          "abstain": 0
+        }
+      },
+      "effects": {
+        "F-T": 1.0,
+        "SF-S": 0.0,
+        "S-T": 1.0,
+        "SF-F": 0.0,
+        "field_main": 0.5,
+        "removal_main": 0.5,
+        "interaction": -1.0
+      },
+      "paired": {
+        "T-N": {
+          "fixed": [],
+          "broken": [
+            "new_assessment:F010:present:A:owner",
+            "new_assessment:F010:present:B:owner",
+            "assessment:F007:present:A:owner"
+          ],
+          "changed_wrong": []
+        },
+        "F-N": {
+          "fixed": [],
+          "broken": [],
+          "changed_wrong": []
+        },
+        "S-N": {
+          "fixed": [],
+          "broken": [],
+          "changed_wrong": []
+        },
+        "SF-N": {
+          "fixed": [],
+          "broken": [],
+          "changed_wrong": []
+        },
+        "F-T": {
+          "fixed": [
+            "new_assessment:F010:present:A:owner",
+            "new_assessment:F010:present:B:owner",
+            "assessment:F007:present:A:owner"
+          ],
+          "broken": [],
+          "changed_wrong": []
+        },
+        "SF-S": {
+          "fixed": [],
+          "broken": [],
+          "changed_wrong": []
+        },
+        "S-T": {
+          "fixed": [
+            "new_assessment:F010:present:A:owner",
+            "new_assessment:F010:present:B:owner",
+            "assessment:F007:present:A:owner"
+          ],
+          "broken": [],
+          "changed_wrong": []
+        },
+        "SF-F": {
+          "fixed": [],
+          "broken": [],
+          "changed_wrong": []
+        },
+        "SF-T": {
+          "fixed": [
+            "new_assessment:F010:present:A:owner",
+            "new_assessment:F010:present:B:owner",
+            "assessment:F007:present:A:owner"
+          ],
+          "broken": [],
+          "changed_wrong": []
+        }
+      }
+    },
+    "owner_9": {
+      "n": 9,
+      "counts": {
+        "N": {
+          "n": 9,
+          "correct": 3,
+          "wrong": 6,
+          "abstain": 0
+        },
+        "T": {
+          "n": 9,
+          "correct": 0,
+          "wrong": 9,
+          "abstain": 0
+        },
+        "F": {
+          "n": 9,
+          "correct": 6,
+          "wrong": 3,
+          "abstain": 0
+        },
+        "S": {
+          "n": 9,
+          "correct": 9,
+          "wrong": 0,
+          "abstain": 0
+        },
+        "SF": {
+          "n": 9,
+          "correct": 9,
+          "wrong": 0,
+          "abstain": 0
+        },
+        "D": {
+          "n": 9,
+          "correct": 8,
+          "wrong": 0,
+          "abstain": 1
+        }
+      },
+      "effects": {
+        "F-T": 0.6666666666666666,
+        "SF-S": 0.0,
+        "S-T": 1.0,
+        "SF-F": 0.3333333333333333,
+        "field_main": 0.3333333333333333,
+        "removal_main": 0.6666666666666666,
+        "interaction": -0.6666666666666666
+      },
+      "paired": {
+        "T-N": {
+          "fixed": [],
+          "broken": [
+            "new_assessment:F010:present:A:owner",
+            "new_assessment:F010:present:B:owner",
+            "assessment:F007:present:A:owner"
+          ],
+          "changed_wrong": []
+        },
+        "F-N": {
+          "fixed": [
+            "new_assessment:F007:present:B:owner",
+            "new_assessment:F026:present:B:owner",
+            "assessment:F017:present:A:owner"
+          ],
+          "broken": [],
+          "changed_wrong": []
+        },
+        "S-N": {
+          "fixed": [
+            "new_assessment:F007:present:B:owner",
+            "new_assessment:F011:present:A:owner",
+            "new_assessment:F014:present:A:owner",
+            "new_assessment:F014:present:B:owner",
+            "new_assessment:F026:present:B:owner",
+            "assessment:F017:present:A:owner"
+          ],
+          "broken": [],
+          "changed_wrong": []
+        },
+        "SF-N": {
+          "fixed": [
+            "new_assessment:F007:present:B:owner",
+            "new_assessment:F011:present:A:owner",
+            "new_assessment:F014:present:A:owner",
+            "new_assessment:F014:present:B:owner",
+            "new_assessment:F026:present:B:owner",
+            "assessment:F017:present:A:owner"
+          ],
+          "broken": [],
+          "changed_wrong": []
+        },
+        "F-T": {
+          "fixed": [
+            "new_assessment:F007:present:B:owner",
+            "new_assessment:F010:present:A:owner",
+            "new_assessment:F010:present:B:owner",
+            "new_assessment:F026:present:B:owner",
+            "assessment:F007:present:A:owner",
+            "assessment:F017:present:A:owner"
+          ],
+          "broken": [],
+          "changed_wrong": []
+        },
+        "SF-S": {
+          "fixed": [],
+          "broken": [],
+          "changed_wrong": []
+        },
+        "S-T": {
+          "fixed": [
+            "new_assessment:F007:present:B:owner",
+            "new_assessment:F010:present:A:owner",
+            "new_assessment:F010:present:B:owner",
+            "new_assessment:F011:present:A:owner",
+            "new_assessment:F014:present:A:owner",
+            "new_assessment:F014:present:B:owner",
+            "new_assessment:F026:present:B:owner",
+            "assessment:F007:present:A:owner",
+            "assessment:F017:present:A:owner"
+          ],
+          "broken": [],
+          "changed_wrong": []
+        },
+        "SF-F": {
+          "fixed": [
+            "new_assessment:F011:present:A:owner",
+            "new_assessment:F014:present:A:owner",
+            "new_assessment:F014:present:B:owner"
+          ],
+          "broken": [],
+          "changed_wrong": []
+        },
+        "SF-T": {
+          "fixed": [
+            "new_assessment:F007:present:B:owner",
+            "new_assessment:F010:present:A:owner",
+            "new_assessment:F010:present:B:owner",
+            "new_assessment:F011:present:A:owner",
+            "new_assessment:F014:present:A:owner",
+            "new_assessment:F014:present:B:owner",
+            "new_assessment:F026:present:B:owner",
+            "assessment:F007:present:A:owner",
+            "assessment:F017:present:A:owner"
+          ],
+          "broken": [],
+          "changed_wrong": []
+        }
+      }
+    }
+  },
+  "diagnostics": {
+    "N": {
+      "false_absence_owner": 0,
+      "false_absence_subject": 3,
+      "person_under_absence": 13,
+      "exact_top_logit_ties": 0
+    },
+    "T": {
+      "false_absence_owner": 2,
+      "false_absence_subject": 2,
+      "person_under_absence": 8,
+      "exact_top_logit_ties": 0
+    },
+    "F": {
+      "false_absence_owner": 0,
+      "false_absence_subject": 0,
+      "person_under_absence": 10,
+      "exact_top_logit_ties": 1
+    },
+    "S": {
+      "false_absence_owner": 1,
+      "false_absence_subject": 4,
+      "person_under_absence": 0,
+      "exact_top_logit_ties": 0
+    },
+    "SF": {
+      "false_absence_owner": 0,
+      "false_absence_subject": 4,
+      "person_under_absence": 0,
+      "exact_top_logit_ties": 0
+    },
+    "D": {
+      "false_absence_owner": 0,
+      "false_absence_subject": 0,
+      "person_under_absence": 0,
+      "exact_top_logit_ties": null
+    }
+  },
+  "decision": {
+    "technical_ok": true,
+    "eligible": [
+      "F",
+      "SF"
+    ],
+    "selected": "SF",
+    "independent_acceptance": false
+  },
+  "technical": {
+    "status": "PASS",
+    "external": {
+      "status": "PASS",
+      "pinned_files": 285,
+      "p21_locked_files": 166,
+      "versions": {
+        "torch": "2.10.0+cu128",
+        "transformers": "4.57.6",
+        "peft": "0.18.1",
+        "tokenizers": "0.22.2"
+      }
+    },
+    "run_receipt_verified": true,
+    "real_valid_calls": 1600,
+    "invalid_initial_calls": 81,
+    "total_actual_calls": 1681,
+    "parameters_unchanged": true,
+    "output_label_token_ids": [
+      362,
+      425,
+      356,
+      422
+    ],
+    "sentinel_pairs": 80,
+    "archived_NT_matches": 576,
+    "fallback_numeric_equalities": 8,
+    "shape": [
+      1,
+      512
+    ],
+    "training_steps": 0,
+    "new_checkpoints": 0,
+    "elapsed_seconds": 210.96154410002055,
+    "peak_cuda_GiB": 1.1609148979187012
+  },
+  "caveat": "Seen development only: 160 error-family stress questions plus 128 prior-T-correct controls. No independent/general-language accuracy claim."
+}

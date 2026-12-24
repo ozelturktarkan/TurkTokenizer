@@ -1,0 +1,87 @@
+{
+  "conclusion": "Bu küçük duygu sınıflandırma deneyinde P21 ile standart byte-BPE arasında güvenilir görev üstünlüğü gösterilemedi.",
+  "macro_f1_difference": 0.01664706970465024,
+  "macro_f1_difference_interval": {
+    "low": -0.025571531375065043,
+    "high": 0.058906813491929985,
+    "bootstrap_mean": 0.016583799876848018
+  },
+  "task": {
+    "p21": {
+      "macro_f1": 0.8074765019070895,
+      "accuracy": 0.8075,
+      "log_loss": 0.5195569879485188
+    },
+    "bpe32k": {
+      "macro_f1": 0.7908294322024393,
+      "accuracy": 0.7908333333333334,
+      "log_loss": 0.5618754097644129
+    },
+    "fallback2304": {
+      "macro_f1": 0.803318665324869,
+      "accuracy": 0.8033333333333333,
+      "log_loss": 0.5133863189442002
+    }
+  },
+  "tokens": {
+    "documents": 84,
+    "utf8_bytes": 75126,
+    "characters": 69239,
+    "tokens": {
+      "p21": 33173,
+      "bpe32k": 18310,
+      "fallback2304": 33970
+    },
+    "p21_vs_standard_token_change": 0.8117422173675588
+  },
+  "runtime": {
+    "p21": {
+      "load_seconds": 8.448196500001359,
+      "vocabulary_size": 345127,
+      "encode_seconds": 3.2289444000052754,
+      "decode_seconds": 0.01667569999699481,
+      "utf8_bytes": 23760,
+      "median_encode_document_seconds": 0.10826244999771006,
+      "memory_load_mib": 563.85546875,
+      "memory_work_mib": 597.671875,
+      "memory_pagefile_mib": 570.3671875,
+      "first_encounter_encode_seconds": 54.227785199997015,
+      "first_encounter_decode_seconds": 0.007947399994009174,
+      "first_encounter_load_seconds": 8.497505499995896,
+      "input_embedding_fp16_d512_mib": 337.0380859375
+    },
+    "bpe32k": {
+      "load_seconds": 0.10292799999297131,
+      "vocabulary_size": 26930,
+      "encode_seconds": 0.012397900005453266,
+      "decode_seconds": 0.0023617000406375155,
+      "utf8_bytes": 23760,
+      "median_encode_document_seconds": 0.00040314999932888895,
+      "memory_load_mib": 24.86328125,
+      "memory_work_mib": 26.4296875,
+      "memory_pagefile_mib": 17.34765625,
+      "first_encounter_encode_seconds": 0.010349999982281588,
+      "first_encounter_decode_seconds": 0.0012786000152118504,
+      "first_encounter_load_seconds": 0.10358690000430215,
+      "input_embedding_fp16_d512_mib": 26.298828125
+    },
+    "fallback2304": {
+      "load_seconds": 0.007999900000868365,
+      "vocabulary_size": 2304,
+      "encode_seconds": 0.03918249998241663,
+      "decode_seconds": 0.003200100050889887,
+      "utf8_bytes": 23760,
+      "median_encode_document_seconds": 0.0013318500059540384,
+      "memory_load_mib": 19.87890625,
+      "memory_work_mib": 19.921875,
+      "memory_pagefile_mib": 12.00390625,
+      "first_encounter_encode_seconds": 0.019439600000623614,
+      "first_encounter_decode_seconds": 0.0016638999804854393,
+      "first_encounter_load_seconds": 0.009301799989771098,
+      "input_embedding_fp16_d512_mib": 2.25
+    }
+  },
+  "p21_vs_standard_encode_time_ratio": 260.4428490780706,
+  "p21_changed": false,
+  "llm_quality_claim": false
+}

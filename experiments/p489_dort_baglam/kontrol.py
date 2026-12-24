@@ -1,0 +1,130 @@
+"""Karşı örnekler ve maskeleme denetimleri yalnız kullanıcı koşusunda çalışır."""
+import json
+from .bag import evaluate
+from .olcum import compare
+from .izler import history_for
+from .hazirla import require
+
+
+def tests():
+    passed=[]
+    def check(label,ok):
+        require(ok and label not in passed,label)
+        passed.append(label)
+    def key(r,p,*ts,end=None):
+        return json.dumps([r,p,[[t,"-"]for t in ts],end or p],ensure_ascii=False)
+    def w(raw,*keys,group=0,complete=True):
+        return dict(raw=raw,keys=list(keys),word=bool(keys),complete=complete,group=group)
+    def pick(seq,i=1,h=()):
+        return evaluate(seq,i,h)["history"]["paths"]
+
+    verb=key("duy","VERB","TAM_PAST","AGR_2_SING")
+    cop=key("duy","NOUN","COP_PAST","AGR_2_SING",end="VERB")
+    past=w("duydun",verb,cop)
+    obj=w("sesi",key("ses","NOUN","CASE_ACC"))
+    noun=w("ses",key("ses","NOUN"))
+    pl=w("sesler",key("ses","NOUN","NUMBER_PL"))
+    q=w("mu",key("mu","PART"))
+    det=w("bir",key("bir","DET"))
+    check("Belirtme ve geçmiş",pick([obj,past])==[verb])
+    check("Çoğul ve geçmiş",pick([pl,past])==[verb])
+    check("İkinci kişi sorusu",pick([past,q],0)==[verb])
+    check("Eksik rakip",not pick([obj,w("duydun",verb)]))
+    check("Etiketsiz soru",not pick([past,w("mu")],0))
+    check("Belirleyiciden sonra dur",not pick([det,past,q]))
+    check("Başka kökün rakibi",not pick([obj,w("x",verb,key("başka","NOUN","COP_PAST","AGR_2_SING",end="VERB"))]))
+    check("Kişi uyuşmazlığı",not pick([obj,w("x",verb,key("duy","NOUN","COP_PAST","AGR_3_SING",end="VERB"))]))
+    check("Grup sınırı",not pick([dict(obj,group=2),past]))
+    check("Hedef araması eksik",not pick([obj,dict(past,complete=False)]))
+    check("Komşu araması eksik",not pick([dict(obj,complete=False),past]))
+    cond=key("yaz","VERB","TAM_COND","AGR_3_SING")
+    choice=w("yazsa",cond,key("yaz","NOUN","COP_COND","AGR_3_SING",end="VERB"))
+    ne=w("ne",key("ne","PRON"))
+    olur=w("olur",key("ol","VERB","TAM_AOR","AGR_3_SING"))
+    bile=w("bile",key("bile","ADV"))
+    able=w("görebilir",key("gör","VERB","ABILITY","TAM_AOR","AGR_3_SING"))
+    check("Koşul ve sonuç",pick([obj,choice,ne,olur])==[cond])
+    check("Eksik sonuç",not pick([obj,choice,ne]))
+    check("Eksik sol kanıt",not pick([choice,ne,olur],0))
+    check("Ödünleme ve yeterlik",pick([choice,bile,obj,able],0)==[cond])
+    check("Ödünlemede yeterlik gerekli",not pick([choice,bile,obj,olur],0))
+    check("Ödünlemede nesne gerekli",not pick([choice,bile,noun,able],0))
+
+    title=w("Başkan",key("başkan","NOUN"))
+    first=w("Ali",key("ali","PROPN"))
+    proper=key("deniz","PROPN")
+    common=key("deniz","NOUN")
+    surname=w("Deniz",common,proper)
+    pair=[title,first,surname]
+    check("Unvan ve soyadı",pick(pair,2)==[proper])
+    check("Unvan ve ad",pick([title,surname,first])==[proper])
+    check("Büyük harf tek başına yetmez",not pick([surname,noun],0))
+    check("Küçük harfli ad",not pick([title,first,w("deniz",common,proper)],2))
+    check("Kurum başı",not pick(pair+[w("Üniversitesi",key("üniversite","NOUN","POSS_3_SING"))],2))
+    check("Eksik unvan",not pick([dict(title,complete=False),first,surname],2))
+    said=w("dedi",key("de","VERB","TAM_PAST","AGR_3_SING"))
+    repeated=[surname,w(","),noun,said]
+    check("Önceki soyadı",pick(repeated,0,[pair])==[proper])
+    check("Önceki kayıt yok",not pick(repeated,0))
+    check("İki ayrı kişi",not pick(repeated,0,[pair,[title,w("Can",key("can","PROPN")),surname]]))
+    check("Aktarım yok",not pick(repeated[:-1],0,[pair]))
+    check("Komşu kayıt sırası",history_for("1.2.3",{"1.2.3":repeated,"1.2.2":pair})==[pair])
+    check("Kayıt atlama yok",not history_for("1.2.3",{"1.2.3":repeated,"1.2.1":pair}))
+    check("Belgeler arası geçiş yok",not history_for("1.2.3",{"1.2.3":repeated,"1.1.2":pair}))
+    check("Tasarım geçmişi yok",not history_for("P/N1",{"P/N1":pair}))
+
+    ger=key("kay","VERB","CONV_IP",end="ADV")
+    loss=key("kayıp","NOUN")
+    ambiguity=w("kayıp",ger,loss,key("kayıp","ADJ"))
+    manner=w("sessizce",key("sessizce","ADV"))
+    motion=w("gitti",key("git","VERB","TAM_PAST","AGR_3_SING"))
+    adj=w("ekonomik",key("ekonomik","ADJ"))
+    gen=w("evin",key("ev","NOUN","CASE_GEN"))
+    check("Hareket zinciri",pick([manner,ambiguity,motion])==[ger])
+    check("Belirteç gerekli",not pick([noun,ambiguity,motion]))
+    check("Hareket fiili gerekli",not pick([manner,ambiguity,said]))
+    check("Başlık",pick([dict(adj,raw="EKONOMİK"),dict(ambiguity,raw="KAYIP"),gen])==[loss])
+    check("Yalnız büyük harf yetersiz",not pick([dict(adj,raw="EKONOMİK"),dict(ambiguity,raw="KAYIP")]))
+    phrase=[det,ambiguity,w("söz",key("söz","NOUN")),w("konusu",key("konu","NOUN","POSS_3_SING"))]
+    check("Söz konusu",pick(phrase)==[loss])
+    check("Yarım kalıp",not pick(phrase[:3]))
+    n=key("kayıp","NOUN","NUMBER_PL","POSS_1_PLUR")
+    a=key("kayıp","ADJ","ZERO_NOUN","NUMBER_PL","POSS_1_PLUR",end="NOUN")
+    losses=w("kayıplarımız",n,a)
+    growing=w("giderek",key("git","VERB","CONV_ARAK",end="ADV"))
+    check("Kök türü açık",pick([adj,losses,growing])==[n,a])
+    check("İyelik tek başına yetmez",not pick([adj,losses]))
+
+    ben=w("Ben",key("ben","PRON"))
+    pred=key("öğretmen","NOUN","COP_PRESENT","AGR_1_SING",end="VERB")
+    owned=key("öğretmen","NOUN","POSS_1_SING")
+    student=w("öğretmenim",pred,owned)
+    check("Kişi ve ad yüklemi",pick([ben,det,student],2)==[pred])
+    check("Sayı ve süre sıfatı",pick([ben,w("30"),w("yıllık",key("yıllık","ADJ")),det,student],4)==[pred])
+    check("Nokta özneyi keser",not pick([ben,w("."),det,student],3))
+    check("Özne kanıtı gerekli",not pick([det,student]))
+    part=key("oku","VERB","PART_DIK","POSS_3_SING",end="ADJ")
+    nom=key("oku","VERB","PART_DIK","POSS_3_SING",end="NOUN")
+    participle=w("okuduğu",part,nom)
+    link=w("ve",key("ve","CONJ"))
+    future=w("yazacağı",key("yaz","VERB","PART_FUT","POSS_3_SING",end="ADJ"))
+    check("Ortak ad",pick([gen,participle,link,future,pl])==[part])
+    check("Ortak ad eksik",not pick([gen,participle,link,future]))
+    check("Tamlayan eksik",not pick([noun,participle,link,future,pl]))
+    check("Kişiler farklı",not pick([gen,participle,link,w("yazacağın",key("yaz","VERB","PART_FUT","POSS_2_SING",end="ADJ")),pl]))
+    poss=key("bölüm","NOUN","POSS_3_SING")
+    acc=key("bölüm","NOUN","CASE_ACC")
+    section=w("bölümü",poss,acc)
+    earlier=[gen,det,section]
+    later=[w("Ancak",key("ancak","CONJ")),det,section]
+    check("Açık tamlayan",pick(earlier,2)==[poss])
+    check("Önceki tamlayan",pick(later,2,[earlier])==[poss])
+    check("Önceki tamlayan yok",not pick(later,2))
+    choose=w("seçin",key("seç","VERB","TAM_IMP","AGR_2_PLUR"))
+    check("Nesne isteyen fiil",pick([det,section,choose])==[acc])
+    check("Çatışma ertelenir",not pick(earlier+[choose],2))
+    ref=dict(baseline=dict(paths=[n]),source=a,preferred=[])
+    check("İki anahtar da korunur",compare(ref,dict(paths=[n,a]))["state"]=="ikisi")
+    check("Yalnız kaynak",compare(ref,dict(paths=[a]))["state"]=="kaynak")
+    check("Yol yok",compare(ref,dict(paths=[]))["state"]=="ertele")
+    return passed

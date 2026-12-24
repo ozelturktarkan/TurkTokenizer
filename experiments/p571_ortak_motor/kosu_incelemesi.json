@@ -1,0 +1,111 @@
+{
+  "phase": "P571",
+  "run": "20261224T015500786974Z",
+  "author": "agent_draft",
+  "preparation_sha256": "12a8f1206fdace8b0fe7385f666c791769bff2562775fa1ae7b0e7c14758591f",
+  "receipt_sha256": "2c79e9fb7d8e64149ea76d43df064335bb70aed23024e0f55b1a92783cb60eee",
+  "rerun": false,
+  "training_applied": false,
+  "calibration_applied": false,
+  "threshold_search": false,
+  "labels_changed": false,
+  "production_changed": false,
+  "applied": false,
+  "independent_result": false,
+  "sealed_test_used": false,
+  "automatic_selection": false,
+  "development_only": true,
+  "source_run": "20261224T000601079683Z",
+  "reference_run": "20261223T225904506771Z",
+  "experimental_baseline": "P185",
+  "stable": "P21",
+  "published": false,
+  "engine": {
+    "a1": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+    "a3": "P181C:P21:66f32acc629b41b43dbc90b20c92fa09c587fcff06f368c90c9bbebe6173112b:90af1a6da18ec6e570263106f5c5e0d17b7d6bbbd2474511266991d1c76f71c6:294cac0e56c43242fbd0f9faf446f0a87a74d5300ac05a12d2fe540cd6649e81:0fbc653fe42f2689968f9694a69ed149caca489f18bd375d2351c61f749b9ae8:ce380cab054137985c3ec75ba67c2cf0d253d1c162379ee057ce1c12ec7d79b8:540ec3b4348f9fceaeb3e1f7f738ac2974da6d9527da5f017edefa4b77427f41:isaret",
+    "a2": "P571:f7caaf5ecaa45e4edff2e1f54da763abe119bff441da0d11adc4d680b86d2eb4"
+  },
+  "positions": 28450,
+  "exact": true,
+  "comparison": {
+    "sizes": {
+      "all": 28450,
+      "correct": 22021,
+      "blocks": 27,
+      "panel": 515,
+      "gain": 46,
+      "recovery": 42,
+      "diff": 0,
+      "loss": 0,
+      "delta": 73
+    },
+    "same": {
+      "all": 28450,
+      "correct": 22021,
+      "blocks": 27,
+      "panel": 515,
+      "gain": 46,
+      "recovery": 42,
+      "diff": 0,
+      "loss": 0,
+      "delta": 73
+    },
+    "states": {
+      "P185": {
+        "correct": 21975,
+        "bpe": 4653,
+        "wrong": 415,
+        "split": 110,
+        "unknown": 1297
+      },
+      "p568": {
+        "correct": 22021,
+        "bpe": 4634,
+        "wrong": 388,
+        "split": 110,
+        "unknown": 1297
+      },
+      "p571": {
+        "correct": 22021,
+        "bpe": 4634,
+        "wrong": 388,
+        "split": 110,
+        "unknown": 1297
+      }
+    },
+    "sentences": 2497,
+    "slots": 28065,
+    "same_sentences": 2497,
+    "arms": {
+      "P185": 2497,
+      "A": 2497,
+      "B": 2497
+    },
+    "historical": 489,
+    "panel_correct": 484,
+    "external_bpe": 5,
+    "gains": 46,
+    "blocks": 27,
+    "losses": 0,
+    "seconds": 997.9014061004273,
+    "tokens": 99685
+  },
+  "vs_P185": {
+    "DEV": {
+      "bpe_to_correct": 41,
+      "wrong_to_bpe": 12
+    },
+    "P225": {
+      "bpe_to_correct": 5,
+      "wrong_to_bpe": 15
+    }
+  },
+  "validation": {
+    "sources": 1098,
+    "package": 15,
+    "outputs": 16,
+    "checks": 49,
+    "batches": 51
+  },
+  "next_proposal": "P572 dağıtım bağımlılıkları, temiz kurulum ve arşiv eşitliği"
+}

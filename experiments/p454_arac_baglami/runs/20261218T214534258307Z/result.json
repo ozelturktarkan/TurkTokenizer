@@ -1,0 +1,2910 @@
+{
+  "phase": "P454",
+  "totals": {
+    "main": 37,
+    "main_unique": 36,
+    "controls": 49,
+    "traces": 1220,
+    "stages": {
+      "p453": {
+        "total": 37,
+        "verdicts": {
+          "ertele": 13,
+          "uyum": 23,
+          "sinir_farki": 1
+        },
+        "source": 24,
+        "unique": 16,
+        "multiple": 7
+      },
+      "sinir": {
+        "total": 37,
+        "verdicts": {
+          "ertele": 13,
+          "uyum": 24
+        },
+        "source": 24,
+        "unique": 17,
+        "multiple": 7
+      },
+      "eylem": {
+        "total": 37,
+        "verdicts": {
+          "uyum": 28,
+          "ertele": 9
+        },
+        "source": 28,
+        "unique": 20,
+        "multiple": 8
+      },
+      "virgul": {
+        "total": 37,
+        "verdicts": {
+          "uyum": 31,
+          "ertele": 6
+        },
+        "source": 31,
+        "unique": 23,
+        "multiple": 8
+      },
+      "tekrar": {
+        "total": 37,
+        "verdicts": {
+          "uyum": 36,
+          "ertele": 1
+        },
+        "source": 36,
+        "unique": 27,
+        "multiple": 9
+      },
+      "basvuru": {
+        "total": 37,
+        "verdicts": {
+          "uyum": 37
+        },
+        "source": 37,
+        "unique": 28,
+        "multiple": 9
+      }
+    },
+    "primary": "tekrar",
+    "kept": 37,
+    "recovered": 12,
+    "fixed": 1,
+    "preserved": 23,
+    "single_kept": 16,
+    "unchanged": 23,
+    "stable_controls": 49,
+    "stable_extra": 2,
+    "reference_only": 1
+  },
+  "rows": [
+    {
+      "position": "2.1.2102/3",
+      "name": "Grup İlkesi Nesne Düzenleyicisi",
+      "raw": "Düzenleyicisi",
+      "old_name": "Grup İlkesi Nesne Düzenleyicisi",
+      "proposed": "Grup İlkesi Nesne Düzenleyicisi",
+      "scores": {
+        "p453": {
+          "n": 0,
+          "source": false,
+          "verdict": "ertele",
+          "unique": false
+        },
+        "sinir": {
+          "n": 0,
+          "source": false,
+          "verdict": "ertele",
+          "unique": false
+        },
+        "eylem": {
+          "n": 3,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false
+        },
+        "virgul": {
+          "n": 3,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false
+        },
+        "tekrar": {
+          "n": 3,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false
+        },
+        "basvuru": {
+          "n": 3,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false
+        }
+      },
+      "step": "eylem",
+      "proof": {
+        "eylem": {
+          "rule": "ic_iyelik_edilgen",
+          "address": "2.1.2102/4",
+          "raw": "açılır",
+          "key": "[\"aç\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        }
+      },
+      "first_gain": "eylem",
+      "source_kept": true,
+      "applied": false
+    },
+    {
+      "position": "2.1.1785/1",
+      "name": "Olay Görüntüleyicisi",
+      "raw": "Görüntüleyicisi",
+      "old_name": "Olay Görüntüleyicisi",
+      "proposed": "Olay Görüntüleyicisi",
+      "scores": {
+        "p453": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false
+        },
+        "sinir": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false
+        },
+        "eylem": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false
+        },
+        "virgul": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false
+        },
+        "tekrar": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false
+        },
+        "basvuru": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false
+        }
+      },
+      "step": null,
+      "proof": {},
+      "first_gain": "p453",
+      "source_kept": true,
+      "applied": false
+    },
+    {
+      "position": "2.1.1809/1",
+      "name": "Olay Görüntüleyicisi",
+      "raw": "Görüntüleyicisi",
+      "old_name": "Olay Görüntüleyicisi",
+      "proposed": "Olay Görüntüleyicisi",
+      "scores": {
+        "p453": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false
+        },
+        "sinir": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false
+        },
+        "eylem": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false
+        },
+        "virgul": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false
+        },
+        "tekrar": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false
+        },
+        "basvuru": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false
+        }
+      },
+      "step": null,
+      "proof": {},
+      "first_gain": "p453",
+      "source_kept": true,
+      "applied": false
+    },
+    {
+      "position": "2.1.1815/1",
+      "name": "Olay Görüntüleyicisi",
+      "raw": "Görüntüleyicisi",
+      "old_name": "Olay Görüntüleyicisi",
+      "proposed": "Olay Görüntüleyicisi",
+      "scores": {
+        "p453": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false
+        },
+        "sinir": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false
+        },
+        "eylem": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false
+        },
+        "virgul": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false
+        },
+        "tekrar": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false
+        },
+        "basvuru": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false
+        }
+      },
+      "step": null,
+      "proof": {},
+      "first_gain": "p453",
+      "source_kept": true,
+      "applied": false
+    },
+    {
+      "position": "2.1.1819/1",
+      "name": "Olay Görüntüleyicisi",
+      "raw": "Görüntüleyicisi",
+      "old_name": "Olay Görüntüleyicisi",
+      "proposed": "Olay Görüntüleyicisi",
+      "scores": {
+        "p453": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false
+        },
+        "sinir": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false
+        },
+        "eylem": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false
+        },
+        "virgul": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false
+        },
+        "tekrar": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false
+        },
+        "basvuru": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false
+        }
+      },
+      "step": null,
+      "proof": {},
+      "first_gain": "p453",
+      "source_kept": true,
+      "applied": false
+    },
+    {
+      "position": "2.1.1823/1",
+      "name": "Olay Görüntüleyicisi",
+      "raw": "Görüntüleyicisi",
+      "old_name": "Olay Görüntüleyicisi",
+      "proposed": "Olay Görüntüleyicisi",
+      "scores": {
+        "p453": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false
+        },
+        "sinir": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false
+        },
+        "eylem": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false
+        },
+        "virgul": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false
+        },
+        "tekrar": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false
+        },
+        "basvuru": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false
+        }
+      },
+      "step": null,
+      "proof": {},
+      "first_gain": "p453",
+      "source_kept": true,
+      "applied": false
+    },
+    {
+      "position": "2.1.1833/1",
+      "name": "Olay Görüntüleyicisi",
+      "raw": "Görüntüleyicisi",
+      "old_name": "Olay Görüntüleyicisi",
+      "proposed": "Olay Görüntüleyicisi",
+      "scores": {
+        "p453": {
+          "n": 0,
+          "source": false,
+          "verdict": "ertele",
+          "unique": false
+        },
+        "sinir": {
+          "n": 0,
+          "source": false,
+          "verdict": "ertele",
+          "unique": false
+        },
+        "eylem": {
+          "n": 0,
+          "source": false,
+          "verdict": "ertele",
+          "unique": false
+        },
+        "virgul": {
+          "n": 0,
+          "source": false,
+          "verdict": "ertele",
+          "unique": false
+        },
+        "tekrar": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false
+        },
+        "basvuru": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false
+        }
+      },
+      "step": "tekrar",
+      "proof": {
+        "tekrar": {
+          "witnesses": [
+            "2.1.1785/1",
+            "2.1.1809/1",
+            "2.1.1815/1",
+            "2.1.1819/1",
+            "2.1.1823/1",
+            "2.1.6636/3"
+          ]
+        }
+      },
+      "first_gain": "tekrar",
+      "source_kept": true,
+      "applied": false
+    },
+    {
+      "position": "2.1.6636/3",
+      "name": "Olay Görüntüleyicisi",
+      "raw": "Görüntüleyicisi",
+      "old_name": "Olay Görüntüleyicisi",
+      "proposed": "Olay Görüntüleyicisi",
+      "scores": {
+        "p453": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false
+        },
+        "sinir": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false
+        },
+        "eylem": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false
+        },
+        "virgul": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false
+        },
+        "tekrar": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false
+        },
+        "basvuru": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false
+        }
+      },
+      "step": null,
+      "proof": {},
+      "first_gain": "p453",
+      "source_kept": true,
+      "applied": false
+    },
+    {
+      "position": "2.1.5543/2",
+      "name": "Kapanma Olayı Görüntüleyicisi",
+      "raw": "Görüntüleyicisi",
+      "old_name": "Kapanma Olayı Görüntüleyicisi",
+      "proposed": "Kapanma Olayı Görüntüleyicisi",
+      "scores": {
+        "p453": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false
+        },
+        "sinir": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false
+        },
+        "eylem": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false
+        },
+        "virgul": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false
+        },
+        "tekrar": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false
+        },
+        "basvuru": {
+          "n": 2,
+          "source": true,
+          "verdict": "uyum",
+          "unique": false
+        }
+      },
+      "step": null,
+      "proof": {},
+      "first_gain": "p453",
+      "source_kept": true,
+      "applied": false
+    },
+    {
+      "position": "2.1.2441/8",
+      "name": "Kapanma Olayı İzleyicisi",
+      "raw": "İzleyicisi",
+      "old_name": "Kapanma Olayı İzleyicisi",
+      "proposed": "Kapanma Olayı İzleyicisi",
+      "scores": {
+        "p453": {
+          "n": 0,
+          "source": false,
+          "verdict": "ertele",
+          "unique": false
+        },
+        "sinir": {
+          "n": 0,
+          "source": false,
+          "verdict": "ertele",
+          "unique": false
+        },
+        "eylem": {
+          "n": 0,
+          "source": false,
+          "verdict": "ertele",
+          "unique": false
+        },
+        "virgul": {
+          "n": 0,
+          "source": false,
+          "verdict": "ertele",
+          "unique": false
+        },
+        "tekrar": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "basvuru": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        }
+      },
+      "step": "tekrar",
+      "proof": {
+        "tekrar": {
+          "witnesses": [
+            "2.1.5531/2",
+            "2.1.5539/10"
+          ]
+        }
+      },
+      "first_gain": "tekrar",
+      "source_kept": true,
+      "applied": false
+    },
+    {
+      "position": "2.1.5511/2",
+      "name": "Kapanma Olayı İzleyicisi",
+      "raw": "İzleyicisi",
+      "old_name": "Kapanma Olayı İzleyicisi",
+      "proposed": "Kapanma Olayı İzleyicisi",
+      "scores": {
+        "p453": {
+          "n": 0,
+          "source": false,
+          "verdict": "ertele",
+          "unique": false
+        },
+        "sinir": {
+          "n": 0,
+          "source": false,
+          "verdict": "ertele",
+          "unique": false
+        },
+        "eylem": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "virgul": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "tekrar": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "basvuru": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        }
+      },
+      "step": "eylem",
+      "proof": {
+        "eylem": {
+          "rule": "edilgen_durum",
+          "address": "2.1.5511/3",
+          "raw": "etkinleştirilmişse",
+          "key": "[\"etkin\",\"ADJ\",[[\"A_BECOME\",\"VERB\"],[\"VOICE_CAUS\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"TAM_EVID\",\"-\"],[\"COP_COND\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        }
+      },
+      "first_gain": "eylem",
+      "source_kept": true,
+      "applied": false
+    },
+    {
+      "position": "2.1.5522/2",
+      "name": "Kapanma Olayı İzleyicisi",
+      "raw": "İzleyicisi",
+      "old_name": "Kapanma Olayı İzleyicisi",
+      "proposed": "Kapanma Olayı İzleyicisi",
+      "scores": {
+        "p453": {
+          "n": 0,
+          "source": false,
+          "verdict": "ertele",
+          "unique": false
+        },
+        "sinir": {
+          "n": 0,
+          "source": false,
+          "verdict": "ertele",
+          "unique": false
+        },
+        "eylem": {
+          "n": 0,
+          "source": false,
+          "verdict": "ertele",
+          "unique": false
+        },
+        "virgul": {
+          "n": 0,
+          "source": false,
+          "verdict": "ertele",
+          "unique": false
+        },
+        "tekrar": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "basvuru": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        }
+      },
+      "step": "tekrar",
+      "proof": {
+        "tekrar": {
+          "witnesses": [
+            "2.1.5531/2",
+            "2.1.5539/10"
+          ]
+        }
+      },
+      "first_gain": "tekrar",
+      "source_kept": true,
+      "applied": false
+    },
+    {
+      "position": "2.1.5531/2",
+      "name": "Kapanma Olayı İzleyicisi",
+      "raw": "İzleyicisi",
+      "old_name": "Kapanma Olayı İzleyicisi",
+      "proposed": "Kapanma Olayı İzleyicisi",
+      "scores": {
+        "p453": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "sinir": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "eylem": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "virgul": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "tekrar": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "basvuru": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        }
+      },
+      "step": null,
+      "proof": {},
+      "first_gain": "p453",
+      "source_kept": true,
+      "applied": false
+    },
+    {
+      "position": "2.1.5534/2",
+      "name": "Kapanma Olayı İzleyicisi",
+      "raw": "İzleyicisi",
+      "old_name": "Kapanma Olayı İzleyicisi",
+      "proposed": "Kapanma Olayı İzleyicisi",
+      "scores": {
+        "p453": {
+          "n": 0,
+          "source": false,
+          "verdict": "ertele",
+          "unique": false
+        },
+        "sinir": {
+          "n": 0,
+          "source": false,
+          "verdict": "ertele",
+          "unique": false
+        },
+        "eylem": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "virgul": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "tekrar": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "basvuru": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        }
+      },
+      "step": "eylem",
+      "proof": {
+        "eylem": {
+          "rule": "edilgen_durum",
+          "address": "2.1.5534/3",
+          "raw": "etkinleştirildiğinde",
+          "key": "[\"etkin\",\"ADJ\",[[\"A_BECOME\",\"VERB\"],[\"VOICE_CAUS\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_DIK\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]"
+        }
+      },
+      "first_gain": "eylem",
+      "source_kept": true,
+      "applied": false
+    },
+    {
+      "position": "2.1.5537/2",
+      "name": "Kapanma Olayı İzleyicisi",
+      "raw": "İzleyicisi",
+      "old_name": "Kapanma Olayı İzleyicisi",
+      "proposed": "Kapanma Olayı İzleyicisi",
+      "scores": {
+        "p453": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "sinir": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "eylem": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "virgul": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "tekrar": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "basvuru": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        }
+      },
+      "step": null,
+      "proof": {},
+      "first_gain": "p453",
+      "source_kept": true,
+      "applied": false
+    },
+    {
+      "position": "2.1.5539/10",
+      "name": "Kapanma Olayı İzleyicisi",
+      "raw": "İzleyicisi",
+      "old_name": "Kapanma Olayı İzleyicisi",
+      "proposed": "Kapanma Olayı İzleyicisi",
+      "scores": {
+        "p453": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "sinir": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "eylem": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "virgul": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "tekrar": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "basvuru": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        }
+      },
+      "step": null,
+      "proof": {},
+      "first_gain": "p453",
+      "source_kept": true,
+      "applied": false
+    },
+    {
+      "position": "2.1.5546/1",
+      "name": "Olay İzleyicisi",
+      "raw": "İzleyicisi",
+      "old_name": "Olay İzleyicisi",
+      "proposed": "Olay İzleyicisi",
+      "scores": {
+        "p453": {
+          "n": 0,
+          "source": false,
+          "verdict": "ertele",
+          "unique": false
+        },
+        "sinir": {
+          "n": 0,
+          "source": false,
+          "verdict": "ertele",
+          "unique": false
+        },
+        "eylem": {
+          "n": 0,
+          "source": false,
+          "verdict": "ertele",
+          "unique": false
+        },
+        "virgul": {
+          "n": 0,
+          "source": false,
+          "verdict": "ertele",
+          "unique": false
+        },
+        "tekrar": {
+          "n": 0,
+          "source": false,
+          "verdict": "ertele",
+          "unique": false
+        },
+        "basvuru": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        }
+      },
+      "step": "basvuru",
+      "proof": {
+        "basvuru": {
+          "words": [
+            "hakkında",
+            "daha",
+            "fazla",
+            "bilgi",
+            "için",
+            "bkz"
+          ],
+          "witnesses": [
+            "2.1.5531/2",
+            "2.1.5539/10"
+          ]
+        }
+      },
+      "first_gain": "basvuru",
+      "source_kept": true,
+      "applied": false
+    },
+    {
+      "position": "2.1.384/2",
+      "name": "Performans İzleyicisi",
+      "raw": "İzleyicisi",
+      "old_name": "Geçerli Performans İzleyicisi",
+      "proposed": "Performans İzleyicisi",
+      "scores": {
+        "p453": {
+          "n": 1,
+          "source": true,
+          "verdict": "sinir_farki",
+          "unique": false
+        },
+        "sinir": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "eylem": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "virgul": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "tekrar": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "basvuru": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        }
+      },
+      "step": null,
+      "proof": {
+        "sinir": {
+          "address": "2.1.384/0",
+          "key": "[\"geçerli\",\"ADJ\",[],\"ADJ\"]",
+          "witnesses": [
+            "2.1.2596/22",
+            "2.1.2597/11",
+            "2.1.5603/4",
+            "2.1.5604/3",
+            "2.1.5605/22",
+            "2.1.5619/12",
+            "2.1.5623/13",
+            "2.1.5643/7"
+          ]
+        }
+      },
+      "first_gain": "sinir",
+      "source_kept": true,
+      "applied": false
+    },
+    {
+      "position": "2.1.2464/1",
+      "name": "Performans İzleyicisi",
+      "raw": "İzleyicisini",
+      "old_name": "Performans İzleyicisi",
+      "proposed": "Performans İzleyicisi",
+      "scores": {
+        "p453": {
+          "n": 0,
+          "source": false,
+          "verdict": "ertele",
+          "unique": false
+        },
+        "sinir": {
+          "n": 0,
+          "source": false,
+          "verdict": "ertele",
+          "unique": false
+        },
+        "eylem": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "virgul": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "tekrar": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "basvuru": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        }
+      },
+      "step": "eylem",
+      "proof": {
+        "eylem": {
+          "rule": "ettirgen_emir",
+          "address": "2.1.2464/2",
+          "raw": "başlatın",
+          "key": "[\"başla\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_IMP\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]"
+        }
+      },
+      "first_gain": "eylem",
+      "source_kept": true,
+      "applied": false
+    },
+    {
+      "position": "2.1.2596/22",
+      "name": "Performans İzleyicisi",
+      "raw": "İzleyicisi",
+      "old_name": "Performans İzleyicisi",
+      "proposed": "Performans İzleyicisi",
+      "scores": {
+        "p453": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "sinir": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "eylem": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "virgul": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "tekrar": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "basvuru": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        }
+      },
+      "step": null,
+      "proof": {},
+      "first_gain": "p453",
+      "source_kept": true,
+      "applied": false
+    },
+    {
+      "position": "2.1.2597/11",
+      "name": "Performans İzleyicisi",
+      "raw": "İzleyicisi",
+      "old_name": "Performans İzleyicisi",
+      "proposed": "Performans İzleyicisi",
+      "scores": {
+        "p453": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "sinir": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "eylem": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "virgul": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "tekrar": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "basvuru": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        }
+      },
+      "step": null,
+      "proof": {},
+      "first_gain": "p453",
+      "source_kept": true,
+      "applied": false
+    },
+    {
+      "position": "2.1.5603/4",
+      "name": "Performans İzleyicisi",
+      "raw": "İzleyicisi",
+      "old_name": "Performans İzleyicisi",
+      "proposed": "Performans İzleyicisi",
+      "scores": {
+        "p453": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "sinir": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "eylem": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "virgul": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "tekrar": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "basvuru": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        }
+      },
+      "step": null,
+      "proof": {},
+      "first_gain": "p453",
+      "source_kept": true,
+      "applied": false
+    },
+    {
+      "position": "2.1.5604/3",
+      "name": "Performans İzleyicisi",
+      "raw": "İzleyicisi",
+      "old_name": "Performans İzleyicisi",
+      "proposed": "Performans İzleyicisi",
+      "scores": {
+        "p453": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "sinir": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "eylem": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "virgul": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "tekrar": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "basvuru": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        }
+      },
+      "step": null,
+      "proof": {},
+      "first_gain": "p453",
+      "source_kept": true,
+      "applied": false
+    },
+    {
+      "position": "2.1.5605/22",
+      "name": "Performans İzleyicisi",
+      "raw": "İzleyicisi",
+      "old_name": "Performans İzleyicisi",
+      "proposed": "Performans İzleyicisi",
+      "scores": {
+        "p453": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "sinir": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "eylem": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "virgul": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "tekrar": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "basvuru": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        }
+      },
+      "step": null,
+      "proof": {},
+      "first_gain": "p453",
+      "source_kept": true,
+      "applied": false
+    },
+    {
+      "position": "2.1.5619/12",
+      "name": "Performans İzleyicisi",
+      "raw": "İzleyicisi",
+      "old_name": "Performans İzleyicisi",
+      "proposed": "Performans İzleyicisi",
+      "scores": {
+        "p453": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "sinir": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "eylem": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "virgul": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "tekrar": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "basvuru": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        }
+      },
+      "step": null,
+      "proof": {},
+      "first_gain": "p453",
+      "source_kept": true,
+      "applied": false
+    },
+    {
+      "position": "2.1.5623/13",
+      "name": "Performans İzleyicisi",
+      "raw": "İzleyicisi",
+      "old_name": "Performans İzleyicisi",
+      "proposed": "Performans İzleyicisi",
+      "scores": {
+        "p453": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "sinir": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "eylem": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "virgul": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "tekrar": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "basvuru": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        }
+      },
+      "step": null,
+      "proof": {},
+      "first_gain": "p453",
+      "source_kept": true,
+      "applied": false
+    },
+    {
+      "position": "2.1.5643/7",
+      "name": "Performans İzleyicisi",
+      "raw": "İzleyicisi",
+      "old_name": "Performans İzleyicisi",
+      "proposed": "Performans İzleyicisi",
+      "scores": {
+        "p453": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "sinir": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "eylem": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "virgul": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "tekrar": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "basvuru": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        }
+      },
+      "step": null,
+      "proof": {},
+      "first_gain": "p453",
+      "source_kept": true,
+      "applied": false
+    },
+    {
+      "position": "2.1.5644/1",
+      "name": "Performans İzleyicisi",
+      "raw": "İzleyicisi",
+      "old_name": "Performans İzleyicisi",
+      "proposed": "Performans İzleyicisi",
+      "scores": {
+        "p453": {
+          "n": 0,
+          "source": false,
+          "verdict": "ertele",
+          "unique": false
+        },
+        "sinir": {
+          "n": 0,
+          "source": false,
+          "verdict": "ertele",
+          "unique": false
+        },
+        "eylem": {
+          "n": 0,
+          "source": false,
+          "verdict": "ertele",
+          "unique": false
+        },
+        "virgul": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "tekrar": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "basvuru": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        }
+      },
+      "step": "virgul",
+      "proof": {
+        "virgul": {
+          "address": "2.1.5644/4",
+          "raw": "verilerini",
+          "key": "[\"veri\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+          "witnesses": [
+            "2.1.2596/22",
+            "2.1.2597/11",
+            "2.1.5603/4",
+            "2.1.5604/3",
+            "2.1.5605/22",
+            "2.1.5619/12",
+            "2.1.5623/13",
+            "2.1.5643/7"
+          ]
+        }
+      },
+      "first_gain": "virgul",
+      "source_kept": true,
+      "applied": false
+    },
+    {
+      "position": "2.1.393/1",
+      "name": "Güvenilirlik İzleyicisi",
+      "raw": "İzleyicisi",
+      "old_name": "Güvenilirlik İzleyicisi",
+      "proposed": "Güvenilirlik İzleyicisi",
+      "scores": {
+        "p453": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "sinir": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "eylem": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "virgul": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "tekrar": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "basvuru": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        }
+      },
+      "step": null,
+      "proof": {},
+      "first_gain": "p453",
+      "source_kept": true,
+      "applied": false
+    },
+    {
+      "position": "2.1.395/1",
+      "name": "Güvenilirlik İzleyicisi",
+      "raw": "İzleyicisi",
+      "old_name": "Güvenilirlik İzleyicisi",
+      "proposed": "Güvenilirlik İzleyicisi",
+      "scores": {
+        "p453": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "sinir": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "eylem": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "virgul": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "tekrar": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "basvuru": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        }
+      },
+      "step": null,
+      "proof": {},
+      "first_gain": "p453",
+      "source_kept": true,
+      "applied": false
+    },
+    {
+      "position": "2.1.1397/7",
+      "name": "Güvenilirlik İzleyicisi",
+      "raw": "İzleyicisi",
+      "old_name": "Güvenilirlik İzleyicisi",
+      "proposed": "Güvenilirlik İzleyicisi",
+      "scores": {
+        "p453": {
+          "n": 0,
+          "source": false,
+          "verdict": "ertele",
+          "unique": false
+        },
+        "sinir": {
+          "n": 0,
+          "source": false,
+          "verdict": "ertele",
+          "unique": false
+        },
+        "eylem": {
+          "n": 0,
+          "source": false,
+          "verdict": "ertele",
+          "unique": false
+        },
+        "virgul": {
+          "n": 0,
+          "source": false,
+          "verdict": "ertele",
+          "unique": false
+        },
+        "tekrar": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "basvuru": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        }
+      },
+      "step": "tekrar",
+      "proof": {
+        "tekrar": {
+          "witnesses": [
+            "2.1.2459/7",
+            "2.1.2466/1",
+            "2.1.393/1",
+            "2.1.395/1",
+            "2.1.5685/1"
+          ]
+        }
+      },
+      "first_gain": "tekrar",
+      "source_kept": true,
+      "applied": false
+    },
+    {
+      "position": "2.1.2459/7",
+      "name": "Güvenilirlik İzleyicisi",
+      "raw": "İzleyicisi",
+      "old_name": "Güvenilirlik İzleyicisi",
+      "proposed": "Güvenilirlik İzleyicisi",
+      "scores": {
+        "p453": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "sinir": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "eylem": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "virgul": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "tekrar": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "basvuru": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        }
+      },
+      "step": null,
+      "proof": {},
+      "first_gain": "p453",
+      "source_kept": true,
+      "applied": false
+    },
+    {
+      "position": "2.1.2466/1",
+      "name": "Güvenilirlik İzleyicisi",
+      "raw": "İzleyicisi",
+      "old_name": "Güvenilirlik İzleyicisi",
+      "proposed": "Güvenilirlik İzleyicisi",
+      "scores": {
+        "p453": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "sinir": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "eylem": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "virgul": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "tekrar": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "basvuru": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        }
+      },
+      "step": null,
+      "proof": {},
+      "first_gain": "p453",
+      "source_kept": true,
+      "applied": false
+    },
+    {
+      "position": "2.1.5617/1",
+      "name": "Güvenilirlik İzleyicisi",
+      "raw": "İzleyicisi",
+      "old_name": "Güvenilirlik İzleyicisi",
+      "proposed": "Güvenilirlik İzleyicisi",
+      "scores": {
+        "p453": {
+          "n": 0,
+          "source": false,
+          "verdict": "ertele",
+          "unique": false
+        },
+        "sinir": {
+          "n": 0,
+          "source": false,
+          "verdict": "ertele",
+          "unique": false
+        },
+        "eylem": {
+          "n": 0,
+          "source": false,
+          "verdict": "ertele",
+          "unique": false
+        },
+        "virgul": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "tekrar": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "basvuru": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        }
+      },
+      "step": "virgul",
+      "proof": {
+        "virgul": {
+          "address": "2.1.5617/3",
+          "raw": "sistem",
+          "key": "[\"sistem\",\"NOUN\",[],\"NOUN\"]",
+          "witnesses": [
+            "2.1.2459/7",
+            "2.1.2466/1",
+            "2.1.393/1",
+            "2.1.395/1",
+            "2.1.5685/1"
+          ]
+        }
+      },
+      "first_gain": "virgul",
+      "source_kept": true,
+      "applied": false
+    },
+    {
+      "position": "2.1.5655/1",
+      "name": "Güvenilirlik İzleyicisi",
+      "raw": "İzleyicisi",
+      "old_name": "Güvenilirlik İzleyicisi",
+      "proposed": "Güvenilirlik İzleyicisi",
+      "scores": {
+        "p453": {
+          "n": 0,
+          "source": false,
+          "verdict": "ertele",
+          "unique": false
+        },
+        "sinir": {
+          "n": 0,
+          "source": false,
+          "verdict": "ertele",
+          "unique": false
+        },
+        "eylem": {
+          "n": 0,
+          "source": false,
+          "verdict": "ertele",
+          "unique": false
+        },
+        "virgul": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "tekrar": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "basvuru": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        }
+      },
+      "step": "virgul",
+      "proof": {
+        "virgul": {
+          "address": "2.1.5655/5",
+          "raw": "sistemin",
+          "key": "[\"sistem\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "witnesses": [
+            "2.1.2459/7",
+            "2.1.2466/1",
+            "2.1.393/1",
+            "2.1.395/1",
+            "2.1.5685/1"
+          ]
+        }
+      },
+      "first_gain": "virgul",
+      "source_kept": true,
+      "applied": false
+    },
+    {
+      "position": "2.1.5684/1",
+      "name": "Güvenilirlik İzleyicisi",
+      "raw": "İzleyicisi",
+      "old_name": "Güvenilirlik İzleyicisi",
+      "proposed": "Güvenilirlik İzleyicisi",
+      "scores": {
+        "p453": {
+          "n": 0,
+          "source": false,
+          "verdict": "ertele",
+          "unique": false
+        },
+        "sinir": {
+          "n": 0,
+          "source": false,
+          "verdict": "ertele",
+          "unique": false
+        },
+        "eylem": {
+          "n": 0,
+          "source": false,
+          "verdict": "ertele",
+          "unique": false
+        },
+        "virgul": {
+          "n": 0,
+          "source": false,
+          "verdict": "ertele",
+          "unique": false
+        },
+        "tekrar": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "basvuru": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        }
+      },
+      "step": "tekrar",
+      "proof": {
+        "tekrar": {
+          "witnesses": [
+            "2.1.2459/7",
+            "2.1.2466/1",
+            "2.1.393/1",
+            "2.1.395/1",
+            "2.1.5685/1"
+          ]
+        }
+      },
+      "first_gain": "tekrar",
+      "source_kept": true,
+      "applied": false
+    },
+    {
+      "position": "2.1.5685/1",
+      "name": "Güvenilirlik İzleyicisi",
+      "raw": "İzleyicisi",
+      "old_name": "Güvenilirlik İzleyicisi",
+      "proposed": "Güvenilirlik İzleyicisi",
+      "scores": {
+        "p453": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "sinir": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "eylem": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "virgul": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "tekrar": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        },
+        "basvuru": {
+          "n": 1,
+          "source": true,
+          "verdict": "uyum",
+          "unique": true
+        }
+      },
+      "step": null,
+      "proof": {},
+      "first_gain": "p453",
+      "source_kept": true,
+      "applied": false
+    }
+  ],
+  "comparison": {
+    "modes": {
+      "p453": {
+        "total": 37,
+        "verdicts": {
+          "ertele": 13,
+          "uyum": 23,
+          "sinir_farki": 1
+        },
+        "source": 24,
+        "unique": 16,
+        "multiple": 7
+      },
+      "sinir": {
+        "total": 37,
+        "verdicts": {
+          "ertele": 13,
+          "uyum": 24
+        },
+        "source": 24,
+        "unique": 17,
+        "multiple": 7
+      },
+      "eylem": {
+        "total": 37,
+        "verdicts": {
+          "uyum": 28,
+          "ertele": 9
+        },
+        "source": 28,
+        "unique": 20,
+        "multiple": 8
+      },
+      "virgul": {
+        "total": 37,
+        "verdicts": {
+          "uyum": 31,
+          "ertele": 6
+        },
+        "source": 31,
+        "unique": 23,
+        "multiple": 8
+      },
+      "tekrar": {
+        "total": 37,
+        "verdicts": {
+          "uyum": 36,
+          "ertele": 1
+        },
+        "source": 36,
+        "unique": 27,
+        "multiple": 9
+      },
+      "basvuru": {
+        "total": 37,
+        "verdicts": {
+          "uyum": 37
+        },
+        "source": 37,
+        "unique": 28,
+        "multiple": 9
+      }
+    },
+    "deduplicated": {
+      "p453": {
+        "total": 36,
+        "verdicts": {
+          "ertele": 13,
+          "uyum": 22,
+          "sinir_farki": 1
+        },
+        "source": 23,
+        "unique": 15,
+        "multiple": 7
+      },
+      "sinir": {
+        "total": 36,
+        "verdicts": {
+          "ertele": 13,
+          "uyum": 23
+        },
+        "source": 23,
+        "unique": 16,
+        "multiple": 7
+      },
+      "eylem": {
+        "total": 36,
+        "verdicts": {
+          "uyum": 27,
+          "ertele": 9
+        },
+        "source": 27,
+        "unique": 19,
+        "multiple": 8
+      },
+      "virgul": {
+        "total": 36,
+        "verdicts": {
+          "uyum": 30,
+          "ertele": 6
+        },
+        "source": 30,
+        "unique": 22,
+        "multiple": 8
+      },
+      "tekrar": {
+        "total": 36,
+        "verdicts": {
+          "uyum": 35,
+          "ertele": 1
+        },
+        "source": 35,
+        "unique": 26,
+        "multiple": 9
+      },
+      "basvuru": {
+        "total": 36,
+        "verdicts": {
+          "uyum": 36
+        },
+        "source": 36,
+        "unique": 27,
+        "multiple": 9
+      }
+    },
+    "changes": {
+      "sinir": {
+        "gained": [
+          "2.1.384/2"
+        ],
+        "lost": [],
+        "lost_unique": []
+      },
+      "eylem": {
+        "gained": [
+          "2.1.2102/3",
+          "2.1.2464/1",
+          "2.1.5511/2",
+          "2.1.5534/2"
+        ],
+        "lost": [],
+        "lost_unique": []
+      },
+      "virgul": {
+        "gained": [
+          "2.1.5617/1",
+          "2.1.5644/1",
+          "2.1.5655/1"
+        ],
+        "lost": [],
+        "lost_unique": []
+      },
+      "tekrar": {
+        "gained": [
+          "2.1.1397/7",
+          "2.1.1833/1",
+          "2.1.2441/8",
+          "2.1.5522/2",
+          "2.1.5684/1"
+        ],
+        "lost": [],
+        "lost_unique": []
+      },
+      "basvuru": {
+        "gained": [
+          "2.1.5546/1"
+        ],
+        "lost": [],
+        "lost_unique": []
+      }
+    },
+    "preserved": [
+      "2.1.1785/1",
+      "2.1.1809/1",
+      "2.1.1815/1",
+      "2.1.1819/1",
+      "2.1.1823/1",
+      "2.1.2459/7",
+      "2.1.2466/1",
+      "2.1.2596/22",
+      "2.1.2597/11",
+      "2.1.393/1",
+      "2.1.395/1",
+      "2.1.5531/2",
+      "2.1.5537/2",
+      "2.1.5539/10",
+      "2.1.5543/2",
+      "2.1.5603/4",
+      "2.1.5604/3",
+      "2.1.5605/22",
+      "2.1.5619/12",
+      "2.1.5623/13",
+      "2.1.5643/7",
+      "2.1.5685/1",
+      "2.1.6636/3"
+    ],
+    "lost": [],
+    "preserved_unique": [
+      "2.1.2459/7",
+      "2.1.2466/1",
+      "2.1.2596/22",
+      "2.1.2597/11",
+      "2.1.393/1",
+      "2.1.395/1",
+      "2.1.5531/2",
+      "2.1.5537/2",
+      "2.1.5539/10",
+      "2.1.5603/4",
+      "2.1.5604/3",
+      "2.1.5605/22",
+      "2.1.5619/12",
+      "2.1.5623/13",
+      "2.1.5643/7",
+      "2.1.5685/1"
+    ],
+    "lost_unique": [],
+    "unchanged": [
+      "2.1.1785/1",
+      "2.1.1809/1",
+      "2.1.1815/1",
+      "2.1.1819/1",
+      "2.1.1823/1",
+      "2.1.2459/7",
+      "2.1.2466/1",
+      "2.1.2596/22",
+      "2.1.2597/11",
+      "2.1.393/1",
+      "2.1.395/1",
+      "2.1.5531/2",
+      "2.1.5537/2",
+      "2.1.5539/10",
+      "2.1.5543/2",
+      "2.1.5603/4",
+      "2.1.5604/3",
+      "2.1.5605/22",
+      "2.1.5619/12",
+      "2.1.5623/13",
+      "2.1.5643/7",
+      "2.1.5685/1",
+      "2.1.6636/3"
+    ],
+    "recovered": [
+      "2.1.1397/7",
+      "2.1.1833/1",
+      "2.1.2102/3",
+      "2.1.2441/8",
+      "2.1.2464/1",
+      "2.1.5511/2",
+      "2.1.5522/2",
+      "2.1.5534/2",
+      "2.1.5617/1",
+      "2.1.5644/1",
+      "2.1.5655/1",
+      "2.1.5684/1"
+    ],
+    "boundary_fixed": [
+      "2.1.384/2"
+    ],
+    "unresolved": [
+      "2.1.5546/1"
+    ],
+    "reference_only": [
+      "2.1.5546/1"
+    ],
+    "applied": false
+  },
+  "controls": {
+    "rows": [
+      {
+        "position": "2.1.658/3",
+        "raw": "Düzenleyicisi'ni",
+        "status": "empty",
+        "n": 0,
+        "unchanged": true,
+        "proposed": false,
+        "source_present": false
+      },
+      {
+        "position": "2.1.660/3",
+        "raw": "Düzenleyicisi'ni",
+        "status": "empty",
+        "n": 0,
+        "unchanged": true,
+        "proposed": false,
+        "source_present": false
+      },
+      {
+        "position": "2.1.2106/7",
+        "raw": "Düzenleyicisi'nin",
+        "status": "empty",
+        "n": 0,
+        "unchanged": true,
+        "proposed": false,
+        "source_present": false
+      },
+      {
+        "position": "2.1.2107/6",
+        "raw": "Düzenleyicisi'ni",
+        "status": "empty",
+        "n": 0,
+        "unchanged": true,
+        "proposed": false,
+        "source_present": false
+      },
+      {
+        "position": "2.1.2273/3",
+        "raw": "Düzenleyicisi'nde",
+        "status": "empty",
+        "n": 0,
+        "unchanged": true,
+        "proposed": false,
+        "source_present": false
+      },
+      {
+        "position": "2.1.2953/3",
+        "raw": "Düzenleyicisi'ni",
+        "status": "empty",
+        "n": 0,
+        "unchanged": true,
+        "proposed": false,
+        "source_present": false
+      },
+      {
+        "position": "2.1.6007/18",
+        "raw": "Düzenleyicisi'ni",
+        "status": "empty",
+        "n": 0,
+        "unchanged": true,
+        "proposed": false,
+        "source_present": false
+      },
+      {
+        "position": "2.1.6010/3",
+        "raw": "Düzenleyicisi'ni",
+        "status": "empty",
+        "n": 0,
+        "unchanged": true,
+        "proposed": false,
+        "source_present": false
+      },
+      {
+        "position": "2.1.6011/3",
+        "raw": "Düzenleyicisi'nde",
+        "status": "empty",
+        "n": 0,
+        "unchanged": true,
+        "proposed": false,
+        "source_present": false
+      },
+      {
+        "position": "2.1.5323/1",
+        "raw": "Okuyucusu'nun",
+        "status": "root_gap",
+        "n": 1,
+        "unchanged": true,
+        "proposed": false,
+        "source_present": false
+      },
+      {
+        "position": "2.1.5387/1",
+        "raw": "Okuyucusu'nun",
+        "status": "root_gap",
+        "n": 1,
+        "unchanged": true,
+        "proposed": false,
+        "source_present": false
+      },
+      {
+        "position": "2.1.904/12",
+        "raw": "Görüntüleyicisi'ndeki",
+        "status": "empty",
+        "n": 0,
+        "unchanged": true,
+        "proposed": false,
+        "source_present": false
+      },
+      {
+        "position": "2.1.907/7",
+        "raw": "Görüntüleyicisi'nde",
+        "status": "empty",
+        "n": 0,
+        "unchanged": true,
+        "proposed": false,
+        "source_present": false
+      },
+      {
+        "position": "2.1.1808/5",
+        "raw": "Görüntüleyicisi'ni",
+        "status": "empty",
+        "n": 0,
+        "unchanged": true,
+        "proposed": false,
+        "source_present": false
+      },
+      {
+        "position": "2.1.1818/1",
+        "raw": "Görüntüleyicisi'ni",
+        "status": "empty",
+        "n": 0,
+        "unchanged": true,
+        "proposed": false,
+        "source_present": false
+      },
+      {
+        "position": "2.1.1829/6",
+        "raw": "Görüntüleyicisi'nin",
+        "status": "empty",
+        "n": 0,
+        "unchanged": true,
+        "proposed": false,
+        "source_present": false
+      },
+      {
+        "position": "2.1.2003/7",
+        "raw": "Görüntüleyicisi'ndeki",
+        "status": "empty",
+        "n": 0,
+        "unchanged": true,
+        "proposed": false,
+        "source_present": false
+      },
+      {
+        "position": "2.1.2842/7",
+        "raw": "Görüntüleyicisi'nin",
+        "status": "empty",
+        "n": 0,
+        "unchanged": true,
+        "proposed": false,
+        "source_present": false
+      },
+      {
+        "position": "2.1.2855/7",
+        "raw": "Görüntüleyicisi'ni",
+        "status": "empty",
+        "n": 0,
+        "unchanged": true,
+        "proposed": false,
+        "source_present": false
+      },
+      {
+        "position": "2.1.2857/6",
+        "raw": "Görüntüleyicisi'nin",
+        "status": "empty",
+        "n": 0,
+        "unchanged": true,
+        "proposed": false,
+        "source_present": false
+      },
+      {
+        "position": "2.1.2925/1",
+        "raw": "Görüntüleyicisi'nin",
+        "status": "empty",
+        "n": 0,
+        "unchanged": true,
+        "proposed": false,
+        "source_present": false
+      },
+      {
+        "position": "2.1.2928/19",
+        "raw": "Görüntüleyicisi'ni",
+        "status": "empty",
+        "n": 0,
+        "unchanged": true,
+        "proposed": false,
+        "source_present": false
+      },
+      {
+        "position": "2.1.5523/1",
+        "raw": "Görüntüleyicisi'ni",
+        "status": "empty",
+        "n": 0,
+        "unchanged": true,
+        "proposed": false,
+        "source_present": false
+      },
+      {
+        "position": "2.1.5544/11",
+        "raw": "Görüntüleyicisi'nde",
+        "status": "empty",
+        "n": 0,
+        "unchanged": true,
+        "proposed": false,
+        "source_present": false
+      },
+      {
+        "position": "2.1.5849/7",
+        "raw": "Görüntüleyicisi'nde",
+        "status": "empty",
+        "n": 0,
+        "unchanged": true,
+        "proposed": false,
+        "source_present": false
+      },
+      {
+        "position": "2.1.6044/1",
+        "raw": "Görüntüleyicisi'ni",
+        "status": "empty",
+        "n": 0,
+        "unchanged": true,
+        "proposed": false,
+        "source_present": false
+      },
+      {
+        "position": "2.1.6060/8",
+        "raw": "Görüntüleyicisi'nin",
+        "status": "empty",
+        "n": 0,
+        "unchanged": true,
+        "proposed": false,
+        "source_present": false
+      },
+      {
+        "position": "2.1.6079/7",
+        "raw": "Görüntüleyicisi'ni",
+        "status": "empty",
+        "n": 0,
+        "unchanged": true,
+        "proposed": false,
+        "source_present": false
+      },
+      {
+        "position": "2.1.6082/6",
+        "raw": "Görüntüleyicisi'nin",
+        "status": "empty",
+        "n": 0,
+        "unchanged": true,
+        "proposed": false,
+        "source_present": false
+      },
+      {
+        "position": "2.1.6109/1",
+        "raw": "Görüntüleyicisi'nin",
+        "status": "empty",
+        "n": 0,
+        "unchanged": true,
+        "proposed": false,
+        "source_present": false
+      },
+      {
+        "position": "2.1.2440/6",
+        "raw": "İzleyicisi'nin",
+        "status": "empty",
+        "n": 0,
+        "unchanged": true,
+        "proposed": false,
+        "source_present": false
+      },
+      {
+        "position": "2.1.5514/6",
+        "raw": "İzleyicisi'ne",
+        "status": "empty",
+        "n": 0,
+        "unchanged": true,
+        "proposed": false,
+        "source_present": false
+      },
+      {
+        "position": "2.1.5518/2",
+        "raw": "İzleyicisi'nin",
+        "status": "empty",
+        "n": 0,
+        "unchanged": true,
+        "proposed": false,
+        "source_present": false
+      },
+      {
+        "position": "2.1.5530/2",
+        "raw": "İzleyicisi'nin",
+        "status": "empty",
+        "n": 0,
+        "unchanged": true,
+        "proposed": false,
+        "source_present": false
+      },
+      {
+        "position": "2.1.5532/20",
+        "raw": "İzleyicisi'ne",
+        "status": "empty",
+        "n": 0,
+        "unchanged": true,
+        "proposed": false,
+        "source_present": false
+      },
+      {
+        "position": "2.1.5533/2",
+        "raw": "İzleyicisi'ni",
+        "status": "empty",
+        "n": 0,
+        "unchanged": true,
+        "proposed": false,
+        "source_present": false
+      },
+      {
+        "position": "2.1.5538/26",
+        "raw": "İzleyicisi'ne",
+        "status": "empty",
+        "n": 0,
+        "unchanged": true,
+        "proposed": false,
+        "source_present": false
+      },
+      {
+        "position": "2.1.5541/2",
+        "raw": "İzleyicisi'nin",
+        "status": "empty",
+        "n": 0,
+        "unchanged": true,
+        "proposed": false,
+        "source_present": false
+      },
+      {
+        "position": "2.1.5524/1",
+        "raw": "İzleyicisi'ni",
+        "status": "empty",
+        "n": 0,
+        "unchanged": true,
+        "proposed": false,
+        "source_present": false
+      },
+      {
+        "position": "2.1.379/1",
+        "raw": "İzleyicisi'nde",
+        "status": "empty",
+        "n": 0,
+        "unchanged": true,
+        "proposed": false,
+        "source_present": false
+      },
+      {
+        "position": "2.1.5619/1",
+        "raw": "İzleyicisi'nde",
+        "status": "empty",
+        "n": 0,
+        "unchanged": true,
+        "proposed": false,
+        "source_present": false
+      },
+      {
+        "position": "2.1.5620/12",
+        "raw": "İzleyicisi'nde",
+        "status": "empty",
+        "n": 0,
+        "unchanged": true,
+        "proposed": false,
+        "source_present": false
+      },
+      {
+        "position": "2.1.5623/1",
+        "raw": "İzleyicisi'nde",
+        "status": "empty",
+        "n": 0,
+        "unchanged": true,
+        "proposed": false,
+        "source_present": false
+      },
+      {
+        "position": "2.1.5662/13",
+        "raw": "İzleyicisi'ndeki",
+        "status": "empty",
+        "n": 0,
+        "unchanged": true,
+        "proposed": false,
+        "source_present": false
+      },
+      {
+        "position": "2.1.5663/13",
+        "raw": "İzleyicisi'nde",
+        "status": "empty",
+        "n": 0,
+        "unchanged": true,
+        "proposed": false,
+        "source_present": false
+      },
+      {
+        "position": "2.1.5664/13",
+        "raw": "İzleyicisi'nde",
+        "status": "empty",
+        "n": 0,
+        "unchanged": true,
+        "proposed": false,
+        "source_present": false
+      },
+      {
+        "position": "2.1.2458/1",
+        "raw": "İzleyicisi'nin",
+        "status": "empty",
+        "n": 0,
+        "unchanged": true,
+        "proposed": false,
+        "source_present": false
+      },
+      {
+        "position": "2.1.5687/11",
+        "raw": "İzleyicisi'nin",
+        "status": "empty",
+        "n": 0,
+        "unchanged": true,
+        "proposed": false,
+        "source_present": false
+      },
+      {
+        "position": "2.1.2607/1",
+        "raw": "İzleyicisi'ni",
+        "status": "empty",
+        "n": 0,
+        "unchanged": true,
+        "proposed": false,
+        "source_present": false
+      }
+    ],
+    "counts": {
+      "empty": 47,
+      "root_gap": 2
+    },
+    "extra": {
+      "2.1.1819/4": {
+        "raw": "Zamanlayıcısı",
+        "source_retained": true,
+        "old": true,
+        "source_in_proposal": true,
+        "unchanged": true,
+        "name": "Görev Zamanlayıcısı"
+      },
+      "2.1.2928/1": {
+        "raw": "sürücüler",
+        "source_retained": true,
+        "old": false,
+        "source_in_proposal": false,
+        "unchanged": true,
+        "name": null
+      }
+    },
+    "outside_changes": [],
+    "reserved": {
+      "spelling": 3,
+      "no_native_path": 52
+    },
+    "nearby": "2.1.2607/0",
+    "checks": [
+      "Başlangıçta ertele",
+      "Ettirgen çoğul emir",
+      "Belirtmesiz emir",
+      "Çatısız emir",
+      "Koşullu edilgen",
+      "Edilgen fiilimsi",
+      "Dış hâl uyuşmazlığı",
+      "Yalnız pasif yetmez",
+      "İç iyelik ve pasif",
+      "İyelik yoksa uzunluk yetmez",
+      "Komşu kişi",
+      "Unvan",
+      "Eski kişi engeli",
+      "Hazır köke türetim eklenmez",
+      "Yalnız tek tanık",
+      "Cümle tekrarı",
+      "Başka metinler",
+      "Aynı cümle elenir",
+      "Ayrı köke aktarım yok",
+      "Virgül ve teknik ad",
+      "Tanıksız virgül",
+      "Virgülden sonra ayrı ad",
+      "Virgülden sonra kişi",
+      "Virgülden sonra başka özne",
+      "Virgülden sonra bağlaç",
+      "İkinci ayraç",
+      "Pencere sınırı",
+      "Yeni yargı",
+      "Bağımsız kısa ad",
+      "Mevcut öneri korunur",
+      "Niteleme kanıtı yok",
+      "Tek tanıkla ad kesilmez",
+      "Uzun ad da tanıklı",
+      "Ad rakibi korunur",
+      "Tüm adaylar saklanır",
+      "Yardım göndergesi ayrı",
+      "Yanlış ilk ad",
+      "Kısmi gönderge",
+      "Donmuş dayanak",
+      "Yeni öneriden dayanak üretilmez"
+    ],
+    "included_in_main": false,
+    "applied": false
+  },
+  "checks": [
+    "Başlangıçta ertele",
+    "Ettirgen çoğul emir",
+    "Belirtmesiz emir",
+    "Çatısız emir",
+    "Koşullu edilgen",
+    "Edilgen fiilimsi",
+    "Dış hâl uyuşmazlığı",
+    "Yalnız pasif yetmez",
+    "İç iyelik ve pasif",
+    "İyelik yoksa uzunluk yetmez",
+    "Komşu kişi",
+    "Unvan",
+    "Eski kişi engeli",
+    "Hazır köke türetim eklenmez",
+    "Yalnız tek tanık",
+    "Cümle tekrarı",
+    "Başka metinler",
+    "Aynı cümle elenir",
+    "Ayrı köke aktarım yok",
+    "Virgül ve teknik ad",
+    "Tanıksız virgül",
+    "Virgülden sonra ayrı ad",
+    "Virgülden sonra kişi",
+    "Virgülden sonra başka özne",
+    "Virgülden sonra bağlaç",
+    "İkinci ayraç",
+    "Pencere sınırı",
+    "Yeni yargı",
+    "Bağımsız kısa ad",
+    "Mevcut öneri korunur",
+    "Niteleme kanıtı yok",
+    "Tek tanıkla ad kesilmez",
+    "Uzun ad da tanıklı",
+    "Ad rakibi korunur",
+    "Tüm adaylar saklanır",
+    "Yardım göndergesi ayrı",
+    "Yanlış ilk ad",
+    "Kısmi gönderge",
+    "Donmuş dayanak",
+    "Yeni öneriden dayanak üretilmez"
+  ],
+  "independent_evaluation": false,
+  "agent_draft": true,
+  "applied": false,
+  "production_changed": false,
+  "training_applied": false,
+  "calibration_applied": false,
+  "sealed_test_used": false
+}

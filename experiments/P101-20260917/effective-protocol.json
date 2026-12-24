@@ -1,0 +1,13 @@
+{
+  "stage": "P101",
+  "kind": "diagnostic_only",
+  "reference": "P100",
+  "production_behavior": "P100 engine source copied hash-identically; only separate src/profile receives timers; baseline remains P100",
+  "hypothesis": "After P95-P100 allocation/sort reductions, refresh remaining costs. Add provider/replay parse, candidate preference dump, gate frequency, search expansion/analysis and lexicon seeds to earlier24 labels; no production algorithm change.",
+  "validation": "26 paired full audits;2772 exact encode documents against frozen expected wire; all paired cache counters equal; Send+Sync of instrumented runtime; unchanged production source/receipt/f32 hashes",
+  "profiling": "3fresh serial rotating pairs for 14 first+20warm and84 first/repeat;31 inclusive stages; nested rows cannot be summed; wall includes RPC and wire validation; profiler overhead measured against P100",
+  "bpe_control": "Separate uninstrumented P100 and BPE 3seeds first+20warm, same classifier/expected probabilities. Not derived from profiler time.",
+  "closed_test_used": false,
+  "new_independent_quality_claim": false,
+  "continuation": "completion-controller-v1 run; same-thread completion once"
+}

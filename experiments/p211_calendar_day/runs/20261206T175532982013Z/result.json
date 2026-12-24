@@ -1,0 +1,186 @@
+{
+  "totals": {
+    "P210": {
+      "NOUN": 208,
+      "NOUN/abstain": 206,
+      "PROPN": 105,
+      "PROPN/abstain": 100,
+      "PROPN/PROPN": 5,
+      "single_correct": 5,
+      "one_physical_proper_correct": 4,
+      "NOUN/conflict": 1,
+      "multiple": 1,
+      "multiple_with_reference": 1,
+      "NOUN/NOUN": 1
+    },
+    "number_only": {
+      "NOUN": 208,
+      "NOUN/abstain": 206,
+      "PROPN": 105,
+      "PROPN/abstain": 92,
+      "PROPN/PROPN": 13,
+      "single_correct": 13,
+      "one_physical_proper_correct": 12,
+      "NOUN/conflict": 1,
+      "multiple": 1,
+      "multiple_with_reference": 1,
+      "NOUN/NOUN": 1
+    },
+    "calendar": {
+      "NOUN": 208,
+      "NOUN/abstain": 206,
+      "PROPN": 105,
+      "PROPN/abstain": 93,
+      "PROPN/PROPN": 12,
+      "single_correct": 12,
+      "one_physical_proper_correct": 11,
+      "NOUN/conflict": 1,
+      "multiple": 1,
+      "multiple_with_reference": 1,
+      "NOUN/NOUN": 1
+    }
+  },
+  "checks": {
+    "rows": 313,
+    "new_false_proper": 0,
+    "new_wrong_path": 0,
+    "prior_reference_lost": 0,
+    "previously_abstaining_proper": 100,
+    "new_physical": 7,
+    "controls": 306,
+    "controls_preserved": 306,
+    "days": 7,
+    "days_recognized": 7,
+    "days_gained": 7,
+    "people": 4,
+    "people_preserved": 4,
+    "percent_blocked": 1
+  },
+  "focus": [
+    {
+      "sentence": "3.39.25",
+      "source": "Mayıs'ta",
+      "expression": "10",
+      "reason": "bitişik takvim günü",
+      "detected": true,
+      "canonical": [
+        "[\"mayıs\",\"PROPN\",[[\"CASE_LOC\",\"-\"]],\"PROPN\"]"
+      ],
+      "physical": true,
+      "changed": true,
+      "naive": "PROPN",
+      "calendar": "PROPN"
+    },
+    {
+      "sentence": "3.57.17",
+      "source": "Ocak'ta",
+      "expression": "5",
+      "reason": "bitişik takvim günü",
+      "detected": true,
+      "canonical": [
+        "[\"ocak\",\"PROPN\",[[\"CASE_LOC\",\"-\"]],\"PROPN\"]"
+      ],
+      "physical": true,
+      "changed": true,
+      "naive": "PROPN",
+      "calendar": "PROPN"
+    },
+    {
+      "sentence": "3.94.68",
+      "source": "Ocak'ta",
+      "expression": "24",
+      "reason": "bitişik takvim günü",
+      "detected": true,
+      "canonical": [
+        "[\"ocak\",\"PROPN\",[[\"CASE_LOC\",\"-\"]],\"PROPN\"]"
+      ],
+      "physical": true,
+      "changed": true,
+      "naive": "PROPN",
+      "calendar": "PROPN"
+    },
+    {
+      "sentence": "3.159.40",
+      "source": "Mayıs'ta",
+      "expression": "25",
+      "reason": "bitişik takvim günü",
+      "detected": true,
+      "canonical": [
+        "[\"mayıs\",\"PROPN\",[[\"CASE_LOC\",\"-\"]],\"PROPN\"]"
+      ],
+      "physical": true,
+      "changed": true,
+      "naive": "PROPN",
+      "calendar": "PROPN"
+    },
+    {
+      "sentence": "3.164.41",
+      "source": "Aralık'ta",
+      "expression": "17",
+      "reason": "bitişik takvim günü",
+      "detected": true,
+      "canonical": [
+        "[\"aralık\",\"PROPN\",[[\"CASE_LOC\",\"-\"]],\"PROPN\"]"
+      ],
+      "physical": true,
+      "changed": true,
+      "naive": "PROPN",
+      "calendar": "PROPN"
+    },
+    {
+      "sentence": "3.164.45",
+      "source": "Aralık'ta",
+      "expression": "17",
+      "reason": "bitişik takvim günü",
+      "detected": true,
+      "canonical": [
+        "[\"aralık\",\"PROPN\",[[\"CASE_LOC\",\"-\"]],\"PROPN\"]"
+      ],
+      "physical": true,
+      "changed": true,
+      "naive": "PROPN",
+      "calendar": "PROPN"
+    },
+    {
+      "sentence": "3.314.49",
+      "source": "Aralık'ta",
+      "expression": "6",
+      "reason": "oran, işaret veya bileşik sayının parçası",
+      "detected": false,
+      "canonical": [],
+      "physical": false,
+      "changed": false,
+      "naive": "PROPN",
+      "calendar": "abstain"
+    },
+    {
+      "sentence": "3.315.18",
+      "source": "Mayıs'ta",
+      "expression": "10 - 11",
+      "reason": "gün aralığı",
+      "detected": true,
+      "canonical": [
+        "[\"mayıs\",\"PROPN\",[[\"CASE_LOC\",\"-\"]],\"PROPN\"]"
+      ],
+      "physical": true,
+      "changed": true,
+      "naive": "PROPN",
+      "calendar": "PROPN"
+    }
+  ],
+  "gained_documents": [
+    "3.159",
+    "3.164",
+    "3.315",
+    "3.39",
+    "3.57",
+    "3.94"
+  ],
+  "success": true,
+  "p210_run": "20261206T173026455314Z",
+  "baseline": {
+    "a1": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+    "a3": "P181C:P21:66f32acc629b41b43dbc90b20c92fa09c587fcff06f368c90c9bbebe6173112b:90af1a6da18ec6e570263106f5c5e0d17b7d6bbbd2474511266991d1c76f71c6:294cac0e56c43242fbd0f9faf446f0a87a74d5300ac05a12d2fe540cd6649e81:0fbc653fe42f2689968f9694a69ed149caca489f18bd375d2351c61f749b9ae8:ce380cab054137985c3ec75ba67c2cf0d253d1c162379ee057ce1c12ec7d79b8:540ec3b4348f9fceaeb3e1f7f738ac2974da6d9527da5f017edefa4b77427f41:isaret",
+    "gate": "P185:68e221038b5d1375b4b2670d79c2df849fe80a632a2a53e0f7685546869f76ea:P184:09fcd83d85a181643c27c6c306255d66dd1e88560d93d842b28789e6a20490ee"
+  }
+}

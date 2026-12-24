@@ -1,0 +1,113 @@
+{
+  "phase": "P609",
+  "version": "v0.2.0-rc.2",
+  "run_mode": "user_offline_cuda",
+  "pinned": {
+    "bootstrap.py": "a1ba3d4d3e0c594584620f305a932f834b78b741b65f44dc4e4bdb3ef306a621",
+    "experiments/p198_input_lm/data.py": "0eb8840f2b0a87362da01389febe52f0581731b18f9c9ae0f2434972a0892d6e",
+    "experiments/p198_input_lm/lm.py": "bc7fdd1f8d66622549b7480aeb5bc9f0c9be16f93bcc07b81b6cbf67be311277",
+    "experiments/p198_input_lm/report.py": "dd2a51db0a1905413240c255bded76dca47a6d9829c957b7e87fc721e6320e09",
+    "experiments/p198_input_lm/runs/20261205T180209252657Z/receipt.json": "c80b82f7c4c114eb4cd2c53af6eff822e302e7975b30c359716b2a736e0c6924",
+    "experiments/p200_fresh_docs/material.json": "cd9279a6fdf2808cfc7fa625ee30860e37ff5b197b66cfdd26755d687a7e0e5c",
+    "experiments/p200_fresh_docs/runs/20261206T044450259676Z/receipt.json": "0b3e338e4dd51c07929cbf95b3d2d19fdb9f4f0848c8eb0341d99753ad256273",
+    "experiments/p604_rust_uc_kol/hazirla.py": "bc21de41ec223611ea3ff9ea1e091ca60fb4ca0bb4ebb3e00fda6666bb28cc77",
+    "experiments/p604_rust_uc_kol/karsilastir.py": "b4fb001ef5d9958c40feff5310df82b574b1988751db20c057b55135f755bf65",
+    "experiments/p604_rust_uc_kol/rapor.py": "1787e28dd1e39589e97722c1ce242144f1341b63b271079a4ba87ff82d3e2cad",
+    "experiments/p604_rust_uc_kol/run.py": "e4af1c92a02ffee151b317f1c524f1536fa7fe1ec1dee1d2f12b324ac1568aed",
+    "experiments/p605_rust_ortak_kabul/hazirla.py": "8fdc7d95d368fe7d5e8d1002848327af7451f2d0a1be7aff0cb23ae9173ff294",
+    "experiments/p606_rust_baglam/hazirla.py": "b153d1d05c2ed500b9ff33f2f4db922d3dcfb4b6b5f6d46e2a07345b48e72498",
+    "experiments/p607_bagimsiz_rust_rc2/hazirla.py": "5464bfc7b3e52985a7dc515fa5c53b6453a2777892d5444d8b05ae6e826262b0",
+    "experiments/p607_bagimsiz_rust_rc2/istemci.py": "f9d4d930006f28a6074663123f9818eee2cf2a861c8bba3649a233a61e8ca6ab",
+    "experiments/p607_bagimsiz_rust_rc2/paket.py": "2eace5acbd4b53bc859c779fee4b17dcaa44db9aa36adeb50fa15c180a4c08e1",
+    "experiments/p607_bagimsiz_rust_rc2/runs/20261224T192437287795Z/receipt.json": "e03affd7cb24ed8634c1d70d05961217a4a0e1957e12f46e4d4defb0dfbdb4b4",
+    "experiments/p608_github_rust_rc2/receipt.json": "80129a7f9c5c32b3c9455155ca57e1f968ab90244580f834f2250d7e4730729c",
+    "experiments/p609_rust_bpe/BASLAT.cmd": "605b7e2ca938f8fb46fdd56791caba23f761cef7b3f63be9ca988d33a6c4f57b",
+    "experiments/p609_rust_bpe/devam.py": "638b1c566a8ea167f99f94d08a70db9cd54b66491ede3a4064c425efaca9fc54",
+    "experiments/p609_rust_bpe/girdi.py": "aeb1b1021ede78f49d0a7380117860b8295f8fb29a0d23fd38a09e07f902daaf",
+    "experiments/p609_rust_bpe/islem.py": "52418247580c3a11c6e6edb46f859c4d233653cec56f04a0edcf27dcea90eb31",
+    "experiments/p609_rust_bpe/ortak.py": "312c44810f7d4520e2c49ad2e8696848003e5a405aba051e06a45a44d10643fd",
+    "experiments/p609_rust_bpe/rapor.py": "5535342fa418db49bb623b2d4ed22ba1862915f29edff0bd568bef989f73932a",
+    "experiments/p609_rust_bpe/README.md": "c42e378403a5309bb6f68a14df1005b804606c34bfb068b0bd9df76082ffeabb",
+    "experiments/p609_rust_bpe/run.py": "f204823618c7e4b9d025e06a7489ae94000f42d9c064a43fd38576b361ff78a8",
+    "experiments/p609_rust_bpe/sorular.py": "c2bcfac61ad089af6595ca717a0d07a082ae22d0c64b0c145bf820b437b8ac5c",
+    "releases/p21-stable/lock.json": "99ebf5ca4de9cadbabf7e19ca9d0c74a8eed6f9e2091ffbeec96e958d808abda",
+    "stable_p21.py": "e826bfe4ba360783dc66a709376ad2ab1efd187d9379334d1896e31fbd8ca372",
+    "V:\\TurkTokenizer\\Deneyler\\P129-20260924\\release-receipt.json": "fa48c83e3f1c42d3912214eb923a2ab352e494de1de1ae0bd0db8174cade0ede"
+  },
+  "archive_sha256": "515e53c8cfda2e364a444ef3fdb5e38390c1360802be6e5c36401d1dbd63d103",
+  "primary": {
+    "reference": "P129",
+    "metric": "RC2-assisted graph minus plain Qwen BPE OOD accuracy in percentage points",
+    "seeds": [
+      12911,
+      12923,
+      12937
+    ],
+    "new_training": "graph with selected RC2 features only, unchanged archived P128 edges",
+    "archived": [
+      "plain",
+      "graph",
+      "morph",
+      "shuffled"
+    ],
+    "train_questions": 7200,
+    "eval_questions": 4800,
+    "ood_unique_questions": 3600,
+    "epochs": 3,
+    "steps": 1350,
+    "examples": 21600,
+    "save_every": 50,
+    "bootstrap": {
+      "unit": "context",
+      "stratified": true,
+      "draws": 10000,
+      "seed": 12920260924,
+      "alpha": 0.016666666666666666
+    },
+    "historical_gate": {
+      "graph_vs_plain_min_pp": 10,
+      "graph_vs_morph_min_pp": 5,
+      "graph_vs_shuffled_min_pp": 5,
+      "all_three_seeds_positive": true,
+      "bonferroni_ci_lower_above_zero": true,
+      "min_edge_coverage": 0.4,
+      "iid_drop_limit_pp": 2
+    },
+    "zero_feature_on_bpe": true
+  },
+  "secondary": {
+    "reference": "P200",
+    "metric": "relative reduction in bits per byte vs P21 plain BPE",
+    "new_training": "RC2 prefix IDs",
+    "archived": [
+      "BPE",
+      "P185"
+    ],
+    "seeds": [
+      201,
+      202,
+      203
+    ],
+    "news_docs": 512,
+    "news_bytes": 7868,
+    "train": 3072,
+    "dev": 512,
+    "budget": {
+      "parameters": 5897552,
+      "steps": 384,
+      "train_bytes": 80834,
+      "padded_slots": 589824
+    },
+    "bootstrap": {
+      "unit": "doc",
+      "draws": 4000,
+      "seed": 198,
+      "alpha": 0.05
+    }
+  },
+  "closed_test": false,
+  "independent_result": false,
+  "tokenizer_training": false,
+  "changes_stable": false,
+  "network": false
+}

@@ -1,0 +1,185 @@
+{
+  "feature_oracle": {
+    "status": "PASS",
+    "cases": 5037,
+    "error_cases": 7,
+    "exact_crc_features": 466439,
+    "projection_cases": 10005,
+    "exact_index_cases": 10060,
+    "cases_sha256": "447cb1ecfe08e4a3a849e5341bc749726b2cfc5d246092ed6995d8b3e2390fae",
+    "old_source_sha256": "a87606233ff104d4a40b300bae96046c149500f060a292b73d8ed50e0614fdce",
+    "new_source_sha256": "d99fa141c89d9d961f4003d9c4b1c71aeba7c84130252ab258f4c7eb7694f97c",
+    "path_exercised": "full CRC and index-only paths vs P97 extract; 10005 projection/collision cases"
+  },
+  "continuation_mode": "experiment_completion",
+  "stage": "P98",
+  "baseline_stage": "P97",
+  "status": "COMPLETE",
+  "engineering": "PASS",
+  "created_utc": "2026-09-16T23:50:38.442293+00:00",
+  "validation": {
+    "encode_only_wire_checks": 2084,
+    "encode_only_id_checks": 2084,
+    "exact_full_audits": 484,
+    "exact_physical_id_documents": 2084,
+    "exact_wire_documents": 2084,
+    "utf8_roundtrips": 2084,
+    "exact_unfuse_documents": 2084,
+    "full_smoke_analysis_checks": 48,
+    "extra_cache_audits": 56
+  },
+  "cache_validation": {
+    "exact_cross_context_audits": 444,
+    "clear_then_audit": 6,
+    "entry_limit_id_checks": 1100
+  },
+  "source_changes": [
+    "features.rs",
+    "ranking.rs"
+  ],
+  "benchmark": {
+    "baseline": {
+      "early_warm_total_seconds": 0.05166090000420809,
+      "steady_warm_total_seconds": 0.05210689999512397,
+      "steady_encoding_seconds": 0.04090074998384807,
+      "first_encoding_seconds": 1.3446731999865733,
+      "first_with_load_seconds": 1.8889711999800056,
+      "native_rss_mib": 39.96484375,
+      "native_private_commit_mib": 11.734375,
+      "host_rss_mib": 34.205078125,
+      "host_private_commit_mib": 56.08203125,
+      "early_samples": 9,
+      "steady_samples": 18,
+      "processes": 3,
+      "positions": 755,
+      "wire_bytes": 3850,
+      "steady_range_seconds": [
+        0.04814900000928901,
+        0.056709299999056384
+      ],
+      "final_cache": {
+        "entries": 382,
+        "hits": 10517,
+        "misses": 382,
+        "payload_bytes": 2291091,
+        "payload_limit": 4194304,
+        "prepared_entries": 382,
+        "prepared_hits": 10517,
+        "prepared_misses": 382,
+        "prepared_payload_bytes": 1126244,
+        "serialized_bytes": 1140790
+      }
+    },
+    "fast": {
+      "early_warm_total_seconds": 0.04861860000528395,
+      "steady_warm_total_seconds": 0.04690955000114627,
+      "steady_encoding_seconds": 0.0359702499845298,
+      "first_encoding_seconds": 1.3736284998303745,
+      "first_with_load_seconds": 1.8828922000247985,
+      "native_rss_mib": 40.037109375,
+      "native_private_commit_mib": 11.75,
+      "host_rss_mib": 34.109375,
+      "host_private_commit_mib": 56.44140625,
+      "early_samples": 9,
+      "steady_samples": 18,
+      "processes": 3,
+      "positions": 755,
+      "wire_bytes": 3850,
+      "steady_range_seconds": [
+        0.04448030001367442,
+        0.05232009998871945
+      ],
+      "final_cache": {
+        "entries": 382,
+        "hits": 10517,
+        "misses": 382,
+        "payload_bytes": 2291091,
+        "payload_limit": 4194304,
+        "prepared_entries": 382,
+        "prepared_hits": 10517,
+        "prepared_misses": 382,
+        "prepared_payload_bytes": 1126244,
+        "serialized_bytes": 1140790
+      }
+    },
+    "bpe": {
+      "early_warm_total_seconds": 0.00843329998315312,
+      "steady_warm_total_seconds": 0.00849259999813512,
+      "steady_encoding_seconds": 0.0023837499611545354,
+      "first_encoding_seconds": 0.00400040001841262,
+      "first_with_load_seconds": 0.14522949999081902,
+      "native_rss_mib": null,
+      "native_private_commit_mib": null,
+      "host_rss_mib": 40.77734375,
+      "host_private_commit_mib": 61.185546875,
+      "early_samples": 9,
+      "steady_samples": 18,
+      "processes": 3,
+      "positions": 798,
+      "wire_bytes": 3192,
+      "steady_range_seconds": [
+        0.00796349998563528,
+        0.012373800011118874
+      ],
+      "final_cache": null
+    }
+  },
+  "panel": {
+    "baseline": {
+      "first_seconds": 11.378740000014659,
+      "repeat_seconds": 11.03312169999117,
+      "rss_mib": 77.9453125,
+      "private_commit_mib": 19.09375,
+      "repeat_cache_misses": 5745,
+      "repeat_cache_hits": 2681,
+      "positions": 15940,
+      "wire_bytes": 77913,
+      "final_cache": {
+        "entries": 552,
+        "hits": 5330,
+        "misses": 11522,
+        "payload_bytes": 4147952,
+        "payload_limit": 4194304,
+        "prepared_entries": 552,
+        "prepared_hits": 5330,
+        "prepared_misses": 11522,
+        "prepared_payload_bytes": 2071622,
+        "serialized_bytes": 2040872
+      }
+    },
+    "fast": {
+      "first_seconds": 11.306595600006403,
+      "repeat_seconds": 10.51146740000695,
+      "rss_mib": 77.59765625,
+      "private_commit_mib": 18.57421875,
+      "repeat_cache_misses": 5745,
+      "repeat_cache_hits": 2681,
+      "positions": 15940,
+      "wire_bytes": 77913,
+      "final_cache": {
+        "entries": 552,
+        "hits": 5330,
+        "misses": 11522,
+        "payload_bytes": 4147952,
+        "payload_limit": 4194304,
+        "prepared_entries": 552,
+        "prepared_hits": 5330,
+        "prepared_misses": 11522,
+        "prepared_payload_bytes": 2071622,
+        "serialized_bytes": 2040872
+      }
+    }
+  },
+  "steady_speedup_vs_baseline": 1.1107951364668962,
+  "panel_repeat_speedup_vs_baseline": 1.0496271624249032,
+  "steady_time_ratio_vs_bpe": 5.523579352783257,
+  "public_default_changed": false,
+  "all_f32_arithmetic_unchanged": true,
+  "a1_gate_runtime_numeric_source_unchanged": true,
+  "ranking_only_call_site_changed": true,
+  "ordered_feature_indices_exact": true,
+  "bpe_overall_superiority_demonstrated": false,
+  "new_independent_accuracy_claim": false,
+  "closed_test_used": false,
+  "next_hypothesis": "Assess P98 against contemporaneous P97 across first, steady, panel and memory; retain only useful measured changes. Refresh diagnostic profile if needed, then target a remaining dominant cost such as cold provider serialization/parsing or canonical path/gate preparation. Preserve exact candidates, scores, IDs and f32. Completion-driven continuation only."
+}

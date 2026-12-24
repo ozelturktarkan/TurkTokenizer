@@ -1,0 +1,429 @@
+{
+  "stage": "P85",
+  "status": "COMPLETE",
+  "engineering": "PASS",
+  "fewer_outer_positions_than_bpe_on_measured_corpora": true,
+  "bpe_overall_superiority_demonstrated": false,
+  "accuracy_superiority_demonstrated": false,
+  "public_default_changed": false,
+  "new_independent_accuracy_claim": false,
+  "closed_test_used": false,
+  "positions": {
+    "panel": {
+      "documents": 84,
+      "p85_positions": 15940,
+      "p84_positions": 19346,
+      "bpe_positions": 18310,
+      "p85_wire_bytes": 77913,
+      "p84_wire_bytes": 81326,
+      "bpe_u32_bytes": 73240,
+      "bpe_varint_bytes": 34264,
+      "fewer_than_bpe": 84,
+      "equal_bpe": 0,
+      "more_than_bpe": 0,
+      "bpe_units": 9666,
+      "fused_root_suffix": 3406,
+      "local_suffix_atoms": 6344,
+      "prefix_flags": 5961,
+      "roots_without_attached_suffix": 2803,
+      "orphan_suffix_packets": 65
+    },
+    "train": {
+      "documents": 1600,
+      "p85_positions": 62918,
+      "p84_positions": 79698,
+      "bpe_positions": 66241,
+      "p85_wire_bytes": 364633,
+      "p84_wire_bytes": 381442,
+      "bpe_u32_bytes": 264964,
+      "bpe_varint_bytes": 130960,
+      "fewer_than_bpe": 1147,
+      "equal_bpe": 453,
+      "more_than_bpe": 0,
+      "roots_without_attached_suffix": 19253,
+      "prefix_flags": 34767,
+      "bpe_units": 26774,
+      "fused_root_suffix": 16780,
+      "local_suffix_atoms": 30322,
+      "orphan_suffix_packets": 111
+    },
+    "evaluation": {
+      "documents": 400,
+      "p85_positions": 15576,
+      "p84_positions": 19429,
+      "bpe_positions": 16957,
+      "p85_wire_bytes": 87118,
+      "p84_wire_bytes": 90978,
+      "bpe_u32_bytes": 67828,
+      "bpe_varint_bytes": 32940,
+      "fewer_than_bpe": 333,
+      "equal_bpe": 67,
+      "more_than_bpe": 0,
+      "fused_root_suffix": 3853,
+      "local_suffix_atoms": 6980,
+      "prefix_flags": 8029,
+      "roots_without_attached_suffix": 4479,
+      "bpe_units": 7219,
+      "orphan_suffix_packets": 25
+    }
+  },
+  "classification": {
+    "fixed": {
+      "arms": {
+        "bpe": {
+          "mean_macro_f1": 0.7799586155381442,
+          "macro_f1_by_seed": [
+            0.77997799779978,
+            0.7824660103141117,
+            0.7774318385005408
+          ],
+          "mean_accuracy": 0.7799999999999999,
+          "mean_log_loss": 0.9433834474265739,
+          "steps_by_seed": [
+            1000,
+            1000,
+            1000
+          ],
+          "mean_macs": 15098411520.0,
+          "mean_train_seconds": 11.015260733567024,
+          "mean_tensor_prepare_seconds": 0.0898312665716124,
+          "parameters": 198937,
+          "weight_bytes": 795748,
+          "source": "reused P83/P84"
+        },
+        "space": {
+          "mean_macro_f1": 0.7783073704751283,
+          "macro_f1_by_seed": [
+            0.7849946248656217,
+            0.7799504888599935,
+            0.7699769976997699
+          ],
+          "mean_accuracy": 0.7783333333333333,
+          "mean_log_loss": 1.0915997955938468,
+          "steps_by_seed": [
+            1000,
+            1000,
+            1000
+          ],
+          "mean_macs": 18436568064.0,
+          "mean_train_seconds": 13.91397133373539,
+          "mean_tensor_prepare_seconds": 0.41169866686686873,
+          "parameters": 217633,
+          "weight_bytes": 870532,
+          "source": "reused P83/P84"
+        },
+        "fused_sum": {
+          "mean_macro_f1": 0.7849845917502964,
+          "macro_f1_by_seed": [
+            0.79,
+            0.7824877649367776,
+            0.7824660103141117
+          ],
+          "mean_accuracy": 0.785,
+          "mean_log_loss": 1.0298178750662812,
+          "steps_by_seed": [
+            1000,
+            1000,
+            1000
+          ],
+          "mean_macs": 14377611264.0,
+          "mean_train_seconds": 13.04805369960377,
+          "mean_tensor_prepare_seconds": 0.42335586657281965,
+          "parameters": 217633,
+          "weight_bytes": 870532,
+          "source": "new P85"
+        },
+        "fused_proj": {
+          "mean_macro_f1": 0.7682876827234768,
+          "macro_f1_by_seed": [
+            0.7498999599839936,
+            0.7824986406165038,
+            0.7724644475699328
+          ],
+          "mean_accuracy": 0.7683333333333332,
+          "mean_log_loss": 1.1571805962406834,
+          "steps_by_seed": [
+            1000,
+            1000,
+            1000
+          ],
+          "mean_macs": 14957528064.0,
+          "mean_train_seconds": 13.452191666476816,
+          "mean_tensor_prepare_seconds": 0.41243049964153516,
+          "parameters": 218809,
+          "weight_bytes": 875236,
+          "source": "new P85"
+        }
+      },
+      "fused_proj_minus": {
+        "bpe": {
+          "point": -0.011670932814667356,
+          "low": -0.04441388548886521,
+          "high": 0.020486031853128465
+        },
+        "space": {
+          "point": -0.010019687751651518,
+          "low": -0.03012339401214176,
+          "high": 0.0101079289332712
+        },
+        "fused_sum": {
+          "point": -0.01669690902681964,
+          "low": -0.03930883961706485,
+          "high": 0.006654079058146259
+        }
+      }
+    },
+    "matched": {
+      "arms": {
+        "bpe": {
+          "mean_macro_f1": 0.7832989092795968,
+          "macro_f1_by_seed": [
+            0.7849946248656217,
+            0.7849516141131755,
+            0.7799504888599935
+          ],
+          "mean_accuracy": 0.7833333333333333,
+          "mean_log_loss": 1.278262165576253,
+          "steps_by_seed": [
+            3940,
+            3925,
+            3936
+          ],
+          "mean_macs": 59356115328.0,
+          "mean_train_seconds": 41.21495173324365,
+          "mean_tensor_prepare_seconds": 0.35078483358180773,
+          "parameters": 198937,
+          "weight_bytes": 795748,
+          "source": "reused P83/P84"
+        },
+        "space": {
+          "mean_macro_f1": 0.7808146597735072,
+          "macro_f1_by_seed": [
+            0.784978497849785,
+            0.77997799779978,
+            0.7774874836709564
+          ],
+          "mean_accuracy": 0.7808333333333333,
+          "mean_log_loss": 1.3753101030735884,
+          "steps_by_seed": [
+            3223,
+            3225,
+            3225
+          ],
+          "mean_macs": 59344708416.0,
+          "mean_train_seconds": 44.06003756710561,
+          "mean_tensor_prepare_seconds": 1.3197212667825322,
+          "parameters": 217633,
+          "weight_bytes": 870532,
+          "source": "reused P83/P84"
+        },
+        "fused_sum": {
+          "mean_macro_f1": 0.787474758891029,
+          "macro_f1_by_seed": [
+            0.7899947498687467,
+            0.7849946248656217,
+            0.7874349019387188
+          ],
+          "mean_accuracy": 0.7875000000000001,
+          "mean_log_loss": 1.3873728058705426,
+          "steps_by_seed": [
+            4137,
+            4128,
+            4140
+          ],
+          "mean_macs": 59365582272.0,
+          "mean_train_seconds": 52.12716186661661,
+          "mean_tensor_prepare_seconds": 1.727047966705868,
+          "parameters": 217633,
+          "weight_bytes": 870532,
+          "source": "new P85"
+        },
+        "fused_proj": {
+          "mean_macro_f1": 0.7708085632049279,
+          "macro_f1_by_seed": [
+            0.7499437373409017,
+            0.7899947498687467,
+            0.7724872024051352
+          ],
+          "mean_accuracy": 0.7708333333333334,
+          "mean_log_loss": 1.5063932739491959,
+          "steps_by_seed": [
+            3980,
+            3966,
+            3979
+          ],
+          "mean_macs": 59344260096.0,
+          "mean_train_seconds": 52.34611396683613,
+          "mean_tensor_prepare_seconds": 1.6326234329123206,
+          "parameters": 218809,
+          "weight_bytes": 875236,
+          "source": "new P85"
+        }
+      },
+      "fused_proj_minus": {
+        "bpe": {
+          "point": -0.012490346074668923,
+          "low": -0.04661341386669696,
+          "high": 0.019065839837578934
+        },
+        "space": {
+          "point": -0.010006096568579315,
+          "low": -0.030755616530048734,
+          "high": 0.010595043955777832
+        },
+        "fused_sum": {
+          "point": -0.01666619568610117,
+          "low": -0.03900287990016599,
+          "high": 0.006708967003541758
+        }
+      }
+    }
+  },
+  "exploratory_simple_comparisons": {
+    "created_utc": "2026-09-16T19:59:15.161819+00:00",
+    "status": "PASS",
+    "pre_registered_primary": false,
+    "added_after_training_results_seen": true,
+    "models_or_protocol_changed": false,
+    "note": "Descriptive paired movie-cluster bootstrap, 2000 replicates. Additional contrasts prompted by simple-fusion results; exploratory and unadjusted. Primary remains fused_proj minus BPE.",
+    "conditions": {
+      "fixed": {
+        "bpe": {
+          "point": 0.005025976212152283,
+          "low": -0.027614684549006865,
+          "high": 0.0362019237595933
+        },
+        "space": {
+          "point": 0.0066772212751681215,
+          "low": -0.006930738765779173,
+          "high": 0.020781100320743998
+        }
+      },
+      "matched": {
+        "bpe": {
+          "point": 0.004175849611432247,
+          "low": -0.026936890673174924,
+          "high": 0.03594548024279944
+        },
+        "space": {
+          "point": 0.006660099117521856,
+          "low": -0.0066673601055595635,
+          "high": 0.01974546446606983
+        }
+      }
+    }
+  },
+  "gains": {
+    "panel_fewer_positions_than_bpe": 0.1294374658656472,
+    "evaluation_fewer_positions_than_bpe": 0.08144129268148848,
+    "panel_fewer_positions_than_p84": 0.17605706606016747,
+    "evaluation_fewer_positions_than_p84": 0.19831180194554532,
+    "simple_model_time_reduction_vs_p84": 0.2517788529464158,
+    "simple_total_time_reduction_vs_p84": -0.00672552544194116
+  },
+  "timing": {
+    "bpe": {
+      "load_plus_first_seconds": 0.14087410000502132,
+      "first_total_seconds": 0.010247800004435703,
+      "first_encode_seconds": 0.003914999950211495,
+      "warm_total_seconds": 0.008132299990393221,
+      "warm_total_range_seconds": [
+        0.0078658000275027,
+        0.008639600011520088
+      ],
+      "warm_encode_seconds": 0.0022860000608488917,
+      "warm_model_seconds": 0.004139399999985471,
+      "warm_features_seconds": 0.0015917999553494155,
+      "warm_analysis_seconds": 0.0,
+      "warm_representation_seconds": 0.0,
+      "first_rss_sum_mib": 40.95703125,
+      "first_native_rss_mib": null,
+      "positions": 798
+    },
+    "bpe_rust": {
+      "load_plus_first_seconds": 0.44613609998486936,
+      "first_total_seconds": 0.011555799981579185,
+      "first_encode_seconds": 0.004866700037382543,
+      "warm_total_seconds": 0.009672899992438033,
+      "warm_total_range_seconds": [
+        0.009139399975538254,
+        0.010880199988605455
+      ],
+      "warm_encode_seconds": 0.0033810999884735793,
+      "warm_model_seconds": 0.004347600013716146,
+      "warm_features_seconds": 0.0017144999583251774,
+      "warm_analysis_seconds": 0.0,
+      "warm_representation_seconds": 0.0,
+      "first_rss_sum_mib": 40.28515625,
+      "first_native_rss_mib": 6.39453125,
+      "positions": 798
+    },
+    "space": {
+      "load_plus_first_seconds": 3.8835800999659114,
+      "first_total_seconds": 3.450407800002722,
+      "first_encode_seconds": 3.4378172001161147,
+      "warm_total_seconds": 0.2571694999933243,
+      "warm_total_range_seconds": [
+        0.25528089998988435,
+        0.26292549999197945
+      ],
+      "warm_encode_seconds": 0.24534150000545196,
+      "warm_model_seconds": 0.006169699976453558,
+      "warm_features_seconds": 0.00550870003644377,
+      "warm_analysis_seconds": 0.23613730000000002,
+      "warm_representation_seconds": 0.0070953,
+      "first_rss_sum_mib": 48.63671875,
+      "first_native_rss_mib": 14.47265625,
+      "positions": 908
+    },
+    "fused_sum": {
+      "load_plus_first_seconds": 3.89184060000116,
+      "first_total_seconds": 3.454974199994467,
+      "first_encode_seconds": 3.444409000017913,
+      "warm_total_seconds": 0.25889910000842065,
+      "warm_total_range_seconds": [
+        0.2558361999981571,
+        0.2613588999956846
+      ],
+      "warm_encode_seconds": 0.24940950010204688,
+      "warm_model_seconds": 0.0046162999933585525,
+      "warm_features_seconds": 0.005177600076422095,
+      "warm_analysis_seconds": 0.2403688,
+      "warm_representation_seconds": 0.006986100000000001,
+      "first_rss_sum_mib": 48.54296875,
+      "first_native_rss_mib": 14.46875,
+      "positions": 755
+    },
+    "fused_proj": {
+      "load_plus_first_seconds": 3.8882830000075046,
+      "first_total_seconds": 3.4538701999990735,
+      "first_encode_seconds": 3.442728999973042,
+      "warm_total_seconds": 0.25582150000263937,
+      "warm_total_range_seconds": [
+        0.2545671999978367,
+        0.25994940000236966
+      ],
+      "warm_encode_seconds": 0.24555420002434403,
+      "warm_model_seconds": 0.004670299997087568,
+      "warm_features_seconds": 0.005254100076854229,
+      "warm_analysis_seconds": 0.23654330000000004,
+      "warm_representation_seconds": 0.006953,
+      "first_rss_sum_mib": 48.73828125,
+      "first_native_rss_mib": 14.49609375,
+      "positions": 755
+    }
+  },
+  "validation": {
+    "status": "PASS",
+    "documents": 2084,
+    "random_template_chains": 150,
+    "longest_tested_suffix_chain": 150,
+    "bad_packets_rejected": 1394,
+    "fresh_full_analysis": 12,
+    "fresh_encodes": 14,
+    "bpe_full_corpus_oracle": true,
+    "seconds": 7.4876208000059705,
+    "executable_sha256": "ab1c9a20ae78f992b309311e2be6ed9c812372b63c8761e2abf699bf73cef9b0"
+  },
+  "decision": "Preserve both arms as an experiment. Simpler fusion is a practical next research reference, not a validated accuracy winner or new stable selection. Main remaining bottleneck is unchanged P82 morphology time."
+}

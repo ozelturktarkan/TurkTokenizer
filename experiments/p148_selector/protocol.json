@@ -1,0 +1,17 @@
+{
+  "version": "P148-1",
+  "status": "DEVELOPMENT_EXPERIMENT_NOT_INDEPENDENT_TEST",
+  "review": "20 existing DEV disagreements; agent linguistic review only; separate from original labels",
+  "fixed_rule": "Bare bu following a lexical word and explicit final . ! ? or ellipsis punctuation at the end of an observed context: demote DET to at most PRON minus 0.5, only with exactly the existing DET/PRON pair",
+  "a3_training": false,
+  "a2": "Newly fit full P21 CALIB using the original 24 fit / 17 threshold documents and unchanged labels; original fixed train_fixed recipe; no DEV threshold tuning",
+  "calibration_recipe": {"baseline_l2": 0.001, "anchored_evidence_l2": 0.01, "min_threshold_accepts": 300, "min_threshold_documents": 5, "wilson_lower": 0.99},
+  "reuse": "Copy cached unchanged proposals; recompute scoped proposals only; assert base live proposal equals cached decision before reuse",
+  "evaluation": ["reused full natural DEV unit metrics", "20-row agent review comparison reported separately", "authored structural positive/negative controls", "P21 lock and A2/A3 binding"],
+  "labels_changed": false,
+  "p147_composed": false,
+  "sealed_test_used": false,
+  "production_selected": false,
+  "no_parameter_search": true,
+  "promotion": "No automatic promotion; report all acceptance gains/losses, source-reference disagreements and uncertainty"
+}

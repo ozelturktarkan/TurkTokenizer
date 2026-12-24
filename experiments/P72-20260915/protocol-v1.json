@@ -1,0 +1,52 @@
+{
+  "stage": "P72",
+  "files_sha256": {
+    "src/features.rs": "d3cd1a6aaad9676d4b62ac5ae7b513d885ae7b99c01f280aeaa93aeb80720221",
+    "src/main.rs": "29bb416b2449df5747534cae619c3e5226c60d95cdfaddfe51bfedcfc28d7cf8",
+    "src/numeric.rs": "f1b19627aa61d40441e97e0d35ab168c5a657293443972869400d320198cb42a",
+    "src/unicode.rs": "01fc3cd31226d4ac39a7371422323da46603c12c34a971ee17ac4d24ce881aa5",
+    "src/unicode14_data.rs": "e7d732462eb9c35e33f4a906bcbeb9ba39d5b6de0122dd3bc6e73f3cdc291908",
+    "scripts/common.py": "6c4dd4958b13b058a776920c232d646cabf19c5a2bfcd0da58f1f0bc040114bc",
+    "scripts/experiment.py": "43aac0a1d0ced6cb5c5934a662f2279adad84c829e264dc3abbe8f0638491f6c",
+    "scripts/generate_unicode.py": "cc26c72f9884a82f39466ddd876fccaa7fc7e2e39cb44446e19f4d0428612cae",
+    "data/unicode-generation.json": "d4c7d75bfc891ba0c38467c8e819ad55ec6bc9490d8e43b6d8f25860ea0d2ef6"
+  },
+  "previous_receipts": {
+    "P70": "937f61fece9b6241c5de4aab70ac022ce1b10f34c57a1e4756a2965fe224d199",
+    "P71": "2e339251c13256113cdeec4213103b83a0cbbe5c81b8ff33a8469095327c29fa"
+  },
+  "raw_weights_sha256": "f8a433ac25c766b86690d36a244e44518cb71cb2cefed9ad70726be88ece8a5e",
+  "a1_contract_id": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "a2_model_sha256": "02e65a7ae28936a491796a497b97ce9e61178ed4aa82b71572a3c483cc6e87f8",
+  "a3_manifest_sha256": "fd4b1d1f30d5f32ff68d0d758cb45fafa3f0a15d1e5b9d0e4e8cb028ea0a2e9f",
+  "protected_files": {
+    "P70": 44,
+    "P71": 15,
+    "c_source": 323,
+    "p69": 42
+  },
+  "unicode": "14.0.0",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "compiler": [
+    "C:/Users/LocalUser\\.rustup\\toolchains\\stable-x86_64-pc-windows-msvc\\bin\\rustc.exe",
+    "V:\\TurkTokenizer\\Deneyler\\P72-20260915\\src\\main.rs",
+    "--edition=2021",
+    "-C",
+    "opt-level=3",
+    "-C",
+    "panic=abort",
+    "-C",
+    "strip=symbols",
+    "-C",
+    "codegen-units=1",
+    "-o",
+    "V:\\TurkTokenizer\\Deneyler\\P72-20260915\\bin\\features_v1.exe"
+  ],
+  "rust": "rustc 1.95.0 (59807616e 2026-04-14)\nbinary: rustc\ncommit-hash: 59807616e1fa2540724bfbac14d7976d7e4a3860\ncommit-date: 2026-04-14\nhost: x86_64-pc-windows-msvc\nrelease: 1.95.0\nLLVM version: 22.1.2\n",
+  "criteria": "Exact Unicode/Turkish lower and first-character uppercase, full local/context CRC32 arrays, split feature indices, and all three score bits. Then 2084 old regression documents / 67594 candidate calls, full result/decision/ID/UTF8 hashes.",
+  "scope": "Native A3 feature+sum component. The complete tokenizer remains Python-backed and is not claimed below 10 MiB.",
+  "closed_test_used": false,
+  "new_accuracy_claim": false,
+  "stable_selection_changed": false,
+  "no_working_set_trim": true
+}

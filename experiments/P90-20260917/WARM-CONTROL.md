@@ -1,0 +1,3 @@
+# Yeni kontrol ihtiyacı
+
+P89 henüz panel ölçümündeyken üç 14-metin sürecinde sıcak süreleri P88'den yüksek çıktı. Sıcak aday önbelleği tam vurduğunda suffix mask tekrar hesaplanmıyor; bu yüzden yalnız kaynak mantığından beklenen bir hız gerilemesi değil. Sonuç saklanmamalı. P89 makbuzundan sonra P88 kaynaklarını P90 dizininde aynı rustc ve aynı derleme seçenekleriyle yeniden derleyip eski P88 binary ve P89 ile seri kıyasla. Olası derleme seçenekleri/yerleşim farkı kontrol edilmeden sebep iddiasında bulunma. P90 profili daha sonra baskın alanı belirlesin. Bu karşılaştırma eski donmuş dosyalara yazmaz.

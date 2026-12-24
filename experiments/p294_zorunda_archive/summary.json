@@ -1,0 +1,210 @@
+{
+  "phase": "P294",
+  "archive_only": true,
+  "agent_draft": true,
+  "development_only": true,
+  "independent_human_review": false,
+  "production_changed": false,
+  "source_changes": 0,
+  "training_applied": false,
+  "a1_contract_id": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "prior_rows": 21450,
+  "combined": 21754,
+  "new_rows": 304,
+  "positions": 310,
+  "reused": [
+    "2.1.2852/11",
+    "3.22.33/4",
+    "3.50.73/10",
+    "P55/51/u-1017-1024",
+    "P55/67/u-1070-1077",
+    "P55/67/u-484-497"
+  ],
+  "card_count": 109,
+  "cards": {
+    "D100": 2,
+    "D101": 89,
+    "D102": 97,
+    "D103": 22,
+    "D104": 133,
+    "D105": 39,
+    "D106": 14,
+    "D107": 32,
+    "D108": 5,
+    "D109": 6
+  },
+  "train": {
+    "count": 89,
+    "documents": 47,
+    "fit": 75,
+    "held": 14,
+    "raw_forms": {
+      "zorunda": 66,
+      "zorundaydı": 5,
+      "zorundayım": 4,
+      "zorundasınız": 4,
+      "zorundaydım": 2,
+      "zorundaydılar": 1,
+      "zorunda.": 1,
+      "zorundayız": 2,
+      "zorundasın": 1,
+      "zorundadır": 3
+    },
+    "forms": {
+      "zorunda": 67,
+      "zorundaydı": 5,
+      "zorundayım": 4,
+      "zorundasınız": 4,
+      "zorundaydım": 2,
+      "zorundaydılar": 1,
+      "zorundayız": 2,
+      "zorundasın": 1,
+      "zorundadır": 3
+    },
+    "four_paths": 89,
+    "left_inf1": 89,
+    "left_endings": {
+      "mak": 52,
+      "mek": 37
+    },
+    "following_source_groups": {
+      "kal": 42,
+      "ol": 14,
+      "diğer": 5,
+      "noktalama": 6
+    },
+    "tails": {
+      "—": 67,
+      "COP_PAST + AGR_3_SING": 5,
+      "COP_PRESENT + AGR_1_SING": 4,
+      "COP_PRESENT + AGR_2_PLUR": 4,
+      "COP_PAST + AGR_1_SING": 2,
+      "COP_PAST + AGR_3_PLUR": 1,
+      "COP_PRESENT + AGR_1_PLUR": 2,
+      "COP_PRESENT + AGR_2_SING": 1,
+      "COP_GENERAL + AGR_3_SING": 3
+    },
+    "boundary": "3.22.33/4"
+  },
+  "selection": {
+    "INNER": {
+      "positions": 14,
+      "documents": 11,
+      "all_reachable": true,
+      "full_match": 13,
+      "seen": [
+        "3.50.19/11",
+        "3.109.9/14",
+        "3.146.42/4",
+        "3.152.43/12",
+        "3.154.4/34",
+        "3.156.8/8",
+        "3.303.39/7",
+        "3.303.45/7",
+        "3.312.25/17",
+        "3.322.31/18",
+        "3.337.31/4",
+        "3.337.42/5",
+        "3.346.30/6"
+      ],
+      "unseen": [
+        "3.50.73/10"
+      ],
+      "different": [
+        "3.50.73/10"
+      ]
+    },
+    "CALIB": {
+      "positions": 11,
+      "documents": 8,
+      "all_reachable": true,
+      "full_match": 9,
+      "seen": [
+        "0.2.9/18",
+        "1.16.158/3",
+        "1.16.269/3",
+        "1.16.442/3",
+        "3.82.61/10",
+        "3.145.75/9",
+        "3.259.16/58",
+        "3.299.3/29",
+        "3.344.7/15"
+      ],
+      "unseen": [
+        "3.37.73/30",
+        "3.259.22/26"
+      ],
+      "different": [
+        "3.37.73/30",
+        "3.259.22/26"
+      ]
+    },
+    "DEV": {
+      "positions": 14,
+      "documents": 8,
+      "all_reachable": true,
+      "full_match": 13,
+      "seen": [
+        "3.96.29/16",
+        "3.137.31/24",
+        "3.175.4/23",
+        "3.175.5/37",
+        "3.175.14/58",
+        "3.194.37/10",
+        "3.240.35/19",
+        "3.270.4/8",
+        "3.292.37/7",
+        "3.292.40/14",
+        "3.351.29/14",
+        "3.351.33/6",
+        "3.351.35/14"
+      ],
+      "unseen": [
+        "3.351.37/22"
+      ],
+      "different": [
+        "3.351.37/22"
+      ]
+    }
+  },
+  "dev_accepts": [
+    "3.96.29/16",
+    "3.137.31/24",
+    "3.175.4/23",
+    "3.175.5/37",
+    "3.175.14/58",
+    "3.194.37/10",
+    "3.240.35/19",
+    "3.270.4/8",
+    "3.292.37/7",
+    "3.292.40/14",
+    "3.351.29/14",
+    "3.351.33/6",
+    "3.351.35/14"
+  ],
+  "dev_bpe": [
+    "3.351.37/22"
+  ],
+  "observed_with_support": 35,
+  "observed_without_support": 4,
+  "poss3_and_infinitive_matches": 39,
+  "external": {
+    "BOUN": {
+      "zor/NOUN": 21,
+      "zorunda/NOUN": 1
+    },
+    "IMST": {
+      "zor/ADJ": 7,
+      "zorun/NOUN": 3
+    }
+  },
+  "outside_context": [
+    "3.145.75/8",
+    "3.259.16/57",
+    "3.351.37/21",
+    "3.37.73/29",
+    "3.259.22/25",
+    "bio_1013@64"
+  ],
+  "next_scope": "P295 · zorunda kalmak ve kalayım · istek kipi, ad kökü ve yardımcı eylem"
+}

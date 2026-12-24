@@ -1,0 +1,134 @@
+{
+  "phase": "P562",
+  "scope": "P562_P561_A2_AB_TRAIN_ONLY",
+  "a1_contract_id": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "a3_preparation": "df493e852a1760c95eadccc0c5d9c2e3c80cb318c9a3894b79f61b8aa4712626",
+  "models": {
+    "A": "P561:A:b568bc0e3f67e06058f10c74c9edacf512f62567a2d1f97e4111013a028d6a4b",
+    "B": "P561:B:036479fdce368fc44681e0723fc5fc70269019c200affad47f92f816a56aa4e8"
+  },
+  "a2": {
+    "pairs": [
+      {
+        "arm": "A",
+        "gate": "A2-A",
+        "bind_to": "A3-A restored artifact"
+      },
+      {
+        "arm": "B",
+        "gate": "A2-B",
+        "bind_to": "A3-B restored artifact"
+      }
+    ],
+    "fit_prepool": 6165,
+    "threshold_prepool": 7024,
+    "assessment_prepool": 4989,
+    "outside_labels": {
+      "fit": 9,
+      "threshold": 32,
+      "assessment": 6
+    },
+    "gate": "P21 baseline logistic + anchored evidence residual, refitted from scratch",
+    "baseline_l2": 0.001,
+    "residual_l2": 0.01,
+    "maxiter_per_fit": 200,
+    "feature_counts": "a3_fit only, no held roles or P21 full frequencies",
+    "frequency_source": "natural draft training targets only",
+    "calibration": {
+      "folds": 5,
+      "split": "document",
+      "scores": "OOF logit of residual plus anchor",
+      "mapping": "sigmoid(a*z+b)",
+      "loss": "mean_binary_CE + 0.001*((a-1)^2+b^2)",
+      "a_min": 1e-06,
+      "initial": [
+        1,
+        0
+      ],
+      "maxiter": 200,
+      "refit_base_gate_on_all_fit": true
+    },
+    "threshold": {
+      "role": "a2_threshold",
+      "metric": "Wilson one-sided agreement lower bound",
+      "z": 1.6448536269514722,
+      "min_lower": 0.99,
+      "min_accepted": 300,
+      "min_docs": 5,
+      "ties": "keep together",
+      "selection": "largest admissible score prefix; midpoint to next, zero if all",
+      "if_none": "null threshold, no morphological acceptance, no promotion",
+      "risk_guarantee": false,
+      "unknown_policy": "eligible unresolved accepted: count only in denominator",
+      "pre_eligibility_audit": 7056
+    },
+    "assessment_pre_eligibility_audit": 4995
+  },
+  "evaluation": {
+    "a3": "exact canonical choice and NLL on 3347 screened assessment examples, full historical 7053 reported separately",
+    "a2": "paired source counts and Brier/reliability on resolved eligible labels, unknown separately; risk coverage on all roles reported separately",
+    "paired_bootstrap": {
+      "unit": "document",
+      "replicates": 2000,
+      "seed": 560,
+      "interval_percentiles": [
+        2.5,
+        97.5
+      ]
+    },
+    "regression": {
+      "known": 22,
+      "gains_subset": 17,
+      "controls": [
+        142,
+        146
+      ],
+      "panel": [
+        489,
+        515
+      ],
+      "stage": "separate, no aggregate claims",
+      "three_plural_seen_by_old_model_only": true
+    },
+    "checks": [
+      "roundtrip",
+      "candidate order",
+      "unchanged ID mapping and boundaries",
+      "paired scorer gate identity",
+      "wrong and unknown accepts",
+      "correct rejected",
+      "BPE and split counts",
+      "latency and length",
+      "new surfaces and new roots after resplit"
+    ],
+    "test": false
+  },
+  "pool_counts": {
+    "fit": [
+      5944,
+      221,
+      9
+    ],
+    "threshold": [
+      6800,
+      224,
+      32
+    ],
+    "assessment": [
+      4809,
+      180,
+      6
+    ]
+  },
+  "a3_training": false,
+  "a1_changed": false,
+  "labels_changed": false,
+  "production_changed": false,
+  "sealed_test_used": false,
+  "independent_result": false,
+  "automatic_selection": false,
+  "applied": false,
+  "dev_used": false,
+  "web_used": false,
+  "panel_retested": false
+}

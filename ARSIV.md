@@ -1,6 +1,6 @@
 # Araştırma arşivi
 
-Güncel hat P21 sözleşmesi / P119 Rust / P128 YÖNT / P129 araştırma sürümüdür. Önceki dallar silinmedi veya yeniden yazılmadı. Bu tablo 25 Eylül 2026 geçişinden önceki commit kimliklerini gösterir. Eski raporları kendi deney kapsamlarıyla okuyun; güncel başarım iddiası saymayın.
+[Güncel P1–P609 dizini](experiments/README.md) deney raporlarını ve kaynakları aşamaya göre listeler. Aşağıdaki tablo 25 Eylül 2026 geçişinden önceki dalları ve o tarihteki commit kimliklerini gösterir. Her raporu kendi veri seti ve deney koşullarıyla birlikte değerlendirin.
 
 | Eski dal / arşiv | Sabit kayıt |
 |---|---|

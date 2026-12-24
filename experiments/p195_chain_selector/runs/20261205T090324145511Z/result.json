@@ -1,0 +1,231 @@
+{
+  "counts": {
+    "P185": {
+      "correct": 19522,
+      "partial_morph": 2,
+      "words": 23478,
+      "bpe": 3688,
+      "wrong": 155,
+      "split": 110,
+      "unknown": 3
+    },
+    "P195": {
+      "correct": 19531,
+      "partial_morph": 2,
+      "words": 23478,
+      "bpe": 3678,
+      "wrong": 156,
+      "split": 110,
+      "unknown": 3
+    }
+  },
+  "channels": {
+    "keep": {
+      "eligible": 859,
+      "opened_correct": 9,
+      "opened_wrong": 1,
+      "review_risk": 1
+    },
+    "switch": {
+      "eligible": 26,
+      "fixed": 14,
+      "review_clear_fixed": 14,
+      "lost": 11,
+      "review_clear_lost": 8,
+      "other": 1,
+      "review_clear_other": 1
+    }
+  },
+  "correct_roots": 8,
+  "correct_docs": 7,
+  "candidate_status": {
+    "A1_missing": 121,
+    "A3_correct_A2_rejected": 557,
+    "A3_missed": 206,
+    "unaligned": 1
+  },
+  "by_chain_pair": {
+    "[\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"] → [\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]": {
+      "fixed/bpe": 1
+    },
+    "[\"NOUN\",[[\"NUMBER_PL\",\"-\"]],\"NOUN\"] → [\"NOUN\",[[\"NUMBER_PL\",\"-\"]],\"NOUN\"]": {
+      "kept/correct": 3,
+      "kept/wrong": 1
+    },
+    "[\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"] → [\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": {
+      "lost/bpe": 1
+    },
+    "[\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"] → [\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]": {
+      "lost/bpe": 1
+    },
+    "[\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"] → [\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]": {
+      "other/bpe": 1
+    },
+    "[\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"] → [\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]": {
+      "lost/bpe": 4,
+      "fixed/bpe": 1
+    },
+    "[\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_PAST\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"] → [\"VERB\",[[\"TAM_AOR\",\"-\"],[\"COP_PAST\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]": {
+      "fixed/bpe": 1
+    },
+    "[\"VERB\",[[\"POLARITY_NEG\",\"-\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"] → [\"VERB\",[[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]": {
+      "lost/bpe": 1
+    },
+    "[\"VERB\",[[\"PART_FUT\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"] → [\"VERB\",[[\"PART_FUT\",\"NOUN\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]": {
+      "fixed/bpe": 2
+    },
+    "[\"VERB\",[[\"PART_DIK\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"] → [\"VERB\",[[\"PART_DIK\",\"NOUN\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]": {
+      "lost/bpe": 1
+    },
+    "[\"VERB\",[[\"PART_DIK\",\"NOUN\"],[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"] → [\"VERB\",[[\"PART_DIK\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]": {
+      "fixed/bpe": 2
+    },
+    "[\"VERB\",[[\"TAM_EVID\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"] → [\"VERB\",[[\"TAM_EVID\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]": {
+      "kept/correct": 2
+    },
+    "[\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"] → [\"VERB\",[[\"CONV_MADAN\",\"ADV\"]],\"ADV\"]": {
+      "fixed/bpe": 1
+    },
+    "[\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"] → [\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]": {
+      "lost/bpe": 1
+    },
+    "[\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"] → [\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": {
+      "fixed/bpe": 2
+    },
+    "[\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"] → [\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": {
+      "fixed/bpe": 1
+    },
+    "[\"VERB\",[[\"ABILITY\",\"VERB\"],[\"VN_MA\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"] → [\"VERB\",[[\"ABILITY\",\"VERB\"],[\"VN_MA\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]": {
+      "fixed/bpe": 1
+    },
+    "[\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"TAM_EVID\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"] → [\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"TAM_EVID\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]": {
+      "kept/correct": 1
+    },
+    "[\"VERB\",[[\"POLARITY_NEG\",\"-\"],[\"TAM_AOR\",\"-\"],[\"AGR_1_PLUR\",\"-\"]],\"VERB\"] → [\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"COP_PRESENT\",\"VERB\"],[\"AGR_1_PLUR\",\"-\"]],\"VERB\"]": {
+      "lost/bpe": 1
+    },
+    "[\"ADJ\",[[\"A_NESS\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"] → [\"ADJ\",[[\"A_NESS\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": {
+      "kept/correct": 1
+    },
+    "[\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"VN_MA\",\"NOUN\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"] → [\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"CONV_MADAN\",\"ADV\"]],\"ADV\"]": {
+      "lost/bpe": 1
+    },
+    "[\"VERB\",[[\"VN_MA\",\"NOUN\"]],\"NOUN\"] → [\"VERB\",[[\"VN_MA\",\"NOUN\"]],\"NOUN\"]": {
+      "kept/correct": 1
+    },
+    "[\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"] → [\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]": {
+      "fixed/bpe": 1
+    },
+    "[\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"] → [\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]": {
+      "fixed/bpe": 1
+    },
+    "[\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"] → [\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]": {
+      "kept/correct": 1
+    }
+  },
+  "controls": 4,
+  "safe_coverage": false,
+  "a3_gain": false,
+  "passed": false,
+  "a1": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "a3": "P195-A3:9d2b037182b12a6aab0e456cf7969602d8753c4013c5588e95e0d7935b3c6ff9:P193-A3:847d1d7a86b7f0cd366f69a12e90b75ffbedea73f9fbb8410f6fce0b3993e111:8119d9585515bdba7fabbf4848628617b0c56213f707791017e9cf3f7d6e610e:P181C:P21:66f32acc629b41b43dbc90b20c92fa09c587fcff06f368c90c9bbebe6173112b:90af1a6da18ec6e570263106f5c5e0d17b7d6bbbd2474511266991d1c76f71c6:294cac0e56c43242fbd0f9faf446f0a87a74d5300ac05a12d2fe540cd6649e81:0fbc653fe42f2689968f9694a69ed149caca489f18bd375d2351c61f749b9ae8:ce380cab054137985c3ec75ba67c2cf0d253d1c162379ee057ce1c12ec7d79b8:540ec3b4348f9fceaeb3e1f7f738ac2974da6d9527da5f017edefa4b77427f41:isaret",
+  "a2": "P195-A2:1cedc7a70f3eca476fdf2a56bfff7bf792a2280305bc02ebb29782208153f414",
+  "calibration": {
+    "keep": {
+      "weights": [
+        -0.645463083666072,
+        0.0,
+        3.681819358311899,
+        -0.12614840143823483,
+        -0.44680233765502797,
+        0.07116831693151433,
+        -0.5703242237951484,
+        0.17101260228150547,
+        0.3266499306452333,
+        0.1368109325710648,
+        -0.602348000943699,
+        0.06704637365063149,
+        0.010038655689366108,
+        -0.36866688310143375,
+        0.10206031364176678,
+        -0.4559415435464019,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.07933630130943718,
+        -0.38887714765044135,
+        0.13332994782369315,
+        0.010999468025388277,
+        0.037776931659492266,
+        0.5137528938626151,
+        -0.3917783620689924,
+        -0.4813305140083886
+      ],
+      "cut": 2.1120296119792665,
+      "threshold_accepts": 3,
+      "status": "open",
+      "fit": {
+        "correct": 377,
+        "wrong": 185
+      },
+      "threshold": {
+        "correct": 239,
+        "wrong": 129
+      },
+      "fit_docs": 24,
+      "threshold_docs": 17
+    },
+    "switch": {
+      "weights": [
+        -0.37823286045846943,
+        -0.37823286045846943,
+        -1.2396503419709928,
+        -0.8380596442898411,
+        -0.4618391078609042,
+        -0.039938745127664856,
+        1.6330330335222445,
+        1.9684143265989011,
+        0.4836729967984086,
+        -0.5779856309912746,
+        0.32147257977649923,
+        3.5045107769514154,
+        0.07561159064154241,
+        -1.8519322742339395,
+        0.0,
+        -2.106422953817488,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.46991689975925677,
+        0.9281709233746709,
+        0.07561159064154241,
+        0.0,
+        0.0,
+        -1.1880435368447444,
+        -0.663888737389195,
+        0.0
+      ],
+      "cut": null,
+      "threshold_accepts": 0,
+      "status": "no_safe_threshold",
+      "fit": {
+        "wrong": 4,
+        "correct": 8
+      },
+      "threshold": {
+        "wrong": 7,
+        "correct": 2
+      },
+      "fit_docs": 7,
+      "threshold_docs": 9
+    }
+  },
+  "blocked_texts": 0,
+  "train_sha256": "8119d9585515bdba7fabbf4848628617b0c56213f707791017e9cf3f7d6e610e"
+}

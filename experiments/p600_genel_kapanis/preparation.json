@@ -1,0 +1,93 @@
+{
+  "phase": "P600",
+  "base": "genis",
+  "source_run": "20261224T100942000651Z",
+  "comparison_run": "20261224T015500786974Z",
+  "pool_run": "20261224T042554030031Z",
+  "check_run": "20261224T153853784437Z",
+  "review": "89ef143c2caa41f380d0f75fd6e1cd2888e965352ec60d25656917e676b8982e",
+  "receipts": {
+    "P571": "2c79e9fb7d8e64149ea76d43df064335bb70aed23024e0f55b1a92783cb60eee",
+    "P578": "aaa851940547a87f541899cdf46fb9ea80a467f3131a0cdeb94398ffeaf1d64d",
+    "P597": "f695867b863da862523f1b154f164bc2f28376dd75120c17bf9ad47d35be0da3",
+    "P599": "9a4debe373cdbbef6d99f36822d8170d16c93868f9258f8d200eecf44438898a"
+  },
+  "scope": {
+    "sentences": 2497,
+    "slots": 28065,
+    "accepted": 23708,
+    "candidates": 73014,
+    "ambiguous": 16392,
+    "positions": 28450,
+    "aligned": 23706,
+    "unaligned": 2,
+    "token_total": 21781,
+    "token_ok": 21680
+  },
+  "groups": {
+    "gains": 238,
+    "gaps": 98,
+    "suspect": 41,
+    "pending": 6,
+    "multiple": 5
+  },
+  "before": {
+    "correct": 22021,
+    "wrong": 388,
+    "unknown": 1297,
+    "bpe": 4634,
+    "split": 110
+  },
+  "after": {
+    "correct": 22259,
+    "wrong": 150,
+    "unknown": 1297,
+    "bpe": 4634,
+    "split": 110
+  },
+  "protections": {
+    "original": 22021,
+    "blocks": 27,
+    "history": 489,
+    "prior4": 4,
+    "correct": 22259,
+    "token": 21680
+  },
+  "package": {
+    "__init__.py": "c11da1b03283da43df410110e0149cc2505966f13a3c7cd931396c75b1858677",
+    "hazirla.py": "540dda281861295427dce84ee7ed085a887dfdef52c3e88c760faee45609670c",
+    "izler.py": "7b0fc25e1e654a2f9f1dbafc6ce20d686d1b8c5e338f2f58e5c50e2c74722b83",
+    "olcum.py": "3fdab4861c5a37d36e605c12704f88909b517d307017257fb0631b7c6e2e4bdc",
+    "kontrol.py": "c25e45f19a5aadfe7f106e399efd4ea5c23fc2e0bc906231f180ce923f726f8a",
+    "rapor.py": "f9114c0c08a838fe6cfcd9a7ac77d91da514719e4e0ca85186c5e7ca96d6c980",
+    "run.py": "62f1626282d5b6e99b7624a413ca563738cb424a714f9db192c1300a208f0075",
+    "BASLAT.cmd": "6b76a236b158f17e75382b4ce96f7076920497a5e7d0e2ecd4c2f6b8a55d7ff7",
+    "README.md": "ef66d8aa770ef97867008c62b552639839a9ce35818b3034bd5da2d4ecbd1e23"
+  },
+  "a1_contract_id": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "models": {
+    "P185": {
+      "a1": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+      "a3": "P181C:P21:66f32acc629b41b43dbc90b20c92fa09c587fcff06f368c90c9bbebe6173112b:90af1a6da18ec6e570263106f5c5e0d17b7d6bbbd2474511266991d1c76f71c6:294cac0e56c43242fbd0f9faf446f0a87a74d5300ac05a12d2fe540cd6649e81:0fbc653fe42f2689968f9694a69ed149caca489f18bd375d2351c61f749b9ae8:ce380cab054137985c3ec75ba67c2cf0d253d1c162379ee057ce1c12ec7d79b8:540ec3b4348f9fceaeb3e1f7f738ac2974da6d9527da5f017edefa4b77427f41:isaret",
+      "a2": "P185:68e221038b5d1375b4b2670d79c2df849fe80a632a2a53e0f7685546869f76ea:P184:09fcd83d85a181643c27c6c306255d66dd1e88560d93d842b28789e6a20490ee"
+    },
+    "A": {
+      "a1": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+      "a2": "P562:A:6e485f6da29417a2b6a7723e028e778368ff116091962ccc578b9f85ac5c45f5",
+      "a3": "P561:A:b568bc0e3f67e06058f10c74c9edacf512f62567a2d1f97e4111013a028d6a4b"
+    },
+    "B": {
+      "a1": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+      "a2": "P562:B:c8648665fad073fb2926bf347896daef8e68e39baf62124a3351111f87f8f4e4",
+      "a3": "P561:B:036479fdce368fc44681e0723fc5fc70269019c200affad47f92f816a56aa4e8"
+    }
+  },
+  "created_utc": "2026-12-24T15:57:03.996350+00:00",
+  "training_applied": false,
+  "calibration_applied": false,
+  "production_changed": false,
+  "labels_changed": false,
+  "sealed_test_used": false,
+  "independent_result": false,
+  "shadow_only": true
+}

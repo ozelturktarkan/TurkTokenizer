@@ -1,0 +1,3396 @@
+{
+  "phase": "P460",
+  "run": "20261220T125141041119Z",
+  "trace_run": "20261220T123354557353Z",
+  "trace_sha256": "de9b711be79e05dbee6bb454e22c8dfe91ea943e770db850da20a9c4dda65677",
+  "agent_draft": true,
+  "independent_evaluation": false,
+  "semantic_gold": false,
+  "rerun": false,
+  "training_applied": false,
+  "calibration_applied": false,
+  "production_changed": false,
+  "sealed_test_used": false,
+  "applied": false,
+  "totals": {
+    "targets": 19,
+    "main": 11,
+    "comparison": 8,
+    "records": 84,
+    "traces": 1220,
+    "technical": [
+      "2.1.2597/15",
+      "2.1.2597/26",
+      "2.1.5603/1",
+      "2.1.5619/5",
+      "2.1.5644/12",
+      "2.1.5662/17",
+      "2.1.5662/20",
+      "2.1.5663/15",
+      "2.1.5663/3",
+      "2.1.5664/20",
+      "2.1.5664/3"
+    ],
+    "main_stages": {
+      "yerel": {
+        "teknik_kayit": 0,
+        "olcu": 0,
+        "siklik": 0,
+        "ertele": 11,
+        "kapsam_disi": 0
+      },
+      "ortak": {
+        "teknik_kayit": 11,
+        "olcu": 0,
+        "siklik": 0,
+        "ertele": 0,
+        "kapsam_disi": 0
+      },
+      "siklik_haric": {
+        "teknik_kayit": 11,
+        "olcu": 0,
+        "siklik": 0,
+        "ertele": 0,
+        "kapsam_disi": 0
+      },
+      "kosut_haric": {
+        "teknik_kayit": 9,
+        "olcu": 0,
+        "siklik": 0,
+        "ertele": 2,
+        "kapsam_disi": 0
+      },
+      "sayilan_haric": {
+        "teknik_kayit": 11,
+        "olcu": 0,
+        "siklik": 0,
+        "ertele": 0,
+        "kapsam_disi": 0
+      },
+      "adlar_haric": {
+        "teknik_kayit": 0,
+        "olcu": 0,
+        "siklik": 0,
+        "ertele": 11,
+        "kapsam_disi": 0
+      },
+      "esgudum_haric": {
+        "teknik_kayit": 11,
+        "olcu": 0,
+        "siklik": 0,
+        "ertele": 0,
+        "kapsam_disi": 0
+      }
+    },
+    "other_stages": {
+      "yerel": {
+        "teknik_kayit": 0,
+        "olcu": 1,
+        "siklik": 0,
+        "ertele": 0,
+        "kapsam_disi": 7
+      },
+      "ortak": {
+        "teknik_kayit": 0,
+        "olcu": 1,
+        "siklik": 0,
+        "ertele": 0,
+        "kapsam_disi": 7
+      },
+      "siklik_haric": {
+        "teknik_kayit": 0,
+        "olcu": 1,
+        "siklik": 0,
+        "ertele": 0,
+        "kapsam_disi": 7
+      },
+      "kosut_haric": {
+        "teknik_kayit": 0,
+        "olcu": 1,
+        "siklik": 0,
+        "ertele": 0,
+        "kapsam_disi": 7
+      },
+      "sayilan_haric": {
+        "teknik_kayit": 0,
+        "olcu": 1,
+        "siklik": 0,
+        "ertele": 0,
+        "kapsam_disi": 7
+      },
+      "adlar_haric": {
+        "teknik_kayit": 0,
+        "olcu": 1,
+        "siklik": 0,
+        "ertele": 0,
+        "kapsam_disi": 7
+      },
+      "esgudum_haric": {
+        "teknik_kayit": 0,
+        "olcu": 1,
+        "siklik": 0,
+        "ertele": 0,
+        "kapsam_disi": 7
+      }
+    },
+    "sensitive": 2,
+    "prior_common": 6,
+    "protected_extras": 22,
+    "outer": 2
+  },
+  "branch_hits": {},
+  "hit_definition": "Yalnız anlam önerileri ve dayanak duyarlılığı. Yeni bir dal uygulaması yok.",
+  "focus": [
+    "2.1.2597/15",
+    "2.1.2597/26",
+    "2.1.5603/1",
+    "2.1.5619/5",
+    "2.1.5644/12",
+    "2.1.5662/17",
+    "2.1.5662/20",
+    "2.1.5663/3",
+    "2.1.5663/15",
+    "2.1.5664/3",
+    "2.1.5664/20"
+  ],
+  "comparison_positions": [
+    "2.1.2003/9",
+    "2.1.2925/3",
+    "2.1.395/11",
+    "2.1.5604/5",
+    "2.1.5619/9",
+    "2.1.6109/4",
+    "2.1.6636/1",
+    "2.1.904/14"
+  ],
+  "position_inventory": {
+    "2.1.2003/9": {
+      "position": "2.1.2003/9",
+      "raw": "günlüğünde",
+      "sid": "2.1.2003",
+      "start": 77,
+      "candidates": 8,
+      "left": "2.1.2003/8",
+      "left_raw": "Güvenlik",
+      "left_start": 68,
+      "left_candidates": 8,
+      "source": "[\"günlük\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+      "left_source": "[\"güvenlik\",\"NOUN\",[],\"NOUN\"]",
+      "signature": "89f1f940be6b61609830c12b65a6c7115392c44dcb125f78d2cf074916335102",
+      "prior_349": "[\"günlük\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+      "group": "karsilastirma",
+      "prior_group": "ek",
+      "prior_common": "K03.3",
+      "prior_wide": "K03.3",
+      "source_present": true,
+      "left_present": true,
+      "stages": {
+        "yerel": {
+          "sense": "kapsam_disi",
+          "reason": "zaman_turetimi_yok"
+        },
+        "ortak": {
+          "sense": "kapsam_disi",
+          "reason": "zaman_turetimi_yok"
+        },
+        "siklik_haric": {
+          "sense": "kapsam_disi",
+          "reason": "zaman_turetimi_yok"
+        },
+        "kosut_haric": {
+          "sense": "kapsam_disi",
+          "reason": "zaman_turetimi_yok"
+        },
+        "sayilan_haric": {
+          "sense": "kapsam_disi",
+          "reason": "zaman_turetimi_yok"
+        },
+        "adlar_haric": {
+          "sense": "kapsam_disi",
+          "reason": "zaman_turetimi_yok"
+        },
+        "esgudum_haric": {
+          "sense": "kapsam_disi",
+          "reason": "zaman_turetimi_yok"
+        }
+      },
+      "changed": [],
+      "evidence": {
+        "kosut_ad": [],
+        "sayilan_ad": [],
+        "siklik": [],
+        "farkli_hal": [],
+        "karsit_sayi": [],
+        "esgudum": []
+      },
+      "pair": {
+        "position": "2.1.2003/9",
+        "left": "2.1.2003/8",
+        "lemma": "güvenlik",
+        "head": "günlük",
+        "case": "CASE_LOC",
+        "temporal": false,
+        "quantity": null,
+        "action": null,
+        "parallel": null,
+        "chains": [
+          [
+            "POSS_3_SING",
+            "CASE_LOC"
+          ]
+        ]
+      }
+    },
+    "2.1.2597/15": {
+      "position": "2.1.2597/15",
+      "raw": "dosyasındaki",
+      "sid": "2.1.2597",
+      "start": 125,
+      "candidates": 2,
+      "left": "2.1.2597/14",
+      "left_raw": "günlük",
+      "left_start": 118,
+      "left_candidates": 5,
+      "source": "[\"dosya\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"],[\"REL_KI_ADJ\",\"ADJ\"]],\"ADJ\"]",
+      "left_source": "[\"günlük\",\"ADJ\",[],\"ADJ\"]",
+      "signature": "a5d5f745418bda23077e4a9fcffad11c44d95ccb179a409c92bd7f61ac359cb5",
+      "prior_349": null,
+      "group": "ana",
+      "prior_group": "erteleme",
+      "prior_common": null,
+      "prior_wide": "K01.1",
+      "source_present": true,
+      "left_present": true,
+      "stages": {
+        "yerel": {
+          "sense": "ertele",
+          "reason": "bagimsiz_ad_yok"
+        },
+        "ortak": {
+          "sense": "teknik_kayit",
+          "reason": "farkli_hal"
+        },
+        "siklik_haric": {
+          "sense": "teknik_kayit",
+          "reason": "farkli_hal"
+        },
+        "kosut_haric": {
+          "sense": "ertele",
+          "reason": "bagimsiz_ad_yok"
+        },
+        "sayilan_haric": {
+          "sense": "teknik_kayit",
+          "reason": "farkli_hal"
+        },
+        "adlar_haric": {
+          "sense": "ertele",
+          "reason": "bagimsiz_ad_yok"
+        },
+        "esgudum_haric": {
+          "sense": "teknik_kayit",
+          "reason": "farkli_hal"
+        }
+      },
+      "changed": [],
+      "evidence": {
+        "kosut_ad": [
+          "2.1.2596/9",
+          "2.1.5605/9"
+        ],
+        "sayilan_ad": [],
+        "siklik": [
+          "2.1.393/14"
+        ],
+        "farkli_hal": [
+          "2.1.5603/1",
+          "2.1.5619/5",
+          "2.1.5644/12",
+          "2.1.5662/17",
+          "2.1.5663/15",
+          "2.1.5664/20"
+        ],
+        "karsit_sayi": [],
+        "esgudum": [
+          "2.1.5662/17"
+        ]
+      },
+      "pair": {
+        "position": "2.1.2597/15",
+        "left": "2.1.2597/14",
+        "lemma": "günlük",
+        "head": "dosya",
+        "case": "CASE_LOC",
+        "temporal": true,
+        "quantity": null,
+        "action": null,
+        "parallel": null,
+        "chains": [
+          [
+            "POSS_3_SING",
+            "CASE_LOC",
+            "REL_KI_ADJ"
+          ],
+          [
+            "POSS_3_SING",
+            "CASE_LOC",
+            "REL_KI_PRON"
+          ]
+        ]
+      }
+    },
+    "2.1.2597/26": {
+      "position": "2.1.2597/26",
+      "raw": "dosyalarını",
+      "sid": "2.1.2597",
+      "start": 210,
+      "candidates": 12,
+      "left": "2.1.2597/25",
+      "left_raw": "günlük",
+      "left_start": 203,
+      "left_candidates": 5,
+      "source": "[\"dosya\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "left_source": "[\"günlük\",\"ADJ\",[],\"ADJ\"]",
+      "signature": "a5d5f745418bda23077e4a9fcffad11c44d95ccb179a409c92bd7f61ac359cb5",
+      "prior_349": null,
+      "group": "ana",
+      "prior_group": "erteleme",
+      "prior_common": null,
+      "prior_wide": "K01.1",
+      "source_present": true,
+      "left_present": true,
+      "stages": {
+        "yerel": {
+          "sense": "ertele",
+          "reason": "bagimsiz_ad_yok"
+        },
+        "ortak": {
+          "sense": "teknik_kayit",
+          "reason": "teknik_eylem"
+        },
+        "siklik_haric": {
+          "sense": "teknik_kayit",
+          "reason": "teknik_eylem"
+        },
+        "kosut_haric": {
+          "sense": "ertele",
+          "reason": "bagimsiz_ad_yok"
+        },
+        "sayilan_haric": {
+          "sense": "teknik_kayit",
+          "reason": "teknik_eylem"
+        },
+        "adlar_haric": {
+          "sense": "ertele",
+          "reason": "bagimsiz_ad_yok"
+        },
+        "esgudum_haric": {
+          "sense": "teknik_kayit",
+          "reason": "teknik_eylem"
+        }
+      },
+      "changed": [],
+      "evidence": {
+        "kosut_ad": [
+          "2.1.2596/9",
+          "2.1.5605/9"
+        ],
+        "sayilan_ad": [],
+        "siklik": [
+          "2.1.393/14"
+        ],
+        "farkli_hal": [
+          "2.1.5644/12",
+          "2.1.5663/3",
+          "2.1.5664/3"
+        ],
+        "karsit_sayi": [],
+        "esgudum": [
+          "2.1.5662/17"
+        ]
+      },
+      "pair": {
+        "position": "2.1.2597/26",
+        "left": "2.1.2597/25",
+        "lemma": "günlük",
+        "head": "dosya",
+        "case": "CASE_ACC",
+        "temporal": true,
+        "quantity": null,
+        "action": "2.1.2597/27",
+        "parallel": null,
+        "chains": [
+          [
+            "NUMBER_PL",
+            "POSS_3_PLUR",
+            "CASE_ACC"
+          ],
+          [
+            "NUMBER_PL",
+            "POSS_3_SING",
+            "CASE_ACC"
+          ],
+          [
+            "POSS_3_PLUR",
+            "CASE_ACC"
+          ]
+        ]
+      }
+    },
+    "2.1.2925/3": {
+      "position": "2.1.2925/3",
+      "raw": "sürümlerinde",
+      "sid": "2.1.2925",
+      "start": 30,
+      "candidates": 8,
+      "left": "2.1.2925/2",
+      "left_raw": "eski",
+      "left_start": 25,
+      "left_candidates": 3,
+      "source": "[\"sürüm\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+      "left_source": "[\"eski\",\"ADJ\",[],\"ADJ\"]",
+      "signature": "215517eb51d4100f30e11d6b9ebbfc431fd293cdc2a13acd1c57427a51b84f4a",
+      "prior_349": null,
+      "group": "karsilastirma",
+      "prior_group": "ek",
+      "prior_common": null,
+      "prior_wide": "K01.1",
+      "source_present": true,
+      "left_present": true,
+      "stages": {
+        "yerel": {
+          "sense": "kapsam_disi",
+          "reason": "zaman_turetimi_yok"
+        },
+        "ortak": {
+          "sense": "kapsam_disi",
+          "reason": "zaman_turetimi_yok"
+        },
+        "siklik_haric": {
+          "sense": "kapsam_disi",
+          "reason": "zaman_turetimi_yok"
+        },
+        "kosut_haric": {
+          "sense": "kapsam_disi",
+          "reason": "zaman_turetimi_yok"
+        },
+        "sayilan_haric": {
+          "sense": "kapsam_disi",
+          "reason": "zaman_turetimi_yok"
+        },
+        "adlar_haric": {
+          "sense": "kapsam_disi",
+          "reason": "zaman_turetimi_yok"
+        },
+        "esgudum_haric": {
+          "sense": "kapsam_disi",
+          "reason": "zaman_turetimi_yok"
+        }
+      },
+      "changed": [],
+      "evidence": {
+        "kosut_ad": [],
+        "sayilan_ad": [],
+        "siklik": [],
+        "farkli_hal": [],
+        "karsit_sayi": [],
+        "esgudum": []
+      },
+      "pair": {
+        "position": "2.1.2925/3",
+        "left": "2.1.2925/2",
+        "lemma": "eski",
+        "head": "sürüm",
+        "case": "CASE_LOC",
+        "temporal": false,
+        "quantity": null,
+        "action": null,
+        "parallel": null,
+        "chains": [
+          [
+            "NUMBER_PL",
+            "POSS_3_PLUR",
+            "CASE_LOC"
+          ],
+          [
+            "NUMBER_PL",
+            "POSS_3_SING",
+            "CASE_LOC"
+          ],
+          [
+            "POSS_3_PLUR",
+            "CASE_LOC"
+          ]
+        ]
+      }
+    },
+    "2.1.395/11": {
+      "position": "2.1.395/11",
+      "raw": "geçmişini",
+      "sid": "2.1.395",
+      "start": 88,
+      "candidates": 8,
+      "left": "2.1.395/10",
+      "left_raw": "yıllık",
+      "left_start": 81,
+      "left_candidates": 5,
+      "source": "[\"geçmiş\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "left_source": "[\"yıllık\",\"NOUN\",[],\"NOUN\"]",
+      "signature": "995b6a6a6a4d575171d68b16c07ed88cbaee365c2caccf15742437f9023e9e3c",
+      "prior_349": null,
+      "group": "karsilastirma",
+      "prior_group": "ek",
+      "prior_common": null,
+      "prior_wide": null,
+      "source_present": true,
+      "left_present": true,
+      "stages": {
+        "yerel": {
+          "sense": "olcu",
+          "reason": "sure_siniri"
+        },
+        "ortak": {
+          "sense": "olcu",
+          "reason": "sure_siniri"
+        },
+        "siklik_haric": {
+          "sense": "olcu",
+          "reason": "sure_siniri"
+        },
+        "kosut_haric": {
+          "sense": "olcu",
+          "reason": "sure_siniri"
+        },
+        "sayilan_haric": {
+          "sense": "olcu",
+          "reason": "sure_siniri"
+        },
+        "adlar_haric": {
+          "sense": "olcu",
+          "reason": "sure_siniri"
+        },
+        "esgudum_haric": {
+          "sense": "olcu",
+          "reason": "sure_siniri"
+        }
+      },
+      "changed": [],
+      "evidence": {
+        "kosut_ad": [],
+        "sayilan_ad": [],
+        "siklik": [],
+        "farkli_hal": [],
+        "karsit_sayi": [],
+        "esgudum": []
+      },
+      "pair": {
+        "position": "2.1.395/11",
+        "left": "2.1.395/10",
+        "lemma": "yıllık",
+        "head": "geçmiş",
+        "case": "CASE_ACC",
+        "temporal": true,
+        "quantity": "sinirli",
+        "action": null,
+        "parallel": null,
+        "chains": [
+          [
+            "POSS_3_SING",
+            "CASE_ACC"
+          ]
+        ]
+      }
+    },
+    "2.1.5603/1": {
+      "position": "2.1.5603/1",
+      "raw": "dosyalarını",
+      "sid": "2.1.5603",
+      "start": 7,
+      "candidates": 12,
+      "left": "2.1.5603/0",
+      "left_raw": "Günlük",
+      "left_start": 0,
+      "left_candidates": 9,
+      "source": "[\"dosya\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "left_source": "[\"günlük\",\"ADJ\",[],\"ADJ\"]",
+      "signature": "fa32843d53e0702bc626c2a38dd0f2a1195540baccfd1e44ba484b8357aaa560",
+      "prior_349": null,
+      "group": "ana",
+      "prior_group": "erteleme",
+      "prior_common": null,
+      "prior_wide": "K01.1",
+      "source_present": true,
+      "left_present": true,
+      "stages": {
+        "yerel": {
+          "sense": "ertele",
+          "reason": "bagimsiz_ad_yok"
+        },
+        "ortak": {
+          "sense": "teknik_kayit",
+          "reason": "farkli_hal"
+        },
+        "siklik_haric": {
+          "sense": "teknik_kayit",
+          "reason": "farkli_hal"
+        },
+        "kosut_haric": {
+          "sense": "teknik_kayit",
+          "reason": "farkli_hal"
+        },
+        "sayilan_haric": {
+          "sense": "teknik_kayit",
+          "reason": "farkli_hal"
+        },
+        "adlar_haric": {
+          "sense": "ertele",
+          "reason": "bagimsiz_ad_yok"
+        },
+        "esgudum_haric": {
+          "sense": "teknik_kayit",
+          "reason": "farkli_hal"
+        }
+      },
+      "changed": [],
+      "evidence": {
+        "kosut_ad": [
+          "2.1.2596/9",
+          "2.1.5605/9"
+        ],
+        "sayilan_ad": [
+          "2.1.2597/8"
+        ],
+        "siklik": [
+          "2.1.393/14"
+        ],
+        "farkli_hal": [
+          "2.1.2597/15",
+          "2.1.5644/12",
+          "2.1.5663/3",
+          "2.1.5664/3"
+        ],
+        "karsit_sayi": [],
+        "esgudum": [
+          "2.1.5662/17"
+        ]
+      },
+      "pair": {
+        "position": "2.1.5603/1",
+        "left": "2.1.5603/0",
+        "lemma": "günlük",
+        "head": "dosya",
+        "case": "CASE_ACC",
+        "temporal": true,
+        "quantity": null,
+        "action": null,
+        "parallel": null,
+        "chains": [
+          [
+            "NUMBER_PL",
+            "POSS_3_PLUR",
+            "CASE_ACC"
+          ],
+          [
+            "NUMBER_PL",
+            "POSS_3_SING",
+            "CASE_ACC"
+          ],
+          [
+            "POSS_3_PLUR",
+            "CASE_ACC"
+          ]
+        ]
+      }
+    },
+    "2.1.5604/5": {
+      "position": "2.1.5604/5",
+      "raw": "başına",
+      "sid": "2.1.5604",
+      "start": 46,
+      "candidates": 2,
+      "left": "2.1.5604/4",
+      "left_raw": "tek",
+      "left_start": 42,
+      "left_candidates": 3,
+      "source": "[\"baş\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+      "left_source": "[\"tek\",\"ADJ\",[],\"ADJ\"]",
+      "signature": "151bf63d0b8aa2f01a9b0ea22f8acd8457f665baa19deaa00b2a6ceef1cbdfff",
+      "prior_349": null,
+      "group": "karsilastirma",
+      "prior_group": "ek",
+      "prior_common": null,
+      "prior_wide": null,
+      "source_present": true,
+      "left_present": true,
+      "stages": {
+        "yerel": {
+          "sense": "kapsam_disi",
+          "reason": "zaman_turetimi_yok"
+        },
+        "ortak": {
+          "sense": "kapsam_disi",
+          "reason": "zaman_turetimi_yok"
+        },
+        "siklik_haric": {
+          "sense": "kapsam_disi",
+          "reason": "zaman_turetimi_yok"
+        },
+        "kosut_haric": {
+          "sense": "kapsam_disi",
+          "reason": "zaman_turetimi_yok"
+        },
+        "sayilan_haric": {
+          "sense": "kapsam_disi",
+          "reason": "zaman_turetimi_yok"
+        },
+        "adlar_haric": {
+          "sense": "kapsam_disi",
+          "reason": "zaman_turetimi_yok"
+        },
+        "esgudum_haric": {
+          "sense": "kapsam_disi",
+          "reason": "zaman_turetimi_yok"
+        }
+      },
+      "changed": [],
+      "evidence": {
+        "kosut_ad": [],
+        "sayilan_ad": [],
+        "siklik": [],
+        "farkli_hal": [],
+        "karsit_sayi": [],
+        "esgudum": []
+      },
+      "pair": {
+        "position": "2.1.5604/5",
+        "left": "2.1.5604/4",
+        "lemma": "tek",
+        "head": "baş",
+        "case": "CASE_DAT",
+        "temporal": false,
+        "quantity": null,
+        "action": null,
+        "parallel": null,
+        "chains": [
+          [
+            "POSS_3_SING",
+            "CASE_DAT"
+          ]
+        ]
+      }
+    },
+    "2.1.5619/5": {
+      "position": "2.1.5619/5",
+      "raw": "dosyalarını",
+      "sid": "2.1.5619",
+      "start": 52,
+      "candidates": 12,
+      "left": "2.1.5619/4",
+      "left_raw": "günlük",
+      "left_start": 45,
+      "left_candidates": 5,
+      "source": "[\"dosya\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "left_source": "[\"günlük\",\"ADJ\",[],\"ADJ\"]",
+      "signature": "6752f3426d329bbe9506eb6796c0eac42e58c8b55053cdead24c453666c946a6",
+      "prior_349": null,
+      "group": "ana",
+      "prior_group": "erteleme",
+      "prior_common": null,
+      "prior_wide": "K01.1",
+      "source_present": true,
+      "left_present": true,
+      "stages": {
+        "yerel": {
+          "sense": "ertele",
+          "reason": "bagimsiz_ad_yok"
+        },
+        "ortak": {
+          "sense": "teknik_kayit",
+          "reason": "teknik_eylem"
+        },
+        "siklik_haric": {
+          "sense": "teknik_kayit",
+          "reason": "teknik_eylem"
+        },
+        "kosut_haric": {
+          "sense": "teknik_kayit",
+          "reason": "teknik_eylem"
+        },
+        "sayilan_haric": {
+          "sense": "teknik_kayit",
+          "reason": "teknik_eylem"
+        },
+        "adlar_haric": {
+          "sense": "ertele",
+          "reason": "bagimsiz_ad_yok"
+        },
+        "esgudum_haric": {
+          "sense": "teknik_kayit",
+          "reason": "teknik_eylem"
+        }
+      },
+      "changed": [],
+      "evidence": {
+        "kosut_ad": [
+          "2.1.2596/9",
+          "2.1.5605/9"
+        ],
+        "sayilan_ad": [
+          "2.1.2597/8"
+        ],
+        "siklik": [
+          "2.1.393/14"
+        ],
+        "farkli_hal": [
+          "2.1.2597/15",
+          "2.1.5644/12",
+          "2.1.5663/3",
+          "2.1.5664/3"
+        ],
+        "karsit_sayi": [],
+        "esgudum": [
+          "2.1.5662/17"
+        ]
+      },
+      "pair": {
+        "position": "2.1.5619/5",
+        "left": "2.1.5619/4",
+        "lemma": "günlük",
+        "head": "dosya",
+        "case": "CASE_ACC",
+        "temporal": true,
+        "quantity": null,
+        "action": "2.1.5619/6",
+        "parallel": null,
+        "chains": [
+          [
+            "NUMBER_PL",
+            "POSS_3_PLUR",
+            "CASE_ACC"
+          ],
+          [
+            "NUMBER_PL",
+            "POSS_3_SING",
+            "CASE_ACC"
+          ],
+          [
+            "POSS_3_PLUR",
+            "CASE_ACC"
+          ]
+        ]
+      }
+    },
+    "2.1.5619/9": {
+      "position": "2.1.5619/9",
+      "raw": "verilerini",
+      "sid": "2.1.5619",
+      "start": 83,
+      "candidates": 8,
+      "left": "2.1.5619/8",
+      "left_raw": "geçmiş",
+      "left_start": 76,
+      "left_candidates": 6,
+      "source": "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "left_source": "[\"geçmiş\",\"ADJ\",[],\"ADJ\"]",
+      "signature": "6752f3426d329bbe9506eb6796c0eac42e58c8b55053cdead24c453666c946a6",
+      "prior_349": null,
+      "group": "karsilastirma",
+      "prior_group": "erteleme",
+      "prior_common": null,
+      "prior_wide": null,
+      "source_present": true,
+      "left_present": true,
+      "stages": {
+        "yerel": {
+          "sense": "kapsam_disi",
+          "reason": "zaman_turetimi_yok"
+        },
+        "ortak": {
+          "sense": "kapsam_disi",
+          "reason": "zaman_turetimi_yok"
+        },
+        "siklik_haric": {
+          "sense": "kapsam_disi",
+          "reason": "zaman_turetimi_yok"
+        },
+        "kosut_haric": {
+          "sense": "kapsam_disi",
+          "reason": "zaman_turetimi_yok"
+        },
+        "sayilan_haric": {
+          "sense": "kapsam_disi",
+          "reason": "zaman_turetimi_yok"
+        },
+        "adlar_haric": {
+          "sense": "kapsam_disi",
+          "reason": "zaman_turetimi_yok"
+        },
+        "esgudum_haric": {
+          "sense": "kapsam_disi",
+          "reason": "zaman_turetimi_yok"
+        }
+      },
+      "changed": [],
+      "evidence": {
+        "kosut_ad": [],
+        "sayilan_ad": [],
+        "siklik": [],
+        "farkli_hal": [],
+        "karsit_sayi": [],
+        "esgudum": []
+      },
+      "pair": {
+        "position": "2.1.5619/9",
+        "left": "2.1.5619/8",
+        "lemma": "geçmiş",
+        "head": "veri",
+        "case": "CASE_ACC",
+        "temporal": false,
+        "quantity": null,
+        "action": "2.1.5619/10",
+        "parallel": null,
+        "chains": [
+          [
+            "NUMBER_PL",
+            "POSS_3_PLUR",
+            "CASE_ACC"
+          ],
+          [
+            "NUMBER_PL",
+            "POSS_3_SING",
+            "CASE_ACC"
+          ],
+          [
+            "POSS_3_PLUR",
+            "CASE_ACC"
+          ]
+        ]
+      }
+    },
+    "2.1.5644/12": {
+      "position": "2.1.5644/12",
+      "raw": "dosyalarından",
+      "sid": "2.1.5644",
+      "start": 86,
+      "candidates": 12,
+      "left": "2.1.5644/11",
+      "left_raw": "günlük",
+      "left_start": 79,
+      "left_candidates": 5,
+      "source": "[\"dosya\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+      "left_source": "[\"günlük\",\"ADJ\",[],\"ADJ\"]",
+      "signature": "a888343aa282af97ea4dae26f5668474d5b8e5d9ad3186ea9af70f358c53fd3f",
+      "prior_349": null,
+      "group": "ana",
+      "prior_group": "erteleme",
+      "prior_common": null,
+      "prior_wide": "K01.1",
+      "source_present": true,
+      "left_present": true,
+      "stages": {
+        "yerel": {
+          "sense": "ertele",
+          "reason": "bagimsiz_ad_yok"
+        },
+        "ortak": {
+          "sense": "teknik_kayit",
+          "reason": "teknik_eylem"
+        },
+        "siklik_haric": {
+          "sense": "teknik_kayit",
+          "reason": "teknik_eylem"
+        },
+        "kosut_haric": {
+          "sense": "teknik_kayit",
+          "reason": "teknik_eylem"
+        },
+        "sayilan_haric": {
+          "sense": "teknik_kayit",
+          "reason": "teknik_eylem"
+        },
+        "adlar_haric": {
+          "sense": "ertele",
+          "reason": "bagimsiz_ad_yok"
+        },
+        "esgudum_haric": {
+          "sense": "teknik_kayit",
+          "reason": "teknik_eylem"
+        }
+      },
+      "changed": [],
+      "evidence": {
+        "kosut_ad": [
+          "2.1.2596/9",
+          "2.1.5605/9"
+        ],
+        "sayilan_ad": [
+          "2.1.2597/8"
+        ],
+        "siklik": [
+          "2.1.393/14"
+        ],
+        "farkli_hal": [
+          "2.1.2597/15",
+          "2.1.5603/1",
+          "2.1.5619/5",
+          "2.1.5662/17",
+          "2.1.5663/3",
+          "2.1.5664/3"
+        ],
+        "karsit_sayi": [],
+        "esgudum": [
+          "2.1.5662/17"
+        ]
+      },
+      "pair": {
+        "position": "2.1.5644/12",
+        "left": "2.1.5644/11",
+        "lemma": "günlük",
+        "head": "dosya",
+        "case": "CASE_ABL",
+        "temporal": true,
+        "quantity": null,
+        "action": "2.1.5644/13",
+        "parallel": null,
+        "chains": [
+          [
+            "NUMBER_PL",
+            "POSS_3_PLUR",
+            "CASE_ABL"
+          ],
+          [
+            "NUMBER_PL",
+            "POSS_3_SING",
+            "CASE_ABL"
+          ],
+          [
+            "POSS_3_PLUR",
+            "CASE_ABL"
+          ]
+        ]
+      }
+    },
+    "2.1.5662/17": {
+      "position": "2.1.5662/17",
+      "raw": "dosyalarını",
+      "sid": "2.1.5662",
+      "start": 151,
+      "candidates": 12,
+      "left": "2.1.5662/16",
+      "left_raw": "günlük",
+      "left_start": 144,
+      "left_candidates": 5,
+      "source": "[\"dosya\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "left_source": "[\"günlük\",\"ADJ\",[],\"ADJ\"]",
+      "signature": "e48dcaf2ee3d19fd3930656f6c2c834bf81314f9aa9baf1d3aec482fd929b3ab",
+      "prior_349": null,
+      "group": "ana",
+      "prior_group": "erteleme",
+      "prior_common": "K01.1",
+      "prior_wide": "K01.1",
+      "source_present": true,
+      "left_present": true,
+      "stages": {
+        "yerel": {
+          "sense": "ertele",
+          "reason": "bagimsiz_ad_yok"
+        },
+        "ortak": {
+          "sense": "teknik_kayit",
+          "reason": "ortak_eylem"
+        },
+        "siklik_haric": {
+          "sense": "teknik_kayit",
+          "reason": "ortak_eylem"
+        },
+        "kosut_haric": {
+          "sense": "teknik_kayit",
+          "reason": "ortak_eylem"
+        },
+        "sayilan_haric": {
+          "sense": "teknik_kayit",
+          "reason": "ortak_eylem"
+        },
+        "adlar_haric": {
+          "sense": "ertele",
+          "reason": "bagimsiz_ad_yok"
+        },
+        "esgudum_haric": {
+          "sense": "teknik_kayit",
+          "reason": "ortak_eylem"
+        }
+      },
+      "changed": [],
+      "evidence": {
+        "kosut_ad": [
+          "2.1.2596/9",
+          "2.1.5605/9"
+        ],
+        "sayilan_ad": [
+          "2.1.2597/8"
+        ],
+        "siklik": [
+          "2.1.393/14"
+        ],
+        "farkli_hal": [
+          "2.1.2597/15",
+          "2.1.5644/12",
+          "2.1.5663/3",
+          "2.1.5664/3"
+        ],
+        "karsit_sayi": [],
+        "esgudum": []
+      },
+      "pair": {
+        "position": "2.1.5662/17",
+        "left": "2.1.5662/16",
+        "lemma": "günlük",
+        "head": "dosya",
+        "case": "CASE_ACC",
+        "temporal": true,
+        "quantity": null,
+        "action": "2.1.5662/21",
+        "parallel": "2.1.5662/20",
+        "chains": [
+          [
+            "NUMBER_PL",
+            "POSS_3_PLUR",
+            "CASE_ACC"
+          ],
+          [
+            "NUMBER_PL",
+            "POSS_3_SING",
+            "CASE_ACC"
+          ],
+          [
+            "POSS_3_PLUR",
+            "CASE_ACC"
+          ]
+        ]
+      }
+    },
+    "2.1.5662/20": {
+      "position": "2.1.5662/20",
+      "raw": "verilerini",
+      "sid": "2.1.5662",
+      "start": 175,
+      "candidates": 8,
+      "left": "2.1.5662/19",
+      "left_raw": "günlük",
+      "left_start": 168,
+      "left_candidates": 5,
+      "source": "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "left_source": "[\"günlük\",\"ADJ\",[],\"ADJ\"]",
+      "signature": "e48dcaf2ee3d19fd3930656f6c2c834bf81314f9aa9baf1d3aec482fd929b3ab",
+      "prior_349": null,
+      "group": "ana",
+      "prior_group": "erteleme",
+      "prior_common": "K01.1",
+      "prior_wide": "K01.1",
+      "source_present": true,
+      "left_present": true,
+      "stages": {
+        "yerel": {
+          "sense": "ertele",
+          "reason": "bagimsiz_ad_yok"
+        },
+        "ortak": {
+          "sense": "teknik_kayit",
+          "reason": "ortak_eylem"
+        },
+        "siklik_haric": {
+          "sense": "teknik_kayit",
+          "reason": "ortak_eylem"
+        },
+        "kosut_haric": {
+          "sense": "teknik_kayit",
+          "reason": "ortak_eylem"
+        },
+        "sayilan_haric": {
+          "sense": "teknik_kayit",
+          "reason": "ortak_eylem"
+        },
+        "adlar_haric": {
+          "sense": "ertele",
+          "reason": "bagimsiz_ad_yok"
+        },
+        "esgudum_haric": {
+          "sense": "teknik_kayit",
+          "reason": "ortak_eylem"
+        }
+      },
+      "changed": [],
+      "evidence": {
+        "kosut_ad": [
+          "2.1.2596/9",
+          "2.1.5605/9"
+        ],
+        "sayilan_ad": [
+          "2.1.2597/8"
+        ],
+        "siklik": [
+          "2.1.393/14"
+        ],
+        "farkli_hal": [],
+        "karsit_sayi": [],
+        "esgudum": []
+      },
+      "pair": {
+        "position": "2.1.5662/20",
+        "left": "2.1.5662/19",
+        "lemma": "günlük",
+        "head": "veri",
+        "case": "CASE_ACC",
+        "temporal": true,
+        "quantity": null,
+        "action": "2.1.5662/21",
+        "parallel": "2.1.5662/17",
+        "chains": [
+          [
+            "NUMBER_PL",
+            "POSS_3_PLUR",
+            "CASE_ACC"
+          ],
+          [
+            "NUMBER_PL",
+            "POSS_3_SING",
+            "CASE_ACC"
+          ],
+          [
+            "POSS_3_PLUR",
+            "CASE_ACC"
+          ]
+        ]
+      }
+    },
+    "2.1.5663/3": {
+      "position": "2.1.5663/3",
+      "raw": "dosyasında",
+      "sid": "2.1.5663",
+      "start": 15,
+      "candidates": 1,
+      "left": "2.1.5663/2",
+      "left_raw": "günlük",
+      "left_start": 8,
+      "left_candidates": 5,
+      "source": "[\"dosya\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+      "left_source": "[\"günlük\",\"ADJ\",[],\"ADJ\"]",
+      "signature": "438f5b910605663993fc77b5ff3a8533343eb872e24e906a5df9d61a68361ccd",
+      "prior_349": null,
+      "group": "ana",
+      "prior_group": "erteleme",
+      "prior_common": null,
+      "prior_wide": null,
+      "source_present": true,
+      "left_present": true,
+      "stages": {
+        "yerel": {
+          "sense": "ertele",
+          "reason": "sayinin_kapsami"
+        },
+        "ortak": {
+          "sense": "teknik_kayit",
+          "reason": "karsit_sayi_ve_hal"
+        },
+        "siklik_haric": {
+          "sense": "teknik_kayit",
+          "reason": "karsit_sayi_ve_hal"
+        },
+        "kosut_haric": {
+          "sense": "teknik_kayit",
+          "reason": "karsit_sayi_ve_hal"
+        },
+        "sayilan_haric": {
+          "sense": "teknik_kayit",
+          "reason": "karsit_sayi_ve_hal"
+        },
+        "adlar_haric": {
+          "sense": "ertele",
+          "reason": "bagimsiz_ad_yok"
+        },
+        "esgudum_haric": {
+          "sense": "teknik_kayit",
+          "reason": "karsit_sayi_ve_hal"
+        }
+      },
+      "changed": [
+        "2.1.5664"
+      ],
+      "evidence": {
+        "kosut_ad": [
+          "2.1.2596/9",
+          "2.1.5605/9"
+        ],
+        "sayilan_ad": [
+          "2.1.2597/8"
+        ],
+        "siklik": [
+          "2.1.393/14"
+        ],
+        "farkli_hal": [
+          "2.1.2597/26",
+          "2.1.5603/1",
+          "2.1.5619/5",
+          "2.1.5644/12",
+          "2.1.5662/17",
+          "2.1.5664/20"
+        ],
+        "karsit_sayi": [
+          "2.1.5664/3"
+        ],
+        "esgudum": [
+          "2.1.5662/17"
+        ]
+      },
+      "pair": {
+        "position": "2.1.5663/3",
+        "left": "2.1.5663/2",
+        "lemma": "günlük",
+        "head": "dosya",
+        "case": "CASE_LOC",
+        "temporal": true,
+        "quantity": "tek_bir",
+        "action": null,
+        "parallel": null,
+        "chains": [
+          [
+            "POSS_3_SING",
+            "CASE_LOC"
+          ]
+        ]
+      }
+    },
+    "2.1.5663/15": {
+      "position": "2.1.5663/15",
+      "raw": "dosyasının",
+      "sid": "2.1.5663",
+      "start": 114,
+      "candidates": 1,
+      "left": "2.1.5663/14",
+      "left_raw": "günlük",
+      "left_start": 107,
+      "left_candidates": 5,
+      "source": "[\"dosya\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+      "left_source": "[\"günlük\",\"ADJ\",[],\"ADJ\"]",
+      "signature": "438f5b910605663993fc77b5ff3a8533343eb872e24e906a5df9d61a68361ccd",
+      "prior_349": null,
+      "group": "ana",
+      "prior_group": "erteleme",
+      "prior_common": null,
+      "prior_wide": "K01.1",
+      "source_present": true,
+      "left_present": true,
+      "stages": {
+        "yerel": {
+          "sense": "ertele",
+          "reason": "bagimsiz_ad_yok"
+        },
+        "ortak": {
+          "sense": "teknik_kayit",
+          "reason": "farkli_hal"
+        },
+        "siklik_haric": {
+          "sense": "teknik_kayit",
+          "reason": "farkli_hal"
+        },
+        "kosut_haric": {
+          "sense": "teknik_kayit",
+          "reason": "farkli_hal"
+        },
+        "sayilan_haric": {
+          "sense": "teknik_kayit",
+          "reason": "farkli_hal"
+        },
+        "adlar_haric": {
+          "sense": "ertele",
+          "reason": "bagimsiz_ad_yok"
+        },
+        "esgudum_haric": {
+          "sense": "teknik_kayit",
+          "reason": "farkli_hal"
+        }
+      },
+      "changed": [],
+      "evidence": {
+        "kosut_ad": [
+          "2.1.2596/9",
+          "2.1.5605/9"
+        ],
+        "sayilan_ad": [
+          "2.1.2597/8"
+        ],
+        "siklik": [
+          "2.1.393/14"
+        ],
+        "farkli_hal": [
+          "2.1.2597/15",
+          "2.1.5603/1",
+          "2.1.5619/5",
+          "2.1.5644/12",
+          "2.1.5662/17",
+          "2.1.5664/3"
+        ],
+        "karsit_sayi": [],
+        "esgudum": [
+          "2.1.5662/17"
+        ]
+      },
+      "pair": {
+        "position": "2.1.5663/15",
+        "left": "2.1.5663/14",
+        "lemma": "günlük",
+        "head": "dosya",
+        "case": "CASE_GEN",
+        "temporal": true,
+        "quantity": null,
+        "action": null,
+        "parallel": null,
+        "chains": [
+          [
+            "POSS_3_SING",
+            "CASE_GEN"
+          ]
+        ]
+      }
+    },
+    "2.1.5664/3": {
+      "position": "2.1.5664/3",
+      "raw": "dosyasında",
+      "sid": "2.1.5664",
+      "start": 18,
+      "candidates": 1,
+      "left": "2.1.5664/2",
+      "left_raw": "günlük",
+      "left_start": 11,
+      "left_candidates": 5,
+      "source": "[\"dosya\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+      "left_source": "[\"günlük\",\"ADJ\",[],\"ADJ\"]",
+      "signature": "2e38f7357184a2226f370f28b83fa7063010d0d1ebddb6d4946fff3f5e7f0803",
+      "prior_349": null,
+      "group": "ana",
+      "prior_group": "erteleme",
+      "prior_common": null,
+      "prior_wide": "K01.1",
+      "source_present": true,
+      "left_present": true,
+      "stages": {
+        "yerel": {
+          "sense": "ertele",
+          "reason": "sayinin_kapsami"
+        },
+        "ortak": {
+          "sense": "teknik_kayit",
+          "reason": "karsit_sayi_ve_hal"
+        },
+        "siklik_haric": {
+          "sense": "teknik_kayit",
+          "reason": "karsit_sayi_ve_hal"
+        },
+        "kosut_haric": {
+          "sense": "teknik_kayit",
+          "reason": "karsit_sayi_ve_hal"
+        },
+        "sayilan_haric": {
+          "sense": "teknik_kayit",
+          "reason": "karsit_sayi_ve_hal"
+        },
+        "adlar_haric": {
+          "sense": "ertele",
+          "reason": "bagimsiz_ad_yok"
+        },
+        "esgudum_haric": {
+          "sense": "teknik_kayit",
+          "reason": "karsit_sayi_ve_hal"
+        }
+      },
+      "changed": [
+        "2.1.5663"
+      ],
+      "evidence": {
+        "kosut_ad": [
+          "2.1.2596/9",
+          "2.1.5605/9"
+        ],
+        "sayilan_ad": [
+          "2.1.2597/8"
+        ],
+        "siklik": [
+          "2.1.393/14"
+        ],
+        "farkli_hal": [
+          "2.1.2597/26",
+          "2.1.5603/1",
+          "2.1.5619/5",
+          "2.1.5644/12",
+          "2.1.5662/17",
+          "2.1.5663/15"
+        ],
+        "karsit_sayi": [
+          "2.1.5663/3"
+        ],
+        "esgudum": [
+          "2.1.5662/17"
+        ]
+      },
+      "pair": {
+        "position": "2.1.5664/3",
+        "left": "2.1.5664/2",
+        "lemma": "günlük",
+        "head": "dosya",
+        "case": "CASE_LOC",
+        "temporal": true,
+        "quantity": "birden_cok",
+        "action": null,
+        "parallel": null,
+        "chains": [
+          [
+            "POSS_3_SING",
+            "CASE_LOC"
+          ]
+        ]
+      }
+    },
+    "2.1.5664/20": {
+      "position": "2.1.5664/20",
+      "raw": "dosyalarından",
+      "sid": "2.1.5664",
+      "start": 152,
+      "candidates": 12,
+      "left": "2.1.5664/19",
+      "left_raw": "günlük",
+      "left_start": 145,
+      "left_candidates": 5,
+      "source": "[\"dosya\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+      "left_source": "[\"günlük\",\"ADJ\",[],\"ADJ\"]",
+      "signature": "2e38f7357184a2226f370f28b83fa7063010d0d1ebddb6d4946fff3f5e7f0803",
+      "prior_349": null,
+      "group": "ana",
+      "prior_group": "erteleme",
+      "prior_common": null,
+      "prior_wide": "K01.1",
+      "source_present": true,
+      "left_present": true,
+      "stages": {
+        "yerel": {
+          "sense": "ertele",
+          "reason": "bagimsiz_ad_yok"
+        },
+        "ortak": {
+          "sense": "teknik_kayit",
+          "reason": "farkli_hal"
+        },
+        "siklik_haric": {
+          "sense": "teknik_kayit",
+          "reason": "farkli_hal"
+        },
+        "kosut_haric": {
+          "sense": "teknik_kayit",
+          "reason": "farkli_hal"
+        },
+        "sayilan_haric": {
+          "sense": "teknik_kayit",
+          "reason": "farkli_hal"
+        },
+        "adlar_haric": {
+          "sense": "ertele",
+          "reason": "bagimsiz_ad_yok"
+        },
+        "esgudum_haric": {
+          "sense": "teknik_kayit",
+          "reason": "farkli_hal"
+        }
+      },
+      "changed": [],
+      "evidence": {
+        "kosut_ad": [
+          "2.1.2596/9",
+          "2.1.5605/9"
+        ],
+        "sayilan_ad": [
+          "2.1.2597/8"
+        ],
+        "siklik": [
+          "2.1.393/14"
+        ],
+        "farkli_hal": [
+          "2.1.2597/15",
+          "2.1.5603/1",
+          "2.1.5619/5",
+          "2.1.5662/17",
+          "2.1.5663/3"
+        ],
+        "karsit_sayi": [],
+        "esgudum": [
+          "2.1.5662/17"
+        ]
+      },
+      "pair": {
+        "position": "2.1.5664/20",
+        "left": "2.1.5664/19",
+        "lemma": "günlük",
+        "head": "dosya",
+        "case": "CASE_ABL",
+        "temporal": true,
+        "quantity": null,
+        "action": null,
+        "parallel": null,
+        "chains": [
+          [
+            "NUMBER_PL",
+            "POSS_3_PLUR",
+            "CASE_ABL"
+          ],
+          [
+            "NUMBER_PL",
+            "POSS_3_SING",
+            "CASE_ABL"
+          ],
+          [
+            "POSS_3_PLUR",
+            "CASE_ABL"
+          ]
+        ]
+      }
+    },
+    "2.1.6109/4": {
+      "position": "2.1.6109/4",
+      "raw": "sürümünde",
+      "sid": "2.1.6109",
+      "start": 32,
+      "candidates": 2,
+      "left": "2.1.6109/3",
+      "left_raw": "son",
+      "left_start": 28,
+      "left_candidates": 3,
+      "source": "[\"sürüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+      "left_source": "[\"son\",\"ADJ\",[],\"ADJ\"]",
+      "signature": "abe91f4345005bf69a8fda8fc57cb4d0748c2e07e90ec837ad2a296a7986fed9",
+      "prior_349": null,
+      "group": "karsilastirma",
+      "prior_group": "ek",
+      "prior_common": "K01.1",
+      "prior_wide": "K01.1",
+      "source_present": true,
+      "left_present": true,
+      "stages": {
+        "yerel": {
+          "sense": "kapsam_disi",
+          "reason": "zaman_turetimi_yok"
+        },
+        "ortak": {
+          "sense": "kapsam_disi",
+          "reason": "zaman_turetimi_yok"
+        },
+        "siklik_haric": {
+          "sense": "kapsam_disi",
+          "reason": "zaman_turetimi_yok"
+        },
+        "kosut_haric": {
+          "sense": "kapsam_disi",
+          "reason": "zaman_turetimi_yok"
+        },
+        "sayilan_haric": {
+          "sense": "kapsam_disi",
+          "reason": "zaman_turetimi_yok"
+        },
+        "adlar_haric": {
+          "sense": "kapsam_disi",
+          "reason": "zaman_turetimi_yok"
+        },
+        "esgudum_haric": {
+          "sense": "kapsam_disi",
+          "reason": "zaman_turetimi_yok"
+        }
+      },
+      "changed": [],
+      "evidence": {
+        "kosut_ad": [],
+        "sayilan_ad": [],
+        "siklik": [],
+        "farkli_hal": [],
+        "karsit_sayi": [],
+        "esgudum": []
+      },
+      "pair": {
+        "position": "2.1.6109/4",
+        "left": "2.1.6109/3",
+        "lemma": "son",
+        "head": "sürüm",
+        "case": "CASE_LOC",
+        "temporal": false,
+        "quantity": null,
+        "action": null,
+        "parallel": null,
+        "chains": [
+          [
+            "POSS_3_SING",
+            "CASE_LOC"
+          ]
+        ]
+      }
+    },
+    "2.1.6636/1": {
+      "position": "2.1.6636/1",
+      "raw": "günlüğünü",
+      "sid": "2.1.6636",
+      "start": 9,
+      "candidates": 8,
+      "left": "2.1.6636/0",
+      "left_raw": "Güvenlik",
+      "left_start": 0,
+      "left_candidates": 8,
+      "source": "[\"gün\",\"NOUN\",[[\"N_NESS_PLACE\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "left_source": "[\"güvenlik\",\"NOUN\",[],\"NOUN\"]",
+      "signature": "6298bd10d352bc83d35c3b3d06b1c7dfc8e1b511023b45957215e5d6d3c6f605",
+      "prior_349": "[\"günlük\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "group": "karsilastirma",
+      "prior_group": "ek",
+      "prior_common": "K03.3",
+      "prior_wide": "K03.3",
+      "source_present": true,
+      "left_present": true,
+      "stages": {
+        "yerel": {
+          "sense": "kapsam_disi",
+          "reason": "zaman_turetimi_yok"
+        },
+        "ortak": {
+          "sense": "kapsam_disi",
+          "reason": "zaman_turetimi_yok"
+        },
+        "siklik_haric": {
+          "sense": "kapsam_disi",
+          "reason": "zaman_turetimi_yok"
+        },
+        "kosut_haric": {
+          "sense": "kapsam_disi",
+          "reason": "zaman_turetimi_yok"
+        },
+        "sayilan_haric": {
+          "sense": "kapsam_disi",
+          "reason": "zaman_turetimi_yok"
+        },
+        "adlar_haric": {
+          "sense": "kapsam_disi",
+          "reason": "zaman_turetimi_yok"
+        },
+        "esgudum_haric": {
+          "sense": "kapsam_disi",
+          "reason": "zaman_turetimi_yok"
+        }
+      },
+      "changed": [],
+      "evidence": {
+        "kosut_ad": [],
+        "sayilan_ad": [],
+        "siklik": [],
+        "farkli_hal": [],
+        "karsit_sayi": [],
+        "esgudum": []
+      },
+      "pair": {
+        "position": "2.1.6636/1",
+        "left": "2.1.6636/0",
+        "lemma": "güvenlik",
+        "head": "günlük",
+        "case": "CASE_ACC",
+        "temporal": false,
+        "quantity": null,
+        "action": null,
+        "parallel": null,
+        "chains": [
+          [
+            "POSS_3_SING",
+            "CASE_ACC"
+          ]
+        ]
+      }
+    },
+    "2.1.904/14": {
+      "position": "2.1.904/14",
+      "raw": "günlüğünü",
+      "sid": "2.1.904",
+      "start": 139,
+      "candidates": 8,
+      "left": "2.1.904/13",
+      "left_raw": "güvenlik",
+      "left_start": 130,
+      "left_candidates": 4,
+      "source": "[\"günlük\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "left_source": "[\"güvenlik\",\"NOUN\",[],\"NOUN\"]",
+      "signature": "c07a8773c5477bb71b538ebd84e58733f7eaf9c6af7ea2c96c1d3ec7b8106784",
+      "prior_349": "[\"günlük\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "group": "karsilastirma",
+      "prior_group": "ek",
+      "prior_common": "K03.3",
+      "prior_wide": "K03.3",
+      "source_present": true,
+      "left_present": true,
+      "stages": {
+        "yerel": {
+          "sense": "kapsam_disi",
+          "reason": "zaman_turetimi_yok"
+        },
+        "ortak": {
+          "sense": "kapsam_disi",
+          "reason": "zaman_turetimi_yok"
+        },
+        "siklik_haric": {
+          "sense": "kapsam_disi",
+          "reason": "zaman_turetimi_yok"
+        },
+        "kosut_haric": {
+          "sense": "kapsam_disi",
+          "reason": "zaman_turetimi_yok"
+        },
+        "sayilan_haric": {
+          "sense": "kapsam_disi",
+          "reason": "zaman_turetimi_yok"
+        },
+        "adlar_haric": {
+          "sense": "kapsam_disi",
+          "reason": "zaman_turetimi_yok"
+        },
+        "esgudum_haric": {
+          "sense": "kapsam_disi",
+          "reason": "zaman_turetimi_yok"
+        }
+      },
+      "changed": [],
+      "evidence": {
+        "kosut_ad": [],
+        "sayilan_ad": [],
+        "siklik": [],
+        "farkli_hal": [],
+        "karsit_sayi": [],
+        "esgudum": []
+      },
+      "pair": {
+        "position": "2.1.904/14",
+        "left": "2.1.904/13",
+        "lemma": "güvenlik",
+        "head": "günlük",
+        "case": "CASE_ACC",
+        "temporal": false,
+        "quantity": null,
+        "action": "2.1.904/15",
+        "parallel": null,
+        "chains": [
+          [
+            "POSS_3_SING",
+            "CASE_ACC"
+          ]
+        ]
+      }
+    }
+  },
+  "controls": {
+    "prior": {
+      "retained": 1220,
+      "keep_matches": [
+        "2.1.5620/16",
+        "2.1.5623/5",
+        "2.1.5644/4"
+      ],
+      "extras": [
+        "2.1.1808/13",
+        "2.1.2102/1",
+        "2.1.2106/5",
+        "2.1.2107/4",
+        "2.1.2273/1",
+        "2.1.2596/13",
+        "2.1.2596/20",
+        "2.1.2925/7",
+        "2.1.2928/15",
+        "2.1.2953/1",
+        "2.1.5523/4",
+        "2.1.5532/2",
+        "2.1.5538/2",
+        "2.1.5544/13",
+        "2.1.5605/13",
+        "2.1.5605/20",
+        "2.1.6007/16",
+        "2.1.6010/1",
+        "2.1.6011/1",
+        "2.1.6109/9",
+        "2.1.658/1",
+        "2.1.660/1"
+      ],
+      "numeric": {
+        "2.1.5619/5": {
+          "physical": true,
+          "previous": [
+            "[\"dosya\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"dosya\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"dosya\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          "proposed": []
+        },
+        "2.1.5619/9": {
+          "physical": true,
+          "previous": [
+            "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"veri\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          "proposed": []
+        },
+        "2.1.5620/16": {
+          "physical": true,
+          "previous": [
+            "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"veri\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          "proposed": [
+            "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"veri\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ]
+        },
+        "2.1.5623/5": {
+          "physical": true,
+          "previous": [
+            "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"veri\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          "proposed": [
+            "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"veri\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ]
+        },
+        "2.1.5644/4": {
+          "physical": true,
+          "previous": [
+            "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"veri\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          "proposed": [
+            "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"veri\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ]
+        },
+        "2.1.5662/20": {
+          "physical": true,
+          "previous": [
+            "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"veri\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          "proposed": [
+            "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"veri\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ]
+        }
+      },
+      "separate": [
+        {
+          "position": "2.1.379/5",
+          "outer_ok": true,
+          "scope_ok": true,
+          "common": [],
+          "active": false
+        },
+        {
+          "position": "2.1.5662/6",
+          "outer_ok": true,
+          "scope_ok": true,
+          "common": [
+            "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"veri\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]"
+          ],
+          "active": false
+        }
+      ],
+      "genitive": {
+        "scope": "acik_ilgi",
+        "proposal": false
+      },
+      "other_controls": [
+        "2.1.1808/5",
+        "2.1.1818/1",
+        "2.1.1819/4",
+        "2.1.1829/6",
+        "2.1.2003/7",
+        "2.1.2106/7",
+        "2.1.2107/6",
+        "2.1.2273/3",
+        "2.1.2440/6",
+        "2.1.2458/1",
+        "2.1.2607/1",
+        "2.1.2842/7",
+        "2.1.2855/7",
+        "2.1.2857/6",
+        "2.1.2925/1",
+        "2.1.2928/1",
+        "2.1.2928/19",
+        "2.1.2953/3",
+        "2.1.379/1",
+        "2.1.5323/1",
+        "2.1.5387/1",
+        "2.1.5514/6",
+        "2.1.5518/2",
+        "2.1.5523/1",
+        "2.1.5524/1",
+        "2.1.5530/2",
+        "2.1.5532/20",
+        "2.1.5533/2",
+        "2.1.5538/26",
+        "2.1.5541/2",
+        "2.1.5544/11",
+        "2.1.5619/1",
+        "2.1.5620/12",
+        "2.1.5623/1",
+        "2.1.5662/13",
+        "2.1.5663/13",
+        "2.1.5664/13",
+        "2.1.5687/11",
+        "2.1.5849/7",
+        "2.1.6007/18",
+        "2.1.6010/3",
+        "2.1.6011/3",
+        "2.1.6044/1",
+        "2.1.6060/8",
+        "2.1.6079/7",
+        "2.1.6082/6",
+        "2.1.6109/1",
+        "2.1.658/3",
+        "2.1.660/3",
+        "2.1.904/12",
+        "2.1.907/7"
+      ],
+      "non_adj": [
+        "2.1.2107/1",
+        "2.1.2458/6",
+        "2.1.5323/13",
+        "2.1.5541/18",
+        "2.1.5685/4",
+        "2.1.5687/4"
+      ],
+      "boundary": [
+        "2.1.5531/8",
+        "2.1.5537/8"
+      ],
+      "prior_rerun": false,
+      "applied": false,
+      "checks": [
+        "İki dal ayrı konumlarda",
+        "Sıfat ve baş",
+        "İyelikli baş tek başına yetmez",
+        "Sıfat denemesi",
+        "Ad denemesi",
+        "Derece",
+        "Sadece yazım yetersiz",
+        "Türemiş sıfat ile derece",
+        "Ad ve farklı hâl",
+        "Ayrı hâl tanığı dışarıda",
+        "Başka hâlle ad dalı",
+        "Yerel aşamaya sızma",
+        "Sıfat varken yalın ad dayatılamaz",
+        "Eylem rakibi",
+        "Yalnız sıfat",
+        "Yalnız ad",
+        "İlgi tamlayanı",
+        "İkinci kişi başı",
+        "İyeliksiz baş",
+        "Ölçü öbeği",
+        "Kalıp ihtimali",
+        "Tek bir zarf tanığı yetmez",
+        "Çeşitli başlar yetmez",
+        "Geniş karşılaştırma",
+        "İkinci aşamayı ana sayma",
+        "Aynı baş ve derece",
+        "Aynı içerik dışarıda",
+        "Kontrol tanığı kapalı",
+        "Zarf fiili engelle",
+        "Yanlış olarak adayı",
+        "Eşgüdüm",
+        "İki ayrı dayanak",
+        "Diğer eş",
+        "Tanık duyarlılığı",
+        "Bağlaç tek başına yetmez",
+        "Grup sınırı",
+        "Noktalama",
+        "Dış hâl uyumsuz",
+        "Aynı ad tekrarı",
+        "Engelli baş",
+        "Engelli sol",
+        "Eksik aday",
+        "Farklı grup",
+        "Aday sırası",
+        "Fiziksel küme"
+      ]
+    },
+    "prior_rerun": false,
+    "kept": 1220,
+    "checks": [
+      "Sıklık",
+      "Dönem genellemesi",
+      "Yalnız yazım",
+      "Zaman kökü yok",
+      "Yanlış olarak yolu",
+      "Rol anlamı",
+      "Eylem eksik",
+      "Sayı ve olarak",
+      "Sınır",
+      "Eksik arama",
+      "Kontrol engeli",
+      "Noktalama",
+      "Koşut ad",
+      "Ayrılma uyumu",
+      "Ayrı hâller",
+      "İyeliksiz karşı baş",
+      "Çekimsiz ad",
+      "Bağlaç yolu",
+      "Koşut grupta engel",
+      "Sayılan ad",
+      "Etken eylem",
+      "Ayrılma eksik",
+      "Tek ve bir",
+      "Tek eylem yetmez",
+      "Sıklık aktarılamaz",
+      "Koşut ad ve eylem",
+      "Sayılan ad ve eylem",
+      "Sıklık maskesi",
+      "İki bağımsız yapı",
+      "Tüm dış adlar",
+      "Aşamalar",
+      "Tek tanığa duyarlılık",
+      "Metin kopyası",
+      "Koşut cümleleri birlikte çıkar",
+      "Başka köke taşıma",
+      "Aynı cümle",
+      "Aday sırası",
+      "Yalnız ad tanığı yetmez",
+      "Farklı hâl",
+      "Tekrar yeterli değil",
+      "Tür belirsizliği",
+      "Süre sınırı",
+      "Belirleyici ve sayı",
+      "Açık süre",
+      "Süre ve teknik baş",
+      "Tek ölçü adayı",
+      "Karşıt sayılar",
+      "Sayı karşıtı çıkarıldı",
+      "Eşgüdüm",
+      "Eşgüdüm sınırı",
+      "Eşgüdümde hâl",
+      "Eşgüdüm ve sıklık yetmez"
+    ],
+    "applied": false,
+    "preserved_common": [
+      "2.1.2003/9",
+      "2.1.5662/17",
+      "2.1.5662/20",
+      "2.1.6109/4",
+      "2.1.6636/1",
+      "2.1.904/14"
+    ],
+    "prior_pairs": [
+      "2.1.2003/9",
+      "2.1.5662/17",
+      "2.1.5662/20",
+      "2.1.6109/4"
+    ],
+    "prior_extra": [
+      "2.1.2597/15",
+      "2.1.2597/26",
+      "2.1.2925/3",
+      "2.1.5603/1",
+      "2.1.5619/5",
+      "2.1.5644/12",
+      "2.1.5663/15",
+      "2.1.5664/20",
+      "2.1.5664/3"
+    ],
+    "prior_open": [
+      "2.1.395/11",
+      "2.1.5604/5",
+      "2.1.5619/9",
+      "2.1.5663/3"
+    ]
+  },
+  "comparison": {
+    "groups": {
+      "ana": {
+        "yerel": {
+          "teknik_kayit": 0,
+          "olcu": 0,
+          "siklik": 0,
+          "ertele": 11,
+          "kapsam_disi": 0
+        },
+        "ortak": {
+          "teknik_kayit": 11,
+          "olcu": 0,
+          "siklik": 0,
+          "ertele": 0,
+          "kapsam_disi": 0
+        },
+        "siklik_haric": {
+          "teknik_kayit": 11,
+          "olcu": 0,
+          "siklik": 0,
+          "ertele": 0,
+          "kapsam_disi": 0
+        },
+        "kosut_haric": {
+          "teknik_kayit": 9,
+          "olcu": 0,
+          "siklik": 0,
+          "ertele": 2,
+          "kapsam_disi": 0
+        },
+        "sayilan_haric": {
+          "teknik_kayit": 11,
+          "olcu": 0,
+          "siklik": 0,
+          "ertele": 0,
+          "kapsam_disi": 0
+        },
+        "adlar_haric": {
+          "teknik_kayit": 0,
+          "olcu": 0,
+          "siklik": 0,
+          "ertele": 11,
+          "kapsam_disi": 0
+        },
+        "esgudum_haric": {
+          "teknik_kayit": 11,
+          "olcu": 0,
+          "siklik": 0,
+          "ertele": 0,
+          "kapsam_disi": 0
+        }
+      },
+      "karsilastirma": {
+        "yerel": {
+          "teknik_kayit": 0,
+          "olcu": 1,
+          "siklik": 0,
+          "ertele": 0,
+          "kapsam_disi": 7
+        },
+        "ortak": {
+          "teknik_kayit": 0,
+          "olcu": 1,
+          "siklik": 0,
+          "ertele": 0,
+          "kapsam_disi": 7
+        },
+        "siklik_haric": {
+          "teknik_kayit": 0,
+          "olcu": 1,
+          "siklik": 0,
+          "ertele": 0,
+          "kapsam_disi": 7
+        },
+        "kosut_haric": {
+          "teknik_kayit": 0,
+          "olcu": 1,
+          "siklik": 0,
+          "ertele": 0,
+          "kapsam_disi": 7
+        },
+        "sayilan_haric": {
+          "teknik_kayit": 0,
+          "olcu": 1,
+          "siklik": 0,
+          "ertele": 0,
+          "kapsam_disi": 7
+        },
+        "adlar_haric": {
+          "teknik_kayit": 0,
+          "olcu": 1,
+          "siklik": 0,
+          "ertele": 0,
+          "kapsam_disi": 7
+        },
+        "esgudum_haric": {
+          "teknik_kayit": 0,
+          "olcu": 1,
+          "siklik": 0,
+          "ertele": 0,
+          "kapsam_disi": 7
+        }
+      },
+      "onceki_ortak": {
+        "yerel": {
+          "teknik_kayit": 0,
+          "olcu": 0,
+          "siklik": 0,
+          "ertele": 2,
+          "kapsam_disi": 4
+        },
+        "ortak": {
+          "teknik_kayit": 2,
+          "olcu": 0,
+          "siklik": 0,
+          "ertele": 0,
+          "kapsam_disi": 4
+        },
+        "siklik_haric": {
+          "teknik_kayit": 2,
+          "olcu": 0,
+          "siklik": 0,
+          "ertele": 0,
+          "kapsam_disi": 4
+        },
+        "kosut_haric": {
+          "teknik_kayit": 2,
+          "olcu": 0,
+          "siklik": 0,
+          "ertele": 0,
+          "kapsam_disi": 4
+        },
+        "sayilan_haric": {
+          "teknik_kayit": 2,
+          "olcu": 0,
+          "siklik": 0,
+          "ertele": 0,
+          "kapsam_disi": 4
+        },
+        "adlar_haric": {
+          "teknik_kayit": 0,
+          "olcu": 0,
+          "siklik": 0,
+          "ertele": 2,
+          "kapsam_disi": 4
+        },
+        "esgudum_haric": {
+          "teknik_kayit": 2,
+          "olcu": 0,
+          "siklik": 0,
+          "ertele": 0,
+          "kapsam_disi": 4
+        }
+      },
+      "onceki_ek": {
+        "yerel": {
+          "teknik_kayit": 0,
+          "olcu": 0,
+          "siklik": 0,
+          "ertele": 8,
+          "kapsam_disi": 1
+        },
+        "ortak": {
+          "teknik_kayit": 8,
+          "olcu": 0,
+          "siklik": 0,
+          "ertele": 0,
+          "kapsam_disi": 1
+        },
+        "siklik_haric": {
+          "teknik_kayit": 8,
+          "olcu": 0,
+          "siklik": 0,
+          "ertele": 0,
+          "kapsam_disi": 1
+        },
+        "kosut_haric": {
+          "teknik_kayit": 6,
+          "olcu": 0,
+          "siklik": 0,
+          "ertele": 2,
+          "kapsam_disi": 1
+        },
+        "sayilan_haric": {
+          "teknik_kayit": 8,
+          "olcu": 0,
+          "siklik": 0,
+          "ertele": 0,
+          "kapsam_disi": 1
+        },
+        "adlar_haric": {
+          "teknik_kayit": 0,
+          "olcu": 0,
+          "siklik": 0,
+          "ertele": 8,
+          "kapsam_disi": 1
+        },
+        "esgudum_haric": {
+          "teknik_kayit": 8,
+          "olcu": 0,
+          "siklik": 0,
+          "ertele": 0,
+          "kapsam_disi": 1
+        }
+      },
+      "onceki_acik": {
+        "yerel": {
+          "teknik_kayit": 0,
+          "olcu": 1,
+          "siklik": 0,
+          "ertele": 1,
+          "kapsam_disi": 2
+        },
+        "ortak": {
+          "teknik_kayit": 1,
+          "olcu": 1,
+          "siklik": 0,
+          "ertele": 0,
+          "kapsam_disi": 2
+        },
+        "siklik_haric": {
+          "teknik_kayit": 1,
+          "olcu": 1,
+          "siklik": 0,
+          "ertele": 0,
+          "kapsam_disi": 2
+        },
+        "kosut_haric": {
+          "teknik_kayit": 1,
+          "olcu": 1,
+          "siklik": 0,
+          "ertele": 0,
+          "kapsam_disi": 2
+        },
+        "sayilan_haric": {
+          "teknik_kayit": 1,
+          "olcu": 1,
+          "siklik": 0,
+          "ertele": 0,
+          "kapsam_disi": 2
+        },
+        "adlar_haric": {
+          "teknik_kayit": 0,
+          "olcu": 1,
+          "siklik": 0,
+          "ertele": 1,
+          "kapsam_disi": 2
+        },
+        "esgudum_haric": {
+          "teknik_kayit": 1,
+          "olcu": 1,
+          "siklik": 0,
+          "ertele": 0,
+          "kapsam_disi": 2
+        }
+      }
+    },
+    "affected": {
+      "yerel": [
+        "2.1.2597/15",
+        "2.1.2597/26",
+        "2.1.5603/1",
+        "2.1.5619/5",
+        "2.1.5644/12",
+        "2.1.5662/17",
+        "2.1.5662/20",
+        "2.1.5663/15",
+        "2.1.5663/3",
+        "2.1.5664/20",
+        "2.1.5664/3"
+      ],
+      "siklik_haric": [],
+      "kosut_haric": [
+        "2.1.2597/15",
+        "2.1.2597/26"
+      ],
+      "sayilan_haric": [],
+      "adlar_haric": [
+        "2.1.2597/15",
+        "2.1.2597/26",
+        "2.1.5603/1",
+        "2.1.5619/5",
+        "2.1.5644/12",
+        "2.1.5662/17",
+        "2.1.5662/20",
+        "2.1.5663/15",
+        "2.1.5663/3",
+        "2.1.5664/20",
+        "2.1.5664/3"
+      ],
+      "esgudum_haric": []
+    },
+    "changed": {
+      "2.1.5663/3": [
+        "2.1.5664"
+      ],
+      "2.1.5664/3": [
+        "2.1.5663"
+      ]
+    },
+    "paired_sids": {
+      "2.1.2596": [],
+      "2.1.5605": []
+    },
+    "paired_mask": {
+      "2.1.2597/15": [
+        "2.1.2596",
+        "2.1.5605"
+      ],
+      "2.1.2597/26": [
+        "2.1.2596",
+        "2.1.5605"
+      ],
+      "2.1.5603/1": [
+        "2.1.2596",
+        "2.1.5605"
+      ],
+      "2.1.5619/5": [
+        "2.1.2596",
+        "2.1.5605"
+      ],
+      "2.1.5644/12": [
+        "2.1.2596",
+        "2.1.5605"
+      ],
+      "2.1.5662/17": [
+        "2.1.2596",
+        "2.1.5605"
+      ],
+      "2.1.5662/20": [
+        "2.1.2596",
+        "2.1.5605"
+      ],
+      "2.1.5663/3": [
+        "2.1.2596",
+        "2.1.5605"
+      ],
+      "2.1.5663/15": [
+        "2.1.2596",
+        "2.1.5605"
+      ],
+      "2.1.5664/3": [
+        "2.1.2596",
+        "2.1.5605"
+      ],
+      "2.1.5664/20": [
+        "2.1.2596",
+        "2.1.5605"
+      ]
+    },
+    "prior_sensitive": {
+      "ortak": [
+        "2.1.5662/17",
+        "2.1.5662/20"
+      ],
+      "genis": [
+        "2.1.2597/15",
+        "2.1.2597/26",
+        "2.1.5603/1",
+        "2.1.5619/5",
+        "2.1.5644/12",
+        "2.1.5662/17",
+        "2.1.5662/20",
+        "2.1.5663/15",
+        "2.1.5664/20",
+        "2.1.5664/3"
+      ]
+    },
+    "prior_frequency": {
+      "ortak": [
+        "2.1.5662/17",
+        "2.1.5662/20"
+      ],
+      "genis": [
+        "2.1.2597/15",
+        "2.1.2597/26",
+        "2.1.5603/1",
+        "2.1.5619/5",
+        "2.1.5644/12",
+        "2.1.5662/17",
+        "2.1.5662/20",
+        "2.1.5663/15",
+        "2.1.5664/20",
+        "2.1.5664/3"
+      ]
+    },
+    "events": {
+      "2.1.2596/9": {
+        "kind": "kosut_ad",
+        "lemma": "günlük",
+        "case": "CASE_ACC",
+        "span": [
+          "2.1.2596/9",
+          "2.1.2596/10",
+          "2.1.2596/11",
+          "2.1.2596/12",
+          "2.1.2596/13"
+        ]
+      },
+      "2.1.2596/17": {
+        "kind": "kosut_ad",
+        "lemma": "günlük",
+        "case": "CASE_ABL",
+        "span": [
+          "2.1.2596/17",
+          "2.1.2596/18",
+          "2.1.2596/19",
+          "2.1.2596/20"
+        ]
+      },
+      "2.1.2597/8": {
+        "kind": "sayilan_ad",
+        "lemma": "günlük",
+        "span": [
+          "2.1.2597/6",
+          "2.1.2597/7",
+          "2.1.2597/8",
+          "2.1.2597/9"
+        ]
+      },
+      "2.1.393/14": {
+        "kind": "siklik",
+        "lemma": "günlük",
+        "span": [
+          "2.1.393/14",
+          "2.1.393/15",
+          "2.1.393/16"
+        ]
+      },
+      "2.1.5605/9": {
+        "kind": "kosut_ad",
+        "lemma": "günlük",
+        "case": "CASE_ACC",
+        "span": [
+          "2.1.5605/9",
+          "2.1.5605/10",
+          "2.1.5605/11",
+          "2.1.5605/12",
+          "2.1.5605/13"
+        ]
+      },
+      "2.1.5605/17": {
+        "kind": "kosut_ad",
+        "lemma": "günlük",
+        "case": "CASE_ABL",
+        "span": [
+          "2.1.5605/17",
+          "2.1.5605/18",
+          "2.1.5605/19",
+          "2.1.5605/20"
+        ]
+      }
+    },
+    "probes": {
+      "siklik": {
+        "2.1.393/14": "siklik"
+      },
+      "kosut_ad": {
+        "2.1.2596/9": "kosut_ad",
+        "2.1.2596/17": "kosut_ad",
+        "2.1.5605/9": "kosut_ad",
+        "2.1.5605/17": "kosut_ad"
+      },
+      "sayilan_ad": {
+        "2.1.2597/8": "sayilan_ad"
+      }
+    },
+    "applied": false
+  },
+  "prior_groups": {
+    "keep_common": [
+      "2.1.2003/9",
+      "2.1.5662/17",
+      "2.1.5662/20",
+      "2.1.6109/4",
+      "2.1.6636/1",
+      "2.1.904/14"
+    ],
+    "keep_pairs": [
+      "2.1.2003/9",
+      "2.1.5662/17",
+      "2.1.5662/20",
+      "2.1.6109/4"
+    ],
+    "wide_added": [
+      "2.1.2597/15",
+      "2.1.2597/26",
+      "2.1.2925/3",
+      "2.1.5603/1",
+      "2.1.5619/5",
+      "2.1.5644/12",
+      "2.1.5663/15",
+      "2.1.5664/20",
+      "2.1.5664/3"
+    ],
+    "open_wide": [
+      "2.1.395/11",
+      "2.1.5604/5",
+      "2.1.5619/9",
+      "2.1.5663/3"
+    ]
+  },
+  "reasons": {
+    "farkli_hal": 4,
+    "teknik_eylem": 3,
+    "ortak_eylem": 2,
+    "karsit_sayi_ve_hal": 2
+  },
+  "events": {
+    "2.1.2596/9": {
+      "position": "2.1.2596/9",
+      "raw": "günlükleri",
+      "event": {
+        "kind": "kosut_ad",
+        "lemma": "günlük",
+        "case": "CASE_ACC",
+        "span": [
+          "2.1.2596/9",
+          "2.1.2596/10",
+          "2.1.2596/11",
+          "2.1.2596/12",
+          "2.1.2596/13"
+        ]
+      },
+      "source": "[\"günlük\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+      "source_present": true,
+      "evidence_key": "[\"günlük\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "source_agrees": false,
+      "prior_317": "[\"günlük\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "prior_349_root_reference": "[\"günlük\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+    },
+    "2.1.2596/17": {
+      "position": "2.1.2596/17",
+      "raw": "günlüklerden",
+      "event": {
+        "kind": "kosut_ad",
+        "lemma": "günlük",
+        "case": "CASE_ABL",
+        "span": [
+          "2.1.2596/17",
+          "2.1.2596/18",
+          "2.1.2596/19",
+          "2.1.2596/20"
+        ]
+      },
+      "source": "[\"günlük\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+      "source_present": true,
+      "evidence_key": "[\"günlük\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+      "source_agrees": true
+    },
+    "2.1.2597/8": {
+      "position": "2.1.2597/8",
+      "raw": "günlük",
+      "event": {
+        "kind": "sayilan_ad",
+        "lemma": "günlük",
+        "span": [
+          "2.1.2597/6",
+          "2.1.2597/7",
+          "2.1.2597/8",
+          "2.1.2597/9"
+        ]
+      },
+      "source": "[\"günlük\",\"ADJ\",[],\"ADJ\"]",
+      "source_present": true,
+      "evidence_key": "[\"günlük\",\"NOUN\",[],\"NOUN\"]",
+      "source_agrees": false
+    },
+    "2.1.393/14": {
+      "position": "2.1.393/14",
+      "raw": "günlük",
+      "event": {
+        "kind": "siklik",
+        "lemma": "günlük",
+        "span": [
+          "2.1.393/14",
+          "2.1.393/15",
+          "2.1.393/16"
+        ]
+      },
+      "source": "[\"günlük\",\"ADJ\",[],\"ADJ\"]",
+      "source_present": true
+    },
+    "2.1.5605/9": {
+      "position": "2.1.5605/9",
+      "raw": "günlükleri",
+      "event": {
+        "kind": "kosut_ad",
+        "lemma": "günlük",
+        "case": "CASE_ACC",
+        "span": [
+          "2.1.5605/9",
+          "2.1.5605/10",
+          "2.1.5605/11",
+          "2.1.5605/12",
+          "2.1.5605/13"
+        ]
+      },
+      "source": "[\"günlük\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+      "source_present": true,
+      "evidence_key": "[\"günlük\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "source_agrees": false,
+      "prior_317": "[\"günlük\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "prior_349_root_reference": "[\"günlük\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+    },
+    "2.1.5605/17": {
+      "position": "2.1.5605/17",
+      "raw": "günlüklerden",
+      "event": {
+        "kind": "kosut_ad",
+        "lemma": "günlük",
+        "case": "CASE_ABL",
+        "span": [
+          "2.1.5605/17",
+          "2.1.5605/18",
+          "2.1.5605/19",
+          "2.1.5605/20"
+        ]
+      },
+      "source": "[\"günlük\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+      "source_present": true,
+      "evidence_key": "[\"günlük\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+      "source_agrees": true
+    }
+  },
+  "nominal_source_differences": [
+    "2.1.2596/9",
+    "2.1.2597/8",
+    "2.1.5605/9"
+  ],
+  "earlier_case_proposals": [
+    "2.1.2596/9",
+    "2.1.5605/9"
+  ],
+  "source_excluded": [],
+  "sensitive_positions": {
+    "2.1.5663/3": [
+      "2.1.5664"
+    ],
+    "2.1.5664/3": [
+      "2.1.5663"
+    ]
+  },
+  "paired_sids": [
+    "2.1.2596",
+    "2.1.5605"
+  ],
+  "paired_removal_changes": [
+    "2.1.2597/15",
+    "2.1.2597/26"
+  ],
+  "stable_under_separate_checks": [
+    "2.1.5603/1",
+    "2.1.5619/5",
+    "2.1.5644/12",
+    "2.1.5662/17",
+    "2.1.5662/20",
+    "2.1.5663/15",
+    "2.1.5664/20"
+  ],
+  "prior_technical_heads": {
+    "2.1.2003/9": {
+      "source": "[\"günlük\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+      "prior_349": "[\"günlük\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+      "source_agrees": true,
+      "prior_agrees": true,
+      "same_inflection": true,
+      "source_present": true
+    },
+    "2.1.6636/1": {
+      "source": "[\"gün\",\"NOUN\",[[\"N_NESS_PLACE\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "prior_349": "[\"günlük\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "source_agrees": false,
+      "prior_agrees": true,
+      "same_inflection": true,
+      "source_present": true
+    },
+    "2.1.904/14": {
+      "source": "[\"günlük\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "prior_349": "[\"günlük\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "source_agrees": false,
+      "prior_agrees": true,
+      "same_inflection": true,
+      "source_present": true
+    }
+  },
+  "prior_source_excluded": {
+    "left": [
+      "S06",
+      "S11",
+      "S14",
+      "S16",
+      "S25"
+    ],
+    "right": [
+      "S22",
+      "S38"
+    ]
+  },
+  "prior_scope": [
+    "S40"
+  ],
+  "previous_open": {
+    "mood": 1,
+    "participle": 2,
+    "old_rivals": 6
+  },
+  "p451_source_excluded": [
+    "T01",
+    "T02",
+    "T03",
+    "T04",
+    "T05"
+  ],
+  "prior_triples_retained": [
+    "2.1.5620/16",
+    "2.1.5623/5",
+    "2.1.5644/4",
+    "2.1.5662/20"
+  ],
+  "prior_triples_deferred": [
+    "2.1.5619/5",
+    "2.1.5619/9"
+  ],
+  "progress": {
+    "through": "P460",
+    "branches": 62,
+    "counts": {
+      "verified": 0,
+      "partial": 24,
+      "open": 11,
+      "semantic": 27
+    },
+    "partial": [
+      "K01.1",
+      "K03.1",
+      "K03.2",
+      "K03.3",
+      "K04.1",
+      "K04.2",
+      "K04.3",
+      "K05.1",
+      "K05.2",
+      "K05.3",
+      "K05.4",
+      "K08.1",
+      "K08.2",
+      "K08.3",
+      "K08.4",
+      "K11.1",
+      "K11.2",
+      "K13.6",
+      "K15.2",
+      "K15.3",
+      "K16.2",
+      "K19.1",
+      "K19.2",
+      "K19.3"
+    ],
+    "awaiting_direct_test": 38,
+    "breakdown": {
+      "both": 19,
+      "semantics_only": 8,
+      "syntax_two": 11,
+      "syntax_one": 0
+    },
+    "previous": "P459",
+    "new_partial": []
+  },
+  "next_proposal": {
+    "phase": "P461",
+    "branches": [
+      "K18.2"
+    ],
+    "unit": "eşgüdüm bağlantısı",
+    "total": 5,
+    "sentence_ids": 3,
+    "patterns": {
+      "günlükleri veya bir veri kaynağını açın": 2,
+      "günlüklerden veya veri kaynağından Performans İzleyicisi görünümüne ekleyin": 2,
+      "dosyalarını veya günlük verilerini görüntüleyebilirsiniz": 1
+    },
+    "connections": [
+      {
+        "sid": "2.1.2596",
+        "left": "2.1.2596/9",
+        "conjunction": "2.1.2596/10",
+        "right": "2.1.2596/13",
+        "action": "2.1.2596/14",
+        "raw": "günlükleri veya bir veri kaynağını açın",
+        "positions": [
+          {
+            "position": "2.1.2596/9",
+            "raw": "günlükleri",
+            "source": "[\"günlük\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+            "candidates": 32,
+            "signature": "7d5ae4106308a607a98b87f3dc9f0373ea6090c36c5613a02adcfd3b271d1acb"
+          },
+          {
+            "position": "2.1.2596/10",
+            "raw": "veya",
+            "source": "[\"veya\",\"CONJ\",[],\"CONJ\"]",
+            "candidates": 1,
+            "signature": "7d5ae4106308a607a98b87f3dc9f0373ea6090c36c5613a02adcfd3b271d1acb"
+          },
+          {
+            "position": "2.1.2596/13",
+            "raw": "kaynağını",
+            "source": "[\"kaynak\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "candidates": 2,
+            "signature": "7d5ae4106308a607a98b87f3dc9f0373ea6090c36c5613a02adcfd3b271d1acb"
+          },
+          {
+            "position": "2.1.2596/14",
+            "raw": "açın",
+            "source": "[\"aç\",\"VERB\",[[\"TAM_IMP\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+            "candidates": 5,
+            "signature": "7d5ae4106308a607a98b87f3dc9f0373ea6090c36c5613a02adcfd3b271d1acb"
+          }
+        ],
+        "prior_317": "[\"günlük\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      },
+      {
+        "sid": "2.1.2596",
+        "left": "2.1.2596/17",
+        "conjunction": "2.1.2596/18",
+        "right": "2.1.2596/20",
+        "action": "2.1.2596/24",
+        "raw": "günlüklerden veya veri kaynağından Performans İzleyicisi görünümüne ekleyin",
+        "positions": [
+          {
+            "position": "2.1.2596/17",
+            "raw": "günlüklerden",
+            "source": "[\"günlük\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+            "candidates": 12,
+            "signature": "7d5ae4106308a607a98b87f3dc9f0373ea6090c36c5613a02adcfd3b271d1acb"
+          },
+          {
+            "position": "2.1.2596/18",
+            "raw": "veya",
+            "source": "[\"veya\",\"CONJ\",[],\"CONJ\"]",
+            "candidates": 1,
+            "signature": "7d5ae4106308a607a98b87f3dc9f0373ea6090c36c5613a02adcfd3b271d1acb"
+          },
+          {
+            "position": "2.1.2596/20",
+            "raw": "kaynağından",
+            "source": "[\"kaynak\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+            "candidates": 2,
+            "signature": "7d5ae4106308a607a98b87f3dc9f0373ea6090c36c5613a02adcfd3b271d1acb"
+          },
+          {
+            "position": "2.1.2596/24",
+            "raw": "ekleyin",
+            "source": "[\"ekle\",\"VERB\",[[\"TAM_IMP\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+            "candidates": 3,
+            "signature": "7d5ae4106308a607a98b87f3dc9f0373ea6090c36c5613a02adcfd3b271d1acb"
+          }
+        ],
+        "prior_317": null
+      },
+      {
+        "sid": "2.1.5605",
+        "left": "2.1.5605/9",
+        "conjunction": "2.1.5605/10",
+        "right": "2.1.5605/13",
+        "action": "2.1.5605/14",
+        "raw": "günlükleri veya bir veri kaynağını açın",
+        "positions": [
+          {
+            "position": "2.1.5605/9",
+            "raw": "günlükleri",
+            "source": "[\"günlük\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+            "candidates": 32,
+            "signature": "dd42946c17c6eeee20b1469469c523e14a534e726a5965b7ba9b8a755a0fbffd"
+          },
+          {
+            "position": "2.1.5605/10",
+            "raw": "veya",
+            "source": "[\"veya\",\"CONJ\",[],\"CONJ\"]",
+            "candidates": 1,
+            "signature": "dd42946c17c6eeee20b1469469c523e14a534e726a5965b7ba9b8a755a0fbffd"
+          },
+          {
+            "position": "2.1.5605/13",
+            "raw": "kaynağını",
+            "source": "[\"kaynak\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "candidates": 2,
+            "signature": "dd42946c17c6eeee20b1469469c523e14a534e726a5965b7ba9b8a755a0fbffd"
+          },
+          {
+            "position": "2.1.5605/14",
+            "raw": "açın",
+            "source": "[\"aç\",\"VERB\",[[\"TAM_IMP\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+            "candidates": 5,
+            "signature": "dd42946c17c6eeee20b1469469c523e14a534e726a5965b7ba9b8a755a0fbffd"
+          }
+        ],
+        "prior_317": "[\"günlük\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      },
+      {
+        "sid": "2.1.5605",
+        "left": "2.1.5605/17",
+        "conjunction": "2.1.5605/18",
+        "right": "2.1.5605/20",
+        "action": "2.1.5605/24",
+        "raw": "günlüklerden veya veri kaynağından Performans İzleyicisi görünümüne ekleyin",
+        "positions": [
+          {
+            "position": "2.1.5605/17",
+            "raw": "günlüklerden",
+            "source": "[\"günlük\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+            "candidates": 12,
+            "signature": "dd42946c17c6eeee20b1469469c523e14a534e726a5965b7ba9b8a755a0fbffd"
+          },
+          {
+            "position": "2.1.5605/18",
+            "raw": "veya",
+            "source": "[\"veya\",\"CONJ\",[],\"CONJ\"]",
+            "candidates": 1,
+            "signature": "dd42946c17c6eeee20b1469469c523e14a534e726a5965b7ba9b8a755a0fbffd"
+          },
+          {
+            "position": "2.1.5605/20",
+            "raw": "kaynağından",
+            "source": "[\"kaynak\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+            "candidates": 2,
+            "signature": "dd42946c17c6eeee20b1469469c523e14a534e726a5965b7ba9b8a755a0fbffd"
+          },
+          {
+            "position": "2.1.5605/24",
+            "raw": "ekleyin",
+            "source": "[\"ekle\",\"VERB\",[[\"TAM_IMP\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+            "candidates": 3,
+            "signature": "dd42946c17c6eeee20b1469469c523e14a534e726a5965b7ba9b8a755a0fbffd"
+          }
+        ],
+        "prior_317": null
+      },
+      {
+        "sid": "2.1.5662",
+        "left": "2.1.5662/17",
+        "conjunction": "2.1.5662/18",
+        "right": "2.1.5662/20",
+        "action": "2.1.5662/21",
+        "raw": "dosyalarını veya günlük verilerini görüntüleyebilirsiniz",
+        "positions": [
+          {
+            "position": "2.1.5662/17",
+            "raw": "dosyalarını",
+            "source": "[\"dosya\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "candidates": 12,
+            "signature": "e48dcaf2ee3d19fd3930656f6c2c834bf81314f9aa9baf1d3aec482fd929b3ab"
+          },
+          {
+            "position": "2.1.5662/18",
+            "raw": "veya",
+            "source": "[\"veya\",\"CONJ\",[],\"CONJ\"]",
+            "candidates": 1,
+            "signature": "e48dcaf2ee3d19fd3930656f6c2c834bf81314f9aa9baf1d3aec482fd929b3ab"
+          },
+          {
+            "position": "2.1.5662/20",
+            "raw": "verilerini",
+            "source": "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "candidates": 8,
+            "signature": "e48dcaf2ee3d19fd3930656f6c2c834bf81314f9aa9baf1d3aec482fd929b3ab"
+          },
+          {
+            "position": "2.1.5662/21",
+            "raw": "görüntüleyebilirsiniz",
+            "source": "[\"görüntüle\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+            "candidates": 21,
+            "signature": "e48dcaf2ee3d19fd3930656f6c2c834bf81314f9aa9baf1d3aec482fd929b3ab"
+          }
+        ],
+        "prior_317": null
+      }
+    ],
+    "role_only": true,
+    "separate_predicates": [
+      {
+        "position": "2.1.5619/5",
+        "raw": "dosyalarını",
+        "source": "[\"dosya\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "candidates": 12,
+        "signature": "6752f3426d329bbe9506eb6796c0eac42e58c8b55053cdead24c453666c946a6"
+      },
+      {
+        "position": "2.1.5619/6",
+        "raw": "açabilir",
+        "source": "[\"aç\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "candidates": 3,
+        "signature": "6752f3426d329bbe9506eb6796c0eac42e58c8b55053cdead24c453666c946a6"
+      },
+      {
+        "position": "2.1.5619/7",
+        "raw": "ve",
+        "source": "[\"ve\",\"CONJ\",[],\"CONJ\"]",
+        "candidates": 1,
+        "signature": "6752f3426d329bbe9506eb6796c0eac42e58c8b55053cdead24c453666c946a6"
+      },
+      {
+        "position": "2.1.5619/9",
+        "raw": "verilerini",
+        "source": "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "candidates": 8,
+        "signature": "6752f3426d329bbe9506eb6796c0eac42e58c8b55053cdead24c453666c946a6"
+      },
+      {
+        "position": "2.1.5619/10",
+        "raw": "görüntülerken",
+        "source": "[\"görüntüle\",\"VERB\",[[\"TAM_AOR\",\"-\"],[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+        "candidates": 22,
+        "signature": "6752f3426d329bbe9506eb6796c0eac42e58c8b55053cdead24c453666c946a6"
+      },
+      {
+        "position": "2.1.5619/15",
+        "raw": "değiştirebilir",
+        "source": "[\"değiş\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "candidates": 3,
+        "signature": "6752f3426d329bbe9506eb6796c0eac42e58c8b55053cdead24c453666c946a6"
+      }
+    ],
+    "counted_control": [
+      {
+        "position": "2.1.2597/6",
+        "raw": "birden",
+        "source": "[\"bir\",\"NUM\",[[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+        "candidates": 3,
+        "signature": "a5d5f745418bda23077e4a9fcffad11c44d95ccb179a409c92bd7f61ac359cb5"
+      },
+      {
+        "position": "2.1.2597/7",
+        "raw": "çok",
+        "source": "[\"çok\",\"ADV\",[],\"ADV\"]",
+        "candidates": 4,
+        "signature": "a5d5f745418bda23077e4a9fcffad11c44d95ccb179a409c92bd7f61ac359cb5"
+      },
+      {
+        "position": "2.1.2597/8",
+        "raw": "günlük",
+        "source": "[\"günlük\",\"ADJ\",[],\"ADJ\"]",
+        "candidates": 5,
+        "signature": "a5d5f745418bda23077e4a9fcffad11c44d95ccb179a409c92bd7f61ac359cb5"
+      },
+      {
+        "position": "2.1.2597/9",
+        "raw": "görüntülenirken",
+        "source": "[\"görüntüle\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+        "candidates": 30,
+        "signature": "a5d5f745418bda23077e4a9fcffad11c44d95ccb179a409c92bd7f61ac359cb5"
+      }
+    ],
+    "prior_focus": [
+      "2.1.2597/15",
+      "2.1.2597/26",
+      "2.1.5603/1",
+      "2.1.5619/5",
+      "2.1.5644/12",
+      "2.1.5662/17",
+      "2.1.5662/20",
+      "2.1.5663/3",
+      "2.1.5663/15",
+      "2.1.5664/3",
+      "2.1.5664/20"
+    ],
+    "prior_comparison": [
+      "2.1.2003/9",
+      "2.1.2925/3",
+      "2.1.395/11",
+      "2.1.5604/5",
+      "2.1.5619/9",
+      "2.1.6109/4",
+      "2.1.6636/1",
+      "2.1.904/14"
+    ],
+    "prior_sensitive": {
+      "2.1.5663/3": [
+        "2.1.5664"
+      ],
+      "2.1.5664/3": [
+        "2.1.5663"
+      ]
+    },
+    "paired_only": [
+      "2.1.2597/15",
+      "2.1.2597/26"
+    ],
+    "keep_common": [
+      "2.1.2003/9",
+      "2.1.5662/17",
+      "2.1.5662/20",
+      "2.1.6109/4",
+      "2.1.6636/1",
+      "2.1.904/14"
+    ],
+    "wide_added": [
+      "2.1.2597/15",
+      "2.1.2597/26",
+      "2.1.2925/3",
+      "2.1.5603/1",
+      "2.1.5619/5",
+      "2.1.5644/12",
+      "2.1.5663/15",
+      "2.1.5664/20",
+      "2.1.5664/3"
+    ],
+    "open_wide": [
+      "2.1.395/11",
+      "2.1.5604/5",
+      "2.1.5619/9",
+      "2.1.5663/3"
+    ],
+    "prior_multiple": [
+      "2.1.5619/5",
+      "2.1.5619/9",
+      "2.1.5620/16",
+      "2.1.5623/5",
+      "2.1.5644/4",
+      "2.1.5662/20"
+    ],
+    "keep_matches": [
+      "2.1.5620/16",
+      "2.1.5623/5",
+      "2.1.5644/4"
+    ],
+    "prior_extras": [
+      "2.1.1808/13",
+      "2.1.2102/1",
+      "2.1.2106/5",
+      "2.1.2107/4",
+      "2.1.2273/1",
+      "2.1.2596/13",
+      "2.1.2596/20",
+      "2.1.2925/7",
+      "2.1.2928/15",
+      "2.1.2953/1",
+      "2.1.5523/4",
+      "2.1.5532/2",
+      "2.1.5538/2",
+      "2.1.5544/13",
+      "2.1.5605/13",
+      "2.1.5605/20",
+      "2.1.6007/16",
+      "2.1.6010/1",
+      "2.1.6011/1",
+      "2.1.6109/9",
+      "2.1.658/1",
+      "2.1.660/1"
+    ],
+    "separate": [
+      "2.1.379/5",
+      "2.1.5662/6"
+    ],
+    "genitive_control": "2.1.2466/7",
+    "boundary_review": [
+      "2.1.5531/8",
+      "2.1.5537/8"
+    ],
+    "non_adj_rivals": [
+      "2.1.2107/1",
+      "2.1.2458/6",
+      "2.1.5323/13",
+      "2.1.5541/18",
+      "2.1.5685/4",
+      "2.1.5687/4"
+    ],
+    "related_texts": [
+      [
+        "2.1.2596",
+        "2.1.5605"
+      ]
+    ],
+    "experiment_started": false
+  },
+  "include_controls_in_main": false
+}

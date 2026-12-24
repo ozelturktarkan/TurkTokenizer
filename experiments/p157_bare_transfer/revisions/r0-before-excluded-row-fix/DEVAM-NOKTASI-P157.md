@@ -1,0 +1,11 @@
+# P157 — Yalın kök aktarım pilotu hazır; kullanıcı çalıştıracak
+
+Kullanıcı yalın özel ad bilgisini ekli adaylara aktaran küçük pilot ve BASLAT.cmd istedi. Paket `experiments/p157_bare_transfer/`; yeni bileşen `a23/model_p157.py`. Kök BASLAT P157'ye yönlendirildi; eski P153 başlatıcı pakette korundu. Deney çalıştırılmadı.
+
+Yeni görev açık: mevcut P21 TRAIN yalın NOUN/PROPN çiftinin gold root POS'u, yeni küçük CPU lojistik başlıkta kaynak denetimli hedef. Ajan inceleme etiketleri aktarılmaz; incelenmiş P155/P156 belgeleri bütünüyle fit dışı, eski inner_group ayrımı korunur. Selanikli belgesindeki yalın Selanik kayıtları fit'e sızmaz. Kaynak ORIGINAL filtresi dilsel doğruluk garantisi değildir. PROPN pozitifleri temiz insan altını değildir.
+
+En fazla 512+512 kayıt, 64 optimizasyon iterasyonu, sabit tek tarif; GPU ve indirme/API yok. Kök/yerel bağlam özellikleri yalın görevden ekli çift puanına taşınır. Uygulama yalnız kök, tam sıralı olaylar ve son tür eşliğinde, eski genel kazanan mevcut PROPN/NOUN çiftinin içindeyken; tepe puanı sabit, fark katkısı en fazla ±1. Başka zincir/kök kazanan adaya müdahale yok. A1/ID/temsil değişmez. Başlığın ek işlevi öğrendiği iddia edilmez, tam zincir burada aktarım sınırıdır.
+
+Beş rol (başlık fit, TRAIN tanı, A2 fit, A2 threshold, DEV) belgeleri ayrık; tam bağlam imzaları örtüşürse tüm rollerden çıkarılır. P21 daha önce TRAIN gördü; yeni başlığın ayrımı bağımsız değerlendirme anlamına gelmez. Kapalı TEST/84 metin yok. Sabit tam katkılı A3 için yeni eşleşmiş A2 zorunlu ve runner'a dahil. Sıfır/kök/bağlam tanıları sadece aynı ağırlıklarla skor ablation'ı; ayrı kapı ya da kabul iddiası yok.
+
+Kullanıcı kök BASLAT.cmd çalıştırıp P157 bitti dediğinde mevcut result.json/SONUC.md, split-audit, transfer-probes, heldout-bare-diagnostic, score-only-ablations, comparison, calibration-support, checks ve makbuzu oku. Asıl sorular: Selanikli için yeni fit kök desteği var mı; görülmemiş kökte bağlam işe yarıyor mu; negatifler bozuluyor mu; kaynak sorunlu adaylar sahte kazanç mı; yeni A2 doğru kabulleri kaybediyor mu. Sonuç yokken başarım iddiası kurma. Toplam üst sınır 15 dakika; otomatik tekrar/terfi yok. Hazırlıktaki kontroller eğitim/çıkarım değildir.

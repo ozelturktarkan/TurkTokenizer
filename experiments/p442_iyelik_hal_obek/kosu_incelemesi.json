@@ -1,0 +1,720 @@
+{
+  "phase": "P442",
+  "run": "20261218T165856715747Z",
+  "agent_draft": true,
+  "rerun": false,
+  "independent_evaluation": false,
+  "production_changed": false,
+  "applied": false,
+  "training_applied": false,
+  "calibration_applied": false,
+  "sealed_test_used": false,
+  "source_count": 671,
+  "package_count": 15,
+  "output_count": 5,
+  "checks": 30,
+  "totals": {
+    "all": 10,
+    "review": {
+      "n": 5,
+      "source_person": 0,
+      "source_case": 3,
+      "same_p441": 5,
+      "person_only": 3,
+      "parallel": 1,
+      "case_reduces": 2,
+      "extra_case_reduces": 0
+    },
+    "control": {
+      "n": 5,
+      "source_person": 5,
+      "source_case": 5,
+      "same_p441": 5,
+      "person_only": 0,
+      "parallel": 0,
+      "case_reduces": 1,
+      "extra_case_reduces": 0
+    },
+    "modes": {
+      "direct": {
+        "held": 3,
+        "one": 6,
+        "many": 1,
+        "preserved": 5,
+        "conflicts": 2
+      },
+      "modifier": {
+        "held": 2,
+        "one": 6,
+        "many": 2,
+        "preserved": 5,
+        "conflicts": 3
+      },
+      "compound": {
+        "held": 1,
+        "one": 7,
+        "many": 2,
+        "preserved": 5,
+        "conflicts": 4
+      },
+      "person": {
+        "held": 0,
+        "one": 8,
+        "many": 2,
+        "preserved": 5,
+        "conflicts": 5
+      },
+      "joint": {
+        "held": 0,
+        "one": 8,
+        "many": 2,
+        "preserved": 5,
+        "conflicts": 5
+      }
+    }
+  },
+  "path_counts": {
+    "head_paths": 43,
+    "case_only": 40,
+    "person_feature": 18,
+    "nonfinite_with_person": 6,
+    "person_without_nonfinite": 12,
+    "joint": 12
+  },
+  "rows": [
+    {
+      "addresses": [
+        "1.1.270/8",
+        "1.1.270/10"
+      ],
+      "phrase": "senin bütün yanlışlarını",
+      "group": "review",
+      "scope": "modifier",
+      "first_mode": "modifier",
+      "source": [
+        "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+        "[\"yanlış\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "counts": {
+        "head_paths": 20,
+        "case_only": 20,
+        "person_feature": 8,
+        "nonfinite_with_person": 6,
+        "person_without_nonfinite": 2,
+        "joint": 2
+      },
+      "person": "POSS_2_SING",
+      "source_case_matches": true,
+      "source_person_matches": false,
+      "same_except_person": [
+        "[\"yanlış\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "compatible_heads": [
+        "[\"yanlış\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"yanlış\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "nonfinite_matching_heads": [
+        "[\"yanlış\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"yanlış\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"yanlış\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"yanlış\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"yanlışla\",\"VERB\",[[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"yanlışla\",\"VERB\",[[\"PART_AOR\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "ambiguous_root_pos": true,
+      "parallel": false,
+      "other_p424_heads": []
+    },
+    {
+      "addresses": [
+        "1.5.661/1",
+        "1.5.661/2"
+      ],
+      "phrase": "benim atımı",
+      "group": "review",
+      "scope": "direct",
+      "first_mode": "direct",
+      "source": [
+        "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+        "[\"atım\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "counts": {
+        "head_paths": 3,
+        "case_only": 2,
+        "person_feature": 1,
+        "nonfinite_with_person": 0,
+        "person_without_nonfinite": 1,
+        "joint": 1
+      },
+      "person": "POSS_1_SING",
+      "source_case_matches": false,
+      "source_person_matches": false,
+      "same_except_person": [],
+      "compatible_heads": [
+        "[\"at\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "nonfinite_matching_heads": [],
+      "ambiguous_root_pos": false,
+      "parallel": false,
+      "other_p424_heads": [
+        {
+          "index": 3,
+          "raw": "aldığı",
+          "state": "blocked",
+          "reasons": [
+            "clause",
+            "inner_role",
+            "multiple_heads",
+            "opaque_gap"
+          ]
+        }
+      ]
+    },
+    {
+      "addresses": [
+        "1.6.94/10",
+        "1.6.94/11"
+      ],
+      "phrase": "benim elimi",
+      "group": "control",
+      "scope": "direct",
+      "first_mode": "direct",
+      "source": [
+        "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+        "[\"el\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "counts": {
+        "head_paths": 3,
+        "case_only": 2,
+        "person_feature": 1,
+        "nonfinite_with_person": 0,
+        "person_without_nonfinite": 1,
+        "joint": 1
+      },
+      "person": "POSS_1_SING",
+      "source_case_matches": true,
+      "source_person_matches": true,
+      "same_except_person": [],
+      "compatible_heads": [
+        "[\"el\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "nonfinite_matching_heads": [],
+      "ambiguous_root_pos": false,
+      "parallel": false,
+      "other_p424_heads": []
+    },
+    {
+      "addresses": [
+        "3.110.15/11",
+        "3.110.15/12"
+      ],
+      "phrase": "senin ismini",
+      "group": "control",
+      "scope": "direct",
+      "first_mode": "direct",
+      "source": [
+        "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+        "[\"isim\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "counts": {
+        "head_paths": 2,
+        "case_only": 2,
+        "person_feature": 1,
+        "nonfinite_with_person": 0,
+        "person_without_nonfinite": 1,
+        "joint": 1
+      },
+      "person": "POSS_2_SING",
+      "source_case_matches": true,
+      "source_person_matches": true,
+      "same_except_person": [],
+      "compatible_heads": [
+        "[\"isim\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "nonfinite_matching_heads": [],
+      "ambiguous_root_pos": false,
+      "parallel": false,
+      "other_p424_heads": [
+        {
+          "index": 14,
+          "raw": "için",
+          "state": "blocked",
+          "reasons": [
+            "clause",
+            "inner_role",
+            "multiple_heads",
+            "opaque_gap"
+          ]
+        }
+      ]
+    },
+    {
+      "addresses": [
+        "3.138.43/5",
+        "3.138.43/7"
+      ],
+      "phrase": "senin yaşam filminden",
+      "group": "review",
+      "scope": "compound",
+      "first_mode": "compound",
+      "source": [
+        "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+        "[\"film\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]"
+      ],
+      "counts": {
+        "head_paths": 2,
+        "case_only": 2,
+        "person_feature": 1,
+        "nonfinite_with_person": 0,
+        "person_without_nonfinite": 1,
+        "joint": 1
+      },
+      "person": "POSS_2_SING",
+      "source_case_matches": true,
+      "source_person_matches": false,
+      "same_except_person": [
+        "[\"film\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]"
+      ],
+      "compatible_heads": [
+        "[\"film\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]"
+      ],
+      "nonfinite_matching_heads": [],
+      "ambiguous_root_pos": false,
+      "parallel": false,
+      "other_p424_heads": []
+    },
+    {
+      "addresses": [
+        "3.138.89/4",
+        "3.138.89/5"
+      ],
+      "phrase": "senin ışığını",
+      "group": "control",
+      "scope": "direct",
+      "first_mode": "direct",
+      "source": [
+        "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+        "[\"ışık\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "counts": {
+        "head_paths": 2,
+        "case_only": 2,
+        "person_feature": 1,
+        "nonfinite_with_person": 0,
+        "person_without_nonfinite": 1,
+        "joint": 1
+      },
+      "person": "POSS_2_SING",
+      "source_case_matches": true,
+      "source_person_matches": true,
+      "same_except_person": [],
+      "compatible_heads": [
+        "[\"ışık\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "nonfinite_matching_heads": [],
+      "ambiguous_root_pos": false,
+      "parallel": false,
+      "other_p424_heads": []
+    },
+    {
+      "addresses": [
+        "3.198.99/5",
+        "3.198.99/6"
+      ],
+      "phrase": "senin başına",
+      "group": "control",
+      "scope": "direct",
+      "first_mode": "direct",
+      "source": [
+        "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+        "[\"baş\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]"
+      ],
+      "counts": {
+        "head_paths": 2,
+        "case_only": 2,
+        "person_feature": 1,
+        "nonfinite_with_person": 0,
+        "person_without_nonfinite": 1,
+        "joint": 1
+      },
+      "person": "POSS_2_SING",
+      "source_case_matches": true,
+      "source_person_matches": true,
+      "same_except_person": [],
+      "compatible_heads": [
+        "[\"baş\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]"
+      ],
+      "nonfinite_matching_heads": [],
+      "ambiguous_root_pos": false,
+      "parallel": false,
+      "other_p424_heads": []
+    },
+    {
+      "addresses": [
+        "3.28.110/6",
+        "3.28.110/7"
+      ],
+      "phrase": "benim adımı",
+      "group": "review",
+      "scope": "direct",
+      "first_mode": "direct",
+      "source": [
+        "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+        "[\"adım\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "counts": {
+        "head_paths": 3,
+        "case_only": 2,
+        "person_feature": 1,
+        "nonfinite_with_person": 0,
+        "person_without_nonfinite": 1,
+        "joint": 1
+      },
+      "person": "POSS_1_SING",
+      "source_case_matches": false,
+      "source_person_matches": false,
+      "same_except_person": [],
+      "compatible_heads": [
+        "[\"ad\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "nonfinite_matching_heads": [],
+      "ambiguous_root_pos": false,
+      "parallel": true,
+      "other_p424_heads": []
+    },
+    {
+      "addresses": [
+        "3.357.12/23",
+        "3.357.12/24"
+      ],
+      "phrase": "senin yaşında",
+      "group": "control",
+      "scope": "direct",
+      "first_mode": "direct",
+      "source": [
+        "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+        "[\"yaş\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]"
+      ],
+      "counts": {
+        "head_paths": 4,
+        "case_only": 4,
+        "person_feature": 2,
+        "nonfinite_with_person": 0,
+        "person_without_nonfinite": 2,
+        "joint": 2
+      },
+      "person": "POSS_2_SING",
+      "source_case_matches": true,
+      "source_person_matches": true,
+      "same_except_person": [],
+      "compatible_heads": [
+        "[\"yaş\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+        "[\"yaş\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]"
+      ],
+      "nonfinite_matching_heads": [],
+      "ambiguous_root_pos": true,
+      "parallel": false,
+      "other_p424_heads": []
+    },
+    {
+      "addresses": [
+        "3.50.74/0",
+        "3.50.74/2"
+      ],
+      "phrase": "Senin iç talimatına",
+      "group": "review",
+      "scope": "uncertain",
+      "first_mode": "person",
+      "source": [
+        "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+        "[\"talimat\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]"
+      ],
+      "counts": {
+        "head_paths": 2,
+        "case_only": 2,
+        "person_feature": 1,
+        "nonfinite_with_person": 0,
+        "person_without_nonfinite": 1,
+        "joint": 1
+      },
+      "person": "POSS_2_SING",
+      "source_case_matches": true,
+      "source_person_matches": false,
+      "same_except_person": [
+        "[\"talimat\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]"
+      ],
+      "compatible_heads": [
+        "[\"talimat\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]"
+      ],
+      "nonfinite_matching_heads": [],
+      "ambiguous_root_pos": false,
+      "parallel": false,
+      "other_p424_heads": []
+    }
+  ],
+  "next_proposed": {
+    "phase": "P443",
+    "source_run": "20261218T164107372462Z",
+    "train": [
+      {
+        "addresses": [
+          "1.1.134/0",
+          "1.1.134/1"
+        ],
+        "raw": [
+          "Senin",
+          "kendisini"
+        ],
+        "context": "Senin kendisini çizdiğin portre , Dorian'ın insanların",
+        "group": "other_rival",
+        "by_mode": {
+          "base": {
+            "n": 2,
+            "left": false,
+            "right": true,
+            "joint": false
+          },
+          "agreement": {
+            "n": 2,
+            "left": false,
+            "right": true,
+            "joint": false
+          },
+          "form": {
+            "n": 2,
+            "left": false,
+            "right": true,
+            "joint": false
+          },
+          "cautious": {
+            "n": 0,
+            "left": false,
+            "right": false,
+            "joint": false
+          }
+        },
+        "source": [
+          "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"kendi\",\"PRON\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"PRON\"]"
+        ],
+        "right_in_form": [
+          "[\"kendi\",\"PRON\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"PRON\"]"
+        ],
+        "head_dropped": false,
+        "other_heads_p424": [
+          {
+            "address": "1.1.134/2",
+            "word": "çizdiğin",
+            "stage": "blocked",
+            "scope": [
+              "clause",
+              "inner_role",
+              "multiple_heads",
+              "opaque_gap"
+            ],
+            "source_key": "[\"çiz\",\"VERB\",[[\"PART_DIK\",\"NOUN\"],[\"POSS_2_SING\",\"-\"]],\"NOUN\"]"
+          }
+        ]
+      },
+      {
+        "addresses": [
+          "1.1.340/0",
+          "1.1.340/4"
+        ],
+        "raw": [
+          "Senin",
+          "beni"
+        ],
+        "context": "Senin şu muhteşem kız beni heyecanlandırabilir .",
+        "group": "other_rival",
+        "by_mode": {
+          "base": {
+            "n": 2,
+            "left": false,
+            "right": false,
+            "joint": false
+          },
+          "agreement": {
+            "n": 2,
+            "left": false,
+            "right": false,
+            "joint": false
+          },
+          "form": {
+            "n": 2,
+            "left": false,
+            "right": false,
+            "joint": false
+          },
+          "cautious": {
+            "n": 0,
+            "left": false,
+            "right": false,
+            "joint": false
+          }
+        },
+        "source": [
+          "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"ben\",\"PRON\",[[\"CASE_ACC\",\"-\"]],\"PRON\"]"
+        ],
+        "right_in_form": [
+          "[\"ben\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ],
+        "head_dropped": false,
+        "other_heads_p424": []
+      },
+      {
+        "addresses": [
+          "3.110.41/4",
+          "3.110.41/5"
+        ],
+        "raw": [
+          "senin",
+          "kendi"
+        ],
+        "context": "Sen pişman olacaksan zaten senin kendi iç niyetin önemli zaten .",
+        "group": "other_rival",
+        "by_mode": {
+          "base": {
+            "n": 2,
+            "left": false,
+            "right": true,
+            "joint": false
+          },
+          "agreement": {
+            "n": 2,
+            "left": false,
+            "right": true,
+            "joint": false
+          },
+          "form": {
+            "n": 2,
+            "left": false,
+            "right": true,
+            "joint": false
+          },
+          "cautious": {
+            "n": 0,
+            "left": false,
+            "right": false,
+            "joint": false
+          }
+        },
+        "source": [
+          "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"kendi\",\"PRON\",[[\"POSS_3_SING\",\"-\"]],\"PRON\"]"
+        ],
+        "right_in_form": [
+          "[\"kendi\",\"PRON\",[[\"POSS_3_SING\",\"-\"]],\"PRON\"]"
+        ],
+        "head_dropped": false,
+        "other_heads_p424": [
+          {
+            "address": "3.110.41/7",
+            "word": "niyetin",
+            "stage": "blocked",
+            "scope": [
+              "inner_role",
+              "multiple_heads",
+              "opaque_gap"
+            ],
+            "source_key": "[\"niyet\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]"
+          }
+        ]
+      }
+    ],
+    "designs": [
+      {
+        "case": "G07",
+        "text": "Senin suç duyurusu.",
+        "slot": [
+          0,
+          2
+        ],
+        "positive": false,
+        "focus": true,
+        "scores": {
+          "base": true,
+          "agreement": true,
+          "form": true,
+          "cautious": false
+        },
+        "sizes": {
+          "base": 2,
+          "agreement": 2,
+          "form": 2,
+          "cautious": 0
+        },
+        "reason": "ambiguous"
+      },
+      {
+        "case": "T08",
+        "text": "Senin Zina'sı",
+        "slot": [
+          0,
+          1
+        ],
+        "positive": false,
+        "focus": true,
+        "scores": {
+          "base": true,
+          "agreement": true,
+          "form": true,
+          "cautious": false
+        },
+        "sizes": {
+          "base": 2,
+          "agreement": 2,
+          "form": 2,
+          "cautious": 0
+        },
+        "reason": "ambiguous"
+      },
+      {
+        "case": "T33",
+        "text": "Senin Nadya'sı",
+        "slot": [
+          0,
+          1
+        ],
+        "positive": false,
+        "focus": true,
+        "scores": {
+          "base": true,
+          "agreement": true,
+          "form": true,
+          "cautious": false
+        },
+        "sizes": {
+          "base": 2,
+          "agreement": 2,
+          "form": 2,
+          "cautious": 0
+        },
+        "reason": "ambiguous"
+      }
+    ],
+    "controls": [
+      [
+        "1.6.94/10",
+        "1.6.94/11"
+      ],
+      [
+        "3.110.15/11",
+        "3.110.15/12"
+      ],
+      [
+        "3.138.89/4",
+        "3.138.89/5"
+      ],
+      [
+        "3.198.99/5",
+        "3.198.99/6"
+      ],
+      [
+        "3.357.12/23",
+        "3.357.12/24"
+      ]
+    ]
+  }
+}

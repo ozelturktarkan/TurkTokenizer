@@ -1,0 +1,292 @@
+{
+  "phase": "P422",
+  "run": "20261217T212415857061Z",
+  "agent_draft": true,
+  "rerun": false,
+  "independent_evaluation": false,
+  "applied": false,
+  "source_edges": 201,
+  "separate_probes": 5,
+  "sources": 115,
+  "package": 13,
+  "checks": 20,
+  "modes": {
+    "TK": {
+      "changed": [],
+      "groups": {
+        "negative": {
+          "defer": 1
+        },
+        "plausible": {
+          "hypothesis": 6
+        },
+        "positive": {
+          "defer": 1,
+          "hypothesis": 2,
+          "blocked": 1
+        },
+        "unresolved": {
+          "defer": 1
+        },
+        "blocked": {
+          "blocked": 164
+        },
+        "misleading": {
+          "defer": 3
+        },
+        "target": {
+          "hypothesis": 22
+        }
+      },
+      "cases": {
+        "A": "defer",
+        "B": "hypothesis",
+        "C": "hypothesis",
+        "D": "blocked",
+        "D_near": "defer"
+      },
+      "eligible_deferred": [
+        "A"
+      ],
+      "eligible_open": [
+        "B",
+        "C"
+      ]
+    },
+    "U": {
+      "changed": [
+        [
+          "2.1.2004/10",
+          "2.1.2004/11"
+        ],
+        [
+          "P421-A/0",
+          "P421-A/1"
+        ]
+      ],
+      "groups": {
+        "negative": {
+          "defer": 1
+        },
+        "plausible": {
+          "hypothesis": 6
+        },
+        "positive": {
+          "hypothesis": 3,
+          "blocked": 1
+        },
+        "unresolved": {
+          "defer": 1
+        },
+        "blocked": {
+          "blocked": 164
+        },
+        "misleading": {
+          "hypothesis": 1,
+          "defer": 2
+        },
+        "target": {
+          "hypothesis": 22
+        }
+      },
+      "cases": {
+        "A": "hypothesis",
+        "B": "hypothesis",
+        "C": "hypothesis",
+        "D": "blocked",
+        "D_near": "defer"
+      },
+      "eligible_deferred": [],
+      "eligible_open": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    "Z": {
+      "changed": [
+        [
+          "P421-A/0",
+          "P421-A/1"
+        ]
+      ],
+      "groups": {
+        "negative": {
+          "defer": 1
+        },
+        "plausible": {
+          "hypothesis": 6
+        },
+        "positive": {
+          "hypothesis": 3,
+          "blocked": 1
+        },
+        "unresolved": {
+          "defer": 1
+        },
+        "blocked": {
+          "blocked": 164
+        },
+        "misleading": {
+          "defer": 3
+        },
+        "target": {
+          "hypothesis": 22
+        }
+      },
+      "cases": {
+        "A": "hypothesis",
+        "B": "hypothesis",
+        "C": "hypothesis",
+        "D": "blocked",
+        "D_near": "defer"
+      },
+      "eligible_deferred": [],
+      "eligible_open": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    "ZE": {
+      "changed": [
+        [
+          "P421-A/0",
+          "P421-A/1"
+        ]
+      ],
+      "groups": {
+        "negative": {
+          "defer": 1
+        },
+        "plausible": {
+          "hypothesis": 6
+        },
+        "positive": {
+          "hypothesis": 3,
+          "blocked": 1
+        },
+        "unresolved": {
+          "defer": 1
+        },
+        "blocked": {
+          "blocked": 164
+        },
+        "misleading": {
+          "defer": 3
+        },
+        "target": {
+          "hypothesis": 22
+        }
+      },
+      "cases": {
+        "A": "hypothesis",
+        "B": "hypothesis",
+        "C": "hypothesis",
+        "D": "blocked",
+        "D_near": "defer"
+      },
+      "eligible_deferred": [],
+      "eligible_open": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    "ZED": {
+      "changed": [
+        [
+          "P421-A/0",
+          "P421-A/1"
+        ]
+      ],
+      "groups": {
+        "negative": {
+          "defer": 1
+        },
+        "plausible": {
+          "hypothesis": 6
+        },
+        "positive": {
+          "hypothesis": 3,
+          "blocked": 1
+        },
+        "unresolved": {
+          "defer": 1
+        },
+        "blocked": {
+          "blocked": 164
+        },
+        "misleading": {
+          "defer": 3
+        },
+        "target": {
+          "hypothesis": 22
+        }
+      },
+      "cases": {
+        "A": "hypothesis",
+        "B": "hypothesis",
+        "C": "hypothesis",
+        "D": "blocked",
+        "D_near": "defer"
+      },
+      "eligible_deferred": [],
+      "eligible_open": [
+        "A",
+        "B",
+        "C"
+      ]
+    }
+  },
+  "observations": {
+    "2.1.2004": {
+      "signal": "parallel",
+      "chain": true,
+      "parallel": true,
+      "shift": true
+    },
+    "A": {
+      "signal": "finite",
+      "chain": false,
+      "parallel": false,
+      "shift": false
+    },
+    "1.15.172": {
+      "signal": "finite",
+      "chain": false,
+      "parallel": false,
+      "shift": false
+    },
+    "2.1.3367": {
+      "signal": "parallel",
+      "chain": true,
+      "parallel": true,
+      "shift": false
+    },
+    "X": {
+      "signal": "finite",
+      "chain": false,
+      "parallel": false,
+      "shift": false
+    },
+    "Y": {
+      "signal": "chain_only",
+      "chain": true,
+      "parallel": false,
+      "shift": false
+    },
+    "W": {
+      "signal": "parallel",
+      "chain": true,
+      "parallel": true,
+      "shift": false
+    }
+  },
+  "train_excerpt": {
+    "sid": "2.1.3367",
+    "end_exclusive": 7,
+    "next_word_outside_run": "isterseniz"
+  },
+  "previous_conditional_path": false
+}

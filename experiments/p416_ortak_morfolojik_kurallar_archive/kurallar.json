@@ -1,0 +1,1287 @@
+{
+  "phase": "P416",
+  "version": 1,
+  "source": "P415",
+  "agent_draft": true,
+  "production_changed": false,
+  "training_applied": false,
+  "requires_review": true,
+  "policy": "explicit_evidence_intersection",
+  "rules": [
+    {
+      "id": "K01",
+      "title": "Sözcük türü ve derece",
+      "question": "Niteleme hangi başa bağlanıyor?",
+      "principle": "Önce nitelenen adı, özelliği veya eylemi bul. Çok sözü bir miktar, bir derece ya da karşılaştırmanın parçası olabilir.",
+      "abstain": "Araya giren öğeler başı belirsizleştiriyorsa sağ komşu tek başına yeterli olmayabilir. Adlaşmış sıfatları ayrıca incele.",
+      "contrast": "“Çok taciz ediyorlar”da birleşik yüklemin derecesiyle “çekmekten çok” karşılaştırmasını ayır.",
+      "anchors": [
+        "D01",
+        "D09",
+        "D25",
+        "D84",
+        "D425"
+      ],
+      "branches": [
+        {
+          "interpretation": "Adı niteleyen sıfat",
+          "requires": [
+            "ad_basi_var",
+            "nitelik_ada_bagli"
+          ],
+          "match": {
+            "final": [
+              "ADJ"
+            ]
+          }
+        },
+        {
+          "interpretation": "Derece zarfı",
+          "requires": [
+            "derecelenebilir_bas",
+            "derece_ozellik_veya_eylemde"
+          ],
+          "match": {
+            "final": [
+              "ADV"
+            ]
+          }
+        },
+        {
+          "interpretation": "Karşılaştırma bağı",
+          "requires": [
+            "ayrilma_obegi",
+            "iki_alternatif_karsilasiyor"
+          ],
+          "match": {}
+        }
+      ]
+    },
+    {
+      "id": "K02",
+      "title": "Kişi ve kurum adları",
+      "question": "Yazım bir adı mı, ortak adı mı gösteriyor?",
+      "principle": "Kişi göndergesi, unvan, adın diğer parçaları ve aynı metindeki kullanımlar birlikte ad okumasını destekler.",
+      "abstain": "Cümle başı, büyük harf, kesme veya sözlükte ad bulunması tek başına yetmez. Ad biçimini sessizce düzeltme.",
+      "contrast": "“Olayı” bir araç adının içinde de cümle başında da bulunuyor. İkinci kullanım kişi adı kanıtı sağlamıyor.",
+      "anchors": [
+        "D04",
+        "D44",
+        "D46",
+        "D48",
+        "D153",
+        "D903"
+      ],
+      "branches": [
+        {
+          "interpretation": "Özel ad",
+          "requires": [
+            "belirli_gonderge",
+            "ad_veya_unvan_bagi"
+          ],
+          "match": {
+            "root": [
+              "PROPN"
+            ]
+          }
+        },
+        {
+          "interpretation": "Tür adı",
+          "requires": [
+            "tur_gondergesi",
+            "ad_cekimi"
+          ],
+          "match": {
+            "root": [
+              "NOUN"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "K03",
+      "title": "Tamlayan ve tamlanan",
+      "question": "Hangi ad veya fiilimsi ilgi bağı kuruyor?",
+      "principle": "Açık tamlayanı iyelik taşıyan başla eşleştir. Belirtisiz tamlamada ilk adın yalın kalabileceğini ve iç içe başları koru. Dış hâl en son başa gelebilir.",
+      "abstain": "En yakın ilgi ekini otomatik bağlama. Ortak tamlayan, araya giren sıfat ve başka yan cümleyi denetle.",
+      "contrast": "“Gövdesinin alt bölümü”nde tamlayan gövdesinin. “Ekran Okuyucusu’nun kullandığı sesin …” dizisinde iki ayrı ilgi bağı var.",
+      "anchors": [
+        "D173",
+        "D281",
+        "D871",
+        "D902",
+        "D1141",
+        "D1173",
+        "D1282"
+      ],
+      "branches": [
+        {
+          "interpretation": "İlgi ekli tamlayan",
+          "requires": [
+            "tamlanan_bulundu",
+            "ilgi_bagi_hedeften_basliyor"
+          ],
+          "match": {
+            "has": [
+              "CASE_GEN"
+            ]
+          }
+        },
+        {
+          "interpretation": "İyelikli tamlanan",
+          "requires": [
+            "tamlayan_cozuldu",
+            "hedef_tamlanan"
+          ],
+          "match": {
+            "any": [
+              "POSS_1_SING",
+              "POSS_2_SING",
+              "POSS_3_SING",
+              "POSS_1_PLUR",
+              "POSS_2_PLUR",
+              "POSS_3_PLUR"
+            ]
+          }
+        },
+        {
+          "interpretation": "Belirtisiz ad tamlaması",
+          "requires": [
+            "tur_bildiren_yalin_ad",
+            "birlesik_adi_bitiren_bas"
+          ],
+          "match": {
+            "any": [
+              "POSS_3_SING",
+              "POSS_3_PLUR"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "K04",
+      "title": "İyelik ve belirtme hâli",
+      "question": "Son ünlü kime ait olmayı mı, belirtili nesneyi mi gösteriyor?",
+      "principle": "Yerel fiilin nesnesini ve adın tamlayanını ayrı bul. İyelik ve belirtme bir arada da bulunabilir. Dış hâli en son çöz.",
+      "abstain": "İşaret sözü, tek başına bir, yakın fiil veya A1 aday sırası karar verdirmez. Bağ belirsizse iki yolu sakla.",
+      "contrast": "“Evin o bölümü” iyelikli özne. “O bölümü veya sürücüyü” ortak nesne. “Tekel’in içki bölümünü” iyelikli nesne.",
+      "anchors": [
+        "D86",
+        "D90",
+        "D854",
+        "D1060",
+        "D1071",
+        "D1091",
+        "D1145"
+      ],
+      "branches": [
+        {
+          "interpretation": "Belirtili nesne",
+          "requires": [
+            "yerel_gecisli_eylem",
+            "hedef_belirtili_nesne"
+          ],
+          "match": {
+            "has": [
+              "CASE_ACC"
+            ]
+          }
+        },
+        {
+          "interpretation": "Yalın iyelikli baş",
+          "requires": [
+            "hedef_tamlanan",
+            "dis_hal_yok"
+          ],
+          "match": {
+            "any": [
+              "POSS_3_SING",
+              "POSS_3_PLUR"
+            ],
+            "none": [
+              "CASE_ACC",
+              "CASE_DAT",
+              "CASE_LOC",
+              "CASE_ABL",
+              "CASE_GEN",
+              "CASE_INS"
+            ]
+          }
+        },
+        {
+          "interpretation": "İyelikten sonra belirtme",
+          "requires": [
+            "hedef_tamlanan",
+            "hedef_belirtili_nesne"
+          ],
+          "match": {
+            "any": [
+              "POSS_1_SING",
+              "POSS_2_SING",
+              "POSS_3_SING",
+              "POSS_1_PLUR",
+              "POSS_2_PLUR",
+              "POSS_3_PLUR"
+            ],
+            "has": [
+              "CASE_ACC"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "K05",
+      "title": "Adın sayısı ve iyelik kişisi",
+      "question": "Çoğulluk nesnede mi, sahibinde mi?",
+      "principle": "Adın sayısını sayma ve gönderge kanıtından, iyelik kişisini gerçek tamlayandan çıkar. -ları ve -ların için önce son hâli ayır.",
+      "abstain": "Çoğul özne tek başına nesnenin veya iyeliğin sayısını belirlemez. Bir grup tek kurum adıyla da anılabilir. Muhatap her zaman sahip değildir.",
+      "contrast": "“Hataları kadar” için tek tutum ve çoğul sahip P414’te düşük güvenli. “Tüm iletilerin olayları” için P350 çoğul ad ve P3sg yolunu korudu.",
+      "anchors": [
+        "D162",
+        "D175",
+        "D178",
+        "D660",
+        "D975",
+        "D1161",
+        "D1176",
+        "D1302"
+      ],
+      "branches": [
+        {
+          "interpretation": "Çoğul ad ve tekil iyelik",
+          "requires": [
+            "ad_cogul_kanitli",
+            "sahip_ucuncu_tekil"
+          ],
+          "match": {
+            "seq": [
+              "NUMBER_PL",
+              "POSS_3_SING"
+            ]
+          }
+        },
+        {
+          "interpretation": "Çoğul ad ve çoğul iyelik",
+          "requires": [
+            "ad_cogul_kanitli",
+            "sahip_ucuncu_cogul"
+          ],
+          "match": {
+            "seq": [
+              "NUMBER_PL",
+              "POSS_3_PLUR"
+            ]
+          }
+        },
+        {
+          "interpretation": "Tekil ad ve çoğul iyelik",
+          "requires": [
+            "ad_tekil_kanitli",
+            "sahip_ucuncu_cogul"
+          ],
+          "match": {
+            "has": [
+              "POSS_3_PLUR"
+            ],
+            "none": [
+              "NUMBER_PL"
+            ]
+          }
+        },
+        {
+          "interpretation": "Çoğul ad ve ilgi",
+          "requires": [
+            "ad_cogul_kanitli",
+            "ilgi_bagi_hedeften_basliyor"
+          ],
+          "match": {
+            "seq": [
+              "NUMBER_PL",
+              "CASE_GEN"
+            ]
+          }
+        },
+        {
+          "interpretation": "İkinci kişi iyeliği",
+          "requires": [
+            "ikinci_tekil_sahip",
+            "hedef_tamlanan"
+          ],
+          "match": {
+            "has": [
+              "POSS_2_SING"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "K06",
+      "title": "Bütün ve parça",
+      "question": "Bir parçanın bütünü nerede kuruluyor?",
+      "principle": "Bütünü açık tamlayanda, önceki cümlede veya başın yanında ara. Sonra parçanın yerel yüklemdeki rolünü sınayarak iyelik ile dış hâli ayır.",
+      "abstain": "Parça anlamı tek başına iyelik kanıtı sağlamaz. Bir, bu ve o hem nesne hem iyelikli özneyle görülebilir.",
+      "contrast": "“Bankacıların bir bölümü” ile “bir kısmı ise” aynı bütüne dönebilir. “Bir bölümü” örneklerinin 10’u iyelikli baş, 6’sı belirtili nesne.",
+      "anchors": [
+        "D958",
+        "D1072",
+        "D1081",
+        "D1123",
+        "D1140",
+        "D1144"
+      ],
+      "branches": [
+        {
+          "interpretation": "Bağlamdan tamamlanan iyelik",
+          "requires": [
+            "butun_tekil_gondergeli",
+            "parca_butune_bagli",
+            "hedef_tamlanan"
+          ],
+          "match": {
+            "has": [
+              "POSS_3_SING"
+            ]
+          }
+        },
+        {
+          "interpretation": "Parçanın belirtme hâli",
+          "requires": [
+            "parca_ayri_nesne",
+            "hedef_belirtili_nesne"
+          ],
+          "match": {
+            "has": [
+              "CASE_ACC"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "K07",
+      "title": "Araç adı, düğme ve komut",
+      "question": "Eylem görünen sözcük etiket mi, yüklem mi?",
+      "principle": "Çok sözcüklü adın bitişini, iç iyeliği ve dış hâli ayır. Düğmenin kendi adıyla kullanıcının yapacağı işi farklı başlara bağla.",
+      "abstain": "Kesme ve büyük harf tek başına görev belirlemez. Kesmeli yolda aday yoksa çözümleyici için eksiklik kaydet.",
+      "contrast": "“Aç’ı tıklatın”da Aç düğme adı. “Açın” doğrudan yönerge. “Yöneticisi’nde” bir işlem ortamı.",
+      "anchors": [
+        "D223",
+        "D254",
+        "D273",
+        "D1234",
+        "D1240",
+        "D1278"
+      ],
+      "branches": [
+        {
+          "interpretation": "Seçilen etiket",
+          "requires": [
+            "etiket_ad_siniri",
+            "hedef_belirtili_nesne"
+          ],
+          "match": {
+            "has": [
+              "CASE_ACC"
+            ]
+          }
+        },
+        {
+          "interpretation": "İşlem ortamı",
+          "requires": [
+            "arac_adi_sonu",
+            "ortam_bildiriyor"
+          ],
+          "match": {
+            "has": [
+              "CASE_LOC"
+            ]
+          }
+        },
+        {
+          "interpretation": "Araca bağlı tamlayan",
+          "requires": [
+            "arac_adi_sonu",
+            "ilgi_bagi_hedeften_basliyor"
+          ],
+          "match": {
+            "has": [
+              "CASE_GEN"
+            ]
+          }
+        },
+        {
+          "interpretation": "Doğrudan yönerge",
+          "requires": [
+            "muhataba_yonelik_is",
+            "hedef_komut_yuklemi"
+          ],
+          "match": {
+            "has": [
+              "TAM_IMP"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "K08",
+      "title": "Eylem adı ve olumsuz emir",
+      "question": "-ma / -me hangi eyleme ait?",
+      "principle": "Nesnenin sınırını, yan cümledeki olumsuzluğu, anlatılan işlemi ve muhatabı ayrı bul. Belgenin hitap biçimi ile komşu görev adları birlikte destek sağlayabilir.",
+      "abstain": "Nokta, nesne hâli veya -ma sonu tek başına yetmez. Adlaşmış olumsuz eylem de mümkündür. Başlık düzeni eksikse güveni düşür.",
+      "contrast": "“Alay etme” bir yasak olabilir. “Sohbet etme yeteneği” ve iki “tanımlama” örneği bir işi adlandırıyor.",
+      "anchors": [
+        "D206",
+        "D1206",
+        "D1309",
+        "D1310",
+        "D1311",
+        "D1314"
+      ],
+      "branches": [
+        {
+          "interpretation": "Eylem adı",
+          "requires": [
+            "islem_adi_bagi",
+            "paralel_gorev_veya_aciklama"
+          ],
+          "match": {
+            "has": [
+              "VN_MA"
+            ],
+            "none": [
+              "TAM_IMP"
+            ]
+          }
+        },
+        {
+          "interpretation": "Ad tamlamasında fiilimsi",
+          "requires": [
+            "ad_basi_var",
+            "eylem_adi_belirten"
+          ],
+          "match": {
+            "has": [
+              "VN_MA"
+            ],
+            "none": [
+              "TAM_IMP"
+            ]
+          }
+        },
+        {
+          "interpretation": "Olumsuz emir",
+          "requires": [
+            "hedef_komut_yuklemi",
+            "yasak_hedef_eylemde"
+          ],
+          "match": {
+            "seq": [
+              "POLARITY_NEG",
+              "TAM_IMP"
+            ]
+          }
+        },
+        {
+          "interpretation": "Olumsuz eylem adı",
+          "requires": [
+            "islem_adi_bagi",
+            "olumsuzluk_hedef_fiilde"
+          ],
+          "match": {
+            "seq": [
+              "POLARITY_NEG",
+              "VN_MA"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "K09",
+      "title": "Kip, kişi ve ad yüklemi",
+      "question": "Sondaki kişi biçimi fiil çekimi mi, bildirme mi, iyelik mi?",
+      "principle": "Kimin konuştuğunu, yüklemin tabanını, nesneyi ve kip bağını birlikte denetle. İstek, koşul ve bildirmeyi ayrı tut.",
+      "abstain": "-ayım, -im veya -sa görünümü ve kişi uyumu tek başına fiil kökü seçtirmez.",
+      "contrast": "“Kalayım” birinci tekil istek. “Ben … bir bayanım”da yüklem ad. “Benim” sözüyle kurulan iyelikte başka ilişki var.",
+      "anchors": [
+        "D110",
+        "D121",
+        "D123",
+        "D135",
+        "D195",
+        "D1195"
+      ],
+      "branches": [
+        {
+          "interpretation": "Birinci tekil istek",
+          "requires": [
+            "konusan_eyleyici",
+            "istek_kipi_bagi"
+          ],
+          "match": {
+            "seq": [
+              "TAM_OPT",
+              "AGR_1_SING"
+            ]
+          }
+        },
+        {
+          "interpretation": "Ad yüklemi",
+          "requires": [
+            "ad_yuklemi",
+            "ozne_birinci_tekil"
+          ],
+          "match": {
+            "root": [
+              "NOUN",
+              "ADJ",
+              "PROPN"
+            ],
+            "has": [
+              "AGR_1_SING"
+            ],
+            "any": [
+              "COP_PRESENT",
+              "COP_PAST",
+              "COP_EVID"
+            ]
+          }
+        },
+        {
+          "interpretation": "Koşullu eylem",
+          "requires": [
+            "eylem_yuklemi",
+            "kosul_bagi"
+          ],
+          "match": {
+            "has": [
+              "TAM_COND"
+            ]
+          }
+        },
+        {
+          "interpretation": "Geçmiş eylem",
+          "requires": [
+            "eylem_yuklemi",
+            "gecmis_olay"
+          ],
+          "match": {
+            "has": [
+              "TAM_PAST"
+            ]
+          }
+        },
+        {
+          "interpretation": "Birinci tekil iyelik",
+          "requires": [
+            "hedef_tamlanan",
+            "konusan_sahip"
+          ],
+          "match": {
+            "has": [
+              "POSS_1_SING"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "K10",
+      "title": "Birleşik eylem ve zorunluluk",
+      "question": "Birden çok sözcük birlikte tek yüklem mi kuruyor?",
+      "principle": "Ad, mastar veya yönelme öbeğinin yardımcı fiille ilişkisini kur. Zorunluluk, amaç ve yer yönelmesini anlam ve nesne yapısıyla ayır.",
+      "abstain": "Tek başına yardımcı fiil, komşu ad ya da yönelme kalıp kanıtı değildir. Sözcük sınırlarını koru.",
+      "contrast": "“Yemek zorunda kalmak” ile “yalnız kalmak” aynı yapıyı kurmuyor. “Dikkate almak” ayrı iki sözcük.",
+      "anchors": [
+        "D104",
+        "D114",
+        "D119",
+        "D357",
+        "D524",
+        "D645"
+      ],
+      "branches": [
+        {
+          "interpretation": "Zorunluluk ilişkisi",
+          "requires": [
+            "mastar_oznesi_uyumlu",
+            "zorunluluk_yuklemi"
+          ],
+          "match": {}
+        },
+        {
+          "interpretation": "Birleşik yüklemin fiili",
+          "requires": [
+            "ad_ve_fiil_ortak_anlam",
+            "hedef_yardimci_fiil"
+          ],
+          "match": {
+            "root": [
+              "VERB"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "K11",
+      "title": "Geniş zaman ikilemesi",
+      "question": "İkili yapı olayların sırasını mı bildiriyor?",
+      "principle": "Aynı fiil tabanındaki olumlu ve olumsuz geniş zaman biçimleri ortak bir olay sınırı kuruyorsa birlikte değerlendir.",
+      "abstain": "Tek fiili, iki bağımsız yargıyı ve gerçek ad kullanımını dışarıda tut. Ortak kök ve olumlu–olumsuz eşleşme doğrulanmalı.",
+      "contrast": "“Göreve gelir gelmez” zaman bağı kuruyor. “Hazineye gelir getirmek”te gelir ad.",
+      "anchors": [
+        "D06",
+        "D07",
+        "D55",
+        "D56",
+        "D65"
+      ],
+      "branches": [
+        {
+          "interpretation": "İlk fiil",
+          "requires": [
+            "ayni_tabanli_karsit_cift",
+            "ortak_zaman_siniri",
+            "ilk_oge"
+          ],
+          "match": {
+            "root": [
+              "VERB"
+            ],
+            "has": [
+              "TAM_AOR"
+            ],
+            "none": [
+              "POLARITY_NEG"
+            ]
+          }
+        },
+        {
+          "interpretation": "İkinci fiil",
+          "requires": [
+            "ayni_tabanli_karsit_cift",
+            "ortak_zaman_siniri",
+            "ikinci_oge"
+          ],
+          "match": {
+            "root": [
+              "VERB"
+            ],
+            "has": [
+              "POLARITY_NEG",
+              "TAM_AOR"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "K12",
+      "title": "-ken ve geniş zaman",
+      "question": "Hedef bir olay mı, ad veya sıfat bildiren durum mu?",
+      "principle": "Önce zamanı paylaşılan olayları bağla. Eylemin nesnesi, yönü, çıkış yeri, öznesi veya kalıbı fiil okumasını destekleyebilir. Durum yükleminin -ken yolu ayrı kalır.",
+      "abstain": "Bir yer adı, en yakın fiil veya -rken sonu yeterli değil. Anlamın gerektirdiği gövde adayda yoksa başka fiile geçme.",
+      "contrast": "“Okurken”de neyin okunduğu yardımcı olur. “Sorunları giderken”de amaçlanan gövde için yazım incelemesi ayrı tutuldu.",
+      "anchors": [
+        "D396",
+        "D421",
+        "D520",
+        "D560",
+        "D568",
+        "D717"
+      ],
+      "branches": [
+        {
+          "interpretation": "Geniş zamanlı zarf-fiil",
+          "requires": [
+            "zaman_bagi",
+            "eylem_cercevesi_dogrulandi",
+            "genis_zaman_govdesi"
+          ],
+          "match": {
+            "root": [
+              "VERB"
+            ],
+            "seq": [
+              "TAM_AOR",
+              "CONV_KEN"
+            ]
+          }
+        },
+        {
+          "interpretation": "Ad veya sıfatla durum",
+          "requires": [
+            "zaman_bagi",
+            "durum_yuklemi"
+          ],
+          "match": {
+            "root": [
+              "NOUN",
+              "ADJ",
+              "PROPN"
+            ],
+            "has": [
+              "COP_WHILE"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "K13",
+      "title": "Zaman sınırı, ayrılma ve olumsuz zarf-fiil",
+      "question": "Bir olayın zaman sınırı mı, yapılmaması mı, kaynağı mı?",
+      "principle": "Önce sözcüğünün ve varsa ortak sıralamanın kapsamını bul. Eylem adından ayrılma, atlanan iş, koşul ve olumsuz kalıpları ayrı değerlendir.",
+      "abstain": "Zaman sınırından işin mutlaka yapıldığını çıkarma. Önceyi komşu diye doğrudan bağlama. -maksızın için eski -madan anahtarını kopyalama.",
+      "contrast": "“Silmeden önce” eylem adı ve ayrılma, “silmeden gizlemek” zarf-fiil. “Düşünmeden edememek”te düşünce gerçekleşebilir.",
+      "anchors": [
+        "D576",
+        "D580",
+        "D682",
+        "D686",
+        "D1294",
+        "D1295",
+        "D1296"
+      ],
+      "branches": [
+        {
+          "interpretation": "Eylem adı ve ayrılma",
+          "requires": [
+            "eylem_zaman_dayanagi",
+            "once_kapsami_dogrulandi"
+          ],
+          "match": {
+            "seq": [
+              "VN_MA",
+              "CASE_ABL"
+            ]
+          }
+        },
+        {
+          "interpretation": "Ayrılma tümleci",
+          "requires": [
+            "ayrilma_isteyen_yuklem",
+            "eylem_adi_kaynak"
+          ],
+          "match": {
+            "seq": [
+              "VN_MA",
+              "CASE_ABL"
+            ]
+          }
+        },
+        {
+          "interpretation": "Yapılmadan gerçekleşen iş",
+          "requires": [
+            "eylem_bagi",
+            "is_atlaniyor",
+            "madan_bicimi"
+          ],
+          "match": {
+            "has": [
+              "CONV_MADAN"
+            ]
+          }
+        },
+        {
+          "interpretation": "Olumsuz ön koşul",
+          "requires": [
+            "kosul_bagi",
+            "gerekli_is_yok",
+            "madan_bicimi"
+          ],
+          "match": {
+            "has": [
+              "CONV_MADAN"
+            ]
+          }
+        },
+        {
+          "interpretation": "Kaçınılmazlık kalıbı",
+          "requires": [
+            "kacinilmazlik_kalibi",
+            "madan_bicimi"
+          ],
+          "match": {
+            "has": [
+              "CONV_MADAN"
+            ]
+          }
+        },
+        {
+          "interpretation": "-maksızın zarf-fiili",
+          "requires": [
+            "eylem_bagi",
+            "maksizin_bicimi"
+          ],
+          "match": {
+            "has": [
+              "CONV_MAKSIZIN"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "K14",
+      "title": "-ıp / -ip ve eş biçimli ad",
+      "question": "İki eylem zincir mi kuruyor, yoksa ad mı var?",
+      "principle": "Ortak özne, hareket zinciri ve ikinci eylemin anlamını incele. Ölçülen bir niceliği ya da kaybı adlandıran öbekle karşılaştır.",
+      "abstain": "Tek başına yazıma veya sağda fiil olmasına güvenme. Kalıplaşmış ad ve sıfat seçenekleri korunmalı.",
+      "contrast": "“Sessizce kayıp gidiyordu” ile “ekonomik kayıp” ve tutarla belirtilmiş kayıp ayrı yapılar.",
+      "anchors": [
+        "D730",
+        "D733",
+        "D736",
+        "D740",
+        "D753",
+        "D757"
+      ],
+      "branches": [
+        {
+          "interpretation": "Eylem zinciri",
+          "requires": [
+            "iki_eylem_ayni_ozne",
+            "sirali_veya_birlesik_hareket"
+          ],
+          "match": {
+            "root": [
+              "VERB"
+            ],
+            "has": [
+              "CONV_IP"
+            ]
+          }
+        },
+        {
+          "interpretation": "Ad öbeği başı",
+          "requires": [
+            "olculen_veya_nitelenen_ad",
+            "ad_obegi_basi"
+          ],
+          "match": {
+            "root": [
+              "NOUN"
+            ],
+            "final": [
+              "NOUN"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "K15",
+      "title": "Yoksunluk ve -CA",
+      "question": "Sözcük bir durumu mu, eylemin yapılışını mı belirtiyor?",
+      "principle": "Yoksunluk ekini ve onu izleyen tarz ekini ayrı çöz. -CA için adın özelliğini, eylemin tarzını ve eşitlik hâlini farklı adaylar olarak tut.",
+      "abstain": "Aynı ID dizisi farklı son türler taşıyabilir. Sözcük türü ile bağlandığı eylem tek bir etiket değildir.",
+      "contrast": "“Hareketsiz” Gregor’un durumu, “sessizce” eylemin tarzı. “Düşmanca bir ifade” bir adı niteliyor.",
+      "anchors": [
+        "D603",
+        "D616",
+        "D634",
+        "D643",
+        "D644",
+        "D1303",
+        "D1305"
+      ],
+      "branches": [
+        {
+          "interpretation": "Yoksunluk sıfatı",
+          "requires": [
+            "yoksunluk_anlami",
+            "durum_veya_ad_niteligi"
+          ],
+          "match": {
+            "has": [
+              "WITHOUT"
+            ],
+            "final": [
+              "ADJ"
+            ]
+          }
+        },
+        {
+          "interpretation": "Tarz zarfı",
+          "requires": [
+            "ca_bicimi",
+            "eylemin_tarzi"
+          ],
+          "match": {
+            "has": [
+              "DERIV_MANNER_CA"
+            ],
+            "final": [
+              "ADV"
+            ]
+          }
+        },
+        {
+          "interpretation": "Niteleyen -CA",
+          "requires": [
+            "ca_bicimi",
+            "nitelik_ada_bagli"
+          ],
+          "match": {
+            "any": [
+              "CONV_CASINA",
+              "DERIV_SIMILAR_CA"
+            ],
+            "final": [
+              "ADJ"
+            ]
+          }
+        },
+        {
+          "interpretation": "Eşitlik hâli",
+          "requires": [
+            "ca_bicimi",
+            "esitlik_hal_bagi"
+          ],
+          "match": {
+            "has": [
+              "CASE_EQU"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "K16",
+      "title": "Gelecek zaman ve sıfat-fiil",
+      "question": "-acak / -ecek bir yargı mı, niteleme mi, içerik mi?",
+      "principle": "Açık ad başı, özne ve ilgi–iyelik bağından hareket et. Bir beklentinin içeriği ile bir varlığı niteleyen yan cümle farklıdır.",
+      "abstain": "İlk sağ adı otomatik baş seçme. Eksilti, başlık, eşgüdüm ve soru parçacığının kapsamını denetle.",
+      "contrast": "“Oluşacak ciro”da sıfat-fiil, “fiyatlar artacak”ta çekimli fiil. “Artacağı beklentisi” bir içeriği adlandırıyor.",
+      "anchors": [
+        "D770",
+        "D780",
+        "D794",
+        "D800",
+        "D810",
+        "D924"
+      ],
+      "branches": [
+        {
+          "interpretation": "Gelecek zaman yüklemi",
+          "requires": [
+            "bagimsiz_yargi",
+            "gelecek_zaman_bagi"
+          ],
+          "match": {
+            "has": [
+              "TAM_FUT"
+            ],
+            "final": [
+              "VERB"
+            ]
+          }
+        },
+        {
+          "interpretation": "Gelecekteki olayı niteleyen sıfat-fiil",
+          "requires": [
+            "nitelik_ada_bagli",
+            "gelecek_sifat_fiili"
+          ],
+          "match": {
+            "has": [
+              "PART_FUT"
+            ],
+            "final": [
+              "ADJ"
+            ]
+          }
+        },
+        {
+          "interpretation": "Adlaşmış gelecek içerik",
+          "requires": [
+            "icerik_isteyen_ad",
+            "iyelikli_yan_cumle",
+            "gelecek_sifat_fiili"
+          ],
+          "match": {
+            "has": [
+              "PART_FUT"
+            ],
+            "final": [
+              "NOUN"
+            ]
+          }
+        },
+        {
+          "interpretation": "Diğer sıfat-fiil",
+          "requires": [
+            "nitelik_ada_bagli",
+            "sifat_fiili_bagi"
+          ],
+          "match": {
+            "any": [
+              "PART_DIK",
+              "PART_AN",
+              "PART_MIS",
+              "PART_AOR"
+            ],
+            "final": [
+              "ADJ"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "K17",
+      "title": "Çatı ve eyleyen",
+      "question": "Ek, nesne ve eyleyen ilişkisinde neyi değiştiriyor?",
+      "principle": "Olayı başlatan, hareket eden ve etkilenen öğeleri belirle. Kök sınırı ile edilgenlik, dönüşlülük ve ettirgenlik yorumlarını ayrı kaydet.",
+      "abstain": "Yalnızca -n, -l veya -t görünümüne dayanma. Anlamsal çatı adaylarda bulunmuyorsa aynı parçalı başka çatıyı ödüllendirme.",
+      "contrast": "“Koltuğu kıpırdattı” ettirgen. “Kıpırdanmaksızın” için dönüşlü tercih ayrı kayıtta, mevcut P21 yolunda VOICE_PASS var.",
+      "anchors": [
+        "D592",
+        "D593",
+        "D691",
+        "D804",
+        "D1301",
+        "D1305"
+      ],
+      "branches": [
+        {
+          "interpretation": "Ettirgen",
+          "requires": [
+            "ettiren_katilimci",
+            "eylemi_yaptirma_veya_hareket_ettirme"
+          ],
+          "match": {
+            "has": [
+              "VOICE_CAUS"
+            ]
+          }
+        },
+        {
+          "interpretation": "Edilgen",
+          "requires": [
+            "edilgen_cerceve",
+            "etkilenen_one_cikiyor"
+          ],
+          "match": {
+            "has": [
+              "VOICE_PASS"
+            ]
+          }
+        },
+        {
+          "interpretation": "Dönüşlü",
+          "requires": [
+            "ozne_kendi_eyleminden_etkileniyor",
+            "donuslu_ek_siniri"
+          ],
+          "match": {
+            "has": [
+              "VOICE_REFL"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "K18",
+      "title": "Kapsam, eşgüdüm ve eksilti",
+      "question": "Hangi sözcükler aynı başı paylaşıyor?",
+      "principle": "Önce yan cümle, alıntı ve koordinasyon sınırlarını çiz. Yerel yüklemi, paylaşılan başı ve eksiltili öğeyi birbirinden ayır. Diğer kurallara bağ kısıtı ver.",
+      "abstain": "Birden çok makul baş varsa ilişkiyi açık bırak. Komşu sözcüğün kaynak ya da seçilmiş altın etiketini kullanma.",
+      "contrast": "“Hiç hareketsiz ve öyle korkutucu biçimde” iki derece öbeği içeriyor. “Yüklemeden veya … açmadan önce” ortak bir zaman sözü alabilir.",
+      "anchors": [
+        "D13",
+        "D527",
+        "D702",
+        "D1001",
+        "D1083",
+        "D1295",
+        "D1303"
+      ],
+      "branches": [
+        {
+          "interpretation": "Yerel bağ",
+          "requires": [
+            "yan_cumle_siniri",
+            "yerel_bas_tek"
+          ],
+          "match": {}
+        },
+        {
+          "interpretation": "Paylaşılan baş",
+          "requires": [
+            "esgudum_siniri",
+            "ortak_bas_kaniti"
+          ],
+          "match": {}
+        },
+        {
+          "interpretation": "Dar kapsam",
+          "requires": [
+            "ilk_ogede_derece",
+            "ikinci_ogede_ayri_derece"
+          ],
+          "match": {}
+        }
+      ]
+    },
+    {
+      "id": "K19",
+      "title": "Kök ve üretken türetim",
+      "question": "Anlam aynı görünse de kök ve olay dizisi aynı mı?",
+      "principle": "Sözlük tabanı ile üretken türetimi aynı dış çekim altında karşılaştır. Aile tanığı, yapım ekinin bağımsız kanıtı ve anlam devamlılığı birlikte değerlendirilmeli.",
+      "abstain": "Aynı son tür, aynı yazım veya tek kalan aday kök tercihini kanıtlamaz. Temsil farkını ayrıca kaydet.",
+      "contrast": "“Günlük” ve “Yöneticisi” ailelerinde hazır kök ve türetilmiş yol ayrımı var. “Tanımla + ma” ile “tanım + la + ma” da aynı işlevi karşılayabilir.",
+      "anchors": [
+        "D35",
+        "D95",
+        "D326",
+        "D650",
+        "D1277",
+        "D1288",
+        "D1314"
+      ],
+      "branches": [
+        {
+          "interpretation": "Fiilden kişi veya araç adı",
+          "requires": [
+            "eyleyici_veya_arac_adi",
+            "fiilden_turetim_kaniti"
+          ],
+          "match": {
+            "root": [
+              "VERB"
+            ],
+            "has": [
+              "V_AGENT"
+            ]
+          }
+        },
+        {
+          "interpretation": "Addan fiil ve adlaşma",
+          "requires": [
+            "addan_fiil_kaniti",
+            "islem_adi_bagi"
+          ],
+          "match": {
+            "root": [
+              "NOUN"
+            ],
+            "seq": [
+              "MAKE",
+              "VN_MA"
+            ]
+          }
+        },
+        {
+          "interpretation": "Doğrudan fiilden adlaşma",
+          "requires": [
+            "dogrudan_fiil_tabani_kaniti",
+            "islem_adi_bagi"
+          ],
+          "match": {
+            "root": [
+              "VERB"
+            ],
+            "has": [
+              "VN_MA"
+            ],
+            "none": [
+              "MAKE"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "G01",
+      "title": "Ham sınır ve yazım",
+      "question": "Okumak için metni değiştirmek gerekiyor mu?",
+      "principle": "Özgün aralığı ve yazımı sakla. Düzeltmeyi konuma özgü ayrı bir varsayım olarak tut.",
+      "abstain": "Düzeltme gerektiren konumda özgün adaylara yeni yazımın anlamını yükleme.",
+      "contrast": "Üç adres yalnız yazım denetiminde. Başka bir “giderken” otomatik olarak dışarıda kalmaz.",
+      "anchors": [
+        "D61",
+        "D317",
+        "D710",
+        "D717",
+        "D1260"
+      ],
+      "branches": []
+    },
+    {
+      "id": "G02",
+      "title": "Aday kapsamı",
+      "question": "Doğru anlamı ve tam yolu taşıyabilecek aday var mı?",
+      "principle": "Boş aday listesini, yanlış kökü, eksik olay yolunu ve temsil alternatifini ayır. Eksik yol A3 başarısızlığı sayılmaz.",
+      "abstain": "Teknik aday var ama anlamı karşılamıyorsa çekimser kal. Aday ekleme.",
+      "contrast": "52 Yöneticisi konumu boş. İki Okuyucusu konumunda birer aday var. Kıpırdanmaksızın için çatı ayrımı ayrıca tutuluyor.",
+      "anchors": [
+        "D10",
+        "D278",
+        "D568",
+        "D1278",
+        "D1288",
+        "D1305"
+      ],
+      "branches": []
+    },
+    {
+      "id": "G03",
+      "title": "Temsil ve kaynak etiketi",
+      "question": "Kaynak, aday anahtarı ve fiziksel yol nerede ayrılıyor?",
+      "principle": "Başlangıç kökü ve türünü, sıralı olayları, bitiş türünü ve kimlikleri ayrı kaydet. Farkın ilk görüldüğü yeri raporla.",
+      "abstain": "Etiket eşlemesi kesin değilse eğitim hedefi üretme. Sözcük türlerini yalnız ID dizisinden çıkarsama.",
+      "contrast": "Hareketsiz sıfat ve zarf yollarında parça kimlikleri aynı. Tanımlama için iki yolun olayları farklı.",
+      "anchors": [
+        "D20",
+        "D69",
+        "D605",
+        "D1024",
+        "D1305",
+        "D1314"
+      ],
+      "branches": []
+    },
+    {
+      "id": "G04",
+      "title": "A3, A2 ve değerlendirme",
+      "question": "Aday, seçim ve kabul aynı aşamaya mı ait?",
+      "principle": "A3’ün önerdiği kanonik anahtar ile A2’nin yayımlama kararını ayır. Örtüşen kayıtları birleştir, belge ve veri bölümünü koru.",
+      "abstain": "Kayıtlı karar yoksa hata sayma. DEV, CALIB ve eski iç sonuçlardan bağımsız başarı çıkarma.",
+      "contrast": "Aynı sözcük grubunda adayın değişmesi, yayımlanan ID’nin değişmesiyle aynı olay olmayabilir.",
+      "anchors": [
+        "D03",
+        "D22",
+        "D27",
+        "D38",
+        "D49",
+        "D1188"
+      ],
+      "branches": []
+    },
+    {
+      "id": "G05",
+      "title": "Arşiv ve inceleme geçmişi",
+      "question": "Kart bir karar mı, yönlendirme mi?",
+      "principle": "Bir adresin önceki incelemelerini sakla. Geçmişteki sıradaki inceleme kartını güncel açık iş sayma.",
+      "abstain": "Kart başına oy verme. Aynı adresi çok sayıda kartta görünse de bir kez say.",
+      "contrast": "D1307’deki iki adres P415’te tamamlandı. 15 adresin ilerleme kartı yeni bir dil örneği üretmez.",
+      "anchors": [
+        "D519",
+        "D829",
+        "D1306",
+        "D1307",
+        "D1315"
+      ],
+      "branches": []
+    }
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "phase": "P305",
+  "archive_only": true,
+  "agent_draft": true,
+  "development_only": true,
+  "independent_human_review": false,
+  "production_changed": false,
+  "source_changes": 0,
+  "training_applied": false,
+  "a1_contract_id": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "prior_rows": 25013,
+  "combined": 25179,
+  "new_rows": 166,
+  "positions": 184,
+  "reused": [
+    "1.1.265/1",
+    "1.10.63/8",
+    "1.11.296/3",
+    "1.8.94/14",
+    "2.1.1698/3",
+    "2.1.1705/3",
+    "2.1.1709/3",
+    "2.1.1846/6",
+    "2.1.1932/23",
+    "2.1.1938/3",
+    "2.1.401/6",
+    "2.1.5172/7",
+    "2.1.5202/0",
+    "2.1.541/14",
+    "2.1.976/3",
+    "3.351.5/19",
+    "3.84.84/6",
+    "news_1415@178"
+  ],
+  "card_count": 219,
+  "cards": {
+    "D210": 6,
+    "D211": 18,
+    "D212": 12,
+    "D213": 21,
+    "D214": 12,
+    "D215": 50,
+    "D216": 37,
+    "D217": 6,
+    "D218": 35,
+    "D219": 9
+  },
+  "train": {
+    "tokens": 364498,
+    "targets": [
+      "1.8.94/14",
+      "2.1.541/14",
+      "2.1.1938/3",
+      "2.1.5172/7",
+      "2.1.5202/0",
+      "3.84.84/6"
+    ],
+    "combined": {
+      "positions": 6,
+      "sentence_ids": 6,
+      "texts": 6,
+      "documents": 3
+    },
+    "forms": {
+      "tanımlama": 5,
+      "Tanımlama": 1
+    },
+    "source": {
+      "tanımla+Verb+Neg+Imp+A2sg": 6
+    },
+    "actions": {
+      "review_change": 4,
+      "review_again": 2
+    },
+    "new_proposals": [
+      "1.8.94/14",
+      "2.1.5172/7",
+      "2.1.5202/0",
+      "3.84.84/6"
+    ],
+    "second_read": [
+      "2.1.541/14",
+      "2.1.1938/3"
+    ],
+    "proposed_reading": "[\"tanımla\",\"VERB\",[[\"VN_MA\",\"NOUN\"]],\"NOUN\"]",
+    "technical": [
+      "2.1.541/14",
+      "2.1.1938/3",
+      "2.1.5172/7",
+      "2.1.5202/0"
+    ],
+    "contexts": 56,
+    "all_inner_fit": true,
+    "p15_candidates": 2,
+    "p21_candidates": {
+      "tanımlama": 4,
+      "Tanımlama": 6
+    },
+    "observed_candidate_lists": 2
+  },
+  "comparisons": {
+    "train_total": 176,
+    "technical_end": {
+      "Inf2": 40,
+      "NegImp": 2,
+      "other": 8
+    },
+    "without_targets": {
+      "Inf2": 40,
+      "other": 8
+    },
+    "technical_neg_sg": [
+      "2.1.541/14",
+      "2.1.1938/3",
+      "2.1.5172/7",
+      "2.1.5202/0"
+    ],
+    "technical_neg_pl": [
+      "2.1.391/8",
+      "2.1.417/8",
+      "2.1.474/19",
+      "2.1.652/38",
+      "2.1.664/7",
+      "2.1.1321/4",
+      "2.1.1372/1",
+      "2.1.1417/12",
+      "2.1.1433/13",
+      "2.1.1508/14",
+      "2.1.1565/1",
+      "2.1.1565/6",
+      "2.1.1624/10",
+      "2.1.1760/22",
+      "2.1.2701/5",
+      "2.1.2734/6",
+      "2.1.2943/6",
+      "2.1.3673/15",
+      "2.1.3750/11",
+      "2.1.3988/8",
+      "2.1.4279/6",
+      "2.1.4692/6",
+      "2.1.4736/9",
+      "2.1.4916/6",
+      "2.1.5535/8",
+      "2.1.5706/3",
+      "2.1.5733/5",
+      "2.1.5741/4",
+      "2.1.5928/3"
+    ],
+    "variants": {
+      "tanımlamasıdır": 1,
+      "tanımlayın": 1,
+      "tanımlayarak": 2,
+      "tanımlamanıza": 2,
+      "tanımlamak": 17,
+      "tanımlamanız": 1,
+      "tanımlamalarına": 1,
+      "tanımlamalısınız": 3,
+      "Tanımla'yı": 2,
+      "tanımlamaya": 1,
+      "tanımlamasını": 2,
+      "tanımlamasına": 1,
+      "tanımlamanın": 1
+    },
+    "imperative_controls": [
+      "1.1.265/1",
+      "1.10.63/8",
+      "1.11.296/3"
+    ],
+    "separate_review": [
+      "1.10.63/8"
+    ]
+  },
+  "aligned": {
+    "targets": [],
+    "controls": {
+      "CALIB": 1,
+      "DEV": 6,
+      "INNER": 1
+    },
+    "same_source": [
+      "3.106.14/30",
+      "3.86.5/24",
+      "3.96.2/24",
+      "3.139.110/3",
+      "3.144.53/26",
+      "3.347.42/24"
+    ],
+    "different_source": [
+      "3.58.29/10",
+      "3.351.5/19"
+    ],
+    "live_example": "3.96.2/24",
+    "dev_accepted": true
+  },
+  "external": {
+    "domains": {
+      "BOUN": 1
+    },
+    "target": [
+      "news_1415@178"
+    ]
+  },
+  "next_scope": "P306 · Konuşma Tanıma içinde kesmeyle ayrılan yedi ek ve iki kesmeli Tanımla arayüz adı",
+  "next_train": [
+    "2.1.1209/1",
+    "2.1.3819/1",
+    "2.1.3827/1",
+    "2.1.3828/1",
+    "2.1.3830/1",
+    "2.1.3831/8",
+    "2.1.3833/5",
+    "2.1.4062/10",
+    "2.1.4064/17"
+  ],
+  "later_review": {
+    "person_cards": [
+      "D196",
+      "D198"
+    ]
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "phase": "P492",
+  "run": "20261220T210550402073Z",
+  "source_run": "20261220T205659777203Z",
+  "a1_contract_id": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "agent_draft": true,
+  "independent_evaluation": false,
+  "applied": false,
+  "training_applied": false,
+  "calibration_applied": false,
+  "production_changed": false,
+  "sealed_test_used": false,
+  "rerun": false,
+  "checks": 54,
+  "totals": {
+    "traces": 60,
+    "primary": {
+      "n": 7,
+      "exist": 6,
+      "arrive": 1,
+      "pending": 0,
+      "blocked": 0,
+      "additions": 0,
+      "different": 0,
+      "agree": 1,
+      "multiple": 6
+    },
+    "external": {
+      "n": 53,
+      "exist": 47,
+      "arrive": 1,
+      "pending": 5,
+      "blocked": 1,
+      "additions": 8,
+      "different": 0,
+      "agree": 5,
+      "multiple": 47
+    },
+    "combined": {
+      "n": 60,
+      "exist": 53,
+      "arrive": 2,
+      "pending": 5,
+      "blocked": 1,
+      "additions": 8,
+      "different": 0,
+      "agree": 6,
+      "multiple": 53
+    },
+    "focus": {
+      "n": 13,
+      "exist": 8,
+      "arrive": 0,
+      "pending": 5,
+      "blocked": 0,
+      "additions": 8,
+      "different": 0,
+      "agree": 0,
+      "multiple": 8
+    },
+    "preserved": {
+      "n": 47,
+      "exist": 45,
+      "arrive": 2,
+      "pending": 0,
+      "blocked": 1,
+      "additions": 0,
+      "different": 0,
+      "agree": 6,
+      "multiple": 45
+    },
+    "former": {
+      "n": 13,
+      "exist": 12,
+      "arrive": 0,
+      "pending": 1,
+      "blocked": 0,
+      "additions": 3,
+      "different": 0,
+      "agree": 0,
+      "multiple": 12
+    },
+    "groups": {
+      "yazım ve aday sınırı": {
+        "n": 4,
+        "exist": 0,
+        "arrive": 0,
+        "pending": 4,
+        "blocked": 0,
+        "additions": 0,
+        "different": 0,
+        "agree": 0,
+        "multiple": 0
+      },
+      "öbek ve zaman": {
+        "n": 3,
+        "exist": 2,
+        "arrive": 0,
+        "pending": 1,
+        "blocked": 0,
+        "additions": 2,
+        "different": 0,
+        "agree": 0,
+        "multiple": 2
+      },
+      "yönelmenin kapsamı": {
+        "n": 4,
+        "exist": 4,
+        "arrive": 0,
+        "pending": 0,
+        "blocked": 0,
+        "additions": 4,
+        "different": 0,
+        "agree": 0,
+        "multiple": 4
+      },
+      "ara cümle ve alıntı": {
+        "n": 2,
+        "exist": 2,
+        "arrive": 0,
+        "pending": 0,
+        "blocked": 0,
+        "additions": 2,
+        "different": 0,
+        "agree": 0,
+        "multiple": 2
+      }
+    },
+    "rules": {
+      "yönelme": {
+        "hits": 4,
+        "added": 4,
+        "only": 4,
+        "blocked": 0
+      },
+      "öbek": {
+        "hits": 2,
+        "added": 2,
+        "only": 2,
+        "blocked": 0
+      },
+      "ara yapı": {
+        "hits": 2,
+        "added": 2,
+        "only": 2,
+        "blocked": 0
+      },
+      "dayanak": {
+        "hits": 0,
+        "added": 0,
+        "only": 0,
+        "blocked": 0
+      }
+    },
+    "review": 1,
+    "released": 4,
+    "diagnostics": 5,
+    "warnings": 3,
+    "questions": 389,
+    "addresses": 365,
+    "protected": 351,
+    "unresolved": 6,
+    "multiple": 6,
+    "source_checks": 122,
+    "paired": 24,
+    "rivals": 7,
+    "extra": 66
+  },
+  "total": {
+    "questions": 389,
+    "by_status": {
+      "uyum": 383,
+      "erteleme": 3,
+      "uyuşmazlık": 3
+    },
+    "addresses": 365,
+    "by_text": 360,
+    "paths": {
+      "aday yok": 8,
+      "tercih mevcut": 349,
+      "tercih eksik": 7,
+      "tercih tanımsız": 6,
+      "yalnız bağ": 18,
+      "çatı eksik": 1
+    },
+    "target_multi": 6,
+    "one": 351,
+    "missing_anchor": 8,
+    "out_of_context": 0
+  },
+  "combined": 218,
+  "combined_addresses": 197,
+  "ken_pairs": 156,
+  "other_multiple": 11,
+  "separate_spelling": 3,
+  "separate_candidate_gap": 52,
+  "preserved": 47,
+  "individually_confirmed": 6,
+  "new": 8,
+  "open": 5,
+  "former_open": 1,
+  "nominal_paths": 53,
+  "adjective_paths": 53,
+  "verb_paths": 2,
+  "blocked_previous": [
+    "3.50.14/7"
+  ],
+  "next_phase": "P493"
+}

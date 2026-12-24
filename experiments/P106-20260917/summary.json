@@ -1,0 +1,250 @@
+{
+  "context_oracle": {
+    "status": "PASS",
+    "counts": {
+      "wire_documents": 2084,
+      "baseline_raws": 86,
+      "baseline_budgets": 288,
+      "baseline_candidates": 86,
+      "baseline_full_edge_audits": 32,
+      "oracle_raws": 86,
+      "oracle_budgets": 288,
+      "oracle_candidates": 86,
+      "oracle_full_edge_audits": 32,
+      "fast_raws": 86,
+      "fast_budgets": 288,
+      "fast_candidates": 86,
+      "fast_full_edge_audits": 32
+    },
+    "synthetic_checks": {
+      "value_and_json": 256,
+      "wire_roundtrip": 256,
+      "hash": 512,
+      "order": 256,
+      "dynamic_lifetime": 256
+    },
+    "corpus_checks": {
+      "contexts": 1357408,
+      "fields": 35292608,
+      "new_borrowed_keys": 35292608,
+      "new_owned_keys": 0,
+      "old_owned_keys": 35292608,
+      "new_key_capacity_sum": 0,
+      "old_key_capacity_sum": 561966912,
+      "new_outer_capacity_bytes_sum": 1976386048,
+      "old_outer_capacity_bytes_sum": 2432475136
+    },
+    "edges": [
+      {
+        "arm": "baseline",
+        "context_checks": null,
+        "work_sha256": "e8f6f9ac57e60b7fb5264ab6c8bf4512323b6ec4e3a989e030f6cb5faef4073b"
+      },
+      {
+        "arm": "oracle",
+        "context_checks": [
+          10967,
+          285142,
+          285142,
+          0,
+          285142,
+          0,
+          4540338,
+          15967952,
+          19652864
+        ],
+        "work_sha256": "e8f6f9ac57e60b7fb5264ab6c8bf4512323b6ec4e3a989e030f6cb5faef4073b"
+      },
+      {
+        "arm": "fast",
+        "context_checks": null,
+        "work_sha256": "e8f6f9ac57e60b7fb5264ab6c8bf4512323b6ec4e3a989e030f6cb5faef4073b"
+      }
+    ],
+    "elapsed_seconds": 81.71299160001217,
+    "fixture_sha256": "a45ab1a71e187282d54a2620add880412809e058cdf3d84ceb0675e08d4f011a",
+    "scope": "Every full context compared with byte-identical P103 rule_context module; dynamic/borrowed key ownership, content/Hash/Ord and wire/JSON/duplicate update/lifetime checks. Exact old P21 gold, candidate/work counters and IDs. Summed per-context key/vector capacities are diagnostic totals, not RSS or allocation counts. No oracle timing used in benchmarks."
+  },
+  "continuation_mode": "experiment_completion",
+  "stage": "P106",
+  "baseline_stage": "P103",
+  "status": "COMPLETE",
+  "engineering": "PASS",
+  "created_utc": "2026-09-17T01:13:31.332938+00:00",
+  "validation": {
+    "encode_only_wire_checks": 2084,
+    "encode_only_id_checks": 2084,
+    "exact_full_audits": 484,
+    "exact_physical_id_documents": 2084,
+    "exact_wire_documents": 2084,
+    "utf8_roundtrips": 2084,
+    "exact_unfuse_documents": 2084,
+    "full_smoke_analysis_checks": 48,
+    "extra_cache_audits": 56
+  },
+  "cache_validation": {
+    "exact_cross_context_audits": 444,
+    "clear_then_audit": 6,
+    "entry_limit_id_checks": 1100
+  },
+  "source_changes": [
+    "lib.rs",
+    "projection.rs",
+    "rule_context.rs",
+    "rule_transition.rs",
+    "rule_values.rs",
+    "search_state.rs"
+  ],
+  "benchmark": {
+    "baseline": {
+      "early_warm_total_seconds": 0.047822499996982515,
+      "steady_warm_total_seconds": 0.04660010001680348,
+      "steady_encoding_seconds": 0.035949449986219406,
+      "first_encoding_seconds": 1.237113000039244,
+      "first_with_load_seconds": 1.681693099992117,
+      "native_rss_mib": 39.42578125,
+      "native_private_commit_mib": 11.07421875,
+      "host_rss_mib": 34.2265625,
+      "host_private_commit_mib": 56.310546875,
+      "early_samples": 9,
+      "steady_samples": 18,
+      "processes": 3,
+      "positions": 755,
+      "wire_bytes": 3850,
+      "steady_range_seconds": [
+        0.04602909999084659,
+        0.04761549999238923
+      ],
+      "final_cache": {
+        "entries": 382,
+        "hits": 10517,
+        "misses": 382,
+        "payload_bytes": 2023097,
+        "payload_limit": 4194304,
+        "prepared_entries": 382,
+        "prepared_hits": 10517,
+        "prepared_misses": 382,
+        "prepared_payload_bytes": 858250,
+        "serialized_bytes": 1140790
+      }
+    },
+    "fast": {
+      "early_warm_total_seconds": 0.046696499979589134,
+      "steady_warm_total_seconds": 0.04633614998601843,
+      "steady_encoding_seconds": 0.03571429995645303,
+      "first_encoding_seconds": 1.1997872999927495,
+      "first_with_load_seconds": 1.6397024000179954,
+      "native_rss_mib": 39.34375,
+      "native_private_commit_mib": 10.9296875,
+      "host_rss_mib": 34.267578125,
+      "host_private_commit_mib": 56.568359375,
+      "early_samples": 9,
+      "steady_samples": 18,
+      "processes": 3,
+      "positions": 755,
+      "wire_bytes": 3850,
+      "steady_range_seconds": [
+        0.045494800026062876,
+        0.047518700012005866
+      ],
+      "final_cache": {
+        "entries": 382,
+        "hits": 10517,
+        "misses": 382,
+        "payload_bytes": 2023097,
+        "payload_limit": 4194304,
+        "prepared_entries": 382,
+        "prepared_hits": 10517,
+        "prepared_misses": 382,
+        "prepared_payload_bytes": 858250,
+        "serialized_bytes": 1140790
+      }
+    },
+    "bpe": {
+      "early_warm_total_seconds": 0.008134800009429455,
+      "steady_warm_total_seconds": 0.008223400000133552,
+      "steady_encoding_seconds": 0.002356749973841943,
+      "first_encoding_seconds": 0.003963700029999018,
+      "first_with_load_seconds": 0.1408668999793008,
+      "native_rss_mib": null,
+      "native_private_commit_mib": null,
+      "host_rss_mib": 40.76171875,
+      "host_private_commit_mib": 61.40234375,
+      "early_samples": 9,
+      "steady_samples": 18,
+      "processes": 3,
+      "positions": 798,
+      "wire_bytes": 3192,
+      "steady_range_seconds": [
+        0.0077874999842606485,
+        0.00855619998765178
+      ],
+      "final_cache": null
+    }
+  },
+  "panel": {
+    "baseline": {
+      "first_seconds": 10.391201199992793,
+      "repeat_seconds": 10.282189999998081,
+      "rss_mib": 76.9921875,
+      "private_commit_mib": 17.90625,
+      "repeat_cache_misses": 5665,
+      "repeat_cache_hits": 2761,
+      "positions": 15940,
+      "wire_bytes": 77913,
+      "final_cache": {
+        "entries": 604,
+        "hits": 5483,
+        "misses": 11369,
+        "payload_bytes": 4137293,
+        "payload_limit": 4194304,
+        "prepared_entries": 604,
+        "prepared_hits": 5483,
+        "prepared_misses": 11369,
+        "prepared_payload_bytes": 1798119,
+        "serialized_bytes": 2300345
+      }
+    },
+    "fast": {
+      "first_seconds": 9.561638999992283,
+      "repeat_seconds": 9.44271469998057,
+      "rss_mib": 77.98828125,
+      "private_commit_mib": 19.04296875,
+      "repeat_cache_misses": 5665,
+      "repeat_cache_hits": 2761,
+      "positions": 15940,
+      "wire_bytes": 77913,
+      "final_cache": {
+        "entries": 604,
+        "hits": 5483,
+        "misses": 11369,
+        "payload_bytes": 4137293,
+        "payload_limit": 4194304,
+        "prepared_entries": 604,
+        "prepared_hits": 5483,
+        "prepared_misses": 11369,
+        "prepared_payload_bytes": 1798119,
+        "serialized_bytes": 2300345
+      }
+    }
+  },
+  "steady_speedup_vs_baseline": 1.005696416963099,
+  "panel_repeat_speedup_vs_baseline": 1.088901902333154,
+  "steady_time_ratio_vs_bpe": 5.6346705724233175,
+  "public_default_changed": false,
+  "all_f32_arithmetic_unchanged": true,
+  "rule_data_and_value_semantics_unchanged": true,
+  "ranker_gate_runtime_numeric_source_unchanged": true,
+  "borrowed_static_context_keys": true,
+  "full_context_values_and_order_exact": true,
+  "raw_search_work_counters_exact": true,
+  "json_source_unchanged": true,
+  "allocation_capacities_may_change": true,
+  "bpe_overall_superiority_demonstrated": false,
+  "new_independent_accuracy_claim": false,
+  "closed_test_used": false,
+  "next_hypothesis": "Assess P106 static context keys and direct initialization against P103 on cold/warm/panel/memory, not only allocation totals. Keep only measured useful changes, with P103 fallback. P105 identified context construction and transitions as substantial costs; if context remains dominant, inspect repeated phonetic normalization inside the same context without changing Unicode behavior. Preserve every field/candidate/score/ID/f32 and closed TEST; independent overall BPE superiority unproven. Continue through completion controller.",
+  "candidate_cache_statistics_equal": true,
+  "cache_comparisons": 69,
+  "diagnostic_basis": "P105"
+}

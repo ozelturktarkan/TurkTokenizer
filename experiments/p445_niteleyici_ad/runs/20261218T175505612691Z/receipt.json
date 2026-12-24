@@ -1,0 +1,212 @@
+{
+  "phase": "P445",
+  "preparation": "3f85bb3967e33a7591fc0de60390c59662e12a5bc4e5b184f50eff83a00ad57d",
+  "a1_contract_id": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "split": "Ana TRAIN · P348, P361, P362 ve ayrı tasarımlar · geliştirme",
+  "agent_draft": true,
+  "sealed_test_used": false,
+  "applied": false,
+  "production_changed": false,
+  "training_applied": false,
+  "calibration_applied": false,
+  "source_run": "20261218T173212437616Z",
+  "split_counts": {
+    "all": 16,
+    "groups": {
+      "train": {
+        "near": {
+          "n": 10,
+          "positive": 7,
+          "negative": 3,
+          "target_missing": 0,
+          "detected": 10,
+          "position": 4,
+          "correct": 4,
+          "extra": 2,
+          "no_link": 2,
+          "false_link": 1,
+          "negative_preserved": 2,
+          "limited_negative": 1,
+          "lost": 1,
+          "unique": 3,
+          "source_count": 10,
+          "source_kept": 7,
+          "branches": {
+            "K15.3": 3,
+            "K16.2": 3
+          }
+        },
+        "phrase": {
+          "n": 10,
+          "positive": 7,
+          "negative": 3,
+          "target_missing": 0,
+          "detected": 10,
+          "position": 7,
+          "correct": 7,
+          "extra": 1,
+          "no_link": 0,
+          "false_link": 1,
+          "negative_preserved": 2,
+          "limited_negative": 1,
+          "lost": 1,
+          "unique": 4,
+          "source_count": 10,
+          "source_kept": 6,
+          "branches": {
+            "K15.3": 4,
+            "K16.2": 4
+          }
+        },
+        "strict": {
+          "n": 10,
+          "positive": 7,
+          "negative": 3,
+          "target_missing": 0,
+          "detected": 10,
+          "position": 3,
+          "correct": 3,
+          "extra": 0,
+          "no_link": 4,
+          "false_link": 0,
+          "negative_preserved": 3,
+          "limited_negative": 1,
+          "lost": 0,
+          "unique": 0,
+          "source_count": 10,
+          "source_kept": 10,
+          "branches": {
+            "K15.3": 3,
+            "K16.2": 0
+          }
+        },
+        "joint": {
+          "n": 10,
+          "positive": 7,
+          "negative": 3,
+          "target_missing": 0,
+          "detected": 10,
+          "position": 7,
+          "correct": 7,
+          "extra": 0,
+          "no_link": 0,
+          "false_link": 0,
+          "negative_preserved": 3,
+          "limited_negative": 1,
+          "lost": 0,
+          "unique": 4,
+          "source_count": 10,
+          "source_kept": 6,
+          "branches": {
+            "K15.3": 3,
+            "K16.2": 4
+          }
+        }
+      },
+      "design": {
+        "near": {
+          "n": 6,
+          "positive": 3,
+          "negative": 3,
+          "target_missing": 0,
+          "detected": 6,
+          "position": 1,
+          "correct": 1,
+          "extra": 0,
+          "no_link": 2,
+          "false_link": 0,
+          "negative_preserved": 3,
+          "limited_negative": 0,
+          "lost": 0,
+          "unique": 1,
+          "source_count": 0,
+          "source_kept": 0,
+          "branches": {
+            "K15.3": 0,
+            "K16.2": 1
+          }
+        },
+        "phrase": {
+          "n": 6,
+          "positive": 3,
+          "negative": 3,
+          "target_missing": 0,
+          "detected": 6,
+          "position": 3,
+          "correct": 3,
+          "extra": 0,
+          "no_link": 0,
+          "false_link": 0,
+          "negative_preserved": 3,
+          "limited_negative": 0,
+          "lost": 0,
+          "unique": 3,
+          "source_count": 0,
+          "source_kept": 0,
+          "branches": {
+            "K15.3": 1,
+            "K16.2": 2
+          }
+        },
+        "strict": {
+          "n": 6,
+          "positive": 3,
+          "negative": 3,
+          "target_missing": 0,
+          "detected": 6,
+          "position": 1,
+          "correct": 1,
+          "extra": 0,
+          "no_link": 2,
+          "false_link": 0,
+          "negative_preserved": 3,
+          "limited_negative": 0,
+          "lost": 0,
+          "unique": 1,
+          "source_count": 0,
+          "source_kept": 0,
+          "branches": {
+            "K15.3": 1,
+            "K16.2": 0
+          }
+        },
+        "joint": {
+          "n": 6,
+          "positive": 3,
+          "negative": 3,
+          "target_missing": 0,
+          "detected": 6,
+          "position": 3,
+          "correct": 3,
+          "extra": 0,
+          "no_link": 0,
+          "false_link": 0,
+          "negative_preserved": 3,
+          "limited_negative": 0,
+          "lost": 0,
+          "unique": 3,
+          "source_count": 0,
+          "source_kept": 0,
+          "branches": {
+            "K15.3": 1,
+            "K16.2": 2
+          }
+        }
+      }
+    },
+    "controls": {
+      "n": 6,
+      "kept": 6
+    }
+  },
+  "finished_utc": "2026-12-18T17:55:16.760394+00:00",
+  "checks": 24,
+  "outputs": {
+    "izler.jsonl": "a8d85e4244377a074610e876b2a1fb4bd3f1f2cde7c9e47115725bbac416fc25",
+    "inceleme.tsv": "f157f2ea601a8fda58706b61581fee16a180c9fde3610cd78d3acf54a0a7c752",
+    "karsilastirma.json": "0bd307eee67670e011b4e226c51568f78abea932420841757a4199634510c7b5",
+    "kontroller.json": "4f5ec0a192a22781cfe7547b01af4d55be7fd34f4acfefab37d2d9fdd8429277",
+    "result.json": "a11355e6d790f38415d623ee7bd1eea4aa0566992c94e1ce53636fc569893193",
+    "SONUC.md": "4555dde4a2d3f5cb7367e38d5f310f3c450495e8b47c811f99fe141c65a3f2aa"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "phase": "P545",
+  "reference_run": "20261223T030121696546Z",
+  "a1_contract_id": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "panels": {
+    "DEV": {
+      "new_match": 388,
+      "new_mismatch": 24,
+      "sentences": 332,
+      "documents": 35,
+      "n": 412
+    },
+    "P225": {
+      "new_match": 96,
+      "new_mismatch": 7,
+      "sentences": 90,
+      "documents": 90,
+      "n": 103
+    }
+  },
+  "models": {
+    "a1": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+    "a3": "P181C:P21:66f32acc629b41b43dbc90b20c92fa09c587fcff06f368c90c9bbebe6173112b:90af1a6da18ec6e570263106f5c5e0d17b7d6bbbd2474511266991d1c76f71c6:294cac0e56c43242fbd0f9faf446f0a87a74d5300ac05a12d2fe540cd6649e81:0fbc653fe42f2689968f9694a69ed149caca489f18bd375d2351c61f749b9ae8:ce380cab054137985c3ec75ba67c2cf0d253d1c162379ee057ce1c12ec7d79b8:540ec3b4348f9fceaeb3e1f7f738ac2974da6d9527da5f017edefa4b77427f41:isaret",
+    "a2": "P185:68e221038b5d1375b4b2670d79c2df849fe80a632a2a53e0f7685546869f76ea:P184:09fcd83d85a181643c27c6c306255d66dd1e88560d93d842b28789e6a20490ee"
+  },
+  "historical_dev": {
+    "present": 12,
+    "absent": 12
+  },
+  "p21": "turktokenizer.load_selected",
+  "p185": "experiments.p185_plural_owner.model.tokenizer",
+  "development_only": true,
+  "selection": "P21_BPE_to_P185_MORPH",
+  "controls": 484,
+  "targets": 31,
+  "training": false,
+  "calibration": false,
+  "threshold_search": false,
+  "production": false,
+  "sealed_test": false
+}

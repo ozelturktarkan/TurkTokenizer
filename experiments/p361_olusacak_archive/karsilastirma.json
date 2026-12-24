@@ -1,0 +1,4726 @@
+{
+  "phase": "P361",
+  "archive_only": true,
+  "agent_draft": true,
+  "development_only": true,
+  "independent_human_review": false,
+  "production_changed": false,
+  "source_changes": 0,
+  "training_applied": false,
+  "a1_contract_id": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "groups": {
+    "olusacak": [
+      "3.268.56/22",
+      "3.317.20/15",
+      "3.336.10/23",
+      "3.337.45/5",
+      "3.368.43/1"
+    ],
+    "artacak": [
+      "3.171.11/7",
+      "3.337.45/9",
+      "3.354.16/1"
+    ],
+    "ve": [
+      "1.5.388/10",
+      "2.1.905/7",
+      "2.1.2049/5",
+      "2.1.3287/0",
+      "2.1.4589/6",
+      "2.1.5888/9",
+      "3.23.1/14",
+      "3.117.30/5",
+      "3.184.12/22",
+      "3.219.13/2",
+      "3.267.14/4",
+      "3.268.56/22",
+      "3.337.25/13"
+    ],
+    "paren": [
+      "3.105.29/2",
+      "3.317.20/12",
+      "3.317.20/15",
+      "3.324.8/31"
+    ],
+    "double": [
+      "1.1.131/3",
+      "1.1.131/7",
+      "2.1.773/2",
+      "2.1.773/4",
+      "2.1.1495/22",
+      "2.1.1495/24",
+      "2.1.1665/0",
+      "2.1.1665/2",
+      "2.1.4024/20",
+      "2.1.4024/23",
+      "2.1.4366/0",
+      "2.1.4366/2",
+      "2.1.6730/3",
+      "2.1.6730/5",
+      "2.1.6730/9",
+      "2.1.6730/12",
+      "2.1.6749/9",
+      "2.1.6749/11",
+      "3.32.4/10",
+      "3.32.4/14",
+      "3.180.8/12",
+      "3.180.8/16",
+      "3.210.30/9",
+      "3.210.30/12",
+      "3.290.1/16",
+      "3.290.1/20",
+      "3.317.20/12",
+      "3.317.20/15",
+      "3.338.5/11",
+      "3.338.5/14"
+    ],
+    "amount": [
+      "3.5.115/0",
+      "3.42.22/5",
+      "3.186.1/5",
+      "3.187.47/8",
+      "3.271.34/1",
+      "3.278.14/15",
+      "3.283.26/15",
+      "3.314.35/5",
+      "3.324.7/23",
+      "3.326.1/20",
+      "3.326.1/33",
+      "3.336.10/23"
+    ],
+    "bir": [
+      "1.7.81/0",
+      "1.10.4/4"
+    ],
+    "olus_an": [
+      "1.17.308/16",
+      "2.1.55/12",
+      "2.1.57/6",
+      "2.1.483/9",
+      "2.1.1834/6",
+      "2.1.1839/9",
+      "2.1.1971/14",
+      "2.1.2933/9",
+      "2.1.3252/9",
+      "2.1.3253/4",
+      "2.1.3801/16",
+      "2.1.3801/26",
+      "2.1.3863/6",
+      "2.1.5093/10",
+      "2.1.5963/5",
+      "2.1.6101/10",
+      "2.1.6105/12",
+      "2.1.6115/9",
+      "3.16.39/7",
+      "3.17.51/13",
+      "3.62.70/5",
+      "3.70.7/6",
+      "3.74.2/10",
+      "3.74.4/7",
+      "3.75.10/27",
+      "3.113.46/6",
+      "3.117.15/0",
+      "3.153.59/7",
+      "3.163.54/3",
+      "3.171.45/14",
+      "3.186.31/10",
+      "3.189.30/3",
+      "3.193.66/5",
+      "3.199.35/9",
+      "3.199.50/13",
+      "3.279.18/20",
+      "3.303.7/16",
+      "3.312.5/20",
+      "3.326.2/21",
+      "3.334.2/3",
+      "3.334.6/4",
+      "3.352.24/15"
+    ],
+    "olus_cop": [
+      "2.1.5507/19"
+    ],
+    "initial": [
+      "3.368.43/1"
+    ],
+    "right_boundary": [
+      "3.40.1/14",
+      "3.171.11/7",
+      "3.300.23/3",
+      "3.314.47/24",
+      "3.316.14/7",
+      "3.334.3/12"
+    ]
+  },
+  "criteria": {
+    "olusacak": "Türkçe küçük harfle tam oluşacak",
+    "artacak": "Türkçe küçük harfle tam artacak",
+    "ve": "Odak + kaynağında Noun bulunan sözcük + ve",
+    "paren": "Odaktan hemen önce açılış veya hemen sonra açılış ya da kapanış parantezi",
+    "double": "En çok dört sözcük dizini uzaklıkta iki odak, arada “ve” ya da “veya” bağlacı",
+    "amount": "Odaktan sonra toplam ya da kaynakta sayı. Yaklaşık, toplam, en veya tam arkasından gelen sayılar da dahil.",
+    "bir": "Yapılacak veya oluşacak odağından sonra bir ve kaynakta Noun taşıyan sözcük",
+    "olus_an": "Türkçe küçük harfle tam oluşan",
+    "olus_cop": "Türkçe küçük harfle tam oluşacaktır",
+    "initial": "İkinci sözcükte odak. Öncesinin kaynak sonu Adverb ve sonrasının kaynağında Noun var.",
+    "right_boundary": "Odak + soru parçacığı + soru işareti"
+  },
+  "previous_target": "3.337.45/5",
+  "comparison_only": [
+    "3.337.45/5",
+    "3.171.11/7",
+    "3.337.45/9",
+    "3.354.16/1",
+    "3.268.56/14",
+    "3.268.56/15",
+    "3.268.56/16",
+    "3.268.56/17",
+    "3.268.56/19",
+    "3.268.56/20",
+    "3.268.56/23",
+    "3.268.56/24",
+    "3.268.56/25",
+    "3.268.56/26",
+    "3.268.56/27",
+    "3.268.56/28",
+    "3.317.20/12",
+    "3.317.20/14",
+    "3.317.20/17",
+    "3.317.20/18",
+    "3.317.20/20",
+    "3.317.20/21",
+    "3.317.20/22",
+    "3.317.20/23",
+    "3.317.20/24",
+    "3.336.10/20",
+    "3.336.10/21",
+    "3.336.10/22",
+    "3.336.10/24",
+    "3.336.10/25",
+    "3.336.10/26",
+    "3.336.10/27",
+    "3.336.10/28",
+    "3.336.10/29",
+    "3.336.10/30",
+    "3.336.10/31",
+    "3.368.43/0",
+    "3.368.43/2",
+    "3.368.43/3",
+    "3.368.43/4",
+    "3.368.43/5",
+    "3.368.43/6",
+    "1.5.388/10",
+    "2.1.905/7",
+    "2.1.2049/5",
+    "2.1.3287/0",
+    "2.1.4589/6",
+    "2.1.5888/9",
+    "3.23.1/14",
+    "3.117.30/5",
+    "3.184.12/22",
+    "3.219.13/2",
+    "3.267.14/4",
+    "3.337.25/13",
+    "3.105.29/2",
+    "3.324.8/31",
+    "1.1.131/3",
+    "1.1.131/7",
+    "2.1.773/2",
+    "2.1.773/4",
+    "2.1.1495/22",
+    "2.1.1495/24",
+    "2.1.1665/0",
+    "2.1.1665/2",
+    "2.1.4024/20",
+    "2.1.4024/23",
+    "2.1.4366/0",
+    "2.1.4366/2",
+    "2.1.6730/3",
+    "2.1.6730/5",
+    "2.1.6730/9",
+    "2.1.6730/12",
+    "2.1.6749/9",
+    "2.1.6749/11",
+    "3.32.4/10",
+    "3.32.4/14",
+    "3.180.8/12",
+    "3.180.8/16",
+    "3.210.30/9",
+    "3.210.30/12",
+    "3.290.1/16",
+    "3.290.1/20",
+    "3.338.5/11",
+    "3.338.5/14",
+    "1.7.81/0",
+    "1.10.4/4",
+    "3.5.115/0",
+    "3.42.22/5",
+    "3.186.1/5",
+    "3.187.47/8",
+    "3.271.34/1",
+    "3.278.14/15",
+    "3.283.26/15",
+    "3.314.35/5",
+    "3.324.7/23",
+    "3.326.1/20",
+    "3.326.1/33",
+    "3.40.1/14",
+    "3.300.23/3",
+    "3.314.47/24",
+    "3.316.14/7",
+    "3.334.3/12",
+    "1.17.308/16",
+    "2.1.55/12",
+    "2.1.57/6",
+    "2.1.483/9",
+    "2.1.1834/6",
+    "2.1.1839/9",
+    "2.1.1971/14",
+    "2.1.2933/9",
+    "2.1.3252/9",
+    "2.1.3253/4",
+    "2.1.3801/16",
+    "2.1.3801/26",
+    "2.1.3863/6",
+    "2.1.5093/10",
+    "2.1.5963/5",
+    "2.1.6101/10",
+    "2.1.6105/12",
+    "2.1.6115/9",
+    "3.16.39/7",
+    "3.17.51/13",
+    "3.62.70/5",
+    "3.70.7/6",
+    "3.74.2/10",
+    "3.74.4/7",
+    "3.75.10/27",
+    "3.113.46/6",
+    "3.117.15/0",
+    "3.153.59/7",
+    "3.163.54/3",
+    "3.171.45/14",
+    "3.186.31/10",
+    "3.189.30/3",
+    "3.193.66/5",
+    "3.199.35/9",
+    "3.199.50/13",
+    "3.279.18/20",
+    "3.303.7/16",
+    "3.312.5/20",
+    "3.326.2/21",
+    "3.334.2/3",
+    "3.334.6/4",
+    "3.352.24/15",
+    "2.1.5507/19",
+    "3.337.45/6",
+    "3.337.45/7"
+  ],
+  "rows": [
+    {
+      "position": "3.268.56/22",
+      "raw": "oluşacak",
+      "groups": [
+        "olusacak",
+        "ve"
+      ],
+      "excerpt": "sektör genişlesin , oluşacak ciro ve kardan",
+      "p15": "oluş+Verb+Pos+Fut+A3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "oluşacak",
+        "key": "[\"oluş\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          38698,
+          224206,
+          223729
+        ],
+        "surfaces": [
+          "oluş",
+          "acak",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"oluş\",\"VERB\",[[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"oluş\",\"VERB\",[[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"oluş\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": true
+    },
+    {
+      "position": "3.317.20/15",
+      "raw": "oluşacak",
+      "groups": [
+        "olusacak",
+        "paren",
+        "double"
+      ],
+      "excerpt": "yapılacak ( veya oluşacak ) bir devalüasyon",
+      "p15": "oluş+Verb+Pos+Fut+A3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "oluşacak",
+        "key": "[\"oluş\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          38698,
+          224206,
+          223729
+        ],
+        "surfaces": [
+          "oluş",
+          "acak",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"oluş\",\"VERB\",[[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"oluş\",\"VERB\",[[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"oluş\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": true
+    },
+    {
+      "position": "3.336.10/23",
+      "raw": "oluşacak",
+      "groups": [
+        "olusacak",
+        "amount"
+      ],
+      "excerpt": "fatura ile birlikte oluşacak toplam 168 milyon",
+      "p15": "oluş+Verb+Pos+Fut+A3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "oluşacak",
+        "key": "[\"oluş\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          38698,
+          224206,
+          223729
+        ],
+        "surfaces": [
+          "oluş",
+          "acak",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"oluş\",\"VERB\",[[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"oluş\",\"VERB\",[[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"oluş\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": true
+    },
+    {
+      "position": "3.368.43/1",
+      "raw": "oluşacak",
+      "groups": [
+        "olusacak",
+        "initial"
+      ],
+      "excerpt": "Böylece oluşacak buhar ekmeğin pişerken",
+      "p15": "oluş+Verb+Pos+Fut+A3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "oluşacak",
+        "key": "[\"oluş\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          38698,
+          224206,
+          223729
+        ],
+        "surfaces": [
+          "oluş",
+          "acak",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"oluş\",\"VERB\",[[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"oluş\",\"VERB\",[[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"oluş\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": true
+    },
+    {
+      "position": "3.337.45/5",
+      "raw": "oluşacak",
+      "groups": [
+        "olusacak"
+      ],
+      "excerpt": ", kar yüzünden oluşacak ekonomik kayıplarımız giderek",
+      "p15": "oluş+Verb+Pos+Fut+A3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "oluşacak",
+        "key": "[\"oluş\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          38698,
+          224206,
+          223729
+        ],
+        "surfaces": [
+          "oluş",
+          "acak",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"oluş\",\"VERB\",[[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"oluş\",\"VERB\",[[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"oluş\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.171.11/7",
+      "raw": "artacak",
+      "groups": [
+        "artacak",
+        "right_boundary"
+      ],
+      "excerpt": "girince Metro'da fiyatlar artacak mı ?",
+      "p15": "art+Verb+Pos+Fut+A3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "artacak",
+        "key": "[\"art\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          26456,
+          224206,
+          223729
+        ],
+        "surfaces": [
+          "art",
+          "acak",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"art\",\"VERB\",[[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"art\",\"VERB\",[[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"art\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.337.45/9",
+      "raw": "artacak",
+      "groups": [
+        "artacak"
+      ],
+      "excerpt": "ekonomik kayıplarımız giderek artacak gibi görünmektedir .",
+      "p15": "art+Verb+Pos+Fut+A3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "artacak",
+        "key": "[\"art\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          26456,
+          224206,
+          223729
+        ],
+        "surfaces": [
+          "art",
+          "acak",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"art\",\"VERB\",[[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"art\",\"VERB\",[[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"art\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.354.16/1",
+      "raw": "ARTACAK",
+      "groups": [
+        "artacak"
+      ],
+      "excerpt": "GÜCÜMÜZ ARTACAK Honda Genel Müdür",
+      "p15": "art+Verb+Pos+Fut+A3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "ARTACAK",
+        "key": "[\"art\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          26454,
+          224204,
+          223729
+        ],
+        "surfaces": [
+          "ART",
+          "ACAK",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"art\",\"VERB\",[[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"art\",\"VERB\",[[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"art\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.268.56/14",
+      "raw": "açacak",
+      "groups": [],
+      "excerpt": "bu sektörün önünü açacak uzlaşmacı tavrı sürdürün",
+      "p15": "aç+Verb+Pos+Fut+A3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "açacak",
+        "key": "[\"aç\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          41233,
+          224206,
+          223729
+        ],
+        "surfaces": [
+          "aç",
+          "acak",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"aç\",\"VERB\",[[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"aç\",\"VERB\",[[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"aç\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"açacak\",\"NOUN\",[],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.268.56/15",
+      "raw": "uzlaşmacı",
+      "groups": [],
+      "excerpt": "sektörün önünü açacak uzlaşmacı tavrı sürdürün ,",
+      "p15": "uzlaş+Verb+Pos^DB+Noun+Inf2+A3sg+Pnon+Nom^DB+Noun+Agt+A3sg+Pnon+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "uzlaşmacı",
+        "key": "[\"uzlaş\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"N_AGENT\",\"NOUN\"]],\"NOUN\"]",
+        "ids": [
+          66729,
+          223150,
+          223608
+        ],
+        "surfaces": [
+          "uzlaş",
+          "ma",
+          "cı"
+        ]
+      },
+      "candidate_keys": [
+        "[\"uz\",\"ADJ\",[[\"A_BECOME\",\"VERB\"],[\"VN_MA\",\"NOUN\"],[\"N_AGENT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"uzlaş\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"N_AGENT\",\"NOUN\"]],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.268.56/16",
+      "raw": "tavrı",
+      "groups": [],
+      "excerpt": "önünü açacak uzlaşmacı tavrı sürdürün , sektör",
+      "p15": "tavır+Noun+A3sg+P3sg+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "tavrı",
+        "key": "[\"tavır\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          59855,
+          224054
+        ],
+        "surfaces": [
+          "tavr",
+          "ı"
+        ]
+      },
+      "candidate_keys": [
+        "[\"tavır\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"tavır\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.268.56/17",
+      "raw": "sürdürün",
+      "groups": [],
+      "excerpt": "açacak uzlaşmacı tavrı sürdürün , sektör genişlesin",
+      "p15": "sür+Verb^DB+Verb+Caus+Pos+Imp+A2pl",
+      "origin": "metadata",
+      "source_path": {
+        "word": "sürdürün",
+        "key": "[\"sür\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_IMP\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+        "ids": [
+          55542,
+          223027,
+          224146,
+          223853
+        ],
+        "surfaces": [
+          "sür",
+          "dür",
+          "",
+          "ün"
+        ]
+      },
+      "candidate_keys": [
+        "[\"sür\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_IMP\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+        "[\"sürdür\",\"VERB\",[[\"TAM_IMP\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.268.56/19",
+      "raw": "sektör",
+      "groups": [],
+      "excerpt": "tavrı sürdürün , sektör genişlesin , oluşacak",
+      "p15": "sektör+Noun+A3sg+Pnon+Nom",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "sektör",
+        "key": "[\"sektör\",\"NOUN\",[],\"NOUN\"]",
+        "ids": [
+          50257
+        ],
+        "surfaces": [
+          "sektör"
+        ]
+      },
+      "candidate_keys": [
+        "[\"sektör\",\"NOUN\",[],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.268.56/20",
+      "raw": "genişlesin",
+      "groups": [],
+      "excerpt": "sürdürün , sektör genişlesin , oluşacak ciro",
+      "p15": "geniş+Adj^DB+Noun+Zero+A3sg+Pnon+Ins^DB+Verb+Zero+Pres+A2sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "genişlesin",
+        "key": "[\"geniş\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_INS\",\"-\"],[\"COP_PRESENT\",\"VERB\"],[\"AGR_2_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          217053,
+          223978,
+          222856,
+          223756
+        ],
+        "surfaces": [
+          "geniş",
+          "le",
+          "",
+          "sin"
+        ]
+      },
+      "candidate_keys": [
+        "[\"geniş\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"TAM_IMP\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"geniş\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_INS\",\"-\"],[\"COP_PRESENT\",\"VERB\"],[\"AGR_2_SING\",\"-\"]],\"VERB\"]",
+        "[\"genişle\",\"VERB\",[[\"TAM_IMP\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.268.56/23",
+      "raw": "ciro",
+      "groups": [],
+      "excerpt": "genişlesin , oluşacak ciro ve kardan devlet",
+      "p15": "ciro+Noun+A3sg+Pnon+Nom",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "ciro",
+        "key": "[\"ciro\",\"NOUN\",[],\"NOUN\"]",
+        "ids": [
+          127715
+        ],
+        "surfaces": [
+          "ciro"
+        ]
+      },
+      "candidate_keys": [
+        "[\"ciro\",\"NOUN\",[],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.268.56/24",
+      "raw": "ve",
+      "groups": [],
+      "excerpt": ", oluşacak ciro ve kardan devlet vergi",
+      "p15": "ve+Conj",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "ve",
+        "key": "[\"ve\",\"CONJ\",[],\"CONJ\"]",
+        "ids": [
+          68052
+        ],
+        "surfaces": [
+          "ve"
+        ]
+      },
+      "candidate_keys": [
+        "[\"ve\",\"CONJ\",[],\"CONJ\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.268.56/25",
+      "raw": "kardan",
+      "groups": [],
+      "excerpt": "oluşacak ciro ve kardan devlet vergi alsın",
+      "p15": "kar+Noun+A3sg+Pnon+Abl",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "kardan",
+        "key": "[\"kar\",\"NOUN\",[[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          15257,
+          223515
+        ],
+        "surfaces": [
+          "kar",
+          "dan"
+        ]
+      },
+      "candidate_keys": [
+        "[\"kar\",\"NOUN\",[[\"CASE_ABL\",\"-\"]],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.268.56/26",
+      "raw": "devlet",
+      "groups": [],
+      "excerpt": "ciro ve kardan devlet vergi alsın '",
+      "p15": "devlet+Noun+A3sg+Pnon+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "devlet",
+        "key": "[\"devlet\",\"NOUN\",[],\"NOUN\"]",
+        "ids": [
+          180124
+        ],
+        "surfaces": [
+          "devlet"
+        ]
+      },
+      "candidate_keys": [
+        "[\"dev\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"VOICE_CAUS\",\"VERB\"],[\"TAM_IMP\",\"-\"],[\"AGR_2_SING\",\"-\"]],\"VERB\"]",
+        "[\"dev\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VOICE_CAUS\",\"VERB\"],[\"TAM_IMP\",\"-\"],[\"AGR_2_SING\",\"-\"]],\"VERB\"]",
+        "[\"devlet\",\"NOUN\",[],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.268.56/27",
+      "raw": "vergi",
+      "groups": [],
+      "excerpt": "ve kardan devlet vergi alsın ' diyoruz",
+      "p15": "vergi+Noun+A3sg+Pnon+Nom",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "vergi",
+        "key": "[\"vergi\",\"NOUN\",[],\"NOUN\"]",
+        "ids": [
+          68313
+        ],
+        "surfaces": [
+          "vergi"
+        ]
+      },
+      "candidate_keys": [
+        "[\"vergi\",\"NOUN\",[],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.268.56/28",
+      "raw": "alsın",
+      "groups": [],
+      "excerpt": "kardan devlet vergi alsın ' diyoruz \"",
+      "p15": "al+Verb+Pos+Imp+A3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "alsın",
+        "key": "[\"al\",\"VERB\",[[\"TAM_IMP\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          216243,
+          224146,
+          223832
+        ],
+        "surfaces": [
+          "al",
+          "",
+          "sın"
+        ]
+      },
+      "candidate_keys": [
+        "[\"al\",\"ADJ\",[[\"COP_PRESENT\",\"VERB\"],[\"AGR_2_SING\",\"-\"]],\"VERB\"]",
+        "[\"al\",\"ADJ\",[[\"SIMILAR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"]],\"NOUN\"]",
+        "[\"al\",\"NOUN\",[[\"COP_PRESENT\",\"VERB\"],[\"AGR_2_SING\",\"-\"]],\"VERB\"]",
+        "[\"al\",\"NOUN\",[[\"SIMILAR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"]],\"NOUN\"]",
+        "[\"al\",\"VERB\",[[\"TAM_IMP\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.317.20/12",
+      "raw": "yapılacak",
+      "groups": [
+        "paren",
+        "double"
+      ],
+      "excerpt": "yeterince düştükten sonra yapılacak ( veya oluşacak",
+      "p15": "yap+Verb^DB+Verb+Pass+Pos^DB+Adj+FutPart+Pnon",
+      "origin": "metadata",
+      "source_path": {
+        "word": "yapılacak",
+        "key": "[\"yap\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          70014,
+          222990,
+          223207
+        ],
+        "surfaces": [
+          "yap",
+          "ıl",
+          "acak"
+        ]
+      },
+      "candidate_keys": [
+        "[\"yap\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"yap\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"yap\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.317.20/14",
+      "raw": "veya",
+      "groups": [],
+      "excerpt": "sonra yapılacak ( veya oluşacak ) bir",
+      "p15": "veya+Conj",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "veya",
+        "key": "[\"veya\",\"CONJ\",[],\"CONJ\"]",
+        "ids": [
+          68442
+        ],
+        "surfaces": [
+          "veya"
+        ]
+      },
+      "candidate_keys": [
+        "[\"veya\",\"CONJ\",[],\"CONJ\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.317.20/17",
+      "raw": "bir",
+      "groups": [],
+      "excerpt": "veya oluşacak ) bir devalüasyon , enflasyonun",
+      "p15": "bir+Det",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bir",
+        "key": "[\"bir\",\"DET\",[],\"DET\"]",
+        "ids": [
+          92466
+        ],
+        "surfaces": [
+          "bir"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bir\",\"ADJ\",[],\"ADJ\"]",
+        "[\"bir\",\"ADV\",[],\"ADV\"]",
+        "[\"bir\",\"DET\",[],\"DET\"]",
+        "[\"bir\",\"NUM\",[],\"NUM\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.317.20/18",
+      "raw": "devalüasyon",
+      "groups": [],
+      "excerpt": "oluşacak ) bir devalüasyon , enflasyonun tekrar",
+      "p15": "devalüasyon+Noun+A3sg+Pnon+Nom",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "devalüasyon",
+        "key": "[\"devalüasyon\",\"NOUN\",[],\"NOUN\"]",
+        "ids": [
+          179347
+        ],
+        "surfaces": [
+          "devalüasyon"
+        ]
+      },
+      "candidate_keys": [
+        "[\"devalüasyon\",\"NOUN\",[],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.317.20/20",
+      "raw": "enflasyonun",
+      "groups": [],
+      "excerpt": "bir devalüasyon , enflasyonun tekrar yükselmesine sebep",
+      "p15": "enflasyon+Noun+A3sg+Pnon+Gen",
+      "origin": "metadata",
+      "source_path": {
+        "word": "enflasyonun",
+        "key": "[\"enflasyon\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          210897,
+          223539
+        ],
+        "surfaces": [
+          "enflasyon",
+          "un"
+        ]
+      },
+      "candidate_keys": [
+        "[\"enflasyon\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"enflasyon\",\"NOUN\",[[\"POSS_2_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.317.20/21",
+      "raw": "tekrar",
+      "groups": [],
+      "excerpt": "devalüasyon , enflasyonun tekrar yükselmesine sebep olmaz",
+      "p15": "tekrar+Adverb",
+      "origin": "metadata",
+      "source_path": {
+        "word": "tekrar",
+        "key": "[\"tekrar\",\"ADV\",[],\"ADV\"]",
+        "ids": [
+          60957
+        ],
+        "surfaces": [
+          "tekrar"
+        ]
+      },
+      "candidate_keys": [
+        "[\"tekrar\",\"ADV\",[],\"ADV\"]",
+        "[\"tekrar\",\"NOUN\",[],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.317.20/22",
+      "raw": "yükselmesine",
+      "groups": [],
+      "excerpt": ", enflasyonun tekrar yükselmesine sebep olmaz \"",
+      "p15": "yüksel+Verb+Pos^DB+Noun+Inf2+A3sg+P3sg+Dat",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "yükselmesine",
+        "key": "[\"yüksel\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          72490,
+          223153,
+          224066,
+          223494
+        ],
+        "surfaces": [
+          "yüksel",
+          "me",
+          "si",
+          "ne"
+        ]
+      },
+      "candidate_keys": [
+        "[\"yüksel\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.317.20/23",
+      "raw": "sebep",
+      "groups": [],
+      "excerpt": "enflasyonun tekrar yükselmesine sebep olmaz \" ifadesidir",
+      "p15": "sebep+Noun+A3sg+Pnon+Nom",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "sebep",
+        "key": "[\"sebep\",\"NOUN\",[],\"NOUN\"]",
+        "ids": [
+          49918
+        ],
+        "surfaces": [
+          "sebep"
+        ]
+      },
+      "candidate_keys": [
+        "[\"sebep\",\"NOUN\",[],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.317.20/24",
+      "raw": "olmaz",
+      "groups": [],
+      "excerpt": "tekrar yükselmesine sebep olmaz \" ifadesidir .",
+      "p15": "ol+Verb+Neg^DB+Adj+AorPart",
+      "origin": "metadata",
+      "source_path": {
+        "word": "olmaz",
+        "key": "[\"ol\",\"VERB\",[[\"POLARITY_NEG\",\"-\"],[\"PART_AOR\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          38665,
+          223888,
+          223377
+        ],
+        "surfaces": [
+          "ol",
+          "ma",
+          "z"
+        ]
+      },
+      "candidate_keys": [
+        "[\"ol\",\"VERB\",[[\"POLARITY_NEG\",\"-\"],[\"PART_AOR\",\"ADJ\"]],\"ADJ\"]",
+        "[\"ol\",\"VERB\",[[\"POLARITY_NEG\",\"-\"],[\"PART_AOR\",\"NOUN\"]],\"NOUN\"]",
+        "[\"ol\",\"VERB\",[[\"POLARITY_NEG\",\"-\"],[\"TAM_AOR\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"olmaz\",\"ADJ\",[],\"ADJ\"]",
+        "[\"olmaz\",\"NOUN\",[],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.336.10/20",
+      "raw": "fatura",
+      "groups": [],
+      "excerpt": "milyon dolarlık ilave fatura ile birlikte oluşacak",
+      "p15": "fatura+Noun+A3sg+Pnon+Nom",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "fatura",
+        "key": "[\"fatura\",\"NOUN\",[],\"NOUN\"]",
+        "ids": [
+          213261
+        ],
+        "surfaces": [
+          "fatura"
+        ]
+      },
+      "candidate_keys": [
+        "[\"fatura\",\"NOUN\",[],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.336.10/21",
+      "raw": "ile",
+      "groups": [],
+      "excerpt": "dolarlık ilave fatura ile birlikte oluşacak toplam",
+      "p15": "ile+Postp+PCNom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "ile",
+        "key": "[\"ile\",\"ADP\",[],\"ADP\"]",
+        "ids": [
+          9939
+        ],
+        "surfaces": [
+          "ile"
+        ]
+      },
+      "candidate_keys": [
+        "[\"il\",\"NOUN\",[[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+        "[\"il\",\"VERB\",[[\"TAM_OPT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"ile\",\"ADP\",[],\"ADP\"]",
+        "[\"ile\",\"CONJ\",[],\"CONJ\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.336.10/22",
+      "raw": "birlikte",
+      "groups": [],
+      "excerpt": "ilave fatura ile birlikte oluşacak toplam 168",
+      "p15": "birlikte+Postp+PCIns",
+      "origin": "metadata",
+      "source_path": {
+        "word": "birlikte",
+        "key": "[\"birlikte\",\"ADP\",[],\"ADP\"]",
+        "ids": [
+          93951
+        ],
+        "surfaces": [
+          "birlikte"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bir\",\"ADJ\",[[\"A_NESS\",\"NOUN\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+        "[\"birlik\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+        "[\"birlik\",\"NOUN\",[[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+        "[\"birlikte\",\"ADP\",[],\"ADP\"]",
+        "[\"birlikte\",\"ADV\",[],\"ADV\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.336.10/24",
+      "raw": "toplam",
+      "groups": [],
+      "excerpt": "ile birlikte oluşacak toplam 168 milyon dolarlık",
+      "p15": "toplam+Noun+A3sg+Pnon+Nom",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "toplam",
+        "key": "[\"toplam\",\"NOUN\",[],\"NOUN\"]",
+        "ids": [
+          64020
+        ],
+        "surfaces": [
+          "toplam"
+        ]
+      },
+      "candidate_keys": [
+        "[\"toplam\",\"NOUN\",[],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.336.10/25",
+      "raw": "168",
+      "groups": [],
+      "excerpt": "birlikte oluşacak toplam 168 milyon dolarlık bir",
+      "p15": "168+Num+Card",
+      "origin": "no_metadata",
+      "source_path": null,
+      "candidate_keys": [],
+      "focus": false
+    },
+    {
+      "position": "3.336.10/26",
+      "raw": "milyon",
+      "groups": [],
+      "excerpt": "oluşacak toplam 168 milyon dolarlık bir bedeli",
+      "p15": "milyon+Num+Card",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "milyon",
+        "key": "[\"milyon\",\"NUM\",[],\"NUM\"]",
+        "ids": [
+          75415
+        ],
+        "surfaces": [
+          "milyon"
+        ]
+      },
+      "candidate_keys": [
+        "[\"milyon\",\"NUM\",[],\"NUM\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.336.10/27",
+      "raw": "dolarlık",
+      "groups": [],
+      "excerpt": "toplam 168 milyon dolarlık bir bedeli ödemeyi",
+      "p15": "dolar+Noun+A3sg+Pnon+Nom^DB+Noun+Ness+A3sg+Pnon+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "dolarlık",
+        "key": "[\"dolar\",\"NOUN\",[[\"N_NESS_PLACE\",\"NOUN\"]],\"NOUN\"]",
+        "ids": [
+          194185,
+          223596
+        ],
+        "surfaces": [
+          "dolar",
+          "lık"
+        ]
+      },
+      "candidate_keys": [
+        "[\"do\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"A_NESS\",\"NOUN\"]],\"NOUN\"]",
+        "[\"do\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"FOR\",\"ADJ\"]],\"ADJ\"]",
+        "[\"do\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"FOR\",\"ADV\"]],\"ADV\"]",
+        "[\"do\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"N_NESS_PLACE\",\"NOUN\"]],\"NOUN\"]",
+        "[\"dol\",\"VERB\",[[\"PART_AOR\",\"ADJ\"],[\"A_NESS\",\"NOUN\"]],\"NOUN\"]",
+        "[\"dol\",\"VERB\",[[\"PART_AOR\",\"NOUN\"],[\"FOR\",\"ADJ\"]],\"ADJ\"]",
+        "[\"dol\",\"VERB\",[[\"PART_AOR\",\"NOUN\"],[\"FOR\",\"ADV\"]],\"ADV\"]",
+        "[\"dol\",\"VERB\",[[\"PART_AOR\",\"NOUN\"],[\"N_NESS_PLACE\",\"NOUN\"]],\"NOUN\"]",
+        "[\"dola\",\"VERB\",[[\"PART_AOR\",\"ADJ\"],[\"A_NESS\",\"NOUN\"]],\"NOUN\"]",
+        "[\"dola\",\"VERB\",[[\"PART_AOR\",\"NOUN\"],[\"FOR\",\"ADJ\"]],\"ADJ\"]",
+        "[\"dola\",\"VERB\",[[\"PART_AOR\",\"NOUN\"],[\"FOR\",\"ADV\"]],\"ADV\"]",
+        "[\"dola\",\"VERB\",[[\"PART_AOR\",\"NOUN\"],[\"N_NESS_PLACE\",\"NOUN\"]],\"NOUN\"]",
+        "[\"dolar\",\"NOUN\",[[\"FOR\",\"ADJ\"]],\"ADJ\"]",
+        "[\"dolar\",\"NOUN\",[[\"FOR\",\"ADV\"]],\"ADV\"]",
+        "[\"dolar\",\"NOUN\",[[\"N_NESS_PLACE\",\"NOUN\"]],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.336.10/28",
+      "raw": "bir",
+      "groups": [],
+      "excerpt": "168 milyon dolarlık bir bedeli ödemeyi reddetti",
+      "p15": "bir+Det",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bir",
+        "key": "[\"bir\",\"DET\",[],\"DET\"]",
+        "ids": [
+          92466
+        ],
+        "surfaces": [
+          "bir"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bir\",\"ADJ\",[],\"ADJ\"]",
+        "[\"bir\",\"ADV\",[],\"ADV\"]",
+        "[\"bir\",\"DET\",[],\"DET\"]",
+        "[\"bir\",\"NUM\",[],\"NUM\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.336.10/29",
+      "raw": "bedeli",
+      "groups": [],
+      "excerpt": "milyon dolarlık bir bedeli ödemeyi reddetti .",
+      "p15": "bedel+Noun+A3sg+P3sg+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bedeli",
+        "key": "[\"bedel\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          72832,
+          224055
+        ],
+        "surfaces": [
+          "bedel",
+          "i"
+        ]
+      },
+      "candidate_keys": [
+        "[\"bedel\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bedel\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "[\"bedel\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"bedel\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.336.10/30",
+      "raw": "ödemeyi",
+      "groups": [],
+      "excerpt": "dolarlık bir bedeli ödemeyi reddetti .",
+      "p15": "öde+Verb+Pos^DB+Noun+Inf2+A3sg+Pnon+Acc",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "ödemeyi",
+        "key": "[\"öde\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          40003,
+          223153,
+          223460
+        ],
+        "surfaces": [
+          "öde",
+          "me",
+          "yi"
+        ]
+      },
+      "candidate_keys": [
+        "[\"öde\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.336.10/31",
+      "raw": "reddetti",
+      "groups": [],
+      "excerpt": "bir bedeli ödemeyi reddetti .",
+      "p15": "reddet+Verb+Pos+Past+A3sg",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "reddetti",
+        "key": "[\"reddet\",\"VERB\",[[\"TAM_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          46282,
+          224164,
+          223729
+        ],
+        "surfaces": [
+          "reddet",
+          "ti",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"reddet\",\"VERB\",[[\"TAM_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.368.43/0",
+      "raw": "Böylece",
+      "groups": [],
+      "excerpt": "Böylece oluşacak buhar ekmeğin",
+      "p15": "böylece+Adverb",
+      "origin": "metadata",
+      "source_path": {
+        "word": "Böylece",
+        "key": "[\"böylece\",\"ADV\",[],\"ADV\"]",
+        "ids": [
+          78477
+        ],
+        "surfaces": [
+          "Böylece"
+        ]
+      },
+      "candidate_keys": [
+        "[\"böyle\",\"ADJ\",[[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+        "[\"böyle\",\"ADJ\",[[\"DERIV_MANNER_CA\",\"ADV\"]],\"ADV\"]",
+        "[\"böyle\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_EQU\",\"-\"]],\"NOUN\"]",
+        "[\"böyle\",\"PROPN\",[[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]",
+        "[\"böyle\",\"PROPN\",[[\"DERIV_SIMILAR_CA\",\"ADV\"]],\"ADV\"]",
+        "[\"böylece\",\"ADV\",[],\"ADV\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.368.43/2",
+      "raw": "buhar",
+      "groups": [],
+      "excerpt": "Böylece oluşacak buhar ekmeğin pişerken sertleşmemesini",
+      "p15": "buhar+Noun+A3sg+Pnon+Nom",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "buhar",
+        "key": "[\"buhar\",\"NOUN\",[],\"NOUN\"]",
+        "ids": [
+          107103
+        ],
+        "surfaces": [
+          "buhar"
+        ]
+      },
+      "candidate_keys": [
+        "[\"buhar\",\"NOUN\",[],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.368.43/3",
+      "raw": "ekmeğin",
+      "groups": [],
+      "excerpt": "Böylece oluşacak buhar ekmeğin pişerken sertleşmemesini sağlayacaktır",
+      "p15": "ekmek+Noun+A3sg+Pnon+Gen",
+      "origin": "metadata",
+      "source_path": {
+        "word": "ekmeğin",
+        "key": "[\"ekmek\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          209688,
+          223534
+        ],
+        "surfaces": [
+          "ekmeğ",
+          "in"
+        ]
+      },
+      "candidate_keys": [
+        "[\"ekmek\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"ekmek\",\"NOUN\",[[\"POSS_2_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.368.43/4",
+      "raw": "pişerken",
+      "groups": [],
+      "excerpt": "oluşacak buhar ekmeğin pişerken sertleşmemesini sağlayacaktır .",
+      "p15": "piş+Verb+Pos+Aor^DB+Adverb+While",
+      "origin": "metadata",
+      "source_path": {
+        "word": "pişerken",
+        "key": "[\"piş\",\"VERB\",[[\"TAM_AOR\",\"-\"],[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+        "ids": [
+          43762,
+          224233,
+          223366
+        ],
+        "surfaces": [
+          "piş",
+          "er",
+          "ken"
+        ]
+      },
+      "candidate_keys": [
+        "[\"piş\",\"VERB\",[[\"PART_AOR\",\"ADJ\"],[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+        "[\"piş\",\"VERB\",[[\"PART_AOR\",\"ADJ\"],[\"COP_WHILE\",\"ADV\"]],\"ADV\"]",
+        "[\"piş\",\"VERB\",[[\"PART_AOR\",\"NOUN\"],[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+        "[\"piş\",\"VERB\",[[\"PART_AOR\",\"NOUN\"],[\"COP_WHILE\",\"ADV\"]],\"ADV\"]",
+        "[\"piş\",\"VERB\",[[\"TAM_AOR\",\"-\"],[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+        "[\"piş\",\"VERB\",[[\"TAM_AOR\",\"-\"],[\"COP_WHILE\",\"ADV\"]],\"ADV\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.368.43/5",
+      "raw": "sertleşmemesini",
+      "groups": [],
+      "excerpt": "buhar ekmeğin pişerken sertleşmemesini sağlayacaktır .",
+      "p15": "sert+Adj^DB+Verb+Become+Neg^DB+Noun+Inf2+A3sg+P3sg+Acc",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "sertleşmemesini",
+        "key": "[\"sert\",\"ADJ\",[[\"A_BECOME\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"VN_MA\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          51130,
+          223942,
+          223891,
+          223153,
+          224066,
+          223472
+        ],
+        "surfaces": [
+          "sert",
+          "leş",
+          "me",
+          "me",
+          "si",
+          "ni"
+        ]
+      },
+      "candidate_keys": [
+        "[\"sert\",\"ADJ\",[[\"A_BECOME\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"VN_MA\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.368.43/6",
+      "raw": "sağlayacaktır",
+      "groups": [],
+      "excerpt": "ekmeğin pişerken sertleşmemesini sağlayacaktır .",
+      "p15": "sağla+Verb+Pos+Fut+A3sg+Cop",
+      "origin": "metadata",
+      "source_path": {
+        "word": "sağlayacaktır",
+        "key": "[\"sağla\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"],[\"COP_GENERAL\",\"VERB\"]],\"VERB\"]",
+        "ids": [
+          47982,
+          224212,
+          223729,
+          222943
+        ],
+        "surfaces": [
+          "sağla",
+          "yacak",
+          "",
+          "tır"
+        ]
+      },
+      "candidate_keys": [
+        "[\"sağ\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"COP_GENERAL\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"sağ\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"COP_GENERAL\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"sağ\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"],[\"COP_GENERAL\",\"VERB\"]],\"VERB\"]",
+        "[\"sağ\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"COP_GENERAL\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"sağ\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_FUT\",\"ADJ\"],[\"COP_GENERAL\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"sağ\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_FUT\",\"NOUN\"],[\"COP_GENERAL\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"sağ\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"],[\"COP_GENERAL\",\"VERB\"]],\"VERB\"]",
+        "[\"sağ\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"COP_GENERAL\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"sağla\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"COP_GENERAL\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"sağla\",\"VERB\",[[\"PART_FUT\",\"NOUN\"],[\"COP_GENERAL\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"sağla\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"],[\"COP_GENERAL\",\"VERB\"]],\"VERB\"]",
+        "[\"sağla\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"COP_GENERAL\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "1.5.388/10",
+      "raw": "kurtarabilecek",
+      "groups": [
+        "ve"
+      ],
+      "excerpt": "sen , seni kurtarabilecek kolları ve ruhları",
+      "p15": "kurtar+Verb+Pos^DB+Verb+Able^DB+Adj+FutPart+Pnon",
+      "origin": "metadata",
+      "source_path": {
+        "word": "kurtarabilecek",
+        "key": "[\"kurtar\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          23975,
+          224005,
+          223210
+        ],
+        "surfaces": [
+          "kurtar",
+          "abil",
+          "ecek"
+        ]
+      },
+      "candidate_keys": [
+        "[\"kurtar\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"kurtar\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"kurtar\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "2.1.905/7",
+      "raw": "denetlenecek",
+      "groups": [
+        "ve"
+      ],
+      "excerpt": "sınırlı olduğundan , denetlenecek dosya ve klasörleri",
+      "p15": "denetle+Verb^DB+Verb+Pass+Pos+Fut+A3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "denetlenecek",
+        "key": "[\"denetle\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          172873,
+          223013,
+          224209,
+          223729
+        ],
+        "surfaces": [
+          "denetle",
+          "n",
+          "ecek",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"denet\",\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"denet\",\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"denet\",\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"denet\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"denet\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"denet\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"denetle\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"denetle\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"denetle\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "2.1.2049/5",
+      "raw": "paylaşabilecek",
+      "groups": [
+        "ve"
+      ],
+      "excerpt": "dosya veya klasörü paylaşabilecek kullanıcı ve grubu",
+      "p15": "paylaş+Verb+Pos^DB+Verb+Able+Fut+A3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "paylaşabilecek",
+        "key": "[\"paylaş\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          42283,
+          224005,
+          224209,
+          223729
+        ],
+        "surfaces": [
+          "paylaş",
+          "abil",
+          "ecek",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"pay\",\"NOUN\",[[\"BECOME\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"pay\",\"NOUN\",[[\"BECOME\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"pay\",\"NOUN\",[[\"BECOME\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"paylaş\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"paylaş\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"paylaş\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "2.1.3287/0",
+      "raw": "İşlenecek",
+      "groups": [
+        "ve"
+      ],
+      "excerpt": "İşlenecek bilgilerin ve bağımsız",
+      "p15": "işle+Verb^DB+Verb+Pass+Pos^DB+Adj+FutPart+Pnon",
+      "origin": "metadata",
+      "source_path": {
+        "word": "İşlenecek",
+        "key": "[\"işle\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          12202,
+          223013,
+          223210
+        ],
+        "surfaces": [
+          "İşle",
+          "n",
+          "ecek"
+        ]
+      },
+      "candidate_keys": [
+        "[\"iş\",\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"iş\",\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"iş\",\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"iş\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"iş\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"iş\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"iş\",\"PROPN\",[[\"ACQUIRE\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"iş\",\"PROPN\",[[\"ACQUIRE\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"iş\",\"PROPN\",[[\"ACQUIRE\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"iş\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"iş\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"iş\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"işle\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"işle\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"işle\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "2.1.4589/6",
+      "raw": "oluşabilecek",
+      "groups": [
+        "ve"
+      ],
+      "excerpt": "Çözümler , bilgisayarınızda oluşabilecek donanım ve yazılım",
+      "p15": "oluş+Verb+Pos^DB+Verb+Able+Fut+A3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "oluşabilecek",
+        "key": "[\"oluş\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          38698,
+          224005,
+          224209,
+          223729
+        ],
+        "surfaces": [
+          "oluş",
+          "abil",
+          "ecek",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"oluş\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"oluş\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"oluş\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "2.1.5888/9",
+      "raw": "kullanılacak",
+      "groups": [
+        "ve"
+      ],
+      "excerpt": "yönetim sırası olarak kullanılacak sırayı ve iletinin",
+      "p15": "kullan+Verb^DB+Verb+Pass+Pos+Fut+A3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "kullanılacak",
+        "key": "[\"kullan\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          23600,
+          222990,
+          224206,
+          223729
+        ],
+        "surfaces": [
+          "kullan",
+          "ıl",
+          "acak",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"kul\",\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"kul\",\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"kul\",\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"kullan\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"kullan\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"kullan\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.23.1/14",
+      "raw": "çevrilecek",
+      "groups": [
+        "ve"
+      ],
+      "excerpt": "romanı yabancı dile çevrilecek Kültür ve Turizm",
+      "p15": "çevir+Verb^DB+Verb+Pass+Pos+Fut+A3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "çevrilecek",
+        "key": "[\"çevir\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          144413,
+          222991,
+          224209,
+          223729
+        ],
+        "surfaces": [
+          "çevr",
+          "il",
+          "ecek",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"çevir\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"çevir\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"çevir\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.117.30/5",
+      "raw": "yapmayacak",
+      "groups": [
+        "ve"
+      ],
+      "excerpt": "lastikleri giyildiğinde iz yapmayacak sıklıkta ve dikişsiz",
+      "p15": "yap+Verb+Neg+Fut+A3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "yapmayacak",
+        "key": "[\"yap\",\"VERB\",[[\"POLARITY_NEG\",\"-\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          70014,
+          223888,
+          224212,
+          223729
+        ],
+        "surfaces": [
+          "yap",
+          "ma",
+          "yacak",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"yap\",\"VERB\",[[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"yap\",\"VERB\",[[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"yap\",\"VERB\",[[\"POLARITY_NEG\",\"-\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.184.12/22",
+      "raw": "silecek",
+      "groups": [
+        "ve"
+      ],
+      "excerpt": ", silecek - silecek suyu ve fıskiyeleri",
+      "p15": "sil+Verb+Pos+Fut+A3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "silecek",
+        "key": "[\"sil\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          52455,
+          224209,
+          223729
+        ],
+        "surfaces": [
+          "sil",
+          "ecek",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"sil\",\"VERB\",[[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"sil\",\"VERB\",[[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"sil\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"silecek\",\"NOUN\",[],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.219.13/2",
+      "raw": "yapacak",
+      "groups": [
+        "ve"
+      ],
+      "excerpt": "F.Bahçe'nin bunu yapacak imkanları ve kadrosu",
+      "p15": "yap+Verb+Pos+Fut+A3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "yapacak",
+        "key": "[\"yap\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          70014,
+          224206,
+          223729
+        ],
+        "surfaces": [
+          "yap",
+          "acak",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"yap\",\"VERB\",[[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"yap\",\"VERB\",[[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"yap\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.267.14/4",
+      "raw": "edilecek",
+      "groups": [
+        "ve"
+      ],
+      "excerpt": "Takdir komisyonlarınca tespit edilecek arsa ve arazi",
+      "p15": "et+Verb^DB+Verb+Pass+Pos+Fut+A3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "edilecek",
+        "key": "[\"et\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          212228,
+          222991,
+          224209,
+          223729
+        ],
+        "surfaces": [
+          "ed",
+          "il",
+          "ecek",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"et\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"et\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"et\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.337.25/13",
+      "raw": "edebilecek",
+      "groups": [
+        "ve"
+      ],
+      "excerpt": "kış şartlarıyla mücadele edebilecek makine ve ekipman",
+      "p15": "et+Verb+Pos^DB+Verb+Able+Fut+A3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "edebilecek",
+        "key": "[\"et\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          212228,
+          224008,
+          224209,
+          223729
+        ],
+        "surfaces": [
+          "ed",
+          "ebil",
+          "ecek",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"et\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"et\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"et\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.105.29/2",
+      "raw": "edecek",
+      "groups": [
+        "paren"
+      ],
+      "excerpt": "( Devam edecek ) Astrolojik ilişkiler",
+      "p15": "et+Verb+Pos^DB+Adj+FutPart+Pnon",
+      "origin": "metadata",
+      "source_path": {
+        "word": "edecek",
+        "key": "[\"et\",\"VERB\",[[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          212228,
+          223210
+        ],
+        "surfaces": [
+          "ed",
+          "ecek"
+        ]
+      },
+      "candidate_keys": [
+        "[\"et\",\"VERB\",[[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"et\",\"VERB\",[[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"et\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.324.8/31",
+      "raw": "büyüyecek",
+      "groups": [
+        "paren"
+      ],
+      "excerpt": "nüfusuyla birlikte hızla büyüyecek ) ve dijital",
+      "p15": "büyü+Verb+Pos+Fut+A3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "büyüyecek",
+        "key": "[\"büyü\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          114150,
+          224215,
+          223729
+        ],
+        "surfaces": [
+          "büyü",
+          "yecek",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"büyü\",\"VERB\",[[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"büyü\",\"VERB\",[[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"büyü\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "1.1.131/3",
+      "raw": "bozacak",
+      "groups": [
+        "double"
+      ],
+      "excerpt": "Dorian'ı , tabiatını bozacak ve aklını ifsat",
+      "p15": "boz+Verb+Pos+Fut+A3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bozacak",
+        "key": "[\"boz\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          103263,
+          224206,
+          223729
+        ],
+        "surfaces": [
+          "boz",
+          "acak",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"boz\",\"VERB\",[[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"boz\",\"VERB\",[[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"boz\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "1.1.131/7",
+      "raw": "edecek",
+      "groups": [
+        "double"
+      ],
+      "excerpt": "ve aklını ifsat edecek bayağı bir mahlûka",
+      "p15": "et+Verb+Pos^DB+Adj+FutPart+Pnon",
+      "origin": "metadata",
+      "source_path": {
+        "word": "edecek",
+        "key": "[\"et\",\"VERB\",[[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          212228,
+          223210
+        ],
+        "surfaces": [
+          "ed",
+          "ecek"
+        ]
+      },
+      "candidate_keys": [
+        "[\"et\",\"VERB\",[[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"et\",\"VERB\",[[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"et\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "2.1.773/2",
+      "raw": "açılacak",
+      "groups": [
+        "double"
+      ],
+      "excerpt": "Bazı programlar açılacak veya kaydedilecek dosya",
+      "p15": "aç+Verb^DB+Verb+Pass+Pos+Fut+A3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "açılacak",
+        "key": "[\"aç\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          41233,
+          222990,
+          224206,
+          223729
+        ],
+        "surfaces": [
+          "aç",
+          "ıl",
+          "acak",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"aç\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"aç\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"aç\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "2.1.773/4",
+      "raw": "kaydedilecek",
+      "groups": [
+        "double"
+      ],
+      "excerpt": "programlar açılacak veya kaydedilecek dosya türlerindeki (",
+      "p15": "kaydet+Verb^DB+Verb+Pass+Pos+Fut+A3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "kaydedilecek",
+        "key": "[\"kaydet\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          17293,
+          222991,
+          224209,
+          223729
+        ],
+        "surfaces": [
+          "kayded",
+          "il",
+          "ecek",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"kaydet\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"kaydet\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"kaydet\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "2.1.1495/22",
+      "raw": "yazdırılabilecek",
+      "groups": [
+        "double"
+      ],
+      "excerpt": "diğer dosyalar gibi yazdırılabilecek veya yönetilebilecek bir",
+      "p15": "yaz+Verb^DB+Verb+Caus^DB+Verb+Pass+Pos^DB+Verb+Able+Fut+A3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "yazdırılabilecek",
+        "key": "[\"yaz\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          70791,
+          223018,
+          222990,
+          224005,
+          224209,
+          223729
+        ],
+        "surfaces": [
+          "yaz",
+          "dır",
+          "ıl",
+          "abil",
+          "ecek",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"yaz\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"yaz\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"yaz\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "2.1.1495/24",
+      "raw": "yönetilebilecek",
+      "groups": [
+        "double"
+      ],
+      "excerpt": "gibi yazdırılabilecek veya yönetilebilecek bir . tif",
+      "p15": "yönet+Verb^DB+Verb+Pass+Pos^DB+Verb+Able+Fut+A3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "yönetilebilecek",
+        "key": "[\"yönet\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          72137,
+          222991,
+          224008,
+          224209,
+          223729
+        ],
+        "surfaces": [
+          "yönet",
+          "il",
+          "ebil",
+          "ecek",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"yönet\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"yönet\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"yönet\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "2.1.1665/0",
+      "raw": "Listelenecek",
+      "groups": [
+        "double"
+      ],
+      "excerpt": "Listelenecek ve kaldırılacak tüm",
+      "p15": "listele+Verb^DB+Verb+Pass+Pos+Fut+A3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "Listelenecek",
+        "key": "[\"listele\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          26338,
+          223013,
+          224209,
+          223729
+        ],
+        "surfaces": [
+          "Listele",
+          "n",
+          "ecek",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"liste\",\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"liste\",\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"liste\",\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"liste\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"liste\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"liste\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"liste\",\"PROPN\",[[\"ACQUIRE\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"liste\",\"PROPN\",[[\"ACQUIRE\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"liste\",\"PROPN\",[[\"ACQUIRE\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"liste\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"liste\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"liste\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"listele\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"listele\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"listele\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "2.1.1665/2",
+      "raw": "kaldırılacak",
+      "groups": [
+        "double"
+      ],
+      "excerpt": "Listelenecek ve kaldırılacak tüm yazıcıları göstermek",
+      "p15": "kal+Verb^DB+Verb+Caus^DB+Verb+Pass+Pos+Fut+A3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "kaldırılacak",
+        "key": "[\"kal\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          14351,
+          223018,
+          222990,
+          224206,
+          223729
+        ],
+        "surfaces": [
+          "kal",
+          "dır",
+          "ıl",
+          "acak",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"kal\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"kal\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"kal\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"kaldır\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"kaldır\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"kaldır\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "2.1.4024/20",
+      "raw": "yükseltilecek",
+      "groups": [
+        "double"
+      ],
+      "excerpt": "kopyası yerine , yükseltilecek veya bakımı yapılacak",
+      "p15": "yüksel+Verb^DB+Verb+Caus^DB+Verb+Pass+Pos+Fut+A3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "yükseltilecek",
+        "key": "[\"yüksel\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          72490,
+          223015,
+          222991,
+          224209,
+          223729
+        ],
+        "surfaces": [
+          "yüksel",
+          "t",
+          "il",
+          "ecek",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"yüksel\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"yüksel\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"yüksel\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "2.1.4024/23",
+      "raw": "yapılacak",
+      "groups": [
+        "double"
+      ],
+      "excerpt": "yükseltilecek veya bakımı yapılacak yalnızca tek bir",
+      "p15": "yap+Verb^DB+Verb+Pass+Pos^DB+Adj+FutPart+Pnon",
+      "origin": "metadata",
+      "source_path": {
+        "word": "yapılacak",
+        "key": "[\"yap\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          70014,
+          222990,
+          223207
+        ],
+        "surfaces": [
+          "yap",
+          "ıl",
+          "acak"
+        ]
+      },
+      "candidate_keys": [
+        "[\"yap\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"yap\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"yap\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "2.1.4366/0",
+      "raw": "Görüntülenecek",
+      "groups": [
+        "double"
+      ],
+      "excerpt": "Görüntülenecek veya gizlenecek öğeleri",
+      "p15": "görüntüle+Verb^DB+Verb+Pass+Pos+Fut+A3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "Görüntülenecek",
+        "key": "[\"görüntüle\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          218449,
+          223013,
+          224209,
+          223729
+        ],
+        "surfaces": [
+          "Görüntüle",
+          "n",
+          "ecek",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"görün\",\"VERB\",[[\"VN_TI\",\"NOUN\"],[\"ACQUIRE\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"görün\",\"VERB\",[[\"VN_TI\",\"NOUN\"],[\"ACQUIRE\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"görün\",\"VERB\",[[\"VN_TI\",\"NOUN\"],[\"ACQUIRE\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"görün\",\"VERB\",[[\"VN_TI\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"görün\",\"VERB\",[[\"VN_TI\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"görün\",\"VERB\",[[\"VN_TI\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"görüntü\",\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"görüntü\",\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"görüntü\",\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"görüntü\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"görüntü\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"görüntü\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"görüntü\",\"PROPN\",[[\"ACQUIRE\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"görüntü\",\"PROPN\",[[\"ACQUIRE\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"görüntü\",\"PROPN\",[[\"ACQUIRE\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"görüntü\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"görüntü\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"görüntü\",\"PROPN\",[[\"MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"görüntüle\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"görüntüle\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"görüntüle\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "2.1.4366/2",
+      "raw": "gizlenecek",
+      "groups": [
+        "double"
+      ],
+      "excerpt": "Görüntülenecek veya gizlenecek öğeleri seçebileceğiniz bir",
+      "p15": "gizle+Verb^DB+Verb+Pass+Pos^DB+Adj+FutPart+Pnon",
+      "origin": "metadata",
+      "source_path": {
+        "word": "gizlenecek",
+        "key": "[\"gizle\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          217869,
+          223013,
+          223210
+        ],
+        "surfaces": [
+          "gizle",
+          "n",
+          "ecek"
+        ]
+      },
+      "candidate_keys": [
+        "[\"giz\",\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"giz\",\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"giz\",\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"giz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"giz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"giz\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"gizle\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"gizle\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"gizle\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "2.1.6730/3",
+      "raw": "engelleyebilecek",
+      "groups": [
+        "double"
+      ],
+      "excerpt": "Güncelleştirmeler , sorunları engelleyebilecek veya düzeltebilecek ,",
+      "p15": "engelle+Verb+Pos^DB+Verb+Able+Fut+A3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "engelleyebilecek",
+        "key": "[\"engelle\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          210936,
+          224014,
+          224209,
+          223729
+        ],
+        "surfaces": [
+          "engelle",
+          "yebil",
+          "ecek",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"engel\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"engel\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"engel\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"engelle\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"engelle\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"engelle\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "2.1.6730/5",
+      "raw": "düzeltebilecek",
+      "groups": [
+        "double"
+      ],
+      "excerpt": "sorunları engelleyebilecek veya düzeltebilecek , bilgisayarın güvenliğini",
+      "p15": "düzel+Verb^DB+Verb+Caus+Pos^DB+Verb+Able+Fut+A3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "düzeltebilecek",
+        "key": "[\"düzel\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          202837,
+          223015,
+          224008,
+          224209,
+          223729
+        ],
+        "surfaces": [
+          "düzel",
+          "t",
+          "ebil",
+          "ecek",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"düz\",\"ADJ\",[[\"A_V_AL\",\"VERB\"],[\"VOICE_CAUS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"düz\",\"ADJ\",[[\"A_V_AL\",\"VERB\"],[\"VOICE_CAUS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"düz\",\"ADJ\",[[\"A_V_AL\",\"VERB\"],[\"VOICE_CAUS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"düzel\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"düzel\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"düzel\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"düzelt\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"düzelt\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"düzelt\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "2.1.6730/9",
+      "raw": "artırabilecek",
+      "groups": [
+        "double"
+      ],
+      "excerpt": ", bilgisayarın güvenliğini artırabilecek veya performansını geliştirebilecek",
+      "p15": "art+Verb^DB+Verb+Caus+Pos^DB+Verb+Able+Fut+A3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "artırabilecek",
+        "key": "[\"art\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          26456,
+          224451,
+          224005,
+          224209,
+          223729
+        ],
+        "surfaces": [
+          "art",
+          "ır",
+          "abil",
+          "ecek",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"art\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"art\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"art\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"artır\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"artır\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"artır\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "2.1.6730/12",
+      "raw": "geliştirebilecek",
+      "groups": [
+        "double"
+      ],
+      "excerpt": "artırabilecek veya performansını geliştirebilecek yazılım ekleridir .",
+      "p15": "geliş+Verb^DB+Verb+Caus+Pos^DB+Verb+Able+Fut+A3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "geliştirebilecek",
+        "key": "[\"geliş\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          216951,
+          223033,
+          224008,
+          224209,
+          223729
+        ],
+        "surfaces": [
+          "geliş",
+          "tir",
+          "ebil",
+          "ecek",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"geliş\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"geliş\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"geliş\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"geliştir\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"geliştir\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"geliştir\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "2.1.6749/9",
+      "raw": "yükleyecek",
+      "groups": [
+        "double"
+      ],
+      "excerpt": "otomatik olarak karşıdan yükleyecek ve kuracak şekilde",
+      "p15": "yükle+Verb+Pos+Fut+A3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "yükleyecek",
+        "key": "[\"yükle\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          72463,
+          224215,
+          223729
+        ],
+        "surfaces": [
+          "yükle",
+          "yecek",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"yük\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"yük\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"yük\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"yükle\",\"VERB\",[[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"yükle\",\"VERB\",[[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"yükle\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "2.1.6749/11",
+      "raw": "kuracak",
+      "groups": [
+        "double"
+      ],
+      "excerpt": "karşıdan yükleyecek ve kuracak şekilde ayarlayın .",
+      "p15": "kur+Verb+Pos^DB+Adj+FutPart+Pnon",
+      "origin": "metadata",
+      "source_path": {
+        "word": "kuracak",
+        "key": "[\"kur\",\"VERB\",[[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          23909,
+          223207
+        ],
+        "surfaces": [
+          "kur",
+          "acak"
+        ]
+      },
+      "candidate_keys": [
+        "[\"kur\",\"VERB\",[[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"kur\",\"VERB\",[[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"kur\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.32.4/10",
+      "raw": "olabilecek",
+      "groups": [
+        "double"
+      ],
+      "excerpt": "kısa sürede sorun olabilecek ve kendisine problem",
+      "p15": "ol+Verb+Pos^DB+Verb+Able^DB+Adj+FutPart+Pnon",
+      "origin": "metadata",
+      "source_path": {
+        "word": "olabilecek",
+        "key": "[\"ol\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          38665,
+          224005,
+          223210
+        ],
+        "surfaces": [
+          "ol",
+          "abil",
+          "ecek"
+        ]
+      },
+      "candidate_keys": [
+        "[\"ol\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"ol\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"ol\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.32.4/14",
+      "raw": "çıkartabilecek",
+      "groups": [
+        "double"
+      ],
+      "excerpt": "ve kendisine problem çıkartabilecek olayları düşünmelerini öneriyor",
+      "p15": "çık+Verb^DB+Verb+Caus^DB+Verb+Caus+Pos^DB+Verb+Able^DB+Adj+FutPart+Pnon",
+      "origin": "metadata",
+      "source_path": {
+        "word": "çıkartabilecek",
+        "key": "[\"çık\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"VOICE_CAUS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          146225,
+          224463,
+          223015,
+          224005,
+          223210
+        ],
+        "surfaces": [
+          "çık",
+          "ar",
+          "t",
+          "abil",
+          "ecek"
+        ]
+      },
+      "candidate_keys": [
+        "[\"çık\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"VOICE_CAUS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"çık\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"VOICE_CAUS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"çık\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"VOICE_CAUS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"çıkar\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"çıkar\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"çıkar\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"ABILITY\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"çıkart\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"çıkart\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"çıkart\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.180.8/12",
+      "raw": "edecek",
+      "groups": [
+        "double"
+      ],
+      "excerpt": "yapmanız gerektiğini tarif edecek ve gerekli bilgileri",
+      "p15": "et+Verb+Pos^DB+Adj+FutPart+Pnon",
+      "origin": "metadata",
+      "source_path": {
+        "word": "edecek",
+        "key": "[\"et\",\"VERB\",[[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          212228,
+          223210
+        ],
+        "surfaces": [
+          "ed",
+          "ecek"
+        ]
+      },
+      "candidate_keys": [
+        "[\"et\",\"VERB\",[[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"et\",\"VERB\",[[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"et\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.180.8/16",
+      "raw": "sunacak",
+      "groups": [
+        "double"
+      ],
+      "excerpt": "ve gerekli bilgileri sunacak .",
+      "p15": "sun+Verb+Pos+Fut+A3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "sunacak",
+        "key": "[\"sun\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          54936,
+          224206,
+          223729
+        ],
+        "surfaces": [
+          "sun",
+          "acak",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"sun\",\"VERB\",[[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"sun\",\"VERB\",[[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"sun\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.210.30/9",
+      "raw": "karşılayacak",
+      "groups": [
+        "double"
+      ],
+      "excerpt": "ın çıkışını olumlu karşılayacak ve taraf olacak",
+      "p15": "karşıla+Verb+Pos+Fut+A3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "karşılayacak",
+        "key": "[\"karşıla\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          16238,
+          224212,
+          223729
+        ],
+        "surfaces": [
+          "karşıla",
+          "yacak",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"karşı\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"karşı\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"karşı\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"karşı\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"karşı\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"karşı\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"karşıla\",\"VERB\",[[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"karşıla\",\"VERB\",[[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"karşıla\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.210.30/12",
+      "raw": "olacak",
+      "groups": [
+        "double"
+      ],
+      "excerpt": "karşılayacak ve taraf olacak .",
+      "p15": "ol+Verb+Pos+Fut+A3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "olacak",
+        "key": "[\"ol\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          38665,
+          224206,
+          223729
+        ],
+        "surfaces": [
+          "ol",
+          "acak",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"ol\",\"VERB\",[[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"ol\",\"VERB\",[[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"ol\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.290.1/16",
+      "raw": "çıkacak",
+      "groups": [
+        "double"
+      ],
+      "excerpt": "PARİS'te hemen biri çıkacak ve ilk suçu",
+      "p15": "çık+Verb+Pos^DB+Adj+FutPart+Pnon",
+      "origin": "metadata",
+      "source_path": {
+        "word": "çıkacak",
+        "key": "[\"çık\",\"VERB\",[[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          146225,
+          223207
+        ],
+        "surfaces": [
+          "çık",
+          "acak"
+        ]
+      },
+      "candidate_keys": [
+        "[\"çık\",\"VERB\",[[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"çık\",\"VERB\",[[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"çık\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"çıkacak\",\"NOUN\",[],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.290.1/20",
+      "raw": "işleyecek",
+      "groups": [
+        "double"
+      ],
+      "excerpt": "ve ilk suçu işleyecek . \"",
+      "p15": "işle+Verb+Pos+Fut+A3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "işleyecek",
+        "key": "[\"işle\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          12196,
+          224215,
+          223729
+        ],
+        "surfaces": [
+          "işle",
+          "yecek",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"iş\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"iş\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"iş\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"işle\",\"VERB\",[[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"işle\",\"VERB\",[[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"işle\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.338.5/11",
+      "raw": "bilecek",
+      "groups": [
+        "double"
+      ],
+      "excerpt": "yasa değişikliklerini de bilecek veya tahmin edecek",
+      "p15": "bil+Verb+Pos+Fut+A3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "bilecek",
+        "key": "[\"bil\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          91197,
+          224209,
+          223729
+        ],
+        "surfaces": [
+          "bil",
+          "ecek",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"bil\",\"VERB\",[[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"bil\",\"VERB\",[[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"bil\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.338.5/14",
+      "raw": "edecek",
+      "groups": [
+        "double"
+      ],
+      "excerpt": "bilecek veya tahmin edecek , buna göre",
+      "p15": "et+Verb+Pos^DB+Adj+FutPart+Pnon",
+      "origin": "metadata",
+      "source_path": {
+        "word": "edecek",
+        "key": "[\"et\",\"VERB\",[[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          212228,
+          223210
+        ],
+        "surfaces": [
+          "ed",
+          "ecek"
+        ]
+      },
+      "candidate_keys": [
+        "[\"et\",\"VERB\",[[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"et\",\"VERB\",[[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"et\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "1.7.81/0",
+      "raw": "Yapılacak",
+      "groups": [
+        "bir"
+      ],
+      "excerpt": "Yapılacak bir şey yoktu",
+      "p15": "yap+Verb^DB+Verb+Pass+Pos^DB+Adj+FutPart+Pnon",
+      "origin": "metadata",
+      "source_path": {
+        "word": "Yapılacak",
+        "key": "[\"yap\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          70013,
+          222990,
+          223207
+        ],
+        "surfaces": [
+          "Yap",
+          "ıl",
+          "acak"
+        ]
+      },
+      "candidate_keys": [
+        "[\"yap\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"yap\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"yap\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "1.10.4/4",
+      "raw": "yapılacak",
+      "groups": [
+        "bir"
+      ],
+      "excerpt": "hafta sonra Rosings'te yapılacak bir partiye davet",
+      "p15": "yap+Verb^DB+Verb+Pass+Pos^DB+Adj+FutPart+Pnon",
+      "origin": "metadata",
+      "source_path": {
+        "word": "yapılacak",
+        "key": "[\"yap\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          70014,
+          222990,
+          223207
+        ],
+        "surfaces": [
+          "yap",
+          "ıl",
+          "acak"
+        ]
+      },
+      "candidate_keys": [
+        "[\"yap\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"yap\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"yap\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.5.115/0",
+      "raw": "Yapacak",
+      "groups": [
+        "amount"
+      ],
+      "excerpt": "Yapacak iki şeyin var",
+      "p15": "yap+Verb+Pos+Fut+A3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "Yapacak",
+        "key": "[\"yap\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          70013,
+          224206,
+          223729
+        ],
+        "surfaces": [
+          "Yap",
+          "acak",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"yap\",\"VERB\",[[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"yap\",\"VERB\",[[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"yap\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.42.22/5",
+      "raw": "yapılacak",
+      "groups": [
+        "amount"
+      ],
+      "excerpt": "20 günde bir yapılacak 3 ayrı çekiliş",
+      "p15": "yap+Verb^DB+Verb+Pass+Pos^DB+Adj+FutPart+Pnon",
+      "origin": "metadata",
+      "source_path": {
+        "word": "yapılacak",
+        "key": "[\"yap\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          70014,
+          222990,
+          223207
+        ],
+        "surfaces": [
+          "yap",
+          "ıl",
+          "acak"
+        ]
+      },
+      "candidate_keys": [
+        "[\"yap\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"yap\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"yap\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.186.1/5",
+      "raw": "yapacak",
+      "groups": [
+        "amount"
+      ],
+      "excerpt": "resim İnsan Kaynakları yapacak Üç yaşındayken kağıttan",
+      "p15": "yap+Verb+Pos+Fut+A3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "yapacak",
+        "key": "[\"yap\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          70014,
+          224206,
+          223729
+        ],
+        "surfaces": [
+          "yap",
+          "acak",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"yap\",\"VERB\",[[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"yap\",\"VERB\",[[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"yap\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.187.47/8",
+      "raw": "açılacak",
+      "groups": [
+        "amount"
+      ],
+      "excerpt": "Şu anda Galatasaray'da açılacak beş katlı bir",
+      "p15": "aç+Verb^DB+Verb+Pass+Pos+Fut+A3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "açılacak",
+        "key": "[\"aç\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          41233,
+          222990,
+          224206,
+          223729
+        ],
+        "surfaces": [
+          "aç",
+          "ıl",
+          "acak",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"aç\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"aç\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"aç\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.271.34/1",
+      "raw": "AÇILACAK",
+      "groups": [
+        "amount"
+      ],
+      "excerpt": "BEYNİN AÇILACAK 10 Haziran 2003",
+      "p15": "aç+Verb^DB+Verb+Pass+Pos+Fut+A3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "AÇILACAK",
+        "key": "[\"aç\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          41231,
+          222988,
+          224204,
+          223729
+        ],
+        "surfaces": [
+          "AÇ",
+          "IL",
+          "ACAK",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"aç\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"aç\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"aç\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.278.14/15",
+      "raw": "açacak",
+      "groups": [
+        "amount"
+      ],
+      "excerpt": "dikkatsizlik suçlamasıyla dava açacak milyonlarca insan yaşıyor",
+      "p15": "aç+Verb+Pos+Fut+A3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "açacak",
+        "key": "[\"aç\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          41233,
+          224206,
+          223729
+        ],
+        "surfaces": [
+          "aç",
+          "acak",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"aç\",\"VERB\",[[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"aç\",\"VERB\",[[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"aç\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"açacak\",\"NOUN\",[],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.283.26/15",
+      "raw": "üretilecek",
+      "groups": [
+        "amount"
+      ],
+      "excerpt": "milyon Euro'luk yatırımla üretilecek iki yeni modelle",
+      "p15": "üre+Verb^DB+Verb+Caus^DB+Verb+Pass+Pos+Fut+A3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "üretilecek",
+        "key": "[\"üre\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          67017,
+          223015,
+          222991,
+          224209,
+          223729
+        ],
+        "surfaces": [
+          "üre",
+          "t",
+          "il",
+          "ecek",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"üre\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"üre\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"üre\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"üret\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"üret\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"üret\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.314.35/5",
+      "raw": "geçecek",
+      "groups": [
+        "amount"
+      ],
+      "excerpt": "bu tarihe kadar geçecek 3 haftayı çok",
+      "p15": "geç+Verb+Pos+Fut+A3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "geçecek",
+        "key": "[\"geç\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          216810,
+          224209,
+          223729
+        ],
+        "surfaces": [
+          "geç",
+          "ecek",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"geç\",\"VERB\",[[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"geç\",\"VERB\",[[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"geç\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.324.7/23",
+      "raw": "gösterecek",
+      "groups": [
+        "amount"
+      ],
+      "excerpt": "ileriye yönelik büyüme gösterecek üç - dört",
+      "p15": "göster+Verb+Pos+Fut+A3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "gösterecek",
+        "key": "[\"göster\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          218502,
+          224209,
+          223729
+        ],
+        "surfaces": [
+          "göster",
+          "ecek",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"göster\",\"VERB\",[[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"göster\",\"VERB\",[[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"göster\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.326.1/20",
+      "raw": "alacak",
+      "groups": [
+        "amount"
+      ],
+      "excerpt": "için 500 kişi alacak 2005 - 2006",
+      "p15": "al+Verb+Pos^DB+Adj+FutPart+Pnon",
+      "origin": "metadata",
+      "source_path": {
+        "word": "alacak",
+        "key": "[\"al\",\"VERB\",[[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          216243,
+          223207
+        ],
+        "surfaces": [
+          "al",
+          "acak"
+        ]
+      },
+      "candidate_keys": [
+        "[\"al\",\"VERB\",[[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"al\",\"VERB\",[[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"al\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"alacak\",\"NOUN\",[],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.326.1/33",
+      "raw": "açılacak",
+      "groups": [
+        "amount"
+      ],
+      "excerpt": "Sofra , yeni açılacak 20 yeni mutfakta",
+      "p15": "aç+Verb^DB+Verb+Pass+Pos+Fut+A3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "açılacak",
+        "key": "[\"aç\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          41233,
+          222990,
+          224206,
+          223729
+        ],
+        "surfaces": [
+          "aç",
+          "ıl",
+          "acak",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"aç\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"aç\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"aç\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.40.1/14",
+      "raw": "yitirecek",
+      "groups": [
+        "right_boundary"
+      ],
+      "excerpt": "Mirası \" statüsünü yitirecek mi ?",
+      "p15": "yit+Verb^DB+Verb+Caus+Pos^DB+Adj+FutPart+Pnon",
+      "origin": "single_in_frequency",
+      "source_path": null,
+      "candidate_keys": [
+        "[\"yitir\",\"VERB\",[[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"yitir\",\"VERB\",[[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"yitir\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.300.23/3",
+      "raw": "alabilecek",
+      "groups": [
+        "right_boundary"
+      ],
+      "excerpt": "Çocuk bu sorumlulukları alabilecek mi ?",
+      "p15": "al+Verb+Pos^DB+Verb+Able+Fut+A3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "alabilecek",
+        "key": "[\"al\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          216243,
+          224005,
+          224209,
+          223729
+        ],
+        "surfaces": [
+          "al",
+          "abil",
+          "ecek",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"al\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"al\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"al\",\"VERB\",[[\"ABILITY\",\"VERB\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.314.47/24",
+      "raw": "hallolacak",
+      "groups": [
+        "right_boundary"
+      ],
+      "excerpt": "çözüldüğünde bütün sorunlarımız hallolacak mı ?",
+      "p15": "hallol+Verb+Pos+Fut+A3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "hallolacak",
+        "key": "[\"hallol\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          220434,
+          224206,
+          223729
+        ],
+        "surfaces": [
+          "hallol",
+          "acak",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"hallol\",\"VERB\",[[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"hallol\",\"VERB\",[[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"hallol\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.316.14/7",
+      "raw": "yapacak",
+      "groups": [
+        "right_boundary"
+      ],
+      "excerpt": "terleme , titreme yapacak mı ?",
+      "p15": "yap+Verb+Pos+Fut+A3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "yapacak",
+        "key": "[\"yap\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          70014,
+          224206,
+          223729
+        ],
+        "surfaces": [
+          "yap",
+          "acak",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"yap\",\"VERB\",[[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"yap\",\"VERB\",[[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"yap\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.334.3/12",
+      "raw": "etkilemeyecek",
+      "groups": [
+        "right_boundary"
+      ],
+      "excerpt": "etkilemedi mi , etkilemeyecek mi ?",
+      "p15": "etkile+Verb+Neg+Fut+A3sg",
+      "origin": "metadata",
+      "source_path": {
+        "word": "etkilemeyecek",
+        "key": "[\"etkile\",\"VERB\",[[\"POLARITY_NEG\",\"-\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "ids": [
+          212205,
+          223891,
+          224215,
+          223729
+        ],
+        "surfaces": [
+          "etkile",
+          "me",
+          "yecek",
+          ""
+        ]
+      },
+      "candidate_keys": [
+        "[\"etki\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"etki\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"etki\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"etkile\",\"VERB\",[[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"ADJ\"]],\"ADJ\"]",
+        "[\"etkile\",\"VERB\",[[\"POLARITY_NEG\",\"-\"],[\"PART_FUT\",\"NOUN\"]],\"NOUN\"]",
+        "[\"etkile\",\"VERB\",[[\"POLARITY_NEG\",\"-\"],[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "1.17.308/16",
+      "raw": "oluşan",
+      "groups": [
+        "olus_an"
+      ],
+      "excerpt": "lavanta kokularının karışımından oluşan bir kokunun hakim",
+      "p15": "oluş+Verb+Pos^DB+Adj+PresPart",
+      "origin": "metadata",
+      "source_path": {
+        "word": "oluşan",
+        "key": "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          38698,
+          223171
+        ],
+        "surfaces": [
+          "oluş",
+          "an"
+        ]
+      },
+      "candidate_keys": [
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"NOUN\"]],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "2.1.55/12",
+      "raw": "oluşan",
+      "groups": [
+        "olus_an"
+      ],
+      "excerpt": "uygulanmasını ve sonuçta oluşan çakışma ve hataların",
+      "p15": "oluş+Verb+Pos^DB+Adj+PresPart",
+      "origin": "metadata",
+      "source_path": {
+        "word": "oluşan",
+        "key": "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          38698,
+          223171
+        ],
+        "surfaces": [
+          "oluş",
+          "an"
+        ]
+      },
+      "candidate_keys": [
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"NOUN\"]],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "2.1.57/6",
+      "raw": "oluşan",
+      "groups": [
+        "olus_an"
+      ],
+      "excerpt": "yanıtına bağlı olarak oluşan çakışma ve hataları",
+      "p15": "oluş+Verb+Pos^DB+Adj+PresPart",
+      "origin": "metadata",
+      "source_path": {
+        "word": "oluşan",
+        "key": "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          38698,
+          223171
+        ],
+        "surfaces": [
+          "oluş",
+          "an"
+        ]
+      },
+      "candidate_keys": [
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"NOUN\"]],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "2.1.483/9",
+      "raw": "oluşan",
+      "groups": [
+        "olus_an"
+      ],
+      "excerpt": "diskteki disk alanından oluşan dinamik bir birimdir",
+      "p15": "oluş+Verb+Pos^DB+Adj+PresPart",
+      "origin": "metadata",
+      "source_path": {
+        "word": "oluşan",
+        "key": "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          38698,
+          223171
+        ],
+        "surfaces": [
+          "oluş",
+          "an"
+        ]
+      },
+      "candidate_keys": [
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"NOUN\"]],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "2.1.1834/6",
+      "raw": "oluşan",
+      "groups": [
+        "olus_an"
+      ],
+      "excerpt": "gruplandırdıktan sonra , oluşan grupları sütuna göre",
+      "p15": "oluş+Verb+Pos^DB+Adj+PresPart",
+      "origin": "metadata",
+      "source_path": {
+        "word": "oluşan",
+        "key": "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          38698,
+          223171
+        ],
+        "surfaces": [
+          "oluş",
+          "an"
+        ]
+      },
+      "candidate_keys": [
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"NOUN\"]],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "2.1.1839/9",
+      "raw": "oluşan",
+      "groups": [
+        "olus_an"
+      ],
+      "excerpt": "diskin disk alanından oluşan dinamik birimdir .",
+      "p15": "oluş+Verb+Pos^DB+Adj+PresPart",
+      "origin": "metadata",
+      "source_path": {
+        "word": "oluşan",
+        "key": "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          38698,
+          223171
+        ],
+        "surfaces": [
+          "oluş",
+          "an"
+        ]
+      },
+      "candidate_keys": [
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"NOUN\"]],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "2.1.1971/14",
+      "raw": "oluşan",
+      "groups": [
+        "olus_an"
+      ],
+      "excerpt": "yerlerde kısa açıklamadan oluşan kısmi bir liste",
+      "p15": "oluş+Verb+Pos^DB+Adj+PresPart",
+      "origin": "metadata",
+      "source_path": {
+        "word": "oluşan",
+        "key": "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          38698,
+          223171
+        ],
+        "surfaces": [
+          "oluş",
+          "an"
+        ]
+      },
+      "candidate_keys": [
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"NOUN\"]],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "2.1.2933/9",
+      "raw": "oluşan",
+      "groups": [
+        "olus_an"
+      ],
+      "excerpt": "diskin disk alanından oluşan dinamik birimdir .",
+      "p15": "oluş+Verb+Pos^DB+Adj+PresPart",
+      "origin": "metadata",
+      "source_path": {
+        "word": "oluşan",
+        "key": "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          38698,
+          223171
+        ],
+        "surfaces": [
+          "oluş",
+          "an"
+        ]
+      },
+      "candidate_keys": [
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"NOUN\"]],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "2.1.3252/9",
+      "raw": "oluşan",
+      "groups": [
+        "olus_an"
+      ],
+      "excerpt": "diğer güvenlik sorumlularından oluşan bir gruptur .",
+      "p15": "oluş+Verb+Pos^DB+Adj+PresPart",
+      "origin": "metadata",
+      "source_path": {
+        "word": "oluşan",
+        "key": "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          38698,
+          223171
+        ],
+        "surfaces": [
+          "oluş",
+          "an"
+        ]
+      },
+      "candidate_keys": [
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"NOUN\"]],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "2.1.3253/4",
+      "raw": "oluşan",
+      "groups": [
+        "olus_an"
+      ],
+      "excerpt": "grubu , uygulamalardan oluşan bir grup değildir",
+      "p15": "oluş+Verb+Pos^DB+Adj+PresPart",
+      "origin": "metadata",
+      "source_path": {
+        "word": "oluşan",
+        "key": "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          38698,
+          223171
+        ],
+        "surfaces": [
+          "oluş",
+          "an"
+        ]
+      },
+      "candidate_keys": [
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"NOUN\"]],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "2.1.3801/16",
+      "raw": "oluşan",
+      "groups": [
+        "olus_an"
+      ],
+      "excerpt": "görüntülemek için hücrelerden oluşan bir satır kullanmadan",
+      "p15": "oluş+Verb+Pos^DB+Adj+PresPart",
+      "origin": "metadata",
+      "source_path": {
+        "word": "oluşan",
+        "key": "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          38698,
+          223171
+        ],
+        "surfaces": [
+          "oluş",
+          "an"
+        ]
+      },
+      "candidate_keys": [
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"NOUN\"]],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "2.1.3801/26",
+      "raw": "oluşan",
+      "groups": [
+        "olus_an"
+      ],
+      "excerpt": "fiyatları ve hisselerden oluşan bir dizinin toplam",
+      "p15": "oluş+Verb+Pos^DB+Adj+PresPart",
+      "origin": "metadata",
+      "source_path": {
+        "word": "oluşan",
+        "key": "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          38698,
+          223171
+        ],
+        "surfaces": [
+          "oluş",
+          "an"
+        ]
+      },
+      "candidate_keys": [
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"NOUN\"]],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "2.1.3863/6",
+      "raw": "oluşan",
+      "groups": [
+        "olus_an"
+      ],
+      "excerpt": "ve özel anahtardan oluşan bir elektronik imza",
+      "p15": "oluş+Verb+Pos^DB+Adj+PresPart",
+      "origin": "metadata",
+      "source_path": {
+        "word": "oluşan",
+        "key": "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          38698,
+          223171
+        ],
+        "surfaces": [
+          "oluş",
+          "an"
+        ]
+      },
+      "candidate_keys": [
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"NOUN\"]],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "2.1.5093/10",
+      "raw": "oluşan",
+      "groups": [
+        "olus_an"
+      ],
+      "excerpt": "bir veri noktasından oluşan ilgili veri noktaları",
+      "p15": "oluş+Verb+Pos^DB+Adj+PresPart",
+      "origin": "metadata",
+      "source_path": {
+        "word": "oluşan",
+        "key": "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          38698,
+          223171
+        ],
+        "surfaces": [
+          "oluş",
+          "an"
+        ]
+      },
+      "candidate_keys": [
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"NOUN\"]],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "2.1.5963/5",
+      "raw": "oluşan",
+      "groups": [
+        "olus_an"
+      ],
+      "excerpt": "kimlik doğrulama yöntemlerinden oluşan bir liste tanımlar",
+      "p15": "oluş+Verb+Pos^DB+Adj+PresPart",
+      "origin": "metadata",
+      "source_path": {
+        "word": "oluşan",
+        "key": "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          38698,
+          223171
+        ],
+        "surfaces": [
+          "oluş",
+          "an"
+        ]
+      },
+      "candidate_keys": [
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"NOUN\"]],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "2.1.6101/10",
+      "raw": "oluşan",
+      "groups": [
+        "olus_an"
+      ],
+      "excerpt": "bir yazıcıya bağlanamadığında oluşan olay gösterilebilir .",
+      "p15": "oluş+Verb+Pos^DB+Adj+PresPart",
+      "origin": "metadata",
+      "source_path": {
+        "word": "oluşan",
+        "key": "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          38698,
+          223171
+        ],
+        "surfaces": [
+          "oluş",
+          "an"
+        ]
+      },
+      "candidate_keys": [
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"NOUN\"]],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "2.1.6105/12",
+      "raw": "oluşan",
+      "groups": [
+        "olus_an"
+      ],
+      "excerpt": "veya sistemden kaldırıldığında oluşan olay gösterilebilir .",
+      "p15": "oluş+Verb+Pos^DB+Adj+PresPart",
+      "origin": "metadata",
+      "source_path": {
+        "word": "oluşan",
+        "key": "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          38698,
+          223171
+        ],
+        "surfaces": [
+          "oluş",
+          "an"
+        ]
+      },
+      "candidate_keys": [
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"NOUN\"]],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "2.1.6115/9",
+      "raw": "oluşan",
+      "groups": [
+        "olus_an"
+      ],
+      "excerpt": "diskteki disk alanından oluşan dinamik bir birimdir",
+      "p15": "oluş+Verb+Pos^DB+Adj+PresPart",
+      "origin": "metadata",
+      "source_path": {
+        "word": "oluşan",
+        "key": "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          38698,
+          223171
+        ],
+        "surfaces": [
+          "oluş",
+          "an"
+        ]
+      },
+      "candidate_keys": [
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"NOUN\"]],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.16.39/7",
+      "raw": "oluşan",
+      "groups": [
+        "olus_an"
+      ],
+      "excerpt": "astsubay ve erlerden oluşan bir askeri konsey",
+      "p15": "oluş+Verb+Pos^DB+Adj+PresPart",
+      "origin": "metadata",
+      "source_path": {
+        "word": "oluşan",
+        "key": "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          38698,
+          223171
+        ],
+        "surfaces": [
+          "oluş",
+          "an"
+        ]
+      },
+      "candidate_keys": [
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"NOUN\"]],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.17.51/13",
+      "raw": "oluşan",
+      "groups": [
+        "olus_an"
+      ],
+      "excerpt": "Gallery'de 74 tablodan oluşan sergisini , aralarında",
+      "p15": "oluş+Verb+Pos^DB+Adj+PresPart",
+      "origin": "metadata",
+      "source_path": {
+        "word": "oluşan",
+        "key": "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          38698,
+          223171
+        ],
+        "surfaces": [
+          "oluş",
+          "an"
+        ]
+      },
+      "candidate_keys": [
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"NOUN\"]],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.62.70/5",
+      "raw": "oluşan",
+      "groups": [
+        "olus_an"
+      ],
+      "excerpt": "tahriş'düzeyi yüksek olursa oluşan olumsuz duygular ,",
+      "p15": "oluş+Verb+Pos^DB+Adj+PresPart",
+      "origin": "metadata",
+      "source_path": {
+        "word": "oluşan",
+        "key": "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          38698,
+          223171
+        ],
+        "surfaces": [
+          "oluş",
+          "an"
+        ]
+      },
+      "candidate_keys": [
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"NOUN\"]],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.70.7/6",
+      "raw": "oluşan",
+      "groups": [
+        "olus_an"
+      ],
+      "excerpt": "insanın iki yarıdan oluşan bir küre biçiminde",
+      "p15": "oluş+Verb+Pos^DB+Adj+PresPart",
+      "origin": "metadata",
+      "source_path": {
+        "word": "oluşan",
+        "key": "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          38698,
+          223171
+        ],
+        "surfaces": [
+          "oluş",
+          "an"
+        ]
+      },
+      "candidate_keys": [
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"NOUN\"]],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.74.2/10",
+      "raw": "oluşan",
+      "groups": [
+        "olus_an"
+      ],
+      "excerpt": "otoparklı 72 konuttan oluşan Begonya Evleri ,",
+      "p15": "oluş+Verb+Pos^DB+Adj+PresPart",
+      "origin": "metadata",
+      "source_path": {
+        "word": "oluşan",
+        "key": "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          38698,
+          223171
+        ],
+        "surfaces": [
+          "oluş",
+          "an"
+        ]
+      },
+      "candidate_keys": [
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"NOUN\"]],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.74.4/7",
+      "raw": "oluşan",
+      "groups": [
+        "olus_an"
+      ],
+      "excerpt": "ayrı tip konutlardan oluşan Begonya Evleri -",
+      "p15": "oluş+Verb+Pos^DB+Adj+PresPart",
+      "origin": "metadata",
+      "source_path": {
+        "word": "oluşan",
+        "key": "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          38698,
+          223171
+        ],
+        "surfaces": [
+          "oluş",
+          "an"
+        ]
+      },
+      "candidate_keys": [
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"NOUN\"]],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.75.10/27",
+      "raw": "oluşan",
+      "groups": [
+        "olus_an"
+      ],
+      "excerpt": "salonu ve saunadan oluşan bu tesisler özellikle",
+      "p15": "oluş+Verb+Pos^DB+Adj+PresPart",
+      "origin": "metadata",
+      "source_path": {
+        "word": "oluşan",
+        "key": "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          38698,
+          223171
+        ],
+        "surfaces": [
+          "oluş",
+          "an"
+        ]
+      },
+      "candidate_keys": [
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"NOUN\"]],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.113.46/6",
+      "raw": "oluşan",
+      "groups": [
+        "olus_an"
+      ],
+      "excerpt": "adında tamamen kızlardan oluşan bir rock grubum",
+      "p15": "oluş+Verb+Pos^DB+Adj+PresPart",
+      "origin": "metadata",
+      "source_path": {
+        "word": "oluşan",
+        "key": "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          38698,
+          223171
+        ],
+        "surfaces": [
+          "oluş",
+          "an"
+        ]
+      },
+      "candidate_keys": [
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"NOUN\"]],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.117.15/0",
+      "raw": "Oluşan",
+      "groups": [
+        "olus_an"
+      ],
+      "excerpt": "Oluşan çatlaklar ayak yaraları",
+      "p15": "oluş+Verb+Pos^DB+Adj+PresPart",
+      "origin": "metadata",
+      "source_path": {
+        "word": "Oluşan",
+        "key": "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          38697,
+          223171
+        ],
+        "surfaces": [
+          "Oluş",
+          "an"
+        ]
+      },
+      "candidate_keys": [
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"NOUN\"]],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.153.59/7",
+      "raw": "oluşan",
+      "groups": [
+        "olus_an"
+      ],
+      "excerpt": "fiyatlarında enflasyonist bekleyişlerle oluşan balon patlamıştır .",
+      "p15": "oluş+Verb+Pos^DB+Adj+PresPart",
+      "origin": "metadata",
+      "source_path": {
+        "word": "oluşan",
+        "key": "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          38698,
+          223171
+        ],
+        "surfaces": [
+          "oluş",
+          "an"
+        ]
+      },
+      "candidate_keys": [
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"NOUN\"]],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.163.54/3",
+      "raw": "oluşan",
+      "groups": [
+        "olus_an"
+      ],
+      "excerpt": "Birbirinden zarif kıyafetlerden oluşan koleksiyonda siyah -",
+      "p15": "oluş+Verb+Pos^DB+Adj+PresPart",
+      "origin": "metadata",
+      "source_path": {
+        "word": "oluşan",
+        "key": "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          38698,
+          223171
+        ],
+        "surfaces": [
+          "oluş",
+          "an"
+        ]
+      },
+      "candidate_keys": [
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"NOUN\"]],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.171.45/14",
+      "raw": "oluşan",
+      "groups": [
+        "olus_an"
+      ],
+      "excerpt": "ve tıraş bıçağından oluşan setlerde , beyefendiler",
+      "p15": "oluş+Verb+Pos^DB+Adj+PresPart",
+      "origin": "metadata",
+      "source_path": {
+        "word": "oluşan",
+        "key": "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          38698,
+          223171
+        ],
+        "surfaces": [
+          "oluş",
+          "an"
+        ]
+      },
+      "candidate_keys": [
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"NOUN\"]],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.186.31/10",
+      "raw": "oluşan",
+      "groups": [
+        "olus_an"
+      ],
+      "excerpt": "üç beş tablodan oluşan bir seri oluşturuyor",
+      "p15": "oluş+Verb+Pos^DB+Adj+PresPart",
+      "origin": "metadata",
+      "source_path": {
+        "word": "oluşan",
+        "key": "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          38698,
+          223171
+        ],
+        "surfaces": [
+          "oluş",
+          "an"
+        ]
+      },
+      "candidate_keys": [
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"NOUN\"]],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.189.30/3",
+      "raw": "oluşan",
+      "groups": [
+        "olus_an"
+      ],
+      "excerpt": "Yaklaşık 1400 CD'den oluşan koleksiyon , başta",
+      "p15": "oluş+Verb+Pos^DB+Adj+PresPart",
+      "origin": "metadata",
+      "source_path": {
+        "word": "oluşan",
+        "key": "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          38698,
+          223171
+        ],
+        "surfaces": [
+          "oluş",
+          "an"
+        ]
+      },
+      "candidate_keys": [
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"NOUN\"]],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.193.66/5",
+      "raw": "oluşan",
+      "groups": [
+        "olus_an"
+      ],
+      "excerpt": "ve Ahmet Köksal'dan oluşan Atlas ekibi ,",
+      "p15": "oluş+Verb+Pos^DB+Adj+PresPart",
+      "origin": "metadata",
+      "source_path": {
+        "word": "oluşan",
+        "key": "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          38698,
+          223171
+        ],
+        "surfaces": [
+          "oluş",
+          "an"
+        ]
+      },
+      "candidate_keys": [
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"NOUN\"]],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.199.35/9",
+      "raw": "oluşan",
+      "groups": [
+        "olus_an"
+      ],
+      "excerpt": "tabağı ve sıcaklardan oluşan kahvaltı mönüsü saat",
+      "p15": "oluş+Verb+Pos^DB+Adj+PresPart",
+      "origin": "metadata",
+      "source_path": {
+        "word": "oluşan",
+        "key": "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          38698,
+          223171
+        ],
+        "surfaces": [
+          "oluş",
+          "an"
+        ]
+      },
+      "candidate_keys": [
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"NOUN\"]],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.199.50/13",
+      "raw": "oluşan",
+      "groups": [
+        "olus_an"
+      ],
+      "excerpt": "- Seçme başlangıçlardan oluşan Banyan Plate -",
+      "p15": "oluş+Verb+Pos^DB+Adj+PresPart",
+      "origin": "metadata",
+      "source_path": {
+        "word": "oluşan",
+        "key": "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          38698,
+          223171
+        ],
+        "surfaces": [
+          "oluş",
+          "an"
+        ]
+      },
+      "candidate_keys": [
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"NOUN\"]],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.279.18/20",
+      "raw": "oluşan",
+      "groups": [
+        "olus_an"
+      ],
+      "excerpt": "fiziksel aktivite yapmaktan oluşan kalp - damar",
+      "p15": "oluş+Verb+Pos^DB+Adj+PresPart",
+      "origin": "metadata",
+      "source_path": {
+        "word": "oluşan",
+        "key": "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          38698,
+          223171
+        ],
+        "surfaces": [
+          "oluş",
+          "an"
+        ]
+      },
+      "candidate_keys": [
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"NOUN\"]],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.303.7/16",
+      "raw": "oluşan",
+      "groups": [
+        "olus_an"
+      ],
+      "excerpt": "yaşanan sorunlardan sonra oluşan şemalar var ;",
+      "p15": "oluş+Verb+Pos^DB+Adj+PresPart",
+      "origin": "metadata",
+      "source_path": {
+        "word": "oluşan",
+        "key": "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          38698,
+          223171
+        ],
+        "surfaces": [
+          "oluş",
+          "an"
+        ]
+      },
+      "candidate_keys": [
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"NOUN\"]],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.312.5/20",
+      "raw": "oluşan",
+      "groups": [
+        "olus_an"
+      ],
+      "excerpt": "ve üç erkekten oluşan Spor Tırmanış Milli",
+      "p15": "oluş+Verb+Pos^DB+Adj+PresPart",
+      "origin": "metadata",
+      "source_path": {
+        "word": "oluşan",
+        "key": "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          38698,
+          223171
+        ],
+        "surfaces": [
+          "oluş",
+          "an"
+        ]
+      },
+      "candidate_keys": [
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"NOUN\"]],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.326.2/21",
+      "raw": "oluşan",
+      "groups": [
+        "olus_an"
+      ],
+      "excerpt": "merkezleri , okullardan oluşan müşteri portföyüne 350",
+      "p15": "oluş+Verb+Pos^DB+Adj+PresPart",
+      "origin": "metadata",
+      "source_path": {
+        "word": "oluşan",
+        "key": "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          38698,
+          223171
+        ],
+        "surfaces": [
+          "oluş",
+          "an"
+        ]
+      },
+      "candidate_keys": [
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"NOUN\"]],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.334.2/3",
+      "raw": "oluşan",
+      "groups": [
+        "olus_an"
+      ],
+      "excerpt": "Sonuç olarak kamuoyunda oluşan imaj da ,",
+      "p15": "oluş+Verb+Pos^DB+Adj+PresPart",
+      "origin": "metadata",
+      "source_path": {
+        "word": "oluşan",
+        "key": "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          38698,
+          223171
+        ],
+        "surfaces": [
+          "oluş",
+          "an"
+        ]
+      },
+      "candidate_keys": [
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"NOUN\"]],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.334.6/4",
+      "raw": "oluşan",
+      "groups": [
+        "olus_an"
+      ],
+      "excerpt": "bankacılar dün piyasada oluşan hareket ve fiyatları",
+      "p15": "oluş+Verb+Pos^DB+Adj+PresPart",
+      "origin": "metadata",
+      "source_path": {
+        "word": "oluşan",
+        "key": "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          38698,
+          223171
+        ],
+        "surfaces": [
+          "oluş",
+          "an"
+        ]
+      },
+      "candidate_keys": [
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"NOUN\"]],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.352.24/15",
+      "raw": "oluşan",
+      "groups": [
+        "olus_an"
+      ],
+      "excerpt": ", şimdiye kadar oluşan zararların önlenmesini istiyor",
+      "p15": "oluş+Verb+Pos^DB+Adj+PresPart",
+      "origin": "metadata",
+      "source_path": {
+        "word": "oluşan",
+        "key": "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "ids": [
+          38698,
+          223171
+        ],
+        "surfaces": [
+          "oluş",
+          "an"
+        ]
+      },
+      "candidate_keys": [
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"ADJ\"]],\"ADJ\"]",
+        "[\"oluş\",\"VERB\",[[\"PART_AN\",\"NOUN\"]],\"NOUN\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "2.1.5507/19",
+      "raw": "oluşacaktır",
+      "groups": [
+        "olus_cop"
+      ],
+      "excerpt": "ortam kimlik uyumsuzluğu oluşacaktır .",
+      "p15": "oluş+Verb+Pos+Fut+A3sg+Cop",
+      "origin": "metadata",
+      "source_path": {
+        "word": "oluşacaktır",
+        "key": "[\"oluş\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"],[\"COP_GENERAL\",\"VERB\"]],\"VERB\"]",
+        "ids": [
+          38698,
+          224206,
+          223729,
+          222943
+        ],
+        "surfaces": [
+          "oluş",
+          "acak",
+          "",
+          "tır"
+        ]
+      },
+      "candidate_keys": [
+        "[\"oluş\",\"VERB\",[[\"PART_FUT\",\"ADJ\"],[\"COP_GENERAL\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"oluş\",\"VERB\",[[\"PART_FUT\",\"NOUN\"],[\"COP_GENERAL\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"oluş\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"AGR_3_SING\",\"-\"],[\"COP_GENERAL\",\"VERB\"]],\"VERB\"]",
+        "[\"oluş\",\"VERB\",[[\"TAM_FUT\",\"-\"],[\"COP_GENERAL\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.337.45/6",
+      "raw": "ekonomik",
+      "groups": [],
+      "excerpt": "kar yüzünden oluşacak ekonomik kayıplarımız giderek artacak",
+      "p15": "ekonomik+Adj",
+      "origin": "single_in_frequency",
+      "source_path": {
+        "word": "ekonomik",
+        "key": "[\"ekonomik\",\"ADJ\",[],\"ADJ\"]",
+        "ids": [
+          209726
+        ],
+        "surfaces": [
+          "ekonomik"
+        ]
+      },
+      "candidate_keys": [
+        "[\"ekonomik\",\"ADJ\",[],\"ADJ\"]"
+      ],
+      "focus": false
+    },
+    {
+      "position": "3.337.45/7",
+      "raw": "kayıplarımız",
+      "groups": [],
+      "excerpt": "yüzünden oluşacak ekonomik kayıplarımız giderek artacak gibi",
+      "p15": "kayıp+Adj^DB+Noun+Zero+A3pl+P1pl+Nom",
+      "origin": "metadata",
+      "source_path": {
+        "word": "kayıplarımız",
+        "key": "[\"kayıp\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_1_PLUR\",\"-\"]],\"NOUN\"]",
+        "ids": [
+          17399,
+          222970,
+          224075
+        ],
+        "surfaces": [
+          "kayıp",
+          "lar",
+          "ımız"
+        ]
+      },
+      "candidate_keys": [
+        "[\"kayıp\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_1_PLUR\",\"-\"]],\"NOUN\"]",
+        "[\"kayıp\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_1_SING\",\"-\"],[\"COP_PRESENT\",\"VERB\"],[\"AGR_1_PLUR\",\"-\"]],\"VERB\"]",
+        "[\"kayıp\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_1_PLUR\",\"-\"]],\"NOUN\"]",
+        "[\"kayıp\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_1_SING\",\"-\"],[\"COP_PRESENT\",\"VERB\"],[\"AGR_1_PLUR\",\"-\"]],\"VERB\"]",
+        "[\"kayıp\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_1_PLUR\",\"-\"]],\"NOUN\"]",
+        "[\"kayıp\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_1_SING\",\"-\"],[\"COP_PRESENT\",\"VERB\"],[\"AGR_1_PLUR\",\"-\"]],\"VERB\"]",
+        "[\"kayıp\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_1_PLUR\",\"-\"]],\"NOUN\"]",
+        "[\"kayıp\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_1_SING\",\"-\"],[\"COP_PRESENT\",\"VERB\"],[\"AGR_1_PLUR\",\"-\"]],\"VERB\"]",
+        "[\"kayıp\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_1_PLUR\",\"-\"]],\"NOUN\"]",
+        "[\"kayıp\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_1_SING\",\"-\"],[\"COP_PRESENT\",\"VERB\"],[\"AGR_1_PLUR\",\"-\"]],\"VERB\"]",
+        "[\"kayıp\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_1_PLUR\",\"-\"]],\"NOUN\"]",
+        "[\"kayıp\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_1_SING\",\"-\"],[\"COP_PRESENT\",\"VERB\"],[\"AGR_1_PLUR\",\"-\"]],\"VERB\"]"
+      ],
+      "focus": false
+    }
+  ],
+  "independent": false,
+  "applied": false
+}

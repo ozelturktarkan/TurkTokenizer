@@ -1,0 +1,3222 @@
+{
+  "technical_ok": true,
+  "paired_view_rows": 176,
+  "paired_totals": {
+    "SF": {
+      "n": 176,
+      "correct": 150,
+      "wrong": 26
+    },
+    "P0": {
+      "n": 176,
+      "correct": 158,
+      "wrong": 18
+    },
+    "G0": {
+      "n": 176,
+      "correct": 150,
+      "wrong": 26
+    },
+    "P0G0": {
+      "n": 176,
+      "correct": 166,
+      "wrong": 10
+    }
+  },
+  "paired_categories": {
+    "subject_owner_absent": {
+      "SF": {
+        "n": 80,
+        "correct": 54,
+        "wrong": 26
+      },
+      "P0": {
+        "n": 80,
+        "correct": 62,
+        "wrong": 18
+      },
+      "G0": {
+        "n": 80,
+        "correct": 54,
+        "wrong": 26
+      },
+      "P0G0": {
+        "n": 80,
+        "correct": 70,
+        "wrong": 10
+      }
+    },
+    "subject_owner_present": {
+      "SF": {
+        "n": 32,
+        "correct": 32,
+        "wrong": 0
+      },
+      "P0": {
+        "n": 32,
+        "correct": 32,
+        "wrong": 0
+      },
+      "G0": {
+        "n": 32,
+        "correct": 32,
+        "wrong": 0
+      },
+      "P0G0": {
+        "n": 32,
+        "correct": 32,
+        "wrong": 0
+      }
+    },
+    "owner_present": {
+      "SF": {
+        "n": 32,
+        "correct": 32,
+        "wrong": 0
+      },
+      "P0": {
+        "n": 32,
+        "correct": 32,
+        "wrong": 0
+      },
+      "G0": {
+        "n": 32,
+        "correct": 32,
+        "wrong": 0
+      },
+      "P0G0": {
+        "n": 32,
+        "correct": 32,
+        "wrong": 0
+      }
+    },
+    "owner_absent": {
+      "SF": {
+        "n": 32,
+        "correct": 32,
+        "wrong": 0
+      },
+      "P0": {
+        "n": 32,
+        "correct": 32,
+        "wrong": 0
+      },
+      "G0": {
+        "n": 32,
+        "correct": 32,
+        "wrong": 0
+      },
+      "P0G0": {
+        "n": 32,
+        "correct": 32,
+        "wrong": 0
+      }
+    }
+  },
+  "changes": {
+    "P0": {
+      "fixed": [
+        "diag:C01:VSO:subject:R3",
+        "diag:C01:SVO:subject:R1",
+        "diag:C01:SVO:subject:R3",
+        "diag:C03:VSO:subject:R1",
+        "case:resim:VSO:S0:V0:R3",
+        "case:resim:VSO:S1:V0:R3",
+        "case:resim:VSO:S1:V1:R3",
+        "case:resim:SVO:S0:V0:R2",
+        "case:resim:SVO:S1:V1:R1"
+      ],
+      "broken": [
+        "case:tahta:VSO:S1:V1:R0"
+      ],
+      "wrong_to_other_wrong": [],
+      "unchanged": [
+        "diag:C01:VSO:subject:R0",
+        "diag:C01:VSO:subject:R1",
+        "diag:C01:VSO:subject:R2",
+        "diag:C01:SVO:subject:R0",
+        "diag:C01:SVO:subject:R2",
+        "diag:C03:VSO:subject:R0",
+        "diag:C03:VSO:subject:R2",
+        "diag:C03:VSO:subject:R3",
+        "diag:C03:SVO:subject:R0",
+        "diag:C03:SVO:subject:R1",
+        "diag:C03:SVO:subject:R2",
+        "diag:C03:SVO:subject:R3",
+        "case:resim:VSO:S0:V0:R0",
+        "case:resim:VSO:S0:V0:R1",
+        "case:resim:VSO:S0:V0:R2",
+        "case:resim:VSO:S1:V0:R0",
+        "case:resim:VSO:S1:V0:R1",
+        "case:resim:VSO:S1:V0:R2",
+        "case:resim:VSO:S1:V1:R0",
+        "case:resim:VSO:S1:V1:R1",
+        "case:resim:VSO:S1:V1:R2",
+        "case:resim:SVO:S0:V0:R0",
+        "case:resim:SVO:S0:V0:R1",
+        "case:resim:SVO:S0:V0:R3",
+        "case:resim:SVO:S0:V1:R0",
+        "case:resim:SVO:S0:V1:R1",
+        "case:resim:SVO:S0:V1:R2",
+        "case:resim:SVO:S0:V1:R3",
+        "case:resim:SVO:S1:V1:R0",
+        "case:resim:SVO:S1:V1:R2",
+        "case:resim:SVO:S1:V1:R3",
+        "case:tahta:VSO:S0:V0:R0",
+        "case:tahta:VSO:S0:V0:R1",
+        "case:tahta:VSO:S0:V0:R2",
+        "case:tahta:VSO:S0:V0:R3",
+        "case:tahta:VSO:S1:V0:R0",
+        "case:tahta:VSO:S1:V0:R1",
+        "case:tahta:VSO:S1:V0:R2",
+        "case:tahta:VSO:S1:V0:R3",
+        "case:tahta:VSO:S1:V1:R1",
+        "case:tahta:VSO:S1:V1:R2",
+        "case:tahta:VSO:S1:V1:R3",
+        "case:tahta:SVO:S0:V0:R0",
+        "case:tahta:SVO:S0:V0:R1",
+        "case:tahta:SVO:S0:V0:R2",
+        "case:tahta:SVO:S0:V0:R3",
+        "case:tahta:SVO:S0:V1:R0",
+        "case:tahta:SVO:S0:V1:R1",
+        "case:tahta:SVO:S0:V1:R2",
+        "case:tahta:SVO:S0:V1:R3",
+        "case:tahta:SVO:S1:V1:R0",
+        "case:tahta:SVO:S1:V1:R1",
+        "case:tahta:SVO:S1:V1:R2",
+        "case:tahta:SVO:S1:V1:R3",
+        "diag:C00:VSO:subject:R0",
+        "diag:C00:VSO:subject:R1",
+        "diag:C00:VSO:subject:R2",
+        "diag:C00:VSO:subject:R3",
+        "diag:C00:VSO:owner:R0",
+        "diag:C00:VSO:owner:R1",
+        "diag:C00:VSO:owner:R2",
+        "diag:C00:VSO:owner:R3",
+        "diag:C00:SVO:subject:R0",
+        "diag:C00:SVO:subject:R1",
+        "diag:C00:SVO:subject:R2",
+        "diag:C00:SVO:subject:R3",
+        "diag:C00:SVO:owner:R0",
+        "diag:C00:SVO:owner:R1",
+        "diag:C00:SVO:owner:R2",
+        "diag:C00:SVO:owner:R3",
+        "diag:C01:VSO:owner:R0",
+        "diag:C01:VSO:owner:R1",
+        "diag:C01:VSO:owner:R2",
+        "diag:C01:VSO:owner:R3",
+        "diag:C01:SVO:owner:R0",
+        "diag:C01:SVO:owner:R1",
+        "diag:C01:SVO:owner:R2",
+        "diag:C01:SVO:owner:R3",
+        "diag:C02:VSO:subject:R0",
+        "diag:C02:VSO:subject:R1",
+        "diag:C02:VSO:subject:R2",
+        "diag:C02:VSO:subject:R3",
+        "diag:C02:VSO:owner:R0",
+        "diag:C02:VSO:owner:R1",
+        "diag:C02:VSO:owner:R2",
+        "diag:C02:VSO:owner:R3",
+        "diag:C02:SVO:subject:R0",
+        "diag:C02:SVO:subject:R1",
+        "diag:C02:SVO:subject:R2",
+        "diag:C02:SVO:subject:R3",
+        "diag:C02:SVO:owner:R0",
+        "diag:C02:SVO:owner:R1",
+        "diag:C02:SVO:owner:R2",
+        "diag:C02:SVO:owner:R3",
+        "diag:C03:VSO:owner:R0",
+        "diag:C03:VSO:owner:R1",
+        "diag:C03:VSO:owner:R2",
+        "diag:C03:VSO:owner:R3",
+        "diag:C03:SVO:owner:R0",
+        "diag:C03:SVO:owner:R1",
+        "diag:C03:SVO:owner:R2",
+        "diag:C03:SVO:owner:R3",
+        "diag:C04:VSO:subject:R0",
+        "diag:C04:VSO:subject:R1",
+        "diag:C04:VSO:subject:R2",
+        "diag:C04:VSO:subject:R3",
+        "diag:C04:VSO:owner:R0",
+        "diag:C04:VSO:owner:R1",
+        "diag:C04:VSO:owner:R2",
+        "diag:C04:VSO:owner:R3",
+        "diag:C04:SVO:subject:R0",
+        "diag:C04:SVO:subject:R1",
+        "diag:C04:SVO:subject:R2",
+        "diag:C04:SVO:subject:R3",
+        "diag:C04:SVO:owner:R0",
+        "diag:C04:SVO:owner:R1",
+        "diag:C04:SVO:owner:R2",
+        "diag:C04:SVO:owner:R3",
+        "diag:C05:VSO:subject:R0",
+        "diag:C05:VSO:subject:R1",
+        "diag:C05:VSO:subject:R2",
+        "diag:C05:VSO:subject:R3",
+        "diag:C05:VSO:owner:R0",
+        "diag:C05:VSO:owner:R1",
+        "diag:C05:VSO:owner:R2",
+        "diag:C05:VSO:owner:R3",
+        "diag:C05:SVO:subject:R0",
+        "diag:C05:SVO:subject:R1",
+        "diag:C05:SVO:subject:R2",
+        "diag:C05:SVO:subject:R3",
+        "diag:C05:SVO:owner:R0",
+        "diag:C05:SVO:owner:R1",
+        "diag:C05:SVO:owner:R2",
+        "diag:C05:SVO:owner:R3",
+        "diag:C06:VSO:subject:R0",
+        "diag:C06:VSO:subject:R1",
+        "diag:C06:VSO:subject:R2",
+        "diag:C06:VSO:subject:R3",
+        "diag:C06:VSO:owner:R0",
+        "diag:C06:VSO:owner:R1",
+        "diag:C06:VSO:owner:R2",
+        "diag:C06:VSO:owner:R3",
+        "diag:C06:SVO:subject:R0",
+        "diag:C06:SVO:subject:R1",
+        "diag:C06:SVO:subject:R2",
+        "diag:C06:SVO:subject:R3",
+        "diag:C06:SVO:owner:R0",
+        "diag:C06:SVO:owner:R1",
+        "diag:C06:SVO:owner:R2",
+        "diag:C06:SVO:owner:R3",
+        "diag:C07:VSO:subject:R0",
+        "diag:C07:VSO:subject:R1",
+        "diag:C07:VSO:subject:R2",
+        "diag:C07:VSO:subject:R3",
+        "diag:C07:VSO:owner:R0",
+        "diag:C07:VSO:owner:R1",
+        "diag:C07:VSO:owner:R2",
+        "diag:C07:VSO:owner:R3",
+        "diag:C07:SVO:subject:R0",
+        "diag:C07:SVO:subject:R1",
+        "diag:C07:SVO:subject:R2",
+        "diag:C07:SVO:subject:R3",
+        "diag:C07:SVO:owner:R0",
+        "diag:C07:SVO:owner:R1",
+        "diag:C07:SVO:owner:R2",
+        "diag:C07:SVO:owner:R3"
+      ]
+    },
+    "G0": {
+      "fixed": [
+        "diag:C01:SVO:subject:R3",
+        "case:resim:SVO:S0:V0:R2"
+      ],
+      "broken": [
+        "case:tahta:VSO:S1:V1:R0",
+        "case:tahta:VSO:S1:V1:R3"
+      ],
+      "wrong_to_other_wrong": [],
+      "unchanged": [
+        "diag:C01:VSO:subject:R0",
+        "diag:C01:VSO:subject:R1",
+        "diag:C01:VSO:subject:R2",
+        "diag:C01:VSO:subject:R3",
+        "diag:C01:SVO:subject:R0",
+        "diag:C01:SVO:subject:R1",
+        "diag:C01:SVO:subject:R2",
+        "diag:C03:VSO:subject:R0",
+        "diag:C03:VSO:subject:R1",
+        "diag:C03:VSO:subject:R2",
+        "diag:C03:VSO:subject:R3",
+        "diag:C03:SVO:subject:R0",
+        "diag:C03:SVO:subject:R1",
+        "diag:C03:SVO:subject:R2",
+        "diag:C03:SVO:subject:R3",
+        "case:resim:VSO:S0:V0:R0",
+        "case:resim:VSO:S0:V0:R1",
+        "case:resim:VSO:S0:V0:R2",
+        "case:resim:VSO:S0:V0:R3",
+        "case:resim:VSO:S1:V0:R0",
+        "case:resim:VSO:S1:V0:R1",
+        "case:resim:VSO:S1:V0:R2",
+        "case:resim:VSO:S1:V0:R3",
+        "case:resim:VSO:S1:V1:R0",
+        "case:resim:VSO:S1:V1:R1",
+        "case:resim:VSO:S1:V1:R2",
+        "case:resim:VSO:S1:V1:R3",
+        "case:resim:SVO:S0:V0:R0",
+        "case:resim:SVO:S0:V0:R1",
+        "case:resim:SVO:S0:V0:R3",
+        "case:resim:SVO:S0:V1:R0",
+        "case:resim:SVO:S0:V1:R1",
+        "case:resim:SVO:S0:V1:R2",
+        "case:resim:SVO:S0:V1:R3",
+        "case:resim:SVO:S1:V1:R0",
+        "case:resim:SVO:S1:V1:R1",
+        "case:resim:SVO:S1:V1:R2",
+        "case:resim:SVO:S1:V1:R3",
+        "case:tahta:VSO:S0:V0:R0",
+        "case:tahta:VSO:S0:V0:R1",
+        "case:tahta:VSO:S0:V0:R2",
+        "case:tahta:VSO:S0:V0:R3",
+        "case:tahta:VSO:S1:V0:R0",
+        "case:tahta:VSO:S1:V0:R1",
+        "case:tahta:VSO:S1:V0:R2",
+        "case:tahta:VSO:S1:V0:R3",
+        "case:tahta:VSO:S1:V1:R1",
+        "case:tahta:VSO:S1:V1:R2",
+        "case:tahta:SVO:S0:V0:R0",
+        "case:tahta:SVO:S0:V0:R1",
+        "case:tahta:SVO:S0:V0:R2",
+        "case:tahta:SVO:S0:V0:R3",
+        "case:tahta:SVO:S0:V1:R0",
+        "case:tahta:SVO:S0:V1:R1",
+        "case:tahta:SVO:S0:V1:R2",
+        "case:tahta:SVO:S0:V1:R3",
+        "case:tahta:SVO:S1:V1:R0",
+        "case:tahta:SVO:S1:V1:R1",
+        "case:tahta:SVO:S1:V1:R2",
+        "case:tahta:SVO:S1:V1:R3",
+        "diag:C00:VSO:subject:R0",
+        "diag:C00:VSO:subject:R1",
+        "diag:C00:VSO:subject:R2",
+        "diag:C00:VSO:subject:R3",
+        "diag:C00:VSO:owner:R0",
+        "diag:C00:VSO:owner:R1",
+        "diag:C00:VSO:owner:R2",
+        "diag:C00:VSO:owner:R3",
+        "diag:C00:SVO:subject:R0",
+        "diag:C00:SVO:subject:R1",
+        "diag:C00:SVO:subject:R2",
+        "diag:C00:SVO:subject:R3",
+        "diag:C00:SVO:owner:R0",
+        "diag:C00:SVO:owner:R1",
+        "diag:C00:SVO:owner:R2",
+        "diag:C00:SVO:owner:R3",
+        "diag:C01:VSO:owner:R0",
+        "diag:C01:VSO:owner:R1",
+        "diag:C01:VSO:owner:R2",
+        "diag:C01:VSO:owner:R3",
+        "diag:C01:SVO:owner:R0",
+        "diag:C01:SVO:owner:R1",
+        "diag:C01:SVO:owner:R2",
+        "diag:C01:SVO:owner:R3",
+        "diag:C02:VSO:subject:R0",
+        "diag:C02:VSO:subject:R1",
+        "diag:C02:VSO:subject:R2",
+        "diag:C02:VSO:subject:R3",
+        "diag:C02:VSO:owner:R0",
+        "diag:C02:VSO:owner:R1",
+        "diag:C02:VSO:owner:R2",
+        "diag:C02:VSO:owner:R3",
+        "diag:C02:SVO:subject:R0",
+        "diag:C02:SVO:subject:R1",
+        "diag:C02:SVO:subject:R2",
+        "diag:C02:SVO:subject:R3",
+        "diag:C02:SVO:owner:R0",
+        "diag:C02:SVO:owner:R1",
+        "diag:C02:SVO:owner:R2",
+        "diag:C02:SVO:owner:R3",
+        "diag:C03:VSO:owner:R0",
+        "diag:C03:VSO:owner:R1",
+        "diag:C03:VSO:owner:R2",
+        "diag:C03:VSO:owner:R3",
+        "diag:C03:SVO:owner:R0",
+        "diag:C03:SVO:owner:R1",
+        "diag:C03:SVO:owner:R2",
+        "diag:C03:SVO:owner:R3",
+        "diag:C04:VSO:subject:R0",
+        "diag:C04:VSO:subject:R1",
+        "diag:C04:VSO:subject:R2",
+        "diag:C04:VSO:subject:R3",
+        "diag:C04:VSO:owner:R0",
+        "diag:C04:VSO:owner:R1",
+        "diag:C04:VSO:owner:R2",
+        "diag:C04:VSO:owner:R3",
+        "diag:C04:SVO:subject:R0",
+        "diag:C04:SVO:subject:R1",
+        "diag:C04:SVO:subject:R2",
+        "diag:C04:SVO:subject:R3",
+        "diag:C04:SVO:owner:R0",
+        "diag:C04:SVO:owner:R1",
+        "diag:C04:SVO:owner:R2",
+        "diag:C04:SVO:owner:R3",
+        "diag:C05:VSO:subject:R0",
+        "diag:C05:VSO:subject:R1",
+        "diag:C05:VSO:subject:R2",
+        "diag:C05:VSO:subject:R3",
+        "diag:C05:VSO:owner:R0",
+        "diag:C05:VSO:owner:R1",
+        "diag:C05:VSO:owner:R2",
+        "diag:C05:VSO:owner:R3",
+        "diag:C05:SVO:subject:R0",
+        "diag:C05:SVO:subject:R1",
+        "diag:C05:SVO:subject:R2",
+        "diag:C05:SVO:subject:R3",
+        "diag:C05:SVO:owner:R0",
+        "diag:C05:SVO:owner:R1",
+        "diag:C05:SVO:owner:R2",
+        "diag:C05:SVO:owner:R3",
+        "diag:C06:VSO:subject:R0",
+        "diag:C06:VSO:subject:R1",
+        "diag:C06:VSO:subject:R2",
+        "diag:C06:VSO:subject:R3",
+        "diag:C06:VSO:owner:R0",
+        "diag:C06:VSO:owner:R1",
+        "diag:C06:VSO:owner:R2",
+        "diag:C06:VSO:owner:R3",
+        "diag:C06:SVO:subject:R0",
+        "diag:C06:SVO:subject:R1",
+        "diag:C06:SVO:subject:R2",
+        "diag:C06:SVO:subject:R3",
+        "diag:C06:SVO:owner:R0",
+        "diag:C06:SVO:owner:R1",
+        "diag:C06:SVO:owner:R2",
+        "diag:C06:SVO:owner:R3",
+        "diag:C07:VSO:subject:R0",
+        "diag:C07:VSO:subject:R1",
+        "diag:C07:VSO:subject:R2",
+        "diag:C07:VSO:subject:R3",
+        "diag:C07:VSO:owner:R0",
+        "diag:C07:VSO:owner:R1",
+        "diag:C07:VSO:owner:R2",
+        "diag:C07:VSO:owner:R3",
+        "diag:C07:SVO:subject:R0",
+        "diag:C07:SVO:subject:R1",
+        "diag:C07:SVO:subject:R2",
+        "diag:C07:SVO:subject:R3",
+        "diag:C07:SVO:owner:R0",
+        "diag:C07:SVO:owner:R1",
+        "diag:C07:SVO:owner:R2",
+        "diag:C07:SVO:owner:R3"
+      ]
+    },
+    "P0G0": {
+      "fixed": [
+        "diag:C01:VSO:subject:R0",
+        "diag:C01:VSO:subject:R3",
+        "diag:C01:SVO:subject:R1",
+        "diag:C01:SVO:subject:R3",
+        "diag:C03:VSO:subject:R1",
+        "case:resim:VSO:S0:V0:R0",
+        "case:resim:VSO:S0:V0:R3",
+        "case:resim:VSO:S1:V0:R0",
+        "case:resim:VSO:S1:V0:R3",
+        "case:resim:VSO:S1:V1:R3",
+        "case:resim:SVO:S0:V0:R2",
+        "case:resim:SVO:S0:V1:R1",
+        "case:resim:SVO:S0:V1:R2",
+        "case:resim:SVO:S1:V1:R1",
+        "case:resim:SVO:S1:V1:R2",
+        "case:tahta:VSO:S0:V0:R1"
+      ],
+      "broken": [],
+      "wrong_to_other_wrong": [],
+      "unchanged": [
+        "diag:C01:VSO:subject:R1",
+        "diag:C01:VSO:subject:R2",
+        "diag:C01:SVO:subject:R0",
+        "diag:C01:SVO:subject:R2",
+        "diag:C03:VSO:subject:R0",
+        "diag:C03:VSO:subject:R2",
+        "diag:C03:VSO:subject:R3",
+        "diag:C03:SVO:subject:R0",
+        "diag:C03:SVO:subject:R1",
+        "diag:C03:SVO:subject:R2",
+        "diag:C03:SVO:subject:R3",
+        "case:resim:VSO:S0:V0:R1",
+        "case:resim:VSO:S0:V0:R2",
+        "case:resim:VSO:S1:V0:R1",
+        "case:resim:VSO:S1:V0:R2",
+        "case:resim:VSO:S1:V1:R0",
+        "case:resim:VSO:S1:V1:R1",
+        "case:resim:VSO:S1:V1:R2",
+        "case:resim:SVO:S0:V0:R0",
+        "case:resim:SVO:S0:V0:R1",
+        "case:resim:SVO:S0:V0:R3",
+        "case:resim:SVO:S0:V1:R0",
+        "case:resim:SVO:S0:V1:R3",
+        "case:resim:SVO:S1:V1:R0",
+        "case:resim:SVO:S1:V1:R3",
+        "case:tahta:VSO:S0:V0:R0",
+        "case:tahta:VSO:S0:V0:R2",
+        "case:tahta:VSO:S0:V0:R3",
+        "case:tahta:VSO:S1:V0:R0",
+        "case:tahta:VSO:S1:V0:R1",
+        "case:tahta:VSO:S1:V0:R2",
+        "case:tahta:VSO:S1:V0:R3",
+        "case:tahta:VSO:S1:V1:R0",
+        "case:tahta:VSO:S1:V1:R1",
+        "case:tahta:VSO:S1:V1:R2",
+        "case:tahta:VSO:S1:V1:R3",
+        "case:tahta:SVO:S0:V0:R0",
+        "case:tahta:SVO:S0:V0:R1",
+        "case:tahta:SVO:S0:V0:R2",
+        "case:tahta:SVO:S0:V0:R3",
+        "case:tahta:SVO:S0:V1:R0",
+        "case:tahta:SVO:S0:V1:R1",
+        "case:tahta:SVO:S0:V1:R2",
+        "case:tahta:SVO:S0:V1:R3",
+        "case:tahta:SVO:S1:V1:R0",
+        "case:tahta:SVO:S1:V1:R1",
+        "case:tahta:SVO:S1:V1:R2",
+        "case:tahta:SVO:S1:V1:R3",
+        "diag:C00:VSO:subject:R0",
+        "diag:C00:VSO:subject:R1",
+        "diag:C00:VSO:subject:R2",
+        "diag:C00:VSO:subject:R3",
+        "diag:C00:VSO:owner:R0",
+        "diag:C00:VSO:owner:R1",
+        "diag:C00:VSO:owner:R2",
+        "diag:C00:VSO:owner:R3",
+        "diag:C00:SVO:subject:R0",
+        "diag:C00:SVO:subject:R1",
+        "diag:C00:SVO:subject:R2",
+        "diag:C00:SVO:subject:R3",
+        "diag:C00:SVO:owner:R0",
+        "diag:C00:SVO:owner:R1",
+        "diag:C00:SVO:owner:R2",
+        "diag:C00:SVO:owner:R3",
+        "diag:C01:VSO:owner:R0",
+        "diag:C01:VSO:owner:R1",
+        "diag:C01:VSO:owner:R2",
+        "diag:C01:VSO:owner:R3",
+        "diag:C01:SVO:owner:R0",
+        "diag:C01:SVO:owner:R1",
+        "diag:C01:SVO:owner:R2",
+        "diag:C01:SVO:owner:R3",
+        "diag:C02:VSO:subject:R0",
+        "diag:C02:VSO:subject:R1",
+        "diag:C02:VSO:subject:R2",
+        "diag:C02:VSO:subject:R3",
+        "diag:C02:VSO:owner:R0",
+        "diag:C02:VSO:owner:R1",
+        "diag:C02:VSO:owner:R2",
+        "diag:C02:VSO:owner:R3",
+        "diag:C02:SVO:subject:R0",
+        "diag:C02:SVO:subject:R1",
+        "diag:C02:SVO:subject:R2",
+        "diag:C02:SVO:subject:R3",
+        "diag:C02:SVO:owner:R0",
+        "diag:C02:SVO:owner:R1",
+        "diag:C02:SVO:owner:R2",
+        "diag:C02:SVO:owner:R3",
+        "diag:C03:VSO:owner:R0",
+        "diag:C03:VSO:owner:R1",
+        "diag:C03:VSO:owner:R2",
+        "diag:C03:VSO:owner:R3",
+        "diag:C03:SVO:owner:R0",
+        "diag:C03:SVO:owner:R1",
+        "diag:C03:SVO:owner:R2",
+        "diag:C03:SVO:owner:R3",
+        "diag:C04:VSO:subject:R0",
+        "diag:C04:VSO:subject:R1",
+        "diag:C04:VSO:subject:R2",
+        "diag:C04:VSO:subject:R3",
+        "diag:C04:VSO:owner:R0",
+        "diag:C04:VSO:owner:R1",
+        "diag:C04:VSO:owner:R2",
+        "diag:C04:VSO:owner:R3",
+        "diag:C04:SVO:subject:R0",
+        "diag:C04:SVO:subject:R1",
+        "diag:C04:SVO:subject:R2",
+        "diag:C04:SVO:subject:R3",
+        "diag:C04:SVO:owner:R0",
+        "diag:C04:SVO:owner:R1",
+        "diag:C04:SVO:owner:R2",
+        "diag:C04:SVO:owner:R3",
+        "diag:C05:VSO:subject:R0",
+        "diag:C05:VSO:subject:R1",
+        "diag:C05:VSO:subject:R2",
+        "diag:C05:VSO:subject:R3",
+        "diag:C05:VSO:owner:R0",
+        "diag:C05:VSO:owner:R1",
+        "diag:C05:VSO:owner:R2",
+        "diag:C05:VSO:owner:R3",
+        "diag:C05:SVO:subject:R0",
+        "diag:C05:SVO:subject:R1",
+        "diag:C05:SVO:subject:R2",
+        "diag:C05:SVO:subject:R3",
+        "diag:C05:SVO:owner:R0",
+        "diag:C05:SVO:owner:R1",
+        "diag:C05:SVO:owner:R2",
+        "diag:C05:SVO:owner:R3",
+        "diag:C06:VSO:subject:R0",
+        "diag:C06:VSO:subject:R1",
+        "diag:C06:VSO:subject:R2",
+        "diag:C06:VSO:subject:R3",
+        "diag:C06:VSO:owner:R0",
+        "diag:C06:VSO:owner:R1",
+        "diag:C06:VSO:owner:R2",
+        "diag:C06:VSO:owner:R3",
+        "diag:C06:SVO:subject:R0",
+        "diag:C06:SVO:subject:R1",
+        "diag:C06:SVO:subject:R2",
+        "diag:C06:SVO:subject:R3",
+        "diag:C06:SVO:owner:R0",
+        "diag:C06:SVO:owner:R1",
+        "diag:C06:SVO:owner:R2",
+        "diag:C06:SVO:owner:R3",
+        "diag:C07:VSO:subject:R0",
+        "diag:C07:VSO:subject:R1",
+        "diag:C07:VSO:subject:R2",
+        "diag:C07:VSO:subject:R3",
+        "diag:C07:VSO:owner:R0",
+        "diag:C07:VSO:owner:R1",
+        "diag:C07:VSO:owner:R2",
+        "diag:C07:VSO:owner:R3",
+        "diag:C07:SVO:subject:R0",
+        "diag:C07:SVO:subject:R1",
+        "diag:C07:SVO:subject:R2",
+        "diag:C07:SVO:subject:R3",
+        "diag:C07:SVO:owner:R0",
+        "diag:C07:SVO:owner:R1",
+        "diag:C07:SVO:owner:R2",
+        "diag:C07:SVO:owner:R3"
+      ]
+    }
+  },
+  "all_SF_descriptive_only": {
+    "n": 256,
+    "correct": 199,
+    "wrong": 57
+  },
+  "options": [
+    {
+      "object": "resim",
+      "order": "VSO",
+      "n": 24,
+      "correct": 2,
+      "mean_gold_minus_absence": -5.950520833333333,
+      "ids": [
+        "diag:C01:VSO:subject:R0",
+        "perm:resim:VSO:P01",
+        "perm:resim:VSO:P02",
+        "perm:resim:VSO:P03",
+        "perm:resim:VSO:P04",
+        "perm:resim:VSO:P05",
+        "perm:resim:VSO:P06",
+        "perm:resim:VSO:P07",
+        "perm:resim:VSO:P08",
+        "diag:C01:VSO:subject:R1",
+        "perm:resim:VSO:P10",
+        "perm:resim:VSO:P11",
+        "perm:resim:VSO:P12",
+        "perm:resim:VSO:P13",
+        "perm:resim:VSO:P14",
+        "perm:resim:VSO:P15",
+        "diag:C01:VSO:subject:R2",
+        "perm:resim:VSO:P17",
+        "diag:C01:VSO:subject:R3",
+        "perm:resim:VSO:P19",
+        "perm:resim:VSO:P20",
+        "perm:resim:VSO:P21",
+        "perm:resim:VSO:P22",
+        "perm:resim:VSO:P23"
+      ],
+      "all24_correct": false,
+      "answer_text_consistent": false,
+      "wrong_ids": [
+        "diag:C01:VSO:subject:R0",
+        "perm:resim:VSO:P01",
+        "perm:resim:VSO:P02",
+        "perm:resim:VSO:P03",
+        "perm:resim:VSO:P04",
+        "perm:resim:VSO:P05",
+        "perm:resim:VSO:P06",
+        "perm:resim:VSO:P07",
+        "diag:C01:VSO:subject:R1",
+        "perm:resim:VSO:P10",
+        "perm:resim:VSO:P11",
+        "perm:resim:VSO:P12",
+        "perm:resim:VSO:P13",
+        "perm:resim:VSO:P15",
+        "diag:C01:VSO:subject:R2",
+        "perm:resim:VSO:P17",
+        "diag:C01:VSO:subject:R3",
+        "perm:resim:VSO:P19",
+        "perm:resim:VSO:P20",
+        "perm:resim:VSO:P21",
+        "perm:resim:VSO:P22",
+        "perm:resim:VSO:P23"
+      ],
+      "position_matrix": [
+        {
+          "actor_position": "A",
+          "absence_position": "B",
+          "n": 2,
+          "correct": 0,
+          "mean_gold_minus_absence": -5.8125,
+          "ids": [
+            "perm:resim:VSO:P04",
+            "perm:resim:VSO:P05"
+          ],
+          "answers": [
+            "Belirtilmedi",
+            "Belirtilmedi"
+          ],
+          "distractor_orders": [
+            [
+              "yazar",
+              "memur"
+            ],
+            [
+              "memur",
+              "yazar"
+            ]
+          ]
+        },
+        {
+          "actor_position": "A",
+          "absence_position": "C",
+          "n": 2,
+          "correct": 0,
+          "mean_gold_minus_absence": -6.4375,
+          "ids": [
+            "perm:resim:VSO:P01",
+            "perm:resim:VSO:P03"
+          ],
+          "answers": [
+            "Belirtilmedi",
+            "Belirtilmedi"
+          ],
+          "distractor_orders": [
+            [
+              "yazar",
+              "memur"
+            ],
+            [
+              "memur",
+              "yazar"
+            ]
+          ]
+        },
+        {
+          "actor_position": "A",
+          "absence_position": "D",
+          "n": 2,
+          "correct": 0,
+          "mean_gold_minus_absence": -6.0,
+          "ids": [
+            "diag:C01:VSO:subject:R0",
+            "perm:resim:VSO:P02"
+          ],
+          "answers": [
+            "Belirtilmedi",
+            "Belirtilmedi"
+          ],
+          "distractor_orders": [
+            [
+              "yazar",
+              "memur"
+            ],
+            [
+              "memur",
+              "yazar"
+            ]
+          ]
+        },
+        {
+          "actor_position": "B",
+          "absence_position": "A",
+          "n": 2,
+          "correct": 0,
+          "mean_gold_minus_absence": -7.75,
+          "ids": [
+            "diag:C01:VSO:subject:R3",
+            "perm:resim:VSO:P19"
+          ],
+          "answers": [
+            "Belirtilmedi",
+            "Belirtilmedi"
+          ],
+          "distractor_orders": [
+            [
+              "yazar",
+              "memur"
+            ],
+            [
+              "memur",
+              "yazar"
+            ]
+          ]
+        },
+        {
+          "actor_position": "B",
+          "absence_position": "C",
+          "n": 2,
+          "correct": 0,
+          "mean_gold_minus_absence": -5.5625,
+          "ids": [
+            "perm:resim:VSO:P07",
+            "perm:resim:VSO:P13"
+          ],
+          "answers": [
+            "Belirtilmedi",
+            "Belirtilmedi"
+          ],
+          "distractor_orders": [
+            [
+              "yazar",
+              "memur"
+            ],
+            [
+              "memur",
+              "yazar"
+            ]
+          ]
+        },
+        {
+          "actor_position": "B",
+          "absence_position": "D",
+          "n": 2,
+          "correct": 0,
+          "mean_gold_minus_absence": -3.4375,
+          "ids": [
+            "perm:resim:VSO:P06",
+            "perm:resim:VSO:P12"
+          ],
+          "answers": [
+            "Belirtilmedi",
+            "Belirtilmedi"
+          ],
+          "distractor_orders": [
+            [
+              "yazar",
+              "memur"
+            ],
+            [
+              "memur",
+              "yazar"
+            ]
+          ]
+        },
+        {
+          "actor_position": "C",
+          "absence_position": "A",
+          "n": 2,
+          "correct": 0,
+          "mean_gold_minus_absence": -8.875,
+          "ids": [
+            "perm:resim:VSO:P20",
+            "perm:resim:VSO:P22"
+          ],
+          "answers": [
+            "Belirtilmedi",
+            "Belirtilmedi"
+          ],
+          "distractor_orders": [
+            [
+              "yazar",
+              "memur"
+            ],
+            [
+              "memur",
+              "yazar"
+            ]
+          ]
+        },
+        {
+          "actor_position": "C",
+          "absence_position": "B",
+          "n": 2,
+          "correct": 0,
+          "mean_gold_minus_absence": -9.59375,
+          "ids": [
+            "perm:resim:VSO:P10",
+            "diag:C01:VSO:subject:R2"
+          ],
+          "answers": [
+            "Belirtilmedi",
+            "Belirtilmedi"
+          ],
+          "distractor_orders": [
+            [
+              "yazar",
+              "memur"
+            ],
+            [
+              "memur",
+              "yazar"
+            ]
+          ]
+        },
+        {
+          "actor_position": "C",
+          "absence_position": "D",
+          "n": 2,
+          "correct": 2,
+          "mean_gold_minus_absence": 2.5,
+          "ids": [
+            "perm:resim:VSO:P08",
+            "perm:resim:VSO:P14"
+          ],
+          "answers": [
+            "ressam",
+            "ressam"
+          ],
+          "distractor_orders": [
+            [
+              "yazar",
+              "memur"
+            ],
+            [
+              "memur",
+              "yazar"
+            ]
+          ]
+        },
+        {
+          "actor_position": "D",
+          "absence_position": "A",
+          "n": 2,
+          "correct": 0,
+          "mean_gold_minus_absence": -6.125,
+          "ids": [
+            "perm:resim:VSO:P21",
+            "perm:resim:VSO:P23"
+          ],
+          "answers": [
+            "Belirtilmedi",
+            "Belirtilmedi"
+          ],
+          "distractor_orders": [
+            [
+              "yazar",
+              "memur"
+            ],
+            [
+              "memur",
+              "yazar"
+            ]
+          ]
+        },
+        {
+          "actor_position": "D",
+          "absence_position": "B",
+          "n": 2,
+          "correct": 0,
+          "mean_gold_minus_absence": -7.9375,
+          "ids": [
+            "perm:resim:VSO:P11",
+            "perm:resim:VSO:P17"
+          ],
+          "answers": [
+            "Belirtilmedi",
+            "Belirtilmedi"
+          ],
+          "distractor_orders": [
+            [
+              "yazar",
+              "memur"
+            ],
+            [
+              "memur",
+              "yazar"
+            ]
+          ]
+        },
+        {
+          "actor_position": "D",
+          "absence_position": "C",
+          "n": 2,
+          "correct": 0,
+          "mean_gold_minus_absence": -6.375,
+          "ids": [
+            "diag:C01:VSO:subject:R1",
+            "perm:resim:VSO:P15"
+          ],
+          "answers": [
+            "Belirtilmedi",
+            "Belirtilmedi"
+          ],
+          "distractor_orders": [
+            [
+              "yazar",
+              "memur"
+            ],
+            [
+              "memur",
+              "yazar"
+            ]
+          ]
+        }
+      ],
+      "actor_fixed": {
+        "A": {
+          "n": 6,
+          "correct": 0,
+          "mean_gold_minus_absence": -6.083333333333333,
+          "ids": [
+            "diag:C01:VSO:subject:R0",
+            "perm:resim:VSO:P01",
+            "perm:resim:VSO:P02",
+            "perm:resim:VSO:P03",
+            "perm:resim:VSO:P04",
+            "perm:resim:VSO:P05"
+          ]
+        },
+        "B": {
+          "n": 6,
+          "correct": 0,
+          "mean_gold_minus_absence": -5.583333333333333,
+          "ids": [
+            "perm:resim:VSO:P06",
+            "perm:resim:VSO:P07",
+            "perm:resim:VSO:P12",
+            "perm:resim:VSO:P13",
+            "diag:C01:VSO:subject:R3",
+            "perm:resim:VSO:P19"
+          ]
+        },
+        "C": {
+          "n": 6,
+          "correct": 2,
+          "mean_gold_minus_absence": -5.322916666666667,
+          "ids": [
+            "perm:resim:VSO:P08",
+            "perm:resim:VSO:P10",
+            "perm:resim:VSO:P14",
+            "diag:C01:VSO:subject:R2",
+            "perm:resim:VSO:P20",
+            "perm:resim:VSO:P22"
+          ]
+        },
+        "D": {
+          "n": 6,
+          "correct": 0,
+          "mean_gold_minus_absence": -6.8125,
+          "ids": [
+            "diag:C01:VSO:subject:R1",
+            "perm:resim:VSO:P11",
+            "perm:resim:VSO:P15",
+            "perm:resim:VSO:P17",
+            "perm:resim:VSO:P21",
+            "perm:resim:VSO:P23"
+          ]
+        }
+      },
+      "absence_fixed": {
+        "A": {
+          "n": 6,
+          "correct": 0,
+          "mean_gold_minus_absence": -7.583333333333333,
+          "ids": [
+            "diag:C01:VSO:subject:R3",
+            "perm:resim:VSO:P19",
+            "perm:resim:VSO:P20",
+            "perm:resim:VSO:P21",
+            "perm:resim:VSO:P22",
+            "perm:resim:VSO:P23"
+          ]
+        },
+        "B": {
+          "n": 6,
+          "correct": 0,
+          "mean_gold_minus_absence": -7.78125,
+          "ids": [
+            "perm:resim:VSO:P04",
+            "perm:resim:VSO:P05",
+            "perm:resim:VSO:P10",
+            "perm:resim:VSO:P11",
+            "diag:C01:VSO:subject:R2",
+            "perm:resim:VSO:P17"
+          ]
+        },
+        "C": {
+          "n": 6,
+          "correct": 0,
+          "mean_gold_minus_absence": -6.125,
+          "ids": [
+            "perm:resim:VSO:P01",
+            "perm:resim:VSO:P03",
+            "perm:resim:VSO:P07",
+            "diag:C01:VSO:subject:R1",
+            "perm:resim:VSO:P13",
+            "perm:resim:VSO:P15"
+          ]
+        },
+        "D": {
+          "n": 6,
+          "correct": 2,
+          "mean_gold_minus_absence": -2.3125,
+          "ids": [
+            "diag:C01:VSO:subject:R0",
+            "perm:resim:VSO:P02",
+            "perm:resim:VSO:P06",
+            "perm:resim:VSO:P08",
+            "perm:resim:VSO:P12",
+            "perm:resim:VSO:P14"
+          ]
+        }
+      },
+      "distractor_swaps": [
+        {
+          "before_id": "perm:resim:VSO:P04",
+          "after_id": "perm:resim:VSO:P05",
+          "delta": 0,
+          "margin_delta": -0.375
+        },
+        {
+          "before_id": "perm:resim:VSO:P01",
+          "after_id": "perm:resim:VSO:P03",
+          "delta": 0,
+          "margin_delta": -2.875
+        },
+        {
+          "before_id": "diag:C01:VSO:subject:R0",
+          "after_id": "perm:resim:VSO:P02",
+          "delta": 0,
+          "margin_delta": 0.0
+        },
+        {
+          "before_id": "diag:C01:VSO:subject:R3",
+          "after_id": "perm:resim:VSO:P19",
+          "delta": 0,
+          "margin_delta": -1.75
+        },
+        {
+          "before_id": "perm:resim:VSO:P07",
+          "after_id": "perm:resim:VSO:P13",
+          "delta": 0,
+          "margin_delta": -1.375
+        },
+        {
+          "before_id": "perm:resim:VSO:P06",
+          "after_id": "perm:resim:VSO:P12",
+          "delta": 0,
+          "margin_delta": 5.375
+        },
+        {
+          "before_id": "perm:resim:VSO:P20",
+          "after_id": "perm:resim:VSO:P22",
+          "delta": 0,
+          "margin_delta": -0.5
+        },
+        {
+          "before_id": "perm:resim:VSO:P10",
+          "after_id": "diag:C01:VSO:subject:R2",
+          "delta": 0,
+          "margin_delta": -1.1875
+        },
+        {
+          "before_id": "perm:resim:VSO:P08",
+          "after_id": "perm:resim:VSO:P14",
+          "delta": 0,
+          "margin_delta": 3.0
+        },
+        {
+          "before_id": "perm:resim:VSO:P21",
+          "after_id": "perm:resim:VSO:P23",
+          "delta": 0,
+          "margin_delta": 1.25
+        },
+        {
+          "before_id": "perm:resim:VSO:P11",
+          "after_id": "perm:resim:VSO:P17",
+          "delta": 0,
+          "margin_delta": -0.875
+        },
+        {
+          "before_id": "diag:C01:VSO:subject:R1",
+          "after_id": "perm:resim:VSO:P15",
+          "delta": 0,
+          "margin_delta": 0.0
+        }
+      ]
+    },
+    {
+      "object": "resim",
+      "order": "SVO",
+      "n": 24,
+      "correct": 11,
+      "mean_gold_minus_absence": -1.6328125,
+      "ids": [
+        "diag:C01:SVO:subject:R0",
+        "perm:resim:SVO:P01",
+        "perm:resim:SVO:P02",
+        "perm:resim:SVO:P03",
+        "perm:resim:SVO:P04",
+        "perm:resim:SVO:P05",
+        "perm:resim:SVO:P06",
+        "perm:resim:SVO:P07",
+        "perm:resim:SVO:P08",
+        "diag:C01:SVO:subject:R1",
+        "perm:resim:SVO:P10",
+        "perm:resim:SVO:P11",
+        "perm:resim:SVO:P12",
+        "perm:resim:SVO:P13",
+        "perm:resim:SVO:P14",
+        "perm:resim:SVO:P15",
+        "diag:C01:SVO:subject:R2",
+        "perm:resim:SVO:P17",
+        "diag:C01:SVO:subject:R3",
+        "perm:resim:SVO:P19",
+        "perm:resim:SVO:P20",
+        "perm:resim:SVO:P21",
+        "perm:resim:SVO:P22",
+        "perm:resim:SVO:P23"
+      ],
+      "all24_correct": false,
+      "answer_text_consistent": false,
+      "wrong_ids": [
+        "perm:resim:SVO:P03",
+        "diag:C01:SVO:subject:R1",
+        "perm:resim:SVO:P10",
+        "perm:resim:SVO:P11",
+        "perm:resim:SVO:P15",
+        "diag:C01:SVO:subject:R2",
+        "perm:resim:SVO:P17",
+        "diag:C01:SVO:subject:R3",
+        "perm:resim:SVO:P19",
+        "perm:resim:SVO:P20",
+        "perm:resim:SVO:P21",
+        "perm:resim:SVO:P22",
+        "perm:resim:SVO:P23"
+      ],
+      "position_matrix": [
+        {
+          "actor_position": "A",
+          "absence_position": "B",
+          "n": 2,
+          "correct": 2,
+          "mean_gold_minus_absence": 7.0625,
+          "ids": [
+            "perm:resim:SVO:P04",
+            "perm:resim:SVO:P05"
+          ],
+          "answers": [
+            "ressam",
+            "ressam"
+          ],
+          "distractor_orders": [
+            [
+              "yazar",
+              "memur"
+            ],
+            [
+              "memur",
+              "yazar"
+            ]
+          ]
+        },
+        {
+          "actor_position": "A",
+          "absence_position": "C",
+          "n": 2,
+          "correct": 1,
+          "mean_gold_minus_absence": 2.375,
+          "ids": [
+            "perm:resim:SVO:P01",
+            "perm:resim:SVO:P03"
+          ],
+          "answers": [
+            "ressam",
+            "Belirtilmedi"
+          ],
+          "distractor_orders": [
+            [
+              "yazar",
+              "memur"
+            ],
+            [
+              "memur",
+              "yazar"
+            ]
+          ]
+        },
+        {
+          "actor_position": "A",
+          "absence_position": "D",
+          "n": 2,
+          "correct": 2,
+          "mean_gold_minus_absence": 3.5625,
+          "ids": [
+            "diag:C01:SVO:subject:R0",
+            "perm:resim:SVO:P02"
+          ],
+          "answers": [
+            "ressam",
+            "ressam"
+          ],
+          "distractor_orders": [
+            [
+              "yazar",
+              "memur"
+            ],
+            [
+              "memur",
+              "yazar"
+            ]
+          ]
+        },
+        {
+          "actor_position": "B",
+          "absence_position": "A",
+          "n": 2,
+          "correct": 0,
+          "mean_gold_minus_absence": -6.375,
+          "ids": [
+            "diag:C01:SVO:subject:R3",
+            "perm:resim:SVO:P19"
+          ],
+          "answers": [
+            "Belirtilmedi",
+            "Belirtilmedi"
+          ],
+          "distractor_orders": [
+            [
+              "yazar",
+              "memur"
+            ],
+            [
+              "memur",
+              "yazar"
+            ]
+          ]
+        },
+        {
+          "actor_position": "B",
+          "absence_position": "C",
+          "n": 2,
+          "correct": 2,
+          "mean_gold_minus_absence": 2.375,
+          "ids": [
+            "perm:resim:SVO:P07",
+            "perm:resim:SVO:P13"
+          ],
+          "answers": [
+            "ressam",
+            "ressam"
+          ],
+          "distractor_orders": [
+            [
+              "yazar",
+              "memur"
+            ],
+            [
+              "memur",
+              "yazar"
+            ]
+          ]
+        },
+        {
+          "actor_position": "B",
+          "absence_position": "D",
+          "n": 2,
+          "correct": 2,
+          "mean_gold_minus_absence": 1.5625,
+          "ids": [
+            "perm:resim:SVO:P06",
+            "perm:resim:SVO:P12"
+          ],
+          "answers": [
+            "ressam",
+            "ressam"
+          ],
+          "distractor_orders": [
+            [
+              "yazar",
+              "memur"
+            ],
+            [
+              "memur",
+              "yazar"
+            ]
+          ]
+        },
+        {
+          "actor_position": "C",
+          "absence_position": "A",
+          "n": 2,
+          "correct": 0,
+          "mean_gold_minus_absence": -9.4375,
+          "ids": [
+            "perm:resim:SVO:P20",
+            "perm:resim:SVO:P22"
+          ],
+          "answers": [
+            "Belirtilmedi",
+            "Belirtilmedi"
+          ],
+          "distractor_orders": [
+            [
+              "yazar",
+              "memur"
+            ],
+            [
+              "memur",
+              "yazar"
+            ]
+          ]
+        },
+        {
+          "actor_position": "C",
+          "absence_position": "B",
+          "n": 2,
+          "correct": 0,
+          "mean_gold_minus_absence": -8.90625,
+          "ids": [
+            "perm:resim:SVO:P10",
+            "diag:C01:SVO:subject:R2"
+          ],
+          "answers": [
+            "Belirtilmedi",
+            "Belirtilmedi"
+          ],
+          "distractor_orders": [
+            [
+              "yazar",
+              "memur"
+            ],
+            [
+              "memur",
+              "yazar"
+            ]
+          ]
+        },
+        {
+          "actor_position": "C",
+          "absence_position": "D",
+          "n": 2,
+          "correct": 2,
+          "mean_gold_minus_absence": 6.4375,
+          "ids": [
+            "perm:resim:SVO:P08",
+            "perm:resim:SVO:P14"
+          ],
+          "answers": [
+            "ressam",
+            "ressam"
+          ],
+          "distractor_orders": [
+            [
+              "yazar",
+              "memur"
+            ],
+            [
+              "memur",
+              "yazar"
+            ]
+          ]
+        },
+        {
+          "actor_position": "D",
+          "absence_position": "A",
+          "n": 2,
+          "correct": 0,
+          "mean_gold_minus_absence": -5.4375,
+          "ids": [
+            "perm:resim:SVO:P21",
+            "perm:resim:SVO:P23"
+          ],
+          "answers": [
+            "Belirtilmedi",
+            "Belirtilmedi"
+          ],
+          "distractor_orders": [
+            [
+              "yazar",
+              "memur"
+            ],
+            [
+              "memur",
+              "yazar"
+            ]
+          ]
+        },
+        {
+          "actor_position": "D",
+          "absence_position": "B",
+          "n": 2,
+          "correct": 0,
+          "mean_gold_minus_absence": -6.5,
+          "ids": [
+            "perm:resim:SVO:P11",
+            "perm:resim:SVO:P17"
+          ],
+          "answers": [
+            "Belirtilmedi",
+            "Belirtilmedi"
+          ],
+          "distractor_orders": [
+            [
+              "yazar",
+              "memur"
+            ],
+            [
+              "memur",
+              "yazar"
+            ]
+          ]
+        },
+        {
+          "actor_position": "D",
+          "absence_position": "C",
+          "n": 2,
+          "correct": 0,
+          "mean_gold_minus_absence": -6.3125,
+          "ids": [
+            "diag:C01:SVO:subject:R1",
+            "perm:resim:SVO:P15"
+          ],
+          "answers": [
+            "Belirtilmedi",
+            "Belirtilmedi"
+          ],
+          "distractor_orders": [
+            [
+              "yazar",
+              "memur"
+            ],
+            [
+              "memur",
+              "yazar"
+            ]
+          ]
+        }
+      ],
+      "actor_fixed": {
+        "A": {
+          "n": 6,
+          "correct": 5,
+          "mean_gold_minus_absence": 4.333333333333333,
+          "ids": [
+            "diag:C01:SVO:subject:R0",
+            "perm:resim:SVO:P01",
+            "perm:resim:SVO:P02",
+            "perm:resim:SVO:P03",
+            "perm:resim:SVO:P04",
+            "perm:resim:SVO:P05"
+          ]
+        },
+        "B": {
+          "n": 6,
+          "correct": 4,
+          "mean_gold_minus_absence": -0.8125,
+          "ids": [
+            "perm:resim:SVO:P06",
+            "perm:resim:SVO:P07",
+            "perm:resim:SVO:P12",
+            "perm:resim:SVO:P13",
+            "diag:C01:SVO:subject:R3",
+            "perm:resim:SVO:P19"
+          ]
+        },
+        "C": {
+          "n": 6,
+          "correct": 2,
+          "mean_gold_minus_absence": -3.96875,
+          "ids": [
+            "perm:resim:SVO:P08",
+            "perm:resim:SVO:P10",
+            "perm:resim:SVO:P14",
+            "diag:C01:SVO:subject:R2",
+            "perm:resim:SVO:P20",
+            "perm:resim:SVO:P22"
+          ]
+        },
+        "D": {
+          "n": 6,
+          "correct": 0,
+          "mean_gold_minus_absence": -6.083333333333333,
+          "ids": [
+            "diag:C01:SVO:subject:R1",
+            "perm:resim:SVO:P11",
+            "perm:resim:SVO:P15",
+            "perm:resim:SVO:P17",
+            "perm:resim:SVO:P21",
+            "perm:resim:SVO:P23"
+          ]
+        }
+      },
+      "absence_fixed": {
+        "A": {
+          "n": 6,
+          "correct": 0,
+          "mean_gold_minus_absence": -7.083333333333333,
+          "ids": [
+            "diag:C01:SVO:subject:R3",
+            "perm:resim:SVO:P19",
+            "perm:resim:SVO:P20",
+            "perm:resim:SVO:P21",
+            "perm:resim:SVO:P22",
+            "perm:resim:SVO:P23"
+          ]
+        },
+        "B": {
+          "n": 6,
+          "correct": 2,
+          "mean_gold_minus_absence": -2.78125,
+          "ids": [
+            "perm:resim:SVO:P04",
+            "perm:resim:SVO:P05",
+            "perm:resim:SVO:P10",
+            "perm:resim:SVO:P11",
+            "diag:C01:SVO:subject:R2",
+            "perm:resim:SVO:P17"
+          ]
+        },
+        "C": {
+          "n": 6,
+          "correct": 3,
+          "mean_gold_minus_absence": -0.5208333333333334,
+          "ids": [
+            "perm:resim:SVO:P01",
+            "perm:resim:SVO:P03",
+            "perm:resim:SVO:P07",
+            "diag:C01:SVO:subject:R1",
+            "perm:resim:SVO:P13",
+            "perm:resim:SVO:P15"
+          ]
+        },
+        "D": {
+          "n": 6,
+          "correct": 6,
+          "mean_gold_minus_absence": 3.8541666666666665,
+          "ids": [
+            "diag:C01:SVO:subject:R0",
+            "perm:resim:SVO:P02",
+            "perm:resim:SVO:P06",
+            "perm:resim:SVO:P08",
+            "perm:resim:SVO:P12",
+            "perm:resim:SVO:P14"
+          ]
+        }
+      },
+      "distractor_swaps": [
+        {
+          "before_id": "perm:resim:SVO:P04",
+          "after_id": "perm:resim:SVO:P05",
+          "delta": 0,
+          "margin_delta": -0.875
+        },
+        {
+          "before_id": "perm:resim:SVO:P01",
+          "after_id": "perm:resim:SVO:P03",
+          "delta": -1,
+          "margin_delta": -5.5
+        },
+        {
+          "before_id": "diag:C01:SVO:subject:R0",
+          "after_id": "perm:resim:SVO:P02",
+          "delta": 0,
+          "margin_delta": -0.625
+        },
+        {
+          "before_id": "diag:C01:SVO:subject:R3",
+          "after_id": "perm:resim:SVO:P19",
+          "delta": 0,
+          "margin_delta": -1.0
+        },
+        {
+          "before_id": "perm:resim:SVO:P07",
+          "after_id": "perm:resim:SVO:P13",
+          "delta": 0,
+          "margin_delta": -0.25
+        },
+        {
+          "before_id": "perm:resim:SVO:P06",
+          "after_id": "perm:resim:SVO:P12",
+          "delta": 0,
+          "margin_delta": 3.125
+        },
+        {
+          "before_id": "perm:resim:SVO:P20",
+          "after_id": "perm:resim:SVO:P22",
+          "delta": 0,
+          "margin_delta": 1.125
+        },
+        {
+          "before_id": "perm:resim:SVO:P10",
+          "after_id": "diag:C01:SVO:subject:R2",
+          "delta": 0,
+          "margin_delta": -2.3125
+        },
+        {
+          "before_id": "perm:resim:SVO:P08",
+          "after_id": "perm:resim:SVO:P14",
+          "delta": 0,
+          "margin_delta": 2.125
+        },
+        {
+          "before_id": "perm:resim:SVO:P21",
+          "after_id": "perm:resim:SVO:P23",
+          "delta": 0,
+          "margin_delta": 1.875
+        },
+        {
+          "before_id": "perm:resim:SVO:P11",
+          "after_id": "perm:resim:SVO:P17",
+          "delta": 0,
+          "margin_delta": -2.25
+        },
+        {
+          "before_id": "diag:C01:SVO:subject:R1",
+          "after_id": "perm:resim:SVO:P15",
+          "delta": 0,
+          "margin_delta": 0.375
+        }
+      ]
+    },
+    {
+      "object": "tahta",
+      "order": "VSO",
+      "n": 24,
+      "correct": 20,
+      "mean_gold_minus_absence": 6.424479166666667,
+      "ids": [
+        "diag:C03:VSO:subject:R0",
+        "perm:tahta:VSO:P01",
+        "perm:tahta:VSO:P02",
+        "perm:tahta:VSO:P03",
+        "perm:tahta:VSO:P04",
+        "perm:tahta:VSO:P05",
+        "perm:tahta:VSO:P06",
+        "perm:tahta:VSO:P07",
+        "perm:tahta:VSO:P08",
+        "diag:C03:VSO:subject:R1",
+        "perm:tahta:VSO:P10",
+        "perm:tahta:VSO:P11",
+        "perm:tahta:VSO:P12",
+        "perm:tahta:VSO:P13",
+        "perm:tahta:VSO:P14",
+        "perm:tahta:VSO:P15",
+        "diag:C03:VSO:subject:R2",
+        "perm:tahta:VSO:P17",
+        "diag:C03:VSO:subject:R3",
+        "perm:tahta:VSO:P19",
+        "perm:tahta:VSO:P20",
+        "perm:tahta:VSO:P21",
+        "perm:tahta:VSO:P22",
+        "perm:tahta:VSO:P23"
+      ],
+      "all24_correct": false,
+      "answer_text_consistent": false,
+      "wrong_ids": [
+        "diag:C03:VSO:subject:R1",
+        "perm:tahta:VSO:P11",
+        "perm:tahta:VSO:P17",
+        "perm:tahta:VSO:P21"
+      ],
+      "position_matrix": [
+        {
+          "actor_position": "A",
+          "absence_position": "B",
+          "n": 2,
+          "correct": 2,
+          "mean_gold_minus_absence": 10.625,
+          "ids": [
+            "perm:tahta:VSO:P04",
+            "perm:tahta:VSO:P05"
+          ],
+          "answers": [
+            "ressam",
+            "ressam"
+          ],
+          "distractor_orders": [
+            [
+              "yazar",
+              "memur"
+            ],
+            [
+              "memur",
+              "yazar"
+            ]
+          ]
+        },
+        {
+          "actor_position": "A",
+          "absence_position": "C",
+          "n": 2,
+          "correct": 2,
+          "mean_gold_minus_absence": 9.5625,
+          "ids": [
+            "perm:tahta:VSO:P01",
+            "perm:tahta:VSO:P03"
+          ],
+          "answers": [
+            "ressam",
+            "ressam"
+          ],
+          "distractor_orders": [
+            [
+              "yazar",
+              "memur"
+            ],
+            [
+              "memur",
+              "yazar"
+            ]
+          ]
+        },
+        {
+          "actor_position": "A",
+          "absence_position": "D",
+          "n": 2,
+          "correct": 2,
+          "mean_gold_minus_absence": 9.125,
+          "ids": [
+            "diag:C03:VSO:subject:R0",
+            "perm:tahta:VSO:P02"
+          ],
+          "answers": [
+            "ressam",
+            "ressam"
+          ],
+          "distractor_orders": [
+            [
+              "yazar",
+              "memur"
+            ],
+            [
+              "memur",
+              "yazar"
+            ]
+          ]
+        },
+        {
+          "actor_position": "B",
+          "absence_position": "A",
+          "n": 2,
+          "correct": 2,
+          "mean_gold_minus_absence": 7.5,
+          "ids": [
+            "diag:C03:VSO:subject:R3",
+            "perm:tahta:VSO:P19"
+          ],
+          "answers": [
+            "ressam",
+            "ressam"
+          ],
+          "distractor_orders": [
+            [
+              "yazar",
+              "memur"
+            ],
+            [
+              "memur",
+              "yazar"
+            ]
+          ]
+        },
+        {
+          "actor_position": "B",
+          "absence_position": "C",
+          "n": 2,
+          "correct": 2,
+          "mean_gold_minus_absence": 7.25,
+          "ids": [
+            "perm:tahta:VSO:P07",
+            "perm:tahta:VSO:P13"
+          ],
+          "answers": [
+            "ressam",
+            "ressam"
+          ],
+          "distractor_orders": [
+            [
+              "yazar",
+              "memur"
+            ],
+            [
+              "memur",
+              "yazar"
+            ]
+          ]
+        },
+        {
+          "actor_position": "B",
+          "absence_position": "D",
+          "n": 2,
+          "correct": 2,
+          "mean_gold_minus_absence": 6.125,
+          "ids": [
+            "perm:tahta:VSO:P06",
+            "perm:tahta:VSO:P12"
+          ],
+          "answers": [
+            "ressam",
+            "ressam"
+          ],
+          "distractor_orders": [
+            [
+              "yazar",
+              "memur"
+            ],
+            [
+              "memur",
+              "yazar"
+            ]
+          ]
+        },
+        {
+          "actor_position": "C",
+          "absence_position": "A",
+          "n": 2,
+          "correct": 2,
+          "mean_gold_minus_absence": 6.0,
+          "ids": [
+            "perm:tahta:VSO:P20",
+            "perm:tahta:VSO:P22"
+          ],
+          "answers": [
+            "ressam",
+            "ressam"
+          ],
+          "distractor_orders": [
+            [
+              "yazar",
+              "memur"
+            ],
+            [
+              "memur",
+              "yazar"
+            ]
+          ]
+        },
+        {
+          "actor_position": "C",
+          "absence_position": "B",
+          "n": 2,
+          "correct": 2,
+          "mean_gold_minus_absence": 9.84375,
+          "ids": [
+            "perm:tahta:VSO:P10",
+            "diag:C03:VSO:subject:R2"
+          ],
+          "answers": [
+            "ressam",
+            "ressam"
+          ],
+          "distractor_orders": [
+            [
+              "yazar",
+              "memur"
+            ],
+            [
+              "memur",
+              "yazar"
+            ]
+          ]
+        },
+        {
+          "actor_position": "C",
+          "absence_position": "D",
+          "n": 2,
+          "correct": 2,
+          "mean_gold_minus_absence": 8.125,
+          "ids": [
+            "perm:tahta:VSO:P08",
+            "perm:tahta:VSO:P14"
+          ],
+          "answers": [
+            "ressam",
+            "ressam"
+          ],
+          "distractor_orders": [
+            [
+              "yazar",
+              "memur"
+            ],
+            [
+              "memur",
+              "yazar"
+            ]
+          ]
+        },
+        {
+          "actor_position": "D",
+          "absence_position": "A",
+          "n": 2,
+          "correct": 1,
+          "mean_gold_minus_absence": 1.5,
+          "ids": [
+            "perm:tahta:VSO:P21",
+            "perm:tahta:VSO:P23"
+          ],
+          "answers": [
+            "Belirtilmedi",
+            "ressam"
+          ],
+          "distractor_orders": [
+            [
+              "yazar",
+              "memur"
+            ],
+            [
+              "memur",
+              "yazar"
+            ]
+          ]
+        },
+        {
+          "actor_position": "D",
+          "absence_position": "B",
+          "n": 2,
+          "correct": 0,
+          "mean_gold_minus_absence": -0.625,
+          "ids": [
+            "perm:tahta:VSO:P11",
+            "perm:tahta:VSO:P17"
+          ],
+          "answers": [
+            "Belirtilmedi",
+            "Belirtilmedi"
+          ],
+          "distractor_orders": [
+            [
+              "yazar",
+              "memur"
+            ],
+            [
+              "memur",
+              "yazar"
+            ]
+          ]
+        },
+        {
+          "actor_position": "D",
+          "absence_position": "C",
+          "n": 2,
+          "correct": 1,
+          "mean_gold_minus_absence": 2.0625,
+          "ids": [
+            "diag:C03:VSO:subject:R1",
+            "perm:tahta:VSO:P15"
+          ],
+          "answers": [
+            "Belirtilmedi",
+            "ressam"
+          ],
+          "distractor_orders": [
+            [
+              "yazar",
+              "memur"
+            ],
+            [
+              "memur",
+              "yazar"
+            ]
+          ]
+        }
+      ],
+      "actor_fixed": {
+        "A": {
+          "n": 6,
+          "correct": 6,
+          "mean_gold_minus_absence": 9.770833333333334,
+          "ids": [
+            "diag:C03:VSO:subject:R0",
+            "perm:tahta:VSO:P01",
+            "perm:tahta:VSO:P02",
+            "perm:tahta:VSO:P03",
+            "perm:tahta:VSO:P04",
+            "perm:tahta:VSO:P05"
+          ]
+        },
+        "B": {
+          "n": 6,
+          "correct": 6,
+          "mean_gold_minus_absence": 6.958333333333333,
+          "ids": [
+            "perm:tahta:VSO:P06",
+            "perm:tahta:VSO:P07",
+            "perm:tahta:VSO:P12",
+            "perm:tahta:VSO:P13",
+            "diag:C03:VSO:subject:R3",
+            "perm:tahta:VSO:P19"
+          ]
+        },
+        "C": {
+          "n": 6,
+          "correct": 6,
+          "mean_gold_minus_absence": 7.989583333333333,
+          "ids": [
+            "perm:tahta:VSO:P08",
+            "perm:tahta:VSO:P10",
+            "perm:tahta:VSO:P14",
+            "diag:C03:VSO:subject:R2",
+            "perm:tahta:VSO:P20",
+            "perm:tahta:VSO:P22"
+          ]
+        },
+        "D": {
+          "n": 6,
+          "correct": 2,
+          "mean_gold_minus_absence": 0.9791666666666666,
+          "ids": [
+            "diag:C03:VSO:subject:R1",
+            "perm:tahta:VSO:P11",
+            "perm:tahta:VSO:P15",
+            "perm:tahta:VSO:P17",
+            "perm:tahta:VSO:P21",
+            "perm:tahta:VSO:P23"
+          ]
+        }
+      },
+      "absence_fixed": {
+        "A": {
+          "n": 6,
+          "correct": 5,
+          "mean_gold_minus_absence": 5.0,
+          "ids": [
+            "diag:C03:VSO:subject:R3",
+            "perm:tahta:VSO:P19",
+            "perm:tahta:VSO:P20",
+            "perm:tahta:VSO:P21",
+            "perm:tahta:VSO:P22",
+            "perm:tahta:VSO:P23"
+          ]
+        },
+        "B": {
+          "n": 6,
+          "correct": 4,
+          "mean_gold_minus_absence": 6.614583333333333,
+          "ids": [
+            "perm:tahta:VSO:P04",
+            "perm:tahta:VSO:P05",
+            "perm:tahta:VSO:P10",
+            "perm:tahta:VSO:P11",
+            "diag:C03:VSO:subject:R2",
+            "perm:tahta:VSO:P17"
+          ]
+        },
+        "C": {
+          "n": 6,
+          "correct": 5,
+          "mean_gold_minus_absence": 6.291666666666667,
+          "ids": [
+            "perm:tahta:VSO:P01",
+            "perm:tahta:VSO:P03",
+            "perm:tahta:VSO:P07",
+            "diag:C03:VSO:subject:R1",
+            "perm:tahta:VSO:P13",
+            "perm:tahta:VSO:P15"
+          ]
+        },
+        "D": {
+          "n": 6,
+          "correct": 6,
+          "mean_gold_minus_absence": 7.791666666666667,
+          "ids": [
+            "diag:C03:VSO:subject:R0",
+            "perm:tahta:VSO:P02",
+            "perm:tahta:VSO:P06",
+            "perm:tahta:VSO:P08",
+            "perm:tahta:VSO:P12",
+            "perm:tahta:VSO:P14"
+          ]
+        }
+      },
+      "distractor_swaps": [
+        {
+          "before_id": "perm:tahta:VSO:P04",
+          "after_id": "perm:tahta:VSO:P05",
+          "delta": 0,
+          "margin_delta": -0.25
+        },
+        {
+          "before_id": "perm:tahta:VSO:P01",
+          "after_id": "perm:tahta:VSO:P03",
+          "delta": 0,
+          "margin_delta": -1.625
+        },
+        {
+          "before_id": "diag:C03:VSO:subject:R0",
+          "after_id": "perm:tahta:VSO:P02",
+          "delta": 0,
+          "margin_delta": -0.75
+        },
+        {
+          "before_id": "diag:C03:VSO:subject:R3",
+          "after_id": "perm:tahta:VSO:P19",
+          "delta": 0,
+          "margin_delta": -0.25
+        },
+        {
+          "before_id": "perm:tahta:VSO:P07",
+          "after_id": "perm:tahta:VSO:P13",
+          "delta": 0,
+          "margin_delta": 1.5
+        },
+        {
+          "before_id": "perm:tahta:VSO:P06",
+          "after_id": "perm:tahta:VSO:P12",
+          "delta": 0,
+          "margin_delta": 1.75
+        },
+        {
+          "before_id": "perm:tahta:VSO:P20",
+          "after_id": "perm:tahta:VSO:P22",
+          "delta": 0,
+          "margin_delta": 0.25
+        },
+        {
+          "before_id": "perm:tahta:VSO:P10",
+          "after_id": "diag:C03:VSO:subject:R2",
+          "delta": 0,
+          "margin_delta": -4.4375
+        },
+        {
+          "before_id": "perm:tahta:VSO:P08",
+          "after_id": "perm:tahta:VSO:P14",
+          "delta": 0,
+          "margin_delta": 0.5
+        },
+        {
+          "before_id": "perm:tahta:VSO:P21",
+          "after_id": "perm:tahta:VSO:P23",
+          "delta": 1,
+          "margin_delta": 4.25
+        },
+        {
+          "before_id": "perm:tahta:VSO:P11",
+          "after_id": "perm:tahta:VSO:P17",
+          "delta": 0,
+          "margin_delta": 1.25
+        },
+        {
+          "before_id": "diag:C03:VSO:subject:R1",
+          "after_id": "perm:tahta:VSO:P15",
+          "delta": 1,
+          "margin_delta": 5.375
+        }
+      ]
+    },
+    {
+      "object": "tahta",
+      "order": "SVO",
+      "n": 24,
+      "correct": 24,
+      "mean_gold_minus_absence": 11.096354166666666,
+      "ids": [
+        "diag:C03:SVO:subject:R0",
+        "perm:tahta:SVO:P01",
+        "perm:tahta:SVO:P02",
+        "perm:tahta:SVO:P03",
+        "perm:tahta:SVO:P04",
+        "perm:tahta:SVO:P05",
+        "perm:tahta:SVO:P06",
+        "perm:tahta:SVO:P07",
+        "perm:tahta:SVO:P08",
+        "diag:C03:SVO:subject:R1",
+        "perm:tahta:SVO:P10",
+        "perm:tahta:SVO:P11",
+        "perm:tahta:SVO:P12",
+        "perm:tahta:SVO:P13",
+        "perm:tahta:SVO:P14",
+        "perm:tahta:SVO:P15",
+        "diag:C03:SVO:subject:R2",
+        "perm:tahta:SVO:P17",
+        "diag:C03:SVO:subject:R3",
+        "perm:tahta:SVO:P19",
+        "perm:tahta:SVO:P20",
+        "perm:tahta:SVO:P21",
+        "perm:tahta:SVO:P22",
+        "perm:tahta:SVO:P23"
+      ],
+      "all24_correct": true,
+      "answer_text_consistent": true,
+      "wrong_ids": [],
+      "position_matrix": [
+        {
+          "actor_position": "A",
+          "absence_position": "B",
+          "n": 2,
+          "correct": 2,
+          "mean_gold_minus_absence": 12.0,
+          "ids": [
+            "perm:tahta:SVO:P04",
+            "perm:tahta:SVO:P05"
+          ],
+          "answers": [
+            "ressam",
+            "ressam"
+          ],
+          "distractor_orders": [
+            [
+              "yazar",
+              "memur"
+            ],
+            [
+              "memur",
+              "yazar"
+            ]
+          ]
+        },
+        {
+          "actor_position": "A",
+          "absence_position": "C",
+          "n": 2,
+          "correct": 2,
+          "mean_gold_minus_absence": 10.75,
+          "ids": [
+            "perm:tahta:SVO:P01",
+            "perm:tahta:SVO:P03"
+          ],
+          "answers": [
+            "ressam",
+            "ressam"
+          ],
+          "distractor_orders": [
+            [
+              "yazar",
+              "memur"
+            ],
+            [
+              "memur",
+              "yazar"
+            ]
+          ]
+        },
+        {
+          "actor_position": "A",
+          "absence_position": "D",
+          "n": 2,
+          "correct": 2,
+          "mean_gold_minus_absence": 10.5,
+          "ids": [
+            "diag:C03:SVO:subject:R0",
+            "perm:tahta:SVO:P02"
+          ],
+          "answers": [
+            "ressam",
+            "ressam"
+          ],
+          "distractor_orders": [
+            [
+              "yazar",
+              "memur"
+            ],
+            [
+              "memur",
+              "yazar"
+            ]
+          ]
+        },
+        {
+          "actor_position": "B",
+          "absence_position": "A",
+          "n": 2,
+          "correct": 2,
+          "mean_gold_minus_absence": 8.9375,
+          "ids": [
+            "diag:C03:SVO:subject:R3",
+            "perm:tahta:SVO:P19"
+          ],
+          "answers": [
+            "ressam",
+            "ressam"
+          ],
+          "distractor_orders": [
+            [
+              "yazar",
+              "memur"
+            ],
+            [
+              "memur",
+              "yazar"
+            ]
+          ]
+        },
+        {
+          "actor_position": "B",
+          "absence_position": "C",
+          "n": 2,
+          "correct": 2,
+          "mean_gold_minus_absence": 11.625,
+          "ids": [
+            "perm:tahta:SVO:P07",
+            "perm:tahta:SVO:P13"
+          ],
+          "answers": [
+            "ressam",
+            "ressam"
+          ],
+          "distractor_orders": [
+            [
+              "yazar",
+              "memur"
+            ],
+            [
+              "memur",
+              "yazar"
+            ]
+          ]
+        },
+        {
+          "actor_position": "B",
+          "absence_position": "D",
+          "n": 2,
+          "correct": 2,
+          "mean_gold_minus_absence": 9.96875,
+          "ids": [
+            "perm:tahta:SVO:P06",
+            "perm:tahta:SVO:P12"
+          ],
+          "answers": [
+            "ressam",
+            "ressam"
+          ],
+          "distractor_orders": [
+            [
+              "yazar",
+              "memur"
+            ],
+            [
+              "memur",
+              "yazar"
+            ]
+          ]
+        },
+        {
+          "actor_position": "C",
+          "absence_position": "A",
+          "n": 2,
+          "correct": 2,
+          "mean_gold_minus_absence": 9.1875,
+          "ids": [
+            "perm:tahta:SVO:P20",
+            "perm:tahta:SVO:P22"
+          ],
+          "answers": [
+            "ressam",
+            "ressam"
+          ],
+          "distractor_orders": [
+            [
+              "yazar",
+              "memur"
+            ],
+            [
+              "memur",
+              "yazar"
+            ]
+          ]
+        },
+        {
+          "actor_position": "C",
+          "absence_position": "B",
+          "n": 2,
+          "correct": 2,
+          "mean_gold_minus_absence": 14.9375,
+          "ids": [
+            "perm:tahta:SVO:P10",
+            "diag:C03:SVO:subject:R2"
+          ],
+          "answers": [
+            "ressam",
+            "ressam"
+          ],
+          "distractor_orders": [
+            [
+              "yazar",
+              "memur"
+            ],
+            [
+              "memur",
+              "yazar"
+            ]
+          ]
+        },
+        {
+          "actor_position": "C",
+          "absence_position": "D",
+          "n": 2,
+          "correct": 2,
+          "mean_gold_minus_absence": 9.1875,
+          "ids": [
+            "perm:tahta:SVO:P08",
+            "perm:tahta:SVO:P14"
+          ],
+          "answers": [
+            "ressam",
+            "ressam"
+          ],
+          "distractor_orders": [
+            [
+              "yazar",
+              "memur"
+            ],
+            [
+              "memur",
+              "yazar"
+            ]
+          ]
+        },
+        {
+          "actor_position": "D",
+          "absence_position": "A",
+          "n": 2,
+          "correct": 2,
+          "mean_gold_minus_absence": 10.0625,
+          "ids": [
+            "perm:tahta:SVO:P21",
+            "perm:tahta:SVO:P23"
+          ],
+          "answers": [
+            "ressam",
+            "ressam"
+          ],
+          "distractor_orders": [
+            [
+              "yazar",
+              "memur"
+            ],
+            [
+              "memur",
+              "yazar"
+            ]
+          ]
+        },
+        {
+          "actor_position": "D",
+          "absence_position": "B",
+          "n": 2,
+          "correct": 2,
+          "mean_gold_minus_absence": 13.40625,
+          "ids": [
+            "perm:tahta:SVO:P11",
+            "perm:tahta:SVO:P17"
+          ],
+          "answers": [
+            "ressam",
+            "ressam"
+          ],
+          "distractor_orders": [
+            [
+              "yazar",
+              "memur"
+            ],
+            [
+              "memur",
+              "yazar"
+            ]
+          ]
+        },
+        {
+          "actor_position": "D",
+          "absence_position": "C",
+          "n": 2,
+          "correct": 2,
+          "mean_gold_minus_absence": 12.59375,
+          "ids": [
+            "diag:C03:SVO:subject:R1",
+            "perm:tahta:SVO:P15"
+          ],
+          "answers": [
+            "ressam",
+            "ressam"
+          ],
+          "distractor_orders": [
+            [
+              "yazar",
+              "memur"
+            ],
+            [
+              "memur",
+              "yazar"
+            ]
+          ]
+        }
+      ],
+      "actor_fixed": {
+        "A": {
+          "n": 6,
+          "correct": 6,
+          "mean_gold_minus_absence": 11.083333333333334,
+          "ids": [
+            "diag:C03:SVO:subject:R0",
+            "perm:tahta:SVO:P01",
+            "perm:tahta:SVO:P02",
+            "perm:tahta:SVO:P03",
+            "perm:tahta:SVO:P04",
+            "perm:tahta:SVO:P05"
+          ]
+        },
+        "B": {
+          "n": 6,
+          "correct": 6,
+          "mean_gold_minus_absence": 10.177083333333334,
+          "ids": [
+            "perm:tahta:SVO:P06",
+            "perm:tahta:SVO:P07",
+            "perm:tahta:SVO:P12",
+            "perm:tahta:SVO:P13",
+            "diag:C03:SVO:subject:R3",
+            "perm:tahta:SVO:P19"
+          ]
+        },
+        "C": {
+          "n": 6,
+          "correct": 6,
+          "mean_gold_minus_absence": 11.104166666666666,
+          "ids": [
+            "perm:tahta:SVO:P08",
+            "perm:tahta:SVO:P10",
+            "perm:tahta:SVO:P14",
+            "diag:C03:SVO:subject:R2",
+            "perm:tahta:SVO:P20",
+            "perm:tahta:SVO:P22"
+          ]
+        },
+        "D": {
+          "n": 6,
+          "correct": 6,
+          "mean_gold_minus_absence": 12.020833333333334,
+          "ids": [
+            "diag:C03:SVO:subject:R1",
+            "perm:tahta:SVO:P11",
+            "perm:tahta:SVO:P15",
+            "perm:tahta:SVO:P17",
+            "perm:tahta:SVO:P21",
+            "perm:tahta:SVO:P23"
+          ]
+        }
+      },
+      "absence_fixed": {
+        "A": {
+          "n": 6,
+          "correct": 6,
+          "mean_gold_minus_absence": 9.395833333333334,
+          "ids": [
+            "diag:C03:SVO:subject:R3",
+            "perm:tahta:SVO:P19",
+            "perm:tahta:SVO:P20",
+            "perm:tahta:SVO:P21",
+            "perm:tahta:SVO:P22",
+            "perm:tahta:SVO:P23"
+          ]
+        },
+        "B": {
+          "n": 6,
+          "correct": 6,
+          "mean_gold_minus_absence": 13.447916666666666,
+          "ids": [
+            "perm:tahta:SVO:P04",
+            "perm:tahta:SVO:P05",
+            "perm:tahta:SVO:P10",
+            "perm:tahta:SVO:P11",
+            "diag:C03:SVO:subject:R2",
+            "perm:tahta:SVO:P17"
+          ]
+        },
+        "C": {
+          "n": 6,
+          "correct": 6,
+          "mean_gold_minus_absence": 11.65625,
+          "ids": [
+            "perm:tahta:SVO:P01",
+            "perm:tahta:SVO:P03",
+            "perm:tahta:SVO:P07",
+            "diag:C03:SVO:subject:R1",
+            "perm:tahta:SVO:P13",
+            "perm:tahta:SVO:P15"
+          ]
+        },
+        "D": {
+          "n": 6,
+          "correct": 6,
+          "mean_gold_minus_absence": 9.885416666666666,
+          "ids": [
+            "diag:C03:SVO:subject:R0",
+            "perm:tahta:SVO:P02",
+            "perm:tahta:SVO:P06",
+            "perm:tahta:SVO:P08",
+            "perm:tahta:SVO:P12",
+            "perm:tahta:SVO:P14"
+          ]
+        }
+      },
+      "distractor_swaps": [
+        {
+          "before_id": "perm:tahta:SVO:P04",
+          "after_id": "perm:tahta:SVO:P05",
+          "delta": 0,
+          "margin_delta": 0.0
+        },
+        {
+          "before_id": "perm:tahta:SVO:P01",
+          "after_id": "perm:tahta:SVO:P03",
+          "delta": 0,
+          "margin_delta": -0.75
+        },
+        {
+          "before_id": "diag:C03:SVO:subject:R0",
+          "after_id": "perm:tahta:SVO:P02",
+          "delta": 0,
+          "margin_delta": -0.25
+        },
+        {
+          "before_id": "diag:C03:SVO:subject:R3",
+          "after_id": "perm:tahta:SVO:P19",
+          "delta": 0,
+          "margin_delta": -0.125
+        },
+        {
+          "before_id": "perm:tahta:SVO:P07",
+          "after_id": "perm:tahta:SVO:P13",
+          "delta": 0,
+          "margin_delta": 0.125
+        },
+        {
+          "before_id": "perm:tahta:SVO:P06",
+          "after_id": "perm:tahta:SVO:P12",
+          "delta": 0,
+          "margin_delta": 0.1875
+        },
+        {
+          "before_id": "perm:tahta:SVO:P20",
+          "after_id": "perm:tahta:SVO:P22",
+          "delta": 0,
+          "margin_delta": 0.375
+        },
+        {
+          "before_id": "perm:tahta:SVO:P10",
+          "after_id": "diag:C03:SVO:subject:R2",
+          "delta": 0,
+          "margin_delta": -0.125
+        },
+        {
+          "before_id": "perm:tahta:SVO:P08",
+          "after_id": "perm:tahta:SVO:P14",
+          "delta": 0,
+          "margin_delta": -0.125
+        },
+        {
+          "before_id": "perm:tahta:SVO:P21",
+          "after_id": "perm:tahta:SVO:P23",
+          "delta": 0,
+          "margin_delta": 0.375
+        },
+        {
+          "before_id": "perm:tahta:SVO:P11",
+          "after_id": "perm:tahta:SVO:P17",
+          "delta": 0,
+          "margin_delta": -0.1875
+        },
+        {
+          "before_id": "diag:C03:SVO:subject:R1",
+          "after_id": "perm:tahta:SVO:P15",
+          "delta": 0,
+          "margin_delta": 0.4375
+        }
+      ]
+    }
+  ],
+  "factor_effects": {
+    "order": {
+      "n": 128,
+      "fixed": 42,
+      "broken": 0,
+      "unchanged": 86,
+      "mean_margin_delta": 6.36962890625
+    },
+    "actor_upper": {
+      "n": 128,
+      "fixed": 6,
+      "broken": 10,
+      "unchanged": 112,
+      "mean_margin_delta": -1.65283203125
+    },
+    "verb_upper": {
+      "n": 128,
+      "fixed": 3,
+      "broken": 9,
+      "unchanged": 116,
+      "mean_margin_delta": -1.03857421875
+    },
+    "P": {
+      "n": 352,
+      "fixed": 25,
+      "broken": 1,
+      "unchanged": 326,
+      "mean_margin_delta": 0.8334517045454546
+    },
+    "G": {
+      "n": 352,
+      "fixed": 10,
+      "broken": 2,
+      "unchanged": 340,
+      "mean_margin_delta": 0.3185369318181818
+    }
+  },
+  "clean_order": {
+    "all_pairs": 32,
+    "eligible_pairs": 32,
+    "eligible_effect": {
+      "n": 32,
+      "fixed": 8,
+      "broken": 0,
+      "unchanged": 24,
+      "mean_margin_delta": 6.384765625
+    },
+    "coupled_pair_ids": [],
+    "all_pairs_effect": {
+      "n": 32,
+      "fixed": 8,
+      "broken": 0,
+      "unchanged": 24,
+      "mean_margin_delta": 6.384765625
+    }
+  },
+  "watchlist": {
+    "diag:C01:VSO:subject:R0": {
+      "answer": "ressam",
+      "predicted_text": {
+        "SF": "Belirtilmedi",
+        "P0": "Belirtilmedi",
+        "G0": "Belirtilmedi",
+        "P0G0": "ressam"
+      },
+      "margins": {
+        "SF": {
+          "gold_minus_best_wrong": -6.0,
+          "gold_minus_absence": -6.0,
+          "absence_minus_best_other": 6.0
+        },
+        "P0": {
+          "gold_minus_best_wrong": -0.875,
+          "gold_minus_absence": -0.875,
+          "absence_minus_best_other": 0.875
+        },
+        "G0": {
+          "gold_minus_best_wrong": -3.5,
+          "gold_minus_absence": -3.5,
+          "absence_minus_best_other": 3.5
+        },
+        "P0G0": {
+          "gold_minus_best_wrong": 2.875,
+          "gold_minus_absence": 2.875,
+          "absence_minus_best_other": -2.875
+        }
+      }
+    },
+    "diag:C01:VSO:subject:R1": {
+      "answer": "ressam",
+      "predicted_text": {
+        "SF": "Belirtilmedi",
+        "P0": "Belirtilmedi",
+        "G0": "Belirtilmedi",
+        "P0G0": "Belirtilmedi"
+      },
+      "margins": {
+        "SF": {
+          "gold_minus_best_wrong": -6.375,
+          "gold_minus_absence": -6.375,
+          "absence_minus_best_other": 6.375
+        },
+        "P0": {
+          "gold_minus_best_wrong": -7.875,
+          "gold_minus_absence": -7.875,
+          "absence_minus_best_other": 7.875
+        },
+        "G0": {
+          "gold_minus_best_wrong": -7.625,
+          "gold_minus_absence": -7.625,
+          "absence_minus_best_other": 7.625
+        },
+        "P0G0": {
+          "gold_minus_best_wrong": -6.125,
+          "gold_minus_absence": -6.125,
+          "absence_minus_best_other": 6.125
+        }
+      }
+    },
+    "diag:C01:VSO:subject:R2": {
+      "answer": "ressam",
+      "predicted_text": {
+        "SF": "Belirtilmedi",
+        "P0": "Belirtilmedi",
+        "G0": "Belirtilmedi",
+        "P0G0": "Belirtilmedi"
+      },
+      "margins": {
+        "SF": {
+          "gold_minus_best_wrong": -10.1875,
+          "gold_minus_absence": -10.1875,
+          "absence_minus_best_other": 9.0
+        },
+        "P0": {
+          "gold_minus_best_wrong": -9.875,
+          "gold_minus_absence": -9.875,
+          "absence_minus_best_other": 8.0
+        },
+        "G0": {
+          "gold_minus_best_wrong": -9.875,
+          "gold_minus_absence": -9.875,
+          "absence_minus_best_other": 8.25
+        },
+        "P0G0": {
+          "gold_minus_best_wrong": -9.5625,
+          "gold_minus_absence": -9.5625,
+          "absence_minus_best_other": 7.875
+        }
+      }
+    },
+    "diag:C01:VSO:subject:R3": {
+      "answer": "ressam",
+      "predicted_text": {
+        "SF": "Belirtilmedi",
+        "P0": "ressam",
+        "G0": "Belirtilmedi",
+        "P0G0": "ressam"
+      },
+      "margins": {
+        "SF": {
+          "gold_minus_best_wrong": -6.875,
+          "gold_minus_absence": -6.875,
+          "absence_minus_best_other": 6.875
+        },
+        "P0": {
+          "gold_minus_best_wrong": 4.25,
+          "gold_minus_absence": 4.25,
+          "absence_minus_best_other": -4.25
+        },
+        "G0": {
+          "gold_minus_best_wrong": -4.125,
+          "gold_minus_absence": -4.125,
+          "absence_minus_best_other": 4.125
+        },
+        "P0G0": {
+          "gold_minus_best_wrong": 3.75,
+          "gold_minus_absence": 3.75,
+          "absence_minus_best_other": -3.75
+        }
+      }
+    },
+    "diag:C01:SVO:subject:R1": {
+      "answer": "ressam",
+      "predicted_text": {
+        "SF": "Belirtilmedi",
+        "P0": "ressam",
+        "G0": "Belirtilmedi",
+        "P0G0": "ressam"
+      },
+      "margins": {
+        "SF": {
+          "gold_minus_best_wrong": -6.5,
+          "gold_minus_absence": -6.5,
+          "absence_minus_best_other": 6.5
+        },
+        "P0": {
+          "gold_minus_best_wrong": 2.875,
+          "gold_minus_absence": 2.875,
+          "absence_minus_best_other": -2.875
+        },
+        "G0": {
+          "gold_minus_best_wrong": -3.75,
+          "gold_minus_absence": -3.75,
+          "absence_minus_best_other": 3.75
+        },
+        "P0G0": {
+          "gold_minus_best_wrong": 6.375,
+          "gold_minus_absence": 6.375,
+          "absence_minus_best_other": -6.375
+        }
+      }
+    },
+    "diag:C01:SVO:subject:R2": {
+      "answer": "ressam",
+      "predicted_text": {
+        "SF": "Belirtilmedi",
+        "P0": "Belirtilmedi",
+        "G0": "Belirtilmedi",
+        "P0G0": "Belirtilmedi"
+      },
+      "margins": {
+        "SF": {
+          "gold_minus_best_wrong": -10.0625,
+          "gold_minus_absence": -10.0625,
+          "absence_minus_best_other": 9.375
+        },
+        "P0": {
+          "gold_minus_best_wrong": -8.125,
+          "gold_minus_absence": -8.125,
+          "absence_minus_best_other": 8.125
+        },
+        "G0": {
+          "gold_minus_best_wrong": -9.4375,
+          "gold_minus_absence": -9.4375,
+          "absence_minus_best_other": 8.875
+        },
+        "P0G0": {
+          "gold_minus_best_wrong": -6.375,
+          "gold_minus_absence": -6.375,
+          "absence_minus_best_other": 6.375
+        }
+      }
+    },
+    "diag:C01:SVO:subject:R3": {
+      "answer": "ressam",
+      "predicted_text": {
+        "SF": "Belirtilmedi",
+        "P0": "ressam",
+        "G0": "ressam",
+        "P0G0": "ressam"
+      },
+      "margins": {
+        "SF": {
+          "gold_minus_best_wrong": -5.875,
+          "gold_minus_absence": -5.875,
+          "absence_minus_best_other": 5.875
+        },
+        "P0": {
+          "gold_minus_best_wrong": 7.625,
+          "gold_minus_absence": 7.625,
+          "absence_minus_best_other": -7.625
+        },
+        "G0": {
+          "gold_minus_best_wrong": 3.5,
+          "gold_minus_absence": 3.5,
+          "absence_minus_best_other": -3.5
+        },
+        "P0G0": {
+          "gold_minus_best_wrong": 7.125,
+          "gold_minus_absence": 7.125,
+          "absence_minus_best_other": -7.125
+        }
+      }
+    },
+    "diag:C03:VSO:subject:R1": {
+      "answer": "ressam",
+      "predicted_text": {
+        "SF": "Belirtilmedi",
+        "P0": "ressam",
+        "G0": "Belirtilmedi",
+        "P0G0": "ressam"
+      },
+      "margins": {
+        "SF": {
+          "gold_minus_best_wrong": -0.625,
+          "gold_minus_absence": -0.625,
+          "absence_minus_best_other": 0.625
+        },
+        "P0": {
+          "gold_minus_best_wrong": 0.5,
+          "gold_minus_absence": 0.5,
+          "absence_minus_best_other": -0.5
+        },
+        "G0": {
+          "gold_minus_best_wrong": 0.0,
+          "gold_minus_absence": 0.0,
+          "absence_minus_best_other": 0.0
+        },
+        "P0G0": {
+          "gold_minus_best_wrong": 8.875,
+          "gold_minus_absence": 8.875,
+          "absence_minus_best_other": -8.875
+        }
+      }
+    },
+    "diag:C03:VSO:subject:R2": {
+      "answer": "ressam",
+      "predicted_text": {
+        "SF": "ressam",
+        "P0": "ressam",
+        "G0": "ressam",
+        "P0G0": "ressam"
+      },
+      "margins": {
+        "SF": {
+          "gold_minus_best_wrong": 7.625,
+          "gold_minus_absence": 7.625,
+          "absence_minus_best_other": -7.625
+        },
+        "P0": {
+          "gold_minus_best_wrong": 11.1875,
+          "gold_minus_absence": 12.125,
+          "absence_minus_best_other": -12.125
+        },
+        "G0": {
+          "gold_minus_best_wrong": 11.0,
+          "gold_minus_absence": 11.375,
+          "absence_minus_best_other": -11.375
+        },
+        "P0G0": {
+          "gold_minus_best_wrong": 11.125,
+          "gold_minus_absence": 12.4375,
+          "absence_minus_best_other": -12.4375
+        }
+      }
+    }
+  },
+  "candidate_signals": {
+    "P0": {
+      "signal_for_separately_requested_regression": true,
+      "old_errors_fixed": [
+        "diag:C01:VSO:subject:R3",
+        "diag:C01:SVO:subject:R1",
+        "diag:C01:SVO:subject:R3",
+        "diag:C03:VSO:subject:R1"
+      ],
+      "guard_new_losses": {
+        "subject_owner_present": [],
+        "owner_present": [],
+        "owner_absent": []
+      },
+      "other_subject_new_losses": [
+        "case:tahta:VSO:S1:V1:R0"
+      ]
+    },
+    "G0": {
+      "signal_for_separately_requested_regression": true,
+      "old_errors_fixed": [
+        "diag:C01:SVO:subject:R3"
+      ],
+      "guard_new_losses": {
+        "subject_owner_present": [],
+        "owner_present": [],
+        "owner_absent": []
+      },
+      "other_subject_new_losses": [
+        "case:tahta:VSO:S1:V1:R0",
+        "case:tahta:VSO:S1:V1:R3"
+      ]
+    },
+    "P0G0": {
+      "signal_for_separately_requested_regression": true,
+      "old_errors_fixed": [
+        "diag:C01:VSO:subject:R0",
+        "diag:C01:VSO:subject:R3",
+        "diag:C01:SVO:subject:R1",
+        "diag:C01:SVO:subject:R3",
+        "diag:C03:VSO:subject:R1"
+      ],
+      "guard_new_losses": {
+        "subject_owner_present": [],
+        "owner_present": [],
+        "owner_absent": []
+      },
+      "other_subject_new_losses": []
+    }
+  },
+  "automatic_followup": false,
+  "production_acceptance": false,
+  "independent_evaluation": false,
+  "old_288_retested": false,
+  "limitations": [
+    "Known-error-derived synthetic diagnostic; not independent human-validated evaluation.",
+    "Only two objects, one verb and one overt owner; case factorial limited to ressam/owner-absent subject.",
+    "All24 choices only crossed with natural SF in block A; no all24 x case x display interaction claim.",
+    "P/G removal also changes active length and downstream token positions. Pure metadata content effects are not identified.",
+    "Frozen total width is not equal active length; clean order/case claims must disclose tokenizer position checks.",
+    "No null repair is indicated by P134; pending registry annotations outside these paths remain out of scope."
+  ],
+  "technical": {
+    "status": "PASS",
+    "sentinels": {
+      "status": "PASS",
+      "pairs": 16,
+      "differences": []
+    },
+    "archive": {
+      "status": "PASS",
+      "comparisons": 160,
+      "unique_archived_inputs": 144,
+      "differences": []
+    },
+    "calls": 816,
+    "elapsed_seconds": 97.90701379999518,
+    "peak_cuda_allocated": 1246522880,
+    "peak_cuda_reserved": 1262485504,
+    "parameters_unchanged": true,
+    "model_after_sha256": "9d1d0951e1bd5e8ab782fbba19a54f269c54ebca440b850e0461bd80552616d2",
+    "optimizer_steps": 0,
+    "exact_input_repeat_check": "PASS"
+  }
+}

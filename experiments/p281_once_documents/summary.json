@@ -1,0 +1,346 @@
+{
+  "phase": "P281",
+  "agent_draft": true,
+  "archive_only": true,
+  "development_only": true,
+  "prior_P280_known": true,
+  "inner_group": 0,
+  "a1_contract_id": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "training_applied": false,
+  "production_changed": false,
+  "source_changes": 0,
+  "independent_human_review": false,
+  "selected_before_new_label_lookup": true,
+  "selection_counts": {
+    "documents_screened": 219,
+    "documents_with_once": 130,
+    "positions": 334,
+    "sentences": 323,
+    "signatures": 316,
+    "excluded_signatures": {},
+    "signals": {
+      "LEFT": 47,
+      "OUTSIDE": 213,
+      "MADAN": 35,
+      "RIGHT": 38,
+      "BOTH": 1
+    },
+    "left_documents": 33,
+    "right_documents": 28,
+    "documents_with_both": [
+      "1.3",
+      "1.8",
+      "1.15",
+      "1.17",
+      "3.46",
+      "3.217",
+      "3.298",
+      "3.319",
+      "3.321",
+      "3.352"
+    ],
+    "selection_by_document": {
+      "1.3": "Her şeyden önce kalıbı. S01 sınır örneği.",
+      "1.8": "E01 ve Z01. Sıralamada iki yerin sıralandığı ilk açık anlatım alındı.",
+      "1.15": "E02 ve Z02. İki ayrı yüklemi olan bir anlatım seçildi.",
+      "1.17": "E03 ve Z03. Süre belirten diğer örnekler S02 ve S03.",
+      "3.46": "Yer adı içeren kısa ve eksiltili başlık. S05 sınır örneği.",
+      "3.217": "E04 ve Z04. İki cümlenin de ikinci geçişi elendi.",
+      "3.298": "Kendinden önce ifadesi zamirli karşılaştırma. Açık ad öbeği grubuna alınmadı.",
+      "3.319": "E05 ve Z05. İlk açık zaman adı seçildi.",
+      "3.321": "Tarihleme kalıbı ve iki işareti birden taşıyan S04 ayrı tutuldu.",
+      "3.352": "Her şeyden önce ve bir an önce kalıpları. Açık çift yok."
+    }
+  },
+  "positions": 15,
+  "sentences": 15,
+  "context_signatures": 15,
+  "excluded_repeats": {
+    "E04": [
+      "3.217.200/1"
+    ],
+    "Z04": [
+      "3.217.166/0"
+    ]
+  },
+  "groups": {
+    "NOMINAL_COMPLEMENT": [
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05"
+    ],
+    "STEP_ORDER": [
+      "Z01",
+      "Z02",
+      "Z03",
+      "Z04",
+      "Z05"
+    ],
+    "BOUNDARY": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S05"
+    ]
+  },
+  "reviewed_ids": [
+    "E01",
+    "E02",
+    "E03",
+    "E04",
+    "E05",
+    "Z01",
+    "Z02",
+    "Z03",
+    "Z04",
+    "Z05"
+  ],
+  "comparison_only_ids": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05"
+  ],
+  "paired_documents": [
+    "1.8",
+    "1.15",
+    "1.17",
+    "3.217",
+    "3.319"
+  ],
+  "pairs": [
+    {
+      "document": "1.8",
+      "nominal": "E01",
+      "sequence": "Z01",
+      "same_raw": true,
+      "same_candidates": true,
+      "same_source_label": true,
+      "same_p21_target": true,
+      "ordered_roles": [
+        "ADV",
+        "ADV"
+      ],
+      "expected_roles": [
+        "ADP",
+        "ADV"
+      ],
+      "matches_contrast": false
+    },
+    {
+      "document": "1.15",
+      "nominal": "E02",
+      "sequence": "Z02",
+      "same_raw": true,
+      "same_candidates": true,
+      "same_source_label": true,
+      "same_p21_target": true,
+      "ordered_roles": [
+        "ADV",
+        "ADV"
+      ],
+      "expected_roles": [
+        "ADP",
+        "ADV"
+      ],
+      "matches_contrast": false
+    },
+    {
+      "document": "1.17",
+      "nominal": "E03",
+      "sequence": "Z03",
+      "same_raw": true,
+      "same_candidates": true,
+      "same_source_label": true,
+      "same_p21_target": true,
+      "ordered_roles": [
+        "ADV",
+        "ADV"
+      ],
+      "expected_roles": [
+        "ADP",
+        "ADV"
+      ],
+      "matches_contrast": false
+    },
+    {
+      "document": "3.217",
+      "nominal": "E04",
+      "sequence": "Z04",
+      "same_raw": false,
+      "same_candidates": false,
+      "same_source_label": true,
+      "same_p21_target": true,
+      "ordered_roles": [
+        "ADV",
+        "ADV"
+      ],
+      "expected_roles": [
+        "ADP",
+        "ADV"
+      ],
+      "matches_contrast": false
+    },
+    {
+      "document": "3.319",
+      "nominal": "E05",
+      "sequence": "Z05",
+      "same_raw": true,
+      "same_candidates": true,
+      "same_source_label": true,
+      "same_p21_target": true,
+      "ordered_roles": [
+        "ADV",
+        "ADV"
+      ],
+      "expected_roles": [
+        "ADP",
+        "ADV"
+      ],
+      "matches_contrast": false
+    }
+  ],
+  "main": {
+    "documents": 5,
+    "positions": 10,
+    "initial_ADP": 5,
+    "initial_ADV": 5,
+    "uncounted": 0,
+    "selected_ADV": 10,
+    "selected_ADP": 0,
+    "both_available": 10
+  },
+  "lowercase_pairs": {
+    "documents": 4,
+    "positions": 8,
+    "initial_ADP": 4,
+    "initial_ADV": 4,
+    "uncounted": 0,
+    "selected_ADV": 8,
+    "selected_ADP": 0,
+    "both_available": 8
+  },
+  "lowercase_pair_ids": [
+    "E01",
+    "Z01",
+    "E02",
+    "Z02",
+    "E03",
+    "Z03",
+    "E05",
+    "Z05"
+  ],
+  "all_positions": {
+    "documents": 8,
+    "positions": 15,
+    "initial_ADP": 5,
+    "initial_ADV": 5,
+    "uncounted": 5,
+    "selected_ADV": 15,
+    "selected_ADP": 0,
+    "both_available": 15
+  },
+  "role_differences": [
+    "E01",
+    "E02",
+    "E03",
+    "E04",
+    "E05"
+  ],
+  "role_matches": [
+    "Z01",
+    "Z02",
+    "Z03",
+    "Z04",
+    "Z05"
+  ],
+  "prior_main": {
+    "positions": 10,
+    "initial_ADP": 5,
+    "initial_ADV": 5,
+    "uncounted": 0,
+    "selected_ADV": 10,
+    "selected_ADP": 0,
+    "both_available": 10
+  },
+  "left_single_candidates": [
+    "E02",
+    "E04",
+    "E05",
+    "S01",
+    "S05"
+  ],
+  "proposal_ids": [],
+  "p279_unresolved_time_ids": [
+    "R081",
+    "R083",
+    "R101",
+    "R102",
+    "R104",
+    "R118",
+    "R120",
+    "B08",
+    "B09",
+    "B15"
+  ],
+  "previous_p277_open_ids": [
+    "B06",
+    "R023"
+  ],
+  "cumulative_proposal_ids": [
+    "B05",
+    "B23",
+    "B27",
+    "B30",
+    "B35",
+    "R009",
+    "R011",
+    "R012",
+    "R014",
+    "R022",
+    "R025",
+    "R026",
+    "R027",
+    "R028",
+    "R046",
+    "R066",
+    "R067",
+    "R068",
+    "R069",
+    "R070",
+    "R072",
+    "R073",
+    "R074",
+    "R076",
+    "R078",
+    "R079",
+    "R084",
+    "R085",
+    "R086",
+    "R087",
+    "R088",
+    "R091",
+    "R092",
+    "R097",
+    "R098",
+    "R099",
+    "R110",
+    "R111",
+    "R112",
+    "R123",
+    "R124",
+    "R125",
+    "R126",
+    "R127",
+    "R128",
+    "R129",
+    "R133",
+    "R134"
+  ],
+  "review_next": [],
+  "next_scope": "TRAIN_ONCE_TARGET_INVENTORY"
+}

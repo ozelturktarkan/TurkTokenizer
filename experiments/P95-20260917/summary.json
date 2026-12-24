@@ -1,0 +1,169 @@
+{
+  "stage": "P95",
+  "baseline_stage": "P93",
+  "status": "COMPLETE",
+  "engineering": "PASS",
+  "created_utc": "2026-09-16T23:09:16.582588+00:00",
+  "validation": {
+    "encode_only_wire_checks": 2084,
+    "encode_only_id_checks": 2084,
+    "exact_full_audits": 484,
+    "exact_physical_id_documents": 2084,
+    "exact_wire_documents": 2084,
+    "utf8_roundtrips": 2084,
+    "exact_unfuse_documents": 2084,
+    "full_smoke_analysis_checks": 48,
+    "extra_cache_audits": 56
+  },
+  "cache_validation": {
+    "exact_cross_context_audits": 444,
+    "clear_then_audit": 6,
+    "entry_limit_id_checks": 1100
+  },
+  "source_changes": [
+    "runtime.rs"
+  ],
+  "benchmark": {
+    "baseline": {
+      "early_warm_total_seconds": 0.06265259999781847,
+      "steady_warm_total_seconds": 0.06179649999830872,
+      "steady_encoding_seconds": 0.052773099989281036,
+      "first_encoding_seconds": 1.2868789000494871,
+      "first_with_load_seconds": 1.7282967000210192,
+      "native_rss_mib": 40.10546875,
+      "native_private_commit_mib": 11.796875,
+      "host_rss_mib": 33.998046875,
+      "host_private_commit_mib": 55.380859375,
+      "early_samples": 9,
+      "steady_samples": 18,
+      "processes": 3,
+      "positions": 755,
+      "wire_bytes": 3850,
+      "steady_range_seconds": [
+        0.060253300005570054,
+        0.06516279999050312
+      ],
+      "final_cache": {
+        "entries": 382,
+        "hits": 10517,
+        "misses": 382,
+        "payload_bytes": 2291091,
+        "payload_limit": 4194304,
+        "prepared_entries": 382,
+        "prepared_hits": 10517,
+        "prepared_misses": 382,
+        "prepared_payload_bytes": 1126244,
+        "serialized_bytes": 1140790
+      }
+    },
+    "fast": {
+      "early_warm_total_seconds": 0.05449149999185465,
+      "steady_warm_total_seconds": 0.05343885000911541,
+      "steady_encoding_seconds": 0.04402535001281649,
+      "first_encoding_seconds": 1.2749623999698088,
+      "first_with_load_seconds": 1.711903999967035,
+      "native_rss_mib": 40.09375,
+      "native_private_commit_mib": 11.81640625,
+      "host_rss_mib": 34.25,
+      "host_private_commit_mib": 56.568359375,
+      "early_samples": 9,
+      "steady_samples": 18,
+      "processes": 3,
+      "positions": 755,
+      "wire_bytes": 3850,
+      "steady_range_seconds": [
+        0.05285809998167679,
+        0.054677899985108525
+      ],
+      "final_cache": {
+        "entries": 382,
+        "hits": 10517,
+        "misses": 382,
+        "payload_bytes": 2291091,
+        "payload_limit": 4194304,
+        "prepared_entries": 382,
+        "prepared_hits": 10517,
+        "prepared_misses": 382,
+        "prepared_payload_bytes": 1126244,
+        "serialized_bytes": 1140790
+      }
+    },
+    "bpe": {
+      "early_warm_total_seconds": 0.008038900006795302,
+      "steady_warm_total_seconds": 0.007932849999633618,
+      "steady_encoding_seconds": 0.0021363000269047916,
+      "first_encoding_seconds": 0.003934799955459312,
+      "first_with_load_seconds": 0.1362446999992244,
+      "native_rss_mib": null,
+      "native_private_commit_mib": null,
+      "host_rss_mib": 40.87109375,
+      "host_private_commit_mib": 61.47265625,
+      "early_samples": 9,
+      "steady_samples": 18,
+      "processes": 3,
+      "positions": 798,
+      "wire_bytes": 3192,
+      "steady_range_seconds": [
+        0.007574199989903718,
+        0.008392199990339577
+      ],
+      "final_cache": null
+    }
+  },
+  "panel": {
+    "baseline": {
+      "first_seconds": 9.409797000000253,
+      "repeat_seconds": 8.79318019998027,
+      "rss_mib": 77.0078125,
+      "private_commit_mib": 18.03125,
+      "repeat_cache_misses": 5745,
+      "repeat_cache_hits": 2681,
+      "positions": 15940,
+      "wire_bytes": 77913,
+      "final_cache": {
+        "entries": 552,
+        "hits": 5330,
+        "misses": 11522,
+        "payload_bytes": 4147952,
+        "payload_limit": 4194304,
+        "prepared_entries": 552,
+        "prepared_hits": 5330,
+        "prepared_misses": 11522,
+        "prepared_payload_bytes": 2071622,
+        "serialized_bytes": 2040872
+      }
+    },
+    "fast": {
+      "first_seconds": 9.264805199985858,
+      "repeat_seconds": 8.649864000006346,
+      "rss_mib": 77.62890625,
+      "private_commit_mib": 18.83984375,
+      "repeat_cache_misses": 5745,
+      "repeat_cache_hits": 2681,
+      "positions": 15940,
+      "wire_bytes": 77913,
+      "final_cache": {
+        "entries": 552,
+        "hits": 5330,
+        "misses": 11522,
+        "payload_bytes": 4147952,
+        "payload_limit": 4194304,
+        "prepared_entries": 552,
+        "prepared_hits": 5330,
+        "prepared_misses": 11522,
+        "prepared_payload_bytes": 2071622,
+        "serialized_bytes": 2040872
+      }
+    }
+  },
+  "steady_speedup_vs_baseline": 1.156396516537457,
+  "panel_repeat_speedup_vs_baseline": 1.0165686073184295,
+  "steady_time_ratio_vs_bpe": 6.7363999081772015,
+  "public_default_changed": false,
+  "all_f32_arithmetic_unchanged": true,
+  "a1_ranker_gate_source_unchanged": true,
+  "bpe_overall_superiority_demonstrated": false,
+  "new_independent_accuracy_claim": false,
+  "closed_test_used": false,
+  "next_hypothesis": "Use P94 diagnostic results and P95 measurements to choose next experiment. Search dominates cold input; descriptor construction/CRC/sort and gate dominate warm input. Investigate one immutable derived preparation or allocation reduction at a time. Maintain exact candidate/score/ID/f32 behavior, charged cache bounds, independent quality discipline and frozen receipts."
+}

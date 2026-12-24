@@ -1,0 +1,1455 @@
+{
+  "stage": "P122",
+  "status": "COMPLETE",
+  "engineering": "PASS",
+  "hypothesis": "Frozen P119 morphology as TRAIN-only auxiliary supervision improves natural Turkish causal LM loss beyond plain BPE, matched surface supervision, and shuffled teacher labels.",
+  "decision": "pre_registered_mechanism_gate_not_demonstrated",
+  "meaningful_mechanism_gate": false,
+  "general_bpe_superiority_demonstrated": false,
+  "public_default_changed": false,
+  "teacher": {
+    "status": "PASS",
+    "abi": "P120-TRAIN-TEACHER-FEATURES-1",
+    "documents": 12090,
+    "accepted_words": 122459,
+    "native_collect_seconds": 201.50779399310704,
+    "seconds": 204.972905700095,
+    "input_sha256": "a4658f5fcd55c377099abf4ca8d3ad09708f63e3c6c54f2c31d625c6ba5a6b64",
+    "output_sha256": "7bd3b2af6ba4936005d4a210c4babb481949958929cdc22e7cf12fb9782cd5ff",
+    "schema_sha256": "0297f4c2225023e04d63afdfdedfeb96dd241e302fbe85ab35b58e1bf850d91b",
+    "code_sha256": "f0f637bf176f93f5d200645e1cd6968cca16811b6cf2ed80769c760af4d902bc",
+    "binary_sha256": "25c2f3fe97dcd80e022935f165bf6a0526fd3408c419ac0b3306b3a707d26d14",
+    "parent_receipt_sha256": "38baa7b4893a20bc797d2fe952edf6df737d2c958705521b5b7754ced2092447",
+    "registry_sha256": "b022f3e4e75cfc9bc44a45cac4cd9a486ab5191ed5141de463f4248f3754ef36",
+    "feature_counts": {
+      "AFFIX_COUNT:0": 57159,
+      "AFFIX_COUNT:1": 26973,
+      "AFFIX_COUNT:2": 26371,
+      "AFFIX_COUNT:3": 9421,
+      "AFFIX_COUNT:4+": 2535,
+      "FINAL_POS:ADJ": 15819,
+      "FINAL_POS:ADP": 3867,
+      "FINAL_POS:ADV": 9406,
+      "FINAL_POS:CONJ": 7398,
+      "FINAL_POS:DET": 8355,
+      "FINAL_POS:INTJ": 175,
+      "FINAL_POS:NOUN": 50688,
+      "FINAL_POS:NUM": 796,
+      "FINAL_POS:PRON": 4845,
+      "FINAL_POS:PROPN": 3824,
+      "FINAL_POS:VERB": 17286,
+      "FN:ABILITY": 716,
+      "FN:ABILITY_NEG_BASE": 444,
+      "FN:AGR_1_PLUR": 1023,
+      "FN:AGR_1_SING": 2590,
+      "FN:AGR_2_PLUR": 1162,
+      "FN:AGR_2_SING": 579,
+      "FN:AGR_3_PLUR": 935,
+      "FN:AGR_3_SING": 11006,
+      "FN:CASE_ABL": 2774,
+      "FN:CASE_ACC": 5323,
+      "FN:CASE_DAT": 6793,
+      "FN:CASE_EQU": 219,
+      "FN:CASE_GEN": 5488,
+      "FN:CASE_INS": 1915,
+      "FN:CASE_LOC": 6065,
+      "FN:CONV_ALI": 6,
+      "FN:CONV_ARAK": 916,
+      "FN:CONV_CASINA": 74,
+      "FN:CONV_DIKCA": 52,
+      "FN:CONV_INCA": 187,
+      "FN:CONV_IP": 813,
+      "FN:CONV_KEN": 372,
+      "FN:CONV_MADAN": 33,
+      "FN:COP_COND": 503,
+      "FN:COP_EVID": 148,
+      "FN:COP_GENERAL": 905,
+      "FN:COP_PAST": 2144,
+      "FN:COP_PRESENT": 751,
+      "FN:COP_WHILE": 1,
+      "FN:FAMILY_DERIVATION": 3354,
+      "FN:FAMILY_VERBAL_NOUN": 2828,
+      "FN:INF_MAK": 1108,
+      "FN:NUMBER_PL": 6746,
+      "FN:PART_AN": 2820,
+      "FN:PART_AOR": 71,
+      "FN:PART_ASI": 5,
+      "FN:PART_DIK": 2734,
+      "FN:PART_FUT": 480,
+      "FN:PART_MIS": 275,
+      "FN:POLARITY_NEG": 2647,
+      "FN:POSS_1_PLUR": 733,
+      "FN:POSS_1_SING": 1609,
+      "FN:POSS_2_PLUR": 501,
+      "FN:POSS_2_SING": 191,
+      "FN:POSS_3_PLUR": 510,
+      "FN:POSS_3_SING": 16146,
+      "FN:REL_KI_ADJ": 657,
+      "FN:REL_KI_PRON": 4,
+      "FN:TAM_AOR": 3203,
+      "FN:TAM_COND": 547,
+      "FN:TAM_EVID": 2016,
+      "FN:TAM_FUT": 816,
+      "FN:TAM_IMP": 1267,
+      "FN:TAM_NEC": 199,
+      "FN:TAM_OPT": 247,
+      "FN:TAM_PAST": 4135,
+      "FN:TAM_PROG1": 3040,
+      "FN:TAM_PROG2": 71,
+      "FN:VOICE_CAUS": 1969,
+      "FN:VOICE_PASS": 3442,
+      "FN:VOICE_RECIP": 2,
+      "FN:VOICE_REFL": 4,
+      "ROOT_POS:ADJ": 10696,
+      "ROOT_POS:ADP": 3909,
+      "ROOT_POS:ADV": 6949,
+      "ROOT_POS:CONJ": 7398,
+      "ROOT_POS:DET": 8355,
+      "ROOT_POS:INTJ": 175,
+      "ROOT_POS:NOUN": 46606,
+      "ROOT_POS:NUM": 926,
+      "ROOT_POS:PART": 400,
+      "ROOT_POS:PRON": 4937,
+      "ROOT_POS:PROPN": 3888,
+      "ROOT_POS:VERB": 28220
+    },
+    "feature_dimension": 90,
+    "evaluation_analyzed": false,
+    "human_gold": false,
+    "causal_input_changed": false
+  },
+  "packing": {
+    "accepted_teacher_words": 122459,
+    "aligned_teacher_words": 122459,
+    "train_target_tokens": 238755,
+    "chunks": 12090,
+    "event_vectors": 122459,
+    "longest_bpe_document": 165
+  },
+  "quality": {
+    "stage": "P120",
+    "status": "PASS",
+    "meaningful_gate_passed": false,
+    "evaluation": {
+      "documents": 271,
+      "title_groups": 72,
+      "content_bytes": 168980,
+      "content_tokens": 40750,
+      "minimum_group_count": 30,
+      "minimum_group_gate_passed": true,
+      "metric": "total content token NLL / ln(2) / exact original UTF-8 bytes; EOS excluded",
+      "context": "[Kaynak metin yerel arşivde]"
+    },
+    "arms": {
+      "plain": {
+        "per_seed": [
+          {
+            "seed": 17,
+            "content_nll": 342073.87219935283,
+            "content_bits_per_byte": 2.920512954430651,
+            "bytes": 168980,
+            "content_tokens": 40750,
+            "content_top1_correct": 2264,
+            "content_top1_accuracy": 0.05555828220858896,
+            "eos_nll": 445.93209988460876,
+            "eos_tokens": 271,
+            "mean_eos_nll": 1.6455059036332427
+          },
+          {
+            "seed": 29,
+            "content_nll": 341320.8341676835,
+            "content_bits_per_byte": 2.9140837661605,
+            "bytes": 168980,
+            "content_tokens": 40750,
+            "content_top1_correct": 2142,
+            "content_top1_accuracy": 0.05256441717791411,
+            "eos_nll": 427.395697721513,
+            "eos_tokens": 271,
+            "mean_eos_nll": 1.5771058956513395
+          },
+          {
+            "seed": 43,
+            "content_nll": 341047.3337323908,
+            "content_bits_per_byte": 2.911748710404329,
+            "bytes": 168980,
+            "content_tokens": 40750,
+            "content_top1_correct": 2208,
+            "content_top1_accuracy": 0.054184049079754604,
+            "eos_nll": 465.836480792379,
+            "eos_tokens": 271,
+            "mean_eos_nll": 1.7189538036619152
+          }
+        ],
+        "mean_content_bits_per_byte": 2.915448476998493,
+        "mean_content_nll": 341480.6800331424,
+        "mean_content_top1_accuracy": 0.05410224948875256,
+        "mean_eos_nll": 1.647188534315499
+      },
+      "morph": {
+        "per_seed": [
+          {
+            "seed": 17,
+            "content_nll": 340820.6140738651,
+            "content_bits_per_byte": 2.9098130533619155,
+            "bytes": 168980,
+            "content_tokens": 40750,
+            "content_top1_correct": 2192,
+            "content_top1_accuracy": 0.053791411042944784,
+            "eos_nll": 395.37453252554405,
+            "eos_tokens": 271,
+            "mean_eos_nll": 1.4589466144854024
+          },
+          {
+            "seed": 29,
+            "content_nll": 340248.63098109514,
+            "content_bits_per_byte": 2.9049296519451113,
+            "bytes": 168980,
+            "content_tokens": 40750,
+            "content_top1_correct": 2172,
+            "content_top1_accuracy": 0.05330061349693251,
+            "eos_nll": 373.72071275964845,
+            "eos_tokens": 271,
+            "mean_eos_nll": 1.379043220515308
+          },
+          {
+            "seed": 43,
+            "content_nll": 338869.61521327123,
+            "content_bits_per_byte": 2.8931560739503945,
+            "bytes": 168980,
+            "content_tokens": 40750,
+            "content_top1_correct": 2251,
+            "content_top1_accuracy": 0.05523926380368098,
+            "eos_nll": 430.81514444726054,
+            "eos_tokens": 271,
+            "mean_eos_nll": 1.5897237802481938
+          }
+        ],
+        "mean_content_bits_per_byte": 2.9026329264191406,
+        "mean_content_nll": 339979.6200894105,
+        "mean_content_top1_accuracy": 0.05411042944785276,
+        "mean_eos_nll": 1.4759045384163014
+      },
+      "surface": {
+        "per_seed": [
+          {
+            "seed": 17,
+            "content_nll": 340784.75272817723,
+            "content_bits_per_byte": 2.9095068811191442,
+            "bytes": 168980,
+            "content_tokens": 40750,
+            "content_top1_correct": 2197,
+            "content_top1_accuracy": 0.053914110429447853,
+            "eos_nll": 396.41798701521475,
+            "eos_tokens": 271,
+            "mean_eos_nll": 1.462797000056143
+          },
+          {
+            "seed": 29,
+            "content_nll": 340851.250055125,
+            "content_bits_per_byte": 2.9100746131810444,
+            "bytes": 168980,
+            "content_tokens": 40750,
+            "content_top1_correct": 2158,
+            "content_top1_accuracy": 0.05295705521472393,
+            "eos_nll": 350.26919464138336,
+            "eos_tokens": 271,
+            "mean_eos_nll": 1.2925062532892375
+          },
+          {
+            "seed": 43,
+            "content_nll": 338923.6233936064,
+            "content_bits_per_byte": 2.893617177832138,
+            "bytes": 168980,
+            "content_tokens": 40750,
+            "content_top1_correct": 2238,
+            "content_top1_accuracy": 0.05492024539877301,
+            "eos_nll": 452.33509438775945,
+            "eos_tokens": 271,
+            "mean_eos_nll": 1.6691331896227286
+          }
+        ],
+        "mean_content_bits_per_byte": 2.904399557377442,
+        "mean_content_nll": 340186.54205896956,
+        "mean_content_top1_accuracy": 0.05393047034764826,
+        "mean_eos_nll": 1.4748121476560365
+      },
+      "shuffle": {
+        "per_seed": [
+          {
+            "seed": 17,
+            "content_nll": 342267.06424195133,
+            "content_bits_per_byte": 2.922162363838842,
+            "bytes": 168980,
+            "content_tokens": 40750,
+            "content_top1_correct": 2210,
+            "content_top1_accuracy": 0.054233128834355826,
+            "eos_nll": 367.64714909839677,
+            "eos_tokens": 271,
+            "mean_eos_nll": 1.356631546488549
+          },
+          {
+            "seed": 29,
+            "content_nll": 341316.79460546933,
+            "content_bits_per_byte": 2.914049277721787,
+            "bytes": 168980,
+            "content_tokens": 40750,
+            "content_top1_correct": 2178,
+            "content_top1_accuracy": 0.05344785276073619,
+            "eos_nll": 389.92096761090215,
+            "eos_tokens": 271,
+            "mean_eos_nll": 1.438822758711816
+          },
+          {
+            "seed": 43,
+            "content_nll": 340402.82394108176,
+            "content_bits_per_byte": 2.9062461001562174,
+            "bytes": 168980,
+            "content_tokens": 40750,
+            "content_top1_correct": 2218,
+            "content_top1_accuracy": 0.054429447852760736,
+            "eos_nll": 428.74259516381426,
+            "eos_tokens": 271,
+            "mean_eos_nll": 1.5820759969144438
+          }
+        ],
+        "mean_content_bits_per_byte": 2.914152580572282,
+        "mean_content_nll": 341328.89426283416,
+        "mean_content_top1_accuracy": 0.054036809815950916,
+        "mean_eos_nll": 1.459176767371603
+      }
+    },
+    "comparisons": {
+      "morph_vs_plain": {
+        "relative_bpb_reduction": 0.004395739002236346,
+        "bootstrap_ci": [
+          0.0036919317007936252,
+          0.00518758226594906
+        ],
+        "individual_seed_reductions": [
+          {
+            "seed": 17,
+            "relative_bpb_reduction": 0.0036637060802976055
+          },
+          {
+            "seed": 29,
+            "relative_bpb_reduction": 0.00314133530466415
+          },
+          {
+            "seed": 43,
+            "relative_bpb_reduction": 0.006385384970721788
+          }
+        ],
+        "all_three_seed_directions_positive": true,
+        "ci_lower_exceeds_one_percent": false,
+        "meaningful_gate_passed": false
+      },
+      "morph_vs_surface": {
+        "relative_bpb_reduction": 0.000608260304204435,
+        "bootstrap_ci": [
+          -1.1010483996826236e-05,
+          0.001242458309727231
+        ],
+        "individual_seed_reductions": [
+          {
+            "seed": 17,
+            "relative_bpb_reduction": -0.00010523166133693039
+          },
+          {
+            "seed": 29,
+            "relative_bpb_reduction": 0.0017679825845801885
+          },
+          {
+            "seed": 43,
+            "relative_bpb_reduction": 0.00015935206815737975
+          }
+        ],
+        "all_three_seed_directions_positive": false,
+        "ci_lower_exceeds_one_percent": false,
+        "meaningful_gate_passed": false
+      },
+      "morph_vs_shuffle": {
+        "relative_bpb_reduction": 0.00395300308911048,
+        "bootstrap_ci": [
+          0.003195650344122911,
+          0.004501709060756113
+        ],
+        "individual_seed_reductions": [
+          {
+            "seed": 17,
+            "relative_bpb_reduction": 0.004226086349528825
+          },
+          {
+            "seed": 29,
+            "relative_bpb_reduction": 0.003129537254704663
+          },
+          {
+            "seed": 43,
+            "relative_bpb_reduction": 0.004504101082533633
+          }
+        ],
+        "all_three_seed_directions_positive": true,
+        "ci_lower_exceeds_one_percent": false,
+        "meaningful_gate_passed": false
+      }
+    },
+    "statistics": {
+      "replicates": 10000,
+      "seed": 20260923,
+      "generator": "Python random.Random (MT19937); choices with replacement",
+      "unit": "normalized title cluster; paired across every arm and seed",
+      "training_seeds": [
+        17,
+        29,
+        43
+      ],
+      "training_seed_resampling": false,
+      "conditional_on_fixed_training_seeds": true,
+      "seed_aggregation": "arithmetic mean content NLL before title resampling",
+      "ci_percent": 98.33333333333333,
+      "quantiles": [
+        0.008333333333333333,
+        0.9916666666666667
+      ],
+      "quantile_method": "linear interpolation at (replicates-1)*q",
+      "family_size": 3,
+      "nominal_bonferroni_family_confidence": 0.95,
+      "minimum_relative_gain": 0.01,
+      "interpretation": "approximate cluster bootstrap intervals, conditional on three fixed training seeds"
+    },
+    "validation": {
+      "evaluation_files": 12,
+      "identical_id_group_byte_token_records": true,
+      "data_hash_identical_and_verified": true,
+      "aggregate_counts_and_nll_verified": true,
+      "checkpoint_hashes_verified": true,
+      "same_core_and_allocated_head_capacity": true,
+      "no_auxiliary_head_executed_at_evaluation": true
+    },
+    "config": {
+      "vocab_size": 26933,
+      "aux_labels": 90,
+      "bos_id": 26930,
+      "eos_id": 26931,
+      "pad_id": 26932,
+      "max_length": 256,
+      "d_model": 192,
+      "n_layers": 4,
+      "n_heads": 4,
+      "d_ff": 768,
+      "dropout": 0.1
+    },
+    "parameter_counts": {
+      "total": 7017498,
+      "core": 7000128,
+      "auxiliary": 17370,
+      "tied_embedding": true
+    },
+    "title_aggregates": [
+      {
+        "group": "adana bilim ve teknoloji üniversitesi",
+        "documents": 9,
+        "bytes": 1389,
+        "content_tokens": 306,
+        "seed_mean_content_nll": {
+          "plain": 2586.318867692103,
+          "morph": 2577.7478458210826,
+          "surface": 2589.6042311911783,
+          "shuffle": 2587.6566303657987
+        }
+      },
+      {
+        "group": "ahi mehmet çelebi",
+        "documents": 4,
+        "bytes": 2473,
+        "content_tokens": 609,
+        "seed_mean_content_nll": {
+          "plain": 4965.716207586229,
+          "morph": 4958.898650113493,
+          "surface": 4962.240134015679,
+          "shuffle": 4957.127498801798
+        }
+      },
+      {
+        "group": "akdeniz üniversitesi",
+        "documents": 1,
+        "bytes": 745,
+        "content_tokens": 142,
+        "seed_mean_content_nll": {
+          "plain": 1154.7113489372034,
+          "morph": 1149.0707091602187,
+          "surface": 1141.7324163230758,
+          "shuffle": 1150.3602800779045
+        }
+      },
+      {
+        "group": "ali bin abbas ın hayatı",
+        "documents": 1,
+        "bytes": 837,
+        "content_tokens": 191,
+        "seed_mean_content_nll": {
+          "plain": 1481.8345129179459,
+          "morph": 1473.3126063446205,
+          "surface": 1475.9020079523325,
+          "shuffle": 1482.37652905037
+        }
+      },
+      {
+        "group": "altay tank",
+        "documents": 6,
+        "bytes": 4313,
+        "content_tokens": 967,
+        "seed_mean_content_nll": {
+          "plain": 8221.354613892114,
+          "morph": 8186.768017187715,
+          "surface": 8191.347673647106,
+          "shuffle": 8205.64923409062
+        }
+      },
+      {
+        "group": "anadolu da bilim",
+        "documents": 1,
+        "bytes": 1462,
+        "content_tokens": 309,
+        "seed_mean_content_nll": {
+          "plain": 2570.5395443836846,
+          "morph": 2561.9254320201776,
+          "surface": 2553.24884258459,
+          "shuffle": 2567.6064214011035
+        }
+      },
+      {
+        "group": "atmaca füze",
+        "documents": 1,
+        "bytes": 377,
+        "content_tokens": 81,
+        "seed_mean_content_nll": {
+          "plain": 631.6757819863657,
+          "morph": 628.2495017958184,
+          "surface": 629.2569701696435,
+          "shuffle": 626.8969700808326
+        }
+      },
+      {
+        "group": "azimut ölçen büyük yarım daire",
+        "documents": 1,
+        "bytes": 1297,
+        "content_tokens": 339,
+        "seed_mean_content_nll": {
+          "plain": 2847.4641828387976,
+          "morph": 2827.076155617833,
+          "surface": 2826.862915324668,
+          "shuffle": 2837.6884277810655
+        }
+      },
+      {
+        "group": "battanî",
+        "documents": 7,
+        "bytes": 3556,
+        "content_tokens": 883,
+        "seed_mean_content_nll": {
+          "plain": 7168.333592972408,
+          "morph": 7153.13909463336,
+          "surface": 7150.9353112876415,
+          "shuffle": 7158.149561351786
+        }
+      },
+      {
+        "group": "bayraktar taktik insansız hava aracı",
+        "documents": 10,
+        "bytes": 3758,
+        "content_tokens": 734,
+        "seed_mean_content_nll": {
+          "plain": 6157.830176907281,
+          "morph": 6121.726223833859,
+          "surface": 6129.955991631995,
+          "shuffle": 6147.209307850649
+        }
+      },
+      {
+        "group": "burhaneddin berken",
+        "documents": 3,
+        "bytes": 607,
+        "content_tokens": 164,
+        "seed_mean_content_nll": {
+          "plain": 1305.7230595623453,
+          "morph": 1302.8794768638909,
+          "surface": 1309.0158835723996,
+          "shuffle": 1307.1765500654776
+        }
+      },
+      {
+        "group": "civayla çalışan saat",
+        "documents": 2,
+        "bytes": 2414,
+        "content_tokens": 571,
+        "seed_mean_content_nll": {
+          "plain": 4738.094657114397,
+          "morph": 4715.434786108633,
+          "surface": 4715.12470967571,
+          "shuffle": 4739.579425245523
+        }
+      },
+      {
+        "group": "deniz harp okulu",
+        "documents": 1,
+        "bytes": 927,
+        "content_tokens": 230,
+        "seed_mean_content_nll": {
+          "plain": 1995.1844973986347,
+          "morph": 1980.3620484222968,
+          "surface": 1984.180167677502,
+          "shuffle": 1988.6795213669538
+        }
+      },
+      {
+        "group": "descartes",
+        "documents": 1,
+        "bytes": 2701,
+        "content_tokens": 563,
+        "seed_mean_content_nll": {
+          "plain": 4374.794939042379,
+          "morph": 4352.2402983444435,
+          "surface": 4351.327251007159,
+          "shuffle": 4359.7466443578405
+        }
+      },
+      {
+        "group": "ebu l vefa el buzcani",
+        "documents": 7,
+        "bytes": 3528,
+        "content_tokens": 818,
+        "seed_mean_content_nll": {
+          "plain": 6660.716179508716,
+          "morph": 6609.682313341647,
+          "surface": 6630.338536143303,
+          "shuffle": 6642.45165375496
+        }
+      },
+      {
+        "group": "ebu l vefâ el bûzcânî",
+        "documents": 1,
+        "bytes": 828,
+        "content_tokens": 212,
+        "seed_mean_content_nll": {
+          "plain": 1634.8228308595717,
+          "morph": 1629.0852029869955,
+          "surface": 1627.1381588429213,
+          "shuffle": 1631.0514959146578
+        }
+      },
+      {
+        "group": "ege tarımsal araştırmalar enstitüsü",
+        "documents": 4,
+        "bytes": 1032,
+        "content_tokens": 198,
+        "seed_mean_content_nll": {
+          "plain": 1691.5927469755213,
+          "morph": 1667.6123363909621,
+          "surface": 1677.3596274740994,
+          "shuffle": 1683.4531644185383
+        }
+      },
+      {
+        "group": "el biruni",
+        "documents": 10,
+        "bytes": 2759,
+        "content_tokens": 821,
+        "seed_mean_content_nll": {
+          "plain": 7069.840658766528,
+          "morph": 7042.581147717933,
+          "surface": 6998.561697733899,
+          "shuffle": 7072.103365715593
+        }
+      },
+      {
+        "group": "f tıp",
+        "documents": 2,
+        "bytes": 1951,
+        "content_tokens": 357,
+        "seed_mean_content_nll": {
+          "plain": 2867.7632831173637,
+          "morph": 2850.5038763483367,
+          "surface": 2844.9698690995574,
+          "shuffle": 2861.3715730197728
+        }
+      },
+      {
+        "group": "fahire battalgazi",
+        "documents": 2,
+        "bytes": 2121,
+        "content_tokens": 539,
+        "seed_mean_content_nll": {
+          "plain": 4212.111417083691,
+          "morph": 4188.9720173763735,
+          "surface": 4202.951323162764,
+          "shuffle": 4203.730222684641
+        }
+      },
+      {
+        "group": "farabi",
+        "documents": 1,
+        "bytes": 917,
+        "content_tokens": 232,
+        "seed_mean_content_nll": {
+          "plain": 1921.1851239514847,
+          "morph": 1920.557236370941,
+          "surface": 1922.0186802012224,
+          "shuffle": 1920.3217842082183
+        }
+      },
+      {
+        "group": "feza günergun",
+        "documents": 3,
+        "bytes": 1444,
+        "content_tokens": 308,
+        "seed_mean_content_nll": {
+          "plain": 2579.905109874904,
+          "morph": 2567.4770239703357,
+          "surface": 2574.711027396222,
+          "shuffle": 2578.0179718571403
+        }
+      },
+      {
+        "group": "fuat sezgin",
+        "documents": 11,
+        "bytes": 4577,
+        "content_tokens": 958,
+        "seed_mean_content_nll": {
+          "plain": 7635.024294675638,
+          "morph": 7602.020950372021,
+          "surface": 7602.305866281812,
+          "shuffle": 7637.393638190503
+        }
+      },
+      {
+        "group": "geniş boğazlı iki kap karaf",
+        "documents": 1,
+        "bytes": 295,
+        "content_tokens": 86,
+        "seed_mean_content_nll": {
+          "plain": 769.452305085957,
+          "morph": 764.3060596436262,
+          "surface": 765.008866019547,
+          "shuffle": 771.3652798732122
+        }
+      },
+      {
+        "group": "halil nadaroğlu",
+        "documents": 1,
+        "bytes": 824,
+        "content_tokens": 163,
+        "seed_mean_content_nll": {
+          "plain": 1366.7525448699791,
+          "morph": 1365.3626773556073,
+          "surface": 1364.4239202079673,
+          "shuffle": 1368.5218619083364
+        }
+      },
+      {
+        "group": "hoca sadeddin efendi",
+        "documents": 5,
+        "bytes": 3077,
+        "content_tokens": 764,
+        "seed_mean_content_nll": {
+          "plain": 6266.083353942881,
+          "morph": 6229.431968007237,
+          "surface": 6241.911850533138,
+          "shuffle": 6246.635340556502
+        }
+      },
+      {
+        "group": "hârizmî",
+        "documents": 5,
+        "bytes": 18674,
+        "content_tokens": 5127,
+        "seed_mean_content_nll": {
+          "plain": 45848.78447615976,
+          "morph": 45680.57007183693,
+          "surface": 45672.55641179904,
+          "shuffle": 45905.37978525708
+        }
+      },
+      {
+        "group": "hürjet in önemi",
+        "documents": 1,
+        "bytes": 344,
+        "content_tokens": 70,
+        "seed_mean_content_nll": {
+          "plain": 574.3691130665442,
+          "morph": 570.5173799283803,
+          "surface": 571.0775471801559,
+          "shuffle": 574.151414723446
+        }
+      },
+      {
+        "group": "ibn er raḳḳām ın güneş saati",
+        "documents": 1,
+        "bytes": 653,
+        "content_tokens": 210,
+        "seed_mean_content_nll": {
+          "plain": 1917.0512984767556,
+          "morph": 1912.9208371738594,
+          "surface": 1907.1595222552617,
+          "shuffle": 1916.8198170463245
+        }
+      },
+      {
+        "group": "ibn kesir",
+        "documents": 5,
+        "bytes": 4310,
+        "content_tokens": 1323,
+        "seed_mean_content_nll": {
+          "plain": 11008.181103212139,
+          "morph": 10962.3938184008,
+          "surface": 10969.170300073922,
+          "shuffle": 11030.748361508051
+        }
+      },
+      {
+        "group": "ibn tağrıberdî bazı eserleri",
+        "documents": 2,
+        "bytes": 978,
+        "content_tokens": 255,
+        "seed_mean_content_nll": {
+          "plain": 2063.5387962584696,
+          "morph": 2067.920054356257,
+          "surface": 2067.9438059801855,
+          "shuffle": 2072.9987747470536
+        }
+      },
+      {
+        "group": "ibn_bacce",
+        "documents": 4,
+        "bytes": 1351,
+        "content_tokens": 286,
+        "seed_mean_content_nll": {
+          "plain": 2369.654007250443,
+          "morph": 2359.068265477816,
+          "surface": 2372.527711506933,
+          "shuffle": 2365.1666540428996
+        }
+      },
+      {
+        "group": "ibrahim müteferrika",
+        "documents": 9,
+        "bytes": 6320,
+        "content_tokens": 1633,
+        "seed_mean_content_nll": {
+          "plain": 13498.814014583826,
+          "morph": 13463.007904580483,
+          "surface": 13455.26359269768,
+          "shuffle": 13496.16712606574
+        }
+      },
+      {
+        "group": "istanbul üniversitesi gözlemevi",
+        "documents": 3,
+        "bytes": 1831,
+        "content_tokens": 351,
+        "seed_mean_content_nll": {
+          "plain": 3039.2750643976033,
+          "morph": 3028.379517011965,
+          "surface": 3028.5766634506485,
+          "shuffle": 3034.370089304944
+        }
+      },
+      {
+        "group": "kemal beydilli",
+        "documents": 1,
+        "bytes": 913,
+        "content_tokens": 181,
+        "seed_mean_content_nll": {
+          "plain": 1543.6564159418147,
+          "morph": 1534.3248293424647,
+          "surface": 1538.406629965951,
+          "shuffle": 1539.2893135684233
+        }
+      },
+      {
+        "group": "kemaleddin ibn yunus",
+        "documents": 1,
+        "bytes": 879,
+        "content_tokens": 239,
+        "seed_mean_content_nll": {
+          "plain": 1911.4271162897348,
+          "morph": 1908.7201540619135,
+          "surface": 1910.5327442785103,
+          "shuffle": 1917.83679544429
+        }
+      },
+      {
+        "group": "koni çizimi için pergel",
+        "documents": 1,
+        "bytes": 273,
+        "content_tokens": 110,
+        "seed_mean_content_nll": {
+          "plain": 1012.6656351139148,
+          "morph": 1009.2415904452404,
+          "surface": 1004.986657867829,
+          "shuffle": 1012.1826109389464
+        }
+      },
+      {
+        "group": "mahir büyükpamukçu",
+        "documents": 2,
+        "bytes": 442,
+        "content_tokens": 112,
+        "seed_mean_content_nll": {
+          "plain": 942.7391535590092,
+          "morph": 942.6819000045458,
+          "surface": 946.2836691687504,
+          "shuffle": 948.9010709772507
+        }
+      },
+      {
+        "group": "makina ve kimya endüstrisi kurumu",
+        "documents": 10,
+        "bytes": 4038,
+        "content_tokens": 855,
+        "seed_mean_content_nll": {
+          "plain": 7039.240839482595,
+          "morph": 7023.54136269788,
+          "surface": 7028.881195921451,
+          "shuffle": 7025.714464541525
+        }
+      },
+      {
+        "group": "man 630",
+        "documents": 1,
+        "bytes": 281,
+        "content_tokens": 66,
+        "seed_mean_content_nll": {
+          "plain": 561.6534058600664,
+          "morph": 556.8074635068575,
+          "surface": 556.7546990414461,
+          "shuffle": 561.1485055883726
+        }
+      },
+      {
+        "group": "muhibbe darga",
+        "documents": 1,
+        "bytes": 340,
+        "content_tokens": 79,
+        "seed_mean_content_nll": {
+          "plain": 602.3718315958977,
+          "morph": 601.8340203960737,
+          "surface": 602.5871497094631,
+          "shuffle": 605.9521847764651
+        }
+      },
+      {
+        "group": "mustafa_behçet_efendi",
+        "documents": 9,
+        "bytes": 3617,
+        "content_tokens": 778,
+        "seed_mean_content_nll": {
+          "plain": 6395.848590894912,
+          "morph": 6372.163494925946,
+          "surface": 6378.493571374565,
+          "shuffle": 6402.265107469633
+        }
+      },
+      {
+        "group": "necibüddin semerkandi",
+        "documents": 2,
+        "bytes": 324,
+        "content_tokens": 91,
+        "seed_mean_content_nll": {
+          "plain": 740.8794302244982,
+          "morph": 741.7555727362633,
+          "surface": 740.753785058856,
+          "shuffle": 743.8660104821125
+        }
+      },
+      {
+        "group": "okan ersoy",
+        "documents": 1,
+        "bytes": 478,
+        "content_tokens": 118,
+        "seed_mean_content_nll": {
+          "plain": 941.6143996293346,
+          "morph": 931.2634629408518,
+          "surface": 934.8679771659275,
+          "shuffle": 932.2257493113478
+        }
+      },
+      {
+        "group": "orhan dikmen",
+        "documents": 1,
+        "bytes": 886,
+        "content_tokens": 181,
+        "seed_mean_content_nll": {
+          "plain": 1604.5238342918456,
+          "morph": 1602.0879323047895,
+          "surface": 1600.2943168021739,
+          "shuffle": 1598.2946188176672
+        }
+      },
+      {
+        "group": "pardus",
+        "documents": 8,
+        "bytes": 6083,
+        "content_tokens": 1318,
+        "seed_mean_content_nll": {
+          "plain": 10719.664907203367,
+          "morph": 10681.707977653792,
+          "surface": 10692.321388859302,
+          "shuffle": 10720.40723120297
+        }
+      },
+      {
+        "group": "piri reis in yaşamı",
+        "documents": 1,
+        "bytes": 2128,
+        "content_tokens": 484,
+        "seed_mean_content_nll": {
+          "plain": 3898.0758533775806,
+          "morph": 3885.9000791038075,
+          "surface": 3891.8978012874722,
+          "shuffle": 3901.9085735604167
+        }
+      },
+      {
+        "group": "prof dr fuat sezgin in açılış dersi",
+        "documents": 1,
+        "bytes": 484,
+        "content_tokens": 102,
+        "seed_mean_content_nll": {
+          "plain": 821.9800371664265,
+          "morph": 819.7385073639452,
+          "surface": 820.1707104295492,
+          "shuffle": 820.7449807996551
+        }
+      },
+      {
+        "group": "prof dr fuat sezgin in özgeçmişi",
+        "documents": 4,
+        "bytes": 3807,
+        "content_tokens": 1276,
+        "seed_mean_content_nll": {
+          "plain": 12222.356662077209,
+          "morph": 12210.365501789996,
+          "surface": 12206.009106582651,
+          "shuffle": 12269.775874475637
+        }
+      },
+      {
+        "group": "pîrî reis haritası",
+        "documents": 22,
+        "bytes": 10218,
+        "content_tokens": 2323,
+        "seed_mean_content_nll": {
+          "plain": 18641.014028641086,
+          "morph": 18561.465573404606,
+          "surface": 18573.505632908393,
+          "shuffle": 18630.58518638462
+        }
+      },
+      {
+        "group": "rauf saygın",
+        "documents": 3,
+        "bytes": 896,
+        "content_tokens": 187,
+        "seed_mean_content_nll": {
+          "plain": 1485.0642695004742,
+          "morph": 1477.0855106922488,
+          "surface": 1484.59075202172,
+          "shuffle": 1480.3490544830759
+        }
+      },
+      {
+        "group": "reşîdüddîn fazlullah ı hemedânî",
+        "documents": 9,
+        "bytes": 3947,
+        "content_tokens": 1076,
+        "seed_mean_content_nll": {
+          "plain": 8858.481727243712,
+          "morph": 8819.419593663886,
+          "surface": 8830.823248262206,
+          "shuffle": 8870.486544730142
+        }
+      },
+      {
+        "group": "râzî ölümü",
+        "documents": 2,
+        "bytes": 1020,
+        "content_tokens": 192,
+        "seed_mean_content_nll": {
+          "plain": 1587.97438526464,
+          "morph": 1586.0462721126776,
+          "surface": 1585.1241203794877,
+          "shuffle": 1592.3390561627846
+        }
+      },
+      {
+        "group": "saguar x5",
+        "documents": 12,
+        "bytes": 12258,
+        "content_tokens": 3069,
+        "seed_mean_content_nll": {
+          "plain": 26838.857987191528,
+          "morph": 26665.203755338986,
+          "surface": 26692.640609413385,
+          "shuffle": 26800.709000365187
+        }
+      },
+      {
+        "group": "sencer divitçioğlu",
+        "documents": 3,
+        "bytes": 3752,
+        "content_tokens": 731,
+        "seed_mean_content_nll": {
+          "plain": 5792.2369333257275,
+          "morph": 5743.978382435937,
+          "surface": 5762.58702238525,
+          "shuffle": 5784.804807504018
+        }
+      },
+      {
+        "group": "silindir güneş saati",
+        "documents": 3,
+        "bytes": 2112,
+        "content_tokens": 592,
+        "seed_mean_content_nll": {
+          "plain": 5120.4366320595145,
+          "morph": 5094.387173578143,
+          "surface": 5082.831664539874,
+          "shuffle": 5130.187051055332
+        }
+      },
+      {
+        "group": "süleyman aydan belen",
+        "documents": 3,
+        "bytes": 1193,
+        "content_tokens": 294,
+        "seed_mean_content_nll": {
+          "plain": 2473.5478299756846,
+          "morph": 2458.3490816925964,
+          "surface": 2471.672481087347,
+          "shuffle": 2472.2116008102894
+        }
+      },
+      {
+        "group": "t 155 panter",
+        "documents": 1,
+        "bytes": 409,
+        "content_tokens": 93,
+        "seed_mean_content_nll": {
+          "plain": 730.5030341893435,
+          "morph": 728.2398967345556,
+          "surface": 727.9268581022819,
+          "shuffle": 730.0675210977594
+        }
+      },
+      {
+        "group": "taı sivrisinek",
+        "documents": 1,
+        "bytes": 433,
+        "content_tokens": 110,
+        "seed_mean_content_nll": {
+          "plain": 843.7186938971281,
+          "morph": 844.8654416153828,
+          "surface": 844.3531201804677,
+          "shuffle": 843.416061749061
+        }
+      },
+      {
+        "group": "tobb etü",
+        "documents": 4,
+        "bytes": 2242,
+        "content_tokens": 446,
+        "seed_mean_content_nll": {
+          "plain": 3534.8395838824413,
+          "morph": 3514.7014035743973,
+          "surface": 3516.4921991818896,
+          "shuffle": 3532.999335501343
+        }
+      },
+      {
+        "group": "turkcell",
+        "documents": 19,
+        "bytes": 6351,
+        "content_tokens": 1589,
+        "seed_mean_content_nll": {
+          "plain": 12526.90744185696,
+          "morph": 12433.266834974289,
+          "surface": 12474.596658635885,
+          "shuffle": 12508.004964852085
+        }
+      },
+      {
+        "group": "türkiye de bilgisayarın geçmişi",
+        "documents": 1,
+        "bytes": 748,
+        "content_tokens": 161,
+        "seed_mean_content_nll": {
+          "plain": 1262.0393264181912,
+          "morph": 1254.2454969473183,
+          "surface": 1254.0000134048362,
+          "shuffle": 1253.5949621212978
+        }
+      },
+      {
+        "group": "türksat",
+        "documents": 4,
+        "bytes": 4389,
+        "content_tokens": 951,
+        "seed_mean_content_nll": {
+          "plain": 8145.602119229734,
+          "morph": 8090.367819139113,
+          "surface": 8101.073514382045,
+          "shuffle": 8112.66961812228
+        }
+      },
+      {
+        "group": "tıp etiği ve araştırma metodolojisi",
+        "documents": 1,
+        "bytes": 242,
+        "content_tokens": 43,
+        "seed_mean_content_nll": {
+          "plain": 334.16338126237196,
+          "morph": 331.4516143587728,
+          "surface": 331.04271320874494,
+          "shuffle": 332.411151856184
+        }
+      },
+      {
+        "group": "ulupınar gözlemevi",
+        "documents": 1,
+        "bytes": 1179,
+        "content_tokens": 257,
+        "seed_mean_content_nll": {
+          "plain": 2183.029138095677,
+          "morph": 2174.7776074521244,
+          "surface": 2171.1547990205386,
+          "shuffle": 2184.199605718255
+        }
+      },
+      {
+        "group": "uluğ bey",
+        "documents": 1,
+        "bytes": 313,
+        "content_tokens": 77,
+        "seed_mean_content_nll": {
+          "plain": 597.0101860364279,
+          "morph": 590.2872952806453,
+          "surface": 591.8922303890189,
+          "shuffle": 590.6361126291255
+        }
+      },
+      {
+        "group": "umran inan",
+        "documents": 3,
+        "bytes": 2123,
+        "content_tokens": 532,
+        "seed_mean_content_nll": {
+          "plain": 4272.016554705799,
+          "morph": 4256.821215266983,
+          "surface": 4258.563922209044,
+          "shuffle": 4265.41003227358
+        }
+      },
+      {
+        "group": "yusuf yağcı",
+        "documents": 1,
+        "bytes": 782,
+        "content_tokens": 198,
+        "seed_mean_content_nll": {
+          "plain": 1585.2533898676436,
+          "morph": 1572.4240875591834,
+          "surface": 1577.563637033105,
+          "shuffle": 1575.5510451520483
+        }
+      },
+      {
+        "group": "çift bacaklı alet",
+        "documents": 1,
+        "bytes": 1042,
+        "content_tokens": 230,
+        "seed_mean_content_nll": {
+          "plain": 1989.637585816284,
+          "morph": 1987.5549663975835,
+          "surface": 1982.7078548048933,
+          "shuffle": 1987.010210108012
+        }
+      },
+      {
+        "group": "önay sözer",
+        "documents": 2,
+        "bytes": 493,
+        "content_tokens": 120,
+        "seed_mean_content_nll": {
+          "plain": 930.2488414347172,
+          "morph": 924.9285728869339,
+          "surface": 931.8413182819883,
+          "shuffle": 930.2194445083538
+        }
+      },
+      {
+        "group": "ülkü azrak",
+        "documents": 2,
+        "bytes": 1842,
+        "content_tokens": 335,
+        "seed_mean_content_nll": {
+          "plain": 2794.4762425869703,
+          "morph": 2788.989492421349,
+          "surface": 2791.147041695813,
+          "shuffle": 2797.3370610028505
+        }
+      },
+      {
+        "group": "şükrullah",
+        "documents": 2,
+        "bytes": 1353,
+        "content_tokens": 354,
+        "seed_mean_content_nll": {
+          "plain": 2800.428902602444,
+          "morph": 2787.427647692462,
+          "surface": 2788.4597598264613,
+          "shuffle": 2795.059366006404
+        }
+      }
+    ],
+    "input_sha256": {
+      "controls/protocol.json": "856948ae1755846dcc3dbc799d74f420806a9b70b771bb4b32528119e54bf8b6",
+      "data/eval.json": "efceaaeda19599d1fc22cd4c580d9324627b5734c72d3098f1d25b12d5c7985c",
+      "data/overlap-audit.json": "2f519b0e4616074b8fd9804b27f305d3a33b1a210fdd1129d047b0b08b82ecaa",
+      "results/eval-plain-17.json": "b1f6cf465b8febf8376408ce37112f26f1dbfedd58c29d0eb2bbf9d06986387d",
+      "results/eval-plain-29.json": "302addef0af63b6da3823cbf5f3df8eb444735d0ee99daf09f6031a3c023ca32",
+      "results/eval-plain-43.json": "98d60249bdd8f897a3f0658c52797ac5ae3ca59df15073944fee154315aa2fb8",
+      "results/eval-morph-17.json": "557a77e4b8d90e9612e04a9d038ab1a47054d5bc94437376aad8d5fa4f6bb08d",
+      "results/eval-morph-29.json": "3204d74991078c792dbb8781a2309e598645aa7cfea72e769855fde95eeb9d19",
+      "results/eval-morph-43.json": "e132220099635ce9ba5232ea8b91c5f0e9abfdb99672c4b4de3c9141a359f8af",
+      "results/eval-surface-17.json": "786ae1008d9901e2841c7d4afdba11cc4603977c4cfcd4c85f8a83c3eed82bf2",
+      "results/eval-surface-29.json": "96543b59977448257e6c27b86bae3a2f11f612397b9ca3562d47187fc9c83bed",
+      "results/eval-surface-43.json": "41b9ddd644f1463ea6a5605b1310fa420179f91b899cd87a7c85882b8bb4644e",
+      "results/eval-shuffle-17.json": "40732aceb1529f116f68607c85938df71e9b458499b5d920a4cbe4059d33c894",
+      "results/eval-shuffle-29.json": "2be654f0c394d4cd62f1bcb4a391bdcf3031c6fe1a316a75e810eb59bd735fa1",
+      "results/eval-shuffle-43.json": "40df653ffb7df979703e300067ef0bbd6e9f8de9239f7eb5aa50b988a786c2ff"
+    },
+    "model_provenance": {
+      "plain-17": {
+        "checkpoint": "V:\\TurkTokenizer\\Deneyler\\P122-20260923\\models\\plain-17.pt",
+        "checkpoint_sha256": "949d1f0390be198a0f98b748acd868d9eeefe84fb5df08bdc46ba44ee81f655c",
+        "evaluation_sha256": "b1f6cf465b8febf8376408ce37112f26f1dbfedd58c29d0eb2bbf9d06986387d",
+        "device": "cuda",
+        "precision": "float32_no_tf32_no_autocast"
+      },
+      "plain-29": {
+        "checkpoint": "V:\\TurkTokenizer\\Deneyler\\P122-20260923\\models\\plain-29.pt",
+        "checkpoint_sha256": "660aafc8e27af95ff62687c407dbc8eee20d53bc46a981d7abc7a3d133a8b0ac",
+        "evaluation_sha256": "302addef0af63b6da3823cbf5f3df8eb444735d0ee99daf09f6031a3c023ca32",
+        "device": "cuda",
+        "precision": "float32_no_tf32_no_autocast"
+      },
+      "plain-43": {
+        "checkpoint": "V:\\TurkTokenizer\\Deneyler\\P122-20260923\\models\\plain-43.pt",
+        "checkpoint_sha256": "a974b4b35e4ae70906fdf852cbf136c47d5c0ec6b593142e77ca3383f6c1e870",
+        "evaluation_sha256": "98d60249bdd8f897a3f0658c52797ac5ae3ca59df15073944fee154315aa2fb8",
+        "device": "cuda",
+        "precision": "float32_no_tf32_no_autocast"
+      },
+      "morph-17": {
+        "checkpoint": "V:\\TurkTokenizer\\Deneyler\\P122-20260923\\models\\morph-17.pt",
+        "checkpoint_sha256": "6ede013dea88c84dac8fcdf11cf2800a371819d3a34a3b3d7b9040ccbabc4fb3",
+        "evaluation_sha256": "557a77e4b8d90e9612e04a9d038ab1a47054d5bc94437376aad8d5fa4f6bb08d",
+        "device": "cuda",
+        "precision": "float32_no_tf32_no_autocast"
+      },
+      "morph-29": {
+        "checkpoint": "V:\\TurkTokenizer\\Deneyler\\P122-20260923\\models\\morph-29.pt",
+        "checkpoint_sha256": "0a1b8a049b8cc04268c48fcccf318653934f970d5d3ab460aafcae97989093d7",
+        "evaluation_sha256": "3204d74991078c792dbb8781a2309e598645aa7cfea72e769855fde95eeb9d19",
+        "device": "cuda",
+        "precision": "float32_no_tf32_no_autocast"
+      },
+      "morph-43": {
+        "checkpoint": "V:\\TurkTokenizer\\Deneyler\\P122-20260923\\models\\morph-43.pt",
+        "checkpoint_sha256": "1c6f4f74d83f962ba4e2e43eb9b6f7681647597013a92804e71fdb7b3f0192d5",
+        "evaluation_sha256": "e132220099635ce9ba5232ea8b91c5f0e9abfdb99672c4b4de3c9141a359f8af",
+        "device": "cuda",
+        "precision": "float32_no_tf32_no_autocast"
+      },
+      "surface-17": {
+        "checkpoint": "V:\\TurkTokenizer\\Deneyler\\P122-20260923\\models\\surface-17.pt",
+        "checkpoint_sha256": "b0e8f79a76695151460d8a2fc428afbda3891f084e552552e1add26feb0ee54f",
+        "evaluation_sha256": "786ae1008d9901e2841c7d4afdba11cc4603977c4cfcd4c85f8a83c3eed82bf2",
+        "device": "cuda",
+        "precision": "float32_no_tf32_no_autocast"
+      },
+      "surface-29": {
+        "checkpoint": "V:\\TurkTokenizer\\Deneyler\\P122-20260923\\models\\surface-29.pt",
+        "checkpoint_sha256": "8e03b425bffe469116bcabd03c4de4872c7ce3962f6f5e4c6d7c89fc1f03b567",
+        "evaluation_sha256": "96543b59977448257e6c27b86bae3a2f11f612397b9ca3562d47187fc9c83bed",
+        "device": "cuda",
+        "precision": "float32_no_tf32_no_autocast"
+      },
+      "surface-43": {
+        "checkpoint": "V:\\TurkTokenizer\\Deneyler\\P122-20260923\\models\\surface-43.pt",
+        "checkpoint_sha256": "df8049e379374ea7e251a8806e43cda0b8940d02001fa6da3a6e1fcb39636ae3",
+        "evaluation_sha256": "41b9ddd644f1463ea6a5605b1310fa420179f91b899cd87a7c85882b8bb4644e",
+        "device": "cuda",
+        "precision": "float32_no_tf32_no_autocast"
+      },
+      "shuffle-17": {
+        "checkpoint": "V:\\TurkTokenizer\\Deneyler\\P122-20260923\\models\\shuffle-17.pt",
+        "checkpoint_sha256": "c8b87b054d7e1373c5759e6637bcb9614db4732a285ef9b00396529eab3d171a",
+        "evaluation_sha256": "40732aceb1529f116f68607c85938df71e9b458499b5d920a4cbe4059d33c894",
+        "device": "cuda",
+        "precision": "float32_no_tf32_no_autocast"
+      },
+      "shuffle-29": {
+        "checkpoint": "V:\\TurkTokenizer\\Deneyler\\P122-20260923\\models\\shuffle-29.pt",
+        "checkpoint_sha256": "b689e1986d6ad465c267c962323eb2f212d4d6913df96a43f5e1fbce042b7fe1",
+        "evaluation_sha256": "2be654f0c394d4cd62f1bcb4a391bdcf3031c6fe1a316a75e810eb59bd735fa1",
+        "device": "cuda",
+        "precision": "float32_no_tf32_no_autocast"
+      },
+      "shuffle-43": {
+        "checkpoint": "V:\\TurkTokenizer\\Deneyler\\P122-20260923\\models\\shuffle-43.pt",
+        "checkpoint_sha256": "f2304c4117a5c4ff5e65bf65e3d3e70238b3eb08120161cdaaf9eac830e77350",
+        "evaluation_sha256": "40df653ffb7df979703e300067ef0bbd6e9f8de9239f7eb5aa50b988a786c2ff",
+        "device": "cuda",
+        "precision": "float32_no_tf32_no_autocast"
+      }
+    },
+    "claim_scope": "Small fixed-training causal LM mechanism pilot on external TQuAD context paragraphs; not QA accuracy, general BPE superiority, or 12B/27B equivalence",
+    "general_bpe_superiority_demonstrated": false,
+    "capacity_note": "Plain has the same core/inference capacity; its unused auxiliary head is not equally supervised active capacity",
+    "decision": "pre_registered_mechanism_gate_not_demonstrated"
+  },
+  "training_cost": {
+    "plain": {
+      "mean_seconds": 117.70125806665358,
+      "max_gpu_allocated_bytes": 681733632
+    },
+    "morph": {
+      "mean_seconds": 117.42751446665109,
+      "max_gpu_allocated_bytes": 681733632
+    },
+    "surface": {
+      "mean_seconds": 116.7560249666761,
+      "max_gpu_allocated_bytes": 681733632
+    },
+    "shuffle": {
+      "mean_seconds": 117.3279629999306,
+      "max_gpu_allocated_bytes": 681733632
+    }
+  },
+  "parameters": {
+    "total": 7017498,
+    "core": 7000128,
+    "auxiliary": 17370,
+    "tied_embedding": true
+  },
+  "total_training_seconds": 1407.6382814997341,
+  "limits": [
+    "Tiny TRAIN corpus and model; no general Turkish understanding or SLM-scale claim.",
+    "Known-data overlap audit cannot prove no influence through lexicon or unavailable provenance.",
+    "TQuAD science-history domain only, public external development data consumed once in this pilot.",
+    "Auxiliary labels are P119 pseudo-labels, not gold; auxiliary agreement is not quality outcome.",
+    "Training steps/examples/core capacity matched, not total training FLOPs; timings and teacher cost explicit.",
+    "Overlap audit has only the pre-isolated inner TrMor TRAIN subset, not all teacher-training documents. P121 mistakenly read the mixed source; that preparation was invalidated."
+  ],
+  "completed_utc": "2026-09-23T12:19:09.223687+00:00"
+}

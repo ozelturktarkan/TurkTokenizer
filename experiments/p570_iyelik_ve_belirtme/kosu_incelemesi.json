@@ -1,0 +1,209 @@
+{
+  "phase": "P570",
+  "run": "20261224T000601079683Z",
+  "author": "agent_draft",
+  "preparation_sha256": "d394b68216bb0e1743b3ce05220f40d0bb25bc3b8b721b623b5b9f336a84d82d",
+  "receipt_sha256": "72ec353d6222efca45207fdbc882629b04a0e2d4e166e56014db188f5f788d5d",
+  "rerun": false,
+  "training_applied": false,
+  "calibration_applied": false,
+  "threshold_search": false,
+  "labels_changed": false,
+  "production_changed": false,
+  "applied": false,
+  "independent_result": false,
+  "sealed_test_used": false,
+  "automatic_selection": false,
+  "development_only": true,
+  "source_run": "20261223T234156162729Z",
+  "positions": 28450,
+  "totals": {
+    "correct": 22021,
+    "bpe": 4634,
+    "wrong": 388,
+    "split": 110,
+    "unknown": 1297
+  },
+  "comparison": {
+    "dar": {
+      "changed": 16,
+      "by_direction": {
+        "CASE_ACC": 11,
+        "POSS_3_SING": 4
+      },
+      "gains": 15,
+      "losses": 1,
+      "retained": {
+        "correct": 22020,
+        "blocks": 27,
+        "panel": 515,
+        "gain": 46,
+        "recovery": 42
+      },
+      "historical": 489,
+      "net": 14,
+      "states": {
+        "correct": 22035,
+        "bpe": 4634,
+        "wrong": 374,
+        "split": 110,
+        "unknown": 1297
+      },
+      "reasons": {
+        "belirleyici ve çekimli eylem adı": 1
+      },
+      "lost": [
+        "DEV/3.100.3/98:103"
+      ],
+      "won": [
+        "DEV/3.144.6/51:60",
+        "DEV/3.228.25/48:53",
+        "DEV/3.34.28/52:62",
+        "DEV/3.349.28/29:37",
+        "DEV/3.359.12/30:39",
+        "DEV/3.58.7/146:155",
+        "DEV/3.68.95/7:13",
+        "P225/tr-blog:00000215:S029/21:27",
+        "P225/tr-blog:00000816:S015/55:59",
+        "P225/tr-blog:00000859:S009/54:58",
+        "P225/tr-forum:00000352:S055/85:93",
+        "P225/tr-forum:00000816:S016/82:87",
+        "P225/tr-forum:00002210:S030/42:49",
+        "P225/tr-forum:00003303:S014/8:14",
+        "P225/tr-howto:00000228:S006/33:39"
+      ]
+    },
+    "genis": {
+      "changed": 65,
+      "by_direction": {
+        "CASE_ACC": 15,
+        "POSS_3_SING": 4
+      },
+      "gains": 19,
+      "losses": 44,
+      "retained": {
+        "correct": 21977,
+        "blocks": 27,
+        "panel": 515,
+        "gain": 46,
+        "recovery": 42
+      },
+      "historical": 489,
+      "net": -25,
+      "states": {
+        "correct": 21996,
+        "bpe": 4634,
+        "wrong": 413,
+        "split": 110,
+        "unknown": 1297
+      },
+      "reasons": {
+        "etken eylem ve zayıf nesne bağı": 35,
+        "yalnız ilgi eki": 6,
+        "belirleyici ve çekimli eylem adı": 1,
+        "sıralı ad ve eylem zinciri": 1,
+        "ilgi ekine karşı çekimli eylem": 1
+      },
+      "lost": [
+        "DEV/3.100.3/98:103",
+        "DEV/3.100.7/91:98",
+        "DEV/3.137.6/217:223",
+        "DEV/3.137.73/214:219",
+        "DEV/3.139.1/161:166",
+        "DEV/3.139.1/55:60",
+        "DEV/3.139.37/9:21",
+        "DEV/3.144.23/0:5",
+        "DEV/3.144.83/17:23",
+        "DEV/3.170.16/54:65",
+        "DEV/3.170.28/7:13",
+        "DEV/3.172.1/86:91",
+        "DEV/3.172.58/48:56",
+        "DEV/3.175.17/139:145",
+        "DEV/3.175.22/84:87",
+        "DEV/3.175.4/23:31",
+        "DEV/3.175.4/82:90",
+        "DEV/3.194.47/14:21",
+        "DEV/3.194.47/48:52",
+        "DEV/3.228.12/551:554",
+        "DEV/3.228.16/9:13",
+        "DEV/3.228.31/50:56",
+        "DEV/3.228.6/50:54",
+        "DEV/3.228.7/123:127",
+        "DEV/3.240.13/115:119",
+        "DEV/3.248.79/146:152",
+        "DEV/3.252.25/15:23",
+        "DEV/3.292.2/0:6",
+        "DEV/3.292.3/22:28",
+        "DEV/3.292.36/157:162",
+        "DEV/3.320.7/114:123",
+        "DEV/3.34.43/10:14",
+        "DEV/3.349.24/96:105",
+        "DEV/3.359.13/15:25",
+        "DEV/3.58.57/0:7",
+        "DEV/3.59.13/7:11",
+        "DEV/3.59.27/41:46",
+        "DEV/3.68.92/77:84",
+        "DEV/3.7.31/40:46",
+        "DEV/3.7.37/51:57",
+        "P225/tr-forum:00000367:S012/85:90",
+        "P225/tr-forum:00001317:S013/12:16",
+        "P225/tr-forum:00001444:S020/39:48",
+        "P225/tr-forum:00002223:S026/70:74"
+      ],
+      "won": [
+        "DEV/3.144.6/51:60",
+        "DEV/3.228.25/48:53",
+        "DEV/3.34.28/52:62",
+        "DEV/3.349.28/29:37",
+        "DEV/3.359.12/30:39",
+        "DEV/3.359.38/23:29",
+        "DEV/3.58.7/146:155",
+        "DEV/3.68.95/7:13",
+        "P225/tr-blog:00000215:S029/21:27",
+        "P225/tr-blog:00000392:S030/32:41",
+        "P225/tr-blog:00000816:S015/55:59",
+        "P225/tr-blog:00000859:S009/54:58",
+        "P225/tr-forum:00000352:S055/85:93",
+        "P225/tr-forum:00000816:S016/82:87",
+        "P225/tr-forum:00001008:S017/62:66",
+        "P225/tr-forum:00002210:S030/42:49",
+        "P225/tr-forum:00003303:S014/8:14",
+        "P225/tr-guide:00000386:S035/24:28",
+        "P225/tr-howto:00000228:S006/33:39"
+      ]
+    }
+  },
+  "historical_proposals": 489,
+  "panel_unchanged": 515,
+  "outside_unchanged": 28285,
+  "third": {
+    "address": "DEV/3.320.5/127:134",
+    "raw": "notları",
+    "reference": "[\"not\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]",
+    "p185": "[\"not\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+    "alt": "[\"not\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+    "plural_paths": "[{\"ids\":[37856,222970,224134],\"key\":\"[\\\"not\\\",\\\"NOUN\\\",[[\\\"NUMBER_PL\\\",\\\"-\\\"],[\\\"POSS_3_PLUR\\\",\\\"-\\\"]],\\\"NOUN\\\"]\"}]",
+    "plural_match": true,
+    "evidence": "iki fiilimsi arasında çoğul iyelik rakibi",
+    "dar_effect": "aynı",
+    "genis_effect": "aynı"
+  },
+  "candidates_for_label_review": [
+    "DEV/3.100.3/98:103",
+    "DEV/3.320.5/127:134"
+  ],
+  "remaining": [
+    "DEV/3.359.38/23:29",
+    "DEV/3.7.3/52:62",
+    "P225/tr-blog:00000392:S030/32:41",
+    "P225/tr-forum:00001008:S017/62:66",
+    "P225/tr-guide:00000386:S035/24:28"
+  ],
+  "publication_changed": false,
+  "validation": {
+    "sources": 1051,
+    "package": 13,
+    "outputs": 23,
+    "checks": 69
+  }
+}

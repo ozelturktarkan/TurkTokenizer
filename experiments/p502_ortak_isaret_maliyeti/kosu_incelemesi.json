@@ -1,0 +1,340 @@
+{
+  "phase": "P502",
+  "run": "20261220T232853451625Z",
+  "source_run": "20261220T230533412489Z",
+  "a1_contract_id": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "agent_draft": true,
+  "independent_evaluation": false,
+  "applied": false,
+  "training_applied": false,
+  "calibration_applied": false,
+  "sealed_test_used": false,
+  "production_changed": false,
+  "rerun": false,
+  "checks": 38,
+  "totals": {
+    "tokens": 364498,
+    "compared": 295907,
+    "present": 287389,
+    "stored": 97841,
+    "gap": 8050,
+    "outside": 468,
+    "sentences": 27512,
+    "branches": 18,
+    "controls": 78,
+    "changes": 8413,
+    "prior_panel": 547,
+    "prior_aligned": 509,
+    "monitored_active": 2
+  },
+  "conditions": [
+    {
+      "mode": "yuzey",
+      "active": 914,
+      "single": 636,
+      "multi": 278,
+      "conflict": 2316,
+      "present": 798,
+      "hit": 187,
+      "single_hit": 106,
+      "wrong_single": 430,
+      "gap": 110,
+      "outside": 6,
+      "off_panel": 858,
+      "off_wrong": 409,
+      "selector": 51,
+      "corrected": 2,
+      "harmed": 41
+    },
+    {
+      "mode": "bicim",
+      "active": 31087,
+      "single": 15125,
+      "multi": 15962,
+      "conflict": 2563,
+      "present": 30665,
+      "hit": 30025,
+      "single_hit": 14413,
+      "wrong_single": 446,
+      "gap": 412,
+      "outside": 10,
+      "off_panel": 31013,
+      "off_wrong": 425,
+      "selector": 1599,
+      "corrected": 2,
+      "harmed": 46
+    },
+    {
+      "mode": "ortak",
+      "active": 5407,
+      "single": 2941,
+      "multi": 2466,
+      "conflict": 0,
+      "present": 5334,
+      "hit": 3699,
+      "single_hit": 2194,
+      "wrong_single": 703,
+      "gap": 70,
+      "outside": 3,
+      "off_panel": 5337,
+      "off_wrong": 689,
+      "selector": 298,
+      "corrected": 3,
+      "harmed": 72
+    },
+    {
+      "mode": "yol",
+      "active": 13059,
+      "single": 8447,
+      "multi": 4612,
+      "conflict": 49,
+      "present": 12954,
+      "hit": 8943,
+      "single_hit": 5840,
+      "wrong_single": 2537,
+      "gap": 102,
+      "outside": 3,
+      "off_panel": 12877,
+      "off_wrong": 2431,
+      "selector": 865,
+      "corrected": 14,
+      "harmed": 246
+    }
+  ],
+  "transition": {
+    "before": "ortak",
+    "after": "yol",
+    "added": 7690,
+    "removed": 38,
+    "gain": 5246,
+    "loss": 2,
+    "one_many": 0,
+    "many_one": 0,
+    "changed": 0,
+    "new_conflict": 49,
+    "resolved": 0,
+    "new_wrong": 1866,
+    "fixed_wrong": 0
+  },
+  "links": {
+    "total": 423,
+    "eligible": 423,
+    "consensus": 5,
+    "possible": 360,
+    "same": 310,
+    "same_strict": 5,
+    "present": 303,
+    "hit": 271
+  },
+  "losses": [
+    {
+      "position": "3.77.27/3",
+      "raw": "konuşmadan",
+      "status": "multiple",
+      "old": "",
+      "off_panel": "True",
+      "strict": "[0]",
+      "linked": "[]",
+      "before": "True",
+      "after": "False",
+      "wrong": "False",
+      "conflict": "True",
+      "reasons": "removed,loss,new_conflict",
+      "branches": "K02.2,K13.3"
+    },
+    {
+      "position": "3.281.3/14",
+      "raw": "açıkça",
+      "status": "multiple",
+      "old": "",
+      "off_panel": "True",
+      "strict": "[1, 4]",
+      "linked": "[]",
+      "before": "True",
+      "after": "False",
+      "wrong": "False",
+      "conflict": "True",
+      "reasons": "removed,loss,new_conflict",
+      "branches": "K02.2,K15.2"
+    }
+  ],
+  "control_hits": [
+    {
+      "group": "çoklu",
+      "position": "3.273.2/2",
+      "raw": "bulunmadan",
+      "eligibility": "uygun",
+      "status": "multiple",
+      "yuzey": 2,
+      "bicim": 2,
+      "ortak": 2,
+      "yol": 2
+    },
+    {
+      "group": "rakip",
+      "position": "3.314.31/1",
+      "raw": "bulgular",
+      "eligibility": "uygun",
+      "status": "multiple",
+      "yuzey": 0,
+      "bicim": 0,
+      "ortak": 0,
+      "yol": 1
+    }
+  ],
+  "risk": [
+    {
+      "branches": "K02.2",
+      "conflict": 0,
+      "corrected": 0,
+      "harmed": 90,
+      "wrong": 865,
+      "lost": 0
+    },
+    {
+      "branches": "K02.2,K13.3",
+      "conflict": 1,
+      "corrected": 0,
+      "harmed": 0,
+      "wrong": 0,
+      "lost": 1
+    },
+    {
+      "branches": "K02.2,K15.2",
+      "conflict": 1,
+      "corrected": 0,
+      "harmed": 0,
+      "wrong": 0,
+      "lost": 1
+    },
+    {
+      "branches": "K02.2,K15.3",
+      "conflict": 36,
+      "corrected": 0,
+      "harmed": 0,
+      "wrong": 0,
+      "lost": 0
+    },
+    {
+      "branches": "K02.2,K16.2",
+      "conflict": 2,
+      "corrected": 0,
+      "harmed": 0,
+      "wrong": 0,
+      "lost": 0
+    },
+    {
+      "branches": "K04.2",
+      "conflict": 0,
+      "corrected": 2,
+      "harmed": 28,
+      "wrong": 379,
+      "lost": 0
+    },
+    {
+      "branches": "K04.2,K16.2",
+      "conflict": 9,
+      "corrected": 0,
+      "harmed": 0,
+      "wrong": 0,
+      "lost": 0
+    },
+    {
+      "branches": "K05.2",
+      "conflict": 0,
+      "corrected": 0,
+      "harmed": 0,
+      "wrong": 4,
+      "lost": 0
+    },
+    {
+      "branches": "K05.4",
+      "conflict": 0,
+      "corrected": 0,
+      "harmed": 4,
+      "wrong": 62,
+      "lost": 0
+    },
+    {
+      "branches": "K08.4",
+      "conflict": 0,
+      "corrected": 0,
+      "harmed": 0,
+      "wrong": 1,
+      "lost": 0
+    },
+    {
+      "branches": "K11.1",
+      "conflict": 0,
+      "corrected": 0,
+      "harmed": 0,
+      "wrong": 4,
+      "lost": 0
+    },
+    {
+      "branches": "K11.2",
+      "conflict": 0,
+      "corrected": 0,
+      "harmed": 0,
+      "wrong": 3,
+      "lost": 0
+    },
+    {
+      "branches": "K12.1",
+      "conflict": 0,
+      "corrected": 0,
+      "harmed": 9,
+      "wrong": 86,
+      "lost": 0
+    },
+    {
+      "branches": "K13.3",
+      "conflict": 0,
+      "corrected": 2,
+      "harmed": 6,
+      "wrong": 113,
+      "lost": 0
+    },
+    {
+      "branches": "K13.4",
+      "conflict": 0,
+      "corrected": 0,
+      "harmed": 1,
+      "wrong": 8,
+      "lost": 0
+    },
+    {
+      "branches": "K13.5",
+      "conflict": 0,
+      "corrected": 0,
+      "harmed": 1,
+      "wrong": 3,
+      "lost": 0
+    },
+    {
+      "branches": "K15.2",
+      "conflict": 0,
+      "corrected": 1,
+      "harmed": 3,
+      "wrong": 50,
+      "lost": 0
+    },
+    {
+      "branches": "K15.3",
+      "conflict": 0,
+      "corrected": 0,
+      "harmed": 52,
+      "wrong": 397,
+      "lost": 0
+    },
+    {
+      "branches": "K16.2",
+      "conflict": 0,
+      "corrected": 9,
+      "harmed": 52,
+      "wrong": 562,
+      "lost": 0
+    }
+  ],
+  "forced_net": -232
+}

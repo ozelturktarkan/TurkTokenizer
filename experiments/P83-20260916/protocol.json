@@ -1,0 +1,54 @@
+{
+  "stage": "P83 dynamic suffix blocks, representation and controlled small-model experiment",
+  "decision": "10 MiB is not a success requirement. Preserve P82 as immutable reference. New experiment only.",
+  "hypotheses": [
+    "Pack an ordered affix chain reversibly while keeping the root separate.",
+    "Reduce actual outer-model positions including BPE fallback, layout and punctuation.",
+    "An ordered shared morpheme composer may improve quality compared with opaque template IDs.",
+    "Compare actual total CPU time, serialized bytes and model parameters, not position count alone."
+  ],
+  "data": {
+    "train": 1600,
+    "evaluation": 400,
+    "panel": 84,
+    "source": "P56/P80 movie-disjoint sentiment split and P82 verified cached IDs; all reused development/regression evidence.",
+    "labels": "Existing reviewer-star proxy labels, unchanged.",
+    "closed_test_used": false,
+    "new_independent_accuracy_claim": false
+  },
+  "representation": {
+    "unchanged": "P82 analyzer, root/affix physical IDs, A2/A3 and weights.",
+    "affix_template": "T0=1; Tnext=(T<<19)|(physical_affix_ID+1). Canonical little-endian variable-length integer. Includes record/morpheme/surface identity via frozen atomic registry.",
+    "wire": "P83TPL1 NUL; ULEB128 block count; tag 0 + ULEB128 ordinary ID, tag 1 + ULEB128 payload byte count + canonical template bytes.",
+    "model_positions": "One position per ordinary ID or contiguous affix block; original BPE fallback and all layout retained.",
+    "semantic_composer": "Ordered tanh recurrent cell over physical atom embedding plus shared (record_id,morpheme_id) embedding. Output one vector for the suffix block."
+  },
+  "neural": {
+    "runtime": "Existing NumPy CPU only; no new package download or GPU installation. Training Python is experiment tooling; packet inference Rust.",
+    "arms": [
+      "BPE existing 26930 vocabulary",
+      "P82 original physical IDs",
+      "Opaque dynamic physical suffix block",
+      "Structured dynamic suffix block, ordered atom composition"
+    ],
+    "dimension": 24,
+    "embedding_hash_buckets": 8192,
+    "attention": "Single-head bidirectional self-attention, tanh residual, masked mean pooling and sigmoid binary classifier. Full sequences, no truncation. Not an autoregressive LM.",
+    "seeds": [
+      8301,
+      8302,
+      8303
+    ],
+    "fixed_steps": 1000,
+    "batch_size": 16,
+    "optimizer": "Adam lr=.003 beta=(.9,.999), norm clip 5; no tuning on evaluation, no early stopping.",
+    "primary": "Common seed-specific budget = maximum estimated forward+backward dense matrix MACs across arms for the first 1000 batches. Each arm runs greatest whole-batch prefix within budget.",
+    "secondary": "Same first 1000 minibatches per arm; matched update/data exposure snapshot.",
+    "budget_limits": "MAC proxy includes padding and local recurrent matrices, excludes Adam/embedding scatter/nonlinearities/softmax/preprocessing. Actual wall times separately reported; no exact total FLOP equivalence claim.",
+    "parameter_limits": "Shared backbone/hash-table capacity; structured branch has extra active parameters, reported explicitly. No dummy weights.",
+    "evaluation": "Three-seed mean macro-F1, accuracy, log loss; paired movie-cluster bootstrap 2000 replicates. Fixed and compute-matched reported, no winner selection across snapshots.",
+    "resource": "Serialize final weights, retain predictions and histories; report inference forward plus tensor preparation and separate tokenizer timings."
+  },
+  "preliminary_representation_result": "Before classifier results: panel positions 33173 -> 30300 vs BPE18310. This alone does not beat BPE.",
+  "scope": "Proof of concept classification experiment. Does not prove morphological accuracy, generative quality, LLM KV-cache benefit, fresh generalization or general-purpose superiority."
+}

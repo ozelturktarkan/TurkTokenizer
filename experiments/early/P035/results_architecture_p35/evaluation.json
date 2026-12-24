@@ -1,0 +1,398 @@
+{
+  "quality": {
+    "base": {
+      "units": 15604,
+      "brier": 0.032011880278169653,
+      "log_loss": 0.1126349456371911
+    },
+    "roles": {
+      "units": 15604,
+      "brier": 0.03150275637679638,
+      "log_loss": 0.11054451032625352
+    }
+  },
+  "source": {
+    "base": {
+      "words": 16184,
+      "accepted": 13480,
+      "correct": 13350,
+      "bpe": 2635,
+      "mismatch": 128,
+      "split_source_tokens": 69,
+      "split_source_tokens_with_some_morph_ids": 6,
+      "unknown": 2
+    },
+    "roles": {
+      "words": 16184,
+      "accepted": 13549,
+      "correct": 13409,
+      "bpe": 2566,
+      "mismatch": 137,
+      "split_source_tokens": 69,
+      "split_source_tokens_with_some_morph_ids": 6,
+      "unknown": 3
+    }
+  },
+  "units": {
+    "base": {
+      "words": 15987,
+      "boundary_blocked": 59,
+      "accepted": 13486,
+      "accepted_correct": 13356,
+      "accepted_mismatch": 128,
+      "bpe_words": 2501,
+      "accepted_unknown": 2
+    },
+    "roles": {
+      "words": 15987,
+      "boundary_blocked": 59,
+      "accepted": 13555,
+      "accepted_correct": 13415,
+      "accepted_mismatch": 137,
+      "bpe_words": 2432,
+      "accepted_unknown": 3
+    }
+  },
+  "folds": {
+    "0": {
+      "documents": [
+        "3.112",
+        "3.167",
+        "3.2",
+        "3.229",
+        "3.293",
+        "3.54"
+      ],
+      "quality": {
+        "base": {
+          "units": 3029,
+          "brier": 0.03849952331307049,
+          "log_loss": 0.13304553181000986
+        },
+        "roles": {
+          "units": 3029,
+          "brier": 0.03746689020749871,
+          "log_loss": 0.13051124863350902
+        }
+      },
+      "source": {
+        "base": {
+          "words": 3143,
+          "accepted": 2508,
+          "correct": 2479,
+          "mismatch": 28,
+          "bpe": 616,
+          "split_source_tokens": 19,
+          "split_source_tokens_with_some_morph_ids": 0,
+          "unknown": 1
+        },
+        "roles": {
+          "words": 3143,
+          "accepted": 2522,
+          "correct": 2492,
+          "mismatch": 29,
+          "bpe": 602,
+          "split_source_tokens": 19,
+          "split_source_tokens_with_some_morph_ids": 0,
+          "unknown": 1
+        }
+      },
+      "units": {
+        "base": {
+          "words": 3110,
+          "boundary_blocked": 21,
+          "accepted": 2508,
+          "accepted_correct": 2479,
+          "accepted_mismatch": 28,
+          "bpe_words": 602,
+          "accepted_unknown": 1
+        },
+        "roles": {
+          "words": 3110,
+          "boundary_blocked": 21,
+          "accepted": 2522,
+          "accepted_correct": 2492,
+          "accepted_mismatch": 29,
+          "bpe_words": 588,
+          "accepted_unknown": 1
+        }
+      },
+      "base_threshold": 0.8891531527336238,
+      "roles_threshold": 0.8979647883769973
+    },
+    "1": {
+      "documents": [
+        "1.16",
+        "3.145",
+        "3.239",
+        "3.265",
+        "3.285",
+        "3.295"
+      ],
+      "quality": {
+        "base": {
+          "units": 5726,
+          "brier": 0.02827414491340366,
+          "log_loss": 0.10175401887569037
+        },
+        "roles": {
+          "units": 5726,
+          "brier": 0.027475546158501805,
+          "log_loss": 0.09899450501515476
+        }
+      },
+      "source": {
+        "base": {
+          "words": 5836,
+          "accepted": 5089,
+          "correct": 5035,
+          "bpe": 735,
+          "mismatch": 53,
+          "split_source_tokens": 12,
+          "split_source_tokens_with_some_morph_ids": 6,
+          "unknown": 1
+        },
+        "roles": {
+          "words": 5836,
+          "accepted": 5131,
+          "correct": 5074,
+          "bpe": 693,
+          "mismatch": 56,
+          "split_source_tokens": 12,
+          "split_source_tokens_with_some_morph_ids": 6,
+          "unknown": 1
+        }
+      },
+      "units": {
+        "base": {
+          "words": 5821,
+          "boundary_blocked": 12,
+          "accepted": 5095,
+          "accepted_correct": 5041,
+          "bpe_words": 726,
+          "accepted_mismatch": 53,
+          "accepted_unknown": 1
+        },
+        "roles": {
+          "words": 5821,
+          "boundary_blocked": 12,
+          "accepted": 5137,
+          "accepted_correct": 5080,
+          "bpe_words": 684,
+          "accepted_mismatch": 56,
+          "accepted_unknown": 1
+        }
+      },
+      "base_threshold": 0.8789553304925417,
+      "roles_threshold": 0.8804220084653664
+    },
+    "2": {
+      "documents": [
+        "3.1",
+        "3.183",
+        "3.21",
+        "3.212",
+        "3.343",
+        "3.45"
+      ],
+      "quality": {
+        "base": {
+          "units": 3426,
+          "brier": 0.028259195961213845,
+          "log_loss": 0.10115871847351653
+        },
+        "roles": {
+          "units": 3426,
+          "brier": 0.028392163349532006,
+          "log_loss": 0.09931788658923847
+        }
+      },
+      "source": {
+        "base": {
+          "words": 3601,
+          "accepted": 2941,
+          "correct": 2925,
+          "bpe": 654,
+          "split_source_tokens": 6,
+          "split_source_tokens_with_some_morph_ids": 0,
+          "mismatch": 16
+        },
+        "roles": {
+          "words": 3601,
+          "accepted": 2925,
+          "correct": 2910,
+          "bpe": 670,
+          "split_source_tokens": 6,
+          "split_source_tokens_with_some_morph_ids": 0,
+          "mismatch": 14,
+          "unknown": 1
+        }
+      },
+      "units": {
+        "base": {
+          "words": 3515,
+          "boundary_blocked": 11,
+          "accepted": 2941,
+          "accepted_correct": 2925,
+          "bpe_words": 574,
+          "accepted_mismatch": 16
+        },
+        "roles": {
+          "words": 3515,
+          "boundary_blocked": 11,
+          "accepted": 2925,
+          "accepted_correct": 2910,
+          "bpe_words": 590,
+          "accepted_mismatch": 14,
+          "accepted_unknown": 1
+        }
+      },
+      "base_threshold": 0.8801589290838963,
+      "roles_threshold": 0.8957075723056613
+    },
+    "3": {
+      "documents": [
+        "0.2",
+        "3.106",
+        "3.185",
+        "3.275",
+        "3.344",
+        "3.98"
+      ],
+      "quality": {
+        "base": {
+          "units": 3423,
+          "brier": 0.03627945212036249,
+          "log_loss": 0.12426161095464197
+        },
+        "roles": {
+          "units": 3423,
+          "brier": 0.03607515954599447,
+          "log_loss": 0.12343334848041308
+        }
+      },
+      "source": {
+        "base": {
+          "words": 3604,
+          "accepted": 2942,
+          "correct": 2911,
+          "bpe": 630,
+          "mismatch": 31,
+          "split_source_tokens": 32,
+          "split_source_tokens_with_some_morph_ids": 0
+        },
+        "roles": {
+          "words": 3604,
+          "accepted": 2971,
+          "correct": 2933,
+          "bpe": 601,
+          "mismatch": 38,
+          "split_source_tokens": 32,
+          "split_source_tokens_with_some_morph_ids": 0
+        }
+      },
+      "units": {
+        "base": {
+          "words": 3541,
+          "boundary_blocked": 15,
+          "accepted": 2942,
+          "accepted_correct": 2911,
+          "bpe_words": 599,
+          "accepted_mismatch": 31
+        },
+        "roles": {
+          "words": 3541,
+          "boundary_blocked": 15,
+          "accepted": 2971,
+          "accepted_correct": 2933,
+          "bpe_words": 570,
+          "accepted_mismatch": 38
+        }
+      },
+      "base_threshold": 0.8877363418197057,
+      "roles_threshold": 0.8917061358057361
+    }
+  },
+  "paired": {
+    "correct_accept_gained": 127,
+    "correct_accept_lost": 68,
+    "risk_added": 17,
+    "risk_removed": 7,
+    "routing_changes_same_selected_path": 219
+  },
+  "groups": {
+    "seen": {
+      "base": {
+        "words": 12614,
+        "accepted": 11968,
+        "accepted_correct": 11891,
+        "accepted_risk": 77
+      },
+      "roles": {
+        "words": 12614,
+        "accepted": 11980,
+        "accepted_correct": 11900,
+        "accepted_risk": 80
+      }
+    },
+    "unseen": {
+      "base": {
+        "words": 3570,
+        "accepted": 1512,
+        "accepted_correct": 1459,
+        "accepted_risk": 53
+      },
+      "roles": {
+        "words": 3570,
+        "accepted": 1569,
+        "accepted_correct": 1509,
+        "accepted_risk": 60
+      }
+    }
+  },
+  "bootstrap": {
+    "documents": 24,
+    "replicates": 2000,
+    "seed": 3501,
+    "scope": "DESCRIPTIVE_REUSED_CALIB_NESTED_PREDICTIONS_FIXED_DURING_BOOTSTRAP",
+    "estimates": {
+      "pooled_brier_delta": {
+        "point": -0.0005091239013732786,
+        "percentile95": [
+          -0.0007949424765454261,
+          -0.00016697520771492036
+        ]
+      },
+      "equal_document_brier_delta": {
+        "point": -0.0004138913374118647,
+        "percentile95": [
+          -0.0007267377894340976,
+          -0.00011228011420682075
+        ]
+      },
+      "correct_accept_delta": {
+        "point": 59.0,
+        "percentile95": [
+          17.0,
+          103.02499999999986
+        ]
+      },
+      "risk_accept_delta": {
+        "point": 10.0,
+        "percentile95": [
+          -2.0,
+          24.0
+        ]
+      }
+    }
+  },
+  "conditions": {
+    "pooled_brier_lower": true,
+    "more_correct_source_accepts": true,
+    "no_more_source_risk": false,
+    "no_more_unit_risk": false
+  },
+  "scope": "NESTED_HOLDOUT_ON_HISTORICALLY_REUSED_CALIB_NOT_NEW_TEST",
+  "DEV_used": false,
+  "sealed_used": false
+}

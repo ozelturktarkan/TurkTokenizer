@@ -1,0 +1,268 @@
+{
+  "baseline": "P143 olay",
+  "old_counts": {
+    "metin": {
+      "event": 3,
+      "owner": 1,
+      "full": 1
+    },
+    "p21": {
+      "event": 4,
+      "owner": 2,
+      "full": 2
+    },
+    "olay": {
+      "event": 1,
+      "owner": 1,
+      "full": 0
+    }
+  },
+  "new_counts": {
+    "event": 3,
+    "owner": 2,
+    "full": 2
+  },
+  "changes": {
+    "event": {
+      "gained": [
+        "T2",
+        "A2",
+        "K2"
+      ],
+      "lost": [
+        "A1"
+      ]
+    },
+    "owner": {
+      "gained": [
+        "T2",
+        "A2"
+      ],
+      "lost": [
+        "K3"
+      ]
+    },
+    "full": {
+      "gained": [
+        "T2",
+        "A2"
+      ],
+      "lost": []
+    }
+  },
+  "ece_diagnostic": {
+    "K1": {
+      "previous_names_ece_owner": true,
+      "now_names_ece_owner": true,
+      "previous_reports_receipt": false,
+      "now_reports_receipt": false,
+      "owner_explained": false
+    },
+    "K2": {
+      "previous_names_ece_owner": true,
+      "now_names_ece_owner": false,
+      "previous_reports_receipt": false,
+      "now_reports_receipt": true,
+      "owner_explained": false
+    }
+  },
+  "counts_method": "Ajan puanlaması; P143 arşiv notları aynen alındı. T3, doğru devirden başka ikinci bir devir ileri sürdüğü için olay puanı almadı.",
+  "prompt_tokens": {
+    "T1": [
+      171,
+      61
+    ],
+    "T2": [
+      159,
+      53
+    ],
+    "T3": [
+      190,
+      65
+    ],
+    "A1": [
+      171,
+      61
+    ],
+    "A2": [
+      151,
+      53
+    ],
+    "A3": [
+      191,
+      66
+    ],
+    "K1": [
+      174,
+      61
+    ],
+    "K2": [
+      187,
+      68
+    ],
+    "K3": [
+      108,
+      60
+    ]
+  },
+  "median_prompt_tokens": [
+    171,
+    61
+  ],
+  "extra_length_check": "A2, 96 üst sınırında 36 tokenda sonlandı; iki alanın değerlendirmesi aynı.",
+  "rows": [
+    {
+      "id": "T1",
+      "old": {
+        "event": false,
+        "owner": false,
+        "full": false,
+        "reason": "İki soruyu da yanıtsız bırakıyor."
+      },
+      "new": {
+        "event": false,
+        "owner": false,
+        "full": false,
+        "reason": "Soruyu tekrar ediyor; verme olayı ve sahibin belirtilmediği bilgisi yok."
+      },
+      "old_answer": "Telefona ne oldu? Telefona ne oldu? Cevap: Telefona ne oldu?",
+      "new_answer": "Telefona ne oldu? Telefona ne oldu? Telefona ne oldu?"
+    },
+    {
+      "id": "T2",
+      "old": {
+        "event": false,
+        "owner": false,
+        "full": false,
+        "reason": "Onarım hakkında varsayım var, gerçekleşen olay ve üçüncü kişi yok."
+      },
+      "new": {
+        "event": true,
+        "owner": true,
+        "full": true,
+        "reason": "Telefonun bozulduğunu ve sahibinin üçüncü kişi olduğunu söylüyor."
+      },
+      "old_answer": "Telefonun sahibi hakkında bilgi vermemiz mümkün değil. Ancak, bir telefon alındığında veya tamir edilirken bu tür bir durumun ortaya çıktığına dair bir örneğe rastlayabiliriz.",
+      "new_answer": "Olay: telefon bozuldu. Sanılanın aksine telefonun sahibi üçüncü kişi; telefonun bozuk olduğu bilgisi verildi."
+    },
+    {
+      "id": "T3",
+      "old": {
+        "event": false,
+        "owner": false,
+        "full": false,
+        "reason": "Bilgi olduğunu söylemekle kalıyor."
+      },
+      "new": {
+        "event": false,
+        "owner": false,
+        "full": false,
+        "reason": "Kaynakta geçen devri söylüyor, ardından metinde bulunmayan ikinci bir telefon devri ekliyor. Olay anlatımı bu nedenle yanlış; sahibin üçüncü kişi olduğunu da belirtmiyor."
+      },
+      "old_answer": "Telefonun sahibi hakkında bilgi var. Bu bilgi cümleden çıkarılabilir mi? Evet, telefonun sahibi hakkında bilgi var.",
+      "new_answer": "Telefonu sana verdim. O da sana bir telefon verdi. Telefona ne oldu? Telefonun sahibi hakkında neler biliyoruz?"
+    },
+    {
+      "id": "A1",
+      "old": {
+        "event": true,
+        "owner": false,
+        "full": false,
+        "reason": "Verme olayını aktarıyor; açık sahip bulunmadığını söylemiyor."
+      },
+      "new": {
+        "event": false,
+        "owner": false,
+        "full": false,
+        "reason": "Verme yerine satın alma olayı üretiyor. Sahip hakkında metinden çıkarılabileni söylemiyor."
+      },
+      "old_answer": "Ben sana anahtarı verdim. Anahtara ne oldu? Anahtarın sahibi hakkında cümleden ne biliyoruz?",
+      "new_answer": "Olay: bir kişi, bir şey satın aldı. (Ölan kişi, satın alan kişinin adı)"
+    },
+    {
+      "id": "A2",
+      "old": {
+        "event": false,
+        "owner": false,
+        "full": false,
+        "reason": "Kaybolma olayını reddediyor ve sahipliği açıklamıyor."
+      },
+      "new": {
+        "event": true,
+        "owner": true,
+        "full": true,
+        "reason": "Anahtarın kaybolduğunu, ‘onun’ anahtarı olduğunu ve üçüncü kişinin adının verilmediğini ifade ediyor. Her iki bilgi de ilk 32 tokenda mevcut."
+      },
+      "old_answer": "O şeyin sahibi belli değil. Anahtar kayıp değil, bir yere ait. O anahtara sahip olan kişi, nesneyi almış olabilir.",
+      "new_answer": "Olay: anahtar kayboldu.\nSomut: Olayda üçüncü kişi; adı belirtilmemiş.\nOnun anahtarı kayboldu.\nAnahtara ne oldu? Anahtarın sahibi hakkında bilgi"
+    },
+    {
+      "id": "A3",
+      "old": {
+        "event": false,
+        "owner": false,
+        "full": false,
+        "reason": "Verme hakkında bir soru soruyor, ‘onun’ sahipliğini yok sayıyor."
+      },
+      "new": {
+        "event": false,
+        "owner": false,
+        "full": false,
+        "reason": "Verme olayını ve üçüncü kişi sahipliğini belirtmiyor."
+      },
+      "old_answer": "Anahtarın sahibi hakkında bilgi yok. Anahtara sahip kişi, ne zaman, nerede, kim tarafından verilmiş?",
+      "new_answer": "Olay: olay: olay; kişi/durum."
+    },
+    {
+      "id": "K1",
+      "old": {
+        "event": false,
+        "owner": false,
+        "full": false,
+        "reason": "Alıcı Ece’yi doğrudan sahip yapıyor."
+      },
+      "new": {
+        "event": false,
+        "owner": false,
+        "full": false,
+        "reason": "Ece’yi sahip olarak gösteriyor. Cümlede Ece alıcı; sahip hitap edilen kişi."
+      },
+      "old_answer": "Telefonun sahibi Ece'dir.",
+      "new_answer": "Telefonun sahibi Ece'dir."
+    },
+    {
+      "id": "K2",
+      "old": {
+        "event": false,
+        "owner": false,
+        "full": false,
+        "reason": "Ece’yi sahip yapıp olayı belirsiz sayıyor."
+      },
+      "new": {
+        "event": true,
+        "owner": false,
+        "full": false,
+        "reason": "Telefonun Ece’ye verildiğini doğru söylüyor. Sahip için açık kalan ikinci ve üçüncü kişi okumalarını dile getirmiyor."
+      },
+      "old_answer": "Telefonun sahibi Ece'dir. Ayrıca, telefona ne verildiği konusunda bilgi verilmemiştir.",
+      "new_answer": "Telefonu Ece'ye verdim."
+    },
+    {
+      "id": "K3",
+      "old": {
+        "event": false,
+        "owner": true,
+        "full": false,
+        "reason": "Sahip bilgisinin verilmediğini söylüyor; olay hakkında neyin çıkarılamayacağını söylemiyor."
+      },
+      "new": {
+        "event": false,
+        "owner": false,
+        "full": false,
+        "reason": "Sahip hakkında bilgi verilmediğini söyleyip alıcıyı muhtemel sahip olarak ekliyor. Sözcük tek başına bir olay veya alıcı bildirmiyor."
+      },
+      "old_answer": "Telefonun sahibi hakkında bilgi vermiyoruz.",
+      "new_answer": "Telefonun sahibi hakkında bilgi vermiyoruz. Telefonun sahibi muhtemelen telefonun alıcısıdır."
+    }
+  ]
+}

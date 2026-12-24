@@ -1,0 +1,22 @@
+{
+  "stage": "P100",
+  "baseline": "P98",
+  "created_utc": "2026-09-16T23:59:25.620102+00:00",
+  "hypothesis": "Stream JSON containers into one output buffer instead of recursive temporary String/Vec/join assembly. Preserve exact compact/spaced bytes, number spelling, BTree order and leaf escaping.",
+  "basis": "P94 candidate serialization inclusive35.351ms first14 and0warm, and canonical path/preferences also use dump. P98 removes unused feature sorting. Source inspection shows repeated copies of nested JSON; actual end-to-end benefit unproven.",
+  "changed_sources": [
+    "json.rs"
+  ],
+  "fixed": [
+    "all candidate/rule/path/ranker/gate/runtime/f32weight source",
+    "JSON parser and leaf quoting",
+    "JSON compact and spaced bytes",
+    "physical IDs/wire and stableP21",
+    "same4MiB/1024cache budget"
+  ],
+  "allocation_caveat": "Returned String capacity can change; unchanged runtime charges actual capacities. Compare serialized/prepared bytes, entries, misses and hits. Any end-to-end effect can include changed cache density; do not label it a pure serialization speedup.",
+  "validation": "7062 JSON values in both spacing modes vs frozenP98 byte-for-byte + roundtrip;5037frozen records plus synthetic/numeric/Unicode/control/deep/long cases.2084encode/full/IDs/wire/roundtrip,484fullaudits,cache/budget/eviction,Send+Sync;no TEST/newquality.",
+  "timing": "3freshprocesses/arm first+20warm early3/last6; contemporaneousP98/BPE;84panel first/repeat3processes;serial rotating armorder;same frozen model/probabilities;all rawmemory/capacity/cache retained;no OS cache flush.",
+  "continuation": "controller.py run; actual completion queues next same-thread decision once",
+  "recovery_from_failed_experiment": "P99 failed to compile only separate oracle because of unrelated module dependencies; no benchmark evidence. Exact frozen quote/float source extracted into oracle helper; frozen full JSON implementation remains reference."
+}

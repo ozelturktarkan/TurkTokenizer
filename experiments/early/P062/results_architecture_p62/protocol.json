@@ -1,0 +1,58 @@
+{
+  "version": "P62",
+  "package_version": "0.1.0b2",
+  "reference": "Frozen P21; P59 sealed exact trace reference for 2084 previously seen documents.",
+  "baseline": "reference profile in the same installed candidate package",
+  "candidate": "optimized profile, unchanged P59/P60/P61 early-loader sources",
+  "serial_orders": [
+    [
+      "reference",
+      "optimized"
+    ],
+    [
+      "optimized",
+      "reference"
+    ],
+    [
+      "reference",
+      "optimized"
+    ]
+  ],
+  "corpus_ordinals": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    10,
+    11,
+    15,
+    19,
+    20,
+    24,
+    32,
+    41
+  ],
+  "phases": [
+    "first encounter, 14 documents",
+    "two repeats, 28 calls"
+  ],
+  "equality": "Full result, every candidate and A3 score, A2 route, IDs, UTF-8; exact, zero tolerance.",
+  "timing_scope": "Installed public API including JSON IPC; no audit, trace or concurrent benchmark workers.",
+  "memory_scope": "Actual runtime worker RSS, peak RSS and private commit; parent RSS reported separately.",
+  "gc": "No forced GC in public API comparison; both profiles have ordinary production behavior.",
+  "acceptance": {
+    "all_equality_checks": true,
+    "cold_time_reduction_min_percent": 20,
+    "warm_time_reduction_min_percent": 20,
+    "final_worker_rss_reduction_min_percent": 10,
+    "load_regression_max_percent": 30
+  },
+  "thresholds_reason": "Confirm P59/P60 speed and P61 memory savings survive packaging; chosen before timing.",
+  "prior_p61_receipt_sha256": "1f91d3d9dd1f681b2cceecc49cc93dc5cc45889b70298bf470980b5b645757a4",
+  "archive_sha256": "8f28d1ea6a58e1b78dd63842d330710b071a7c00f673bb406669d98587e062c1",
+  "closed_test_used": false,
+  "new_accuracy_evidence": false,
+  "selected_release_changed": false
+}

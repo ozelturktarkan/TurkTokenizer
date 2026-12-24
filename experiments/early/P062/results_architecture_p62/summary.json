@@ -1,0 +1,61 @@
+{
+  "version": "P62",
+  "accepted_as_optin_package_candidate": true,
+  "checks": {
+    "all_equality_checks": true,
+    "cold_time_reduction": true,
+    "warm_time_reduction": true,
+    "worker_ram_reduction": true,
+    "load_regression": true
+  },
+  "medians": {
+    "reference": {
+      "load_seconds": 8.282524099995499,
+      "cold_seconds": 51.41011510003591,
+      "warm_seconds": 3.2396983999788063,
+      "loaded_worker_mib": 533.24609375,
+      "final_worker_mib": 566.93359375,
+      "peak_worker_mib": 570.8671875,
+      "final_private_commit_mib": 557.22265625,
+      "final_parent_mib": 19.38671875
+    },
+    "optimized": {
+      "load_seconds": 9.40246389999811,
+      "cold_seconds": 29.6787645000295,
+      "warm_seconds": 1.913431600027252,
+      "loaded_worker_mib": 403.63671875,
+      "final_worker_mib": 435.3671875,
+      "peak_worker_mib": 435.3671875,
+      "final_private_commit_mib": 426.296875,
+      "final_parent_mib": 19.46484375
+    }
+  },
+  "change_percent": {
+    "load_seconds": 13.52172099328055,
+    "cold_seconds": -42.27057371437636,
+    "warm_seconds": -40.93797126177642,
+    "loaded_worker_mib": -24.305733603885404,
+    "final_worker_mib": -23.2066696523926,
+    "peak_worker_mib": -23.73581858740129,
+    "final_private_commit_mib": -23.49613386704429,
+    "final_parent_mib": 0.4029820672980078
+  },
+  "documents": 2084,
+  "candidate_calls": 67594,
+  "panels": {
+    "code_url": 12,
+    "ordinary_tr": 12,
+    "names_brands": 12,
+    "technical": 12,
+    "chat": 12,
+    "foreign_words": 12,
+    "compounds": 12,
+    "reviews": 2000
+  },
+  "all_outputs_candidates_scores_routes_ids_exact": true,
+  "new_accuracy_evidence": false,
+  "benchmark_public_api_with_ipc": true,
+  "benchmark_same_v_installation": true,
+  "forced_gc": false,
+  "baseline_and_selected_release_unchanged": true
+}

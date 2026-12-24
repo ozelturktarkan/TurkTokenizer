@@ -1,0 +1,307 @@
+{
+  "phase": "P307",
+  "archive_only": true,
+  "agent_draft": true,
+  "development_only": true,
+  "independent_human_review": false,
+  "production_changed": false,
+  "source_changes": 0,
+  "training_applied": false,
+  "a1_contract_id": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "prior_rows": 25412,
+  "combined": 25656,
+  "new_rows": 244,
+  "positions": 294,
+  "reused": [
+    "2.1.102/4",
+    "2.1.1029/6",
+    "2.1.1209/1",
+    "2.1.1209/3",
+    "2.1.2202/5",
+    "2.1.2254/6",
+    "2.1.2259/10",
+    "2.1.2567/7",
+    "2.1.3042/14",
+    "2.1.3043/16",
+    "2.1.3045/0",
+    "2.1.3046/13",
+    "2.1.3046/14",
+    "2.1.3047/10",
+    "2.1.3047/9",
+    "2.1.3049/0",
+    "2.1.3163/10",
+    "2.1.3164/16",
+    "2.1.3173/5",
+    "2.1.3175/5",
+    "2.1.3176/0",
+    "2.1.3319/4",
+    "2.1.3343/6",
+    "2.1.3378/16",
+    "2.1.3380/10",
+    "2.1.3470/7",
+    "2.1.3489/10",
+    "2.1.3524/10",
+    "2.1.3770/6",
+    "2.1.3794/10",
+    "2.1.3819/1",
+    "2.1.3828/1",
+    "2.1.3830/1",
+    "2.1.3831/8",
+    "2.1.3833/5",
+    "2.1.4062/10",
+    "2.1.4064/17",
+    "2.1.4105/5",
+    "2.1.4126/10",
+    "2.1.4620/10",
+    "2.1.4624/18",
+    "2.1.4814/5",
+    "2.1.4815/5",
+    "2.1.5042/3",
+    "2.1.5042/7",
+    "2.1.5117/5",
+    "2.1.5749/2",
+    "2.1.6683/5",
+    "2.1.679/22",
+    "2.1.681/22"
+  ],
+  "card_count": 239,
+  "cards": {
+    "D230": 4,
+    "D231": 13,
+    "D232": 7,
+    "D233": 38,
+    "D234": 37,
+    "D235": 103,
+    "D236": 24,
+    "D237": 18,
+    "D238": 85,
+    "D239": 11
+  },
+  "train": {
+    "tokens": 364498,
+    "targets": [
+      "2.1.5749/2",
+      "2.1.6683/5",
+      "2.1.3045/0",
+      "2.1.3049/0"
+    ],
+    "combined": {
+      "positions": 4,
+      "sentence_ids": 4,
+      "texts": 3,
+      "documents": 1
+    },
+    "forms": {
+      "Açma'nın": 1,
+      "Açma'yı": 1,
+      "Aç'ı": 2
+    },
+    "source": {
+      "aç+Verb+Pos^DB+Noun+Inf2+A3sg+Pnon+Prop+Gen": 1,
+      "aç+Verb+Pos^DB+Noun+Inf2+A3sg+Pnon+Prop+Acc": 1,
+      "Aç+Noun+A3sg+Pnon+Prop+Acc": 2
+    },
+    "feature": [
+      "2.1.5749/2",
+      "2.1.6683/5"
+    ],
+    "button": [
+      "2.1.3045/0",
+      "2.1.3049/0"
+    ],
+    "cases": {
+      "CASE_GEN": 1,
+      "CASE_ACC": 3
+    },
+    "source_key_present": [
+      "2.1.3045/0",
+      "2.1.3049/0"
+    ],
+    "source_key_absent": [
+      "2.1.5749/2",
+      "2.1.6683/5"
+    ],
+    "root_gap": [
+      "2.1.5749/2",
+      "2.1.6683/5"
+    ],
+    "no_native_path": [],
+    "candidate_counts": {
+      "2.1.5749/2": 2,
+      "2.1.6683/5": 1,
+      "2.1.3045/0": 2,
+      "2.1.3049/0": 2
+    },
+    "retained": [
+      "2.1.5749/2",
+      "2.1.6683/5",
+      "2.1.3045/0",
+      "2.1.3049/0"
+    ],
+    "new_proposals": [],
+    "contexts": 36,
+    "all_inner_fit": true,
+    "selector_errors_counted": 0,
+    "duplicate_text": [
+      "2.1.3045/0",
+      "2.1.3049/0"
+    ],
+    "same_p21_context": true
+  },
+  "comparisons": {
+    "train_total": 283,
+    "sessions": {
+      "positions": 103,
+      "sentence_ids": 93,
+      "texts": 93,
+      "documents": 1
+    },
+    "oturum_acma": {
+      "positions": 23,
+      "sentence_ids": 20,
+      "texts": 20,
+      "documents": 1
+    },
+    "oturum_acin": {
+      "positions": 7,
+      "sentence_ids": 7,
+      "texts": 7,
+      "documents": 1
+    },
+    "plain_acma": {
+      "positions": 30,
+      "sentence_ids": 26,
+      "texts": 26,
+      "documents": 1
+    },
+    "plain_case": [
+      "1.15.124/3",
+      "2.1.996/5",
+      "2.1.2175/9"
+    ],
+    "p306_contrast": {
+      "NO_NATIVE_PATH": 8
+    },
+    "click_pairs": {
+      "positions": 24,
+      "sentence_ids": 24,
+      "texts": 23,
+      "documents": 1
+    },
+    "click_without_targets": {
+      "positions": 22,
+      "sentence_ids": 22,
+      "texts": 22,
+      "documents": 1
+    },
+    "click_forms": {
+      "Tamam'ı": 9,
+      "Et'i": 2,
+      "Al'ı": 1,
+      "Hayır'ı": 4,
+      "Aç'ı": 2,
+      "Çöz'ü": 2,
+      "At'ı": 1,
+      "İptal'i": 2,
+      "Bul'u": 1
+    },
+    "imperatives": {
+      "positions": 85,
+      "sentence_ids": 85,
+      "texts": 83,
+      "documents": 1
+    },
+    "imperative_sources": {
+      "aç+Verb+Pos+Imp+A2pl": 84,
+      "Açın+Noun+Prop+A3sg+Pnon+Nom": 1
+    },
+    "further_context": [
+      "2.1.658/4",
+      "2.1.660/4",
+      "2.1.6010/4"
+    ]
+  },
+  "aligned": {
+    "targets": [],
+    "controls": {
+      "INNER": [
+        "3.131.92/3",
+        "3.230.8/4",
+        "3.279.9/13"
+      ],
+      "CALIB": [
+        "3.168.22/11"
+      ],
+      "DEV": []
+    },
+    "same_source": [
+      "3.168.22/11",
+      "3.131.92/3",
+      "3.230.8/4",
+      "3.279.9/13"
+    ],
+    "separate_review": [
+      "3.131.92/3"
+    ]
+  },
+  "external": {
+    "BOUN": [
+      "pop_1276@62",
+      "ess_315@88",
+      "ess_1182@51",
+      "ins_1060@21"
+    ],
+    "IMST": [
+      "00105133_114@108",
+      "00166271_11@75",
+      "00172176_172@7"
+    ]
+  },
+  "next_scope": "P308 · Grup İlkesi Nesne Düzenleyicisi yönergesinde Açın ve açın",
+  "next_train": [
+    "2.1.658/4",
+    "2.1.660/4",
+    "2.1.6010/4"
+  ],
+  "later_review": {
+    "also": [
+      "D212",
+      "D213",
+      "D216",
+      "D219"
+    ],
+    "person_cards": [
+      "D196",
+      "D198"
+    ],
+    "negative_imperative": [
+      "3.131.92/3"
+    ],
+    "siralama": [
+      "2.1.4620/10",
+      "2.1.4624/18",
+      "2.1.4814/5",
+      "2.1.4815/5",
+      "2.1.5042/3",
+      "2.1.5042/7"
+    ],
+    "inf2_other": [
+      "2.1.862/10",
+      "2.1.2072/1",
+      "2.1.2257/13",
+      "2.1.2258/2",
+      "2.1.2321/1",
+      "2.1.2336/3",
+      "2.1.3365/18",
+      "2.1.4018/0",
+      "2.1.4620/10",
+      "2.1.4624/18",
+      "2.1.4814/5",
+      "2.1.4815/5",
+      "2.1.4931/1",
+      "2.1.5042/3",
+      "2.1.5042/7",
+      "2.1.5355/2"
+    ]
+  }
+}

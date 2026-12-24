@@ -1,0 +1,276 @@
+{
+  "phase": "P423",
+  "run": "20261217T224659687726Z",
+  "agent_draft": true,
+  "rerun": false,
+  "independent_evaluation": false,
+  "applied": false,
+  "sources": 138,
+  "package": 13,
+  "checks": 21,
+  "source_edges": 201,
+  "inspected": [
+    [
+      "2.1.2004/10",
+      "2.1.2004/11"
+    ],
+    [
+      "P421-A/0",
+      "P421-A/1"
+    ]
+  ],
+  "carried": 199,
+  "changed": [],
+  "probe_count": 11,
+  "signals": {
+    "2.1.2004": {
+      "E": true,
+      "K": "unknown",
+      "EK": "unknown",
+      "person": null,
+      "reason": "boundary",
+      "route": "direct"
+    },
+    "A": {
+      "E": false,
+      "K": "possible",
+      "EK": "unknown",
+      "person": "AGR_3_SING",
+      "reason": "consensus",
+      "route": "direct"
+    },
+    "1.15.172": {
+      "E": false,
+      "K": "possible",
+      "EK": "unknown",
+      "person": "AGR_3_SING",
+      "reason": "consensus",
+      "route": "direct"
+    },
+    "2.1.3367": {
+      "E": true,
+      "K": "unknown",
+      "EK": "unknown",
+      "person": null,
+      "reason": "cut",
+      "route": "infinitive"
+    },
+    "X": {
+      "E": false,
+      "K": "possible",
+      "EK": "unknown",
+      "person": "AGR_3_SING",
+      "reason": "consensus",
+      "route": "direct"
+    },
+    "Y": {
+      "E": false,
+      "K": "possible",
+      "EK": "unknown",
+      "person": "AGR_3_SING",
+      "reason": "consensus",
+      "route": "direct"
+    },
+    "W": {
+      "E": true,
+      "K": "possible",
+      "EK": "split_possible",
+      "person": "AGR_3_SING",
+      "reason": "consensus",
+      "route": "direct"
+    },
+    "T+": {
+      "E": true,
+      "K": "conflict",
+      "EK": "split_weaker",
+      "person": "AGR_2_PLUR",
+      "reason": "consensus",
+      "route": "infinitive"
+    },
+    "T3": {
+      "E": true,
+      "K": "possible",
+      "EK": "split_possible",
+      "person": "AGR_3_SING",
+      "reason": "consensus",
+      "route": "infinitive"
+    },
+    "F3": {
+      "E": true,
+      "K": "possible",
+      "EK": "split_possible",
+      "person": "AGR_3_SING",
+      "reason": "consensus",
+      "route": "direct"
+    },
+    "F2": {
+      "E": true,
+      "K": "conflict",
+      "EK": "split_weaker",
+      "person": "AGR_2_PLUR",
+      "reason": "consensus",
+      "route": "direct"
+    },
+    "GEN": {
+      "E": true,
+      "K": "unknown",
+      "EK": "unknown",
+      "person": null,
+      "reason": "nonfinite_or_mixed",
+      "route": "direct"
+    },
+    "TEK": {
+      "E": false,
+      "K": "conflict",
+      "EK": "unknown",
+      "person": "AGR_2_PLUR",
+      "reason": "consensus",
+      "route": "direct"
+    }
+  },
+  "by_joint": {
+    "split_weaker": [
+      "T+",
+      "F2"
+    ],
+    "split_possible": [
+      "W",
+      "T3",
+      "F3"
+    ],
+    "unknown": [
+      "2.1.2004",
+      "A",
+      "1.15.172",
+      "2.1.3367",
+      "X",
+      "Y",
+      "GEN",
+      "TEK"
+    ]
+  },
+  "counts": {
+    "blocked": {
+      "ZED": {
+        "blocked": 164
+      },
+      "shadow": {
+        "blocked": 164
+      }
+    },
+    "misleading": {
+      "ZED": {
+        "defer": 3
+      },
+      "shadow": {
+        "defer": 3
+      }
+    },
+    "negative": {
+      "ZED": {
+        "defer": 1
+      },
+      "shadow": {
+        "defer": 1
+      }
+    },
+    "plausible": {
+      "ZED": {
+        "hypothesis": 6
+      },
+      "shadow": {
+        "hypothesis": 6
+      }
+    },
+    "positive": {
+      "ZED": {
+        "hypothesis": 3,
+        "blocked": 1
+      },
+      "shadow": {
+        "hypothesis": 3,
+        "blocked": 1
+      }
+    },
+    "target": {
+      "ZED": {
+        "hypothesis": 22
+      },
+      "shadow": {
+        "hypothesis": 22
+      }
+    },
+    "unresolved": {
+      "ZED": {
+        "defer": 1
+      },
+      "shadow": {
+        "defer": 1
+      }
+    }
+  },
+  "native": {
+    "denetliyor": {
+      "raw": "denetliyor",
+      "search_complete": true,
+      "origin": "P21_NATIVE",
+      "candidate_keys": [
+        "[\"denet\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"TAM_PROG1\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+        "[\"denetle\",\"VERB\",[[\"TAM_PROG1\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ]
+    }
+  },
+  "comparisons": [
+    {
+      "first": "2.1.3367",
+      "second": "T+",
+      "differences": [
+        "K",
+        "EK",
+        "person",
+        "reason"
+      ]
+    },
+    {
+      "first": "T+",
+      "second": "W",
+      "differences": [
+        "K",
+        "EK",
+        "person",
+        "route"
+      ]
+    },
+    {
+      "first": "T+",
+      "second": "T3",
+      "differences": [
+        "K",
+        "EK",
+        "person"
+      ]
+    },
+    {
+      "first": "F3",
+      "second": "F2",
+      "differences": [
+        "K",
+        "EK",
+        "person"
+      ]
+    },
+    {
+      "first": "F2",
+      "second": "TEK",
+      "differences": [
+        "E",
+        "EK"
+      ]
+    },
+    {
+      "first": "A",
+      "second": "X",
+      "differences": []
+    }
+  ]
+}

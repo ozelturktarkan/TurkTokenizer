@@ -1,0 +1,1931 @@
+{
+  "phase": "P257",
+  "diagnostic_only": true,
+  "split": "TRAIN",
+  "production_selected": false,
+  "training_run": false,
+  "thresholds_changed": false,
+  "rule_enabled": false,
+  "sealed_test_used": false,
+  "thresholds": {
+    "other_nominal": 0.668113960995855,
+    "other_non_nominal": 0.8488623911198575,
+    "en_nominal": null,
+    "en_non_nominal": null
+  },
+  "train_receipt": "520135ede766483aa776462bbd00d85aa2e5ee3a02584c71ce05d768016f258c",
+  "archive_rows": 674,
+  "archive_locations": 661,
+  "new_locations": 698,
+  "new_texts": 673,
+  "archive_sha256": "689fa85d46a94cc5a19f5e42bed3e1e0bd482ccd0f1767a196eade1e57f221e2",
+  "layers": {
+    "a1": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+    "router": "P251:38d2ff5d013e57cfce6a129567adf0653e98fcf139ea77ae2394da1ff7536416",
+    "P185": {
+      "a3": "P181C:P21:66f32acc629b41b43dbc90b20c92fa09c587fcff06f368c90c9bbebe6173112b:90af1a6da18ec6e570263106f5c5e0d17b7d6bbbd2474511266991d1c76f71c6:294cac0e56c43242fbd0f9faf446f0a87a74d5300ac05a12d2fe540cd6649e81:0fbc653fe42f2689968f9694a69ed149caca489f18bd375d2351c61f749b9ae8:ce380cab054137985c3ec75ba67c2cf0d253d1c162379ee057ce1c12ec7d79b8:540ec3b4348f9fceaeb3e1f7f738ac2974da6d9527da5f017edefa4b77427f41:isaret",
+      "a2": "P185:68e221038b5d1375b4b2670d79c2df849fe80a632a2a53e0f7685546869f76ea:P184:09fcd83d85a181643c27c6c306255d66dd1e88560d93d842b28789e6a20490ee"
+    },
+    "P249": {
+      "a3": "P249:P248:P247:P245:P242:P240:P181C:P21:66f32acc629b41b43dbc90b20c92fa09c587fcff06f368c90c9bbebe6173112b:90af1a6da18ec6e570263106f5c5e0d17b7d6bbbd2474511266991d1c76f71c6:294cac0e56c43242fbd0f9faf446f0a87a74d5300ac05a12d2fe540cd6649e81:0fbc653fe42f2689968f9694a69ed149caca489f18bd375d2351c61f749b9ae8:ce380cab054137985c3ec75ba67c2cf0d253d1c162379ee057ce1c12ec7d79b8:540ec3b4348f9fceaeb3e1f7f738ac2974da6d9527da5f017edefa4b77427f41:isaret:76d95298c67a71af126416bec31552462e94d195c395918d9a0ed527ee0b6351:P240-A2:7fe733194bfde6703443a468a0766f3e3d6bece148dc8a844e71c3ff7e2c8693:5d0aeba55b7c62410c1bb77db0182212a2173b5e60b41bcb5e127c8324907f70:03e89fb6924caf9448a1f4e9c7fe8f8bb4e1a4c561f06997541f49a8ebf37cd3:0d2f1f3970f52cb09e89bac04e8c422e554d1271e96f76103b7bf736c934d26d:7d7393d8e33e51d8cdba2035ca1d4ff80a00a8a913b8c4c482062cc8f7479f8a:2d529271f4e5a00e6b1ebe6a0249dd352a3792b42bf0149194b1f774366b271e:P248-A2:0837b47f4fac81905000372b6284633ad549a11a2e57733f9ebae5cc5e98dac0:f51042990b577ac41e0d6a72d31467bccd15a61dbd547c4d5178fa116d8b287a",
+      "a2": "P249-A2:275e9efaec390c3f75c7ad6073220d3c60a6d9e8a482d70d5493673a35ed36f9"
+    }
+  },
+  "all": {
+    "rows": 1385,
+    "docs": 212,
+    "signatures": 1296,
+    "folds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "locations": 1359,
+    "target_pos": {
+      "ADV": 1053,
+      "ADJ": 57,
+      "DET": 266,
+      "PROPN": 9
+    },
+    "non_adv": 332,
+    "non_adv_docs": 138,
+    "non_adv_signatures": 323,
+    "non_adv_folds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "right_comparison": {
+      "match": 1355,
+      "different": 26,
+      "unresolved": 1,
+      "unaligned": 2,
+      "no_consensus": 1
+    }
+  },
+  "bands": {
+    "pass": {
+      "total": {
+        "shared": {
+          "rows": 470,
+          "docs": 151,
+          "signatures": 451,
+          "folds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "locations": 461,
+          "target_pos": {
+            "ADV": 470
+          },
+          "non_adv": 0,
+          "non_adv_docs": 0,
+          "non_adv_signatures": 0,
+          "non_adv_folds": [],
+          "right_comparison": {
+            "match": 460,
+            "different": 7,
+            "unaligned": 2,
+            "no_consensus": 1
+          }
+        },
+        "other": {
+          "rows": 204,
+          "docs": 101,
+          "signatures": 195,
+          "folds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "locations": 200,
+          "target_pos": {
+            "ADV": 158,
+            "ADJ": 11,
+            "DET": 30,
+            "PROPN": 5
+          },
+          "non_adv": 46,
+          "non_adv_docs": 40,
+          "non_adv_signatures": 45,
+          "non_adv_folds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "right_comparison": {
+            "match": 199,
+            "different": 5
+          }
+        }
+      },
+      "kinds": {
+        "direct": {
+          "shared": {
+            "rows": 0,
+            "docs": 0,
+            "signatures": 0,
+            "folds": [],
+            "locations": 0,
+            "target_pos": {},
+            "non_adv": 0,
+            "non_adv_docs": 0,
+            "non_adv_signatures": 0,
+            "non_adv_folds": [],
+            "right_comparison": {}
+          },
+          "other": {
+            "rows": 3,
+            "docs": 3,
+            "signatures": 3,
+            "folds": [
+              3,
+              4
+            ],
+            "locations": 3,
+            "target_pos": {
+              "DET": 3
+            },
+            "non_adv": 3,
+            "non_adv_docs": 3,
+            "non_adv_signatures": 3,
+            "non_adv_folds": [
+              3,
+              4
+            ],
+            "right_comparison": {
+              "match": 3
+            }
+          }
+        },
+        "derived": {
+          "shared": {
+            "rows": 0,
+            "docs": 0,
+            "signatures": 0,
+            "folds": [],
+            "locations": 0,
+            "target_pos": {},
+            "non_adv": 0,
+            "non_adv_docs": 0,
+            "non_adv_signatures": 0,
+            "non_adv_folds": [],
+            "right_comparison": {}
+          },
+          "other": {
+            "rows": 3,
+            "docs": 3,
+            "signatures": 3,
+            "folds": [
+              2,
+              3
+            ],
+            "locations": 3,
+            "target_pos": {
+              "DET": 3
+            },
+            "non_adv": 3,
+            "non_adv_docs": 3,
+            "non_adv_signatures": 3,
+            "non_adv_folds": [
+              2,
+              3
+            ],
+            "right_comparison": {
+              "match": 3
+            }
+          }
+        },
+        "other_final": {
+          "shared": {
+            "rows": 0,
+            "docs": 0,
+            "signatures": 0,
+            "folds": [],
+            "locations": 0,
+            "target_pos": {},
+            "non_adv": 0,
+            "non_adv_docs": 0,
+            "non_adv_signatures": 0,
+            "non_adv_folds": [],
+            "right_comparison": {}
+          },
+          "other": {
+            "rows": 0,
+            "docs": 0,
+            "signatures": 0,
+            "folds": [],
+            "locations": 0,
+            "target_pos": {},
+            "non_adv": 0,
+            "non_adv_docs": 0,
+            "non_adv_signatures": 0,
+            "non_adv_folds": [],
+            "right_comparison": {}
+          }
+        },
+        "extended": {
+          "shared": {
+            "rows": 0,
+            "docs": 0,
+            "signatures": 0,
+            "folds": [],
+            "locations": 0,
+            "target_pos": {},
+            "non_adv": 0,
+            "non_adv_docs": 0,
+            "non_adv_signatures": 0,
+            "non_adv_folds": [],
+            "right_comparison": {}
+          },
+          "other": {
+            "rows": 0,
+            "docs": 0,
+            "signatures": 0,
+            "folds": [],
+            "locations": 0,
+            "target_pos": {},
+            "non_adv": 0,
+            "non_adv_docs": 0,
+            "non_adv_signatures": 0,
+            "non_adv_folds": [],
+            "right_comparison": {}
+          }
+        },
+        "other_pos": {
+          "shared": {
+            "rows": 0,
+            "docs": 0,
+            "signatures": 0,
+            "folds": [],
+            "locations": 0,
+            "target_pos": {},
+            "non_adv": 0,
+            "non_adv_docs": 0,
+            "non_adv_signatures": 0,
+            "non_adv_folds": [],
+            "right_comparison": {}
+          },
+          "other": {
+            "rows": 0,
+            "docs": 0,
+            "signatures": 0,
+            "folds": [],
+            "locations": 0,
+            "target_pos": {},
+            "non_adv": 0,
+            "non_adv_docs": 0,
+            "non_adv_signatures": 0,
+            "non_adv_folds": [],
+            "right_comparison": {}
+          }
+        },
+        "none": {
+          "shared": {
+            "rows": 469,
+            "docs": 151,
+            "signatures": 450,
+            "folds": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "locations": 460,
+            "target_pos": {
+              "ADV": 469
+            },
+            "non_adv": 0,
+            "non_adv_docs": 0,
+            "non_adv_signatures": 0,
+            "non_adv_folds": [],
+            "right_comparison": {
+              "match": 460,
+              "different": 7,
+              "unaligned": 2
+            }
+          },
+          "other": {
+            "rows": 198,
+            "docs": 97,
+            "signatures": 189,
+            "folds": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "locations": 194,
+            "target_pos": {
+              "ADV": 158,
+              "ADJ": 11,
+              "DET": 24,
+              "PROPN": 5
+            },
+            "non_adv": 40,
+            "non_adv_docs": 35,
+            "non_adv_signatures": 39,
+            "non_adv_folds": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "right_comparison": {
+              "match": 193,
+              "different": 5
+            }
+          }
+        },
+        "conflict": {
+          "shared": {
+            "rows": 1,
+            "docs": 1,
+            "signatures": 1,
+            "folds": [
+              3
+            ],
+            "locations": 1,
+            "target_pos": {
+              "ADV": 1
+            },
+            "non_adv": 0,
+            "non_adv_docs": 0,
+            "non_adv_signatures": 0,
+            "non_adv_folds": [],
+            "right_comparison": {
+              "no_consensus": 1
+            }
+          },
+          "other": {
+            "rows": 0,
+            "docs": 0,
+            "signatures": 0,
+            "folds": [],
+            "locations": 0,
+            "target_pos": {},
+            "non_adv": 0,
+            "non_adv_docs": 0,
+            "non_adv_signatures": 0,
+            "non_adv_folds": [],
+            "right_comparison": {}
+          }
+        },
+        "missing": {
+          "shared": {
+            "rows": 0,
+            "docs": 0,
+            "signatures": 0,
+            "folds": [],
+            "locations": 0,
+            "target_pos": {},
+            "non_adv": 0,
+            "non_adv_docs": 0,
+            "non_adv_signatures": 0,
+            "non_adv_folds": [],
+            "right_comparison": {}
+          },
+          "other": {
+            "rows": 0,
+            "docs": 0,
+            "signatures": 0,
+            "folds": [],
+            "locations": 0,
+            "target_pos": {},
+            "non_adv": 0,
+            "non_adv_docs": 0,
+            "non_adv_signatures": 0,
+            "non_adv_folds": [],
+            "right_comparison": {}
+          }
+        }
+      }
+    },
+    "below": {
+      "total": {
+        "shared": {
+          "rows": 312,
+          "docs": 88,
+          "signatures": 291,
+          "folds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "locations": 301,
+          "target_pos": {
+            "ADV": 312
+          },
+          "non_adv": 0,
+          "non_adv_docs": 0,
+          "non_adv_signatures": 0,
+          "non_adv_folds": [],
+          "right_comparison": {
+            "match": 309,
+            "different": 3
+          }
+        },
+        "other": {
+          "rows": 345,
+          "docs": 130,
+          "signatures": 335,
+          "folds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "locations": 344,
+          "target_pos": {
+            "ADV": 67,
+            "DET": 231,
+            "ADJ": 44,
+            "PROPN": 3
+          },
+          "non_adv": 278,
+          "non_adv_docs": 120,
+          "non_adv_signatures": 270,
+          "non_adv_folds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "right_comparison": {
+            "match": 333,
+            "different": 11,
+            "unresolved": 1
+          }
+        }
+      },
+      "kinds": {
+        "direct": {
+          "shared": {
+            "rows": 0,
+            "docs": 0,
+            "signatures": 0,
+            "folds": [],
+            "locations": 0,
+            "target_pos": {},
+            "non_adv": 0,
+            "non_adv_docs": 0,
+            "non_adv_signatures": 0,
+            "non_adv_folds": [],
+            "right_comparison": {}
+          },
+          "other": {
+            "rows": 6,
+            "docs": 5,
+            "signatures": 6,
+            "folds": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "locations": 6,
+            "target_pos": {
+              "DET": 6
+            },
+            "non_adv": 6,
+            "non_adv_docs": 5,
+            "non_adv_signatures": 6,
+            "non_adv_folds": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "right_comparison": {
+              "match": 6
+            }
+          }
+        },
+        "derived": {
+          "shared": {
+            "rows": 0,
+            "docs": 0,
+            "signatures": 0,
+            "folds": [],
+            "locations": 0,
+            "target_pos": {},
+            "non_adv": 0,
+            "non_adv_docs": 0,
+            "non_adv_signatures": 0,
+            "non_adv_folds": [],
+            "right_comparison": {}
+          },
+          "other": {
+            "rows": 0,
+            "docs": 0,
+            "signatures": 0,
+            "folds": [],
+            "locations": 0,
+            "target_pos": {},
+            "non_adv": 0,
+            "non_adv_docs": 0,
+            "non_adv_signatures": 0,
+            "non_adv_folds": [],
+            "right_comparison": {}
+          }
+        },
+        "other_final": {
+          "shared": {
+            "rows": 0,
+            "docs": 0,
+            "signatures": 0,
+            "folds": [],
+            "locations": 0,
+            "target_pos": {},
+            "non_adv": 0,
+            "non_adv_docs": 0,
+            "non_adv_signatures": 0,
+            "non_adv_folds": [],
+            "right_comparison": {}
+          },
+          "other": {
+            "rows": 0,
+            "docs": 0,
+            "signatures": 0,
+            "folds": [],
+            "locations": 0,
+            "target_pos": {},
+            "non_adv": 0,
+            "non_adv_docs": 0,
+            "non_adv_signatures": 0,
+            "non_adv_folds": [],
+            "right_comparison": {}
+          }
+        },
+        "extended": {
+          "shared": {
+            "rows": 1,
+            "docs": 1,
+            "signatures": 1,
+            "folds": [
+              3
+            ],
+            "locations": 1,
+            "target_pos": {
+              "ADV": 1
+            },
+            "non_adv": 0,
+            "non_adv_docs": 0,
+            "non_adv_signatures": 0,
+            "non_adv_folds": [],
+            "right_comparison": {
+              "match": 1
+            }
+          },
+          "other": {
+            "rows": 2,
+            "docs": 2,
+            "signatures": 2,
+            "folds": [
+              3
+            ],
+            "locations": 2,
+            "target_pos": {
+              "DET": 2
+            },
+            "non_adv": 2,
+            "non_adv_docs": 2,
+            "non_adv_signatures": 2,
+            "non_adv_folds": [
+              3
+            ],
+            "right_comparison": {
+              "unresolved": 1,
+              "match": 1
+            }
+          }
+        },
+        "other_pos": {
+          "shared": {
+            "rows": 0,
+            "docs": 0,
+            "signatures": 0,
+            "folds": [],
+            "locations": 0,
+            "target_pos": {},
+            "non_adv": 0,
+            "non_adv_docs": 0,
+            "non_adv_signatures": 0,
+            "non_adv_folds": [],
+            "right_comparison": {}
+          },
+          "other": {
+            "rows": 0,
+            "docs": 0,
+            "signatures": 0,
+            "folds": [],
+            "locations": 0,
+            "target_pos": {},
+            "non_adv": 0,
+            "non_adv_docs": 0,
+            "non_adv_signatures": 0,
+            "non_adv_folds": [],
+            "right_comparison": {}
+          }
+        },
+        "none": {
+          "shared": {
+            "rows": 311,
+            "docs": 87,
+            "signatures": 290,
+            "folds": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "locations": 300,
+            "target_pos": {
+              "ADV": 311
+            },
+            "non_adv": 0,
+            "non_adv_docs": 0,
+            "non_adv_signatures": 0,
+            "non_adv_folds": [],
+            "right_comparison": {
+              "match": 308,
+              "different": 3
+            }
+          },
+          "other": {
+            "rows": 337,
+            "docs": 129,
+            "signatures": 327,
+            "folds": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "locations": 336,
+            "target_pos": {
+              "ADV": 67,
+              "DET": 223,
+              "ADJ": 44,
+              "PROPN": 3
+            },
+            "non_adv": 270,
+            "non_adv_docs": 119,
+            "non_adv_signatures": 262,
+            "non_adv_folds": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "right_comparison": {
+              "match": 326,
+              "different": 11
+            }
+          }
+        },
+        "conflict": {
+          "shared": {
+            "rows": 0,
+            "docs": 0,
+            "signatures": 0,
+            "folds": [],
+            "locations": 0,
+            "target_pos": {},
+            "non_adv": 0,
+            "non_adv_docs": 0,
+            "non_adv_signatures": 0,
+            "non_adv_folds": [],
+            "right_comparison": {}
+          },
+          "other": {
+            "rows": 0,
+            "docs": 0,
+            "signatures": 0,
+            "folds": [],
+            "locations": 0,
+            "target_pos": {},
+            "non_adv": 0,
+            "non_adv_docs": 0,
+            "non_adv_signatures": 0,
+            "non_adv_folds": [],
+            "right_comparison": {}
+          }
+        },
+        "missing": {
+          "shared": {
+            "rows": 0,
+            "docs": 0,
+            "signatures": 0,
+            "folds": [],
+            "locations": 0,
+            "target_pos": {},
+            "non_adv": 0,
+            "non_adv_docs": 0,
+            "non_adv_signatures": 0,
+            "non_adv_folds": [],
+            "right_comparison": {}
+          },
+          "other": {
+            "rows": 0,
+            "docs": 0,
+            "signatures": 0,
+            "folds": [],
+            "locations": 0,
+            "target_pos": {},
+            "non_adv": 0,
+            "non_adv_docs": 0,
+            "non_adv_signatures": 0,
+            "non_adv_folds": [],
+            "right_comparison": {}
+          }
+        }
+      }
+    },
+    "no_threshold": {
+      "total": {
+        "shared": {
+          "rows": 46,
+          "docs": 30,
+          "signatures": 43,
+          "folds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "locations": 45,
+          "target_pos": {
+            "ADV": 46
+          },
+          "non_adv": 0,
+          "non_adv_docs": 0,
+          "non_adv_signatures": 0,
+          "non_adv_folds": [],
+          "right_comparison": {
+            "match": 46
+          }
+        },
+        "other": {
+          "rows": 8,
+          "docs": 8,
+          "signatures": 8,
+          "folds": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "locations": 8,
+          "target_pos": {
+            "ADJ": 2,
+            "DET": 5,
+            "PROPN": 1
+          },
+          "non_adv": 8,
+          "non_adv_docs": 8,
+          "non_adv_signatures": 8,
+          "non_adv_folds": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "right_comparison": {
+            "match": 8
+          }
+        }
+      },
+      "kinds": {
+        "direct": {
+          "shared": {
+            "rows": 0,
+            "docs": 0,
+            "signatures": 0,
+            "folds": [],
+            "locations": 0,
+            "target_pos": {},
+            "non_adv": 0,
+            "non_adv_docs": 0,
+            "non_adv_signatures": 0,
+            "non_adv_folds": [],
+            "right_comparison": {}
+          },
+          "other": {
+            "rows": 2,
+            "docs": 2,
+            "signatures": 2,
+            "folds": [
+              1
+            ],
+            "locations": 2,
+            "target_pos": {
+              "DET": 2
+            },
+            "non_adv": 2,
+            "non_adv_docs": 2,
+            "non_adv_signatures": 2,
+            "non_adv_folds": [
+              1
+            ],
+            "right_comparison": {
+              "match": 2
+            }
+          }
+        },
+        "derived": {
+          "shared": {
+            "rows": 0,
+            "docs": 0,
+            "signatures": 0,
+            "folds": [],
+            "locations": 0,
+            "target_pos": {},
+            "non_adv": 0,
+            "non_adv_docs": 0,
+            "non_adv_signatures": 0,
+            "non_adv_folds": [],
+            "right_comparison": {}
+          },
+          "other": {
+            "rows": 0,
+            "docs": 0,
+            "signatures": 0,
+            "folds": [],
+            "locations": 0,
+            "target_pos": {},
+            "non_adv": 0,
+            "non_adv_docs": 0,
+            "non_adv_signatures": 0,
+            "non_adv_folds": [],
+            "right_comparison": {}
+          }
+        },
+        "other_final": {
+          "shared": {
+            "rows": 0,
+            "docs": 0,
+            "signatures": 0,
+            "folds": [],
+            "locations": 0,
+            "target_pos": {},
+            "non_adv": 0,
+            "non_adv_docs": 0,
+            "non_adv_signatures": 0,
+            "non_adv_folds": [],
+            "right_comparison": {}
+          },
+          "other": {
+            "rows": 0,
+            "docs": 0,
+            "signatures": 0,
+            "folds": [],
+            "locations": 0,
+            "target_pos": {},
+            "non_adv": 0,
+            "non_adv_docs": 0,
+            "non_adv_signatures": 0,
+            "non_adv_folds": [],
+            "right_comparison": {}
+          }
+        },
+        "extended": {
+          "shared": {
+            "rows": 0,
+            "docs": 0,
+            "signatures": 0,
+            "folds": [],
+            "locations": 0,
+            "target_pos": {},
+            "non_adv": 0,
+            "non_adv_docs": 0,
+            "non_adv_signatures": 0,
+            "non_adv_folds": [],
+            "right_comparison": {}
+          },
+          "other": {
+            "rows": 0,
+            "docs": 0,
+            "signatures": 0,
+            "folds": [],
+            "locations": 0,
+            "target_pos": {},
+            "non_adv": 0,
+            "non_adv_docs": 0,
+            "non_adv_signatures": 0,
+            "non_adv_folds": [],
+            "right_comparison": {}
+          }
+        },
+        "other_pos": {
+          "shared": {
+            "rows": 1,
+            "docs": 1,
+            "signatures": 1,
+            "folds": [
+              0
+            ],
+            "locations": 1,
+            "target_pos": {
+              "ADV": 1
+            },
+            "non_adv": 0,
+            "non_adv_docs": 0,
+            "non_adv_signatures": 0,
+            "non_adv_folds": [],
+            "right_comparison": {
+              "match": 1
+            }
+          },
+          "other": {
+            "rows": 1,
+            "docs": 1,
+            "signatures": 1,
+            "folds": [
+              2
+            ],
+            "locations": 1,
+            "target_pos": {
+              "DET": 1
+            },
+            "non_adv": 1,
+            "non_adv_docs": 1,
+            "non_adv_signatures": 1,
+            "non_adv_folds": [
+              2
+            ],
+            "right_comparison": {
+              "match": 1
+            }
+          }
+        },
+        "none": {
+          "shared": {
+            "rows": 45,
+            "docs": 29,
+            "signatures": 42,
+            "folds": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "locations": 44,
+            "target_pos": {
+              "ADV": 45
+            },
+            "non_adv": 0,
+            "non_adv_docs": 0,
+            "non_adv_signatures": 0,
+            "non_adv_folds": [],
+            "right_comparison": {
+              "match": 45
+            }
+          },
+          "other": {
+            "rows": 5,
+            "docs": 5,
+            "signatures": 5,
+            "folds": [
+              0,
+              1,
+              2,
+              4
+            ],
+            "locations": 5,
+            "target_pos": {
+              "ADJ": 2,
+              "DET": 2,
+              "PROPN": 1
+            },
+            "non_adv": 5,
+            "non_adv_docs": 5,
+            "non_adv_signatures": 5,
+            "non_adv_folds": [
+              0,
+              1,
+              2,
+              4
+            ],
+            "right_comparison": {
+              "match": 5
+            }
+          }
+        },
+        "conflict": {
+          "shared": {
+            "rows": 0,
+            "docs": 0,
+            "signatures": 0,
+            "folds": [],
+            "locations": 0,
+            "target_pos": {},
+            "non_adv": 0,
+            "non_adv_docs": 0,
+            "non_adv_signatures": 0,
+            "non_adv_folds": [],
+            "right_comparison": {}
+          },
+          "other": {
+            "rows": 0,
+            "docs": 0,
+            "signatures": 0,
+            "folds": [],
+            "locations": 0,
+            "target_pos": {},
+            "non_adv": 0,
+            "non_adv_docs": 0,
+            "non_adv_signatures": 0,
+            "non_adv_folds": [],
+            "right_comparison": {}
+          }
+        },
+        "missing": {
+          "shared": {
+            "rows": 0,
+            "docs": 0,
+            "signatures": 0,
+            "folds": [],
+            "locations": 0,
+            "target_pos": {},
+            "non_adv": 0,
+            "non_adv_docs": 0,
+            "non_adv_signatures": 0,
+            "non_adv_folds": [],
+            "right_comparison": {}
+          },
+          "other": {
+            "rows": 0,
+            "docs": 0,
+            "signatures": 0,
+            "folds": [],
+            "locations": 0,
+            "target_pos": {},
+            "non_adv": 0,
+            "non_adv_docs": 0,
+            "non_adv_signatures": 0,
+            "non_adv_folds": [],
+            "right_comparison": {}
+          }
+        }
+      }
+    }
+  },
+  "by_kind": {
+    "direct": {
+      "rows": 11,
+      "docs": 10,
+      "signatures": 11,
+      "folds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "locations": 11,
+      "target_pos": {
+        "DET": 11
+      },
+      "non_adv": 11,
+      "non_adv_docs": 10,
+      "non_adv_signatures": 11,
+      "non_adv_folds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "right_comparison": {
+        "match": 11
+      }
+    },
+    "derived": {
+      "rows": 3,
+      "docs": 3,
+      "signatures": 3,
+      "folds": [
+        2,
+        3
+      ],
+      "locations": 3,
+      "target_pos": {
+        "DET": 3
+      },
+      "non_adv": 3,
+      "non_adv_docs": 3,
+      "non_adv_signatures": 3,
+      "non_adv_folds": [
+        2,
+        3
+      ],
+      "right_comparison": {
+        "match": 3
+      }
+    },
+    "other_final": {
+      "rows": 0,
+      "docs": 0,
+      "signatures": 0,
+      "folds": [],
+      "locations": 0,
+      "target_pos": {},
+      "non_adv": 0,
+      "non_adv_docs": 0,
+      "non_adv_signatures": 0,
+      "non_adv_folds": [],
+      "right_comparison": {}
+    },
+    "extended": {
+      "rows": 3,
+      "docs": 3,
+      "signatures": 3,
+      "folds": [
+        3
+      ],
+      "locations": 3,
+      "target_pos": {
+        "DET": 2,
+        "ADV": 1
+      },
+      "non_adv": 2,
+      "non_adv_docs": 2,
+      "non_adv_signatures": 2,
+      "non_adv_folds": [
+        3
+      ],
+      "right_comparison": {
+        "unresolved": 1,
+        "match": 2
+      }
+    },
+    "other_pos": {
+      "rows": 2,
+      "docs": 2,
+      "signatures": 2,
+      "folds": [
+        0,
+        2
+      ],
+      "locations": 2,
+      "target_pos": {
+        "ADV": 1,
+        "DET": 1
+      },
+      "non_adv": 1,
+      "non_adv_docs": 1,
+      "non_adv_signatures": 1,
+      "non_adv_folds": [
+        2
+      ],
+      "right_comparison": {
+        "match": 2
+      }
+    },
+    "none": {
+      "rows": 1365,
+      "docs": 211,
+      "signatures": 1276,
+      "folds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "locations": 1339,
+      "target_pos": {
+        "ADV": 1050,
+        "ADJ": 57,
+        "DET": 249,
+        "PROPN": 9
+      },
+      "non_adv": 315,
+      "non_adv_docs": 133,
+      "non_adv_signatures": 306,
+      "non_adv_folds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "right_comparison": {
+        "match": 1337,
+        "different": 26,
+        "unaligned": 2
+      }
+    },
+    "conflict": {
+      "rows": 1,
+      "docs": 1,
+      "signatures": 1,
+      "folds": [
+        3
+      ],
+      "locations": 1,
+      "target_pos": {
+        "ADV": 1
+      },
+      "non_adv": 0,
+      "non_adv_docs": 0,
+      "non_adv_signatures": 0,
+      "non_adv_folds": [],
+      "right_comparison": {
+        "no_consensus": 1
+      }
+    },
+    "missing": {
+      "rows": 0,
+      "docs": 0,
+      "signatures": 0,
+      "folds": [],
+      "locations": 0,
+      "target_pos": {},
+      "non_adv": 0,
+      "non_adv_docs": 0,
+      "non_adv_signatures": 0,
+      "non_adv_folds": [],
+      "right_comparison": {}
+    }
+  },
+  "by_root": {
+    "acı": {
+      "shared": {
+        "rows": 0,
+        "docs": 0,
+        "signatures": 0,
+        "folds": [],
+        "locations": 0,
+        "target_pos": {},
+        "non_adv": 0,
+        "non_adv_docs": 0,
+        "non_adv_signatures": 0,
+        "non_adv_folds": [],
+        "right_comparison": {}
+      },
+      "other": {
+        "rows": 1,
+        "docs": 1,
+        "signatures": 1,
+        "folds": [
+          4
+        ],
+        "locations": 1,
+        "target_pos": {
+          "DET": 1
+        },
+        "non_adv": 1,
+        "non_adv_docs": 1,
+        "non_adv_signatures": 1,
+        "non_adv_folds": [
+          4
+        ],
+        "right_comparison": {
+          "match": 1
+        }
+      }
+    },
+    "can": {
+      "shared": {
+        "rows": 0,
+        "docs": 0,
+        "signatures": 0,
+        "folds": [],
+        "locations": 0,
+        "target_pos": {},
+        "non_adv": 0,
+        "non_adv_docs": 0,
+        "non_adv_signatures": 0,
+        "non_adv_folds": [],
+        "right_comparison": {}
+      },
+      "other": {
+        "rows": 1,
+        "docs": 1,
+        "signatures": 1,
+        "folds": [
+          3
+        ],
+        "locations": 1,
+        "target_pos": {
+          "DET": 1
+        },
+        "non_adv": 1,
+        "non_adv_docs": 1,
+        "non_adv_signatures": 1,
+        "non_adv_folds": [
+          3
+        ],
+        "right_comparison": {
+          "match": 1
+        }
+      }
+    },
+    "etüt": {
+      "shared": {
+        "rows": 0,
+        "docs": 0,
+        "signatures": 0,
+        "folds": [],
+        "locations": 0,
+        "target_pos": {},
+        "non_adv": 0,
+        "non_adv_docs": 0,
+        "non_adv_signatures": 0,
+        "non_adv_folds": [],
+        "right_comparison": {}
+      },
+      "other": {
+        "rows": 1,
+        "docs": 1,
+        "signatures": 1,
+        "folds": [
+          1
+        ],
+        "locations": 1,
+        "target_pos": {
+          "DET": 1
+        },
+        "non_adv": 1,
+        "non_adv_docs": 1,
+        "non_adv_signatures": 1,
+        "non_adv_folds": [
+          1
+        ],
+        "right_comparison": {
+          "match": 1
+        }
+      }
+    },
+    "garip": {
+      "shared": {
+        "rows": 0,
+        "docs": 0,
+        "signatures": 0,
+        "folds": [],
+        "locations": 0,
+        "target_pos": {},
+        "non_adv": 0,
+        "non_adv_docs": 0,
+        "non_adv_signatures": 0,
+        "non_adv_folds": [],
+        "right_comparison": {}
+      },
+      "other": {
+        "rows": 1,
+        "docs": 1,
+        "signatures": 1,
+        "folds": [
+          3
+        ],
+        "locations": 1,
+        "target_pos": {
+          "DET": 1
+        },
+        "non_adv": 1,
+        "non_adv_docs": 1,
+        "non_adv_signatures": 1,
+        "non_adv_folds": [
+          3
+        ],
+        "right_comparison": {
+          "match": 1
+        }
+      }
+    },
+    "iyi": {
+      "shared": {
+        "rows": 0,
+        "docs": 0,
+        "signatures": 0,
+        "folds": [],
+        "locations": 0,
+        "target_pos": {},
+        "non_adv": 0,
+        "non_adv_docs": 0,
+        "non_adv_signatures": 0,
+        "non_adv_folds": [],
+        "right_comparison": {}
+      },
+      "other": {
+        "rows": 1,
+        "docs": 1,
+        "signatures": 1,
+        "folds": [
+          3
+        ],
+        "locations": 1,
+        "target_pos": {
+          "DET": 1
+        },
+        "non_adv": 1,
+        "non_adv_docs": 1,
+        "non_adv_signatures": 1,
+        "non_adv_folds": [
+          3
+        ],
+        "right_comparison": {
+          "match": 1
+        }
+      }
+    },
+    "kadın": {
+      "shared": {
+        "rows": 0,
+        "docs": 0,
+        "signatures": 0,
+        "folds": [],
+        "locations": 0,
+        "target_pos": {},
+        "non_adv": 0,
+        "non_adv_docs": 0,
+        "non_adv_signatures": 0,
+        "non_adv_folds": [],
+        "right_comparison": {}
+      },
+      "other": {
+        "rows": 1,
+        "docs": 1,
+        "signatures": 1,
+        "folds": [
+          1
+        ],
+        "locations": 1,
+        "target_pos": {
+          "DET": 1
+        },
+        "non_adv": 1,
+        "non_adv_docs": 1,
+        "non_adv_signatures": 1,
+        "non_adv_folds": [
+          1
+        ],
+        "right_comparison": {
+          "match": 1
+        }
+      }
+    },
+    "mimik": {
+      "shared": {
+        "rows": 0,
+        "docs": 0,
+        "signatures": 0,
+        "folds": [],
+        "locations": 0,
+        "target_pos": {},
+        "non_adv": 0,
+        "non_adv_docs": 0,
+        "non_adv_signatures": 0,
+        "non_adv_folds": [],
+        "right_comparison": {}
+      },
+      "other": {
+        "rows": 1,
+        "docs": 1,
+        "signatures": 1,
+        "folds": [
+          2
+        ],
+        "locations": 1,
+        "target_pos": {
+          "DET": 1
+        },
+        "non_adv": 1,
+        "non_adv_docs": 1,
+        "non_adv_signatures": 1,
+        "non_adv_folds": [
+          2
+        ],
+        "right_comparison": {
+          "match": 1
+        }
+      }
+    },
+    "panik": {
+      "shared": {
+        "rows": 0,
+        "docs": 0,
+        "signatures": 0,
+        "folds": [],
+        "locations": 0,
+        "target_pos": {},
+        "non_adv": 0,
+        "non_adv_docs": 0,
+        "non_adv_signatures": 0,
+        "non_adv_folds": [],
+        "right_comparison": {}
+      },
+      "other": {
+        "rows": 1,
+        "docs": 1,
+        "signatures": 1,
+        "folds": [
+          4
+        ],
+        "locations": 1,
+        "target_pos": {
+          "DET": 1
+        },
+        "non_adv": 1,
+        "non_adv_docs": 1,
+        "non_adv_signatures": 1,
+        "non_adv_folds": [
+          4
+        ],
+        "right_comparison": {
+          "match": 1
+        }
+      }
+    },
+    "terle": {
+      "shared": {
+        "rows": 0,
+        "docs": 0,
+        "signatures": 0,
+        "folds": [],
+        "locations": 0,
+        "target_pos": {},
+        "non_adv": 0,
+        "non_adv_docs": 0,
+        "non_adv_signatures": 0,
+        "non_adv_folds": [],
+        "right_comparison": {}
+      },
+      "other": {
+        "rows": 1,
+        "docs": 1,
+        "signatures": 1,
+        "folds": [
+          2
+        ],
+        "locations": 1,
+        "target_pos": {
+          "DET": 1
+        },
+        "non_adv": 1,
+        "non_adv_docs": 1,
+        "non_adv_signatures": 1,
+        "non_adv_folds": [
+          2
+        ],
+        "right_comparison": {
+          "match": 1
+        }
+      }
+    },
+    "yanlış": {
+      "shared": {
+        "rows": 0,
+        "docs": 0,
+        "signatures": 0,
+        "folds": [],
+        "locations": 0,
+        "target_pos": {},
+        "non_adv": 0,
+        "non_adv_docs": 0,
+        "non_adv_signatures": 0,
+        "non_adv_folds": [],
+        "right_comparison": {}
+      },
+      "other": {
+        "rows": 1,
+        "docs": 1,
+        "signatures": 1,
+        "folds": [
+          3
+        ],
+        "locations": 1,
+        "target_pos": {
+          "DET": 1
+        },
+        "non_adv": 1,
+        "non_adv_docs": 1,
+        "non_adv_signatures": 1,
+        "non_adv_folds": [
+          3
+        ],
+        "right_comparison": {
+          "match": 1
+        }
+      }
+    },
+    "yasak": {
+      "shared": {
+        "rows": 0,
+        "docs": 0,
+        "signatures": 0,
+        "folds": [],
+        "locations": 0,
+        "target_pos": {},
+        "non_adv": 0,
+        "non_adv_docs": 0,
+        "non_adv_signatures": 0,
+        "non_adv_folds": [],
+        "right_comparison": {}
+      },
+      "other": {
+        "rows": 1,
+        "docs": 1,
+        "signatures": 1,
+        "folds": [
+          1
+        ],
+        "locations": 1,
+        "target_pos": {
+          "DET": 1
+        },
+        "non_adv": 1,
+        "non_adv_docs": 1,
+        "non_adv_signatures": 1,
+        "non_adv_folds": [
+          1
+        ],
+        "right_comparison": {
+          "match": 1
+        }
+      }
+    },
+    "şey": {
+      "shared": {
+        "rows": 0,
+        "docs": 0,
+        "signatures": 0,
+        "folds": [],
+        "locations": 0,
+        "target_pos": {},
+        "non_adv": 0,
+        "non_adv_docs": 0,
+        "non_adv_signatures": 0,
+        "non_adv_folds": [],
+        "right_comparison": {}
+      },
+      "other": {
+        "rows": 3,
+        "docs": 2,
+        "signatures": 3,
+        "folds": [
+          1,
+          4
+        ],
+        "locations": 3,
+        "target_pos": {
+          "DET": 3
+        },
+        "non_adv": 3,
+        "non_adv_docs": 2,
+        "non_adv_signatures": 3,
+        "non_adv_folds": [
+          1,
+          4
+        ],
+        "right_comparison": {
+          "match": 3
+        }
+      }
+    }
+  },
+  "by_family": {
+    "en_nominal": {
+      "shared": {
+        "rows": 39,
+        "docs": 28,
+        "signatures": 37,
+        "folds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "locations": 38,
+        "target_pos": {
+          "ADV": 39
+        },
+        "non_adv": 0,
+        "non_adv_docs": 0,
+        "non_adv_signatures": 0,
+        "non_adv_folds": [],
+        "right_comparison": {
+          "match": 39
+        }
+      },
+      "other": {
+        "rows": 7,
+        "docs": 7,
+        "signatures": 7,
+        "folds": [
+          0,
+          1,
+          2
+        ],
+        "locations": 7,
+        "target_pos": {
+          "ADJ": 2,
+          "DET": 4,
+          "PROPN": 1
+        },
+        "non_adv": 7,
+        "non_adv_docs": 7,
+        "non_adv_signatures": 7,
+        "non_adv_folds": [
+          0,
+          1,
+          2
+        ],
+        "right_comparison": {
+          "match": 7
+        }
+      }
+    },
+    "en_non_nominal": {
+      "shared": {
+        "rows": 7,
+        "docs": 4,
+        "signatures": 6,
+        "folds": [
+          0,
+          2,
+          4
+        ],
+        "locations": 7,
+        "target_pos": {
+          "ADV": 7
+        },
+        "non_adv": 0,
+        "non_adv_docs": 0,
+        "non_adv_signatures": 0,
+        "non_adv_folds": [],
+        "right_comparison": {
+          "match": 7
+        }
+      },
+      "other": {
+        "rows": 1,
+        "docs": 1,
+        "signatures": 1,
+        "folds": [
+          4
+        ],
+        "locations": 1,
+        "target_pos": {
+          "DET": 1
+        },
+        "non_adv": 1,
+        "non_adv_docs": 1,
+        "non_adv_signatures": 1,
+        "non_adv_folds": [
+          4
+        ],
+        "right_comparison": {
+          "match": 1
+        }
+      }
+    },
+    "other_nominal": {
+      "shared": {
+        "rows": 414,
+        "docs": 123,
+        "signatures": 387,
+        "folds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "locations": 403,
+        "target_pos": {
+          "ADV": 414
+        },
+        "non_adv": 0,
+        "non_adv_docs": 0,
+        "non_adv_signatures": 0,
+        "non_adv_folds": [],
+        "right_comparison": {
+          "match": 411,
+          "no_consensus": 1,
+          "different": 1,
+          "unaligned": 1
+        }
+      },
+      "other": {
+        "rows": 408,
+        "docs": 144,
+        "signatures": 396,
+        "folds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "locations": 406,
+        "target_pos": {
+          "ADV": 136,
+          "ADJ": 45,
+          "DET": 222,
+          "PROPN": 5
+        },
+        "non_adv": 272,
+        "non_adv_docs": 118,
+        "non_adv_signatures": 266,
+        "non_adv_folds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "right_comparison": {
+          "match": 396,
+          "different": 11,
+          "unresolved": 1
+        }
+      }
+    },
+    "other_non_nominal": {
+      "shared": {
+        "rows": 368,
+        "docs": 133,
+        "signatures": 359,
+        "folds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "locations": 359,
+        "target_pos": {
+          "ADV": 368
+        },
+        "non_adv": 0,
+        "non_adv_docs": 0,
+        "non_adv_signatures": 0,
+        "non_adv_folds": [],
+        "right_comparison": {
+          "match": 358,
+          "different": 9,
+          "unaligned": 1
+        }
+      },
+      "other": {
+        "rows": 141,
+        "docs": 78,
+        "signatures": 137,
+        "folds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "locations": 138,
+        "target_pos": {
+          "ADV": 89,
+          "DET": 39,
+          "ADJ": 10,
+          "PROPN": 3
+        },
+        "non_adv": 52,
+        "non_adv_docs": 42,
+        "non_adv_signatures": 52,
+        "non_adv_folds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "right_comparison": {
+          "match": 136,
+          "different": 5
+        }
+      }
+    }
+  },
+  "review_rows": 19
+}

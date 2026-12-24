@@ -1,0 +1,25 @@
+{
+  "stage": "P105",
+  "baseline": "P103",
+  "last_experiment": "P104",
+  "kind": "diagnostic_only",
+  "created_utc": "2026-09-17T00:54:39.880991+00:00",
+  "hypothesis": "Resolve the remaining search-expansion cost into transition, surface transformation/prefix, next/final constraints, exact licenses, context generation/base, phonology and literal predicates; also measure Node materialization, children, seen keys and surface copies. Use call counts and paired uninstrumented controls to select one dominant optimization.",
+  "production_source": "Hash-identical P103 src/engine. Only src/profile receives timers; no new production optimization or quality claim.",
+  "labels": 26,
+  "counter_implementation": "Thread-local arrays of per-entry Cell counters, avoiding whole-array copies. Timer overhead is still measured; inclusive parent/child times must not be added.",
+  "validation": {
+    "full_audits": 26,
+    "raws": 86,
+    "budgets": 288,
+    "candidates": 86,
+    "full_edge_analyses": 32,
+    "exact_work_counters": true,
+    "encoded_wire_documents": 2772,
+    "cache_statistics_equal": true,
+    "send_sync": true,
+    "closed_test": false
+  },
+  "timing": "3 fresh paired baseline/profile processes on14first+20warm and84first+repeat, serial rotating. Separate3processes per uninstrumented P103/BPE arm with frozen matched classifier. Shared Python startup excluded and OS file cache not flushed.",
+  "continuation": "controller.py run; actual completion queues same-thread next action once; no timer scheduler"
+}

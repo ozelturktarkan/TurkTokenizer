@@ -1,0 +1,32 @@
+{
+  "stage": "P91",
+  "status": "PLANNED_BEFORE_TIMING",
+  "created_utc": "2026-09-16T22:20:30.911487+00:00",
+  "baseline": "V:\\TurkTokenizer\\Deneyler\\P89-20260917",
+  "change": "Only runtime.rs: reuse immutable Candidate descriptors via Arc, charge all retained vector/string capacities within existing 4 MiB/1024 cache budget",
+  "unchanged": [
+    "A1 candidate search and morphology rules",
+    "Projection and raw boundaries",
+    "All ranker/features/gate source",
+    "f32 weights and summation",
+    "JSON candidate cache parsing",
+    "Physical IDs and P85 wire"
+  ],
+  "checks": [
+    "Only runtime.rs differs from P89 engine sources",
+    "Full 2084 wire/ID/UTF8 equality and 484 exact score audits",
+    "Cache0/tiny/normal/oversize/clear/context changes",
+    "Runtime Send+Sync remains supported",
+    "Three processes per arm: first plus 20 warm; early3 and last6 separately",
+    "84 text panel: first/repeat and cache misses"
+  ],
+  "new_independent_accuracy_claim": false,
+  "closed_test_used": false,
+  "user_approval": {
+    "recorded_utc": "2026-09-16T22:20:30.911487+00:00",
+    "user_reply": "onayla dostum tüm onayı baştan verdim ya zaten",
+    "responds_to": "P91 runtime Candidate preparation cache as explicit exception to AGENTS.md A1 closed direction, preserving candidates/rules/scores/IDs",
+    "scope": "Proceed with P91 and authorized continuous behavior-preserving Rust efficiency experiments. No closed TEST or frozen release edits.",
+    "previous_rejections_acknowledged": true
+  }
+}

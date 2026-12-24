@@ -1,0 +1,2693 @@
+{
+  "phase": "P417",
+  "status": "STATIC_INVENTORY_COMPLETE",
+  "archive_only": true,
+  "agent_draft": true,
+  "development_only": true,
+  "independent_human_review": false,
+  "independent_evaluation": false,
+  "a1_contract_id": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "source_changes": 0,
+  "production_changed": false,
+  "training_applied": false,
+  "applied": false,
+  "experiment_started": false,
+  "sealed_test_used": false,
+  "model_training": false,
+  "score_replay": false,
+  "new_selector_errors_counted": 0,
+  "new_train_reviews": 0,
+  "remaining_total": 0,
+  "branches": [
+    {
+      "id": "K01.1",
+      "family": "K01",
+      "title": "Sözcük türü ve derece",
+      "interpretation": "Adı niteleyen sıfat",
+      "requires": [
+        "ad_basi_var",
+        "nitelik_ada_bagli"
+      ],
+      "match": {
+        "final": [
+          "ADJ"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "ad_basi_var",
+          "nitelik_ada_bagli"
+        ],
+        "S": []
+      },
+      "missing_after_BAC": [
+        "ad_basi_var",
+        "nitelik_ada_bagli"
+      ],
+      "missing_after_B": [
+        "ad_basi_var",
+        "nitelik_ada_bagli"
+      ],
+      "missing_after_BA": [
+        "ad_basi_var",
+        "nitelik_ada_bagli"
+      ],
+      "needs_semantics": false,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false
+    },
+    {
+      "id": "K01.2",
+      "family": "K01",
+      "title": "Sözcük türü ve derece",
+      "interpretation": "Derece zarfı",
+      "requires": [
+        "derecelenebilir_bas",
+        "derece_ozellik_veya_eylemde"
+      ],
+      "match": {
+        "final": [
+          "ADV"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "derece_ozellik_veya_eylemde"
+        ],
+        "S": [
+          "derecelenebilir_bas"
+        ]
+      },
+      "missing_after_BAC": [
+        "derece_ozellik_veya_eylemde",
+        "derecelenebilir_bas"
+      ],
+      "missing_after_B": [
+        "derecelenebilir_bas",
+        "derece_ozellik_veya_eylemde"
+      ],
+      "missing_after_BA": [
+        "derece_ozellik_veya_eylemde",
+        "derecelenebilir_bas"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false
+    },
+    {
+      "id": "K01.3",
+      "family": "K01",
+      "title": "Sözcük türü ve derece",
+      "interpretation": "Karşılaştırma bağı",
+      "requires": [
+        "ayrilma_obegi",
+        "iki_alternatif_karsilasiyor"
+      ],
+      "match": {},
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "ayrilma_obegi"
+        ],
+        "S": [
+          "iki_alternatif_karsilasiyor"
+        ]
+      },
+      "missing_after_BAC": [
+        "ayrilma_obegi",
+        "iki_alternatif_karsilasiyor"
+      ],
+      "missing_after_B": [
+        "ayrilma_obegi",
+        "iki_alternatif_karsilasiyor"
+      ],
+      "missing_after_BA": [
+        "ayrilma_obegi",
+        "iki_alternatif_karsilasiyor"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": true,
+      "focus": false
+    },
+    {
+      "id": "K02.1",
+      "family": "K02",
+      "title": "Kişi ve kurum adları",
+      "interpretation": "Özel ad",
+      "requires": [
+        "belirli_gonderge",
+        "ad_veya_unvan_bagi"
+      ],
+      "match": {
+        "root": [
+          "PROPN"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "ad_veya_unvan_bagi"
+        ],
+        "S": [
+          "belirli_gonderge"
+        ]
+      },
+      "missing_after_BAC": [
+        "ad_veya_unvan_bagi",
+        "belirli_gonderge"
+      ],
+      "missing_after_B": [
+        "belirli_gonderge",
+        "ad_veya_unvan_bagi"
+      ],
+      "missing_after_BA": [
+        "ad_veya_unvan_bagi",
+        "belirli_gonderge"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false
+    },
+    {
+      "id": "K02.2",
+      "family": "K02",
+      "title": "Kişi ve kurum adları",
+      "interpretation": "Tür adı",
+      "requires": [
+        "tur_gondergesi",
+        "ad_cekimi"
+      ],
+      "match": {
+        "root": [
+          "NOUN"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [
+          "ad_cekimi"
+        ],
+        "C": [],
+        "Y": [],
+        "S": [
+          "tur_gondergesi"
+        ]
+      },
+      "missing_after_BAC": [
+        "tur_gondergesi"
+      ],
+      "missing_after_B": [
+        "tur_gondergesi",
+        "ad_cekimi"
+      ],
+      "missing_after_BA": [
+        "tur_gondergesi"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false
+    },
+    {
+      "id": "K03.1",
+      "family": "K03",
+      "title": "Tamlayan ve tamlanan",
+      "interpretation": "İlgi ekli tamlayan",
+      "requires": [
+        "tamlanan_bulundu",
+        "ilgi_bagi_hedeften_basliyor"
+      ],
+      "match": {
+        "has": [
+          "CASE_GEN"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "tamlanan_bulundu",
+          "ilgi_bagi_hedeften_basliyor"
+        ],
+        "S": []
+      },
+      "missing_after_BAC": [
+        "tamlanan_bulundu",
+        "ilgi_bagi_hedeften_basliyor"
+      ],
+      "missing_after_B": [
+        "tamlanan_bulundu",
+        "ilgi_bagi_hedeften_basliyor"
+      ],
+      "missing_after_BA": [
+        "tamlanan_bulundu",
+        "ilgi_bagi_hedeften_basliyor"
+      ],
+      "needs_semantics": false,
+      "single_link": false,
+      "relation_only": false,
+      "focus": true
+    },
+    {
+      "id": "K03.2",
+      "family": "K03",
+      "title": "Tamlayan ve tamlanan",
+      "interpretation": "İyelikli tamlanan",
+      "requires": [
+        "tamlayan_cozuldu",
+        "hedef_tamlanan"
+      ],
+      "match": {
+        "any": [
+          "POSS_1_SING",
+          "POSS_2_SING",
+          "POSS_3_SING",
+          "POSS_1_PLUR",
+          "POSS_2_PLUR",
+          "POSS_3_PLUR"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "tamlayan_cozuldu",
+          "hedef_tamlanan"
+        ],
+        "S": []
+      },
+      "missing_after_BAC": [
+        "tamlayan_cozuldu",
+        "hedef_tamlanan"
+      ],
+      "missing_after_B": [
+        "tamlayan_cozuldu",
+        "hedef_tamlanan"
+      ],
+      "missing_after_BA": [
+        "tamlayan_cozuldu",
+        "hedef_tamlanan"
+      ],
+      "needs_semantics": false,
+      "single_link": false,
+      "relation_only": false,
+      "focus": true
+    },
+    {
+      "id": "K03.3",
+      "family": "K03",
+      "title": "Tamlayan ve tamlanan",
+      "interpretation": "Belirtisiz ad tamlaması",
+      "requires": [
+        "tur_bildiren_yalin_ad",
+        "birlesik_adi_bitiren_bas"
+      ],
+      "match": {
+        "any": [
+          "POSS_3_SING",
+          "POSS_3_PLUR"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "birlesik_adi_bitiren_bas"
+        ],
+        "S": [
+          "tur_bildiren_yalin_ad"
+        ]
+      },
+      "missing_after_BAC": [
+        "birlesik_adi_bitiren_bas",
+        "tur_bildiren_yalin_ad"
+      ],
+      "missing_after_B": [
+        "tur_bildiren_yalin_ad",
+        "birlesik_adi_bitiren_bas"
+      ],
+      "missing_after_BA": [
+        "birlesik_adi_bitiren_bas",
+        "tur_bildiren_yalin_ad"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": true
+    },
+    {
+      "id": "K04.1",
+      "family": "K04",
+      "title": "İyelik ve belirtme hâli",
+      "interpretation": "Belirtili nesne",
+      "requires": [
+        "yerel_gecisli_eylem",
+        "hedef_belirtili_nesne"
+      ],
+      "match": {
+        "has": [
+          "CASE_ACC"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "hedef_belirtili_nesne"
+        ],
+        "S": [
+          "yerel_gecisli_eylem"
+        ]
+      },
+      "missing_after_BAC": [
+        "hedef_belirtili_nesne",
+        "yerel_gecisli_eylem"
+      ],
+      "missing_after_B": [
+        "yerel_gecisli_eylem",
+        "hedef_belirtili_nesne"
+      ],
+      "missing_after_BA": [
+        "hedef_belirtili_nesne",
+        "yerel_gecisli_eylem"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": true
+    },
+    {
+      "id": "K04.2",
+      "family": "K04",
+      "title": "İyelik ve belirtme hâli",
+      "interpretation": "Yalın iyelikli baş",
+      "requires": [
+        "hedef_tamlanan",
+        "dis_hal_yok"
+      ],
+      "match": {
+        "any": [
+          "POSS_3_SING",
+          "POSS_3_PLUR"
+        ],
+        "none": [
+          "CASE_ACC",
+          "CASE_DAT",
+          "CASE_LOC",
+          "CASE_ABL",
+          "CASE_GEN",
+          "CASE_INS"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [
+          "dis_hal_yok"
+        ],
+        "C": [],
+        "Y": [
+          "hedef_tamlanan"
+        ],
+        "S": []
+      },
+      "missing_after_BAC": [
+        "hedef_tamlanan"
+      ],
+      "missing_after_B": [
+        "hedef_tamlanan",
+        "dis_hal_yok"
+      ],
+      "missing_after_BA": [
+        "hedef_tamlanan"
+      ],
+      "needs_semantics": false,
+      "single_link": true,
+      "relation_only": false,
+      "focus": true
+    },
+    {
+      "id": "K04.3",
+      "family": "K04",
+      "title": "İyelik ve belirtme hâli",
+      "interpretation": "İyelikten sonra belirtme",
+      "requires": [
+        "hedef_tamlanan",
+        "hedef_belirtili_nesne"
+      ],
+      "match": {
+        "any": [
+          "POSS_1_SING",
+          "POSS_2_SING",
+          "POSS_3_SING",
+          "POSS_1_PLUR",
+          "POSS_2_PLUR",
+          "POSS_3_PLUR"
+        ],
+        "has": [
+          "CASE_ACC"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "hedef_tamlanan",
+          "hedef_belirtili_nesne"
+        ],
+        "S": []
+      },
+      "missing_after_BAC": [
+        "hedef_tamlanan",
+        "hedef_belirtili_nesne"
+      ],
+      "missing_after_B": [
+        "hedef_tamlanan",
+        "hedef_belirtili_nesne"
+      ],
+      "missing_after_BA": [
+        "hedef_tamlanan",
+        "hedef_belirtili_nesne"
+      ],
+      "needs_semantics": false,
+      "single_link": false,
+      "relation_only": false,
+      "focus": true
+    },
+    {
+      "id": "K05.1",
+      "family": "K05",
+      "title": "Adın sayısı ve iyelik kişisi",
+      "interpretation": "Çoğul ad ve tekil iyelik",
+      "requires": [
+        "ad_cogul_kanitli",
+        "sahip_ucuncu_tekil"
+      ],
+      "match": {
+        "seq": [
+          "NUMBER_PL",
+          "POSS_3_SING"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [
+          "ad_cogul_kanitli"
+        ],
+        "C": [],
+        "Y": [],
+        "S": [
+          "sahip_ucuncu_tekil"
+        ]
+      },
+      "missing_after_BAC": [
+        "sahip_ucuncu_tekil"
+      ],
+      "missing_after_B": [
+        "ad_cogul_kanitli",
+        "sahip_ucuncu_tekil"
+      ],
+      "missing_after_BA": [
+        "sahip_ucuncu_tekil"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": true
+    },
+    {
+      "id": "K05.2",
+      "family": "K05",
+      "title": "Adın sayısı ve iyelik kişisi",
+      "interpretation": "Çoğul ad ve çoğul iyelik",
+      "requires": [
+        "ad_cogul_kanitli",
+        "sahip_ucuncu_cogul"
+      ],
+      "match": {
+        "seq": [
+          "NUMBER_PL",
+          "POSS_3_PLUR"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [
+          "ad_cogul_kanitli"
+        ],
+        "C": [],
+        "Y": [],
+        "S": [
+          "sahip_ucuncu_cogul"
+        ]
+      },
+      "missing_after_BAC": [
+        "sahip_ucuncu_cogul"
+      ],
+      "missing_after_B": [
+        "ad_cogul_kanitli",
+        "sahip_ucuncu_cogul"
+      ],
+      "missing_after_BA": [
+        "sahip_ucuncu_cogul"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": true
+    },
+    {
+      "id": "K05.3",
+      "family": "K05",
+      "title": "Adın sayısı ve iyelik kişisi",
+      "interpretation": "Tekil ad ve çoğul iyelik",
+      "requires": [
+        "ad_tekil_kanitli",
+        "sahip_ucuncu_cogul"
+      ],
+      "match": {
+        "has": [
+          "POSS_3_PLUR"
+        ],
+        "none": [
+          "NUMBER_PL"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "ad_tekil_kanitli"
+        ],
+        "S": [
+          "sahip_ucuncu_cogul"
+        ]
+      },
+      "missing_after_BAC": [
+        "ad_tekil_kanitli",
+        "sahip_ucuncu_cogul"
+      ],
+      "missing_after_B": [
+        "ad_tekil_kanitli",
+        "sahip_ucuncu_cogul"
+      ],
+      "missing_after_BA": [
+        "ad_tekil_kanitli",
+        "sahip_ucuncu_cogul"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": true
+    },
+    {
+      "id": "K05.4",
+      "family": "K05",
+      "title": "Adın sayısı ve iyelik kişisi",
+      "interpretation": "Çoğul ad ve ilgi",
+      "requires": [
+        "ad_cogul_kanitli",
+        "ilgi_bagi_hedeften_basliyor"
+      ],
+      "match": {
+        "seq": [
+          "NUMBER_PL",
+          "CASE_GEN"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [
+          "ad_cogul_kanitli"
+        ],
+        "C": [],
+        "Y": [
+          "ilgi_bagi_hedeften_basliyor"
+        ],
+        "S": []
+      },
+      "missing_after_BAC": [
+        "ilgi_bagi_hedeften_basliyor"
+      ],
+      "missing_after_B": [
+        "ad_cogul_kanitli",
+        "ilgi_bagi_hedeften_basliyor"
+      ],
+      "missing_after_BA": [
+        "ilgi_bagi_hedeften_basliyor"
+      ],
+      "needs_semantics": false,
+      "single_link": true,
+      "relation_only": false,
+      "focus": true
+    },
+    {
+      "id": "K05.5",
+      "family": "K05",
+      "title": "Adın sayısı ve iyelik kişisi",
+      "interpretation": "İkinci kişi iyeliği",
+      "requires": [
+        "ikinci_tekil_sahip",
+        "hedef_tamlanan"
+      ],
+      "match": {
+        "has": [
+          "POSS_2_SING"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "hedef_tamlanan"
+        ],
+        "S": [
+          "ikinci_tekil_sahip"
+        ]
+      },
+      "missing_after_BAC": [
+        "hedef_tamlanan",
+        "ikinci_tekil_sahip"
+      ],
+      "missing_after_B": [
+        "ikinci_tekil_sahip",
+        "hedef_tamlanan"
+      ],
+      "missing_after_BA": [
+        "hedef_tamlanan",
+        "ikinci_tekil_sahip"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": true
+    },
+    {
+      "id": "K06.1",
+      "family": "K06",
+      "title": "Bütün ve parça",
+      "interpretation": "Bağlamdan tamamlanan iyelik",
+      "requires": [
+        "butun_tekil_gondergeli",
+        "parca_butune_bagli",
+        "hedef_tamlanan"
+      ],
+      "match": {
+        "has": [
+          "POSS_3_SING"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "hedef_tamlanan"
+        ],
+        "S": [
+          "butun_tekil_gondergeli",
+          "parca_butune_bagli"
+        ]
+      },
+      "missing_after_BAC": [
+        "hedef_tamlanan",
+        "butun_tekil_gondergeli",
+        "parca_butune_bagli"
+      ],
+      "missing_after_B": [
+        "butun_tekil_gondergeli",
+        "parca_butune_bagli",
+        "hedef_tamlanan"
+      ],
+      "missing_after_BA": [
+        "hedef_tamlanan",
+        "butun_tekil_gondergeli",
+        "parca_butune_bagli"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": true
+    },
+    {
+      "id": "K06.2",
+      "family": "K06",
+      "title": "Bütün ve parça",
+      "interpretation": "Parçanın belirtme hâli",
+      "requires": [
+        "parca_ayri_nesne",
+        "hedef_belirtili_nesne"
+      ],
+      "match": {
+        "has": [
+          "CASE_ACC"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "parca_ayri_nesne",
+          "hedef_belirtili_nesne"
+        ],
+        "S": []
+      },
+      "missing_after_BAC": [
+        "parca_ayri_nesne",
+        "hedef_belirtili_nesne"
+      ],
+      "missing_after_B": [
+        "parca_ayri_nesne",
+        "hedef_belirtili_nesne"
+      ],
+      "missing_after_BA": [
+        "parca_ayri_nesne",
+        "hedef_belirtili_nesne"
+      ],
+      "needs_semantics": false,
+      "single_link": false,
+      "relation_only": false,
+      "focus": true
+    },
+    {
+      "id": "K07.1",
+      "family": "K07",
+      "title": "Araç adı, düğme ve komut",
+      "interpretation": "Seçilen etiket",
+      "requires": [
+        "etiket_ad_siniri",
+        "hedef_belirtili_nesne"
+      ],
+      "match": {
+        "has": [
+          "CASE_ACC"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "etiket_ad_siniri",
+          "hedef_belirtili_nesne"
+        ],
+        "S": []
+      },
+      "missing_after_BAC": [
+        "etiket_ad_siniri",
+        "hedef_belirtili_nesne"
+      ],
+      "missing_after_B": [
+        "etiket_ad_siniri",
+        "hedef_belirtili_nesne"
+      ],
+      "missing_after_BA": [
+        "etiket_ad_siniri",
+        "hedef_belirtili_nesne"
+      ],
+      "needs_semantics": false,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false
+    },
+    {
+      "id": "K07.2",
+      "family": "K07",
+      "title": "Araç adı, düğme ve komut",
+      "interpretation": "İşlem ortamı",
+      "requires": [
+        "arac_adi_sonu",
+        "ortam_bildiriyor"
+      ],
+      "match": {
+        "has": [
+          "CASE_LOC"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "arac_adi_sonu"
+        ],
+        "S": [
+          "ortam_bildiriyor"
+        ]
+      },
+      "missing_after_BAC": [
+        "arac_adi_sonu",
+        "ortam_bildiriyor"
+      ],
+      "missing_after_B": [
+        "arac_adi_sonu",
+        "ortam_bildiriyor"
+      ],
+      "missing_after_BA": [
+        "arac_adi_sonu",
+        "ortam_bildiriyor"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false
+    },
+    {
+      "id": "K07.3",
+      "family": "K07",
+      "title": "Araç adı, düğme ve komut",
+      "interpretation": "Araca bağlı tamlayan",
+      "requires": [
+        "arac_adi_sonu",
+        "ilgi_bagi_hedeften_basliyor"
+      ],
+      "match": {
+        "has": [
+          "CASE_GEN"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "arac_adi_sonu",
+          "ilgi_bagi_hedeften_basliyor"
+        ],
+        "S": []
+      },
+      "missing_after_BAC": [
+        "arac_adi_sonu",
+        "ilgi_bagi_hedeften_basliyor"
+      ],
+      "missing_after_B": [
+        "arac_adi_sonu",
+        "ilgi_bagi_hedeften_basliyor"
+      ],
+      "missing_after_BA": [
+        "arac_adi_sonu",
+        "ilgi_bagi_hedeften_basliyor"
+      ],
+      "needs_semantics": false,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false
+    },
+    {
+      "id": "K07.4",
+      "family": "K07",
+      "title": "Araç adı, düğme ve komut",
+      "interpretation": "Doğrudan yönerge",
+      "requires": [
+        "muhataba_yonelik_is",
+        "hedef_komut_yuklemi"
+      ],
+      "match": {
+        "has": [
+          "TAM_IMP"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "hedef_komut_yuklemi"
+        ],
+        "S": [
+          "muhataba_yonelik_is"
+        ]
+      },
+      "missing_after_BAC": [
+        "hedef_komut_yuklemi",
+        "muhataba_yonelik_is"
+      ],
+      "missing_after_B": [
+        "muhataba_yonelik_is",
+        "hedef_komut_yuklemi"
+      ],
+      "missing_after_BA": [
+        "hedef_komut_yuklemi",
+        "muhataba_yonelik_is"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false
+    },
+    {
+      "id": "K08.1",
+      "family": "K08",
+      "title": "Eylem adı ve olumsuz emir",
+      "interpretation": "Eylem adı",
+      "requires": [
+        "islem_adi_bagi",
+        "paralel_gorev_veya_aciklama"
+      ],
+      "match": {
+        "has": [
+          "VN_MA"
+        ],
+        "none": [
+          "TAM_IMP"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "islem_adi_bagi",
+          "paralel_gorev_veya_aciklama"
+        ],
+        "S": []
+      },
+      "missing_after_BAC": [
+        "islem_adi_bagi",
+        "paralel_gorev_veya_aciklama"
+      ],
+      "missing_after_B": [
+        "islem_adi_bagi",
+        "paralel_gorev_veya_aciklama"
+      ],
+      "missing_after_BA": [
+        "islem_adi_bagi",
+        "paralel_gorev_veya_aciklama"
+      ],
+      "needs_semantics": false,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false
+    },
+    {
+      "id": "K08.2",
+      "family": "K08",
+      "title": "Eylem adı ve olumsuz emir",
+      "interpretation": "Ad tamlamasında fiilimsi",
+      "requires": [
+        "ad_basi_var",
+        "eylem_adi_belirten"
+      ],
+      "match": {
+        "has": [
+          "VN_MA"
+        ],
+        "none": [
+          "TAM_IMP"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "ad_basi_var",
+          "eylem_adi_belirten"
+        ],
+        "S": []
+      },
+      "missing_after_BAC": [
+        "ad_basi_var",
+        "eylem_adi_belirten"
+      ],
+      "missing_after_B": [
+        "ad_basi_var",
+        "eylem_adi_belirten"
+      ],
+      "missing_after_BA": [
+        "ad_basi_var",
+        "eylem_adi_belirten"
+      ],
+      "needs_semantics": false,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false
+    },
+    {
+      "id": "K08.3",
+      "family": "K08",
+      "title": "Eylem adı ve olumsuz emir",
+      "interpretation": "Olumsuz emir",
+      "requires": [
+        "hedef_komut_yuklemi",
+        "yasak_hedef_eylemde"
+      ],
+      "match": {
+        "seq": [
+          "POLARITY_NEG",
+          "TAM_IMP"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "hedef_komut_yuklemi"
+        ],
+        "S": [
+          "yasak_hedef_eylemde"
+        ]
+      },
+      "missing_after_BAC": [
+        "hedef_komut_yuklemi",
+        "yasak_hedef_eylemde"
+      ],
+      "missing_after_B": [
+        "hedef_komut_yuklemi",
+        "yasak_hedef_eylemde"
+      ],
+      "missing_after_BA": [
+        "hedef_komut_yuklemi",
+        "yasak_hedef_eylemde"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false
+    },
+    {
+      "id": "K08.4",
+      "family": "K08",
+      "title": "Eylem adı ve olumsuz emir",
+      "interpretation": "Olumsuz eylem adı",
+      "requires": [
+        "islem_adi_bagi",
+        "olumsuzluk_hedef_fiilde"
+      ],
+      "match": {
+        "seq": [
+          "POLARITY_NEG",
+          "VN_MA"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [
+          "olumsuzluk_hedef_fiilde"
+        ],
+        "C": [],
+        "Y": [
+          "islem_adi_bagi"
+        ],
+        "S": []
+      },
+      "missing_after_BAC": [
+        "islem_adi_bagi"
+      ],
+      "missing_after_B": [
+        "islem_adi_bagi",
+        "olumsuzluk_hedef_fiilde"
+      ],
+      "missing_after_BA": [
+        "islem_adi_bagi"
+      ],
+      "needs_semantics": false,
+      "single_link": true,
+      "relation_only": false,
+      "focus": false
+    },
+    {
+      "id": "K09.1",
+      "family": "K09",
+      "title": "Kip, kişi ve ad yüklemi",
+      "interpretation": "Birinci tekil istek",
+      "requires": [
+        "konusan_eyleyici",
+        "istek_kipi_bagi"
+      ],
+      "match": {
+        "seq": [
+          "TAM_OPT",
+          "AGR_1_SING"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "istek_kipi_bagi"
+        ],
+        "S": [
+          "konusan_eyleyici"
+        ]
+      },
+      "missing_after_BAC": [
+        "istek_kipi_bagi",
+        "konusan_eyleyici"
+      ],
+      "missing_after_B": [
+        "konusan_eyleyici",
+        "istek_kipi_bagi"
+      ],
+      "missing_after_BA": [
+        "istek_kipi_bagi",
+        "konusan_eyleyici"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false
+    },
+    {
+      "id": "K09.2",
+      "family": "K09",
+      "title": "Kip, kişi ve ad yüklemi",
+      "interpretation": "Ad yüklemi",
+      "requires": [
+        "ad_yuklemi",
+        "ozne_birinci_tekil"
+      ],
+      "match": {
+        "root": [
+          "NOUN",
+          "ADJ",
+          "PROPN"
+        ],
+        "has": [
+          "AGR_1_SING"
+        ],
+        "any": [
+          "COP_PRESENT",
+          "COP_PAST",
+          "COP_EVID"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "ad_yuklemi",
+          "ozne_birinci_tekil"
+        ],
+        "S": []
+      },
+      "missing_after_BAC": [
+        "ad_yuklemi",
+        "ozne_birinci_tekil"
+      ],
+      "missing_after_B": [
+        "ad_yuklemi",
+        "ozne_birinci_tekil"
+      ],
+      "missing_after_BA": [
+        "ad_yuklemi",
+        "ozne_birinci_tekil"
+      ],
+      "needs_semantics": false,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false
+    },
+    {
+      "id": "K09.3",
+      "family": "K09",
+      "title": "Kip, kişi ve ad yüklemi",
+      "interpretation": "Koşullu eylem",
+      "requires": [
+        "eylem_yuklemi",
+        "kosul_bagi"
+      ],
+      "match": {
+        "has": [
+          "TAM_COND"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "eylem_yuklemi",
+          "kosul_bagi"
+        ],
+        "S": []
+      },
+      "missing_after_BAC": [
+        "eylem_yuklemi",
+        "kosul_bagi"
+      ],
+      "missing_after_B": [
+        "eylem_yuklemi",
+        "kosul_bagi"
+      ],
+      "missing_after_BA": [
+        "eylem_yuklemi",
+        "kosul_bagi"
+      ],
+      "needs_semantics": false,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false
+    },
+    {
+      "id": "K09.4",
+      "family": "K09",
+      "title": "Kip, kişi ve ad yüklemi",
+      "interpretation": "Geçmiş eylem",
+      "requires": [
+        "eylem_yuklemi",
+        "gecmis_olay"
+      ],
+      "match": {
+        "has": [
+          "TAM_PAST"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "eylem_yuklemi"
+        ],
+        "S": [
+          "gecmis_olay"
+        ]
+      },
+      "missing_after_BAC": [
+        "eylem_yuklemi",
+        "gecmis_olay"
+      ],
+      "missing_after_B": [
+        "eylem_yuklemi",
+        "gecmis_olay"
+      ],
+      "missing_after_BA": [
+        "eylem_yuklemi",
+        "gecmis_olay"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false
+    },
+    {
+      "id": "K09.5",
+      "family": "K09",
+      "title": "Kip, kişi ve ad yüklemi",
+      "interpretation": "Birinci tekil iyelik",
+      "requires": [
+        "hedef_tamlanan",
+        "konusan_sahip"
+      ],
+      "match": {
+        "has": [
+          "POSS_1_SING"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "hedef_tamlanan"
+        ],
+        "S": [
+          "konusan_sahip"
+        ]
+      },
+      "missing_after_BAC": [
+        "hedef_tamlanan",
+        "konusan_sahip"
+      ],
+      "missing_after_B": [
+        "hedef_tamlanan",
+        "konusan_sahip"
+      ],
+      "missing_after_BA": [
+        "hedef_tamlanan",
+        "konusan_sahip"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false
+    },
+    {
+      "id": "K10.1",
+      "family": "K10",
+      "title": "Birleşik eylem ve zorunluluk",
+      "interpretation": "Zorunluluk ilişkisi",
+      "requires": [
+        "mastar_oznesi_uyumlu",
+        "zorunluluk_yuklemi"
+      ],
+      "match": {},
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "mastar_oznesi_uyumlu"
+        ],
+        "S": [
+          "zorunluluk_yuklemi"
+        ]
+      },
+      "missing_after_BAC": [
+        "mastar_oznesi_uyumlu",
+        "zorunluluk_yuklemi"
+      ],
+      "missing_after_B": [
+        "mastar_oznesi_uyumlu",
+        "zorunluluk_yuklemi"
+      ],
+      "missing_after_BA": [
+        "mastar_oznesi_uyumlu",
+        "zorunluluk_yuklemi"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": true,
+      "focus": false
+    },
+    {
+      "id": "K10.2",
+      "family": "K10",
+      "title": "Birleşik eylem ve zorunluluk",
+      "interpretation": "Birleşik yüklemin fiili",
+      "requires": [
+        "ad_ve_fiil_ortak_anlam",
+        "hedef_yardimci_fiil"
+      ],
+      "match": {
+        "root": [
+          "VERB"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [],
+        "S": [
+          "ad_ve_fiil_ortak_anlam",
+          "hedef_yardimci_fiil"
+        ]
+      },
+      "missing_after_BAC": [
+        "ad_ve_fiil_ortak_anlam",
+        "hedef_yardimci_fiil"
+      ],
+      "missing_after_B": [
+        "ad_ve_fiil_ortak_anlam",
+        "hedef_yardimci_fiil"
+      ],
+      "missing_after_BA": [
+        "ad_ve_fiil_ortak_anlam",
+        "hedef_yardimci_fiil"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false
+    },
+    {
+      "id": "K11.1",
+      "family": "K11",
+      "title": "Geniş zaman ikilemesi",
+      "interpretation": "İlk fiil",
+      "requires": [
+        "ayni_tabanli_karsit_cift",
+        "ortak_zaman_siniri",
+        "ilk_oge"
+      ],
+      "match": {
+        "root": [
+          "VERB"
+        ],
+        "has": [
+          "TAM_AOR"
+        ],
+        "none": [
+          "POLARITY_NEG"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [
+          "ayni_tabanli_karsit_cift",
+          "ilk_oge"
+        ],
+        "Y": [
+          "ortak_zaman_siniri"
+        ],
+        "S": []
+      },
+      "missing_after_BAC": [
+        "ortak_zaman_siniri"
+      ],
+      "missing_after_B": [
+        "ayni_tabanli_karsit_cift",
+        "ortak_zaman_siniri",
+        "ilk_oge"
+      ],
+      "missing_after_BA": [
+        "ortak_zaman_siniri",
+        "ayni_tabanli_karsit_cift",
+        "ilk_oge"
+      ],
+      "needs_semantics": false,
+      "single_link": true,
+      "relation_only": false,
+      "focus": false
+    },
+    {
+      "id": "K11.2",
+      "family": "K11",
+      "title": "Geniş zaman ikilemesi",
+      "interpretation": "İkinci fiil",
+      "requires": [
+        "ayni_tabanli_karsit_cift",
+        "ortak_zaman_siniri",
+        "ikinci_oge"
+      ],
+      "match": {
+        "root": [
+          "VERB"
+        ],
+        "has": [
+          "POLARITY_NEG",
+          "TAM_AOR"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [
+          "ayni_tabanli_karsit_cift",
+          "ikinci_oge"
+        ],
+        "Y": [
+          "ortak_zaman_siniri"
+        ],
+        "S": []
+      },
+      "missing_after_BAC": [
+        "ortak_zaman_siniri"
+      ],
+      "missing_after_B": [
+        "ayni_tabanli_karsit_cift",
+        "ortak_zaman_siniri",
+        "ikinci_oge"
+      ],
+      "missing_after_BA": [
+        "ortak_zaman_siniri",
+        "ayni_tabanli_karsit_cift",
+        "ikinci_oge"
+      ],
+      "needs_semantics": false,
+      "single_link": true,
+      "relation_only": false,
+      "focus": false
+    },
+    {
+      "id": "K12.1",
+      "family": "K12",
+      "title": "-ken ve geniş zaman",
+      "interpretation": "Geniş zamanlı zarf-fiil",
+      "requires": [
+        "zaman_bagi",
+        "eylem_cercevesi_dogrulandi",
+        "genis_zaman_govdesi"
+      ],
+      "match": {
+        "root": [
+          "VERB"
+        ],
+        "seq": [
+          "TAM_AOR",
+          "CONV_KEN"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [
+          "genis_zaman_govdesi"
+        ],
+        "C": [],
+        "Y": [
+          "zaman_bagi"
+        ],
+        "S": [
+          "eylem_cercevesi_dogrulandi"
+        ]
+      },
+      "missing_after_BAC": [
+        "zaman_bagi",
+        "eylem_cercevesi_dogrulandi"
+      ],
+      "missing_after_B": [
+        "zaman_bagi",
+        "eylem_cercevesi_dogrulandi",
+        "genis_zaman_govdesi"
+      ],
+      "missing_after_BA": [
+        "zaman_bagi",
+        "eylem_cercevesi_dogrulandi"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false
+    },
+    {
+      "id": "K12.2",
+      "family": "K12",
+      "title": "-ken ve geniş zaman",
+      "interpretation": "Ad veya sıfatla durum",
+      "requires": [
+        "zaman_bagi",
+        "durum_yuklemi"
+      ],
+      "match": {
+        "root": [
+          "NOUN",
+          "ADJ",
+          "PROPN"
+        ],
+        "has": [
+          "COP_WHILE"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "zaman_bagi",
+          "durum_yuklemi"
+        ],
+        "S": []
+      },
+      "missing_after_BAC": [
+        "zaman_bagi",
+        "durum_yuklemi"
+      ],
+      "missing_after_B": [
+        "zaman_bagi",
+        "durum_yuklemi"
+      ],
+      "missing_after_BA": [
+        "zaman_bagi",
+        "durum_yuklemi"
+      ],
+      "needs_semantics": false,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false
+    },
+    {
+      "id": "K13.1",
+      "family": "K13",
+      "title": "Zaman sınırı, ayrılma ve olumsuz zarf-fiil",
+      "interpretation": "Eylem adı ve ayrılma",
+      "requires": [
+        "eylem_zaman_dayanagi",
+        "once_kapsami_dogrulandi"
+      ],
+      "match": {
+        "seq": [
+          "VN_MA",
+          "CASE_ABL"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "once_kapsami_dogrulandi"
+        ],
+        "S": [
+          "eylem_zaman_dayanagi"
+        ]
+      },
+      "missing_after_BAC": [
+        "once_kapsami_dogrulandi",
+        "eylem_zaman_dayanagi"
+      ],
+      "missing_after_B": [
+        "eylem_zaman_dayanagi",
+        "once_kapsami_dogrulandi"
+      ],
+      "missing_after_BA": [
+        "once_kapsami_dogrulandi",
+        "eylem_zaman_dayanagi"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false
+    },
+    {
+      "id": "K13.2",
+      "family": "K13",
+      "title": "Zaman sınırı, ayrılma ve olumsuz zarf-fiil",
+      "interpretation": "Ayrılma tümleci",
+      "requires": [
+        "ayrilma_isteyen_yuklem",
+        "eylem_adi_kaynak"
+      ],
+      "match": {
+        "seq": [
+          "VN_MA",
+          "CASE_ABL"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [],
+        "S": [
+          "ayrilma_isteyen_yuklem",
+          "eylem_adi_kaynak"
+        ]
+      },
+      "missing_after_BAC": [
+        "ayrilma_isteyen_yuklem",
+        "eylem_adi_kaynak"
+      ],
+      "missing_after_B": [
+        "ayrilma_isteyen_yuklem",
+        "eylem_adi_kaynak"
+      ],
+      "missing_after_BA": [
+        "ayrilma_isteyen_yuklem",
+        "eylem_adi_kaynak"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false
+    },
+    {
+      "id": "K13.3",
+      "family": "K13",
+      "title": "Zaman sınırı, ayrılma ve olumsuz zarf-fiil",
+      "interpretation": "Yapılmadan gerçekleşen iş",
+      "requires": [
+        "eylem_bagi",
+        "is_atlaniyor",
+        "madan_bicimi"
+      ],
+      "match": {
+        "has": [
+          "CONV_MADAN"
+        ]
+      },
+      "groups": {
+        "B": [
+          "madan_bicimi"
+        ],
+        "A": [],
+        "C": [],
+        "Y": [
+          "eylem_bagi"
+        ],
+        "S": [
+          "is_atlaniyor"
+        ]
+      },
+      "missing_after_BAC": [
+        "eylem_bagi",
+        "is_atlaniyor"
+      ],
+      "missing_after_B": [
+        "eylem_bagi",
+        "is_atlaniyor"
+      ],
+      "missing_after_BA": [
+        "eylem_bagi",
+        "is_atlaniyor"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false
+    },
+    {
+      "id": "K13.4",
+      "family": "K13",
+      "title": "Zaman sınırı, ayrılma ve olumsuz zarf-fiil",
+      "interpretation": "Olumsuz ön koşul",
+      "requires": [
+        "kosul_bagi",
+        "gerekli_is_yok",
+        "madan_bicimi"
+      ],
+      "match": {
+        "has": [
+          "CONV_MADAN"
+        ]
+      },
+      "groups": {
+        "B": [
+          "madan_bicimi"
+        ],
+        "A": [],
+        "C": [],
+        "Y": [
+          "kosul_bagi"
+        ],
+        "S": [
+          "gerekli_is_yok"
+        ]
+      },
+      "missing_after_BAC": [
+        "kosul_bagi",
+        "gerekli_is_yok"
+      ],
+      "missing_after_B": [
+        "kosul_bagi",
+        "gerekli_is_yok"
+      ],
+      "missing_after_BA": [
+        "kosul_bagi",
+        "gerekli_is_yok"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false
+    },
+    {
+      "id": "K13.5",
+      "family": "K13",
+      "title": "Zaman sınırı, ayrılma ve olumsuz zarf-fiil",
+      "interpretation": "Kaçınılmazlık kalıbı",
+      "requires": [
+        "kacinilmazlik_kalibi",
+        "madan_bicimi"
+      ],
+      "match": {
+        "has": [
+          "CONV_MADAN"
+        ]
+      },
+      "groups": {
+        "B": [
+          "madan_bicimi"
+        ],
+        "A": [],
+        "C": [],
+        "Y": [],
+        "S": [
+          "kacinilmazlik_kalibi"
+        ]
+      },
+      "missing_after_BAC": [
+        "kacinilmazlik_kalibi"
+      ],
+      "missing_after_B": [
+        "kacinilmazlik_kalibi"
+      ],
+      "missing_after_BA": [
+        "kacinilmazlik_kalibi"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false
+    },
+    {
+      "id": "K13.6",
+      "family": "K13",
+      "title": "Zaman sınırı, ayrılma ve olumsuz zarf-fiil",
+      "interpretation": "-maksızın zarf-fiili",
+      "requires": [
+        "eylem_bagi",
+        "maksizin_bicimi"
+      ],
+      "match": {
+        "has": [
+          "CONV_MAKSIZIN"
+        ]
+      },
+      "groups": {
+        "B": [
+          "maksizin_bicimi"
+        ],
+        "A": [],
+        "C": [],
+        "Y": [
+          "eylem_bagi"
+        ],
+        "S": []
+      },
+      "missing_after_BAC": [
+        "eylem_bagi"
+      ],
+      "missing_after_B": [
+        "eylem_bagi"
+      ],
+      "missing_after_BA": [
+        "eylem_bagi"
+      ],
+      "needs_semantics": false,
+      "single_link": true,
+      "relation_only": false,
+      "focus": false
+    },
+    {
+      "id": "K14.1",
+      "family": "K14",
+      "title": "-ıp / -ip ve eş biçimli ad",
+      "interpretation": "Eylem zinciri",
+      "requires": [
+        "iki_eylem_ayni_ozne",
+        "sirali_veya_birlesik_hareket"
+      ],
+      "match": {
+        "root": [
+          "VERB"
+        ],
+        "has": [
+          "CONV_IP"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "iki_eylem_ayni_ozne"
+        ],
+        "S": [
+          "sirali_veya_birlesik_hareket"
+        ]
+      },
+      "missing_after_BAC": [
+        "iki_eylem_ayni_ozne",
+        "sirali_veya_birlesik_hareket"
+      ],
+      "missing_after_B": [
+        "iki_eylem_ayni_ozne",
+        "sirali_veya_birlesik_hareket"
+      ],
+      "missing_after_BA": [
+        "iki_eylem_ayni_ozne",
+        "sirali_veya_birlesik_hareket"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false
+    },
+    {
+      "id": "K14.2",
+      "family": "K14",
+      "title": "-ıp / -ip ve eş biçimli ad",
+      "interpretation": "Ad öbeği başı",
+      "requires": [
+        "olculen_veya_nitelenen_ad",
+        "ad_obegi_basi"
+      ],
+      "match": {
+        "root": [
+          "NOUN"
+        ],
+        "final": [
+          "NOUN"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "olculen_veya_nitelenen_ad",
+          "ad_obegi_basi"
+        ],
+        "S": []
+      },
+      "missing_after_BAC": [
+        "olculen_veya_nitelenen_ad",
+        "ad_obegi_basi"
+      ],
+      "missing_after_B": [
+        "olculen_veya_nitelenen_ad",
+        "ad_obegi_basi"
+      ],
+      "missing_after_BA": [
+        "olculen_veya_nitelenen_ad",
+        "ad_obegi_basi"
+      ],
+      "needs_semantics": false,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false
+    },
+    {
+      "id": "K15.1",
+      "family": "K15",
+      "title": "Yoksunluk ve -CA",
+      "interpretation": "Yoksunluk sıfatı",
+      "requires": [
+        "yoksunluk_anlami",
+        "durum_veya_ad_niteligi"
+      ],
+      "match": {
+        "has": [
+          "WITHOUT"
+        ],
+        "final": [
+          "ADJ"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "durum_veya_ad_niteligi"
+        ],
+        "S": [
+          "yoksunluk_anlami"
+        ]
+      },
+      "missing_after_BAC": [
+        "durum_veya_ad_niteligi",
+        "yoksunluk_anlami"
+      ],
+      "missing_after_B": [
+        "yoksunluk_anlami",
+        "durum_veya_ad_niteligi"
+      ],
+      "missing_after_BA": [
+        "durum_veya_ad_niteligi",
+        "yoksunluk_anlami"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false
+    },
+    {
+      "id": "K15.2",
+      "family": "K15",
+      "title": "Yoksunluk ve -CA",
+      "interpretation": "Tarz zarfı",
+      "requires": [
+        "ca_bicimi",
+        "eylemin_tarzi"
+      ],
+      "match": {
+        "has": [
+          "DERIV_MANNER_CA"
+        ],
+        "final": [
+          "ADV"
+        ]
+      },
+      "groups": {
+        "B": [
+          "ca_bicimi"
+        ],
+        "A": [],
+        "C": [],
+        "Y": [
+          "eylemin_tarzi"
+        ],
+        "S": []
+      },
+      "missing_after_BAC": [
+        "eylemin_tarzi"
+      ],
+      "missing_after_B": [
+        "eylemin_tarzi"
+      ],
+      "missing_after_BA": [
+        "eylemin_tarzi"
+      ],
+      "needs_semantics": false,
+      "single_link": true,
+      "relation_only": false,
+      "focus": false
+    },
+    {
+      "id": "K15.3",
+      "family": "K15",
+      "title": "Yoksunluk ve -CA",
+      "interpretation": "Niteleyen -CA",
+      "requires": [
+        "ca_bicimi",
+        "nitelik_ada_bagli"
+      ],
+      "match": {
+        "any": [
+          "CONV_CASINA",
+          "DERIV_SIMILAR_CA"
+        ],
+        "final": [
+          "ADJ"
+        ]
+      },
+      "groups": {
+        "B": [
+          "ca_bicimi"
+        ],
+        "A": [],
+        "C": [],
+        "Y": [
+          "nitelik_ada_bagli"
+        ],
+        "S": []
+      },
+      "missing_after_BAC": [
+        "nitelik_ada_bagli"
+      ],
+      "missing_after_B": [
+        "nitelik_ada_bagli"
+      ],
+      "missing_after_BA": [
+        "nitelik_ada_bagli"
+      ],
+      "needs_semantics": false,
+      "single_link": true,
+      "relation_only": false,
+      "focus": false
+    },
+    {
+      "id": "K15.4",
+      "family": "K15",
+      "title": "Yoksunluk ve -CA",
+      "interpretation": "Eşitlik hâli",
+      "requires": [
+        "ca_bicimi",
+        "esitlik_hal_bagi"
+      ],
+      "match": {
+        "has": [
+          "CASE_EQU"
+        ]
+      },
+      "groups": {
+        "B": [
+          "ca_bicimi"
+        ],
+        "A": [],
+        "C": [],
+        "Y": [],
+        "S": [
+          "esitlik_hal_bagi"
+        ]
+      },
+      "missing_after_BAC": [
+        "esitlik_hal_bagi"
+      ],
+      "missing_after_B": [
+        "esitlik_hal_bagi"
+      ],
+      "missing_after_BA": [
+        "esitlik_hal_bagi"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false
+    },
+    {
+      "id": "K16.1",
+      "family": "K16",
+      "title": "Gelecek zaman ve sıfat-fiil",
+      "interpretation": "Gelecek zaman yüklemi",
+      "requires": [
+        "bagimsiz_yargi",
+        "gelecek_zaman_bagi"
+      ],
+      "match": {
+        "has": [
+          "TAM_FUT"
+        ],
+        "final": [
+          "VERB"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "bagimsiz_yargi"
+        ],
+        "S": [
+          "gelecek_zaman_bagi"
+        ]
+      },
+      "missing_after_BAC": [
+        "bagimsiz_yargi",
+        "gelecek_zaman_bagi"
+      ],
+      "missing_after_B": [
+        "bagimsiz_yargi",
+        "gelecek_zaman_bagi"
+      ],
+      "missing_after_BA": [
+        "bagimsiz_yargi",
+        "gelecek_zaman_bagi"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false
+    },
+    {
+      "id": "K16.2",
+      "family": "K16",
+      "title": "Gelecek zaman ve sıfat-fiil",
+      "interpretation": "Gelecekteki olayı niteleyen sıfat-fiil",
+      "requires": [
+        "nitelik_ada_bagli",
+        "gelecek_sifat_fiili"
+      ],
+      "match": {
+        "has": [
+          "PART_FUT"
+        ],
+        "final": [
+          "ADJ"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [
+          "gelecek_sifat_fiili"
+        ],
+        "C": [],
+        "Y": [
+          "nitelik_ada_bagli"
+        ],
+        "S": []
+      },
+      "missing_after_BAC": [
+        "nitelik_ada_bagli"
+      ],
+      "missing_after_B": [
+        "nitelik_ada_bagli",
+        "gelecek_sifat_fiili"
+      ],
+      "missing_after_BA": [
+        "nitelik_ada_bagli"
+      ],
+      "needs_semantics": false,
+      "single_link": true,
+      "relation_only": false,
+      "focus": false
+    },
+    {
+      "id": "K16.3",
+      "family": "K16",
+      "title": "Gelecek zaman ve sıfat-fiil",
+      "interpretation": "Adlaşmış gelecek içerik",
+      "requires": [
+        "icerik_isteyen_ad",
+        "iyelikli_yan_cumle",
+        "gelecek_sifat_fiili"
+      ],
+      "match": {
+        "has": [
+          "PART_FUT"
+        ],
+        "final": [
+          "NOUN"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [
+          "gelecek_sifat_fiili"
+        ],
+        "C": [],
+        "Y": [
+          "iyelikli_yan_cumle"
+        ],
+        "S": [
+          "icerik_isteyen_ad"
+        ]
+      },
+      "missing_after_BAC": [
+        "iyelikli_yan_cumle",
+        "icerik_isteyen_ad"
+      ],
+      "missing_after_B": [
+        "icerik_isteyen_ad",
+        "iyelikli_yan_cumle",
+        "gelecek_sifat_fiili"
+      ],
+      "missing_after_BA": [
+        "iyelikli_yan_cumle",
+        "icerik_isteyen_ad"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false
+    },
+    {
+      "id": "K16.4",
+      "family": "K16",
+      "title": "Gelecek zaman ve sıfat-fiil",
+      "interpretation": "Diğer sıfat-fiil",
+      "requires": [
+        "nitelik_ada_bagli",
+        "sifat_fiili_bagi"
+      ],
+      "match": {
+        "any": [
+          "PART_DIK",
+          "PART_AN",
+          "PART_MIS",
+          "PART_AOR"
+        ],
+        "final": [
+          "ADJ"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "nitelik_ada_bagli",
+          "sifat_fiili_bagi"
+        ],
+        "S": []
+      },
+      "missing_after_BAC": [
+        "nitelik_ada_bagli",
+        "sifat_fiili_bagi"
+      ],
+      "missing_after_B": [
+        "nitelik_ada_bagli",
+        "sifat_fiili_bagi"
+      ],
+      "missing_after_BA": [
+        "nitelik_ada_bagli",
+        "sifat_fiili_bagi"
+      ],
+      "needs_semantics": false,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false
+    },
+    {
+      "id": "K17.1",
+      "family": "K17",
+      "title": "Çatı ve eyleyen",
+      "interpretation": "Ettirgen",
+      "requires": [
+        "ettiren_katilimci",
+        "eylemi_yaptirma_veya_hareket_ettirme"
+      ],
+      "match": {
+        "has": [
+          "VOICE_CAUS"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [],
+        "S": [
+          "ettiren_katilimci",
+          "eylemi_yaptirma_veya_hareket_ettirme"
+        ]
+      },
+      "missing_after_BAC": [
+        "ettiren_katilimci",
+        "eylemi_yaptirma_veya_hareket_ettirme"
+      ],
+      "missing_after_B": [
+        "ettiren_katilimci",
+        "eylemi_yaptirma_veya_hareket_ettirme"
+      ],
+      "missing_after_BA": [
+        "ettiren_katilimci",
+        "eylemi_yaptirma_veya_hareket_ettirme"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false
+    },
+    {
+      "id": "K17.2",
+      "family": "K17",
+      "title": "Çatı ve eyleyen",
+      "interpretation": "Edilgen",
+      "requires": [
+        "edilgen_cerceve",
+        "etkilenen_one_cikiyor"
+      ],
+      "match": {
+        "has": [
+          "VOICE_PASS"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [],
+        "S": [
+          "edilgen_cerceve",
+          "etkilenen_one_cikiyor"
+        ]
+      },
+      "missing_after_BAC": [
+        "edilgen_cerceve",
+        "etkilenen_one_cikiyor"
+      ],
+      "missing_after_B": [
+        "edilgen_cerceve",
+        "etkilenen_one_cikiyor"
+      ],
+      "missing_after_BA": [
+        "edilgen_cerceve",
+        "etkilenen_one_cikiyor"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false
+    },
+    {
+      "id": "K17.3",
+      "family": "K17",
+      "title": "Çatı ve eyleyen",
+      "interpretation": "Dönüşlü",
+      "requires": [
+        "ozne_kendi_eyleminden_etkileniyor",
+        "donuslu_ek_siniri"
+      ],
+      "match": {
+        "has": [
+          "VOICE_REFL"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [],
+        "S": [
+          "ozne_kendi_eyleminden_etkileniyor",
+          "donuslu_ek_siniri"
+        ]
+      },
+      "missing_after_BAC": [
+        "ozne_kendi_eyleminden_etkileniyor",
+        "donuslu_ek_siniri"
+      ],
+      "missing_after_B": [
+        "ozne_kendi_eyleminden_etkileniyor",
+        "donuslu_ek_siniri"
+      ],
+      "missing_after_BA": [
+        "ozne_kendi_eyleminden_etkileniyor",
+        "donuslu_ek_siniri"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false
+    },
+    {
+      "id": "K18.1",
+      "family": "K18",
+      "title": "Kapsam, eşgüdüm ve eksilti",
+      "interpretation": "Yerel bağ",
+      "requires": [
+        "yan_cumle_siniri",
+        "yerel_bas_tek"
+      ],
+      "match": {},
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "yan_cumle_siniri",
+          "yerel_bas_tek"
+        ],
+        "S": []
+      },
+      "missing_after_BAC": [
+        "yan_cumle_siniri",
+        "yerel_bas_tek"
+      ],
+      "missing_after_B": [
+        "yan_cumle_siniri",
+        "yerel_bas_tek"
+      ],
+      "missing_after_BA": [
+        "yan_cumle_siniri",
+        "yerel_bas_tek"
+      ],
+      "needs_semantics": false,
+      "single_link": false,
+      "relation_only": true,
+      "focus": true
+    },
+    {
+      "id": "K18.2",
+      "family": "K18",
+      "title": "Kapsam, eşgüdüm ve eksilti",
+      "interpretation": "Paylaşılan baş",
+      "requires": [
+        "esgudum_siniri",
+        "ortak_bas_kaniti"
+      ],
+      "match": {},
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "esgudum_siniri",
+          "ortak_bas_kaniti"
+        ],
+        "S": []
+      },
+      "missing_after_BAC": [
+        "esgudum_siniri",
+        "ortak_bas_kaniti"
+      ],
+      "missing_after_B": [
+        "esgudum_siniri",
+        "ortak_bas_kaniti"
+      ],
+      "missing_after_BA": [
+        "esgudum_siniri",
+        "ortak_bas_kaniti"
+      ],
+      "needs_semantics": false,
+      "single_link": false,
+      "relation_only": true,
+      "focus": true
+    },
+    {
+      "id": "K18.3",
+      "family": "K18",
+      "title": "Kapsam, eşgüdüm ve eksilti",
+      "interpretation": "Dar kapsam",
+      "requires": [
+        "ilk_ogede_derece",
+        "ikinci_ogede_ayri_derece"
+      ],
+      "match": {},
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "ilk_ogede_derece",
+          "ikinci_ogede_ayri_derece"
+        ],
+        "S": []
+      },
+      "missing_after_BAC": [
+        "ilk_ogede_derece",
+        "ikinci_ogede_ayri_derece"
+      ],
+      "missing_after_B": [
+        "ilk_ogede_derece",
+        "ikinci_ogede_ayri_derece"
+      ],
+      "missing_after_BA": [
+        "ilk_ogede_derece",
+        "ikinci_ogede_ayri_derece"
+      ],
+      "needs_semantics": false,
+      "single_link": false,
+      "relation_only": true,
+      "focus": true
+    },
+    {
+      "id": "K19.1",
+      "family": "K19",
+      "title": "Kök ve üretken türetim",
+      "interpretation": "Fiilden kişi veya araç adı",
+      "requires": [
+        "eyleyici_veya_arac_adi",
+        "fiilden_turetim_kaniti"
+      ],
+      "match": {
+        "root": [
+          "VERB"
+        ],
+        "has": [
+          "V_AGENT"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [],
+        "S": [
+          "eyleyici_veya_arac_adi",
+          "fiilden_turetim_kaniti"
+        ]
+      },
+      "missing_after_BAC": [
+        "eyleyici_veya_arac_adi",
+        "fiilden_turetim_kaniti"
+      ],
+      "missing_after_B": [
+        "eyleyici_veya_arac_adi",
+        "fiilden_turetim_kaniti"
+      ],
+      "missing_after_BA": [
+        "eyleyici_veya_arac_adi",
+        "fiilden_turetim_kaniti"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false
+    },
+    {
+      "id": "K19.2",
+      "family": "K19",
+      "title": "Kök ve üretken türetim",
+      "interpretation": "Addan fiil ve adlaşma",
+      "requires": [
+        "addan_fiil_kaniti",
+        "islem_adi_bagi"
+      ],
+      "match": {
+        "root": [
+          "NOUN"
+        ],
+        "seq": [
+          "MAKE",
+          "VN_MA"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "islem_adi_bagi"
+        ],
+        "S": [
+          "addan_fiil_kaniti"
+        ]
+      },
+      "missing_after_BAC": [
+        "islem_adi_bagi",
+        "addan_fiil_kaniti"
+      ],
+      "missing_after_B": [
+        "addan_fiil_kaniti",
+        "islem_adi_bagi"
+      ],
+      "missing_after_BA": [
+        "islem_adi_bagi",
+        "addan_fiil_kaniti"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false
+    },
+    {
+      "id": "K19.3",
+      "family": "K19",
+      "title": "Kök ve üretken türetim",
+      "interpretation": "Doğrudan fiilden adlaşma",
+      "requires": [
+        "dogrudan_fiil_tabani_kaniti",
+        "islem_adi_bagi"
+      ],
+      "match": {
+        "root": [
+          "VERB"
+        ],
+        "has": [
+          "VN_MA"
+        ],
+        "none": [
+          "MAKE"
+        ]
+      },
+      "groups": {
+        "B": [],
+        "A": [],
+        "C": [],
+        "Y": [
+          "islem_adi_bagi"
+        ],
+        "S": [
+          "dogrudan_fiil_tabani_kaniti"
+        ]
+      },
+      "missing_after_BAC": [
+        "islem_adi_bagi",
+        "dogrudan_fiil_tabani_kaniti"
+      ],
+      "missing_after_B": [
+        "dogrudan_fiil_tabani_kaniti",
+        "islem_adi_bagi"
+      ],
+      "missing_after_BA": [
+        "islem_adi_bagi",
+        "dogrudan_fiil_tabani_kaniti"
+      ],
+      "needs_semantics": true,
+      "single_link": false,
+      "relation_only": false,
+      "focus": false
+    }
+  ]
+}

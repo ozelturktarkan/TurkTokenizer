@@ -1,0 +1,39 @@
+{
+  "conclusion": "Bu geliştirme deneyinde morfoloji ek kanalının standart BPE’ye göre güvenilir bir başarım üstünlüğü gösterilemedi.",
+  "means": {
+    "bpe": {
+      "macro_f1": 0.7908294322024393,
+      "accuracy": 0.7908333333333334,
+      "log_loss": 0.5618754097644129
+    },
+    "bpe_morphology": {
+      "macro_f1": 0.8074963905422831,
+      "accuracy": 0.8075000000000001,
+      "log_loss": 0.5286494698625209
+    },
+    "bpe_small_bpe": {
+      "macro_f1": 0.8216600100422315,
+      "accuracy": 0.8216666666666667,
+      "log_loss": 0.5294315514972415
+    }
+  },
+  "primary_difference": 0.016666958339843774,
+  "primary_interval": {
+    "low": -0.016228011491136427,
+    "high": 0.05050468723788405,
+    "bootstrap_mean": 0.016527315982432154
+  },
+  "morphology_minus_small_bpe": -0.014163619499948488,
+  "morphology_minus_small_bpe_interval": {
+    "low": -0.048353772410661876,
+    "high": 0.02043152323390846,
+    "bootstrap_mean": -0.014432122127789687
+  },
+  "input_tokens": {
+    "train": 66241,
+    "eval": 16957
+  },
+  "stable_p21_changed": false,
+  "development_comparison": true,
+  "live_morphology_cost_removed": false
+}

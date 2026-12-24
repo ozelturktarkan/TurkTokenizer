@@ -1,0 +1,330 @@
+{
+  "status": "PASS",
+  "stage": "P81",
+  "implementation": "P81-STANDALONE-RUST-v1",
+  "created_utc": "2026-09-16T04:06:56.136394+00:00",
+  "reference": "P21 stable behavior / P78",
+  "binary_sha256": "a074f62e9bf77cfa0ad21aa75485da11d7b6bd315ef9842f792a4a284c158f43",
+  "protocol_sha256": "e703684a17db63144aaafd0a9e0af3e990f2271ede88884f7e9d0e7ecff1d3ea",
+  "benchmark": {
+    "default8": {
+      "first_14_encode_s": {
+        "median": 16.634586499989382,
+        "minimum": 16.492570599992177,
+        "maximum": 16.694014599968796,
+        "samples": [
+          16.634586499989382,
+          16.694014599968796,
+          16.492570599992177
+        ]
+      },
+      "warm_28_encode_s": {
+        "median": 3.1917318000341766,
+        "minimum": 3.1671856999892043,
+        "maximum": 3.1944005000259494,
+        "samples": [
+          3.1944005000259494,
+          3.1917318000341766,
+          3.1671856999892043
+        ]
+      },
+      "load_s": {
+        "median": 0.7359898,
+        "minimum": 0.7240448,
+        "maximum": 0.7377181,
+        "samples": [
+          0.7377181,
+          0.7240448,
+          0.7359898
+        ]
+      },
+      "rss_after_first_14_mib": {
+        "median": 17.7109375,
+        "minimum": 17.484375,
+        "maximum": 17.7578125,
+        "samples": [
+          17.7109375,
+          17.7578125,
+          17.484375
+        ]
+      },
+      "rss_after_warm_28_mib": {
+        "median": 18.0546875,
+        "minimum": 18.05078125,
+        "maximum": 18.06640625,
+        "samples": [
+          18.05078125,
+          18.06640625,
+          18.0546875
+        ]
+      },
+      "private_after_first_14_mib": {
+        "median": 14.234375,
+        "minimum": 14.2109375,
+        "maximum": 14.32421875,
+        "samples": [
+          14.2109375,
+          14.32421875,
+          14.234375
+        ]
+      },
+      "peak_rss_mib": {
+        "median": 18.0546875,
+        "minimum": 18.05078125,
+        "maximum": 18.06640625,
+        "samples": [
+          18.05078125,
+          18.06640625,
+          18.0546875
+        ]
+      },
+      "process_counts": [
+        1,
+        1,
+        1
+      ],
+      "python_dll_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    "memory2": {
+      "first_14_encode_s": {
+        "median": 16.9674195000116,
+        "minimum": 16.895556299947202,
+        "maximum": 17.10154039999179,
+        "samples": [
+          16.9674195000116,
+          16.895556299947202,
+          17.10154039999179
+        ]
+      },
+      "warm_28_encode_s": {
+        "median": 33.63260069995886,
+        "minimum": 33.33717919992341,
+        "maximum": 33.84585470001912,
+        "samples": [
+          33.63260069995886,
+          33.33717919992341,
+          33.84585470001912
+        ]
+      },
+      "load_s": {
+        "median": 0.7319508,
+        "minimum": 0.7266403,
+        "maximum": 0.7392338,
+        "samples": [
+          0.7266403,
+          0.7319508,
+          0.7392338
+        ]
+      },
+      "rss_after_first_14_mib": {
+        "median": 13.84375,
+        "minimum": 13.44140625,
+        "maximum": 14.0,
+        "samples": [
+          14.0,
+          13.44140625,
+          13.84375
+        ]
+      },
+      "rss_after_warm_28_mib": {
+        "median": 14.5,
+        "minimum": 14.21484375,
+        "maximum": 14.53515625,
+        "samples": [
+          14.5,
+          14.53515625,
+          14.21484375
+        ]
+      },
+      "private_after_first_14_mib": {
+        "median": 10.1015625,
+        "minimum": 9.57421875,
+        "maximum": 10.1484375,
+        "samples": [
+          10.1015625,
+          9.57421875,
+          10.1484375
+        ]
+      },
+      "peak_rss_mib": {
+        "median": 15.421875,
+        "minimum": 15.1875,
+        "maximum": 15.5390625,
+        "samples": [
+          15.5390625,
+          15.421875,
+          15.1875
+        ]
+      },
+      "process_counts": [
+        1,
+        1,
+        1
+      ],
+      "python_dll_counts": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "historical_P80_P78": {
+    "first_14_encode_s": {
+      "median": 66.2460534999991,
+      "minimum": 66.15729180004564,
+      "maximum": 66.31272740002896,
+      "samples": [
+        66.2460534999991,
+        66.31272740002896,
+        66.15729180004564
+      ]
+    },
+    "warm_28_encode_s": {
+      "median": 10.151738300031866,
+      "minimum": 10.086586300021736,
+      "maximum": 10.22886329992616,
+      "samples": [
+        10.151738300031866,
+        10.22886329992616,
+        10.086586300021736
+      ]
+    },
+    "first_14_decode_s": {
+      "median": 0.057986300002085045,
+      "minimum": 0.05747919999703299,
+      "maximum": 0.05834120002691634,
+      "samples": [
+        0.05747919999703299,
+        0.05834120002691634,
+        0.057986300002085045
+      ]
+    },
+    "load_s": {
+      "median": 6.9680588000046555,
+      "minimum": 6.736492299998645,
+      "maximum": 7.132873399998061,
+      "samples": [
+        7.132873399998061,
+        6.736492299998645,
+        6.9680588000046555
+      ]
+    },
+    "total_rss_after_first_14_mib": {
+      "median": 190.0,
+      "minimum": 187.09375,
+      "maximum": 190.3984375,
+      "samples": [
+        190.3984375,
+        187.09375,
+        190.0
+      ]
+    },
+    "total_rss_after_warm_28_mib": {
+      "median": 190.7578125,
+      "minimum": 187.73046875,
+      "maximum": 191.21484375,
+      "samples": [
+        191.21484375,
+        187.73046875,
+        190.7578125
+      ]
+    },
+    "total_private_after_first_14_mib": {
+      "median": 158.31640625,
+      "minimum": 158.1484375,
+      "maximum": 158.64453125,
+      "samples": [
+        158.31640625,
+        158.64453125,
+        158.1484375
+      ]
+    },
+    "process_count_after_first_14": [
+      3,
+      3,
+      3
+    ],
+    "vocabulary_size": 345127,
+    "native_after_first_14_mib": {
+      "median": 8.9140625,
+      "minimum": 8.875,
+      "maximum": 8.95703125,
+      "samples": [
+        8.9140625,
+        8.875,
+        8.95703125
+      ]
+    },
+    "native_peak_mib": {
+      "median": 9.15234375,
+      "minimum": 9.10546875,
+      "maximum": 9.1640625,
+      "samples": [
+        9.1640625,
+        9.15234375,
+        9.10546875
+      ]
+    }
+  },
+  "ratios": {
+    "rss_reduction_percent": 90.67845394736842,
+    "first_encode_speedup": 3.982428628450812,
+    "warm_encode_speedup": 3.1806363867801055
+  },
+  "regression": {
+    "documents": 2084,
+    "word_occurrences": 67594,
+    "full_result_candidate_score_decision_ids_utf8_equal": true,
+    "peak_rss_mib": 58.06640625
+  },
+  "packaged_encode": {
+    "documents": 2084,
+    "final_rss_mib": 22.35546875,
+    "peak_rss_mib": 23.171875,
+    "python_dlls": 0,
+    "process_count": 1
+  },
+  "edge_cases": {
+    "raws": 86,
+    "candidates": 86,
+    "budgets": 288,
+    "full_sentence_results": 32,
+    "arbitrary_byte_roundtrip": 14,
+    "invalid_id_rejections": 15,
+    "json_boundary_controls": 14
+  },
+  "rust_library_check": true,
+  "python_in_runtime": false,
+  "weights_packed": false,
+  "model_data_bytes": 98931900,
+  "new_independent_accuracy_claim": false,
+  "closed_test_used": false,
+  "stable_python_loader_changed": false,
+  "historical_token_totals": {
+    "p78": 33173,
+    "bpe32k": 18310,
+    "fallback2304": 33970
+  },
+  "historical_classification_means": {
+    "p78": {
+      "macro_f1": 0.8074765019070895,
+      "accuracy": 0.8075,
+      "log_loss": 0.5195569879485188
+    },
+    "bpe32k": {
+      "macro_f1": 0.7908294322024393,
+      "accuracy": 0.7908333333333334,
+      "log_loss": 0.5618754097644129
+    },
+    "fallback2304": {
+      "macro_f1": 0.803318665324869,
+      "accuracy": 0.8033333333333333,
+      "log_loss": 0.5133863189442002
+    }
+  },
+  "classification_retrained_in_P81": false
+}

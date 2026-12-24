@@ -1,0 +1,86 @@
+{
+  "state": "COMPLETE",
+  "scope": "REUSED_DEV_RUNTIME_UNITS_NOT_INDEPENDENT_TEST",
+  "run": "C:/TurkTokenizer\\experiments\\p153_hard_selector\\runs\\20261127T032344254891Z",
+  "production_changed": false,
+  "a1_contract_id": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "a3_model_id": "P153:7d3a407dac2f9f2c6d0a0e361e868d1723bb91e2ca56a958c957b14126982fb3",
+  "a2_model_id": "P153:388888ed8f9524c52add1bc2717257991ddd31926c18594defab1427c4511e3c",
+  "a2_fitted": true,
+  "threshold": 0.8867598125557876,
+  "steps": 128,
+  "training_step_seconds": 9.14100000000326,
+  "elapsed_seconds": 313.84399999998277,
+  "cuda_peak_allocated_mib": 121.56689453125,
+  "cuda_peak_reserved_mib": 284.0,
+  "train": {
+    "hard": {
+      "units": 384,
+      "p21_correct": 381,
+      "p153_correct": 380
+    },
+    "ordinary": {
+      "units": 128,
+      "p21_correct": 128,
+      "p153_correct": 128
+    }
+  },
+  "counts": {
+    "units": 23119,
+    "p21_selected_correct": 21073,
+    "p21_accepted_correct": 19295,
+    "p21_accepted_mismatch": 174,
+    "p21_accepted_unknown": 3,
+    "p21_accepted": 19472,
+    "p153_selected_correct": 21057,
+    "p153_accepted_correct": 19197,
+    "p153_accepted_mismatch": 171,
+    "p153_accepted_unknown": 3,
+    "p153_accepted": 19371,
+    "known_unreachable_reference": 1203,
+    "unknown_reference": 279,
+    "incomplete_search": 0,
+    "boundary_blocked": 199,
+    "reachable_known": 21637,
+    "selection_gains": 32,
+    "selection_losses": 48,
+    "lost_old_correct_accepts": 151,
+    "gained_correct_accepts": 53,
+    "lost_correct_accepts_with_unchanged_A3_scores": 31
+  },
+  "CALIB_scope_counts": {
+    "units": 27336,
+    "in_scope": 18466,
+    "unchanged_outside_scope": 8870,
+    "score_changed": 18466,
+    "path_changed": 124
+  },
+  "DEV_scope_counts": {
+    "units": 23119,
+    "in_scope": 15696,
+    "unchanged_outside_scope": 7423,
+    "score_changed": 15696,
+    "path_changed": 103
+  },
+  "selection_net_gain": -16,
+  "correct_accept_delta": -98,
+  "mismatch_accept_delta": -3,
+  "unknown_accept_delta": 0,
+  "checks": {
+    "zero_residual_initialization": true,
+    "all_three_encoders_receive_gradients": true,
+    "checkpoint_score_parity": true,
+    "all_CALIB_DEV_cached_P21_decisions_replayed": true,
+    "document_disjoint_and_exact_context_overlap_audited": true,
+    "live_lossless_and_existing_paths": true,
+    "old_A2_rejected": true,
+    "permutation_batch_parity_local_preserved": true
+  },
+  "gradient_seen": {
+    "word_encoder": 4.353385016322136,
+    "context_encoder": 4.998712755739689,
+    "path_encoder": 29.29264461994171
+  },
+  "sealed_test_read": false,
+  "next_action": "REVIEW_RESULTS_NO_AUTOMATIC_PROMOTION_OR_RETRAINING"
+}

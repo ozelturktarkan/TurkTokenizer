@@ -1,0 +1,259 @@
+{
+  "status": "EXPERIMENT_COMPLETE",
+  "arms": {
+    "0.00": {
+      "dev": {
+        "legacy": {
+          "aligned": 4056,
+          "gold_projectable": 3973,
+          "candidate_lemma_pos": 3420,
+          "candidate_declared_features": 3376,
+          "preferred_lemma_pos": 3172,
+          "preferred_declared_features": 3039,
+          "legacy_selected": 3643,
+          "legacy_selected_lemma_correct": 3041,
+          "legacy_selected_feature_correct": 2917,
+          "A2_eligible": 3533,
+          "words": 4070,
+          "legacy_selected_lemma_wrong": 602,
+          "legacy_selected_feature_wrong": 726,
+          "preferred_lemma_pos_pct_all_words": 77.93611793611794,
+          "preferred_declared_features_pct_all_words": 74.66830466830467,
+          "unresolved_projection_words": 97,
+          "unaligned_words": 14
+        },
+        "views": {
+          "oracle_view_lemma_pos": 3676,
+          "oracle_view_features": 3597,
+          "predicted_view_lemma_pos": 3239,
+          "predicted_view_features": 3093,
+          "words": 4070
+        },
+        "objective_blocks_verified": 368,
+        "BPE_roundtrips": 293,
+        "strength": 0.0,
+        "artifact_sha256": {
+          "native-words.jsonl.gz": "f55a8a9ffaab5cfb203d9fdf3ff7f3ac5bb84dc8c3400a113f581a949cd8d6a8",
+          "outputs.jsonl.gz": "fc09c4c56686d217eb1d7ace8ea9f2bf6d9b3729df92b30d74b30dd6170280dc",
+          "view-words.jsonl.gz": "0f24bd326aafd028e2b6105cfbec4162ebb1fec8b3a7714dbfef3b78906f7425"
+        }
+      },
+      "calib": {
+        "legacy": {
+          "aligned": 2261,
+          "gold_projectable": 2228,
+          "candidate_lemma_pos": 1954,
+          "candidate_declared_features": 1935,
+          "preferred_lemma_pos": 1739,
+          "preferred_declared_features": 1671,
+          "legacy_selected": 2001,
+          "legacy_selected_lemma_correct": 1624,
+          "legacy_selected_feature_correct": 1556,
+          "A2_eligible": 1935,
+          "words": 2266,
+          "legacy_selected_lemma_wrong": 377,
+          "legacy_selected_feature_wrong": 445,
+          "preferred_lemma_pos_pct_all_words": 76.7431597528685,
+          "preferred_declared_features_pct_all_words": 73.74227714033539,
+          "unresolved_projection_words": 38,
+          "unaligned_words": 5
+        },
+        "views": {
+          "oracle_view_lemma_pos": 2123,
+          "oracle_view_features": 2059,
+          "predicted_view_lemma_pos": 1809,
+          "predicted_view_features": 1698,
+          "words": 2266
+        },
+        "objective_blocks_verified": 539,
+        "BPE_roundtrips": 382,
+        "strength": 0.0,
+        "artifact_sha256": {
+          "native-words.jsonl.gz": "374649779cc80f5ce4d532cb902a08a58bb78825f498c954ad3a1a1054c048a6",
+          "outputs.jsonl.gz": "02c71a7a240b6d4b017ba24a38bd166dc0635f36543797605af1d01005086b05",
+          "view-words.jsonl.gz": "4abf6e1506f38f60834e0f7eb375b1bc9463dd7052fa5783b6705cdfa094a234"
+        }
+      }
+    },
+    "0.25": {
+      "dev": {
+        "legacy": {
+          "aligned": 4056,
+          "gold_projectable": 3973,
+          "candidate_lemma_pos": 3420,
+          "candidate_declared_features": 3376,
+          "preferred_lemma_pos": 3170,
+          "preferred_declared_features": 3037,
+          "legacy_selected": 3644,
+          "legacy_selected_lemma_correct": 3039,
+          "legacy_selected_feature_correct": 2915,
+          "A2_eligible": 3511,
+          "words": 4070,
+          "legacy_selected_lemma_wrong": 605,
+          "legacy_selected_feature_wrong": 729,
+          "preferred_lemma_pos_pct_all_words": 77.88697788697789,
+          "preferred_declared_features_pct_all_words": 74.61916461916462,
+          "unresolved_projection_words": 97,
+          "unaligned_words": 14
+        },
+        "views": {
+          "oracle_view_lemma_pos": 3676,
+          "oracle_view_features": 3597,
+          "predicted_view_lemma_pos": 3237,
+          "predicted_view_features": 3092,
+          "words": 4070
+        },
+        "objective_blocks_verified": 368,
+        "BPE_roundtrips": 293,
+        "strength": 0.25,
+        "artifact_sha256": {
+          "native-words.jsonl.gz": "9f520fa1b4c8fc243c97c8fd776ff44335bce372009410213431116328264435",
+          "outputs.jsonl.gz": "46bd9ff24f2491d19a5e6c973b8e0b1eb1634a621607bdb7ffc911e712c3e62c",
+          "view-words.jsonl.gz": "b214a5fb2d380e86ab401fa2a991f6f2809683f8b30418cf89ca35180b525ab3"
+        },
+        "paired": {
+          "legacy_lemma_pos": {
+            "fixed": 0,
+            "regressed": 2
+          },
+          "legacy_features": {
+            "fixed": 0,
+            "regressed": 2
+          },
+          "projected_lemma_pos": {
+            "fixed": 0,
+            "regressed": 2
+          },
+          "projected_features": {
+            "fixed": 0,
+            "regressed": 1
+          }
+        },
+        "changed_native_analysis_ids": 5
+      }
+    },
+    "0.50": {
+      "dev": {
+        "legacy": {
+          "aligned": 4056,
+          "gold_projectable": 3973,
+          "candidate_lemma_pos": 3420,
+          "candidate_declared_features": 3376,
+          "preferred_lemma_pos": 3166,
+          "preferred_declared_features": 3035,
+          "legacy_selected": 3644,
+          "legacy_selected_lemma_correct": 3038,
+          "legacy_selected_feature_correct": 2914,
+          "A2_eligible": 3485,
+          "words": 4070,
+          "legacy_selected_lemma_wrong": 606,
+          "legacy_selected_feature_wrong": 730,
+          "preferred_lemma_pos_pct_all_words": 77.78869778869779,
+          "preferred_declared_features_pct_all_words": 74.57002457002457,
+          "unresolved_projection_words": 97,
+          "unaligned_words": 14
+        },
+        "views": {
+          "oracle_view_lemma_pos": 3676,
+          "oracle_view_features": 3597,
+          "predicted_view_lemma_pos": 3238,
+          "predicted_view_features": 3096,
+          "words": 4070
+        },
+        "objective_blocks_verified": 368,
+        "BPE_roundtrips": 293,
+        "strength": 0.5,
+        "artifact_sha256": {
+          "native-words.jsonl.gz": "0e830d881d69508c8bf3ed8c9419e51f88966aa712877c7ce1a3bae09f808ffc",
+          "outputs.jsonl.gz": "328506d18256683efe330d7854fcc078d9bd2aa5504f0f17b63a5ffa07e1b4ef",
+          "view-words.jsonl.gz": "8801c0a1bdf303b3988cd56195ad95485ede3a366b189cfe63e77a8f8eeb5d77"
+        },
+        "paired": {
+          "legacy_lemma_pos": {
+            "fixed": 0,
+            "regressed": 6
+          },
+          "legacy_features": {
+            "fixed": 0,
+            "regressed": 4
+          },
+          "projected_lemma_pos": {
+            "fixed": 5,
+            "regressed": 6
+          },
+          "projected_features": {
+            "fixed": 5,
+            "regressed": 2
+          }
+        },
+        "changed_native_analysis_ids": 20
+      }
+    },
+    "1.00": {
+      "dev": {
+        "legacy": {
+          "aligned": 4056,
+          "gold_projectable": 3973,
+          "candidate_lemma_pos": 3420,
+          "candidate_declared_features": 3376,
+          "preferred_lemma_pos": 3171,
+          "preferred_declared_features": 3041,
+          "legacy_selected": 3639,
+          "legacy_selected_lemma_correct": 3032,
+          "legacy_selected_feature_correct": 2909,
+          "A2_eligible": 3449,
+          "words": 4070,
+          "legacy_selected_lemma_wrong": 607,
+          "legacy_selected_feature_wrong": 730,
+          "preferred_lemma_pos_pct_all_words": 77.91154791154791,
+          "preferred_declared_features_pct_all_words": 74.71744471744472,
+          "unresolved_projection_words": 97,
+          "unaligned_words": 14
+        },
+        "views": {
+          "oracle_view_lemma_pos": 3676,
+          "oracle_view_features": 3597,
+          "predicted_view_lemma_pos": 3246,
+          "predicted_view_features": 3106,
+          "words": 4070
+        },
+        "objective_blocks_verified": 368,
+        "BPE_roundtrips": 293,
+        "strength": 1.0,
+        "artifact_sha256": {
+          "native-words.jsonl.gz": "d99c630cc50c8dc8dffced5ce58706aac47d0186392cd1022cc1b96f5897d4ea",
+          "outputs.jsonl.gz": "ec48955733dbd3e2ffa4774307efe5152ee0de48399e521326a2979340fa82a8",
+          "view-words.jsonl.gz": "d788ad4b88af81738cbaaec3884e6811dc262ead9385b780ba056b636de30a7d"
+        },
+        "paired": {
+          "legacy_lemma_pos": {
+            "fixed": 5,
+            "regressed": 6
+          },
+          "legacy_features": {
+            "fixed": 6,
+            "regressed": 4
+          },
+          "projected_lemma_pos": {
+            "fixed": 14,
+            "regressed": 7
+          },
+          "projected_features": {
+            "fixed": 15,
+            "regressed": 2
+          }
+        },
+        "changed_native_analysis_ids": 40
+      }
+    }
+  },
+  "selected_strength": 0.0,
+  "historical_E05_nonregression": false,
+  "default_promoted": false,
+  "selected_on": "DEV_ONLY",
+  "TEST_opened": false,
+  "new_morphological_paths": false,
+  "BPE_IDs_preserved": 224309,
+  "historical_freeze_verified": true,
+  "seconds": 981.0
+}

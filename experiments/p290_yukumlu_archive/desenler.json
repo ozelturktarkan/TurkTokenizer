@@ -1,0 +1,185 @@
+[
+  {
+    "id": "D70",
+    "title": "İki “yükümlüye”",
+    "layer": "Kök ve yönelme",
+    "phases": [
+      21,
+      243,
+      244,
+      250,
+      251
+    ],
+    "positions": [
+      "tr-wikipedia-000.conllu.xz/3241947@59",
+      "tr-wikipedia-000.conllu.xz/3241947@132"
+    ],
+    "question": "Aynı cümlede iki “yükümlüye” neden farklı çıktı verdi?",
+    "observation": "“Yükümlüye verildiğinde” ilk geçiş. P243 ve P244 dizilerinde [72520, 223656, 223488] var. “Vergi,yükümlüye tebliğ” ikinci geçiş. Virgül sınırı açılınca aynı üç ID burada da yayımlandı.",
+    "limit": "Kaynak iki konumda da yükümlü/NOUN ve yönelme veriyor. P244’ün tekil aday kaydı yalnız ikinci konum için var. İlk konumun fiziksel ID’leri tam cümleden ayrıldı.",
+    "transfer": "Görünen yükümlü gövdesini, yönelme ekini ve başlangıç kökünü ayrı say. ZERO_NOUN adlaşması görünür bir parça veya ek ID’si eklemiyor."
+  },
+  {
+    "id": "D71",
+    "title": "Yükümden üç ayrı yol",
+    "layer": "TRAIN",
+    "phases": [
+      12,
+      15,
+      21,
+      259
+    ],
+    "positions": [
+      "3.15.13/16",
+      "3.40.5/2",
+      "3.201.14/12",
+      "3.218.90/8",
+      "3.257.27/11"
+    ],
+    "question": "“Yükümlü”den sonra yol nerede ayrılıyor?",
+    "observation": "Beş eğitim kaydının dördünde WITH sonrasında A_NESS ile yükümlülük adı oluşuyor. “Yükümlüsünüz”de sıfat yüklem oluyor ve ikinci çoğul kişi işaretleniyor. “Yükümlüye”deki adlaşma üçüncü bir yol.",
+    "limit": "Beş tam yol sıklık tablosunda yer alıyor. Dört örneğin rakipleri de kayıtlı. “Yükümlüsünüz” için bu üstveride satır yok. Bu eksiklikten aday sayısı veya kabul sonucu çıkarmadık.",
+    "transfer": "Ortak başlangıç yüküm/NOUN + WITH → ADJ. Sonraki ek için adlaşma, ad türetimi ve yüklem yollarını ayrı tut."
+  },
+  {
+    "id": "D72",
+    "title": "İç eğitimde görülmeyen iki biçim",
+    "layer": "A3",
+    "phases": [
+      21,
+      259
+    ],
+    "positions": [
+      "3.40.5/2",
+      "3.257.27/11",
+      "1.2.793/0",
+      "3.81.9/35",
+      "3.90.21/4",
+      "3.166.42/16"
+    ],
+    "question": "Kök görüldüğünde daha önce görülmemiş tam biçim seçilebildi mi?",
+    "observation": "İç eğitimde yüküm/NOUN üç kez kayıtlı. “Yükümlülüğün” deseninin dört başka kökte tanığı var. “Yükümlülüklerimizi” için tam desenin sayımı sıfır. İki aday grubunda da A3 kaynakla eşleşen yolu seçti.",
+    "limit": "P259 eski iç değerlendirmeye dayanıyor. A2 ölçülmedi. Yeni kök keşfi sınanmadı. Dört karşılaştırma kaydı eğitim tablosundaki yolları gösteriyor.",
+    "transfer": "Bir biçimi değerlendirirken yazılışın, kök ile türün, tam ek dizisinin ve kökle birlikte tam yolun görülüp görülmediğini ayır."
+  },
+  {
+    "id": "D73",
+    "title": "Adlaşma ve yönelme",
+    "layer": "Desen aktarımı",
+    "phases": [
+      21,
+      244
+    ],
+    "positions": [
+      "tr-wikipedia-000.conllu.xz/3241947@59",
+      "tr-wikipedia-000.conllu.xz/3241947@132",
+      "2.1.886/6",
+      "3.39.25/5",
+      "3.69.35/5",
+      "3.73.43/3",
+      "3.339.6/33",
+      "3.365.7/37"
+    ],
+    "question": "“Yükümlüye” ile aynı yolu hangi ad kökleri destekliyor?",
+    "observation": "Güvenlikliye, mahalleliye, engelliye, gizliye ve pahalıya aynı NOUN → WITH → ZERO_NOUN → CASE_DAT dizisini taşıyor. “Onluya” sayıyla başlıyor ve fazladan adlaşma içeriyor.",
+    "limit": "Tam yol benzerliği kişi anlamını garanti etmiyor. “Gizliden gizliye” ve “pahalıya mal olmak” aynı yolu farklı görevlerde kullanıyor.",
+    "transfer": "Fiilin beklediği yönelme tümlecine, söz öbeğine ve cümledeki gönderime bak. Sayıyla başlayan yolu beş ad köküne ekleme."
+  },
+  {
+    "id": "D74",
+    "title": "Dış etiketler ve “benim yüküm”",
+    "layer": "Kaynak",
+    "phases": [
+      21,
+      240,
+      244
+    ],
+    "positions": [
+      "ess_1839@81",
+      "bio_1862@63",
+      "news_5@11",
+      "IMST/TRAIN/imst:00105133_146/1",
+      "3.351.30/12"
+    ],
+    "question": "Yazılışta “yüküm” geçmesi aile üyeliğini kanıtlar mı?",
+    "observation": "IMST’de “Benim yüküm bana yetiyor” örneği yük/NOUN ve birinci tekil iyelik taşıyor. BOUN üç ayrı cümlede yükümlülük/NOUN etiketinin yanında yükümlüden türemeyi işaretliyor.",
+    "limit": "BOUN’da “yükümlülükleri” için iyelik ve belirtme birlikte kayıtlı. Yüzeyle hizalama ayrıca incelenmeli. Bu dış etiketler model kararı olarak sayılmadı.",
+    "transfer": "Kaynağın kök alanı ile türetim bilgisini ayrı oku. Yalnız ortak harflere dayanarak aileye katma."
+  },
+  {
+    "id": "D75",
+    "title": "Köklü, yükümlü ve yükümlüsünüz",
+    "layer": "Sözlük",
+    "phases": [
+      12,
+      15,
+      21,
+      259
+    ],
+    "positions": [
+      "3.97.36/30",
+      "3.97.38/16",
+      "3.97.52/10",
+      "3.105.11/2",
+      "3.118.20/1",
+      "3.248.72/34",
+      "3.248.74/23",
+      "3.218.90/8",
+      "1.2.521/9",
+      "1.2.708/2",
+      "1.10.69/2",
+      "2.1.22/3",
+      "3.17.45/26",
+      "3.91.59/8",
+      "3.105.33/5"
+    ],
+    "question": "Sıfat üreten WITH yolu farklı köklerde nasıl kullanılmış?",
+    "observation": "D35’teki beş “köklü” örneği bir P12 şablonuyla kök/NOUN + WITH yoluna geçirilmiş. “Yükümlüsünüz”de ise yüküm + WITH kaynak etiketinde zaten var. Aynı yüklem ve kişi dizisi başka altı kökte yedi kez kayıtlı.",
+    "limit": "İki “yükümlü” DEV örneği aynı belgeden. Diğer köklerdeki yedi tanık altı ayrı yazılışa karşılık geliyor.",
+    "transfer": "Üretken çözüm ile tek sözlük maddesini ayrı tut. Mevcut etiketin hangi başlangıcı kullandığını kontrol etmeden yeni düzeltme sayma."
+  },
+  {
+    "id": "D76",
+    "title": "Seçim ve yayımlama",
+    "layer": "DEV",
+    "phases": [
+      21,
+      185,
+      248,
+      249,
+      250,
+      251,
+      252,
+      253,
+      254,
+      255
+    ],
+    "positions": [
+      "3.248.72/34",
+      "3.248.74/23",
+      "3.351.30/12"
+    ],
+    "question": "Doğru adayın seçilmesi çıktı için yeterli mi?",
+    "observation": "Üç DEV konumunda P21 doğru tam yolu seçti. Üçünü de reddetti. P185 ve P248–P255 karşılaştırmalarındaki kayıtlı kararlarda bir “yükümlü” kabul edildi. İki sözcük BPE kaldı.",
+    "limit": "İki “yükümlü” aynı belgedeki benzer ifadelerde geçiyor. Sürümler aynı geliştirme kayıtlarını kullanıyor. P250 bir karşılaştırma koşusu.",
+    "transfer": "Sıralamadaki yol, A2 kabulü ve yayımlanan ID dizisi ayrı kayıtlardır. Birbirine yakın bağlamları bağımsız belge diye sayma."
+  },
+  {
+    "id": "D77",
+    "title": "Sorumluluğun ve yükümlülüğün",
+    "layer": "Temsil",
+    "phases": [
+      21,
+      259,
+      260
+    ],
+    "positions": [
+      "3.257.27/5",
+      "3.257.27/11"
+    ],
+    "question": "Aynı cümledeki iki tamlayan aynı kök sınırını mı kullanıyor?",
+    "observation": "“Yükümlülüğün” için iki adaydan tamlayan yolu seçildi. “Sorumluluğun” için seçilen sorumluluk/NOUN + CASE_GEN. Kaynak sorumlu/NOUN + N_NESS_PLACE + CASE_GEN istiyor.",
+    "limit": "P260’ta kayıtlı altı “sorumluluğun” adayında kaynak yolu bulunmuyor. Tamlayan eki iki yorumda da var. Farkı seçici hatası saymadık.",
+    "transfer": "Aynı görevdeki sözcüklerin görünür gövdesini ve kök başlangıcını karşılaştır. Sözlükte hazır gövde bulunduğunda türetilmiş karşılığın temsil edilip edilmediğini ayrıca incele."
+  }
+]

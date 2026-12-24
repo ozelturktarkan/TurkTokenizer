@@ -1,0 +1,919 @@
+{
+  "phase": "P441",
+  "totals": {
+    "all": 18376,
+    "live": 3532,
+    "present": 3404,
+    "person_owners": 121,
+    "competition": 23,
+    "focus": 23,
+    "gap": 117,
+    "outside": 11
+  },
+  "train": {
+    "base": {
+      "kept": 2779,
+      "loss": 0,
+      "held": 0,
+      "changed": 0,
+      "deferred": 0,
+      "changed_outside": 0,
+      "unscored_changes": 0,
+      "multiple": 2605,
+      "single": 927,
+      "single_source": 713,
+      "single_other": 172,
+      "eleven": 11,
+      "pilot": 22,
+      "focus_kept": 5,
+      "focus_held": 0,
+      "focus_deferred": 0,
+      "focus_rivals": 56,
+      "focus_single_other": 5,
+      "focus_single_source": 0,
+      "focus_owner": 0
+    },
+    "agreement": {
+      "kept": 2779,
+      "loss": 0,
+      "held": 31,
+      "changed": 11,
+      "deferred": 0,
+      "changed_outside": 0,
+      "unscored_changes": 1,
+      "multiple": 2597,
+      "single": 935,
+      "single_source": 717,
+      "single_other": 176,
+      "eleven": 11,
+      "pilot": 22,
+      "focus_kept": 5,
+      "focus_held": 31,
+      "focus_deferred": 0,
+      "focus_rivals": 25,
+      "focus_single_other": 9,
+      "focus_single_source": 4,
+      "focus_owner": 11
+    },
+    "form": {
+      "kept": 2779,
+      "loss": 0,
+      "held": 50,
+      "changed": 20,
+      "deferred": 9,
+      "changed_outside": 0,
+      "unscored_changes": 1,
+      "multiple": 2593,
+      "single": 930,
+      "single_source": 717,
+      "single_other": 171,
+      "eleven": 11,
+      "pilot": 22,
+      "focus_kept": 5,
+      "focus_held": 50,
+      "focus_deferred": 9,
+      "focus_rivals": 6,
+      "focus_single_other": 4,
+      "focus_single_source": 4,
+      "focus_owner": 11
+    },
+    "cautious": {
+      "kept": 2779,
+      "loss": 0,
+      "held": 56,
+      "changed": 23,
+      "deferred": 12,
+      "changed_outside": 0,
+      "unscored_changes": 1,
+      "multiple": 2590,
+      "single": 930,
+      "single_source": 717,
+      "single_other": 171,
+      "eleven": 11,
+      "pilot": 22,
+      "focus_kept": 5,
+      "focus_held": 56,
+      "focus_deferred": 12,
+      "focus_rivals": 0,
+      "focus_single_other": 4,
+      "focus_single_source": 4,
+      "focus_owner": 11
+    }
+  },
+  "design": {
+    "base": {
+      "positive": 43,
+      "positive_deferred": 0,
+      "positive_single": 32,
+      "changes_outside": 0,
+      "risk": 9,
+      "risk_pairs": 12,
+      "deferred": 0
+    },
+    "agreement": {
+      "positive": 43,
+      "positive_deferred": 0,
+      "positive_single": 33,
+      "changes_outside": 1,
+      "risk": 9,
+      "risk_pairs": 12,
+      "deferred": 0
+    },
+    "form": {
+      "positive": 43,
+      "positive_deferred": 0,
+      "positive_single": 33,
+      "changes_outside": 1,
+      "risk": 3,
+      "risk_pairs": 6,
+      "deferred": 6
+    },
+    "cautious": {
+      "positive": 43,
+      "positive_deferred": 0,
+      "positive_single": 33,
+      "changes_outside": 1,
+      "risk": 0,
+      "risk_pairs": 0,
+      "deferred": 9
+    }
+  },
+  "checks": [
+    "1_SING NOUN",
+    "1_SING PROPN",
+    "1_SING kanıt yok",
+    "2_SING NOUN",
+    "2_SING PROPN",
+    "2_SING kanıt yok",
+    "1_PLUR NOUN",
+    "1_PLUR PROPN",
+    "1_PLUR kanıt yok",
+    "2_PLUR NOUN",
+    "2_PLUR PROPN",
+    "2_PLUR kanıt yok",
+    "özel ilgi tanığı",
+    "tanıksız aynı kök",
+    "farklı kök",
+    "dış hâl",
+    "zamir yok",
+    "üçüncü kişi zamiri",
+    "zamirde ilgi yok",
+    "çelişkili kişi",
+    "eksik arama",
+    "destekli bağ",
+    "kapalı bağ",
+    "ertelenmiş bağ",
+    "özel ad rakibi",
+    "çoklu kişi çiftini koru",
+    "sıra bağımsızlığı",
+    "olası ad okumasını erteleme maliyeti"
+  ],
+  "addresses": [
+    {
+      "addresses": [
+        "1.1.134/0",
+        "1.1.134/1"
+      ],
+      "raw": [
+        "Senin",
+        "kendisini"
+      ],
+      "reason": "ambiguous",
+      "sizes": {
+        "base": 2,
+        "agreement": 2,
+        "form": 2,
+        "cautious": 0
+      },
+      "retained": {
+        "base": false,
+        "agreement": false,
+        "form": false,
+        "cautious": false
+      }
+    },
+    {
+      "addresses": [
+        "1.1.270/8",
+        "1.1.270/10"
+      ],
+      "raw": [
+        "senin",
+        "yanlışlarını"
+      ],
+      "reason": "aligned",
+      "sizes": {
+        "base": 14,
+        "agreement": 2,
+        "form": 2,
+        "cautious": 2
+      },
+      "retained": {
+        "base": false,
+        "agreement": false,
+        "form": false,
+        "cautious": false
+      }
+    },
+    {
+      "addresses": [
+        "1.1.340/0",
+        "1.1.340/4"
+      ],
+      "raw": [
+        "Senin",
+        "beni"
+      ],
+      "reason": "ambiguous",
+      "sizes": {
+        "base": 2,
+        "agreement": 2,
+        "form": 2,
+        "cautious": 0
+      },
+      "retained": {
+        "base": false,
+        "agreement": false,
+        "form": false,
+        "cautious": false
+      }
+    },
+    {
+      "addresses": [
+        "1.5.339/3",
+        "1.5.339/7"
+      ],
+      "raw": [
+        "bizim",
+        "kuyruğunu"
+      ],
+      "reason": "special",
+      "sizes": {
+        "base": 1,
+        "agreement": 1,
+        "form": 0,
+        "cautious": 0
+      },
+      "retained": {
+        "base": false,
+        "agreement": false,
+        "form": false,
+        "cautious": false
+      }
+    },
+    {
+      "addresses": [
+        "1.5.476/5",
+        "1.5.476/7"
+      ],
+      "raw": [
+        "benim",
+        "boyu"
+      ],
+      "reason": "special",
+      "sizes": {
+        "base": 1,
+        "agreement": 1,
+        "form": 0,
+        "cautious": 0
+      },
+      "retained": {
+        "base": false,
+        "agreement": false,
+        "form": false,
+        "cautious": false
+      }
+    },
+    {
+      "addresses": [
+        "1.5.661/1",
+        "1.5.661/2"
+      ],
+      "raw": [
+        "benim",
+        "atımı"
+      ],
+      "reason": "aligned",
+      "sizes": {
+        "base": 2,
+        "agreement": 1,
+        "form": 1,
+        "cautious": 1
+      },
+      "retained": {
+        "base": false,
+        "agreement": false,
+        "form": false,
+        "cautious": false
+      }
+    },
+    {
+      "addresses": [
+        "1.6.94/10",
+        "1.6.94/11"
+      ],
+      "raw": [
+        "benim",
+        "elimi"
+      ],
+      "reason": "aligned",
+      "sizes": {
+        "base": 2,
+        "agreement": 1,
+        "form": 1,
+        "cautious": 1
+      },
+      "retained": {
+        "base": true,
+        "agreement": true,
+        "form": true,
+        "cautious": true
+      }
+    },
+    {
+      "addresses": [
+        "1.6.607/8",
+        "1.6.607/10"
+      ],
+      "raw": [
+        "benim",
+        "fırsatları"
+      ],
+      "reason": "special",
+      "sizes": {
+        "base": 3,
+        "agreement": 3,
+        "form": 0,
+        "cautious": 0
+      },
+      "retained": {
+        "base": false,
+        "agreement": false,
+        "form": false,
+        "cautious": false
+      }
+    },
+    {
+      "addresses": [
+        "1.9.348/9",
+        "1.9.348/10"
+      ],
+      "raw": [
+        "bizim",
+        "köyü"
+      ],
+      "reason": "special",
+      "sizes": {
+        "base": 1,
+        "agreement": 1,
+        "form": 0,
+        "cautious": 0
+      },
+      "retained": {
+        "base": false,
+        "agreement": false,
+        "form": false,
+        "cautious": false
+      }
+    },
+    {
+      "addresses": [
+        "3.28.110/6",
+        "3.28.110/7"
+      ],
+      "raw": [
+        "benim",
+        "adımı"
+      ],
+      "reason": "aligned",
+      "sizes": {
+        "base": 2,
+        "agreement": 1,
+        "form": 1,
+        "cautious": 1
+      },
+      "retained": {
+        "base": false,
+        "agreement": false,
+        "form": false,
+        "cautious": false
+      }
+    },
+    {
+      "addresses": [
+        "3.50.74/0",
+        "3.50.74/2"
+      ],
+      "raw": [
+        "Senin",
+        "talimatına"
+      ],
+      "reason": "aligned",
+      "sizes": {
+        "base": 3,
+        "agreement": 1,
+        "form": 1,
+        "cautious": 1
+      },
+      "retained": {
+        "base": false,
+        "agreement": false,
+        "form": false,
+        "cautious": false
+      }
+    },
+    {
+      "addresses": [
+        "3.92.46/0",
+        "3.92.46/2"
+      ],
+      "raw": [
+        "Benim",
+        "Büyükelçisi"
+      ],
+      "reason": "special",
+      "sizes": {
+        "base": 1,
+        "agreement": 1,
+        "form": 0,
+        "cautious": 0
+      },
+      "retained": {
+        "base": false,
+        "agreement": false,
+        "form": false,
+        "cautious": false
+      }
+    },
+    {
+      "addresses": [
+        "3.110.15/11",
+        "3.110.15/12"
+      ],
+      "raw": [
+        "senin",
+        "ismini"
+      ],
+      "reason": "aligned",
+      "sizes": {
+        "base": 3,
+        "agreement": 1,
+        "form": 1,
+        "cautious": 1
+      },
+      "retained": {
+        "base": true,
+        "agreement": true,
+        "form": true,
+        "cautious": true
+      }
+    },
+    {
+      "addresses": [
+        "3.110.41/4",
+        "3.110.41/5"
+      ],
+      "raw": [
+        "senin",
+        "kendi"
+      ],
+      "reason": "ambiguous",
+      "sizes": {
+        "base": 2,
+        "agreement": 2,
+        "form": 2,
+        "cautious": 0
+      },
+      "retained": {
+        "base": false,
+        "agreement": false,
+        "form": false,
+        "cautious": false
+      }
+    },
+    {
+      "addresses": [
+        "3.131.47/11",
+        "3.131.47/12"
+      ],
+      "raw": [
+        "senin",
+        "neyine"
+      ],
+      "reason": "aligned",
+      "sizes": {
+        "base": 6,
+        "agreement": 4,
+        "form": 4,
+        "cautious": 4
+      },
+      "retained": {
+        "base": null,
+        "agreement": null,
+        "form": null,
+        "cautious": null
+      }
+    },
+    {
+      "addresses": [
+        "3.138.43/5",
+        "3.138.43/7"
+      ],
+      "raw": [
+        "senin",
+        "filminden"
+      ],
+      "reason": "aligned",
+      "sizes": {
+        "base": 3,
+        "agreement": 1,
+        "form": 1,
+        "cautious": 1
+      },
+      "retained": {
+        "base": false,
+        "agreement": false,
+        "form": false,
+        "cautious": false
+      }
+    },
+    {
+      "addresses": [
+        "3.138.89/4",
+        "3.138.89/5"
+      ],
+      "raw": [
+        "senin",
+        "ışığını"
+      ],
+      "reason": "aligned",
+      "sizes": {
+        "base": 3,
+        "agreement": 1,
+        "form": 1,
+        "cautious": 1
+      },
+      "retained": {
+        "base": true,
+        "agreement": true,
+        "form": true,
+        "cautious": true
+      }
+    },
+    {
+      "addresses": [
+        "3.198.99/5",
+        "3.198.99/6"
+      ],
+      "raw": [
+        "senin",
+        "başına"
+      ],
+      "reason": "aligned",
+      "sizes": {
+        "base": 3,
+        "agreement": 1,
+        "form": 1,
+        "cautious": 1
+      },
+      "retained": {
+        "base": true,
+        "agreement": true,
+        "form": true,
+        "cautious": true
+      }
+    },
+    {
+      "addresses": [
+        "3.218.31/0",
+        "3.218.31/1"
+      ],
+      "raw": [
+        "Benim",
+        "diğerlerinden"
+      ],
+      "reason": "special",
+      "sizes": {
+        "base": 3,
+        "agreement": 3,
+        "form": 0,
+        "cautious": 0
+      },
+      "retained": {
+        "base": false,
+        "agreement": false,
+        "form": false,
+        "cautious": false
+      }
+    },
+    {
+      "addresses": [
+        "3.307.104/3",
+        "3.307.104/4"
+      ],
+      "raw": [
+        "benim",
+        "çocukları"
+      ],
+      "reason": "special",
+      "sizes": {
+        "base": 6,
+        "agreement": 6,
+        "form": 0,
+        "cautious": 0
+      },
+      "retained": {
+        "base": false,
+        "agreement": false,
+        "form": false,
+        "cautious": false
+      }
+    },
+    {
+      "addresses": [
+        "3.308.6/1",
+        "3.308.6/3"
+      ],
+      "raw": [
+        "benim",
+        "şekeri"
+      ],
+      "reason": "special",
+      "sizes": {
+        "base": 2,
+        "agreement": 2,
+        "form": 0,
+        "cautious": 0
+      },
+      "retained": {
+        "base": false,
+        "agreement": false,
+        "form": false,
+        "cautious": false
+      }
+    },
+    {
+      "addresses": [
+        "3.315.1/13",
+        "3.315.1/14"
+      ],
+      "raw": [
+        "benim",
+        "yanıtı"
+      ],
+      "reason": "special",
+      "sizes": {
+        "base": 1,
+        "agreement": 1,
+        "form": 0,
+        "cautious": 0
+      },
+      "retained": {
+        "base": false,
+        "agreement": false,
+        "form": false,
+        "cautious": false
+      }
+    },
+    {
+      "addresses": [
+        "3.357.12/23",
+        "3.357.12/24"
+      ],
+      "raw": [
+        "senin",
+        "yaşında"
+      ],
+      "reason": "aligned",
+      "sizes": {
+        "base": 6,
+        "agreement": 2,
+        "form": 2,
+        "cautious": 2
+      },
+      "retained": {
+        "base": true,
+        "agreement": true,
+        "form": true,
+        "cautious": true
+      }
+    }
+  ],
+  "risks": [
+    {
+      "case": "G02",
+      "text": "Benim suç duyurusu.",
+      "slot": [
+        0,
+        2
+      ],
+      "positive": false,
+      "focus": true,
+      "scores": {
+        "base": true,
+        "agreement": true,
+        "form": false,
+        "cautious": false
+      },
+      "sizes": {
+        "base": 1,
+        "agreement": 1,
+        "form": 0,
+        "cautious": 0
+      },
+      "reason": "special"
+    },
+    {
+      "case": "G07",
+      "text": "Senin suç duyurusu.",
+      "slot": [
+        0,
+        2
+      ],
+      "positive": false,
+      "focus": true,
+      "scores": {
+        "base": true,
+        "agreement": true,
+        "form": true,
+        "cautious": false
+      },
+      "sizes": {
+        "base": 2,
+        "agreement": 2,
+        "form": 2,
+        "cautious": 0
+      },
+      "reason": "ambiguous"
+    },
+    {
+      "case": "G17",
+      "text": "Bizim suç duyurusu.",
+      "slot": [
+        0,
+        2
+      ],
+      "positive": false,
+      "focus": true,
+      "scores": {
+        "base": true,
+        "agreement": true,
+        "form": false,
+        "cautious": false
+      },
+      "sizes": {
+        "base": 1,
+        "agreement": 1,
+        "form": 0,
+        "cautious": 0
+      },
+      "reason": "special"
+    },
+    {
+      "case": "T03",
+      "text": "Benim Zina'sı",
+      "slot": [
+        0,
+        1
+      ],
+      "positive": false,
+      "focus": true,
+      "scores": {
+        "base": true,
+        "agreement": true,
+        "form": false,
+        "cautious": false
+      },
+      "sizes": {
+        "base": 1,
+        "agreement": 1,
+        "form": 0,
+        "cautious": 0
+      },
+      "reason": "special"
+    },
+    {
+      "case": "T08",
+      "text": "Senin Zina'sı",
+      "slot": [
+        0,
+        1
+      ],
+      "positive": false,
+      "focus": true,
+      "scores": {
+        "base": true,
+        "agreement": true,
+        "form": true,
+        "cautious": false
+      },
+      "sizes": {
+        "base": 2,
+        "agreement": 2,
+        "form": 2,
+        "cautious": 0
+      },
+      "reason": "ambiguous"
+    },
+    {
+      "case": "T18",
+      "text": "Bizim Zina'sı",
+      "slot": [
+        0,
+        1
+      ],
+      "positive": false,
+      "focus": true,
+      "scores": {
+        "base": true,
+        "agreement": true,
+        "form": false,
+        "cautious": false
+      },
+      "sizes": {
+        "base": 1,
+        "agreement": 1,
+        "form": 0,
+        "cautious": 0
+      },
+      "reason": "special"
+    },
+    {
+      "case": "T28",
+      "text": "Benim Nadya'sı",
+      "slot": [
+        0,
+        1
+      ],
+      "positive": false,
+      "focus": true,
+      "scores": {
+        "base": true,
+        "agreement": true,
+        "form": false,
+        "cautious": false
+      },
+      "sizes": {
+        "base": 1,
+        "agreement": 1,
+        "form": 0,
+        "cautious": 0
+      },
+      "reason": "special"
+    },
+    {
+      "case": "T33",
+      "text": "Senin Nadya'sı",
+      "slot": [
+        0,
+        1
+      ],
+      "positive": false,
+      "focus": true,
+      "scores": {
+        "base": true,
+        "agreement": true,
+        "form": true,
+        "cautious": false
+      },
+      "sizes": {
+        "base": 2,
+        "agreement": 2,
+        "form": 2,
+        "cautious": 0
+      },
+      "reason": "ambiguous"
+    },
+    {
+      "case": "T43",
+      "text": "Bizim Nadya'sı",
+      "slot": [
+        0,
+        1
+      ],
+      "positive": false,
+      "focus": true,
+      "scores": {
+        "base": true,
+        "agreement": true,
+        "form": false,
+        "cautious": false
+      },
+      "sizes": {
+        "base": 1,
+        "agreement": 1,
+        "form": 0,
+        "cautious": 0
+      },
+      "reason": "special"
+    }
+  ],
+  "prior_group_count": 23,
+  "training_applied": false,
+  "calibration_applied": false,
+  "applied": false,
+  "sealed_test_used": false,
+  "production_changed": false,
+  "independent_evaluation": false,
+  "agent_draft": true
+}

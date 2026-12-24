@@ -1,0 +1,439 @@
+{
+  "phase": "P517",
+  "source_run": "20261221T230812078153Z",
+  "checks": [
+    "Son olay ilgi",
+    "Özel ad",
+    "Eylem adı",
+    "Zamir",
+    "İç iyelik",
+    "Eksiz ad",
+    "İçte kalan ilgi",
+    "Yalnız iyelik",
+    "Son tür uygun değil",
+    "Kök eksik",
+    "Türler korunuyor",
+    "Kişi alternatifi",
+    "Çoğulluk korunuyor",
+    "İyelik yokluğu ayrı",
+    "İç içe kişi ayrı",
+    "Ara çıktı ayrı",
+    "Özdeş aday tekilleştirilir",
+    "Tamlayan listesi boş",
+    "İlgi eksik",
+    "Rakip kök",
+    "Rakip tür",
+    "Eş kökte rakip çekim",
+    "Dış hâl rakibi",
+    "Tek yol destekli",
+    "İç kişiden bağımsız",
+    "Birden fazla ek dizisi",
+    "İki kökün ilgisi",
+    "Zamire otomatik üçüncü kişi yok",
+    "Eylem adı tek yolda",
+    "Önceki işaret yok",
+    "Uzak bağın sahibi",
+    "Uzak bağ ayrı",
+    "İkinci kişi üçüncüye dönmez",
+    "Yalnız çiftler",
+    "Başka hedef adayı",
+    "Geniş öneri ayrı",
+    "İki çiftin yalnız biri",
+    "Yayın yalnız yay yolunda",
+    "Yayın kökü taşınamaz",
+    "Erişimin iki özgün kökü",
+    "Erişimin türleri birleştirilmez",
+    "Aday sırası etkisiz",
+    "Yayın kaynak karşılaştırması",
+    "Erişimin kaynağı var",
+    "Özgün ad anahtarı",
+    "Eksik kaynak adayı",
+    "Sınır sorunu",
+    "Tamlayan yok",
+    "Eski ikinci tekil korunur",
+    "Çelişki görünür",
+    "Eski üçüncü tekil korunur",
+    "Yeni işaret",
+    "Çekimser",
+    "Aynı payda",
+    "Sabit üçüncü tekil",
+    "İkinci kaybı",
+    "Sol ve sağ",
+    "Kayıtlı seçim riski",
+    "Boş seçim"
+  ],
+  "totals": {
+    "traced": 19252,
+    "paired": 16869,
+    "main": 1059,
+    "clean": 995,
+    "outside": 169,
+    "protected": 1786,
+    "second": 10,
+    "third": 1776,
+    "old_reverse": 8,
+    "matched": 1805,
+    "main_matched": 106,
+    "outside_matched": 16,
+    "excluded": 807,
+    "kept": 1786,
+    "new": 65,
+    "new_main": 48,
+    "new_agreement": 48,
+    "new_reverse": 0,
+    "new_outside": 17,
+    "new_on_matches": 8,
+    "changed_choices": 0
+  },
+  "groups": {
+    "main": {
+      "n": 1059,
+      "reasons": {
+        "başka kök veya tür rakibi": 132,
+        "ilgi yollarında kök veya tür ayrışıyor": 406,
+        "türetme veya ek dizisi ayrışıyor": 83,
+        "aynı kök ve türde başka çekim": 276,
+        "yalnız iç iyelik kişisi farklı": 21,
+        "tek yol": 27,
+        "dış ilgi yok": 114
+      },
+      "decisions": {
+        "rakip yol": 893,
+        "uzak zamir, ara bağ açık": 4,
+        "yol desteği": 48,
+        "ilgi yoluyla desteklenmiyor": 114
+      },
+      "owner": {
+        "başka kök veya tür": 113,
+        "tam ilgi yolu": 810,
+        "kaynak yolu eksik": 21,
+        "aynı kök ve tür, farklı çekim": 5,
+        "ilgi adayı yok": 109,
+        "sınır veya etiket": 1
+      },
+      "raw": 1059,
+      "signal": 48,
+      "added": 48,
+      "conflicts": 0,
+      "kept": 0
+    },
+    "outside": {
+      "n": 169,
+      "reasons": {
+        "ilgi yollarında kök veya tür ayrışıyor": 72,
+        "türetme veya ek dizisi ayrışıyor": 15,
+        "başka kök veya tür rakibi": 19,
+        "aynı kök ve türde başka çekim": 36,
+        "dış ilgi yok": 10,
+        "yalnız iç iyelik kişisi farklı": 5,
+        "tek yol": 12
+      },
+      "decisions": {
+        "rakip yol": 142,
+        "ilgi yoluyla desteklenmiyor": 10,
+        "yol desteği": 17
+      },
+      "owner": {
+        "tam ilgi yolu": 124,
+        "başka kök veya tür": 31,
+        "ilgi adayı yok": 10,
+        "kaynak yolu eksik": 4
+      },
+      "raw": 169,
+      "signal": 17,
+      "added": 17,
+      "conflicts": 0,
+      "kept": 0
+    },
+    "protected": {
+      "n": 1786,
+      "reasons": {
+        "ilgi yollarında kök veya tür ayrışıyor": 577,
+        "türetme veya ek dizisi ayrışıyor": 357,
+        "aynı kök ve türde başka çekim": 343,
+        "yalnız iç iyelik kişisi farklı": 122,
+        "tek yol": 183,
+        "dış ilgi yok": 158,
+        "başka kök veya tür rakibi": 46
+      },
+      "decisions": {
+        "rakip yol": 1268,
+        "önceki işaret yok": 204,
+        "yol desteği": 302,
+        "zamirin kişi bağı ayrı": 3,
+        "ilgi yoluyla desteklenmiyor": 9
+      },
+      "owner": {
+        "tam ilgi yolu": 1581,
+        "kaynak yolu eksik": 59,
+        "ilgi adayı yok": 130,
+        "aynı kök ve tür, farklı çekim": 8,
+        "başka kök veya tür": 4,
+        "sınır veya etiket": 4
+      },
+      "raw": 1582,
+      "signal": 302,
+      "added": 0,
+      "conflicts": 0,
+      "kept": 1786
+    },
+    "matched": {
+      "n": 1805,
+      "reasons": {
+        "dış ilgi yok": 1332,
+        "aynı kök ve türde başka çekim": 81,
+        "aday yok": 213,
+        "tek yol": 13,
+        "ilgi yollarında kök veya tür ayrışıyor": 105,
+        "başka kök veya tür rakibi": 15,
+        "yalnız iç iyelik kişisi farklı": 12,
+        "türetme veya ek dizisi ayrışıyor": 34
+      },
+      "decisions": {
+        "önceki işaret yok": 1538,
+        "rakip yol": 226,
+        "yol desteği": 25,
+        "ilgi yoluyla desteklenmiyor": 14,
+        "uzak zamir, ara bağ açık": 2
+      },
+      "owner": {
+        "ilgi adayı yok": 1269,
+        "tam ilgi yolu": 236,
+        "sınır veya etiket": 150,
+        "kaynak yolu eksik": 93,
+        "başka kök veya tür": 15,
+        "sol komşu yok": 40,
+        "aynı kök ve tür, farklı çekim": 2
+      },
+      "raw": 267,
+      "signal": 25,
+      "added": 8,
+      "conflicts": 0,
+      "kept": 175
+    },
+    "new": {
+      "n": 65,
+      "reasons": {
+        "yalnız iç iyelik kişisi farklı": 26,
+        "tek yol": 39
+      },
+      "decisions": {
+        "yol desteği": 65
+      },
+      "owner": {
+        "tam ilgi yolu": 64,
+        "kaynak yolu eksik": 1
+      },
+      "raw": 65,
+      "signal": 65,
+      "added": 65,
+      "conflicts": 0,
+      "kept": 0
+    },
+    "reverse": {
+      "n": 8,
+      "reasons": {
+        "ilgi yollarında kök veya tür ayrışıyor": 5,
+        "aynı kök ve türde başka çekim": 1,
+        "başka kök veya tür rakibi": 2
+      },
+      "decisions": {
+        "uzak zamir, ara bağ açık": 4,
+        "rakip yol": 4
+      },
+      "owner": {
+        "tam ilgi yolu": 7,
+        "başka kök veya tür": 1
+      },
+      "raw": 8,
+      "signal": 0,
+      "added": 0,
+      "conflicts": 0,
+      "kept": 0
+    }
+  },
+  "metrics": {
+    "main": {
+      "raw_hint": {
+        "n": 1059,
+        "decided": 1059,
+        "deferred": 0,
+        "agreement": 1051,
+        "reverse": 8,
+        "constant_third": 1055,
+        "second_total": 4,
+        "second_right": 0,
+        "second_lost": 4,
+        "third_lost": 4,
+        "owner_exact": 810,
+        "both": 803,
+        "matched_risk": 2
+      },
+      "signal": {
+        "n": 1059,
+        "decided": 48,
+        "deferred": 1011,
+        "agreement": 48,
+        "reverse": 0,
+        "constant_third": 48,
+        "second_total": 4,
+        "second_right": 0,
+        "second_lost": 0,
+        "third_lost": 0,
+        "owner_exact": 47,
+        "both": 47,
+        "matched_risk": 0
+      },
+      "narrow": {
+        "n": 1059,
+        "decided": 6,
+        "deferred": 1053,
+        "agreement": 6,
+        "reverse": 0,
+        "constant_third": 6,
+        "second_total": 4,
+        "second_right": 0,
+        "second_lost": 0,
+        "third_lost": 0,
+        "owner_exact": 6,
+        "both": 6,
+        "matched_risk": 0
+      }
+    },
+    "clean": {
+      "raw_hint": {
+        "n": 995,
+        "decided": 995,
+        "deferred": 0,
+        "agreement": 987,
+        "reverse": 8,
+        "constant_third": 991,
+        "second_total": 4,
+        "second_right": 0,
+        "second_lost": 4,
+        "third_lost": 4,
+        "owner_exact": 768,
+        "both": 761,
+        "matched_risk": 2
+      },
+      "signal": {
+        "n": 995,
+        "decided": 47,
+        "deferred": 948,
+        "agreement": 47,
+        "reverse": 0,
+        "constant_third": 47,
+        "second_total": 4,
+        "second_right": 0,
+        "second_lost": 0,
+        "third_lost": 0,
+        "owner_exact": 46,
+        "both": 46,
+        "matched_risk": 0
+      },
+      "narrow": {
+        "n": 995,
+        "decided": 6,
+        "deferred": 989,
+        "agreement": 6,
+        "reverse": 0,
+        "constant_third": 6,
+        "second_total": 4,
+        "second_right": 0,
+        "second_lost": 0,
+        "third_lost": 0,
+        "owner_exact": 6,
+        "both": 6,
+        "matched_risk": 0
+      }
+    },
+    "reverse": {
+      "raw_hint": {
+        "n": 8,
+        "decided": 8,
+        "deferred": 0,
+        "agreement": 0,
+        "reverse": 8,
+        "constant_third": 4,
+        "second_total": 4,
+        "second_right": 0,
+        "second_lost": 4,
+        "third_lost": 4,
+        "owner_exact": 7,
+        "both": 0,
+        "matched_risk": 2
+      },
+      "signal": {
+        "n": 8,
+        "decided": 0,
+        "deferred": 8,
+        "agreement": 0,
+        "reverse": 0,
+        "constant_third": 0,
+        "second_total": 4,
+        "second_right": 0,
+        "second_lost": 0,
+        "third_lost": 0,
+        "owner_exact": 0,
+        "both": 0,
+        "matched_risk": 0
+      },
+      "narrow": {
+        "n": 8,
+        "decided": 0,
+        "deferred": 8,
+        "agreement": 0,
+        "reverse": 0,
+        "constant_third": 0,
+        "second_total": 4,
+        "second_right": 0,
+        "second_lost": 0,
+        "third_lost": 0,
+        "owner_exact": 0,
+        "both": 0,
+        "matched_risk": 0
+      }
+    },
+    "paired": {
+      "previous": {
+        "n": 16869,
+        "decided": 1794,
+        "deferred": 15075,
+        "agreement": 1786,
+        "reverse": 8,
+        "constant_third": 1776,
+        "second_total": 143,
+        "second_right": 10,
+        "second_lost": 8,
+        "third_lost": 0,
+        "owner_exact": 1588,
+        "both": 1581,
+        "matched_risk": 0
+      },
+      "person": {
+        "n": 16869,
+        "decided": 1842,
+        "deferred": 15027,
+        "agreement": 1834,
+        "reverse": 8,
+        "constant_third": 1824,
+        "second_total": 143,
+        "second_right": 10,
+        "second_lost": 8,
+        "third_lost": 0,
+        "owner_exact": 1635,
+        "both": 1628,
+        "matched_risk": 0
+      }
+    }
+  },
+  "agent_draft": true,
+  "applied": false,
+  "production_changed": false,
+  "training_applied": false,
+  "calibration_applied": false,
+  "sealed_test_used": false,
+  "independent_evaluation": false,
+  "model_scored": false,
+  "labels_changed": false
+}

@@ -1,0 +1,21 @@
+{
+  "stage": "P88",
+  "objective": "Identify and reduce frozen candidate-generation CPU costs without altering candidate traversal, budgets, ordering, outputs or f32 scoring",
+  "baseline": "P87 exact behavior engine",
+  "planned_profile": [
+    "rules.apply phases",
+    "Unicode lower",
+    "Node.out cloning",
+    "surface Row copies",
+    "State.node history materialization",
+    "search/replay/annotations/projection JSON"
+  ],
+  "candidate_hypotheses": [
+    "Borrow until mutation in rule transitions",
+    "Borrow static surface Row strings",
+    "Exact ASCII fast path for Unicode lower",
+    "Skip unused internal search JSON metadata"
+  ],
+  "status": "PREPARED; no P88 benchmark or winner selected",
+  "created_utc": "2026-09-16T21:11:45.506541+00:00"
+}

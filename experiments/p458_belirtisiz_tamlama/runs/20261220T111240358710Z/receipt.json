@@ -1,0 +1,90 @@
+{
+  "phase": "P458",
+  "preparation": "409b9bc0a05ccec626251da659d2f13c9d9b4f3a84d7b4ff0f05c6a31280f091",
+  "a1_contract_id": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "split": "P458 · 15 TRAIN konumu ve 2 ayrı kontrol · K03.3",
+  "agent_draft": true,
+  "sealed_test_used": false,
+  "applied": false,
+  "production_changed": false,
+  "training_applied": false,
+  "calibration_applied": false,
+  "source_run": "20261220T105547393363Z",
+  "split_counts": {
+    "targets": 15,
+    "traces": 1220,
+    "separate": 2,
+    "stages": {
+      "bicim": {
+        "total": 15,
+        "proposed": 15,
+        "deferred": 0,
+        "multiple": 12,
+        "paths": 38,
+        "head": 15,
+        "pair": 3,
+        "single": 0,
+        "left_diff": 12,
+        "head_diff": 0
+      },
+      "sinir": {
+        "total": 15,
+        "proposed": 15,
+        "deferred": 0,
+        "multiple": 12,
+        "paths": 38,
+        "head": 15,
+        "pair": 3,
+        "single": 0,
+        "left_diff": 12,
+        "head_diff": 0
+      },
+      "ortak": {
+        "total": 15,
+        "proposed": 3,
+        "deferred": 12,
+        "multiple": 3,
+        "paths": 9,
+        "head": 3,
+        "pair": 3,
+        "single": 0,
+        "left_diff": 0,
+        "head_diff": 0
+      },
+      "tekrar": {
+        "total": 15,
+        "proposed": 12,
+        "deferred": 3,
+        "multiple": 10,
+        "paths": 31,
+        "head": 12,
+        "pair": 3,
+        "single": 0,
+        "left_diff": 9,
+        "head_diff": 0
+      }
+    },
+    "extra": 22,
+    "reasons": {
+      "sol_tur_rakibi": 12,
+      "yalin_ad_ve_tekrar": 3
+    },
+    "source_kept": 15,
+    "left_noun": 3,
+    "left_adj": 12,
+    "adj_rival": 12,
+    "control_outer": 2,
+    "control_scope": 2,
+    "previous_three": 6
+  },
+  "finished_utc": "2026-12-20T11:12:42.905209+00:00",
+  "checks": 46,
+  "outputs": {
+    "izler.jsonl": "dd66ac843680390997b7caee5bb53d8f34deb7f9154fbf157970567971041f30",
+    "inceleme.tsv": "dff7d52f36cd0830eb80434496f5f6eb0d0ddd49c071db1ceb476dec89a59bda",
+    "karsilastirma.json": "2e7e1a1c08bab9efd8a653210d71ddb32e33fb21b651825b409dc51c77610edf",
+    "kontroller.json": "97b0b2f1b38a97f31f7dbd081337488d2de2c536514b9f32a0b4be13b95eed97",
+    "result.json": "ffc3d6dec0abec88fef51935f48a46e080539100d9ecde411e9a8c49362b6701",
+    "SONUC.md": "cedde7c71d9ceece172548611c3bcac5b4ddc38b78ac07435ebbf79373c4a4c5"
+  }
+}

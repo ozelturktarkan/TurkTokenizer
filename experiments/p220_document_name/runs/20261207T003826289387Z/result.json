@@ -1,0 +1,423 @@
+{
+  "baseline": {
+    "a1": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+    "a3": "P181C:P21:66f32acc629b41b43dbc90b20c92fa09c587fcff06f368c90c9bbebe6173112b:90af1a6da18ec6e570263106f5c5e0d17b7d6bbbd2474511266991d1c76f71c6:294cac0e56c43242fbd0f9faf446f0a87a74d5300ac05a12d2fe540cd6649e81:0fbc653fe42f2689968f9694a69ed149caca489f18bd375d2351c61f749b9ae8:ce380cab054137985c3ec75ba67c2cf0d253d1c162379ee057ce1c12ec7d79b8:540ec3b4348f9fceaeb3e1f7f738ac2974da6d9527da5f017edefa4b77427f41:isaret",
+    "gate": "P185:68e221038b5d1375b4b2670d79c2df849fe80a632a2a53e0f7685546869f76ea:P184:09fcd83d85a181643c27c6c306255d66dd1e88560d93d842b28789e6a20490ee"
+  },
+  "parent_preparation": "0e876464cfb059df22f73057743cc83379c6021fb57f7de4e3ebe3f0bf97a46d",
+  "focus": {
+    "ugur_earlier": {
+      "token": 7,
+      "start": 41,
+      "end": 49,
+      "role": "ugur_earlier",
+      "reference": "[\"mumcu\",\"PROPN\",[[\"CASE_DAT\",\"-\"]],\"PROPN\"]",
+      "document": "3.111",
+      "sentence": "3.111.71",
+      "text": "Bir bayan , korsan kitap tezgahında Uğur Mumcu'ya ait bir kitap görür .",
+      "raw": "Mumcu'ya",
+      "evidence": {
+        "pair": [
+          "uğur",
+          "mumcu"
+        ],
+        "witness": null,
+        "organization_head": null,
+        "transfer": false,
+        "without_org_guard": false,
+        "surname_only": []
+      },
+      "local": null,
+      "physical": {
+        "candidate_paths": {},
+        "complete": true,
+        "selected": [],
+        "selected_key": null,
+        "base_ids": []
+      },
+      "no_memory_ids": [],
+      "reference_paths": [],
+      "reference_match": false
+    },
+    "foundation": {
+      "token": 4,
+      "start": 27,
+      "end": 32,
+      "role": "foundation",
+      "reference": "[\"mumcu\",\"PROPN\",[],\"PROPN\"]",
+      "document": "3.111",
+      "sentence": "3.111.73",
+      "text": "[Kaynak metin yerel arşivde]",
+      "raw": "Mumcu",
+      "evidence": {
+        "pair": [
+          "uğur",
+          "mumcu"
+        ],
+        "witness": null,
+        "organization_head": "Vakfı",
+        "transfer": false,
+        "without_org_guard": false,
+        "surname_only": []
+      },
+      "local": null,
+      "physical": {
+        "candidate_paths": {},
+        "complete": true,
+        "selected": [],
+        "selected_key": null,
+        "base_ids": []
+      },
+      "no_memory_ids": [],
+      "reference_paths": [],
+      "reference_match": false
+    },
+    "faruk_anchor": {
+      "token": 22,
+      "start": 157,
+      "end": 162,
+      "role": "faruk_anchor",
+      "reference": "[\"çelik\",\"NOUN\",[],\"NOUN\"]",
+      "document": "3.277",
+      "sentence": "3.277.1",
+      "text": "[Kaynak metin yerel arşivde]",
+      "raw": "Çelik",
+      "evidence": {
+        "pair": [
+          "faruk",
+          "çelik"
+        ],
+        "witness": null,
+        "organization_head": null,
+        "transfer": false,
+        "without_org_guard": false,
+        "surname_only": []
+      },
+      "local": {
+        "title": "milletvekili",
+        "peer": "Faruk",
+        "position": "soyadı"
+      },
+      "physical": {
+        "candidate_paths": {
+          "[\"çelik\",\"PROPN\",[],\"PROPN\"]": [
+            [
+              122902
+            ]
+          ]
+        },
+        "complete": true,
+        "selected": [],
+        "selected_key": null,
+        "base_ids": []
+      },
+      "no_memory_ids": [],
+      "reference_paths": [],
+      "reference_match": false
+    },
+    "osman_ins": {
+      "token": 13,
+      "start": 70,
+      "end": 78,
+      "role": "osman_ins",
+      "reference": "[\"çelik\",\"PROPN\",[[\"CASE_INS\",\"-\"]],\"PROPN\"]",
+      "document": "3.277",
+      "sentence": "3.277.9",
+      "text": "[Kaynak metin yerel arşivde]",
+      "raw": "Çelik'le",
+      "evidence": {
+        "pair": [
+          "osman",
+          "çelik"
+        ],
+        "witness": null,
+        "organization_head": null,
+        "transfer": false,
+        "without_org_guard": false,
+        "surname_only": [
+          {
+            "document": "3.277",
+            "sentence": "3.277.4",
+            "token": 7,
+            "title": "milletvekili",
+            "pair": [
+              "faruk",
+              "çelik"
+            ]
+          }
+        ]
+      },
+      "local": null,
+      "physical": {
+        "candidate_paths": {
+          "[\"çelik\",\"PROPN\",[[\"CASE_INS\",\"-\"]],\"PROPN\"]": [
+            [
+              122902,
+              223978
+            ]
+          ]
+        },
+        "complete": true,
+        "selected": [],
+        "selected_key": null,
+        "base_ids": []
+      },
+      "no_memory_ids": [],
+      "reference_paths": [
+        [
+          122902,
+          223978
+        ]
+      ],
+      "reference_match": false
+    },
+    "osman_nom_1": {
+      "token": 4,
+      "start": 31,
+      "end": 36,
+      "role": "osman_nom_1",
+      "reference": "[\"çelik\",\"NOUN\",[],\"NOUN\"]",
+      "document": "3.277",
+      "sentence": "3.277.52",
+      "text": "[Kaynak metin yerel arşivde]",
+      "raw": "Çelik",
+      "evidence": {
+        "pair": [
+          "osman",
+          "çelik"
+        ],
+        "witness": null,
+        "organization_head": null,
+        "transfer": false,
+        "without_org_guard": false,
+        "surname_only": [
+          {
+            "document": "3.277",
+            "sentence": "3.277.13",
+            "token": 2,
+            "title": "milletvekili",
+            "pair": [
+              "faruk",
+              "çelik"
+            ]
+          }
+        ]
+      },
+      "local": null,
+      "physical": {
+        "candidate_paths": {
+          "[\"çelik\",\"PROPN\",[],\"PROPN\"]": [
+            [
+              122902
+            ]
+          ]
+        },
+        "complete": true,
+        "selected": [],
+        "selected_key": null,
+        "base_ids": []
+      },
+      "no_memory_ids": [],
+      "reference_paths": [],
+      "reference_match": false
+    },
+    "osman_nom_2": {
+      "token": 4,
+      "start": 29,
+      "end": 34,
+      "role": "osman_nom_2",
+      "reference": "[\"çelik\",\"NOUN\",[],\"NOUN\"]",
+      "document": "3.277",
+      "sentence": "3.277.53",
+      "text": "[Kaynak metin yerel arşivde]",
+      "raw": "Çelik",
+      "evidence": {
+        "pair": [
+          "osman",
+          "çelik"
+        ],
+        "witness": null,
+        "organization_head": null,
+        "transfer": false,
+        "without_org_guard": false,
+        "surname_only": [
+          {
+            "document": "3.277",
+            "sentence": "3.277.52",
+            "token": 9,
+            "title": "milletvekili",
+            "pair": [
+              "faruk",
+              "çelik"
+            ]
+          }
+        ]
+      },
+      "local": null,
+      "physical": {
+        "candidate_paths": {
+          "[\"çelik\",\"PROPN\",[],\"PROPN\"]": [
+            [
+              122902
+            ]
+          ]
+        },
+        "complete": true,
+        "selected": [],
+        "selected_key": null,
+        "base_ids": []
+      },
+      "no_memory_ids": [],
+      "reference_paths": [],
+      "reference_match": false
+    },
+    "mustafa_anchor": {
+      "token": 4,
+      "start": 38,
+      "end": 43,
+      "role": "mustafa_anchor",
+      "reference": "[\"doğan\",\"PROPN\",[],\"PROPN\"]",
+      "document": "IMST:00131266",
+      "sentence": "00131266_331",
+      "text": "Yanıma Gaziantep Milletvekili Mustafa Doğan düştü.",
+      "raw": "Doğan",
+      "evidence": {
+        "pair": [
+          "mustafa",
+          "doğan"
+        ],
+        "witness": null,
+        "organization_head": null,
+        "transfer": false,
+        "without_org_guard": false,
+        "surname_only": []
+      },
+      "local": {
+        "title": "milletvekili",
+        "peer": "Mustafa",
+        "position": "soyadı"
+      },
+      "physical": {
+        "candidate_paths": {
+          "[\"doğan\",\"PROPN\",[],\"PROPN\"]": [
+            [
+              337826
+            ]
+          ]
+        },
+        "complete": true,
+        "selected": [
+          337826
+        ],
+        "selected_key": "[\"doğan\",\"PROPN\",[],\"PROPN\"]",
+        "base_ids": [
+          337826
+        ]
+      },
+      "no_memory_ids": [
+        337826
+      ],
+      "reference_paths": [
+        [
+          337826
+        ]
+      ],
+      "reference_match": true
+    },
+    "mustafa_repeat": {
+      "token": 4,
+      "start": 19,
+      "end": 24,
+      "role": "mustafa_repeat",
+      "reference": "[\"doğan\",\"PROPN\",[],\"PROPN\"]",
+      "document": "IMST:00131266",
+      "sentence": "00131266_333",
+      "text": "Dedi ki bu Mustafa Doğan bana.",
+      "raw": "Doğan",
+      "evidence": {
+        "pair": [
+          "mustafa",
+          "doğan"
+        ],
+        "witness": {
+          "document": "IMST:00131266",
+          "sentence": "00131266_331",
+          "token": 4,
+          "title": "milletvekili",
+          "pair": [
+            "mustafa",
+            "doğan"
+          ]
+        },
+        "organization_head": null,
+        "transfer": true,
+        "without_org_guard": true,
+        "surname_only": [
+          {
+            "document": "IMST:00131266",
+            "sentence": "00131266_331",
+            "token": 4,
+            "title": "milletvekili",
+            "pair": [
+              "mustafa",
+              "doğan"
+            ]
+          }
+        ]
+      },
+      "local": null,
+      "physical": {
+        "candidate_paths": {
+          "[\"doğan\",\"PROPN\",[],\"PROPN\"]": [
+            [
+              337826
+            ]
+          ]
+        },
+        "complete": true,
+        "selected": [
+          337826
+        ],
+        "selected_key": "[\"doğan\",\"PROPN\",[],\"PROPN\"]",
+        "base_ids": []
+      },
+      "no_memory_ids": [],
+      "reference_paths": [
+        [
+          337826
+        ]
+      ],
+      "reference_match": true
+    }
+  },
+  "stress": {
+    "pair": [
+      "uğur",
+      "mumcu"
+    ],
+    "witness": {
+      "document": "3.111",
+      "sentence": "3.111.71",
+      "token": 7,
+      "pair": [
+        "uğur",
+        "mumcu"
+      ],
+      "title": null,
+      "hypothetical": true
+    },
+    "organization_head": "Vakfı",
+    "transfer": false,
+    "without_org_guard": true,
+    "surname_only": []
+  },
+  "checks": {
+    "archived_anchor": true,
+    "mustafa_repeat": true,
+    "osman_guard": true,
+    "foundation_natural": true,
+    "foundation_stress": true,
+    "complete_pools": true
+  },
+  "full_success": true
+}

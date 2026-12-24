@@ -1,0 +1,114 @@
+{
+  "version": "P63",
+  "accepted_as_optin": true,
+  "checks": {
+    "exact_equality": true,
+    "ram": true,
+    "cold": true,
+    "warm": true,
+    "load": true,
+    "decode": true
+  },
+  "medians": {
+    "p62": {
+      "load_seconds": 9.049589600006584,
+      "cold_encode_seconds": 28.902807999998913,
+      "warm_encode_seconds": 1.6494322000362445,
+      "warm_decode_seconds": 0.0028477999876486138,
+      "after_load_mib": 404.88671875,
+      "final_rss_mib": 436.640625,
+      "peak_rss_mib": 436.640625,
+      "private_commit_mib": 426.98828125
+    },
+    "p63": {
+      "load_seconds": 4.8535830000037095,
+      "cold_encode_seconds": 28.846198500003084,
+      "warm_encode_seconds": 1.6994120000308612,
+      "warm_decode_seconds": 0.01974090005387552,
+      "after_load_mib": 186.640625,
+      "final_rss_mib": 226.01953125,
+      "peak_rss_mib": 226.01953125,
+      "private_commit_mib": 209.2109375
+    },
+    "bpe": {
+      "load_seconds": 0.10646039999846835,
+      "cold_encode_seconds": 0.010122100022272207,
+      "warm_encode_seconds": 0.012603599985595793,
+      "warm_decode_seconds": 0.002241900030639954,
+      "after_load_mib": 24.7890625,
+      "final_rss_mib": 26.83203125,
+      "peak_rss_mib": 41.8515625,
+      "private_commit_mib": 18.0625
+    }
+  },
+  "p63_vs_p62_percent": {
+    "load_seconds": -46.366816457619485,
+    "cold_encode_seconds": -0.1958615923955631,
+    "warm_encode_seconds": 3.030121516575135,
+    "warm_decode_seconds": 593.1982632030029,
+    "after_load_mib": -53.903001418220754,
+    "final_rss_mib": -48.23671497584541,
+    "peak_rss_mib": -48.23671497584541,
+    "private_commit_mib": -51.00311959673951
+  },
+  "final_rss_saved_mib": 210.62109375,
+  "p63_below_bpe_rss": false,
+  "p63_to_bpe_rss_ratio": 8.423496869995633,
+  "decode_extra_seconds": 0.016893100066226907,
+  "records": 345127,
+  "regression_documents": 2084,
+  "candidate_calls": 67594,
+  "panels": {
+    "code_url": 12,
+    "ordinary_tr": 12,
+    "names_brands": 12,
+    "technical": 12,
+    "chat": 12,
+    "foreign_words": 12,
+    "compounds": 12,
+    "reviews": 2000
+  },
+  "exact_outputs_candidates_all_scores_routes_ids": true,
+  "training": false,
+  "new_accuracy_evidence": false,
+  "whole_model_embedding_size_changed": false,
+  "scope": "Actual direct worker, same harness, three serial fresh processes per arm; no forced GC.",
+  "derived_image": {
+    "status": "BUILT",
+    "bytes": 21621577,
+    "sections": {
+      "string_offsets": {
+        "offset": 0,
+        "bytes": 1346584
+      },
+      "strings": {
+        "offset": 1346584,
+        "bytes": 3630801
+      },
+      "record_offsets": {
+        "offset": 4977385,
+        "bytes": 1380512
+      },
+      "records": {
+        "offset": 6357897,
+        "bytes": 6875072
+      },
+      "lookup": {
+        "offset": 13232969,
+        "bytes": 8388608
+      }
+    },
+    "shared_byte_values": 336645,
+    "templates": 9,
+    "records": 345127,
+    "kinds": {
+      "SPECIAL": 8,
+      "BPE": 2304,
+      "ROOT": 340572,
+      "AFFIX": 2243
+    },
+    "manifest_sha256": "34fb1fdda5dce1579a04f57962d71c59f8bcce301c13181320b0ce08ee3530db",
+    "builder_memory_not_runtime_measurement": true,
+    "preparation": "Offline P21-derived artifact. Full parent codec only loaded in builder, never in compact inference."
+  }
+}

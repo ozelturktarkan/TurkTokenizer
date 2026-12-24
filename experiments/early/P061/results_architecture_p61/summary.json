@@ -1,0 +1,158 @@
+{
+  "version": "P61",
+  "tests": 4,
+  "vocabulary_size": 345127,
+  "benchmark": {
+    "p60": {
+      "trials": {
+        "cold_seconds": [
+          29.94809439998062,
+          29.95865510001022,
+          29.87520300000324
+        ],
+        "warm_seconds": [
+          1.7675446000212105,
+          1.7373119000549195,
+          1.7454676999768708
+        ],
+        "load_seconds": [
+          8.108659999998054,
+          8.573849899999914,
+          8.094881900004111
+        ],
+        "loaded_rss_mib": [
+          534.90234375,
+          534.93359375,
+          535.94921875
+        ],
+        "immediate_loaded_rss_mib": [
+          534.90234375,
+          534.93359375,
+          535.94921875
+        ],
+        "final_rss_mib": [
+          566.37109375,
+          566.8671875,
+          566.62109375
+        ],
+        "pre_gc_final_rss_mib": [
+          566.37109375,
+          566.8671875,
+          566.62109375
+        ],
+        "private_commit_mib": [
+          557.25390625,
+          558.234375,
+          557.96484375
+        ],
+        "peak_rss_mib": [
+          566.37109375,
+          566.8671875,
+          566.62109375
+        ]
+      },
+      "medians": {
+        "cold_seconds": 29.94809439998062,
+        "warm_seconds": 1.7454676999768708,
+        "load_seconds": 8.108659999998054,
+        "loaded_rss_mib": 534.93359375,
+        "immediate_loaded_rss_mib": 534.93359375,
+        "final_rss_mib": 566.62109375,
+        "pre_gc_final_rss_mib": 566.62109375,
+        "private_commit_mib": 557.96484375,
+        "peak_rss_mib": 566.62109375
+      }
+    },
+    "p61": {
+      "trials": {
+        "cold_seconds": [
+          29.94085569998424,
+          30.321013600027072,
+          29.751408299984178
+        ],
+        "warm_seconds": [
+          1.781086500006495,
+          1.7713800000346964,
+          1.7865905000653584
+        ],
+        "load_seconds": [
+          9.17445079999743,
+          9.180262499998207,
+          9.024630300002173
+        ],
+        "loaded_rss_mib": [
+          534.43359375,
+          534.48046875,
+          535.015625
+        ],
+        "immediate_loaded_rss_mib": [
+          534.43359375,
+          534.48046875,
+          535.015625
+        ],
+        "final_rss_mib": [
+          545.77734375,
+          545.9140625,
+          545.85546875
+        ],
+        "pre_gc_final_rss_mib": [
+          545.77734375,
+          545.9140625,
+          545.85546875
+        ],
+        "private_commit_mib": [
+          536.62890625,
+          536.796875,
+          536.7578125
+        ],
+        "peak_rss_mib": [
+          578.96875,
+          579.01953125,
+          579.359375
+        ]
+      },
+      "medians": {
+        "cold_seconds": 29.94085569998424,
+        "warm_seconds": 1.781086500006495,
+        "load_seconds": 9.17445079999743,
+        "loaded_rss_mib": 534.48046875,
+        "immediate_loaded_rss_mib": 534.48046875,
+        "final_rss_mib": 545.85546875,
+        "pre_gc_final_rss_mib": 545.85546875,
+        "private_commit_mib": 536.7578125,
+        "peak_rss_mib": 579.01953125
+      }
+    }
+  },
+  "ram_reduction": 0.03664816793629999,
+  "ram_saved_mib": 20.765625,
+  "relative_changes": {
+    "cold_seconds": -0.00024170820018465378,
+    "warm_seconds": 0.020406450391546205,
+    "load_seconds": 0.13143858541357423,
+    "peak_rss_mib": 0.02188135534797153
+  },
+  "accepted_as_optin": false,
+  "predefined_criterion": "All exact checks pass; final RSS median falls >=5%; cold and warm medians regress <=10%; load median increases <=25%.",
+  "codec_before_bytes": 334037203,
+  "codec_after_bytes": 213509590,
+  "regression": {
+    "documents": 2084,
+    "candidate_calls": 67594,
+    "full_exact_equality": true,
+    "panels": {
+      "code_url": 12,
+      "ordinary_tr": 12,
+      "names_brands": 12,
+      "technical": 12,
+      "chat": 12,
+      "foreign_words": 12,
+      "compounds": 12,
+      "reviews": 2000
+    },
+    "new_accuracy_evidence": false
+  },
+  "selected_release_changed": false,
+  "training": false,
+  "limits": "Three serial runs, 14 first documents and 28 repeat calls. Worker RSS/commit/peak, not whole process tree; no memory ceiling or universal speed claim."
+}

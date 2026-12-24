@@ -1,0 +1,38 @@
+{
+  "stage": "P106",
+  "baseline": "P103",
+  "diagnostic_basis": "P105",
+  "created_utc": "2026-09-17T01:03:18.661757+00:00",
+  "hypothesis": "Construct all26 fresh context entries with static borrowed keys and direct unique insertion. Ctx key representation becomes Cow<static,str>; arbitrary read/JSON keys stay owned. Avoid repeated key allocations, redundant upsert scans and overgrown initial Vec; cloned static keys stay shared.",
+  "changed_sources": [
+    "lib.rs",
+    "projection.rs",
+    "rule_context.rs",
+    "rule_transition.rs",
+    "rule_values.rs",
+    "search_state.rs"
+  ],
+  "fixed": [
+    "all26context fields/order/values and subsequent overrides",
+    "Val/condition/predicate/phonology/rule contents",
+    "search ordering/limits/counters and candidates/scores/IDs/f32",
+    "ranker/gate/runtime/JSON/feature/numeric/weights",
+    "4MiB/1024 cache and selected P21"
+  ],
+  "validation": {
+    "context_oracle": "Exact old P103 rule_context.rs copied byte-for-byte as separate cfg module. Compare every generated full context with old construction. Independently verify dynamic/borrowed key Hash/Eq/Ord, duplicate updates, JSON/wire roundtrip and dropped source-string lifetime. Production has no oracle counters.",
+    "documents": 2084,
+    "raws": 86,
+    "budgets": 288,
+    "candidates": 86,
+    "full_edge_analyses": 32,
+    "full_audits": 484,
+    "cache": true,
+    "send_sync": true,
+    "closed_test": false
+  },
+  "memory_scope": "Report real process memory; summed context key/vector capacities in the oracle are diagnostic per-call totals, not resident memory or allocation call counts. No new persistent cache.",
+  "timing": "3 fresh serial rotated P103/P106/BPE matched classifier arms first+20warm;14early3/last6.84panel first/repeat3processes; OS cache not flushed.",
+  "continuation": "controller.py run; actual exit queues next action once",
+  "type_adaptations": "Explicit Cow::as_ref key comparisons; owned conversion for binary/JSON and transition map keys; search_state retention key matching unchanged."
+}

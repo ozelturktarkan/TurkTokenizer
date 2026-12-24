@@ -1,0 +1,3474 @@
+{
+  "phase": "P501",
+  "source_run": "20261220T225256315757Z",
+  "totals": {
+    "sentences": 27512,
+    "contents": 26957,
+    "documents": 271,
+    "tokens": 364498,
+    "counts": {
+      "uygun": 295907,
+      "sözcük dışı": 60996,
+      "aday yok": 5190,
+      "eşlenmedi": 2291,
+      "kontrol": 55,
+      "sınır": 59
+    },
+    "compared": 295907,
+    "mismatches": 0,
+    "any_signal": 72847,
+    "beyond_a3": 69455,
+    "direct_positive": 3644,
+    "left_available": 423,
+    "left_plural": 5,
+    "features": 98,
+    "branches": 62,
+    "uses": 131,
+    "levels": {
+      "Y": 44,
+      "S": 42,
+      "A": 6,
+      "C": 3,
+      "B": 3
+    },
+    "measured": 12,
+    "observed": 8,
+    "with_observable": 18,
+    "all_observable": 0,
+    "unresolved_features": 86,
+    "referenced": 86
+  },
+  "checks": [
+    "On iki bit",
+    "Üç yüzey",
+    "Büyük harf",
+    "İnce ünlü",
+    "Yoksunluk",
+    "Sadece son harfler",
+    "Yüzey olumsuzluk değildir",
+    "Çoğul uzlaşısı",
+    "Dış hâl rakibi",
+    "Yalın ad",
+    "Çoğul rakibi",
+    "Tür rakibi",
+    "Boş aday",
+    "Yarım arama",
+    "Yarım aramada yüzey",
+    "Üç ad işareti",
+    "Olumsuzluk",
+    "Geniş zaman",
+    "Gelecek sıfat-fiil",
+    "Gelecek yüklem rakibi",
+    "İlk üye",
+    "İkinci üye",
+    "Yatay boşluk",
+    "Satır sınırı",
+    "Virgül",
+    "Ayrı taban",
+    "Çift rakibi",
+    "Komşuda yarım arama",
+    "Sıra",
+    "Eksik komşu",
+    "Grup sınırı",
+    "Sırası atlanan komşu",
+    "Tekrarlı anahtar",
+    "Üç kanalda aynı",
+    "A3 yalnız yüzey",
+    "A3 çifti görmüyor",
+    "Ayrı hedef",
+    "Ayrı komşu",
+    "Önbellek dışı",
+    "Kaynak adresten bağımsız"
+  ],
+  "rows": [
+    {
+      "feature": "ad_basi_var",
+      "label": "Ad başı var",
+      "level": "Y",
+      "route": "bağ ve görev gerekli",
+      "branches": [
+        "K01.1",
+        "K08.2"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Bir adın varlığı, hedefin ona bağlı olduğunu göstermez.",
+      "references": [
+        "experiments/p451_eylem_adi_emir/bag.py#9",
+        "experiments/p459_sifat_tamlama/bag.py#7"
+      ]
+    },
+    {
+      "feature": "nitelik_ada_bagli",
+      "label": "Nitelik bir ada bağlı",
+      "level": "Y",
+      "route": "bağ ve görev gerekli",
+      "branches": [
+        "K01.1",
+        "K15.3",
+        "K16.2",
+        "K16.4"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Aynı söz bir eylemi de niteleyebiliyorsa bağ açık kalır.",
+      "references": [
+        "experiments/p445_niteleyici_ad/nitele.py#8",
+        "experiments/p459_sifat_tamlama/bag.py#7",
+        "experiments/p472_yuklem_niteleme/bag.py#7",
+        "experiments/p472_yuklem_niteleme/bag.py#9"
+      ]
+    },
+    {
+      "feature": "derecelenebilir_bas",
+      "label": "Baş derecelenebilir",
+      "level": "S",
+      "route": "anlam veya gönderge gerekli",
+      "branches": [
+        "K01.2"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Bir sıfat adayı tek başına derece kabul ettiğini kanıtlamaz.",
+      "references": [
+        "experiments/p471_derece_kapsam/bag.py#6"
+      ]
+    },
+    {
+      "feature": "derece_ozellik_veya_eylemde",
+      "label": "Derece özellik veya eylem üzerinde",
+      "level": "Y",
+      "route": "bağ ve görev gerekli",
+      "branches": [
+        "K01.2"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Miktar veya karşılaştırma okumasını elemeden bağ kurma.",
+      "references": [
+        "experiments/p471_derece_kapsam/bag.py#6"
+      ]
+    },
+    {
+      "feature": "ayrilma_obegi",
+      "label": "Ayrılma öbeği var",
+      "level": "Y",
+      "route": "bağ ve görev gerekli",
+      "branches": [
+        "K01.3"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Tek adayda ayrılma bulunması, tüm öbeğin görevini belirlemez.",
+      "references": [
+        "experiments/p471_derece_kapsam/bag.py#7"
+      ]
+    },
+    {
+      "feature": "iki_alternatif_karsilasiyor",
+      "label": "İki seçenek karşılaştırılıyor",
+      "level": "S",
+      "route": "anlam veya gönderge gerekli",
+      "branches": [
+        "K01.3"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "İkinci seçeneğin kapsamı ve anlam eşdeğerliği belirsiz olabilir.",
+      "references": [
+        "experiments/p471_derece_kapsam/bag.py#7"
+      ]
+    },
+    {
+      "feature": "belirli_gonderge",
+      "label": "Belirli bir gönderge var",
+      "level": "S",
+      "route": "anlam veya gönderge gerekli",
+      "branches": [
+        "K02.1"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Büyük harf ve kesme tek başına kişiyi veya kurumu saptamaz.",
+      "references": [
+        "experiments/p474_gonderge_ve_parca/bag.py#5"
+      ]
+    },
+    {
+      "feature": "ad_veya_unvan_bagi",
+      "label": "Ad veya unvan bağı var",
+      "level": "Y",
+      "route": "bağ ve görev gerekli",
+      "branches": [
+        "K02.1"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Başlık ve tümce başı büyük harfi yanıltabilir.",
+      "references": [
+        "experiments/p474_gonderge_ve_parca/bag.py#5"
+      ]
+    },
+    {
+      "feature": "tur_gondergesi",
+      "label": "Tür adı kullanılıyor",
+      "level": "S",
+      "route": "anlam veya gönderge gerekli",
+      "branches": [
+        "K02.2"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "NOUN seçeneği özel adla eş biçimli olabilir.",
+      "references": [
+        "experiments/p474_gonderge_ve_parca/bag.py#6"
+      ]
+    },
+    {
+      "feature": "ad_cekimi",
+      "label": "Ad çekimi var",
+      "level": "A",
+      "route": "tam hedef adayları",
+      "branches": [
+        "K02.2"
+      ],
+      "train": 34035,
+      "pre": 34035,
+      "post": 34035,
+      "a3": null,
+      "diff": 0,
+      "documents": 271,
+      "guard": "Yalın sıfır çekim ve adlaşmış başka türler bu dar denetimin dışında.",
+      "references": [
+        "experiments/p474_gonderge_ve_parca/bag.py#6"
+      ]
+    },
+    {
+      "feature": "tamlanan_bulundu",
+      "label": "Tamlanan bulundu",
+      "level": "Y",
+      "route": "bağ ve görev gerekli",
+      "branches": [
+        "K03.1"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "En yakın iyelikli öğe başka bir tamlamanın içinde kalabilir.",
+      "references": [
+        "experiments/p418_tamlayan_tamlanan/bag.py#9"
+      ]
+    },
+    {
+      "feature": "ilgi_bagi_hedeften_basliyor",
+      "label": "İlgi bağı hedefte başlıyor",
+      "level": "Y",
+      "route": "bağ ve görev gerekli",
+      "branches": [
+        "K03.1",
+        "K05.4",
+        "K07.3"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "-ın yüzeyi ikinci tekil iyelikle karışır. Sadece hedefe bakma.",
+      "references": [
+        "experiments/p418_tamlayan_tamlanan/bag.py#9",
+        "experiments/p466_arayuz_baglari/bag.py#8"
+      ]
+    },
+    {
+      "feature": "tamlayan_cozuldu",
+      "label": "Tamlayan çözüldü",
+      "level": "Y",
+      "route": "bağ ve görev gerekli",
+      "branches": [
+        "K03.2"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Birden fazla açık veya örtük tamlayan varsa tek sahip seçme.",
+      "references": [
+        "experiments/p418_tamlayan_tamlanan/bag.py#10"
+      ]
+    },
+    {
+      "feature": "hedef_tamlanan",
+      "label": "Hedef tamlanan",
+      "level": "Y",
+      "route": "bağ ve görev gerekli",
+      "branches": [
+        "K03.2",
+        "K04.2",
+        "K04.3",
+        "K05.5",
+        "K06.1",
+        "K09.5"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "POSS olasılığı hedefin tamlanan olduğunu tek başına göstermez.",
+      "references": [
+        "experiments/p418_tamlayan_tamlanan/bag.py#10",
+        "experiments/p455_iyelik_belirtme/bag.py#6",
+        "experiments/p456_nesne_hali/bag.py#8",
+        "experiments/p456_nesne_hali/bag.py#9",
+        "experiments/p467_kisi_istek_iyelik/bag.py#5",
+        "experiments/p467_kisi_istek_iyelik/bag.py#8",
+        "experiments/p474_gonderge_ve_parca/bag.py#7"
+      ]
+    },
+    {
+      "feature": "tur_bildiren_yalin_ad",
+      "label": "Yalın ad tür bildiriyor",
+      "level": "S",
+      "route": "anlam veya gönderge gerekli",
+      "branches": [
+        "K03.3"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Yan yana iki ad, sıralama ya da özel ad da olabilir.",
+      "references": [
+        "experiments/p458_belirtisiz_tamlama/bag.py#6",
+        "experiments/p459_sifat_tamlama/bag.py#7"
+      ]
+    },
+    {
+      "feature": "birlesik_adi_bitiren_bas",
+      "label": "Birleşik adın son başı",
+      "level": "Y",
+      "route": "bağ ve görev gerekli",
+      "branches": [
+        "K03.3"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Ad sınırını doğrulamadan yakındaki başı seçme.",
+      "references": [
+        "experiments/p458_belirtisiz_tamlama/bag.py#6",
+        "experiments/p459_sifat_tamlama/bag.py#7"
+      ]
+    },
+    {
+      "feature": "yerel_gecisli_eylem",
+      "label": "Yerel fiil geçişli",
+      "level": "S",
+      "route": "anlam veya gönderge gerekli",
+      "branches": [
+        "K04.1"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "VERB türü geçişliliği kodlamaz. Birden çok anlam ve çatı mümkündür.",
+      "references": [
+        "experiments/p455_iyelik_belirtme/bag.py#5",
+        "experiments/p456_nesne_hali/bag.py#7"
+      ]
+    },
+    {
+      "feature": "hedef_belirtili_nesne",
+      "label": "Hedef belirtili nesne",
+      "level": "Y",
+      "route": "bağ ve görev gerekli",
+      "branches": [
+        "K04.1",
+        "K04.3",
+        "K06.2",
+        "K07.1"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Belirtme adayı veya son ünlü kanıt olarak kendi sonucunu doğrulayamaz.",
+      "references": [
+        "experiments/p455_iyelik_belirtme/bag.py#5",
+        "experiments/p455_iyelik_belirtme/bag.py#6",
+        "experiments/p456_nesne_hali/bag.py#7",
+        "experiments/p456_nesne_hali/bag.py#9",
+        "experiments/p466_arayuz_baglari/bag.py#6",
+        "experiments/p474_gonderge_ve_parca/bag.py#8"
+      ]
+    },
+    {
+      "feature": "dis_hal_yok",
+      "label": "Dış hâl olayı yok",
+      "level": "A",
+      "route": "tam hedef adayları",
+      "branches": [
+        "K04.2"
+      ],
+      "train": 35307,
+      "pre": 35307,
+      "post": 35307,
+      "a3": null,
+      "diff": 0,
+      "documents": 271,
+      "guard": "Eksik havuzda yokluk çıkarma. İç hâl veya türetim varsa bu dar ölçüt susar.",
+      "references": [
+        "experiments/p418_tamlayan_tamlanan/pilot.py#40",
+        "experiments/p439_iyelik_kisi/kisi.py#67",
+        "experiments/p440_ozel_ad_iyelik/ozel.py#24",
+        "experiments/p456_nesne_hali/bag.py#160",
+        "experiments/p456_nesne_hali/bag.py#8"
+      ]
+    },
+    {
+      "feature": "ad_cogul_kanitli",
+      "label": "Ad biçimsel olarak çoğul",
+      "level": "A",
+      "route": "tam hedef adayları",
+      "branches": [
+        "K05.1",
+        "K05.2",
+        "K05.4"
+      ],
+      "train": 85,
+      "pre": 85,
+      "post": 85,
+      "a3": null,
+      "diff": 0,
+      "documents": 24,
+      "guard": "POSS_3_PLUR tek başına ad çoğulu değildir. Anlamsal sayı çıkarma.",
+      "references": [
+        "experiments/p418_tamlayan_tamlanan/pilot.py#39",
+        "experiments/p457_ad_sahip_sayisi/bag.py#14"
+      ]
+    },
+    {
+      "feature": "sahip_ucuncu_tekil",
+      "label": "Sahip üçüncü tekil kişi",
+      "level": "S",
+      "route": "anlam veya gönderge gerekli",
+      "branches": [
+        "K05.1"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "POSS_3_SING biçimi çoğul tamlayanla da kullanılabilir.",
+      "references": [
+        "experiments/p457_ad_sahip_sayisi/bag.py#15"
+      ]
+    },
+    {
+      "feature": "sahip_ucuncu_cogul",
+      "label": "Sahip üçüncü çoğul kişi",
+      "level": "S",
+      "route": "anlam veya gönderge gerekli",
+      "branches": [
+        "K05.2",
+        "K05.3"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Çoğul eyleyici veya -ları yüzeyi sahipliği kanıtlamaz.",
+      "references": [
+        "experiments/p457_ad_sahip_sayisi/bag.py#15"
+      ]
+    },
+    {
+      "feature": "ad_tekil_kanitli",
+      "label": "Ad tekilliği destekleniyor",
+      "level": "Y",
+      "route": "bağ ve görev gerekli",
+      "branches": [
+        "K05.3"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "NUMBER_PL yokluğu tekil gönderge için yeterli olmaz.",
+      "references": [
+        "experiments/p457_ad_sahip_sayisi/bag.py#14"
+      ]
+    },
+    {
+      "feature": "ikinci_tekil_sahip",
+      "label": "Sahip ikinci tekil kişi",
+      "level": "S",
+      "route": "anlam veya gönderge gerekli",
+      "branches": [
+        "K05.5"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Emrin muhatabı ile nesnenin sahibi farklı olabilir.",
+      "references": [
+        "experiments/p467_kisi_istek_iyelik/bag.py#5"
+      ]
+    },
+    {
+      "feature": "butun_tekil_gondergeli",
+      "label": "Bütün tek bir gönderge",
+      "level": "S",
+      "route": "anlam veya gönderge gerekli",
+      "branches": [
+        "K06.1"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Dilbilgisel tekil sayı, tek bir bütünün seçildiğini göstermez.",
+      "references": [
+        "experiments/p474_gonderge_ve_parca/bag.py#7"
+      ]
+    },
+    {
+      "feature": "parca_butune_bagli",
+      "label": "Parça bütüne bağlı",
+      "level": "S",
+      "route": "anlam veya gönderge gerekli",
+      "branches": [
+        "K06.1"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Bir bölümü dizisi hem nesne hem iyelikli baş olabilir.",
+      "references": [
+        "experiments/p474_gonderge_ve_parca/bag.py#7"
+      ]
+    },
+    {
+      "feature": "parca_ayri_nesne",
+      "label": "Parça ayrı nesne",
+      "level": "Y",
+      "route": "bağ ve görev gerekli",
+      "branches": [
+        "K06.2"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "İyelikli bir parça da nesne olabilir. Tamlayanı otomatik düşürme.",
+      "references": [
+        "experiments/p474_gonderge_ve_parca/bag.py#8"
+      ]
+    },
+    {
+      "feature": "etiket_ad_siniri",
+      "label": "Etiket adının sınırı",
+      "level": "Y",
+      "route": "bağ ve görev gerekli",
+      "branches": [
+        "K07.1"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Ham alıntı sınırı ile düğme adı sınırı aynı olmak zorunda değildir.",
+      "references": [
+        "experiments/p466_arayuz_baglari/bag.py#6"
+      ]
+    },
+    {
+      "feature": "arac_adi_sonu",
+      "label": "Araç adının sonu",
+      "level": "Y",
+      "route": "bağ ve görev gerekli",
+      "branches": [
+        "K07.2",
+        "K07.3"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Kesme eksikliği veya birden çok olası ad sınırı kararı engeller.",
+      "references": [
+        "experiments/p466_arayuz_baglari/bag.py#7",
+        "experiments/p466_arayuz_baglari/bag.py#8"
+      ]
+    },
+    {
+      "feature": "ortam_bildiriyor",
+      "label": "Ortam bildiriliyor",
+      "level": "S",
+      "route": "anlam veya gönderge gerekli",
+      "branches": [
+        "K07.2"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Konum, konu, sahiplik ve zaman okumaları aynı ekle gelebilir.",
+      "references": [
+        "experiments/p466_arayuz_baglari/bag.py#7"
+      ]
+    },
+    {
+      "feature": "muhataba_yonelik_is",
+      "label": "Muhataba yöneltilen iş",
+      "level": "S",
+      "route": "anlam veya gönderge gerekli",
+      "branches": [
+        "K07.4"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Alıntı içindeki komut veya düğme etiketi muhataba yöneltilmiş olmayabilir.",
+      "references": [
+        "experiments/p466_arayuz_baglari/bag.py#9"
+      ]
+    },
+    {
+      "feature": "hedef_komut_yuklemi",
+      "label": "Hedef komut yüklemi",
+      "level": "Y",
+      "route": "bağ ve görev gerekli",
+      "branches": [
+        "K07.4",
+        "K08.3"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "TAM_IMP varlığı olası adlaşmayı veya etiket kullanımını elemez.",
+      "references": [
+        "experiments/p451_eylem_adi_emir/bag.py#10",
+        "experiments/p466_arayuz_baglari/bag.py#9"
+      ]
+    },
+    {
+      "feature": "islem_adi_bagi",
+      "label": "İşlem adı bağı",
+      "level": "Y",
+      "route": "bağ ve görev gerekli",
+      "branches": [
+        "K08.1",
+        "K08.4",
+        "K19.2",
+        "K19.3"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Satır sonu ve nokta işlem adı kanıtı değildir.",
+      "references": [
+        "experiments/p451_eylem_adi_emir/bag.py#11",
+        "experiments/p451_eylem_adi_emir/bag.py#8",
+        "experiments/p452_fiil_tabani/bag.py#8",
+        "experiments/p452_fiil_tabani/bag.py#9"
+      ]
+    },
+    {
+      "feature": "paralel_gorev_veya_aciklama",
+      "label": "Paralel görev veya açıklama",
+      "level": "Y",
+      "route": "bağ ve görev gerekli",
+      "branches": [
+        "K08.1"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Tek sözcük grubunda satır düzeni ve komşu kayıtlar kaybolabilir.",
+      "references": [
+        "experiments/p451_eylem_adi_emir/bag.py#8"
+      ]
+    },
+    {
+      "feature": "eylem_adi_belirten",
+      "label": "Eylem adı belirten",
+      "level": "Y",
+      "route": "bağ ve görev gerekli",
+      "branches": [
+        "K08.2"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Komşu ad yeni bir öbek başlatabilir.",
+      "references": [
+        "experiments/p451_eylem_adi_emir/bag.py#9"
+      ]
+    },
+    {
+      "feature": "yasak_hedef_eylemde",
+      "label": "Yasak hedef eylemde",
+      "level": "S",
+      "route": "anlam veya gönderge gerekli",
+      "branches": [
+        "K08.3"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Olumsuz yan cümle, araç adı veya başlık yasak getirmeyebilir.",
+      "references": [
+        "experiments/p451_eylem_adi_emir/bag.py#10"
+      ]
+    },
+    {
+      "feature": "olumsuzluk_hedef_fiilde",
+      "label": "Hedef fiilin olumsuzluğu",
+      "level": "A",
+      "route": "tam hedef adayları",
+      "branches": [
+        "K08.4"
+      ],
+      "train": 2306,
+      "pre": 2306,
+      "post": 2306,
+      "a3": null,
+      "diff": 0,
+      "documents": 223,
+      "guard": "Başka sözcükteki olumsuzluğu taşıma. Bu bilgi yasak anlamı vermez.",
+      "references": [
+        "experiments/p451_eylem_adi_emir/bag.py#11"
+      ]
+    },
+    {
+      "feature": "konusan_eyleyici",
+      "label": "Konuşan eyleyici",
+      "level": "S",
+      "route": "anlam veya gönderge gerekli",
+      "branches": [
+        "K09.1"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Konuşan, alıntılanan kişi veya eylemden etkilenen kişi farklı olabilir.",
+      "references": [
+        "experiments/p467_kisi_istek_iyelik/bag.py#6"
+      ]
+    },
+    {
+      "feature": "istek_kipi_bagi",
+      "label": "İstek kipi bağı",
+      "level": "Y",
+      "route": "bağ ve görev gerekli",
+      "branches": [
+        "K09.1"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "-ayım biçimi tek başına kip ve taban seçtirmez.",
+      "references": [
+        "experiments/p467_kisi_istek_iyelik/bag.py#6"
+      ]
+    },
+    {
+      "feature": "ad_yuklemi",
+      "label": "Ad yüklemi",
+      "level": "Y",
+      "route": "bağ ve görev gerekli",
+      "branches": [
+        "K09.2"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Aynı kişi sonu iyelikte de görülebilir.",
+      "references": [
+        "experiments/p467_kisi_istek_iyelik/bag.py#7"
+      ]
+    },
+    {
+      "feature": "ozne_birinci_tekil",
+      "label": "Özne birinci tekil kişi",
+      "level": "Y",
+      "route": "bağ ve görev gerekli",
+      "branches": [
+        "K09.2"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Örtük özne, başka yan cümle veya alıntı kapsamı belirsiz olabilir.",
+      "references": [
+        "experiments/p467_kisi_istek_iyelik/bag.py#7"
+      ]
+    },
+    {
+      "feature": "eylem_yuklemi",
+      "label": "Fiil yüklemi",
+      "level": "Y",
+      "route": "bağ ve görev gerekli",
+      "branches": [
+        "K09.3",
+        "K09.4"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Bir önerinin VERB ile bitmesi ad yüklemi olasılığını kaldırmaz.",
+      "references": [
+        "experiments/p470_kosul_birlesik_yuklem/bag.py#7",
+        "experiments/p473_gecmis_ve_cati/bag.py#6"
+      ]
+    },
+    {
+      "feature": "kosul_bagi",
+      "label": "Koşul bağı",
+      "level": "Y",
+      "route": "bağ ve görev gerekli",
+      "branches": [
+        "K09.3",
+        "K13.4"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "-sa dilek de bildirebilir. Koşul her zaman açık ek taşımaz.",
+      "references": [
+        "experiments/p469_madan_zaman_kosul/bag.py#9",
+        "experiments/p470_kosul_birlesik_yuklem/bag.py#7"
+      ]
+    },
+    {
+      "feature": "gecmis_olay",
+      "label": "Geçmiş olay",
+      "level": "S",
+      "route": "anlam veya gönderge gerekli",
+      "branches": [
+        "K09.4"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "TAM_PAST ile geçmişte gerçekten olmuş bir olay aynı bilgi değildir.",
+      "references": [
+        "experiments/p473_gecmis_ve_cati/bag.py#6"
+      ]
+    },
+    {
+      "feature": "konusan_sahip",
+      "label": "Konuşan sahip",
+      "level": "S",
+      "route": "anlam veya gönderge gerekli",
+      "branches": [
+        "K09.5"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Birinci kişi yüklemi, konuşanın sahipliğini göstermez.",
+      "references": [
+        "experiments/p467_kisi_istek_iyelik/bag.py#8"
+      ]
+    },
+    {
+      "feature": "mastar_oznesi_uyumlu",
+      "label": "Mastarın özne uyumu",
+      "level": "Y",
+      "route": "bağ ve görev gerekli",
+      "branches": [
+        "K10.1"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Amaç öbeği ve başka eyleyici olasılıkları denetimi engeller.",
+      "references": [
+        "experiments/p470_kosul_birlesik_yuklem/bag.py#8"
+      ]
+    },
+    {
+      "feature": "zorunluluk_yuklemi",
+      "label": "Zorunluluk yüklemi",
+      "level": "S",
+      "route": "anlam veya gönderge gerekli",
+      "branches": [
+        "K10.1"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Tek başına kalmak veya olmak zorunluluk bildirmez.",
+      "references": [
+        "experiments/p470_kosul_birlesik_yuklem/bag.py#8"
+      ]
+    },
+    {
+      "feature": "ad_ve_fiil_ortak_anlam",
+      "label": "Ad ve fiil ortak anlamda",
+      "level": "S",
+      "route": "anlam veya gönderge gerekli",
+      "branches": [
+        "K10.2"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Sık yan yanalık tek başına birleşik anlam kurmaz.",
+      "references": [
+        "experiments/p470_kosul_birlesik_yuklem/bag.py#9"
+      ]
+    },
+    {
+      "feature": "hedef_yardimci_fiil",
+      "label": "Hedef yardımcı fiil",
+      "level": "S",
+      "route": "anlam veya gönderge gerekli",
+      "branches": [
+        "K10.2"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Aynı fiil bağımsız sözlük anlamıyla da kullanılabilir.",
+      "references": [
+        "experiments/p470_kosul_birlesik_yuklem/bag.py#9"
+      ]
+    },
+    {
+      "feature": "ayni_tabanli_karsit_cift",
+      "label": "Aynı tabanlı karşıt çift",
+      "level": "C",
+      "route": "tam komşular ve aralık",
+      "branches": [
+        "K11.1",
+        "K11.2"
+      ],
+      "train": 0,
+      "pre": 0,
+      "post": 0,
+      "a3": null,
+      "diff": 0,
+      "documents": 0,
+      "guard": "İki ayrı yargı da biçimce eşleşebilir. Ortak zaman sınırı ayrıca gerekir.",
+      "references": [
+        "experiments/p448_genis_zaman_ikileme/bag.py#7"
+      ]
+    },
+    {
+      "feature": "ortak_zaman_siniri",
+      "label": "Ortak zaman sınırı",
+      "level": "Y",
+      "route": "bağ ve görev gerekli",
+      "branches": [
+        "K11.1",
+        "K11.2"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Karşıt biçim çifti iki bağımsız yargı da bildirebilir.",
+      "references": [
+        "experiments/p448_genis_zaman_ikileme/bag.py#8"
+      ]
+    },
+    {
+      "feature": "ilk_oge",
+      "label": "Çiftin ilk öğesi",
+      "level": "C",
+      "route": "tam komşular ve aralık",
+      "branches": [
+        "K11.1"
+      ],
+      "train": 0,
+      "pre": 0,
+      "post": 0,
+      "a3": null,
+      "diff": 0,
+      "documents": 0,
+      "guard": "Cümle başındaki ilk sözcük anlamına gelmez. Çift belirsizse atama yapma.",
+      "references": [
+        "experiments/p448_genis_zaman_ikileme/bag.py#9"
+      ]
+    },
+    {
+      "feature": "ikinci_oge",
+      "label": "Çiftin ikinci öğesi",
+      "level": "C",
+      "route": "tam komşular ve aralık",
+      "branches": [
+        "K11.2"
+      ],
+      "train": 0,
+      "pre": 0,
+      "post": 0,
+      "a3": null,
+      "diff": 0,
+      "documents": 0,
+      "guard": "Bitişiklik ve aynı taban koşulu sağlanmadan sıra atama.",
+      "references": [
+        "experiments/p448_genis_zaman_ikileme/bag.py#9"
+      ]
+    },
+    {
+      "feature": "zaman_bagi",
+      "label": "Zaman bağı",
+      "level": "Y",
+      "route": "bağ ve görev gerekli",
+      "branches": [
+        "K12.1",
+        "K12.2"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "-ken varlığı bağlandığı yargıyı belirlemez.",
+      "references": [
+        "experiments/p468_zaman_eylem_zinciri/bag.py#5",
+        "experiments/p468_zaman_eylem_zinciri/bag.py#6"
+      ]
+    },
+    {
+      "feature": "eylem_cercevesi_dogrulandi",
+      "label": "Eylem çerçevesi doğrulandı",
+      "level": "S",
+      "route": "anlam veya gönderge gerekli",
+      "branches": [
+        "K12.1"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Gerekli katılımcılar örtük olabilir. Uyumlu sözcük sonu yeterli değildir.",
+      "references": [
+        "experiments/p468_zaman_eylem_zinciri/bag.py#5"
+      ]
+    },
+    {
+      "feature": "genis_zaman_govdesi",
+      "label": "Geniş zaman gövdesi",
+      "level": "A",
+      "route": "tam hedef adayları",
+      "branches": [
+        "K12.1"
+      ],
+      "train": 0,
+      "pre": 0,
+      "post": 0,
+      "a3": null,
+      "diff": 0,
+      "documents": 0,
+      "guard": "Ad veya sıfatla COP_WHILE alternatifi kaldığında gövdeyi kesinleştirme.",
+      "references": [
+        "experiments/p468_zaman_eylem_zinciri/bag.py#5"
+      ]
+    },
+    {
+      "feature": "durum_yuklemi",
+      "label": "Durum yüklemi",
+      "level": "Y",
+      "route": "bağ ve görev gerekli",
+      "branches": [
+        "K12.2"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Ad seçeneği tek başına durum yüklemini kanıtlamaz.",
+      "references": [
+        "experiments/p468_zaman_eylem_zinciri/bag.py#6"
+      ]
+    },
+    {
+      "feature": "eylem_zaman_dayanagi",
+      "label": "Eylem zaman dayanağı",
+      "level": "S",
+      "route": "anlam veya gönderge gerekli",
+      "branches": [
+        "K13.1"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Yapılmayan iş ve ayrılma kaynağı da aynı yazımı taşıyabilir.",
+      "references": [
+        "experiments/p469_madan_zaman_kosul/bag.py#6"
+      ]
+    },
+    {
+      "feature": "once_kapsami_dogrulandi",
+      "label": "Önce sözcüğünün kapsamı",
+      "level": "Y",
+      "route": "bağ ve görev gerekli",
+      "branches": [
+        "K13.1"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Sadece bitişik olan fiil kapsamda olmayabilir. Ortak bağ ayrıca gerekir.",
+      "references": [
+        "experiments/p469_madan_zaman_kosul/bag.py#6"
+      ]
+    },
+    {
+      "feature": "ayrilma_isteyen_yuklem",
+      "label": "Yüklem ayrılma istiyor",
+      "level": "S",
+      "route": "anlam veya gönderge gerekli",
+      "branches": [
+        "K13.2"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Ayrılma eki serbest bir zarf öbeği de kurabilir.",
+      "references": [
+        "experiments/p469_madan_zaman_kosul/bag.py#7"
+      ]
+    },
+    {
+      "feature": "eylem_adi_kaynak",
+      "label": "Eylem adı kaynak görevinde",
+      "level": "S",
+      "route": "anlam veya gönderge gerekli",
+      "branches": [
+        "K13.2"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Zaman ve neden okumalarını yalnız CASE_ABL ile ayırma.",
+      "references": [
+        "experiments/p469_madan_zaman_kosul/bag.py#7"
+      ]
+    },
+    {
+      "feature": "eylem_bagi",
+      "label": "Eylemler arası bağ",
+      "level": "Y",
+      "route": "bağ ve görev gerekli",
+      "branches": [
+        "K13.3",
+        "K13.6"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "En son fiil her zaman yönetici değildir.",
+      "references": [
+        "experiments/p450_maksizin_eylem/bag.py#7",
+        "experiments/p469_madan_zaman_kosul/bag.py#8"
+      ]
+    },
+    {
+      "feature": "is_atlaniyor",
+      "label": "İş atlanıyor",
+      "level": "S",
+      "route": "anlam veya gönderge gerekli",
+      "branches": [
+        "K13.3"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Zaman sırası veya kaçınılmazlık kalıbı aynı sonu taşıyabilir.",
+      "references": [
+        "experiments/p469_madan_zaman_kosul/bag.py#8"
+      ]
+    },
+    {
+      "feature": "madan_bicimi",
+      "label": "-madan veya -meden görünümü",
+      "level": "B",
+      "route": "A3 yüzeyi",
+      "branches": [
+        "K13.3",
+        "K13.4",
+        "K13.5"
+      ],
+      "train": 485,
+      "pre": 485,
+      "post": 485,
+      "a3": 485,
+      "diff": 0,
+      "documents": 127,
+      "guard": "Son harfler ek sınırını, adlaşmayı veya atlanan işi kanıtlamaz.",
+      "references": [
+        "experiments/p469_madan_zaman_kosul/bag.py#10",
+        "experiments/p469_madan_zaman_kosul/bag.py#8",
+        "experiments/p469_madan_zaman_kosul/bag.py#9",
+        "experiments/p470_kosul_birlesik_yuklem/bag.py#10"
+      ]
+    },
+    {
+      "feature": "gerekli_is_yok",
+      "label": "Gerekli iş yok",
+      "level": "S",
+      "route": "anlam veya gönderge gerekli",
+      "branches": [
+        "K13.4"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Olumsuzluk veya zaman bağı zorunlu koşul için yeterli değildir.",
+      "references": [
+        "experiments/p469_madan_zaman_kosul/bag.py#9"
+      ]
+    },
+    {
+      "feature": "kacinilmazlik_kalibi",
+      "label": "Kaçınılmazlık kalıbı",
+      "level": "S",
+      "route": "anlam veya gönderge gerekli",
+      "branches": [
+        "K13.5"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Aynı fiil gerçek durma veya yapabilme anlamı taşıyabilir.",
+      "references": [
+        "experiments/p469_madan_zaman_kosul/bag.py#10",
+        "experiments/p470_kosul_birlesik_yuklem/bag.py#10"
+      ]
+    },
+    {
+      "feature": "maksizin_bicimi",
+      "label": "-maksızın veya -meksizin görünümü",
+      "level": "B",
+      "route": "A3 yüzeyi",
+      "branches": [
+        "K13.6"
+      ],
+      "train": 24,
+      "pre": 24,
+      "post": 24,
+      "a3": 24,
+      "diff": 0,
+      "documents": 10,
+      "guard": "Bu görünüm taban ve çatı yorumunu doğrulamaz.",
+      "references": [
+        "experiments/p450_maksizin_eylem/bag.py#7"
+      ]
+    },
+    {
+      "feature": "iki_eylem_ayni_ozne",
+      "label": "İki eylemin öznesi ortak",
+      "level": "Y",
+      "route": "bağ ve görev gerekli",
+      "branches": [
+        "K14.1"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Aynı kişi çekimi iki ayrı göndergeye ait olabilir.",
+      "references": [
+        "experiments/p468_zaman_eylem_zinciri/bag.py#7"
+      ]
+    },
+    {
+      "feature": "sirali_veya_birlesik_hareket",
+      "label": "Sıralı veya birleşik hareket",
+      "level": "S",
+      "route": "anlam veya gönderge gerekli",
+      "branches": [
+        "K14.1"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "İkinci fiil ve -ıp görünümü tek başına zincir kanıtı sağlamaz.",
+      "references": [
+        "experiments/p468_zaman_eylem_zinciri/bag.py#7"
+      ]
+    },
+    {
+      "feature": "olculen_veya_nitelenen_ad",
+      "label": "Ölçülen veya nitelenen ad",
+      "level": "Y",
+      "route": "bağ ve görev gerekli",
+      "branches": [
+        "K14.2"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Yakındaki sayı başka bir adı niteliyor olabilir.",
+      "references": [
+        "experiments/p468_zaman_eylem_zinciri/bag.py#8"
+      ]
+    },
+    {
+      "feature": "ad_obegi_basi",
+      "label": "Ad öbeğinin başı",
+      "level": "Y",
+      "route": "bağ ve görev gerekli",
+      "branches": [
+        "K14.2"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Baş adayının NOUN türü başlık veya adıl kullanımıyla karışabilir.",
+      "references": [
+        "experiments/p468_zaman_eylem_zinciri/bag.py#8"
+      ]
+    },
+    {
+      "feature": "yoksunluk_anlami",
+      "label": "Yoksunluk anlamı",
+      "level": "S",
+      "route": "anlam veya gönderge gerekli",
+      "branches": [
+        "K15.1"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "WITHOUT, kalıplaşmış gövde ve başka -siz okumalarıyla karışabilir.",
+      "references": [
+        "experiments/p472_yuklem_niteleme/bag.py#10"
+      ]
+    },
+    {
+      "feature": "durum_veya_ad_niteligi",
+      "label": "Durum veya ad niteliği",
+      "level": "Y",
+      "route": "bağ ve görev gerekli",
+      "branches": [
+        "K15.1"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Aynı fiziksel yol sıfat ve zarf anahtarı taşıyabilir.",
+      "references": [
+        "experiments/p472_yuklem_niteleme/bag.py#10"
+      ]
+    },
+    {
+      "feature": "ca_bicimi",
+      "label": "-CA görünümü",
+      "level": "B",
+      "route": "A3 yüzeyi",
+      "branches": [
+        "K15.2",
+        "K15.3",
+        "K15.4"
+      ],
+      "train": 3135,
+      "pre": 3135,
+      "post": 3135,
+      "a3": 3135,
+      "diff": 0,
+      "documents": 259,
+      "guard": "Gece de ce ile biter. Bu yüzey bir ek ya da görev iddiası taşımaz.",
+      "references": [
+        "experiments/p445_niteleyici_ad/nitele.py#6",
+        "experiments/p471_derece_kapsam/bag.py#8"
+      ]
+    },
+    {
+      "feature": "eylemin_tarzi",
+      "label": "Eylemin tarzı",
+      "level": "Y",
+      "route": "bağ ve görev gerekli",
+      "branches": [
+        "K15.2"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Yakındaki ad ve eylem aynı ölçüde mümkünse bağ açık kalır.",
+      "references": [
+        "experiments/p446_tarz_niteleme/bag.py#8"
+      ]
+    },
+    {
+      "feature": "esitlik_hal_bagi",
+      "label": "Eşitlik hâli bağı",
+      "level": "S",
+      "route": "anlam veya gönderge gerekli",
+      "branches": [
+        "K15.4"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "CASE_EQU seçeneği yapım ve tarz okumalarını elemez.",
+      "references": [
+        "experiments/p471_derece_kapsam/bag.py#8"
+      ]
+    },
+    {
+      "feature": "bagimsiz_yargi",
+      "label": "Bağımsız yargı",
+      "level": "Y",
+      "route": "bağ ve görev gerekli",
+      "branches": [
+        "K16.1"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Nokta, büyük harf ve satır sonu başlıkta da vardır.",
+      "references": [
+        "experiments/p472_yuklem_niteleme/bag.py#6"
+      ]
+    },
+    {
+      "feature": "gelecek_zaman_bagi",
+      "label": "Gelecek zaman bağı",
+      "level": "S",
+      "route": "anlam veya gönderge gerekli",
+      "branches": [
+        "K16.1"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Gelecek biçimi niyet, varsayım veya niteleme de taşıyabilir.",
+      "references": [
+        "experiments/p472_yuklem_niteleme/bag.py#6"
+      ]
+    },
+    {
+      "feature": "gelecek_sifat_fiili",
+      "label": "Gelecek sıfat-fiil biçimi",
+      "level": "A",
+      "route": "tam hedef adayları",
+      "branches": [
+        "K16.2",
+        "K16.3"
+      ],
+      "train": 578,
+      "pre": 578,
+      "post": 578,
+      "a3": null,
+      "diff": 0,
+      "documents": 153,
+      "guard": "TAM_FUT rakibi varsa sus. İşaret adlaşma ile nitelemeyi birbirinden ayırmaz.",
+      "references": [
+        "experiments/p445_niteleyici_ad/nitele.py#7",
+        "experiments/p472_yuklem_niteleme/bag.py#7",
+        "experiments/p472_yuklem_niteleme/bag.py#8"
+      ]
+    },
+    {
+      "feature": "icerik_isteyen_ad",
+      "label": "Ad içerik tümleci istiyor",
+      "level": "S",
+      "route": "anlam veya gönderge gerekli",
+      "branches": [
+        "K16.3"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Her yakın ad bir içerik yargısı yönetmez.",
+      "references": [
+        "experiments/p472_yuklem_niteleme/bag.py#8"
+      ]
+    },
+    {
+      "feature": "iyelikli_yan_cumle",
+      "label": "İyelikli yan cümle",
+      "level": "Y",
+      "route": "bağ ve görev gerekli",
+      "branches": [
+        "K16.3"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Başka adın iç iyeliği veya adlaşmış nesne olasılığı kalabilir.",
+      "references": [
+        "experiments/p472_yuklem_niteleme/bag.py#8"
+      ]
+    },
+    {
+      "feature": "sifat_fiili_bagi",
+      "label": "Sıfat-fiil bağı",
+      "level": "Y",
+      "route": "bağ ve görev gerekli",
+      "branches": [
+        "K16.4"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Adlaşmış sıfat-fiilin açık bir ad başı olmayabilir.",
+      "references": [
+        "experiments/p472_yuklem_niteleme/bag.py#9"
+      ]
+    },
+    {
+      "feature": "ettiren_katilimci",
+      "label": "Ettiren katılımcı",
+      "level": "S",
+      "route": "anlam veya gönderge gerekli",
+      "branches": [
+        "K17.1"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Özne ve nesne sayısı tek başına ettiren kişiyi göstermez.",
+      "references": [
+        "experiments/p473_gecmis_ve_cati/bag.py#7"
+      ]
+    },
+    {
+      "feature": "eylemi_yaptirma_veya_hareket_ettirme",
+      "label": "Yaptırma veya hareket ettirme",
+      "level": "S",
+      "route": "anlam veya gönderge gerekli",
+      "branches": [
+        "K17.1"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "VOICE_CAUS olasılığı kalıplaşmış bir gövdede de bulunabilir.",
+      "references": [
+        "experiments/p473_gecmis_ve_cati/bag.py#7"
+      ]
+    },
+    {
+      "feature": "edilgen_cerceve",
+      "label": "Edilgen çerçeve",
+      "level": "S",
+      "route": "anlam veya gönderge gerekli",
+      "branches": [
+        "K17.2"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "VOICE_PASS etiketi kendiliğinden hareketi de temsil edebilir.",
+      "references": [
+        "experiments/p473_gecmis_ve_cati/bag.py#8"
+      ]
+    },
+    {
+      "feature": "etkilenen_one_cikiyor",
+      "label": "Etkilenen öne çıkıyor",
+      "level": "S",
+      "route": "anlam veya gönderge gerekli",
+      "branches": [
+        "K17.2"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Cümlenin ilk adı çoğu zaman konu olabilir. Diziliş yeterli olmaz.",
+      "references": [
+        "experiments/p473_gecmis_ve_cati/bag.py#8"
+      ]
+    },
+    {
+      "feature": "ozne_kendi_eyleminden_etkileniyor",
+      "label": "Özne kendi eyleminden etkileniyor",
+      "level": "S",
+      "route": "anlam veya gönderge gerekli",
+      "branches": [
+        "K17.3"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Dönüşlülük, edilgenlik ve kendiliğinden hareket birbirine karışabilir.",
+      "references": [
+        "experiments/p473_gecmis_ve_cati/bag.py#9"
+      ]
+    },
+    {
+      "feature": "donuslu_ek_siniri",
+      "label": "Dönüşlü ek sınırı",
+      "level": "S",
+      "route": "anlam veya gönderge gerekli",
+      "branches": [
+        "K17.3"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Kanonik anahtar yüzeydeki ek konumunu tek başına vermez. Eksik yolu icat etme.",
+      "references": [
+        "experiments/p473_gecmis_ve_cati/bag.py#9"
+      ]
+    },
+    {
+      "feature": "yan_cumle_siniri",
+      "label": "Yan cümle sınırı",
+      "level": "Y",
+      "route": "bağ ve görev gerekli",
+      "branches": [
+        "K18.1"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Tek virgül veya tek fiilimsi sınırın iki ucunu belirlemez.",
+      "references": [
+        "experiments/p463_yerel_bag/bag.py#5"
+      ]
+    },
+    {
+      "feature": "yerel_bas_tek",
+      "label": "Yerel baş tek",
+      "level": "Y",
+      "route": "bağ ve görev gerekli",
+      "branches": [
+        "K18.1"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Görünen tek fiil örtük veya uzaktaki başı dışlamaz.",
+      "references": [
+        "experiments/p463_yerel_bag/bag.py#5"
+      ]
+    },
+    {
+      "feature": "esgudum_siniri",
+      "label": "Eşgüdüm sınırı",
+      "level": "Y",
+      "route": "bağ ve görev gerekli",
+      "branches": [
+        "K18.2"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "“Ve” ile “veya” iki sözcük, iki öbek ya da iki cümleyi bağlayabilir.",
+      "references": [
+        "experiments/p461_paylasilan_bas/bag.py#9"
+      ]
+    },
+    {
+      "feature": "ortak_bas_kaniti",
+      "label": "Ortak baş kanıtı",
+      "level": "Y",
+      "route": "bağ ve görev gerekli",
+      "branches": [
+        "K18.2"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Bir öğede eksik görünen baş diğer öğeden otomatik aktarılamaz.",
+      "references": [
+        "experiments/p461_paylasilan_bas/bag.py#9"
+      ]
+    },
+    {
+      "feature": "ilk_ogede_derece",
+      "label": "İlk öğede derece",
+      "level": "Y",
+      "route": "bağ ve görev gerekli",
+      "branches": [
+        "K18.3"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Hiç sözü geniş kapsama veya olumsuzluğa da bağlanabilir.",
+      "references": [
+        "experiments/p471_derece_kapsam/bag.py#9"
+      ]
+    },
+    {
+      "feature": "ikinci_ogede_ayri_derece",
+      "label": "İkinci öğede ayrı derece",
+      "level": "Y",
+      "route": "bağ ve görev gerekli",
+      "branches": [
+        "K18.3"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "İki belirteç iki ayrı kapsamı tek başına kanıtlamaz.",
+      "references": [
+        "experiments/p471_derece_kapsam/bag.py#9"
+      ]
+    },
+    {
+      "feature": "eyleyici_veya_arac_adi",
+      "label": "Eyleyici veya araç adı",
+      "level": "S",
+      "route": "anlam veya gönderge gerekli",
+      "branches": [
+        "K19.1"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Yapım eki görünümü özel ad veya başka bir anlamla çakışabilir.",
+      "references": [
+        "experiments/p453_arac_adi/bag.py#6"
+      ]
+    },
+    {
+      "feature": "fiilden_turetim_kaniti",
+      "label": "Fiilden türetim kanıtı",
+      "level": "S",
+      "route": "anlam veya gönderge gerekli",
+      "branches": [
+        "K19.1"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "V_AGENT adayı hazır ad kökünden üstün sayılmaz.",
+      "references": [
+        "experiments/p453_arac_adi/bag.py#6"
+      ]
+    },
+    {
+      "feature": "addan_fiil_kaniti",
+      "label": "Addan fiil türetme kanıtı",
+      "level": "S",
+      "route": "anlam veya gönderge gerekli",
+      "branches": [
+        "K19.2"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Aynı son tür hazır fiil tabanıyla da üretilebilir.",
+      "references": [
+        "experiments/p452_fiil_tabani/bag.py#8"
+      ]
+    },
+    {
+      "feature": "dogrudan_fiil_tabani_kaniti",
+      "label": "Doğrudan fiil tabanı kanıtı",
+      "level": "S",
+      "route": "anlam veya gönderge gerekli",
+      "branches": [
+        "K19.3"
+      ],
+      "train": null,
+      "pre": null,
+      "post": null,
+      "a3": null,
+      "diff": null,
+      "documents": null,
+      "guard": "Adayda hazır fiil bulunması diğer türetimi elemez.",
+      "references": [
+        "experiments/p452_fiil_tabani/bag.py#9"
+      ]
+    }
+  ],
+  "comparison": {
+    "totals": {
+      "sentences": 27512,
+      "contents": 26957,
+      "documents": 271,
+      "tokens": 364498,
+      "counts": {
+        "uygun": 295907,
+        "sözcük dışı": 60996,
+        "aday yok": 5190,
+        "eşlenmedi": 2291,
+        "kontrol": 55,
+        "sınır": 59
+      },
+      "compared": 295907,
+      "mismatches": 0,
+      "any_signal": 72847,
+      "beyond_a3": 69455,
+      "direct_positive": 3644,
+      "left_available": 423,
+      "left_plural": 5,
+      "features": 98,
+      "branches": 62,
+      "uses": 131,
+      "levels": {
+        "Y": 44,
+        "S": 42,
+        "A": 6,
+        "C": 3,
+        "B": 3
+      },
+      "measured": 12,
+      "observed": 8,
+      "with_observable": 18,
+      "all_observable": 0,
+      "unresolved_features": 86,
+      "referenced": 86
+    },
+    "branches": [
+      {
+        "branch": "K01.1",
+        "reading": "Adı niteleyen sıfat",
+        "requires": [
+          "ad_basi_var",
+          "nitelik_ada_bagli"
+        ],
+        "direct": [],
+        "observable": [],
+        "unseen": [],
+        "missing": [
+          "ad_basi_var",
+          "nitelik_ada_bagli"
+        ],
+        "syntax": [
+          "ad_basi_var",
+          "nitelik_ada_bagli"
+        ],
+        "semantics": []
+      },
+      {
+        "branch": "K01.2",
+        "reading": "Derece zarfı",
+        "requires": [
+          "derecelenebilir_bas",
+          "derece_ozellik_veya_eylemde"
+        ],
+        "direct": [],
+        "observable": [],
+        "unseen": [],
+        "missing": [
+          "derecelenebilir_bas",
+          "derece_ozellik_veya_eylemde"
+        ],
+        "syntax": [
+          "derece_ozellik_veya_eylemde"
+        ],
+        "semantics": [
+          "derecelenebilir_bas"
+        ]
+      },
+      {
+        "branch": "K01.3",
+        "reading": "Karşılaştırma bağı",
+        "requires": [
+          "ayrilma_obegi",
+          "iki_alternatif_karsilasiyor"
+        ],
+        "direct": [],
+        "observable": [],
+        "unseen": [],
+        "missing": [
+          "ayrilma_obegi",
+          "iki_alternatif_karsilasiyor"
+        ],
+        "syntax": [
+          "ayrilma_obegi"
+        ],
+        "semantics": [
+          "iki_alternatif_karsilasiyor"
+        ]
+      },
+      {
+        "branch": "K02.1",
+        "reading": "Özel ad",
+        "requires": [
+          "belirli_gonderge",
+          "ad_veya_unvan_bagi"
+        ],
+        "direct": [],
+        "observable": [],
+        "unseen": [],
+        "missing": [
+          "belirli_gonderge",
+          "ad_veya_unvan_bagi"
+        ],
+        "syntax": [
+          "ad_veya_unvan_bagi"
+        ],
+        "semantics": [
+          "belirli_gonderge"
+        ]
+      },
+      {
+        "branch": "K02.2",
+        "reading": "Tür adı",
+        "requires": [
+          "tur_gondergesi",
+          "ad_cekimi"
+        ],
+        "direct": [],
+        "observable": [
+          "ad_cekimi"
+        ],
+        "unseen": [],
+        "missing": [
+          "tur_gondergesi"
+        ],
+        "syntax": [],
+        "semantics": [
+          "tur_gondergesi"
+        ]
+      },
+      {
+        "branch": "K03.1",
+        "reading": "İlgi ekli tamlayan",
+        "requires": [
+          "tamlanan_bulundu",
+          "ilgi_bagi_hedeften_basliyor"
+        ],
+        "direct": [],
+        "observable": [],
+        "unseen": [],
+        "missing": [
+          "tamlanan_bulundu",
+          "ilgi_bagi_hedeften_basliyor"
+        ],
+        "syntax": [
+          "tamlanan_bulundu",
+          "ilgi_bagi_hedeften_basliyor"
+        ],
+        "semantics": []
+      },
+      {
+        "branch": "K03.2",
+        "reading": "İyelikli tamlanan",
+        "requires": [
+          "tamlayan_cozuldu",
+          "hedef_tamlanan"
+        ],
+        "direct": [],
+        "observable": [],
+        "unseen": [],
+        "missing": [
+          "tamlayan_cozuldu",
+          "hedef_tamlanan"
+        ],
+        "syntax": [
+          "tamlayan_cozuldu",
+          "hedef_tamlanan"
+        ],
+        "semantics": []
+      },
+      {
+        "branch": "K03.3",
+        "reading": "Belirtisiz ad tamlaması",
+        "requires": [
+          "tur_bildiren_yalin_ad",
+          "birlesik_adi_bitiren_bas"
+        ],
+        "direct": [],
+        "observable": [],
+        "unseen": [],
+        "missing": [
+          "tur_bildiren_yalin_ad",
+          "birlesik_adi_bitiren_bas"
+        ],
+        "syntax": [
+          "birlesik_adi_bitiren_bas"
+        ],
+        "semantics": [
+          "tur_bildiren_yalin_ad"
+        ]
+      },
+      {
+        "branch": "K04.1",
+        "reading": "Belirtili nesne",
+        "requires": [
+          "yerel_gecisli_eylem",
+          "hedef_belirtili_nesne"
+        ],
+        "direct": [],
+        "observable": [],
+        "unseen": [],
+        "missing": [
+          "yerel_gecisli_eylem",
+          "hedef_belirtili_nesne"
+        ],
+        "syntax": [
+          "hedef_belirtili_nesne"
+        ],
+        "semantics": [
+          "yerel_gecisli_eylem"
+        ]
+      },
+      {
+        "branch": "K04.2",
+        "reading": "Yalın iyelikli baş",
+        "requires": [
+          "hedef_tamlanan",
+          "dis_hal_yok"
+        ],
+        "direct": [],
+        "observable": [
+          "dis_hal_yok"
+        ],
+        "unseen": [],
+        "missing": [
+          "hedef_tamlanan"
+        ],
+        "syntax": [
+          "hedef_tamlanan"
+        ],
+        "semantics": []
+      },
+      {
+        "branch": "K04.3",
+        "reading": "İyelikten sonra belirtme",
+        "requires": [
+          "hedef_tamlanan",
+          "hedef_belirtili_nesne"
+        ],
+        "direct": [],
+        "observable": [],
+        "unseen": [],
+        "missing": [
+          "hedef_tamlanan",
+          "hedef_belirtili_nesne"
+        ],
+        "syntax": [
+          "hedef_tamlanan",
+          "hedef_belirtili_nesne"
+        ],
+        "semantics": []
+      },
+      {
+        "branch": "K05.1",
+        "reading": "Çoğul ad ve tekil iyelik",
+        "requires": [
+          "ad_cogul_kanitli",
+          "sahip_ucuncu_tekil"
+        ],
+        "direct": [],
+        "observable": [
+          "ad_cogul_kanitli"
+        ],
+        "unseen": [],
+        "missing": [
+          "sahip_ucuncu_tekil"
+        ],
+        "syntax": [],
+        "semantics": [
+          "sahip_ucuncu_tekil"
+        ]
+      },
+      {
+        "branch": "K05.2",
+        "reading": "Çoğul ad ve çoğul iyelik",
+        "requires": [
+          "ad_cogul_kanitli",
+          "sahip_ucuncu_cogul"
+        ],
+        "direct": [],
+        "observable": [
+          "ad_cogul_kanitli"
+        ],
+        "unseen": [],
+        "missing": [
+          "sahip_ucuncu_cogul"
+        ],
+        "syntax": [],
+        "semantics": [
+          "sahip_ucuncu_cogul"
+        ]
+      },
+      {
+        "branch": "K05.3",
+        "reading": "Tekil ad ve çoğul iyelik",
+        "requires": [
+          "ad_tekil_kanitli",
+          "sahip_ucuncu_cogul"
+        ],
+        "direct": [],
+        "observable": [],
+        "unseen": [],
+        "missing": [
+          "ad_tekil_kanitli",
+          "sahip_ucuncu_cogul"
+        ],
+        "syntax": [
+          "ad_tekil_kanitli"
+        ],
+        "semantics": [
+          "sahip_ucuncu_cogul"
+        ]
+      },
+      {
+        "branch": "K05.4",
+        "reading": "Çoğul ad ve ilgi",
+        "requires": [
+          "ad_cogul_kanitli",
+          "ilgi_bagi_hedeften_basliyor"
+        ],
+        "direct": [],
+        "observable": [
+          "ad_cogul_kanitli"
+        ],
+        "unseen": [],
+        "missing": [
+          "ilgi_bagi_hedeften_basliyor"
+        ],
+        "syntax": [
+          "ilgi_bagi_hedeften_basliyor"
+        ],
+        "semantics": []
+      },
+      {
+        "branch": "K05.5",
+        "reading": "İkinci kişi iyeliği",
+        "requires": [
+          "ikinci_tekil_sahip",
+          "hedef_tamlanan"
+        ],
+        "direct": [],
+        "observable": [],
+        "unseen": [],
+        "missing": [
+          "ikinci_tekil_sahip",
+          "hedef_tamlanan"
+        ],
+        "syntax": [
+          "hedef_tamlanan"
+        ],
+        "semantics": [
+          "ikinci_tekil_sahip"
+        ]
+      },
+      {
+        "branch": "K06.1",
+        "reading": "Bağlamdan tamamlanan iyelik",
+        "requires": [
+          "butun_tekil_gondergeli",
+          "parca_butune_bagli",
+          "hedef_tamlanan"
+        ],
+        "direct": [],
+        "observable": [],
+        "unseen": [],
+        "missing": [
+          "butun_tekil_gondergeli",
+          "parca_butune_bagli",
+          "hedef_tamlanan"
+        ],
+        "syntax": [
+          "hedef_tamlanan"
+        ],
+        "semantics": [
+          "butun_tekil_gondergeli",
+          "parca_butune_bagli"
+        ]
+      },
+      {
+        "branch": "K06.2",
+        "reading": "Parçanın belirtme hâli",
+        "requires": [
+          "parca_ayri_nesne",
+          "hedef_belirtili_nesne"
+        ],
+        "direct": [],
+        "observable": [],
+        "unseen": [],
+        "missing": [
+          "parca_ayri_nesne",
+          "hedef_belirtili_nesne"
+        ],
+        "syntax": [
+          "parca_ayri_nesne",
+          "hedef_belirtili_nesne"
+        ],
+        "semantics": []
+      },
+      {
+        "branch": "K07.1",
+        "reading": "Seçilen etiket",
+        "requires": [
+          "etiket_ad_siniri",
+          "hedef_belirtili_nesne"
+        ],
+        "direct": [],
+        "observable": [],
+        "unseen": [],
+        "missing": [
+          "etiket_ad_siniri",
+          "hedef_belirtili_nesne"
+        ],
+        "syntax": [
+          "etiket_ad_siniri",
+          "hedef_belirtili_nesne"
+        ],
+        "semantics": []
+      },
+      {
+        "branch": "K07.2",
+        "reading": "İşlem ortamı",
+        "requires": [
+          "arac_adi_sonu",
+          "ortam_bildiriyor"
+        ],
+        "direct": [],
+        "observable": [],
+        "unseen": [],
+        "missing": [
+          "arac_adi_sonu",
+          "ortam_bildiriyor"
+        ],
+        "syntax": [
+          "arac_adi_sonu"
+        ],
+        "semantics": [
+          "ortam_bildiriyor"
+        ]
+      },
+      {
+        "branch": "K07.3",
+        "reading": "Araca bağlı tamlayan",
+        "requires": [
+          "arac_adi_sonu",
+          "ilgi_bagi_hedeften_basliyor"
+        ],
+        "direct": [],
+        "observable": [],
+        "unseen": [],
+        "missing": [
+          "arac_adi_sonu",
+          "ilgi_bagi_hedeften_basliyor"
+        ],
+        "syntax": [
+          "arac_adi_sonu",
+          "ilgi_bagi_hedeften_basliyor"
+        ],
+        "semantics": []
+      },
+      {
+        "branch": "K07.4",
+        "reading": "Doğrudan yönerge",
+        "requires": [
+          "muhataba_yonelik_is",
+          "hedef_komut_yuklemi"
+        ],
+        "direct": [],
+        "observable": [],
+        "unseen": [],
+        "missing": [
+          "muhataba_yonelik_is",
+          "hedef_komut_yuklemi"
+        ],
+        "syntax": [
+          "hedef_komut_yuklemi"
+        ],
+        "semantics": [
+          "muhataba_yonelik_is"
+        ]
+      },
+      {
+        "branch": "K08.1",
+        "reading": "Eylem adı",
+        "requires": [
+          "islem_adi_bagi",
+          "paralel_gorev_veya_aciklama"
+        ],
+        "direct": [],
+        "observable": [],
+        "unseen": [],
+        "missing": [
+          "islem_adi_bagi",
+          "paralel_gorev_veya_aciklama"
+        ],
+        "syntax": [
+          "islem_adi_bagi",
+          "paralel_gorev_veya_aciklama"
+        ],
+        "semantics": []
+      },
+      {
+        "branch": "K08.2",
+        "reading": "Ad tamlamasında fiilimsi",
+        "requires": [
+          "ad_basi_var",
+          "eylem_adi_belirten"
+        ],
+        "direct": [],
+        "observable": [],
+        "unseen": [],
+        "missing": [
+          "ad_basi_var",
+          "eylem_adi_belirten"
+        ],
+        "syntax": [
+          "ad_basi_var",
+          "eylem_adi_belirten"
+        ],
+        "semantics": []
+      },
+      {
+        "branch": "K08.3",
+        "reading": "Olumsuz emir",
+        "requires": [
+          "hedef_komut_yuklemi",
+          "yasak_hedef_eylemde"
+        ],
+        "direct": [],
+        "observable": [],
+        "unseen": [],
+        "missing": [
+          "hedef_komut_yuklemi",
+          "yasak_hedef_eylemde"
+        ],
+        "syntax": [
+          "hedef_komut_yuklemi"
+        ],
+        "semantics": [
+          "yasak_hedef_eylemde"
+        ]
+      },
+      {
+        "branch": "K08.4",
+        "reading": "Olumsuz eylem adı",
+        "requires": [
+          "islem_adi_bagi",
+          "olumsuzluk_hedef_fiilde"
+        ],
+        "direct": [],
+        "observable": [
+          "olumsuzluk_hedef_fiilde"
+        ],
+        "unseen": [],
+        "missing": [
+          "islem_adi_bagi"
+        ],
+        "syntax": [
+          "islem_adi_bagi"
+        ],
+        "semantics": []
+      },
+      {
+        "branch": "K09.1",
+        "reading": "Birinci tekil istek",
+        "requires": [
+          "konusan_eyleyici",
+          "istek_kipi_bagi"
+        ],
+        "direct": [],
+        "observable": [],
+        "unseen": [],
+        "missing": [
+          "konusan_eyleyici",
+          "istek_kipi_bagi"
+        ],
+        "syntax": [
+          "istek_kipi_bagi"
+        ],
+        "semantics": [
+          "konusan_eyleyici"
+        ]
+      },
+      {
+        "branch": "K09.2",
+        "reading": "Ad yüklemi",
+        "requires": [
+          "ad_yuklemi",
+          "ozne_birinci_tekil"
+        ],
+        "direct": [],
+        "observable": [],
+        "unseen": [],
+        "missing": [
+          "ad_yuklemi",
+          "ozne_birinci_tekil"
+        ],
+        "syntax": [
+          "ad_yuklemi",
+          "ozne_birinci_tekil"
+        ],
+        "semantics": []
+      },
+      {
+        "branch": "K09.3",
+        "reading": "Koşullu eylem",
+        "requires": [
+          "eylem_yuklemi",
+          "kosul_bagi"
+        ],
+        "direct": [],
+        "observable": [],
+        "unseen": [],
+        "missing": [
+          "eylem_yuklemi",
+          "kosul_bagi"
+        ],
+        "syntax": [
+          "eylem_yuklemi",
+          "kosul_bagi"
+        ],
+        "semantics": []
+      },
+      {
+        "branch": "K09.4",
+        "reading": "Geçmiş eylem",
+        "requires": [
+          "eylem_yuklemi",
+          "gecmis_olay"
+        ],
+        "direct": [],
+        "observable": [],
+        "unseen": [],
+        "missing": [
+          "eylem_yuklemi",
+          "gecmis_olay"
+        ],
+        "syntax": [
+          "eylem_yuklemi"
+        ],
+        "semantics": [
+          "gecmis_olay"
+        ]
+      },
+      {
+        "branch": "K09.5",
+        "reading": "Birinci tekil iyelik",
+        "requires": [
+          "hedef_tamlanan",
+          "konusan_sahip"
+        ],
+        "direct": [],
+        "observable": [],
+        "unseen": [],
+        "missing": [
+          "hedef_tamlanan",
+          "konusan_sahip"
+        ],
+        "syntax": [
+          "hedef_tamlanan"
+        ],
+        "semantics": [
+          "konusan_sahip"
+        ]
+      },
+      {
+        "branch": "K10.1",
+        "reading": "Zorunluluk ilişkisi",
+        "requires": [
+          "mastar_oznesi_uyumlu",
+          "zorunluluk_yuklemi"
+        ],
+        "direct": [],
+        "observable": [],
+        "unseen": [],
+        "missing": [
+          "mastar_oznesi_uyumlu",
+          "zorunluluk_yuklemi"
+        ],
+        "syntax": [
+          "mastar_oznesi_uyumlu"
+        ],
+        "semantics": [
+          "zorunluluk_yuklemi"
+        ]
+      },
+      {
+        "branch": "K10.2",
+        "reading": "Birleşik yüklemin fiili",
+        "requires": [
+          "ad_ve_fiil_ortak_anlam",
+          "hedef_yardimci_fiil"
+        ],
+        "direct": [],
+        "observable": [],
+        "unseen": [],
+        "missing": [
+          "ad_ve_fiil_ortak_anlam",
+          "hedef_yardimci_fiil"
+        ],
+        "syntax": [],
+        "semantics": [
+          "ad_ve_fiil_ortak_anlam",
+          "hedef_yardimci_fiil"
+        ]
+      },
+      {
+        "branch": "K11.1",
+        "reading": "İlk fiil",
+        "requires": [
+          "ayni_tabanli_karsit_cift",
+          "ortak_zaman_siniri",
+          "ilk_oge"
+        ],
+        "direct": [],
+        "observable": [
+          "ayni_tabanli_karsit_cift",
+          "ilk_oge"
+        ],
+        "unseen": [
+          "ayni_tabanli_karsit_cift",
+          "ilk_oge"
+        ],
+        "missing": [
+          "ortak_zaman_siniri"
+        ],
+        "syntax": [
+          "ortak_zaman_siniri"
+        ],
+        "semantics": []
+      },
+      {
+        "branch": "K11.2",
+        "reading": "İkinci fiil",
+        "requires": [
+          "ayni_tabanli_karsit_cift",
+          "ortak_zaman_siniri",
+          "ikinci_oge"
+        ],
+        "direct": [],
+        "observable": [
+          "ayni_tabanli_karsit_cift",
+          "ikinci_oge"
+        ],
+        "unseen": [
+          "ayni_tabanli_karsit_cift",
+          "ikinci_oge"
+        ],
+        "missing": [
+          "ortak_zaman_siniri"
+        ],
+        "syntax": [
+          "ortak_zaman_siniri"
+        ],
+        "semantics": []
+      },
+      {
+        "branch": "K12.1",
+        "reading": "Geniş zamanlı zarf-fiil",
+        "requires": [
+          "zaman_bagi",
+          "eylem_cercevesi_dogrulandi",
+          "genis_zaman_govdesi"
+        ],
+        "direct": [],
+        "observable": [
+          "genis_zaman_govdesi"
+        ],
+        "unseen": [
+          "genis_zaman_govdesi"
+        ],
+        "missing": [
+          "zaman_bagi",
+          "eylem_cercevesi_dogrulandi"
+        ],
+        "syntax": [
+          "zaman_bagi"
+        ],
+        "semantics": [
+          "eylem_cercevesi_dogrulandi"
+        ]
+      },
+      {
+        "branch": "K12.2",
+        "reading": "Ad veya sıfatla durum",
+        "requires": [
+          "zaman_bagi",
+          "durum_yuklemi"
+        ],
+        "direct": [],
+        "observable": [],
+        "unseen": [],
+        "missing": [
+          "zaman_bagi",
+          "durum_yuklemi"
+        ],
+        "syntax": [
+          "zaman_bagi",
+          "durum_yuklemi"
+        ],
+        "semantics": []
+      },
+      {
+        "branch": "K13.1",
+        "reading": "Eylem adı ve ayrılma",
+        "requires": [
+          "eylem_zaman_dayanagi",
+          "once_kapsami_dogrulandi"
+        ],
+        "direct": [],
+        "observable": [],
+        "unseen": [],
+        "missing": [
+          "eylem_zaman_dayanagi",
+          "once_kapsami_dogrulandi"
+        ],
+        "syntax": [
+          "once_kapsami_dogrulandi"
+        ],
+        "semantics": [
+          "eylem_zaman_dayanagi"
+        ]
+      },
+      {
+        "branch": "K13.2",
+        "reading": "Ayrılma tümleci",
+        "requires": [
+          "ayrilma_isteyen_yuklem",
+          "eylem_adi_kaynak"
+        ],
+        "direct": [],
+        "observable": [],
+        "unseen": [],
+        "missing": [
+          "ayrilma_isteyen_yuklem",
+          "eylem_adi_kaynak"
+        ],
+        "syntax": [],
+        "semantics": [
+          "ayrilma_isteyen_yuklem",
+          "eylem_adi_kaynak"
+        ]
+      },
+      {
+        "branch": "K13.3",
+        "reading": "Yapılmadan gerçekleşen iş",
+        "requires": [
+          "eylem_bagi",
+          "is_atlaniyor",
+          "madan_bicimi"
+        ],
+        "direct": [
+          "madan_bicimi"
+        ],
+        "observable": [
+          "madan_bicimi"
+        ],
+        "unseen": [],
+        "missing": [
+          "eylem_bagi",
+          "is_atlaniyor"
+        ],
+        "syntax": [
+          "eylem_bagi"
+        ],
+        "semantics": [
+          "is_atlaniyor"
+        ]
+      },
+      {
+        "branch": "K13.4",
+        "reading": "Olumsuz ön koşul",
+        "requires": [
+          "kosul_bagi",
+          "gerekli_is_yok",
+          "madan_bicimi"
+        ],
+        "direct": [
+          "madan_bicimi"
+        ],
+        "observable": [
+          "madan_bicimi"
+        ],
+        "unseen": [],
+        "missing": [
+          "kosul_bagi",
+          "gerekli_is_yok"
+        ],
+        "syntax": [
+          "kosul_bagi"
+        ],
+        "semantics": [
+          "gerekli_is_yok"
+        ]
+      },
+      {
+        "branch": "K13.5",
+        "reading": "Kaçınılmazlık kalıbı",
+        "requires": [
+          "kacinilmazlik_kalibi",
+          "madan_bicimi"
+        ],
+        "direct": [
+          "madan_bicimi"
+        ],
+        "observable": [
+          "madan_bicimi"
+        ],
+        "unseen": [],
+        "missing": [
+          "kacinilmazlik_kalibi"
+        ],
+        "syntax": [],
+        "semantics": [
+          "kacinilmazlik_kalibi"
+        ]
+      },
+      {
+        "branch": "K13.6",
+        "reading": "-maksızın zarf-fiili",
+        "requires": [
+          "eylem_bagi",
+          "maksizin_bicimi"
+        ],
+        "direct": [
+          "maksizin_bicimi"
+        ],
+        "observable": [
+          "maksizin_bicimi"
+        ],
+        "unseen": [],
+        "missing": [
+          "eylem_bagi"
+        ],
+        "syntax": [
+          "eylem_bagi"
+        ],
+        "semantics": []
+      },
+      {
+        "branch": "K14.1",
+        "reading": "Eylem zinciri",
+        "requires": [
+          "iki_eylem_ayni_ozne",
+          "sirali_veya_birlesik_hareket"
+        ],
+        "direct": [],
+        "observable": [],
+        "unseen": [],
+        "missing": [
+          "iki_eylem_ayni_ozne",
+          "sirali_veya_birlesik_hareket"
+        ],
+        "syntax": [
+          "iki_eylem_ayni_ozne"
+        ],
+        "semantics": [
+          "sirali_veya_birlesik_hareket"
+        ]
+      },
+      {
+        "branch": "K14.2",
+        "reading": "Ad öbeği başı",
+        "requires": [
+          "olculen_veya_nitelenen_ad",
+          "ad_obegi_basi"
+        ],
+        "direct": [],
+        "observable": [],
+        "unseen": [],
+        "missing": [
+          "olculen_veya_nitelenen_ad",
+          "ad_obegi_basi"
+        ],
+        "syntax": [
+          "olculen_veya_nitelenen_ad",
+          "ad_obegi_basi"
+        ],
+        "semantics": []
+      },
+      {
+        "branch": "K15.1",
+        "reading": "Yoksunluk sıfatı",
+        "requires": [
+          "yoksunluk_anlami",
+          "durum_veya_ad_niteligi"
+        ],
+        "direct": [],
+        "observable": [],
+        "unseen": [],
+        "missing": [
+          "yoksunluk_anlami",
+          "durum_veya_ad_niteligi"
+        ],
+        "syntax": [
+          "durum_veya_ad_niteligi"
+        ],
+        "semantics": [
+          "yoksunluk_anlami"
+        ]
+      },
+      {
+        "branch": "K15.2",
+        "reading": "Tarz zarfı",
+        "requires": [
+          "ca_bicimi",
+          "eylemin_tarzi"
+        ],
+        "direct": [
+          "ca_bicimi"
+        ],
+        "observable": [
+          "ca_bicimi"
+        ],
+        "unseen": [],
+        "missing": [
+          "eylemin_tarzi"
+        ],
+        "syntax": [
+          "eylemin_tarzi"
+        ],
+        "semantics": []
+      },
+      {
+        "branch": "K15.3",
+        "reading": "Niteleyen -CA",
+        "requires": [
+          "ca_bicimi",
+          "nitelik_ada_bagli"
+        ],
+        "direct": [
+          "ca_bicimi"
+        ],
+        "observable": [
+          "ca_bicimi"
+        ],
+        "unseen": [],
+        "missing": [
+          "nitelik_ada_bagli"
+        ],
+        "syntax": [
+          "nitelik_ada_bagli"
+        ],
+        "semantics": []
+      },
+      {
+        "branch": "K15.4",
+        "reading": "Eşitlik hâli",
+        "requires": [
+          "ca_bicimi",
+          "esitlik_hal_bagi"
+        ],
+        "direct": [
+          "ca_bicimi"
+        ],
+        "observable": [
+          "ca_bicimi"
+        ],
+        "unseen": [],
+        "missing": [
+          "esitlik_hal_bagi"
+        ],
+        "syntax": [],
+        "semantics": [
+          "esitlik_hal_bagi"
+        ]
+      },
+      {
+        "branch": "K16.1",
+        "reading": "Gelecek zaman yüklemi",
+        "requires": [
+          "bagimsiz_yargi",
+          "gelecek_zaman_bagi"
+        ],
+        "direct": [],
+        "observable": [],
+        "unseen": [],
+        "missing": [
+          "bagimsiz_yargi",
+          "gelecek_zaman_bagi"
+        ],
+        "syntax": [
+          "bagimsiz_yargi"
+        ],
+        "semantics": [
+          "gelecek_zaman_bagi"
+        ]
+      },
+      {
+        "branch": "K16.2",
+        "reading": "Gelecekteki olayı niteleyen sıfat-fiil",
+        "requires": [
+          "nitelik_ada_bagli",
+          "gelecek_sifat_fiili"
+        ],
+        "direct": [],
+        "observable": [
+          "gelecek_sifat_fiili"
+        ],
+        "unseen": [],
+        "missing": [
+          "nitelik_ada_bagli"
+        ],
+        "syntax": [
+          "nitelik_ada_bagli"
+        ],
+        "semantics": []
+      },
+      {
+        "branch": "K16.3",
+        "reading": "Adlaşmış gelecek içerik",
+        "requires": [
+          "icerik_isteyen_ad",
+          "iyelikli_yan_cumle",
+          "gelecek_sifat_fiili"
+        ],
+        "direct": [],
+        "observable": [
+          "gelecek_sifat_fiili"
+        ],
+        "unseen": [],
+        "missing": [
+          "icerik_isteyen_ad",
+          "iyelikli_yan_cumle"
+        ],
+        "syntax": [
+          "iyelikli_yan_cumle"
+        ],
+        "semantics": [
+          "icerik_isteyen_ad"
+        ]
+      },
+      {
+        "branch": "K16.4",
+        "reading": "Diğer sıfat-fiil",
+        "requires": [
+          "nitelik_ada_bagli",
+          "sifat_fiili_bagi"
+        ],
+        "direct": [],
+        "observable": [],
+        "unseen": [],
+        "missing": [
+          "nitelik_ada_bagli",
+          "sifat_fiili_bagi"
+        ],
+        "syntax": [
+          "nitelik_ada_bagli",
+          "sifat_fiili_bagi"
+        ],
+        "semantics": []
+      },
+      {
+        "branch": "K17.1",
+        "reading": "Ettirgen",
+        "requires": [
+          "ettiren_katilimci",
+          "eylemi_yaptirma_veya_hareket_ettirme"
+        ],
+        "direct": [],
+        "observable": [],
+        "unseen": [],
+        "missing": [
+          "ettiren_katilimci",
+          "eylemi_yaptirma_veya_hareket_ettirme"
+        ],
+        "syntax": [],
+        "semantics": [
+          "ettiren_katilimci",
+          "eylemi_yaptirma_veya_hareket_ettirme"
+        ]
+      },
+      {
+        "branch": "K17.2",
+        "reading": "Edilgen",
+        "requires": [
+          "edilgen_cerceve",
+          "etkilenen_one_cikiyor"
+        ],
+        "direct": [],
+        "observable": [],
+        "unseen": [],
+        "missing": [
+          "edilgen_cerceve",
+          "etkilenen_one_cikiyor"
+        ],
+        "syntax": [],
+        "semantics": [
+          "edilgen_cerceve",
+          "etkilenen_one_cikiyor"
+        ]
+      },
+      {
+        "branch": "K17.3",
+        "reading": "Dönüşlü",
+        "requires": [
+          "ozne_kendi_eyleminden_etkileniyor",
+          "donuslu_ek_siniri"
+        ],
+        "direct": [],
+        "observable": [],
+        "unseen": [],
+        "missing": [
+          "ozne_kendi_eyleminden_etkileniyor",
+          "donuslu_ek_siniri"
+        ],
+        "syntax": [],
+        "semantics": [
+          "ozne_kendi_eyleminden_etkileniyor",
+          "donuslu_ek_siniri"
+        ]
+      },
+      {
+        "branch": "K18.1",
+        "reading": "Yerel bağ",
+        "requires": [
+          "yan_cumle_siniri",
+          "yerel_bas_tek"
+        ],
+        "direct": [],
+        "observable": [],
+        "unseen": [],
+        "missing": [
+          "yan_cumle_siniri",
+          "yerel_bas_tek"
+        ],
+        "syntax": [
+          "yan_cumle_siniri",
+          "yerel_bas_tek"
+        ],
+        "semantics": []
+      },
+      {
+        "branch": "K18.2",
+        "reading": "Paylaşılan baş",
+        "requires": [
+          "esgudum_siniri",
+          "ortak_bas_kaniti"
+        ],
+        "direct": [],
+        "observable": [],
+        "unseen": [],
+        "missing": [
+          "esgudum_siniri",
+          "ortak_bas_kaniti"
+        ],
+        "syntax": [
+          "esgudum_siniri",
+          "ortak_bas_kaniti"
+        ],
+        "semantics": []
+      },
+      {
+        "branch": "K18.3",
+        "reading": "Dar kapsam",
+        "requires": [
+          "ilk_ogede_derece",
+          "ikinci_ogede_ayri_derece"
+        ],
+        "direct": [],
+        "observable": [],
+        "unseen": [],
+        "missing": [
+          "ilk_ogede_derece",
+          "ikinci_ogede_ayri_derece"
+        ],
+        "syntax": [
+          "ilk_ogede_derece",
+          "ikinci_ogede_ayri_derece"
+        ],
+        "semantics": []
+      },
+      {
+        "branch": "K19.1",
+        "reading": "Fiilden kişi veya araç adı",
+        "requires": [
+          "eyleyici_veya_arac_adi",
+          "fiilden_turetim_kaniti"
+        ],
+        "direct": [],
+        "observable": [],
+        "unseen": [],
+        "missing": [
+          "eyleyici_veya_arac_adi",
+          "fiilden_turetim_kaniti"
+        ],
+        "syntax": [],
+        "semantics": [
+          "eyleyici_veya_arac_adi",
+          "fiilden_turetim_kaniti"
+        ]
+      },
+      {
+        "branch": "K19.2",
+        "reading": "Addan fiil ve adlaşma",
+        "requires": [
+          "addan_fiil_kaniti",
+          "islem_adi_bagi"
+        ],
+        "direct": [],
+        "observable": [],
+        "unseen": [],
+        "missing": [
+          "addan_fiil_kaniti",
+          "islem_adi_bagi"
+        ],
+        "syntax": [
+          "islem_adi_bagi"
+        ],
+        "semantics": [
+          "addan_fiil_kaniti"
+        ]
+      },
+      {
+        "branch": "K19.3",
+        "reading": "Doğrudan fiilden adlaşma",
+        "requires": [
+          "dogrudan_fiil_tabani_kaniti",
+          "islem_adi_bagi"
+        ],
+        "direct": [],
+        "observable": [],
+        "unseen": [],
+        "missing": [
+          "dogrudan_fiil_tabani_kaniti",
+          "islem_adi_bagi"
+        ],
+        "syntax": [
+          "islem_adi_bagi"
+        ],
+        "semantics": [
+          "dogrudan_fiil_tabani_kaniti"
+        ]
+      }
+    ],
+    "counts": {
+      "madan_bicimi": {
+        "train": 485,
+        "pre": 485,
+        "post": 485,
+        "a3": 485,
+        "diff": 0,
+        "documents": 127
+      },
+      "maksizin_bicimi": {
+        "train": 24,
+        "pre": 24,
+        "post": 24,
+        "a3": 24,
+        "diff": 0,
+        "documents": 10
+      },
+      "ca_bicimi": {
+        "train": 3135,
+        "pre": 3135,
+        "post": 3135,
+        "a3": 3135,
+        "diff": 0,
+        "documents": 259
+      },
+      "ad_cekimi": {
+        "train": 34035,
+        "pre": 34035,
+        "post": 34035,
+        "a3": null,
+        "diff": 0,
+        "documents": 271
+      },
+      "dis_hal_yok": {
+        "train": 35307,
+        "pre": 35307,
+        "post": 35307,
+        "a3": null,
+        "diff": 0,
+        "documents": 271
+      },
+      "ad_cogul_kanitli": {
+        "train": 85,
+        "pre": 85,
+        "post": 85,
+        "a3": null,
+        "diff": 0,
+        "documents": 24
+      },
+      "olumsuzluk_hedef_fiilde": {
+        "train": 2306,
+        "pre": 2306,
+        "post": 2306,
+        "a3": null,
+        "diff": 0,
+        "documents": 223
+      },
+      "genis_zaman_govdesi": {
+        "train": 0,
+        "pre": 0,
+        "post": 0,
+        "a3": null,
+        "diff": 0,
+        "documents": 0
+      },
+      "gelecek_sifat_fiili": {
+        "train": 578,
+        "pre": 578,
+        "post": 578,
+        "a3": null,
+        "diff": 0,
+        "documents": 153
+      },
+      "ayni_tabanli_karsit_cift": {
+        "train": 0,
+        "pre": 0,
+        "post": 0,
+        "a3": null,
+        "diff": 0,
+        "documents": 0
+      },
+      "ilk_oge": {
+        "train": 0,
+        "pre": 0,
+        "post": 0,
+        "a3": null,
+        "diff": 0,
+        "documents": 0
+      },
+      "ikinci_oge": {
+        "train": 0,
+        "pre": 0,
+        "post": 0,
+        "a3": null,
+        "diff": 0,
+        "documents": 0
+      }
+    },
+    "applied": false
+  },
+  "agent_draft": true,
+  "independent_evaluation": false,
+  "applied": false,
+  "training_applied": false,
+  "model_scored": false,
+  "calibration_applied": false,
+  "production_changed": false,
+  "sealed_test_used": false
+}

@@ -1,0 +1,50 @@
+{
+  "version": "P159-PREPARATION-1",
+  "state": "READY_NOT_RUN",
+  "prepared_utc": "2026-11-27T05:01:36.880319+00:00",
+  "a1_contract_id": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "locked_files_verified": 166,
+  "checks": [
+    "AST",
+    "20 exact existing candidate input schemas",
+    "no reference/score passed to engine",
+    "finite probability/count/sum validation",
+    "candidate-key and ordered-chain preservation",
+    "duplicate candidate rejection",
+    "stable tie mapping under permutation",
+    "P157 archived root launcher and source hashes",
+    "P157/P158 outputs preserved"
+  ],
+  "not_run": [
+    "package installation",
+    "weight download",
+    "GPU allocation/model load",
+    "inference",
+    "training",
+    "A2 fitting"
+  ],
+  "source_commit": "6b719c3c3f367295f6ef336f4f751cf5ff970abc",
+  "model": "jaredpalmer/kev-0.8b@9a45d25e",
+  "integration_status": "SHADOW_DECISION_COMPONENT_NO_A2_OR_PRODUCTION_PROMOTION",
+  "sources_sha256": {
+    "BASLAT.cmd": "c30e2ae5a2c96b238be8e93b9e31cd02d405c8092b1117429558a1f9520d685b",
+    "DEVAM-NOKTASI-P159.md": "10af592357f02b3ffb14c875cb72417dcbbcd4ba21540d32717ebb5d19c1b48f",
+    "bootstrap.py": "a1ba3d4d3e0c594584620f305a932f834b78b741b65f44dc4e4bdb3ef306a621",
+    "experiments/p157_bare_transfer/runs/20261127T043620639305Z/probe-sample.json": "4976eab04eece4b63778eef86d40fa7c68c33a9d1aa675a94f1a02af8cc3e387",
+    "experiments/p157_bare_transfer/runs/20261127T043620639305Z/receipt.json": "67b0a898f8a6f0959a3c1f81a9c6d1115429e2d951c78e510947cbfa60daaff2",
+    "experiments/p157_bare_transfer/runs/20261127T043620639305Z/transfer-probes.json": "11df84e6d70d3f593db96006d50441e57c45fa6025b5361096840fb05700e9a9",
+    "experiments/p158_transfer_review/receipt.json": "0aef8d9c75214390cbe6233eeb33a19700631ba3ac493e441083a359494b10fc",
+    "experiments/p158_transfer_review/review.json": "decc2307b241f8a48b3fe764ab05f64cf9d70022c2bfa34c20c6a751c9b31b6c",
+    "experiments/p159_kev_engine/BASLAT.cmd": "4a8efa5449e5ad3cf823ab6d06dd5b42fc023158c47cdbc3bc2479d5e21cbc46",
+    "experiments/p159_kev_engine/README.md": "b069520711891a4ad87ab24744d2699ed3799606b012866161304314344e14ec",
+    "experiments/p159_kev_engine/config.json": "313463425af3946d4df61c3c6afd569bcb14d87cb2612794fb9457e750bd24e4",
+    "experiments/p159_kev_engine/contract.py": "70454a1883f1686925017ae1bf1759d1e452866ebcd6fd41dfe6abbd82cea941",
+    "experiments/p159_kev_engine/engine.py": "004847123ef79ccbecf85c5e0342df2b8fa468223bb3f5339b2dd67159badc3c",
+    "experiments/p159_kev_engine/previous-root-BASLAT-P157.cmd": "8913e1a1cb32fbbc4a8a148922c0a7cd7190279d3cfed6716c3be8509c793d37",
+    "experiments/p159_kev_engine/run.py": "5c90559fddc4236760baa27780b11454a9aedafaf34abcad4dcfe5f03a1c9cb7",
+    "experiments/p159_kev_engine/worker.py": "f7e1c7cfae77c22404ccdd68a2fbb0483b67de03f9a69ef2f7324efd8be1c1dc",
+    "releases/p21-stable/lock.json": "99ebf5ca4de9cadbabf7e19ca9d0c74a8eed6f9e2091ffbeec96e958d808abda",
+    "releases/selected.json": "7f607722a709d317274b6f01fcfced4c71c1c842b7c681013475d9809f1aec06",
+    "stable_p21.py": "e826bfe4ba360783dc66a709376ad2ab1efd187d9379334d1896e31fbd8ca372"
+  }
+}

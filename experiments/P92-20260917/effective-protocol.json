@@ -1,0 +1,28 @@
+{
+  "stage": "P92",
+  "status": "EFFECTIVE_BEFORE_BUILD_TIMING",
+  "created_utc": "2026-09-16T22:30:28.702791+00:00",
+  "baseline": "V:\\TurkTokenizer\\Deneyler\\P91-20260917",
+  "approved_scope": "Continuation of explicitly approved behavior-preserving runtime Candidate-cache experiments; no A1/ranker/gate change",
+  "hypothesis": "Avoid cached candidate JSON parsing only for encode-only requests, retaining full/audit/public candidates behavior",
+  "retained_fields": [
+    "Existing Candidate descriptors/preference JSON",
+    "search_complete"
+  ],
+  "cache_budget_bytes": 4194304,
+  "cache_entry_limit": 1024,
+  "checks": [
+    "All engine files except runtime.rs hash-exact to P91",
+    "Every 2084 document through encode-only wire and physical IDs, then previous full/audit checks",
+    "Same cross-context outputs after hot cache and clear/oversize/tiny limits",
+    "Every retained String/Vec/Arc capacity charged; real process memory measured",
+    "No concurrent heavy benchmark",
+    "First+20 repeat and 84 eviction panel"
+  ],
+  "closed_test_used": false,
+  "new_independent_accuracy_claim": false,
+  "updated_utc": "2026-09-16T22:35:13.540498+00:00",
+  "selected_physical_path": "Parse existing Candidate.preference only for selected accepted encode-only path; full/audit use unchanged original V",
+  "physical_prototype": "Never built or timed; archived in src/prototype_physical",
+  "expected_memory_change": "Prepared struct adds only search_complete and alignment padding relative to P91; capacities still charged"
+}

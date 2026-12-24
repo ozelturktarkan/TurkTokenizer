@@ -1,0 +1,263 @@
+{
+  "phase": "P287",
+  "archive_only": true,
+  "agent_draft": true,
+  "development_only": true,
+  "independent_human_review": false,
+  "production_changed": false,
+  "source_changes": 0,
+  "training_applied": false,
+  "a1_contract_id": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "prior_rows": 20967,
+  "previously_indexed": [
+    "3.42.5/15",
+    "3.42.6/7",
+    "3.42.22/8"
+  ],
+  "new_rows": 60,
+  "combined": 21027,
+  "card_count": 53,
+  "positions_by_card": {
+    "D05": 63,
+    "D48": 6,
+    "D49": 15,
+    "D50": 28,
+    "D51": 8,
+    "D52": 21,
+    "D53": 8
+  },
+  "p226": {
+    "source_document": "3.42",
+    "edited": 3,
+    "matched": 3,
+    "accepted": 3,
+    "held_example": "tr-guide:00000709:S033@29",
+    "before": {
+      "rank": 3,
+      "expected": {
+        "key": "[\"çekiliş\",\"NOUN\",[[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+        "local": 0.2649492919445038,
+        "context": 1.3525042533874512,
+        "total": 1.617453694343567
+      },
+      "winner": {
+        "key": "[\"çek\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"VN_IS\",\"NOUN\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+        "local": 4.4388628005981445,
+        "context": 2.056305408477783,
+        "total": 6.495168685913086
+      },
+      "shortfall": 4.877714991569519
+    },
+    "after": {
+      "rank": 2,
+      "expected": {
+        "key": "[\"çekiliş\",\"NOUN\",[[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+        "local": 1.8561803102493286,
+        "context": 1.3319017887115479,
+        "total": 3.188081979751587
+      },
+      "winner": {
+        "key": "[\"çek\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"VN_IS\",\"NOUN\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+        "local": 2.140033006668091,
+        "context": 2.031437873840332,
+        "total": 4.171471118927002
+      },
+      "shortfall": 0.983389139175415
+    },
+    "threshold": 0.8758246345599804,
+    "published": [
+      468,
+      934,
+      109
+    ]
+  },
+  "targets": {
+    "p227": 5,
+    "p228_through_p237": 10,
+    "positions": [
+      "wiki-0.parquet:1476721@144",
+      "wiki-0.parquet:153311@23",
+      "wiki-0.parquet:502428@122",
+      "tr-wikipedia-001.conllu.xz:3600946@24",
+      "ParlaMint-TR_2018-12-18-tbmm-T27.conllu:tbmm-2018-12-18sit01spe0013par0220-000020@22",
+      "wiki-0.parquet#199165@49",
+      "tr-wikipedia-004.conllu.xz:11339054@56",
+      "tr-wikipedia-004.conllu.xz:15303910@35",
+      "tr-wikipedia-000.conllu.xz:18556044@36",
+      "tr-wikipedia-002.conllu.xz:2407885@0",
+      "tr-wikipedia-002.conllu.xz:5814119@0",
+      "ParlaMint-TR_2019-12-19-tbmm-T27.conllu:68608@12",
+      "tr-wikipedia-001.conllu.xz:13670387@147",
+      "tr-wikipedia-004.conllu.xz:11339661@61",
+      "wiki-1.parquet#3343826@276"
+    ],
+    "documents": 14,
+    "surface_forms": {
+      "çekiliş": {
+        "ids": [
+          140315
+        ],
+        "path": "[\"çekiliş\",\"NOUN\",[],\"NOUN\"]",
+        "positions": [
+          "wiki-0.parquet:1476721@144",
+          "wiki-0.parquet:502428@122",
+          "tr-wikipedia-001.conllu.xz:13670387@147",
+          "tr-wikipedia-004.conllu.xz:11339661@61",
+          "wiki-1.parquet#3343826@276"
+        ],
+        "scores": [
+          0.029145813611443323,
+          0.0296850928884508,
+          0.030220616798437412,
+          0.024968608914613995,
+          0.025161993551696633
+        ]
+      },
+      "çekilişle": {
+        "ids": [
+          140315,
+          223978
+        ],
+        "path": "[\"çekiliş\",\"NOUN\",[[\"CASE_INS\",\"-\"]],\"NOUN\"]",
+        "positions": [
+          "wiki-0.parquet:153311@23"
+        ],
+        "scores": [
+          0.7302410352630854
+        ]
+      },
+      "çekilişini": {
+        "ids": [
+          140315,
+          224055,
+          223472
+        ],
+        "path": "[\"çekiliş\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "positions": [
+          "tr-wikipedia-001.conllu.xz:3600946@24"
+        ],
+        "scores": [
+          0.7835713283014643
+        ]
+      },
+      "çekilişlerinde": {
+        "ids": [
+          140315,
+          222967,
+          224055,
+          223512
+        ],
+        "path": "[\"çekiliş\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+        "positions": [
+          "ParlaMint-TR_2018-12-18-tbmm-T27.conllu:tbmm-2018-12-18sit01spe0013par0220-000020@22"
+        ],
+        "scores": [
+          0.6714723371244578
+        ]
+      },
+      "çekilişten": {
+        "ids": [
+          140315,
+          223524
+        ],
+        "path": "[\"çekiliş\",\"NOUN\",[[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+        "positions": [
+          "wiki-0.parquet#199165@49",
+          "tr-wikipedia-004.conllu.xz:11339054@56",
+          "ParlaMint-TR_2019-12-19-tbmm-T27.conllu:68608@12"
+        ],
+        "scores": [
+          0.7309915226342701,
+          0.7280059693734241,
+          0.7268601260431985
+        ]
+      },
+      "çekilişinden": {
+        "ids": [
+          140315,
+          224055,
+          223530
+        ],
+        "path": "[\"çekiliş\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+        "positions": [
+          "tr-wikipedia-004.conllu.xz:15303910@35",
+          "tr-wikipedia-000.conllu.xz:18556044@36"
+        ],
+        "scores": [
+          0.715564914177095,
+          0.751582561402799
+        ]
+      },
+      "Çekilişten": {
+        "ids": [
+          140314,
+          223524
+        ],
+        "path": "[\"çekiliş\",\"NOUN\",[[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+        "positions": [
+          "tr-wikipedia-002.conllu.xz:2407885@0",
+          "tr-wikipedia-002.conllu.xz:5814119@0"
+        ],
+        "scores": [
+          0.6983304167052222,
+          0.7003388852320938
+        ]
+      }
+    },
+    "canonical_paths": 6,
+    "prior_ranks": {
+      "2": 12,
+      "3": 3
+    },
+    "same_candidate_set": 15,
+    "rule_promotions": 15,
+    "p185_verb_accepts": 14,
+    "p185_bpe": 1,
+    "selected_expected": 15,
+    "accepted_expected": 0,
+    "bpe": 15,
+    "threshold": 0.8760244070353761,
+    "bare_range": [
+      0.024968608914613995,
+      0.030220616798437412
+    ],
+    "inflected_range": [
+      0.6714723371244578,
+      0.7835713283014643
+    ]
+  },
+  "other_frames": {
+    "p227_supplement": {
+      "active_positive": 1,
+      "semantic_reserve": 4,
+      "excluded": 3,
+      "independently_annotated_active_positive": 0
+    },
+    "ablative_sources": 26,
+    "ablative_positions": 21,
+    "shared_with_original_cases": 8,
+    "additional_surfaces": 3
+  },
+  "p238": {
+    "donor_pairs": [
+      {
+        "target": "tr-wikipedia-004.conllu.xz:11339661@61",
+        "donor": "wiki-1.parquet#3343826@276",
+        "before": 0.024968608914613995,
+        "after": 0.15767986035772985
+      },
+      {
+        "target": "wiki-1.parquet#3343826@276",
+        "donor": "tr-wikipedia-004.conllu.xz:11339661@61",
+        "before": 0.025161993551696633,
+        "after": 0.1587337735737179
+      }
+    ],
+    "accepted": 0,
+    "unchanged_natural": 11,
+    "unchanged_contexts": 16,
+    "context_comparisons": 26
+  },
+  "proposal_ids": [],
+  "next_scope": "P288_AORIST_POSITION_REVIEW"
+}

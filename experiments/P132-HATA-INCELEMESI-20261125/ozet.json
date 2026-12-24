@@ -1,0 +1,152 @@
+{
+  "status": "PASS",
+  "at": "2026-11-25T15:29:17.027059+03:00",
+  "scope": "AGENT_POSTHOC_EXISTING_OUTPUT_REVIEW_NOT_INDEPENDENT_HUMAN_GOLD",
+  "stats": {
+    "cases": 33,
+    "families": 20,
+    "family_neighborhood_questions": 160,
+    "by_split": {
+      "new_assessment": 19,
+      "old_regression": 14
+    },
+    "by_category": {
+      "owner_absent": 8,
+      "owner_present": 9,
+      "subject": 16
+    },
+    "by_pattern": {
+      "Başka fiilli olayın öznesi": 9,
+      "Açık sahibi varken Belirtilmedi": 2,
+      "Aynı fiilli rakibin sahibi": 5,
+      "Özne açıkken Belirtilmedi": 2,
+      "Aynı fiilli rakibin öznesi": 3,
+      "Aynı kişi: rakip sahip / başka fiilli özne": 12
+    },
+    "D_correct": 32,
+    "D_abstain": 1,
+    "other_order_T_correct": 21,
+    "other_role_T_correct": 31,
+    "N_to_T_new_loss": 6,
+    "R_to_T_new_loss": 11,
+    "T_top_softmax_ge90": 20,
+    "T_top_softmax_ge99": 12,
+    "all_query_event_source_checks_pass": true,
+    "SLM_selected_field_not_observed": true
+  },
+  "owner_ledger": {
+    "new_assessment": {
+      "n": 64,
+      "wrong": {
+        "N": 6,
+        "R": 10,
+        "T": 7
+      },
+      "transitions": {
+        "N-T": {
+          "fixed": [
+            "new_assessment:F019:present:B:owner"
+          ],
+          "broken": [
+            "new_assessment:F010:present:A:owner",
+            "new_assessment:F010:present:B:owner"
+          ]
+        },
+        "R-T": {
+          "fixed": [
+            "new_assessment:F011:present:B:owner",
+            "new_assessment:F019:present:B:owner",
+            "new_assessment:F023:present:B:owner",
+            "new_assessment:F030:present:B:owner"
+          ],
+          "broken": [
+            "new_assessment:F010:present:B:owner"
+          ]
+        }
+      }
+    },
+    "old_regression": {
+      "n": 128,
+      "wrong": {
+        "N": 1,
+        "R": 3,
+        "T": 2
+      },
+      "transitions": {
+        "N-T": {
+          "fixed": [],
+          "broken": [
+            "assessment:F007:present:A:owner"
+          ]
+        },
+        "R-T": {
+          "fixed": [
+            "assessment:F020:present:B:owner",
+            "assessment:F033:present:A:owner"
+          ],
+          "broken": [
+            "assessment:F007:present:A:owner"
+          ]
+        }
+      }
+    }
+  },
+  "training_input_audit": {
+    "rows": 512,
+    "contexts": 256,
+    "trace_line_in_N_training": 0,
+    "three_person_contexts": 256,
+    "competitor_owner_equals_other_verb_subject": 256,
+    "interpretation": "Observed training input structure only; does not prove the internal shortcut learned by the model"
+  },
+  "case_ids": [
+    "new_assessment:F003:absent:A:owner",
+    "new_assessment:F007:present:B:owner",
+    "new_assessment:F010:present:A:owner",
+    "new_assessment:F010:present:B:owner",
+    "new_assessment:F011:present:A:owner",
+    "new_assessment:F011:absent:A:owner",
+    "new_assessment:F014:present:A:owner",
+    "new_assessment:F014:present:B:owner",
+    "new_assessment:F014:absent:A:owner",
+    "new_assessment:F014:absent:B:owner",
+    "new_assessment:F015:absent:A:owner",
+    "new_assessment:F016:absent:B:subject",
+    "new_assessment:F018:present:B:subject",
+    "new_assessment:F018:absent:A:subject",
+    "new_assessment:F018:absent:B:owner",
+    "new_assessment:F018:absent:B:subject",
+    "new_assessment:F025:absent:B:owner",
+    "new_assessment:F026:present:B:owner",
+    "new_assessment:F031:absent:B:owner",
+    "assessment:F007:present:A:owner",
+    "assessment:F009:present:B:subject",
+    "assessment:F017:present:A:owner",
+    "assessment:F024:present:B:subject",
+    "assessment:F024:absent:B:subject",
+    "assessment:F025:present:A:subject",
+    "assessment:F029:present:A:subject",
+    "assessment:F029:present:B:subject",
+    "assessment:F029:absent:A:subject",
+    "assessment:F029:absent:B:subject",
+    "assessment:F040:absent:A:subject",
+    "assessment:F041:present:A:subject",
+    "assessment:F041:absent:A:subject",
+    "assessment:F052:absent:A:subject"
+  ],
+  "external": {
+    "status": "PASS",
+    "p21_files": 166,
+    "external_files": 131,
+    "run_receipt_files": 20,
+    "model_calls_still": 2400
+  },
+  "model_calls_added": 0,
+  "native_calls_added": 0,
+  "training_steps": 0,
+  "certainty": {
+    "observed": "Raw source spans, routed event, output options/logits, counterpart rows and serialization",
+    "supported_inference": "No missing selected-event evidence; final SLM answer is not constrained to the computed field",
+    "unproven": "Internal attention path, learned shortcut, semantic trace effect versus added tokens/positions"
+  }
+}

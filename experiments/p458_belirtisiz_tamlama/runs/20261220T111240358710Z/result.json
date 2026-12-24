@@ -1,0 +1,2684 @@
+{
+  "phase": "P458",
+  "checks": [
+    "Yalın ad ve iyelik",
+    "Tek başına tekrar yok",
+    "Aynı içerik",
+    "Aynı içeriği tek say",
+    "Tanık olarak ayrılmış baş",
+    "Tanık olarak ayrılmış sol",
+    "Farklı baş",
+    "Farklı sol",
+    "Sıfat tek başına",
+    "Ad sıfat rakibi",
+    "Ayrı varsayım korunur",
+    "Aynı hâl ayrı kanıt sağlamaz",
+    "İkinci kişi rakipli tanık",
+    "İlgi tamlayanı",
+    "İlgi rakibi",
+    "Çoğul ilk ad",
+    "Fiil rakibi",
+    "Yalın iyelik",
+    "Belirtme tek başına",
+    "Yalın ve belirtme rekabeti",
+    "İkinci kişi",
+    "İkinci kişi çıkar",
+    "Çoğul rakipleri koru",
+    "Sıralama bağımsız",
+    "İç türetim",
+    "Ters hâl sırası",
+    "Çift hâl",
+    "İki ki okuması",
+    "Ki öncesi iç baş",
+    "Bulunma olmadan ki",
+    "Üst baş",
+    "İçte yalın iyeliği zorlamaz",
+    "İki ara sözcük",
+    "Dış baş ve iç baş ayrı",
+    "İlgi başı eksik",
+    "Ara fiili aşma",
+    "Ara nesneyi aşma",
+    "Virgülü aşma",
+    "Ayrı grubun başını alma",
+    "Korunmuş aralıktan çıkma",
+    "Sol arama eksik",
+    "Baş arama eksik",
+    "Boş baş",
+    "Boş sol",
+    "Ayrılmış birimler",
+    "Aday kümesi"
+  ],
+  "totals": {
+    "targets": 15,
+    "traces": 1220,
+    "separate": 2,
+    "stages": {
+      "bicim": {
+        "total": 15,
+        "proposed": 15,
+        "deferred": 0,
+        "multiple": 12,
+        "paths": 38,
+        "head": 15,
+        "pair": 3,
+        "single": 0,
+        "left_diff": 12,
+        "head_diff": 0
+      },
+      "sinir": {
+        "total": 15,
+        "proposed": 15,
+        "deferred": 0,
+        "multiple": 12,
+        "paths": 38,
+        "head": 15,
+        "pair": 3,
+        "single": 0,
+        "left_diff": 12,
+        "head_diff": 0
+      },
+      "ortak": {
+        "total": 15,
+        "proposed": 3,
+        "deferred": 12,
+        "multiple": 3,
+        "paths": 9,
+        "head": 3,
+        "pair": 3,
+        "single": 0,
+        "left_diff": 0,
+        "head_diff": 0
+      },
+      "tekrar": {
+        "total": 15,
+        "proposed": 12,
+        "deferred": 3,
+        "multiple": 10,
+        "paths": 31,
+        "head": 12,
+        "pair": 3,
+        "single": 0,
+        "left_diff": 9,
+        "head_diff": 0
+      }
+    },
+    "extra": 22,
+    "reasons": {
+      "sol_tur_rakibi": 12,
+      "yalin_ad_ve_tekrar": 3
+    },
+    "source_kept": 15,
+    "left_noun": 3,
+    "left_adj": 12,
+    "adj_rival": 12,
+    "control_outer": 2,
+    "control_scope": 2,
+    "previous_three": 6
+  },
+  "rows": [
+    {
+      "position": "2.1.2597/15",
+      "raw": "dosyasındaki",
+      "sid": "2.1.2597",
+      "start": 125,
+      "candidates": 2,
+      "left": "2.1.2597/14",
+      "left_raw": "günlük",
+      "source": "[\"dosya\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"],[\"REL_KI_ADJ\",\"ADJ\"]],\"ADJ\"]",
+      "left_source": "[\"günlük\",\"ADJ\",[],\"ADJ\"]",
+      "signature": "a5d5f745418bda23077e4a9fcffad11c44d95ccb179a409c92bd7f61ac359cb5",
+      "group": "günlük + dosya",
+      "scope": "ana",
+      "outer": null,
+      "outer_source": null,
+      "predicted_scope": "ki_oncesi",
+      "reason": "sol_tur_rakibi",
+      "outer_ok": null,
+      "actual_outer": null,
+      "gap": [],
+      "left_noun": false,
+      "left_adj": true,
+      "refs": [
+        {
+          "position": "2.1.5603/1",
+          "left": "2.1.5603/0",
+          "case": "CASE_ACC",
+          "all_possessed": false
+        },
+        {
+          "position": "2.1.5619/5",
+          "left": "2.1.5619/4",
+          "case": "CASE_ACC",
+          "all_possessed": false
+        },
+        {
+          "position": "2.1.5644/12",
+          "left": "2.1.5644/11",
+          "case": "CASE_ABL",
+          "all_possessed": false
+        },
+        {
+          "position": "2.1.5662/17",
+          "left": "2.1.5662/16",
+          "case": "CASE_ACC",
+          "all_possessed": false
+        },
+        {
+          "position": "2.1.5663/3",
+          "left": "2.1.5663/2",
+          "case": "CASE_LOC",
+          "all_possessed": true
+        },
+        {
+          "position": "2.1.5663/15",
+          "left": "2.1.5663/14",
+          "case": "CASE_GEN",
+          "all_possessed": true
+        },
+        {
+          "position": "2.1.5664/3",
+          "left": "2.1.5664/2",
+          "case": "CASE_LOC",
+          "all_possessed": true
+        },
+        {
+          "position": "2.1.5664/20",
+          "left": "2.1.5664/19",
+          "case": "CASE_ABL",
+          "all_possessed": false
+        }
+      ],
+      "adj_rival": true,
+      "branch": null,
+      "scores": {
+        "bicim": {
+          "n": 2,
+          "head": true,
+          "pair": false,
+          "single": false,
+          "left_diff": true,
+          "head_diff": false
+        },
+        "sinir": {
+          "n": 2,
+          "head": true,
+          "pair": false,
+          "single": false,
+          "left_diff": true,
+          "head_diff": false
+        },
+        "ortak": {
+          "n": 0,
+          "head": false,
+          "pair": false,
+          "single": false,
+          "left_diff": false,
+          "head_diff": false
+        },
+        "tekrar": {
+          "n": 2,
+          "head": true,
+          "pair": false,
+          "single": false,
+          "left_diff": true,
+          "head_diff": false
+        }
+      },
+      "source_kept": true,
+      "applied": false
+    },
+    {
+      "position": "2.1.2597/26",
+      "raw": "dosyalarını",
+      "sid": "2.1.2597",
+      "start": 210,
+      "candidates": 12,
+      "left": "2.1.2597/25",
+      "left_raw": "günlük",
+      "source": "[\"dosya\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "left_source": "[\"günlük\",\"ADJ\",[],\"ADJ\"]",
+      "signature": "a5d5f745418bda23077e4a9fcffad11c44d95ccb179a409c92bd7f61ac359cb5",
+      "group": "günlük + dosya",
+      "scope": "ana",
+      "outer": null,
+      "outer_source": null,
+      "predicted_scope": "yerel",
+      "reason": "sol_tur_rakibi",
+      "outer_ok": null,
+      "actual_outer": null,
+      "gap": [],
+      "left_noun": false,
+      "left_adj": true,
+      "refs": [
+        {
+          "position": "2.1.5603/1",
+          "left": "2.1.5603/0",
+          "case": "CASE_ACC",
+          "all_possessed": false
+        },
+        {
+          "position": "2.1.5619/5",
+          "left": "2.1.5619/4",
+          "case": "CASE_ACC",
+          "all_possessed": false
+        },
+        {
+          "position": "2.1.5644/12",
+          "left": "2.1.5644/11",
+          "case": "CASE_ABL",
+          "all_possessed": false
+        },
+        {
+          "position": "2.1.5662/17",
+          "left": "2.1.5662/16",
+          "case": "CASE_ACC",
+          "all_possessed": false
+        },
+        {
+          "position": "2.1.5663/3",
+          "left": "2.1.5663/2",
+          "case": "CASE_LOC",
+          "all_possessed": true
+        },
+        {
+          "position": "2.1.5663/15",
+          "left": "2.1.5663/14",
+          "case": "CASE_GEN",
+          "all_possessed": true
+        },
+        {
+          "position": "2.1.5664/3",
+          "left": "2.1.5664/2",
+          "case": "CASE_LOC",
+          "all_possessed": true
+        },
+        {
+          "position": "2.1.5664/20",
+          "left": "2.1.5664/19",
+          "case": "CASE_ABL",
+          "all_possessed": false
+        }
+      ],
+      "adj_rival": true,
+      "branch": null,
+      "scores": {
+        "bicim": {
+          "n": 3,
+          "head": true,
+          "pair": false,
+          "single": false,
+          "left_diff": true,
+          "head_diff": false
+        },
+        "sinir": {
+          "n": 3,
+          "head": true,
+          "pair": false,
+          "single": false,
+          "left_diff": true,
+          "head_diff": false
+        },
+        "ortak": {
+          "n": 0,
+          "head": false,
+          "pair": false,
+          "single": false,
+          "left_diff": false,
+          "head_diff": false
+        },
+        "tekrar": {
+          "n": 3,
+          "head": true,
+          "pair": false,
+          "single": false,
+          "left_diff": true,
+          "head_diff": false
+        }
+      },
+      "source_kept": true,
+      "applied": false
+    },
+    {
+      "position": "2.1.5603/1",
+      "raw": "dosyalarını",
+      "sid": "2.1.5603",
+      "start": 7,
+      "candidates": 12,
+      "left": "2.1.5603/0",
+      "left_raw": "Günlük",
+      "source": "[\"dosya\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "left_source": "[\"günlük\",\"ADJ\",[],\"ADJ\"]",
+      "signature": "fa32843d53e0702bc626c2a38dd0f2a1195540baccfd1e44ba484b8357aaa560",
+      "group": "günlük + dosya",
+      "scope": "ana",
+      "outer": null,
+      "outer_source": null,
+      "predicted_scope": "yerel",
+      "reason": "sol_tur_rakibi",
+      "outer_ok": null,
+      "actual_outer": null,
+      "gap": [],
+      "left_noun": false,
+      "left_adj": true,
+      "refs": [
+        {
+          "position": "2.1.2597/15",
+          "left": "2.1.2597/14",
+          "case": "CASE_LOC",
+          "all_possessed": true
+        },
+        {
+          "position": "2.1.2597/26",
+          "left": "2.1.2597/25",
+          "case": "CASE_ACC",
+          "all_possessed": false
+        },
+        {
+          "position": "2.1.5619/5",
+          "left": "2.1.5619/4",
+          "case": "CASE_ACC",
+          "all_possessed": false
+        },
+        {
+          "position": "2.1.5644/12",
+          "left": "2.1.5644/11",
+          "case": "CASE_ABL",
+          "all_possessed": false
+        },
+        {
+          "position": "2.1.5662/17",
+          "left": "2.1.5662/16",
+          "case": "CASE_ACC",
+          "all_possessed": false
+        },
+        {
+          "position": "2.1.5663/3",
+          "left": "2.1.5663/2",
+          "case": "CASE_LOC",
+          "all_possessed": true
+        },
+        {
+          "position": "2.1.5663/15",
+          "left": "2.1.5663/14",
+          "case": "CASE_GEN",
+          "all_possessed": true
+        },
+        {
+          "position": "2.1.5664/3",
+          "left": "2.1.5664/2",
+          "case": "CASE_LOC",
+          "all_possessed": true
+        },
+        {
+          "position": "2.1.5664/20",
+          "left": "2.1.5664/19",
+          "case": "CASE_ABL",
+          "all_possessed": false
+        }
+      ],
+      "adj_rival": true,
+      "branch": null,
+      "scores": {
+        "bicim": {
+          "n": 3,
+          "head": true,
+          "pair": false,
+          "single": false,
+          "left_diff": true,
+          "head_diff": false
+        },
+        "sinir": {
+          "n": 3,
+          "head": true,
+          "pair": false,
+          "single": false,
+          "left_diff": true,
+          "head_diff": false
+        },
+        "ortak": {
+          "n": 0,
+          "head": false,
+          "pair": false,
+          "single": false,
+          "left_diff": false,
+          "head_diff": false
+        },
+        "tekrar": {
+          "n": 3,
+          "head": true,
+          "pair": false,
+          "single": false,
+          "left_diff": true,
+          "head_diff": false
+        }
+      },
+      "source_kept": true,
+      "applied": false
+    },
+    {
+      "position": "2.1.5619/5",
+      "raw": "dosyalarını",
+      "sid": "2.1.5619",
+      "start": 52,
+      "candidates": 12,
+      "left": "2.1.5619/4",
+      "left_raw": "günlük",
+      "source": "[\"dosya\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "left_source": "[\"günlük\",\"ADJ\",[],\"ADJ\"]",
+      "signature": "6752f3426d329bbe9506eb6796c0eac42e58c8b55053cdead24c453666c946a6",
+      "group": "günlük + dosya",
+      "scope": "ana",
+      "outer": null,
+      "outer_source": null,
+      "predicted_scope": "yerel",
+      "reason": "sol_tur_rakibi",
+      "outer_ok": null,
+      "actual_outer": null,
+      "gap": [],
+      "left_noun": false,
+      "left_adj": true,
+      "refs": [
+        {
+          "position": "2.1.2597/15",
+          "left": "2.1.2597/14",
+          "case": "CASE_LOC",
+          "all_possessed": true
+        },
+        {
+          "position": "2.1.2597/26",
+          "left": "2.1.2597/25",
+          "case": "CASE_ACC",
+          "all_possessed": false
+        },
+        {
+          "position": "2.1.5603/1",
+          "left": "2.1.5603/0",
+          "case": "CASE_ACC",
+          "all_possessed": false
+        },
+        {
+          "position": "2.1.5644/12",
+          "left": "2.1.5644/11",
+          "case": "CASE_ABL",
+          "all_possessed": false
+        },
+        {
+          "position": "2.1.5662/17",
+          "left": "2.1.5662/16",
+          "case": "CASE_ACC",
+          "all_possessed": false
+        },
+        {
+          "position": "2.1.5663/3",
+          "left": "2.1.5663/2",
+          "case": "CASE_LOC",
+          "all_possessed": true
+        },
+        {
+          "position": "2.1.5663/15",
+          "left": "2.1.5663/14",
+          "case": "CASE_GEN",
+          "all_possessed": true
+        },
+        {
+          "position": "2.1.5664/3",
+          "left": "2.1.5664/2",
+          "case": "CASE_LOC",
+          "all_possessed": true
+        },
+        {
+          "position": "2.1.5664/20",
+          "left": "2.1.5664/19",
+          "case": "CASE_ABL",
+          "all_possessed": false
+        }
+      ],
+      "adj_rival": true,
+      "branch": null,
+      "scores": {
+        "bicim": {
+          "n": 3,
+          "head": true,
+          "pair": false,
+          "single": false,
+          "left_diff": true,
+          "head_diff": false
+        },
+        "sinir": {
+          "n": 3,
+          "head": true,
+          "pair": false,
+          "single": false,
+          "left_diff": true,
+          "head_diff": false
+        },
+        "ortak": {
+          "n": 0,
+          "head": false,
+          "pair": false,
+          "single": false,
+          "left_diff": false,
+          "head_diff": false
+        },
+        "tekrar": {
+          "n": 3,
+          "head": true,
+          "pair": false,
+          "single": false,
+          "left_diff": true,
+          "head_diff": false
+        }
+      },
+      "source_kept": true,
+      "applied": false
+    },
+    {
+      "position": "2.1.5619/9",
+      "raw": "verilerini",
+      "sid": "2.1.5619",
+      "start": 83,
+      "candidates": 8,
+      "left": "2.1.5619/8",
+      "left_raw": "geçmiş",
+      "source": "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "left_source": "[\"geçmiş\",\"ADJ\",[],\"ADJ\"]",
+      "signature": "6752f3426d329bbe9506eb6796c0eac42e58c8b55053cdead24c453666c946a6",
+      "group": "geçmiş + veri",
+      "scope": "ana",
+      "outer": null,
+      "outer_source": null,
+      "predicted_scope": "yerel",
+      "reason": "sol_tur_rakibi",
+      "outer_ok": null,
+      "actual_outer": null,
+      "gap": [],
+      "left_noun": false,
+      "left_adj": true,
+      "refs": [],
+      "adj_rival": true,
+      "branch": null,
+      "scores": {
+        "bicim": {
+          "n": 3,
+          "head": true,
+          "pair": false,
+          "single": false,
+          "left_diff": true,
+          "head_diff": false
+        },
+        "sinir": {
+          "n": 3,
+          "head": true,
+          "pair": false,
+          "single": false,
+          "left_diff": true,
+          "head_diff": false
+        },
+        "ortak": {
+          "n": 0,
+          "head": false,
+          "pair": false,
+          "single": false,
+          "left_diff": false,
+          "head_diff": false
+        },
+        "tekrar": {
+          "n": 0,
+          "head": false,
+          "pair": false,
+          "single": false,
+          "left_diff": false,
+          "head_diff": false
+        }
+      },
+      "source_kept": true,
+      "applied": false
+    },
+    {
+      "position": "2.1.5620/16",
+      "raw": "verilerini",
+      "sid": "2.1.5620",
+      "start": 143,
+      "candidates": 8,
+      "left": "2.1.5620/15",
+      "left_raw": "performans",
+      "source": "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "left_source": "[\"performans\",\"NOUN\",[],\"NOUN\"]",
+      "signature": "6f95029f8ad491884f891ad108eaf0ae0ea31200469594eb967fdf5f2e7e87ec",
+      "group": "performans + veri",
+      "scope": "ana",
+      "outer": null,
+      "outer_source": null,
+      "predicted_scope": "yerel",
+      "reason": "yalin_ad_ve_tekrar",
+      "outer_ok": null,
+      "actual_outer": null,
+      "gap": [],
+      "left_noun": true,
+      "left_adj": false,
+      "refs": [
+        {
+          "position": "2.1.5623/5",
+          "left": "2.1.5623/4",
+          "case": "CASE_ACC",
+          "all_possessed": false
+        },
+        {
+          "position": "2.1.5644/4",
+          "left": "2.1.5644/3",
+          "case": "CASE_ACC",
+          "all_possessed": false
+        }
+      ],
+      "adj_rival": false,
+      "branch": "K03.3",
+      "scores": {
+        "bicim": {
+          "n": 3,
+          "head": true,
+          "pair": true,
+          "single": false,
+          "left_diff": false,
+          "head_diff": false
+        },
+        "sinir": {
+          "n": 3,
+          "head": true,
+          "pair": true,
+          "single": false,
+          "left_diff": false,
+          "head_diff": false
+        },
+        "ortak": {
+          "n": 3,
+          "head": true,
+          "pair": true,
+          "single": false,
+          "left_diff": false,
+          "head_diff": false
+        },
+        "tekrar": {
+          "n": 3,
+          "head": true,
+          "pair": true,
+          "single": false,
+          "left_diff": false,
+          "head_diff": false
+        }
+      },
+      "source_kept": true,
+      "applied": false
+    },
+    {
+      "position": "2.1.5623/5",
+      "raw": "verilerini",
+      "sid": "2.1.5623",
+      "start": 52,
+      "candidates": 8,
+      "left": "2.1.5623/4",
+      "left_raw": "performans",
+      "source": "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "left_source": "[\"performans\",\"NOUN\",[],\"NOUN\"]",
+      "signature": "18bce2e81cba415814bac25be9edcb262766ee23e993977f4b62780156977d1d",
+      "group": "performans + veri",
+      "scope": "ana",
+      "outer": null,
+      "outer_source": null,
+      "predicted_scope": "yerel",
+      "reason": "yalin_ad_ve_tekrar",
+      "outer_ok": null,
+      "actual_outer": null,
+      "gap": [],
+      "left_noun": true,
+      "left_adj": false,
+      "refs": [
+        {
+          "position": "2.1.5620/16",
+          "left": "2.1.5620/15",
+          "case": "CASE_ACC",
+          "all_possessed": false
+        },
+        {
+          "position": "2.1.5644/4",
+          "left": "2.1.5644/3",
+          "case": "CASE_ACC",
+          "all_possessed": false
+        }
+      ],
+      "adj_rival": false,
+      "branch": "K03.3",
+      "scores": {
+        "bicim": {
+          "n": 3,
+          "head": true,
+          "pair": true,
+          "single": false,
+          "left_diff": false,
+          "head_diff": false
+        },
+        "sinir": {
+          "n": 3,
+          "head": true,
+          "pair": true,
+          "single": false,
+          "left_diff": false,
+          "head_diff": false
+        },
+        "ortak": {
+          "n": 3,
+          "head": true,
+          "pair": true,
+          "single": false,
+          "left_diff": false,
+          "head_diff": false
+        },
+        "tekrar": {
+          "n": 3,
+          "head": true,
+          "pair": true,
+          "single": false,
+          "left_diff": false,
+          "head_diff": false
+        }
+      },
+      "source_kept": true,
+      "applied": false
+    },
+    {
+      "position": "2.1.5644/4",
+      "raw": "verilerini",
+      "sid": "2.1.5644",
+      "start": 35,
+      "candidates": 8,
+      "left": "2.1.5644/3",
+      "left_raw": "performans",
+      "source": "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "left_source": "[\"performans\",\"NOUN\",[],\"NOUN\"]",
+      "signature": "a888343aa282af97ea4dae26f5668474d5b8e5d9ad3186ea9af70f358c53fd3f",
+      "group": "performans + veri",
+      "scope": "ana",
+      "outer": null,
+      "outer_source": null,
+      "predicted_scope": "yerel",
+      "reason": "yalin_ad_ve_tekrar",
+      "outer_ok": null,
+      "actual_outer": null,
+      "gap": [],
+      "left_noun": true,
+      "left_adj": false,
+      "refs": [
+        {
+          "position": "2.1.5620/16",
+          "left": "2.1.5620/15",
+          "case": "CASE_ACC",
+          "all_possessed": false
+        },
+        {
+          "position": "2.1.5623/5",
+          "left": "2.1.5623/4",
+          "case": "CASE_ACC",
+          "all_possessed": false
+        }
+      ],
+      "adj_rival": false,
+      "branch": "K03.3",
+      "scores": {
+        "bicim": {
+          "n": 3,
+          "head": true,
+          "pair": true,
+          "single": false,
+          "left_diff": false,
+          "head_diff": false
+        },
+        "sinir": {
+          "n": 3,
+          "head": true,
+          "pair": true,
+          "single": false,
+          "left_diff": false,
+          "head_diff": false
+        },
+        "ortak": {
+          "n": 3,
+          "head": true,
+          "pair": true,
+          "single": false,
+          "left_diff": false,
+          "head_diff": false
+        },
+        "tekrar": {
+          "n": 3,
+          "head": true,
+          "pair": true,
+          "single": false,
+          "left_diff": false,
+          "head_diff": false
+        }
+      },
+      "source_kept": true,
+      "applied": false
+    },
+    {
+      "position": "2.1.5644/12",
+      "raw": "dosyalarından",
+      "sid": "2.1.5644",
+      "start": 86,
+      "candidates": 12,
+      "left": "2.1.5644/11",
+      "left_raw": "günlük",
+      "source": "[\"dosya\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+      "left_source": "[\"günlük\",\"ADJ\",[],\"ADJ\"]",
+      "signature": "a888343aa282af97ea4dae26f5668474d5b8e5d9ad3186ea9af70f358c53fd3f",
+      "group": "günlük + dosya",
+      "scope": "ana",
+      "outer": null,
+      "outer_source": null,
+      "predicted_scope": "yerel",
+      "reason": "sol_tur_rakibi",
+      "outer_ok": null,
+      "actual_outer": null,
+      "gap": [],
+      "left_noun": false,
+      "left_adj": true,
+      "refs": [
+        {
+          "position": "2.1.2597/15",
+          "left": "2.1.2597/14",
+          "case": "CASE_LOC",
+          "all_possessed": true
+        },
+        {
+          "position": "2.1.2597/26",
+          "left": "2.1.2597/25",
+          "case": "CASE_ACC",
+          "all_possessed": false
+        },
+        {
+          "position": "2.1.5603/1",
+          "left": "2.1.5603/0",
+          "case": "CASE_ACC",
+          "all_possessed": false
+        },
+        {
+          "position": "2.1.5619/5",
+          "left": "2.1.5619/4",
+          "case": "CASE_ACC",
+          "all_possessed": false
+        },
+        {
+          "position": "2.1.5662/17",
+          "left": "2.1.5662/16",
+          "case": "CASE_ACC",
+          "all_possessed": false
+        },
+        {
+          "position": "2.1.5663/3",
+          "left": "2.1.5663/2",
+          "case": "CASE_LOC",
+          "all_possessed": true
+        },
+        {
+          "position": "2.1.5663/15",
+          "left": "2.1.5663/14",
+          "case": "CASE_GEN",
+          "all_possessed": true
+        },
+        {
+          "position": "2.1.5664/3",
+          "left": "2.1.5664/2",
+          "case": "CASE_LOC",
+          "all_possessed": true
+        },
+        {
+          "position": "2.1.5664/20",
+          "left": "2.1.5664/19",
+          "case": "CASE_ABL",
+          "all_possessed": false
+        }
+      ],
+      "adj_rival": true,
+      "branch": null,
+      "scores": {
+        "bicim": {
+          "n": 3,
+          "head": true,
+          "pair": false,
+          "single": false,
+          "left_diff": true,
+          "head_diff": false
+        },
+        "sinir": {
+          "n": 3,
+          "head": true,
+          "pair": false,
+          "single": false,
+          "left_diff": true,
+          "head_diff": false
+        },
+        "ortak": {
+          "n": 0,
+          "head": false,
+          "pair": false,
+          "single": false,
+          "left_diff": false,
+          "head_diff": false
+        },
+        "tekrar": {
+          "n": 3,
+          "head": true,
+          "pair": false,
+          "single": false,
+          "left_diff": true,
+          "head_diff": false
+        }
+      },
+      "source_kept": true,
+      "applied": false
+    },
+    {
+      "position": "2.1.5662/17",
+      "raw": "dosyalarını",
+      "sid": "2.1.5662",
+      "start": 151,
+      "candidates": 12,
+      "left": "2.1.5662/16",
+      "left_raw": "günlük",
+      "source": "[\"dosya\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "left_source": "[\"günlük\",\"ADJ\",[],\"ADJ\"]",
+      "signature": "e48dcaf2ee3d19fd3930656f6c2c834bf81314f9aa9baf1d3aec482fd929b3ab",
+      "group": "günlük + dosya",
+      "scope": "ana",
+      "outer": null,
+      "outer_source": null,
+      "predicted_scope": "yerel",
+      "reason": "sol_tur_rakibi",
+      "outer_ok": null,
+      "actual_outer": null,
+      "gap": [],
+      "left_noun": false,
+      "left_adj": true,
+      "refs": [
+        {
+          "position": "2.1.2597/15",
+          "left": "2.1.2597/14",
+          "case": "CASE_LOC",
+          "all_possessed": true
+        },
+        {
+          "position": "2.1.2597/26",
+          "left": "2.1.2597/25",
+          "case": "CASE_ACC",
+          "all_possessed": false
+        },
+        {
+          "position": "2.1.5603/1",
+          "left": "2.1.5603/0",
+          "case": "CASE_ACC",
+          "all_possessed": false
+        },
+        {
+          "position": "2.1.5619/5",
+          "left": "2.1.5619/4",
+          "case": "CASE_ACC",
+          "all_possessed": false
+        },
+        {
+          "position": "2.1.5644/12",
+          "left": "2.1.5644/11",
+          "case": "CASE_ABL",
+          "all_possessed": false
+        },
+        {
+          "position": "2.1.5663/3",
+          "left": "2.1.5663/2",
+          "case": "CASE_LOC",
+          "all_possessed": true
+        },
+        {
+          "position": "2.1.5663/15",
+          "left": "2.1.5663/14",
+          "case": "CASE_GEN",
+          "all_possessed": true
+        },
+        {
+          "position": "2.1.5664/3",
+          "left": "2.1.5664/2",
+          "case": "CASE_LOC",
+          "all_possessed": true
+        },
+        {
+          "position": "2.1.5664/20",
+          "left": "2.1.5664/19",
+          "case": "CASE_ABL",
+          "all_possessed": false
+        }
+      ],
+      "adj_rival": true,
+      "branch": null,
+      "scores": {
+        "bicim": {
+          "n": 3,
+          "head": true,
+          "pair": false,
+          "single": false,
+          "left_diff": true,
+          "head_diff": false
+        },
+        "sinir": {
+          "n": 3,
+          "head": true,
+          "pair": false,
+          "single": false,
+          "left_diff": true,
+          "head_diff": false
+        },
+        "ortak": {
+          "n": 0,
+          "head": false,
+          "pair": false,
+          "single": false,
+          "left_diff": false,
+          "head_diff": false
+        },
+        "tekrar": {
+          "n": 3,
+          "head": true,
+          "pair": false,
+          "single": false,
+          "left_diff": true,
+          "head_diff": false
+        }
+      },
+      "source_kept": true,
+      "applied": false
+    },
+    {
+      "position": "2.1.5662/20",
+      "raw": "verilerini",
+      "sid": "2.1.5662",
+      "start": 175,
+      "candidates": 8,
+      "left": "2.1.5662/19",
+      "left_raw": "günlük",
+      "source": "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "left_source": "[\"günlük\",\"ADJ\",[],\"ADJ\"]",
+      "signature": "e48dcaf2ee3d19fd3930656f6c2c834bf81314f9aa9baf1d3aec482fd929b3ab",
+      "group": "günlük + veri",
+      "scope": "ana",
+      "outer": null,
+      "outer_source": null,
+      "predicted_scope": "yerel",
+      "reason": "sol_tur_rakibi",
+      "outer_ok": null,
+      "actual_outer": null,
+      "gap": [],
+      "left_noun": false,
+      "left_adj": true,
+      "refs": [],
+      "adj_rival": true,
+      "branch": null,
+      "scores": {
+        "bicim": {
+          "n": 3,
+          "head": true,
+          "pair": false,
+          "single": false,
+          "left_diff": true,
+          "head_diff": false
+        },
+        "sinir": {
+          "n": 3,
+          "head": true,
+          "pair": false,
+          "single": false,
+          "left_diff": true,
+          "head_diff": false
+        },
+        "ortak": {
+          "n": 0,
+          "head": false,
+          "pair": false,
+          "single": false,
+          "left_diff": false,
+          "head_diff": false
+        },
+        "tekrar": {
+          "n": 0,
+          "head": false,
+          "pair": false,
+          "single": false,
+          "left_diff": false,
+          "head_diff": false
+        }
+      },
+      "source_kept": true,
+      "applied": false
+    },
+    {
+      "position": "2.1.5663/3",
+      "raw": "dosyasında",
+      "sid": "2.1.5663",
+      "start": 15,
+      "candidates": 1,
+      "left": "2.1.5663/2",
+      "left_raw": "günlük",
+      "source": "[\"dosya\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+      "left_source": "[\"günlük\",\"ADJ\",[],\"ADJ\"]",
+      "signature": "438f5b910605663993fc77b5ff3a8533343eb872e24e906a5df9d61a68361ccd",
+      "group": "günlük + dosya",
+      "scope": "ana",
+      "outer": null,
+      "outer_source": null,
+      "predicted_scope": "yerel",
+      "reason": "sol_tur_rakibi",
+      "outer_ok": null,
+      "actual_outer": null,
+      "gap": [],
+      "left_noun": false,
+      "left_adj": true,
+      "refs": [
+        {
+          "position": "2.1.2597/15",
+          "left": "2.1.2597/14",
+          "case": "CASE_LOC",
+          "all_possessed": true
+        },
+        {
+          "position": "2.1.2597/26",
+          "left": "2.1.2597/25",
+          "case": "CASE_ACC",
+          "all_possessed": false
+        },
+        {
+          "position": "2.1.5603/1",
+          "left": "2.1.5603/0",
+          "case": "CASE_ACC",
+          "all_possessed": false
+        },
+        {
+          "position": "2.1.5619/5",
+          "left": "2.1.5619/4",
+          "case": "CASE_ACC",
+          "all_possessed": false
+        },
+        {
+          "position": "2.1.5644/12",
+          "left": "2.1.5644/11",
+          "case": "CASE_ABL",
+          "all_possessed": false
+        },
+        {
+          "position": "2.1.5662/17",
+          "left": "2.1.5662/16",
+          "case": "CASE_ACC",
+          "all_possessed": false
+        },
+        {
+          "position": "2.1.5664/3",
+          "left": "2.1.5664/2",
+          "case": "CASE_LOC",
+          "all_possessed": true
+        },
+        {
+          "position": "2.1.5664/20",
+          "left": "2.1.5664/19",
+          "case": "CASE_ABL",
+          "all_possessed": false
+        }
+      ],
+      "adj_rival": true,
+      "branch": null,
+      "scores": {
+        "bicim": {
+          "n": 1,
+          "head": true,
+          "pair": false,
+          "single": false,
+          "left_diff": true,
+          "head_diff": false
+        },
+        "sinir": {
+          "n": 1,
+          "head": true,
+          "pair": false,
+          "single": false,
+          "left_diff": true,
+          "head_diff": false
+        },
+        "ortak": {
+          "n": 0,
+          "head": false,
+          "pair": false,
+          "single": false,
+          "left_diff": false,
+          "head_diff": false
+        },
+        "tekrar": {
+          "n": 0,
+          "head": false,
+          "pair": false,
+          "single": false,
+          "left_diff": false,
+          "head_diff": false
+        }
+      },
+      "source_kept": true,
+      "applied": false
+    },
+    {
+      "position": "2.1.5663/15",
+      "raw": "dosyasının",
+      "sid": "2.1.5663",
+      "start": 114,
+      "candidates": 1,
+      "left": "2.1.5663/14",
+      "left_raw": "günlük",
+      "source": "[\"dosya\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+      "left_source": "[\"günlük\",\"ADJ\",[],\"ADJ\"]",
+      "signature": "438f5b910605663993fc77b5ff3a8533343eb872e24e906a5df9d61a68361ccd",
+      "group": "günlük + dosya",
+      "scope": "ana",
+      "outer": null,
+      "outer_source": null,
+      "predicted_scope": "ic_ve_dis",
+      "reason": "sol_tur_rakibi",
+      "outer_ok": null,
+      "actual_outer": {
+        "position": "2.1.5663/18",
+        "raw": "bölümünü",
+        "keys": [
+          "[\"bölüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+        ]
+      },
+      "gap": [
+        "2.1.5663/16",
+        "2.1.5663/17"
+      ],
+      "left_noun": false,
+      "left_adj": true,
+      "refs": [
+        {
+          "position": "2.1.2597/15",
+          "left": "2.1.2597/14",
+          "case": "CASE_LOC",
+          "all_possessed": true
+        },
+        {
+          "position": "2.1.2597/26",
+          "left": "2.1.2597/25",
+          "case": "CASE_ACC",
+          "all_possessed": false
+        },
+        {
+          "position": "2.1.5603/1",
+          "left": "2.1.5603/0",
+          "case": "CASE_ACC",
+          "all_possessed": false
+        },
+        {
+          "position": "2.1.5619/5",
+          "left": "2.1.5619/4",
+          "case": "CASE_ACC",
+          "all_possessed": false
+        },
+        {
+          "position": "2.1.5644/12",
+          "left": "2.1.5644/11",
+          "case": "CASE_ABL",
+          "all_possessed": false
+        },
+        {
+          "position": "2.1.5662/17",
+          "left": "2.1.5662/16",
+          "case": "CASE_ACC",
+          "all_possessed": false
+        },
+        {
+          "position": "2.1.5664/3",
+          "left": "2.1.5664/2",
+          "case": "CASE_LOC",
+          "all_possessed": true
+        },
+        {
+          "position": "2.1.5664/20",
+          "left": "2.1.5664/19",
+          "case": "CASE_ABL",
+          "all_possessed": false
+        }
+      ],
+      "adj_rival": true,
+      "branch": null,
+      "scores": {
+        "bicim": {
+          "n": 1,
+          "head": true,
+          "pair": false,
+          "single": false,
+          "left_diff": true,
+          "head_diff": false
+        },
+        "sinir": {
+          "n": 1,
+          "head": true,
+          "pair": false,
+          "single": false,
+          "left_diff": true,
+          "head_diff": false
+        },
+        "ortak": {
+          "n": 0,
+          "head": false,
+          "pair": false,
+          "single": false,
+          "left_diff": false,
+          "head_diff": false
+        },
+        "tekrar": {
+          "n": 1,
+          "head": true,
+          "pair": false,
+          "single": false,
+          "left_diff": true,
+          "head_diff": false
+        }
+      },
+      "source_kept": true,
+      "applied": false
+    },
+    {
+      "position": "2.1.5664/3",
+      "raw": "dosyasında",
+      "sid": "2.1.5664",
+      "start": 18,
+      "candidates": 1,
+      "left": "2.1.5664/2",
+      "left_raw": "günlük",
+      "source": "[\"dosya\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+      "left_source": "[\"günlük\",\"ADJ\",[],\"ADJ\"]",
+      "signature": "2e38f7357184a2226f370f28b83fa7063010d0d1ebddb6d4946fff3f5e7f0803",
+      "group": "günlük + dosya",
+      "scope": "ana",
+      "outer": null,
+      "outer_source": null,
+      "predicted_scope": "yerel",
+      "reason": "sol_tur_rakibi",
+      "outer_ok": null,
+      "actual_outer": null,
+      "gap": [],
+      "left_noun": false,
+      "left_adj": true,
+      "refs": [
+        {
+          "position": "2.1.2597/15",
+          "left": "2.1.2597/14",
+          "case": "CASE_LOC",
+          "all_possessed": true
+        },
+        {
+          "position": "2.1.2597/26",
+          "left": "2.1.2597/25",
+          "case": "CASE_ACC",
+          "all_possessed": false
+        },
+        {
+          "position": "2.1.5603/1",
+          "left": "2.1.5603/0",
+          "case": "CASE_ACC",
+          "all_possessed": false
+        },
+        {
+          "position": "2.1.5619/5",
+          "left": "2.1.5619/4",
+          "case": "CASE_ACC",
+          "all_possessed": false
+        },
+        {
+          "position": "2.1.5644/12",
+          "left": "2.1.5644/11",
+          "case": "CASE_ABL",
+          "all_possessed": false
+        },
+        {
+          "position": "2.1.5662/17",
+          "left": "2.1.5662/16",
+          "case": "CASE_ACC",
+          "all_possessed": false
+        },
+        {
+          "position": "2.1.5663/3",
+          "left": "2.1.5663/2",
+          "case": "CASE_LOC",
+          "all_possessed": true
+        },
+        {
+          "position": "2.1.5663/15",
+          "left": "2.1.5663/14",
+          "case": "CASE_GEN",
+          "all_possessed": true
+        }
+      ],
+      "adj_rival": true,
+      "branch": null,
+      "scores": {
+        "bicim": {
+          "n": 1,
+          "head": true,
+          "pair": false,
+          "single": false,
+          "left_diff": true,
+          "head_diff": false
+        },
+        "sinir": {
+          "n": 1,
+          "head": true,
+          "pair": false,
+          "single": false,
+          "left_diff": true,
+          "head_diff": false
+        },
+        "ortak": {
+          "n": 0,
+          "head": false,
+          "pair": false,
+          "single": false,
+          "left_diff": false,
+          "head_diff": false
+        },
+        "tekrar": {
+          "n": 1,
+          "head": true,
+          "pair": false,
+          "single": false,
+          "left_diff": true,
+          "head_diff": false
+        }
+      },
+      "source_kept": true,
+      "applied": false
+    },
+    {
+      "position": "2.1.5664/20",
+      "raw": "dosyalarından",
+      "sid": "2.1.5664",
+      "start": 152,
+      "candidates": 12,
+      "left": "2.1.5664/19",
+      "left_raw": "günlük",
+      "source": "[\"dosya\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+      "left_source": "[\"günlük\",\"ADJ\",[],\"ADJ\"]",
+      "signature": "2e38f7357184a2226f370f28b83fa7063010d0d1ebddb6d4946fff3f5e7f0803",
+      "group": "günlük + dosya",
+      "scope": "ana",
+      "outer": null,
+      "outer_source": null,
+      "predicted_scope": "yerel",
+      "reason": "sol_tur_rakibi",
+      "outer_ok": null,
+      "actual_outer": null,
+      "gap": [],
+      "left_noun": false,
+      "left_adj": true,
+      "refs": [
+        {
+          "position": "2.1.2597/15",
+          "left": "2.1.2597/14",
+          "case": "CASE_LOC",
+          "all_possessed": true
+        },
+        {
+          "position": "2.1.2597/26",
+          "left": "2.1.2597/25",
+          "case": "CASE_ACC",
+          "all_possessed": false
+        },
+        {
+          "position": "2.1.5603/1",
+          "left": "2.1.5603/0",
+          "case": "CASE_ACC",
+          "all_possessed": false
+        },
+        {
+          "position": "2.1.5619/5",
+          "left": "2.1.5619/4",
+          "case": "CASE_ACC",
+          "all_possessed": false
+        },
+        {
+          "position": "2.1.5644/12",
+          "left": "2.1.5644/11",
+          "case": "CASE_ABL",
+          "all_possessed": false
+        },
+        {
+          "position": "2.1.5662/17",
+          "left": "2.1.5662/16",
+          "case": "CASE_ACC",
+          "all_possessed": false
+        },
+        {
+          "position": "2.1.5663/3",
+          "left": "2.1.5663/2",
+          "case": "CASE_LOC",
+          "all_possessed": true
+        },
+        {
+          "position": "2.1.5663/15",
+          "left": "2.1.5663/14",
+          "case": "CASE_GEN",
+          "all_possessed": true
+        }
+      ],
+      "adj_rival": true,
+      "branch": null,
+      "scores": {
+        "bicim": {
+          "n": 3,
+          "head": true,
+          "pair": false,
+          "single": false,
+          "left_diff": true,
+          "head_diff": false
+        },
+        "sinir": {
+          "n": 3,
+          "head": true,
+          "pair": false,
+          "single": false,
+          "left_diff": true,
+          "head_diff": false
+        },
+        "ortak": {
+          "n": 0,
+          "head": false,
+          "pair": false,
+          "single": false,
+          "left_diff": false,
+          "head_diff": false
+        },
+        "tekrar": {
+          "n": 3,
+          "head": true,
+          "pair": false,
+          "single": false,
+          "left_diff": true,
+          "head_diff": false
+        }
+      },
+      "source_kept": true,
+      "applied": false
+    }
+  ],
+  "controls": {
+    "numeric": {
+      "2.1.5619/5": {
+        "previous": [
+          "[\"dosya\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+          "[\"dosya\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+          "[\"dosya\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+        ],
+        "physical": true,
+        "supported": {
+          "bicim": [
+            "[\"dosya\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"dosya\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"dosya\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          "sinir": [
+            "[\"dosya\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"dosya\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"dosya\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          "ortak": [],
+          "tekrar": [
+            "[\"dosya\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"dosya\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"dosya\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ]
+        }
+      },
+      "2.1.5619/9": {
+        "previous": [
+          "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+          "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+          "[\"veri\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+        ],
+        "physical": true,
+        "supported": {
+          "bicim": [
+            "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"veri\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          "sinir": [
+            "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"veri\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          "ortak": [],
+          "tekrar": []
+        }
+      },
+      "2.1.5620/16": {
+        "previous": [
+          "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+          "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+          "[\"veri\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+        ],
+        "physical": true,
+        "supported": {
+          "bicim": [
+            "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"veri\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          "sinir": [
+            "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"veri\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          "ortak": [
+            "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"veri\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          "tekrar": [
+            "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"veri\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ]
+        }
+      },
+      "2.1.5623/5": {
+        "previous": [
+          "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+          "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+          "[\"veri\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+        ],
+        "physical": true,
+        "supported": {
+          "bicim": [
+            "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"veri\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          "sinir": [
+            "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"veri\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          "ortak": [
+            "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"veri\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          "tekrar": [
+            "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"veri\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ]
+        }
+      },
+      "2.1.5644/4": {
+        "previous": [
+          "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+          "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+          "[\"veri\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+        ],
+        "physical": true,
+        "supported": {
+          "bicim": [
+            "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"veri\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          "sinir": [
+            "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"veri\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          "ortak": [
+            "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"veri\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          "tekrar": [
+            "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"veri\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ]
+        }
+      },
+      "2.1.5662/20": {
+        "previous": [
+          "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+          "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+          "[\"veri\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+        ],
+        "physical": true,
+        "supported": {
+          "bicim": [
+            "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"veri\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          "sinir": [
+            "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+            "[\"veri\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          "ortak": [],
+          "tekrar": []
+        }
+      }
+    },
+    "prior_rerun": false,
+    "previous": {
+      "keep_matches": [
+        "2.1.2596/13",
+        "2.1.2842/3",
+        "2.1.393/6",
+        "2.1.5522/11",
+        "2.1.5523/19",
+        "2.1.5531/8",
+        "2.1.5537/8",
+        "2.1.5605/13",
+        "2.1.5619/5",
+        "2.1.5620/8",
+        "2.1.5662/9",
+        "2.1.5663/18"
+      ],
+      "keep_unique": [
+        "2.1.2596/13",
+        "2.1.2842/3",
+        "2.1.393/6",
+        "2.1.5522/11",
+        "2.1.5523/19",
+        "2.1.5605/13",
+        "2.1.5620/8",
+        "2.1.5662/9",
+        "2.1.5663/18"
+      ],
+      "keep_recovered": [
+        "2.1.393/6",
+        "2.1.5522/11",
+        "2.1.5662/9",
+        "2.1.5663/18"
+      ],
+      "keep_structure": [
+        "2.1.2596/13",
+        "2.1.2842/3",
+        "2.1.2842/8",
+        "2.1.393/6",
+        "2.1.5514/7",
+        "2.1.5514/10",
+        "2.1.5522/11",
+        "2.1.5523/19",
+        "2.1.5531/8",
+        "2.1.5537/8",
+        "2.1.5605/13",
+        "2.1.5619/5",
+        "2.1.5620/8",
+        "2.1.5662/9",
+        "2.1.5663/18",
+        "2.1.6060/9",
+        "2.1.904/14"
+      ],
+      "source_review": [
+        "2.1.2842/8",
+        "2.1.5514/10",
+        "2.1.5514/7",
+        "2.1.6060/9",
+        "2.1.904/14"
+      ],
+      "p455_keep_matches": [
+        "2.1.2459/10",
+        "2.1.2466/7",
+        "2.1.5543/5",
+        "2.1.5619/9",
+        "2.1.5620/16",
+        "2.1.5623/5",
+        "2.1.5623/10",
+        "2.1.5644/4",
+        "2.1.5662/20",
+        "2.1.5684/21"
+      ],
+      "p455_keep_unique": [
+        "2.1.2459/10",
+        "2.1.2466/7",
+        "2.1.5543/5",
+        "2.1.5623/10",
+        "2.1.5684/21"
+      ],
+      "separate": [
+        "2.1.379/5",
+        "2.1.5662/6"
+      ],
+      "p454_keep_matches": [
+        "2.1.2102/3",
+        "2.1.1785/1",
+        "2.1.1809/1",
+        "2.1.1815/1",
+        "2.1.1819/1",
+        "2.1.1823/1",
+        "2.1.1833/1",
+        "2.1.6636/3",
+        "2.1.5543/2",
+        "2.1.2441/8",
+        "2.1.5511/2",
+        "2.1.5522/2",
+        "2.1.5531/2",
+        "2.1.5534/2",
+        "2.1.5537/2",
+        "2.1.5539/10",
+        "2.1.384/2",
+        "2.1.2464/1",
+        "2.1.2596/22",
+        "2.1.2597/11",
+        "2.1.5603/4",
+        "2.1.5604/3",
+        "2.1.5605/22",
+        "2.1.5619/12",
+        "2.1.5623/13",
+        "2.1.5643/7",
+        "2.1.5644/1",
+        "2.1.393/1",
+        "2.1.395/1",
+        "2.1.1397/7",
+        "2.1.2459/7",
+        "2.1.2466/1",
+        "2.1.5617/1",
+        "2.1.5655/1",
+        "2.1.5684/1",
+        "2.1.5685/1"
+      ],
+      "p454_keep_unique": [
+        "2.1.2441/8",
+        "2.1.5511/2",
+        "2.1.5522/2",
+        "2.1.5531/2",
+        "2.1.5534/2",
+        "2.1.5537/2",
+        "2.1.5539/10",
+        "2.1.384/2",
+        "2.1.2464/1",
+        "2.1.2596/22",
+        "2.1.2597/11",
+        "2.1.5603/4",
+        "2.1.5604/3",
+        "2.1.5605/22",
+        "2.1.5619/12",
+        "2.1.5623/13",
+        "2.1.5643/7",
+        "2.1.5644/1",
+        "2.1.393/1",
+        "2.1.395/1",
+        "2.1.1397/7",
+        "2.1.2459/7",
+        "2.1.2466/1",
+        "2.1.5617/1",
+        "2.1.5655/1",
+        "2.1.5684/1",
+        "2.1.5685/1"
+      ],
+      "p454_keep_deferred": [
+        "2.1.5546/1"
+      ],
+      "extra_controls": [
+        "2.1.1819/4",
+        "2.1.2928/1"
+      ],
+      "left_review": [
+        "2.1.5619/5",
+        "2.1.5619/9",
+        "2.1.5662/20"
+      ],
+      "boundary_review": [
+        "2.1.5531/8",
+        "2.1.5537/8"
+      ]
+    },
+    "retained": 1220,
+    "left": {
+      "2.1.5619/5": {
+        "left": {
+          "position": "2.1.5619/4",
+          "raw": "günlük",
+          "keys": [
+            "[\"günlük\",\"NOUN\",[],\"NOUN\"]"
+          ]
+        },
+        "source": "[\"günlük\",\"ADJ\",[],\"ADJ\"]",
+        "alternative": {
+          "position": "2.1.5619/4",
+          "raw": "günlük",
+          "keys": [
+            "[\"gün\",\"NOUN\",[[\"FOR\",\"ADJ\"]],\"ADJ\"]",
+            "[\"günlük\",\"ADJ\",[],\"ADJ\"]"
+          ]
+        },
+        "alternative_hit": true,
+        "expected": true
+      },
+      "2.1.5619/9": {
+        "left": {
+          "position": "2.1.5619/8",
+          "raw": "geçmiş",
+          "keys": [
+            "[\"geçmiş\",\"NOUN\",[],\"NOUN\"]"
+          ]
+        },
+        "source": "[\"geçmiş\",\"ADJ\",[],\"ADJ\"]",
+        "alternative": {
+          "position": "2.1.5619/8",
+          "raw": "geçmiş",
+          "keys": [
+            "[\"geç\",\"VERB\",[[\"PART_MIS\",\"ADJ\"]],\"ADJ\"]",
+            "[\"geçmiş\",\"ADJ\",[],\"ADJ\"]"
+          ]
+        },
+        "alternative_hit": true,
+        "expected": true
+      },
+      "2.1.5662/20": {
+        "left": {
+          "position": "2.1.5662/19",
+          "raw": "günlük",
+          "keys": [
+            "[\"günlük\",\"NOUN\",[],\"NOUN\"]"
+          ]
+        },
+        "source": "[\"günlük\",\"ADJ\",[],\"ADJ\"]",
+        "alternative": {
+          "position": "2.1.5662/19",
+          "raw": "günlük",
+          "keys": [
+            "[\"gün\",\"NOUN\",[[\"FOR\",\"ADJ\"]],\"ADJ\"]",
+            "[\"günlük\",\"ADJ\",[],\"ADJ\"]"
+          ]
+        },
+        "alternative_hit": true,
+        "expected": true
+      },
+      "2.1.5531/8": {
+        "left": {
+          "position": "2.1.5531/7",
+          "raw": "belirtmedikçe",
+          "keys": [
+            "[\"belir\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_DIK\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"belir\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_DIK\",\"NOUN\"],[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"belirt\",\"VERB\",[[\"POLARITY_NEG\",\"-\"],[\"PART_DIK\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"belirt\",\"VERB\",[[\"POLARITY_NEG\",\"-\"],[\"PART_DIK\",\"NOUN\"],[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]"
+          ]
+        },
+        "source": "[\"belir\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"CONV_DIKCA\",\"ADV\"]],\"ADV\"]",
+        "alternative": null,
+        "alternative_hit": false,
+        "expected": false
+      },
+      "2.1.5537/8": {
+        "left": {
+          "position": "2.1.5537/7",
+          "raw": "belirtmedikçe",
+          "keys": [
+            "[\"belir\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_DIK\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"belir\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_DIK\",\"NOUN\"],[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"belirt\",\"VERB\",[[\"POLARITY_NEG\",\"-\"],[\"PART_DIK\",\"ADJ\"],[\"CONV_CASINA\",\"ADJ\"]],\"ADJ\"]",
+            "[\"belirt\",\"VERB\",[[\"POLARITY_NEG\",\"-\"],[\"PART_DIK\",\"NOUN\"],[\"DERIV_SIMILAR_CA\",\"ADJ\"]],\"ADJ\"]"
+          ]
+        },
+        "source": "[\"belir\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"CONV_DIKCA\",\"ADV\"]],\"ADV\"]",
+        "alternative": null,
+        "alternative_hit": false,
+        "expected": false
+      }
+    },
+    "remaining": [
+      "2.1.1808/5",
+      "2.1.1818/1",
+      "2.1.1819/4",
+      "2.1.1829/6",
+      "2.1.2003/7",
+      "2.1.2106/7",
+      "2.1.2107/6",
+      "2.1.2273/3",
+      "2.1.2440/6",
+      "2.1.2458/1",
+      "2.1.2607/1",
+      "2.1.2842/7",
+      "2.1.2855/7",
+      "2.1.2857/6",
+      "2.1.2925/1",
+      "2.1.2928/1",
+      "2.1.2928/19",
+      "2.1.2953/3",
+      "2.1.379/1",
+      "2.1.5323/1",
+      "2.1.5387/1",
+      "2.1.5514/6",
+      "2.1.5518/2",
+      "2.1.5523/1",
+      "2.1.5524/1",
+      "2.1.5530/2",
+      "2.1.5532/20",
+      "2.1.5533/2",
+      "2.1.5538/26",
+      "2.1.5541/2",
+      "2.1.5544/11",
+      "2.1.5619/1",
+      "2.1.5620/12",
+      "2.1.5623/1",
+      "2.1.5662/13",
+      "2.1.5663/13",
+      "2.1.5664/13",
+      "2.1.5687/11",
+      "2.1.5849/7",
+      "2.1.6007/18",
+      "2.1.6010/3",
+      "2.1.6011/3",
+      "2.1.6044/1",
+      "2.1.6060/8",
+      "2.1.6079/7",
+      "2.1.6082/6",
+      "2.1.6109/1",
+      "2.1.658/3",
+      "2.1.660/3",
+      "2.1.904/12",
+      "2.1.907/7"
+    ],
+    "other_proposals": [],
+    "genitive": {
+      "position": "2.1.2466/7",
+      "raw": "verilerini",
+      "scope": "acik_ilgi",
+      "left": "tarihin",
+      "proposal": false,
+      "kept": true
+    },
+    "witness": "2.1.5662/6",
+    "previous_uses": [
+      "2.1.5620/16",
+      "2.1.5623/5",
+      "2.1.5644/4"
+    ],
+    "applied": false,
+    "separate": [
+      {
+        "position": "2.1.379/5",
+        "raw": "verileri",
+        "sid": "2.1.379",
+        "start": 51,
+        "candidates": 8,
+        "left": "2.1.379/4",
+        "left_raw": "günlük",
+        "source": "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "left_source": "[\"günlük\",\"ADJ\",[],\"ADJ\"]",
+        "signature": "a1f758ca96ec194699b0e8f935f6f753233896fbbde112baef1daa166343c16f",
+        "group": "günlük + veri",
+        "scope": "ust_bas",
+        "outer": "2.1.379/6",
+        "outer_source": "[\"kaynak\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+        "predicted_scope": "ust_bas",
+        "reason": "ust_bas",
+        "outer_ok": true,
+        "actual_outer": {
+          "position": "2.1.379/6",
+          "raw": "kaynağına",
+          "keys": [
+            "[\"kaynak\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]"
+          ]
+        },
+        "gap": [],
+        "left_noun": false,
+        "left_adj": true,
+        "refs": [],
+        "adj_rival": true,
+        "branch": null,
+        "scores": {
+          "bicim": {
+            "n": 3,
+            "head": false,
+            "pair": false,
+            "single": false,
+            "left_diff": true,
+            "head_diff": true
+          },
+          "sinir": {
+            "n": 0,
+            "head": false,
+            "pair": false,
+            "single": false,
+            "left_diff": false,
+            "head_diff": false
+          },
+          "ortak": {
+            "n": 0,
+            "head": false,
+            "pair": false,
+            "single": false,
+            "left_diff": false,
+            "head_diff": false
+          },
+          "tekrar": {
+            "n": 0,
+            "head": false,
+            "pair": false,
+            "single": false,
+            "left_diff": false,
+            "head_diff": false
+          }
+        },
+        "source_kept": true,
+        "applied": false
+      },
+      {
+        "position": "2.1.5662/6",
+        "raw": "verilerinin",
+        "sid": "2.1.5662",
+        "start": 48,
+        "candidates": 8,
+        "left": "2.1.5662/5",
+        "left_raw": "performans",
+        "source": "[\"veri\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "left_source": "[\"performans\",\"NOUN\",[],\"NOUN\"]",
+        "signature": "e48dcaf2ee3d19fd3930656f6c2c834bf81314f9aa9baf1d3aec482fd929b3ab",
+        "group": "performans + veri",
+        "scope": "ic_ve_dis",
+        "outer": "2.1.5662/9",
+        "outer_source": "[\"temsil\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "predicted_scope": "ic_ve_dis",
+        "reason": "yalin_ad_ve_tekrar",
+        "outer_ok": true,
+        "actual_outer": {
+          "position": "2.1.5662/9",
+          "raw": "temsilini",
+          "keys": [
+            "[\"temsil\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ]
+        },
+        "gap": [
+          "2.1.5662/7",
+          "2.1.5662/8"
+        ],
+        "left_noun": true,
+        "left_adj": false,
+        "refs": [
+          {
+            "position": "2.1.5620/16",
+            "left": "2.1.5620/15",
+            "case": "CASE_ACC",
+            "all_possessed": false
+          },
+          {
+            "position": "2.1.5623/5",
+            "left": "2.1.5623/4",
+            "case": "CASE_ACC",
+            "all_possessed": false
+          },
+          {
+            "position": "2.1.5644/4",
+            "left": "2.1.5644/3",
+            "case": "CASE_ACC",
+            "all_possessed": false
+          }
+        ],
+        "adj_rival": false,
+        "branch": "K03.3",
+        "scores": {
+          "bicim": {
+            "n": 3,
+            "head": true,
+            "pair": true,
+            "single": false,
+            "left_diff": false,
+            "head_diff": false
+          },
+          "sinir": {
+            "n": 3,
+            "head": true,
+            "pair": true,
+            "single": false,
+            "left_diff": false,
+            "head_diff": false
+          },
+          "ortak": {
+            "n": 3,
+            "head": true,
+            "pair": true,
+            "single": false,
+            "left_diff": false,
+            "head_diff": false
+          },
+          "tekrar": {
+            "n": 3,
+            "head": true,
+            "pair": true,
+            "single": false,
+            "left_diff": false,
+            "head_diff": false
+          }
+        },
+        "source_kept": true,
+        "applied": false
+      }
+    ],
+    "checks": [
+      "Yalın ad ve iyelik",
+      "Tek başına tekrar yok",
+      "Aynı içerik",
+      "Aynı içeriği tek say",
+      "Tanık olarak ayrılmış baş",
+      "Tanık olarak ayrılmış sol",
+      "Farklı baş",
+      "Farklı sol",
+      "Sıfat tek başına",
+      "Ad sıfat rakibi",
+      "Ayrı varsayım korunur",
+      "Aynı hâl ayrı kanıt sağlamaz",
+      "İkinci kişi rakipli tanık",
+      "İlgi tamlayanı",
+      "İlgi rakibi",
+      "Çoğul ilk ad",
+      "Fiil rakibi",
+      "Yalın iyelik",
+      "Belirtme tek başına",
+      "Yalın ve belirtme rekabeti",
+      "İkinci kişi",
+      "İkinci kişi çıkar",
+      "Çoğul rakipleri koru",
+      "Sıralama bağımsız",
+      "İç türetim",
+      "Ters hâl sırası",
+      "Çift hâl",
+      "İki ki okuması",
+      "Ki öncesi iç baş",
+      "Bulunma olmadan ki",
+      "Üst baş",
+      "İçte yalın iyeliği zorlamaz",
+      "İki ara sözcük",
+      "Dış baş ve iç baş ayrı",
+      "İlgi başı eksik",
+      "Ara fiili aşma",
+      "Ara nesneyi aşma",
+      "Virgülü aşma",
+      "Ayrı grubun başını alma",
+      "Korunmuş aralıktan çıkma",
+      "Sol arama eksik",
+      "Baş arama eksik",
+      "Boş baş",
+      "Boş sol",
+      "Ayrılmış birimler",
+      "Aday kümesi"
+    ]
+  },
+  "comparison": {
+    "stages": {
+      "bicim": {
+        "total": 15,
+        "proposed": 15,
+        "deferred": 0,
+        "multiple": 12,
+        "paths": 38,
+        "head": 15,
+        "pair": 3,
+        "single": 0,
+        "left_diff": 12,
+        "head_diff": 0
+      },
+      "sinir": {
+        "total": 15,
+        "proposed": 15,
+        "deferred": 0,
+        "multiple": 12,
+        "paths": 38,
+        "head": 15,
+        "pair": 3,
+        "single": 0,
+        "left_diff": 12,
+        "head_diff": 0
+      },
+      "ortak": {
+        "total": 15,
+        "proposed": 3,
+        "deferred": 12,
+        "multiple": 3,
+        "paths": 9,
+        "head": 3,
+        "pair": 3,
+        "single": 0,
+        "left_diff": 0,
+        "head_diff": 0
+      },
+      "tekrar": {
+        "total": 15,
+        "proposed": 12,
+        "deferred": 3,
+        "multiple": 10,
+        "paths": 31,
+        "head": 12,
+        "pair": 3,
+        "single": 0,
+        "left_diff": 9,
+        "head_diff": 0
+      }
+    },
+    "by_group": {
+      "geçmiş + veri": {
+        "bicim": {
+          "total": 1,
+          "proposed": 1,
+          "deferred": 0,
+          "multiple": 1,
+          "paths": 3,
+          "head": 1,
+          "pair": 0,
+          "single": 0,
+          "left_diff": 1,
+          "head_diff": 0
+        },
+        "sinir": {
+          "total": 1,
+          "proposed": 1,
+          "deferred": 0,
+          "multiple": 1,
+          "paths": 3,
+          "head": 1,
+          "pair": 0,
+          "single": 0,
+          "left_diff": 1,
+          "head_diff": 0
+        },
+        "ortak": {
+          "total": 1,
+          "proposed": 0,
+          "deferred": 1,
+          "multiple": 0,
+          "paths": 0,
+          "head": 0,
+          "pair": 0,
+          "single": 0,
+          "left_diff": 0,
+          "head_diff": 0
+        },
+        "tekrar": {
+          "total": 1,
+          "proposed": 0,
+          "deferred": 1,
+          "multiple": 0,
+          "paths": 0,
+          "head": 0,
+          "pair": 0,
+          "single": 0,
+          "left_diff": 0,
+          "head_diff": 0
+        }
+      },
+      "günlük + dosya": {
+        "bicim": {
+          "total": 10,
+          "proposed": 10,
+          "deferred": 0,
+          "multiple": 7,
+          "paths": 23,
+          "head": 10,
+          "pair": 0,
+          "single": 0,
+          "left_diff": 10,
+          "head_diff": 0
+        },
+        "sinir": {
+          "total": 10,
+          "proposed": 10,
+          "deferred": 0,
+          "multiple": 7,
+          "paths": 23,
+          "head": 10,
+          "pair": 0,
+          "single": 0,
+          "left_diff": 10,
+          "head_diff": 0
+        },
+        "ortak": {
+          "total": 10,
+          "proposed": 0,
+          "deferred": 10,
+          "multiple": 0,
+          "paths": 0,
+          "head": 0,
+          "pair": 0,
+          "single": 0,
+          "left_diff": 0,
+          "head_diff": 0
+        },
+        "tekrar": {
+          "total": 10,
+          "proposed": 9,
+          "deferred": 1,
+          "multiple": 7,
+          "paths": 22,
+          "head": 9,
+          "pair": 0,
+          "single": 0,
+          "left_diff": 9,
+          "head_diff": 0
+        }
+      },
+      "günlük + veri": {
+        "bicim": {
+          "total": 1,
+          "proposed": 1,
+          "deferred": 0,
+          "multiple": 1,
+          "paths": 3,
+          "head": 1,
+          "pair": 0,
+          "single": 0,
+          "left_diff": 1,
+          "head_diff": 0
+        },
+        "sinir": {
+          "total": 1,
+          "proposed": 1,
+          "deferred": 0,
+          "multiple": 1,
+          "paths": 3,
+          "head": 1,
+          "pair": 0,
+          "single": 0,
+          "left_diff": 1,
+          "head_diff": 0
+        },
+        "ortak": {
+          "total": 1,
+          "proposed": 0,
+          "deferred": 1,
+          "multiple": 0,
+          "paths": 0,
+          "head": 0,
+          "pair": 0,
+          "single": 0,
+          "left_diff": 0,
+          "head_diff": 0
+        },
+        "tekrar": {
+          "total": 1,
+          "proposed": 0,
+          "deferred": 1,
+          "multiple": 0,
+          "paths": 0,
+          "head": 0,
+          "pair": 0,
+          "single": 0,
+          "left_diff": 0,
+          "head_diff": 0
+        }
+      },
+      "performans + veri": {
+        "bicim": {
+          "total": 3,
+          "proposed": 3,
+          "deferred": 0,
+          "multiple": 3,
+          "paths": 9,
+          "head": 3,
+          "pair": 3,
+          "single": 0,
+          "left_diff": 0,
+          "head_diff": 0
+        },
+        "sinir": {
+          "total": 3,
+          "proposed": 3,
+          "deferred": 0,
+          "multiple": 3,
+          "paths": 9,
+          "head": 3,
+          "pair": 3,
+          "single": 0,
+          "left_diff": 0,
+          "head_diff": 0
+        },
+        "ortak": {
+          "total": 3,
+          "proposed": 3,
+          "deferred": 0,
+          "multiple": 3,
+          "paths": 9,
+          "head": 3,
+          "pair": 3,
+          "single": 0,
+          "left_diff": 0,
+          "head_diff": 0
+        },
+        "tekrar": {
+          "total": 3,
+          "proposed": 3,
+          "deferred": 0,
+          "multiple": 3,
+          "paths": 9,
+          "head": 3,
+          "pair": 3,
+          "single": 0,
+          "left_diff": 0,
+          "head_diff": 0
+        }
+      }
+    },
+    "changes": {
+      "sinir": {
+        "added": [],
+        "dropped": []
+      },
+      "ortak": {
+        "added": [],
+        "dropped": [
+          "2.1.2597/15",
+          "2.1.2597/26",
+          "2.1.5603/1",
+          "2.1.5619/5",
+          "2.1.5619/9",
+          "2.1.5644/12",
+          "2.1.5662/17",
+          "2.1.5662/20",
+          "2.1.5663/15",
+          "2.1.5663/3",
+          "2.1.5664/20",
+          "2.1.5664/3"
+        ]
+      },
+      "tekrar": {
+        "added": [
+          "2.1.2597/15",
+          "2.1.2597/26",
+          "2.1.5603/1",
+          "2.1.5619/5",
+          "2.1.5644/12",
+          "2.1.5662/17",
+          "2.1.5663/15",
+          "2.1.5664/20",
+          "2.1.5664/3"
+        ],
+        "dropped": []
+      }
+    },
+    "unscored": {
+      "2.1.1808/13": [
+        "[\"günlük\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]"
+      ],
+      "2.1.2102/1": [
+        "[\"ilke\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "2.1.2106/5": [
+        "[\"ilke\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "2.1.2107/4": [
+        "[\"ilke\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "2.1.2273/1": [
+        "[\"ilke\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "2.1.2596/13": [
+        "[\"kaynak\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "2.1.2596/20": [
+        "[\"kaynak\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]"
+      ],
+      "2.1.2925/7": [
+        "[\"günlük\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"],[\"REL_KI_ADJ\",\"ADJ\"]],\"ADJ\"]",
+        "[\"günlük\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"],[\"REL_KI_PRON\",\"PRON\"]],\"PRON\"]"
+      ],
+      "2.1.2928/15": [
+        "[\"günlük\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "2.1.2953/1": [
+        "[\"ilke\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "2.1.5523/4": [
+        "[\"günlük\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "2.1.5532/2": [
+        "[\"kesinti\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "2.1.5538/2": [
+        "[\"kesinti\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "2.1.5544/13": [
+        "[\"günlük\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"günlük\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"günlük\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "2.1.5605/13": [
+        "[\"kaynak\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "2.1.5605/20": [
+        "[\"kaynak\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]"
+      ],
+      "2.1.6007/16": [
+        "[\"ilke\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "2.1.6010/1": [
+        "[\"ilke\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "2.1.6011/1": [
+        "[\"ilke\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "2.1.6109/9": [
+        "[\"günlük\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]"
+      ],
+      "2.1.658/1": [
+        "[\"ilke\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "2.1.660/1": [
+        "[\"ilke\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ]
+    },
+    "applied": false
+  },
+  "agent_draft": true,
+  "independent_evaluation": false,
+  "applied": false,
+  "production_changed": false,
+  "training_applied": false,
+  "calibration_applied": false,
+  "sealed_test_used": false
+}

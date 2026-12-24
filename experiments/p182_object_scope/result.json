@@ -1,0 +1,537 @@
+{
+  "source": {
+    "P181D": {
+      "correct": 19519,
+      "words": 23478,
+      "bpe": 3691,
+      "wrong": 155,
+      "partial_morph": 2,
+      "split": 110,
+      "unknown": 3
+    },
+    "P182": {
+      "correct": 19325,
+      "words": 23478,
+      "bpe": 3891,
+      "wrong": 149,
+      "partial_morph": 2,
+      "split": 110,
+      "unknown": 3
+    }
+  },
+  "paired": {
+    "correct->correct": 19262,
+    "bpe->bpe": 3617,
+    "wrong->wrong": 138,
+    "correct->bpe": 257,
+    "bpe->correct": 63,
+    "wrong->bpe": 17,
+    "bpe->wrong": 11,
+    "split->split": 110,
+    "unknown->unknown": 3
+  },
+  "selected": {
+    "P181D_correct": 948,
+    "P182_correct": 806,
+    "scoped": 1042,
+    "switched": 188
+  },
+  "review": [
+    {
+      "number": 37,
+      "word": "kiliseleri",
+      "expected": "[\"kilise\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "reference": "[\"kilise\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "group": "hedef",
+      "id": "3.34.28",
+      "token": 8,
+      "unit": 16,
+      "text": "[Kaynak metin yerel arşivde]",
+      "active": true,
+      "evidence": {
+        "log_odds": 5.50284148057238,
+        "switched": true
+      },
+      "expected_id": 223449,
+      "P181D": {
+        "key": "[\"kilise\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "accepted": true,
+        "score": 0.9675021732620722,
+        "path_ok": false,
+        "emitted_id": 224055,
+        "id_ok": false
+      },
+      "P182": {
+        "key": "[\"kilise\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "accepted": false,
+        "score": 0.424620037771384,
+        "path_ok": true,
+        "emitted_id": null,
+        "id_ok": false
+      }
+    },
+    {
+      "number": 44,
+      "word": "sonuçları",
+      "expected": "[\"sonuç\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "reference": "[\"sonuç\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "group": "hedef",
+      "id": "3.58.7",
+      "token": 20,
+      "unit": 40,
+      "text": "[Kaynak metin yerel arşivde]",
+      "active": true,
+      "evidence": {
+        "log_odds": 6.280342021660395,
+        "switched": true
+      },
+      "expected_id": 223448,
+      "P181D": {
+        "key": "[\"sonuç\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "accepted": true,
+        "score": 0.9365739663289308,
+        "path_ok": false,
+        "emitted_id": 224054,
+        "id_ok": false
+      },
+      "P182": {
+        "key": "[\"sonuç\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "accepted": false,
+        "score": 0.5233726416223284,
+        "path_ok": true,
+        "emitted_id": null,
+        "id_ok": false
+      }
+    },
+    {
+      "number": 52,
+      "word": "takımı",
+      "expected": "[\"takım\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "reference": "[\"takım\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "group": "hedef",
+      "id": "3.68.1",
+      "token": 10,
+      "unit": 22,
+      "text": "[Kaynak metin yerel arşivde]",
+      "active": true,
+      "evidence": {
+        "log_odds": 2.8918092545264633,
+        "switched": true
+      },
+      "expected_id": 223448,
+      "P181D": {
+        "key": "[\"takım\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "accepted": true,
+        "score": 0.9916018318521478,
+        "path_ok": false,
+        "emitted_id": 224054,
+        "id_ok": false
+      },
+      "P182": {
+        "key": "[\"takım\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "accepted": false,
+        "score": 0.15079535361292942,
+        "path_ok": true,
+        "emitted_id": null,
+        "id_ok": false
+      }
+    },
+    {
+      "number": 58,
+      "word": "düğümü",
+      "expected": "[\"düğüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "reference": "[\"düğüm\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "group": "hedef",
+      "id": "3.68.95",
+      "token": 1,
+      "unit": 2,
+      "text": "Sahada düğümü çözecek futbolcuların sinirlerine hakim ve olgun olmalı .",
+      "active": true,
+      "evidence": {
+        "log_odds": -1.0840587270098307,
+        "switched": false
+      },
+      "expected_id": 223454,
+      "P181D": {
+        "key": "[\"düğüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "accepted": true,
+        "score": 0.9748979340427629,
+        "path_ok": false,
+        "emitted_id": 224060,
+        "id_ok": false
+      },
+      "P182": {
+        "key": "[\"düğüm\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "accepted": false,
+        "score": 0.7719311297681657,
+        "path_ok": false,
+        "emitted_id": null,
+        "id_ok": false
+      }
+    },
+    {
+      "number": 71,
+      "word": "kuralları",
+      "expected": "[\"kural\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "reference": "[\"kural\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "group": "hedef",
+      "id": "3.99.31",
+      "token": 12,
+      "unit": 24,
+      "text": "[Kaynak metin yerel arşivde]",
+      "active": true,
+      "evidence": {
+        "log_odds": 2.910988231919464,
+        "switched": true
+      },
+      "expected_id": 223448,
+      "P181D": {
+        "key": "[\"kural\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "accepted": true,
+        "score": 0.9750505577011562,
+        "path_ok": false,
+        "emitted_id": 224054,
+        "id_ok": false
+      },
+      "P182": {
+        "key": "[\"kural\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "accepted": false,
+        "score": 0.1455079951803121,
+        "path_ok": true,
+        "emitted_id": null,
+        "id_ok": false
+      }
+    },
+    {
+      "number": 73,
+      "word": "istikrarı",
+      "expected": "[\"istikrar\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "reference": "[\"istikrar\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "group": "hedef",
+      "id": "3.100.3",
+      "token": 25,
+      "unit": 50,
+      "text": "[Kaynak metin yerel arşivde]",
+      "active": true,
+      "evidence": {
+        "log_odds": 1.040205718949562,
+        "switched": false
+      },
+      "expected_id": 223448,
+      "P181D": {
+        "key": "[\"istikrar\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "accepted": true,
+        "score": 0.9656504197636412,
+        "path_ok": false,
+        "emitted_id": 224054,
+        "id_ok": false
+      },
+      "P182": {
+        "key": "[\"istikrar\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "accepted": true,
+        "score": 0.9009332801345121,
+        "path_ok": false,
+        "emitted_id": 224054,
+        "id_ok": false
+      }
+    },
+    {
+      "number": 74,
+      "word": "istikrarı",
+      "expected": "[\"istikrar\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "reference": "[\"istikrar\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "group": "hedef",
+      "id": "3.100.4",
+      "token": 41,
+      "unit": 82,
+      "text": "[Kaynak metin yerel arşivde]",
+      "active": true,
+      "evidence": {
+        "log_odds": 1.5876773086102816,
+        "switched": true
+      },
+      "expected_id": 223448,
+      "P181D": {
+        "key": "[\"istikrar\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "accepted": true,
+        "score": 0.9686411451627824,
+        "path_ok": false,
+        "emitted_id": 224054,
+        "id_ok": false
+      },
+      "P182": {
+        "key": "[\"istikrar\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "accepted": false,
+        "score": 0.07637091832804864,
+        "path_ok": true,
+        "emitted_id": null,
+        "id_ok": false
+      }
+    },
+    {
+      "number": 107,
+      "word": "çocukları",
+      "expected": "[\"çocuk\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+      "reference": "[\"çocuk\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+      "group": "ters_yon",
+      "id": "3.144.6",
+      "token": 7,
+      "unit": 14,
+      "text": "[Kaynak metin yerel arşivde]",
+      "active": true,
+      "evidence": {
+        "log_odds": -5.644075082315991,
+        "switched": true
+      },
+      "expected_id": 224054,
+      "P181D": {
+        "key": "[\"çocuk\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "accepted": true,
+        "score": 0.9629048751093102,
+        "path_ok": false,
+        "emitted_id": 223448,
+        "id_ok": false
+      },
+      "P182": {
+        "key": "[\"çocuk\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "accepted": false,
+        "score": 0.28253574010560434,
+        "path_ok": true,
+        "emitted_id": null,
+        "id_ok": false
+      }
+    },
+    {
+      "number": 122,
+      "word": "kararı",
+      "expected": "[\"karar\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "reference": "[\"karar\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "group": "hedef",
+      "id": "3.175.22",
+      "token": 30,
+      "unit": 60,
+      "text": "[Kaynak metin yerel arşivde]",
+      "active": true,
+      "evidence": {
+        "log_odds": -2.4346615446339612,
+        "switched": false
+      },
+      "expected_id": 223448,
+      "P181D": {
+        "key": "[\"karar\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "accepted": true,
+        "score": 0.9600666791729858,
+        "path_ok": false,
+        "emitted_id": 224054,
+        "id_ok": false
+      },
+      "P182": {
+        "key": "[\"karar\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "accepted": false,
+        "score": 0.8389922656685692,
+        "path_ok": false,
+        "emitted_id": null,
+        "id_ok": false
+      }
+    },
+    {
+      "number": 124,
+      "word": "ürünleri",
+      "expected": "[\"ürün\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+      "reference": "[\"ürün\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "group": "tamlama",
+      "id": "3.194.30",
+      "token": 7,
+      "unit": 14,
+      "text": "Biraz peynir , yoğurt ve benzeri süt ürünleri imal etmek için .",
+      "active": true,
+      "evidence": {
+        "log_odds": -4.9405168487413675,
+        "switched": false
+      },
+      "expected_id": 224055,
+      "P181D": {
+        "key": "[\"ürün\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "accepted": true,
+        "score": 0.9767871487701232,
+        "path_ok": true,
+        "emitted_id": 224055,
+        "id_ok": true
+      },
+      "P182": {
+        "key": "[\"ürün\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "accepted": true,
+        "score": 0.904948895639718,
+        "path_ok": true,
+        "emitted_id": 224055,
+        "id_ok": true
+      }
+    },
+    {
+      "number": 127,
+      "word": "harcı",
+      "expected": "[\"harç\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "reference": "[\"harç\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "group": "hedef",
+      "id": "3.228.25",
+      "token": 7,
+      "unit": 14,
+      "text": "[Kaynak metin yerel arşivde]",
+      "active": true,
+      "evidence": {
+        "log_odds": 3.105038408074304,
+        "switched": true
+      },
+      "expected_id": 223448,
+      "P181D": {
+        "key": "[\"harç\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "accepted": true,
+        "score": 0.974772396734225,
+        "path_ok": false,
+        "emitted_id": 224054,
+        "id_ok": false
+      },
+      "P182": {
+        "key": "[\"harç\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "accepted": false,
+        "score": 0.17034634716604083,
+        "path_ok": true,
+        "emitted_id": null,
+        "id_ok": false
+      }
+    },
+    {
+      "number": 152,
+      "word": "faizleri",
+      "expected": "[\"faiz\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "reference": "[\"faiz\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "group": "hedef",
+      "id": "3.349.28",
+      "token": 5,
+      "unit": 10,
+      "text": "Yani risk primi arttığı için faizleri düşürmek mümkün olmuyor .",
+      "active": true,
+      "evidence": {
+        "log_odds": 1.6950012889980304,
+        "switched": true
+      },
+      "expected_id": 223449,
+      "P181D": {
+        "key": "[\"faiz\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "accepted": true,
+        "score": 0.9698343967060565,
+        "path_ok": false,
+        "emitted_id": 224055,
+        "id_ok": false
+      },
+      "P182": {
+        "key": "[\"faiz\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "accepted": false,
+        "score": 0.0742556277851373,
+        "path_ok": true,
+        "emitted_id": null,
+        "id_ok": false
+      }
+    },
+    {
+      "number": 158,
+      "word": "balıkları",
+      "expected": "[\"balık\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "reference": "[\"balık\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "group": "hedef",
+      "id": "3.359.12",
+      "token": 3,
+      "unit": 6,
+      "text": "Fileto olarak hazırlattığınız balıkları yıkayıp süzün .",
+      "active": true,
+      "evidence": {
+        "log_odds": 2.911409742241034,
+        "switched": true
+      },
+      "expected_id": 223448,
+      "P181D": {
+        "key": "[\"balık\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "accepted": true,
+        "score": 0.9228414439903082,
+        "path_ok": false,
+        "emitted_id": 224054,
+        "id_ok": false
+      },
+      "P182": {
+        "key": "[\"balık\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "accepted": false,
+        "score": 0.14119984909215444,
+        "path_ok": true,
+        "emitted_id": null,
+        "id_ok": false
+      }
+    }
+  ],
+  "train": {
+    "constructions": {
+      "simple_object": 597,
+      "possessive_phrase": 1607,
+      "compound_object": 62
+    },
+    "by_source": {
+      "BOUN": 1722,
+      "IMST": 544
+    },
+    "groups": 31,
+    "excluded_source_groups": [
+      "IMST:00131266"
+    ],
+    "conflicting_targets": 0,
+    "skips": {
+      "missing_or_unencodable_full_pair": 1148
+    }
+  },
+  "calibration": {
+    "weights": [
+      -0.43093158393396225,
+      2.0483364643730284,
+      0.77947816875618,
+      0.6491013952852737,
+      0.1573415077276844,
+      -4.134511019770553,
+      -0.09014626942428496
+    ],
+    "threshold": 0.8889203464760584,
+    "parent_gate": "P181D:8a6a6ced04725ca89fb8c938e6df504f80e652af9eb1bcdb2497d423364cd5ff",
+    "scorer_id": "P182:148ca3a4a350a16ec768cbf230e37669ce9bca7f8e14840e2ad2927f049bf06b:P181C:P21:66f32acc629b41b43dbc90b20c92fa09c587fcff06f368c90c9bbebe6173112b:90af1a6da18ec6e570263106f5c5e0d17b7d6bbbd2474511266991d1c76f71c6:294cac0e56c43242fbd0f9faf446f0a87a74d5300ac05a12d2fe540cd6649e81:0fbc653fe42f2689968f9694a69ed149caca489f18bd375d2351c61f749b9ae8:ce380cab054137985c3ec75ba67c2cf0d253d1c162379ee057ce1c12ec7d79b8:540ec3b4348f9fceaeb3e1f7f738ac2974da6d9527da5f017edefa4b77427f41:isaret",
+    "a1": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+    "fit_labels": 594,
+    "P181D": {
+      "unit_correct": 397,
+      "source_correct": 397,
+      "unit_wrong": 12,
+      "source_wrong": 12
+    },
+    "P182": {
+      "unit_correct": 311,
+      "source_correct": 311,
+      "unit_wrong": 11,
+      "source_wrong": 11
+    },
+    "support": {
+      "fit_eligible": 594,
+      "fit_switched": 85,
+      "threshold_eligible": 526,
+      "threshold_switched": 75
+    }
+  },
+  "live_checked": 13,
+  "production_selected": false,
+  "P21": {
+    "units": 23119,
+    "words": 23478,
+    "accepted": 19470,
+    "correct": 19293,
+    "sentences": 1985,
+    "bpe": 3898,
+    "mismatch": 174,
+    "split_source_tokens": 110,
+    "split_source_tokens_with_some_morph_ids": 2,
+    "unknown": 3
+  }
+}

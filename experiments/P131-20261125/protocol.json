@@ -1,0 +1,271 @@
+{
+  "id": "P131-OLAY-SAHIPLIK-PILOT-v1",
+  "date": "2026-11-25",
+  "status": "IMPLEMENTATION_PREPARED_TRAINING_NOT_STARTED",
+  "authorization": {
+    "plan_preparation": true,
+    "training": false,
+    "inference": true,
+    "dataset_generation": true,
+    "automatic_followup": false,
+    "inference_scope": "Forward-only engineering checks on TRAIN fixtures; no assessment model inference"
+  },
+  "objective": "Mevcut native ilişkileri olay ve kaynak aralıklarıyla sunmanın, soru-olay eşlemesine ve açık sahip belirtilmemiş cevabına katkısını küçük bir geliştirme pilotunda ayırmak.",
+  "frozen": {
+    "stable_release": "S06E-P21-Stable-v1.0.0",
+    "a1_contract_id": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+    "p21_lock_sha256": "99ebf5ca4de9cadbabf7e19ca9d0c74a8eed6f9e2091ffbeec96e958d808abda",
+    "id_count": 345127,
+    "modify_p21": false,
+    "modify_a2_a3": false,
+    "modify_p119_p128": false,
+    "modify_old_receipts": false,
+    "closed_test_access": false
+  },
+  "scope": {
+    "native": "Mevcut P128 koşullu G0; P119 adayları. P21 başarımı olarak sunulmaz.",
+    "task": "Üç görünür cümlede, olumlu etkin geçmiş / açık özne / belirtme nesnesi / isteğe bağlı açık GEN tamlayan; sahiplik ve özne için dört seçenek.",
+    "claim": "Ajan tasarımı sentetik geliştirme pilotu; genel Türkçe, bağımsız insan doğruluğu veya genel BPE üstünlüğü değil.",
+    "new_representation": "Öğrenilmiş P130 embedding adaptörü yerine ayrı, metinsel olay kanıtı serileştirmesi. Bu değişiklik açıkça sürümlenir; eski karşılaştırmanın eşit bütçeli tekrarı değildir.",
+    "reference_data": "35 hata + 35 doğru kontrol yalnız tasarım/regresyon; yeni pilot ölçütlerine katılmaz."
+  },
+  "arms": [
+    {
+      "id": "P",
+      "name": "Yalnız metin",
+      "input": "Ortak görev yönergesi + ham bağlam + soru + seçenekler.",
+      "purpose": "Pratik referans."
+    },
+    {
+      "id": "E",
+      "name": "Olay kanıtı, örtük yokluk",
+      "input": "P girdisi + her cümlenin yüklem/özne/nesne/açık sahip kaynak aralıkları. Analiz tam ve sahip yoksa sahip=—; çözülemediyse sahip=ÇÖZÜLEMEDİ.",
+      "purpose": "Olay tablosunun katkısı; ek token/format etkisiyle birlikte yorumlanır."
+    },
+    {
+      "id": "N",
+      "name": "Olay kanıtı, açık yokluk",
+      "input": "E ile aynı. Yalnız analiz tam ve açık sahip yokken — yerine açık sahip belirtilmemiş yazılır.",
+      "purpose": "Aynı yokluk bilgisinin açık ifade edilmesi; yeni gold bilgisi eklenmez."
+    },
+    {
+      "id": "X",
+      "name": "Bozulmuş ilişki kontrolü",
+      "input": "N tablosunda özne sütunu bir satır, sahip+durum sütunu iki satır döngüsel kaydırılır. Yüklem/nesne satırı sabit; değer-kaynak paketi birlikte taşınır.",
+      "purpose": "Doğru olay-rol bağının katkısı. Sütun değer/status çokluğu korunur; çelişen kaynakları model fark edebilir, bu kontrol her alternatif açıklamayı elemez."
+    }
+  ],
+  "serialization": {
+    "fields": [
+      "sentence_id",
+      "predicate_raw_and_span",
+      "subject_raw_and_span",
+      "object_raw_and_span",
+      "overt_possessor_raw_and_span_or_state"
+    ],
+    "source_coordinates": "Cümle ID + cümle içinde sıfır tabanlı Unicode kod noktası [başlangıç,bitiş) aralığı.",
+    "all_sentences": true,
+    "depends_on_question": false,
+    "depends_on_options": false,
+    "depends_on_target": false,
+    "depends_on_generator_roles": false,
+    "roots_from_generator": false,
+    "ordering": "Görünür cümle sırası.",
+    "text_source": "Alanlar yalnız sabit native çıktı ve ham kaynak aralıklarından; nominal kök kimliği uydurulmaz.",
+    "absence_rule": "G0_CONSENSUS + complete enumeration + complete candidate generation + tam özne/nesne/yüklem + possessor=null: ACIK_SAHIP_BELIRTILMEMIS. Tam koşul yoksa ANALIZ_BELIRSIZ. Bu, gerçek dünyada sahibi yok demek değildir.",
+    "invalid_source_reference": "Native kanıtta tutarsız aralık/alan varsa ANALIZ_BELIRSIZ ve sayım; gold ile düzeltme yok.",
+    "unknown_handling": "Kapsam dışı/belirsiz örnek tüm kollarda tutulur; N/E aynı belirsiz durum. Kapsama ve belirsiz alt küme ayrıca raporlanır.",
+    "x_control": "Üç satırın özne sütunu +1, sahip+durum sütunu +2 döner; her değer kendi gerçek kaynak atfını taşır, yanlış ilişki satırında görünür. Elde edilen tablonun değiştiği gold/cevap kullanılmadan denetlenir. Değişmeyen alt alanlar sayılır, sonuca göre yeniden karıştırma yok."
+  },
+  "data": {
+    "generator_seed": 13120261125,
+    "family": "Üç cümlelik bir olay ailesi; en az iki cümle aynı fiili kullanır, hedef nesneleri ayrıdır. Kişiler farklı cümlelerde özne/tamlayan rollerini değiştirir; çekirdek özne kişiler farklıdır.",
+    "variants_per_family": 4,
+    "variants": [
+      "açık sahip + sıra A",
+      "açık sahip + sıra B",
+      "sahip çıkarılmış + sıra A",
+      "sahip çıkarılmış + sıra B"
+    ],
+    "order_transform": "Sıra B üç cümlenin +1 döngüsel kaydırması; her ailede hedef cümle konumu değişir. Sıra A hedef konumları split içinde yaklaşık dengeli, fark en çok 1.",
+    "absence_transform": "Hedef GEN tamlayanı çıkarılır, hedef nesne POSS3+ACC biçiminden yalın ACC biçimine getirilir. Diğer olayların gerçekleri korunur. Soru nesne/kimin kalıbı aynı hedefi sorar.",
+    "questions_per_context": 2,
+    "question_roles": [
+      "owner",
+      "subject"
+    ],
+    "train": {
+      "families": 64,
+      "contexts": 256,
+      "questions": 512
+    },
+    "dev": {
+      "families": 16,
+      "contexts": 64,
+      "questions": 128
+    },
+    "assessment": {
+      "families": 64,
+      "contexts": 256,
+      "questions": 512,
+      "owner_present": 128,
+      "owner_absent": 128,
+      "subject": 256
+    },
+    "total": {
+      "families": 144,
+      "contexts": 576,
+      "questions": 1152
+    },
+    "choice_policy": "Her soru ailesinde üç bağlam kişisi + Belirtilmedi; sıra kollar/karşıt varyantlar boyunca aynı. Split ve rol içinde cevap harfleri dengelenir. Native bu alanları görmez.",
+    "gold_policy": "Üretici referansları + açıkça ajan taslağı olarak metin incelemesi; belirsiz soru revizyonları model çıktısı görülmeden kaydedilir. Gerçek insan incelemesi yoksa varmış gibi yazılmaz.",
+    "native_failures": "Native cevap vermedi diye örnek çıkarma/yenileme yapılmaz; belirsiz olarak korunur.",
+    "split_policy": "Dört varyant, iki rol, aynı olay/entity ailesinin paraphrase ve sıra sürümleri tek splitte. Normalize bağlam ve olay-imza çakışması sıfır olmalı. Eski P129 bağlamlarıyla tam/olay-kümesi örtüşmesi sıfır; tek cümle, kök ve şablon paylaşımları ayrıca raporlanır. Ortak sentetik şablonlar nedeniyle bağımsız doğal dil genellemesi iddiası yok.",
+    "dev_policy": "Yalnız veri/yönerge/arayüz/uzunluk kontrolleri; hiperparametre, seed veya checkpoint taraması yok. Ön-kayıt değişikliği gerekirse sürüm artırılır.",
+    "assessment_policy": "Yeni pilot değerlendirmesi; mevcut kapalı TEST ile aynı veri değildir. Veri/etiket/başarı kolların dört eğitimi bitmeden model seçiminde kullanılmaz."
+  },
+  "model": {
+    "name": "Qwen3-0.6B-Base",
+    "local_path": "V:/TurkTokenizer/Deneyler/hf-runtime-v1/Qwen3-0.6B-Base",
+    "revision": "2dbaa23833ca4f21ecbf38999b27ba8d3cebedde",
+    "weights_sha256_expected": "cd2a512003e2f9f3cd3c32a9c3573f820bb28c940f73c57b1ddaa983d9223eba",
+    "initialization": "Göreve henüz eğitilmemiş aynı yerel base snapshot. P129/P130 görev checkpoint'leri yüklenmez.",
+    "training_seed": 13111,
+    "lora": {
+      "r": 8,
+      "alpha": 16,
+      "dropout": 0,
+      "target_modules": [
+        "q_proj",
+        "v_proj"
+      ],
+      "dtype": "FP32",
+      "expected_trainable_parameters": 1146880
+    },
+    "base_dtype": "BF16",
+    "base_frozen": true,
+    "new_embedding_adapter": false,
+    "auxiliary_head": false,
+    "tokenizer_changes": false,
+    "loss": "Son soru konumunda A/B/C/D dört seçenek koşullu çapraz entropi; tam sözlük perplexity değil.",
+    "parameters_validation": "Uygulamada bütün kollarda aynı aktif LoRA parametre sayısı ve başlangıç hash'i doğrulanmalı."
+  },
+  "training_proposal": {
+    "authorized": false,
+    "runs": 4,
+    "seed_count": 1,
+    "epochs": 3,
+    "effective_batch": 16,
+    "microbatch": 2,
+    "accumulation_steps": 8,
+    "optimizer": "AdamW",
+    "lr": 0.0002,
+    "weight_decay": 0.01,
+    "gradient_clip": 1,
+    "schedule": "5 optimizer adımı warmup; kalan adımlarda cosine ile 0.1×başlangıç LR.",
+    "steps_per_run": 96,
+    "total_steps": 384,
+    "presentations_per_run": 1536,
+    "total_presentations": 6144,
+    "max_sequence_tokens": 512,
+    "checkpoint_every_steps": 32,
+    "checkpoint_selection": "Yalnız 96. adım; en iyi DEV/model/tohum seçimi yok.",
+    "fairness": "Aynı örnek/cevap/seçenek sırası, başlangıç, adım, LoRA kapasitesi. Kanıt metni token sayısını değiştirir; aktif token/işlem süresi eşitliği iddiası yok. Mümkünse eşlenmiş batch dört kolun ortak maksimum uzunluğuna maskeli pad edilir.",
+    "overflow": "Hiçbir alanı sessizce kesme. Model başlatmadan bütün prompt uzunluklarını kontrol et; sınır aşılırsa planı açıkça revize et.",
+    "resource_budget": "RTX 4070 üzerinde sıralı dört koşu. İlerideki teknik ölçümden süre tahmini çıkarılır; henüz duvar saati/VRAM garantisi yok. Ana iş tavanı 384 optimizer adımı; bitince otomatik devam yok.",
+    "failure_policy": "OOM/NaN/sözleşme farkında dur ve kayıtları koru; batch/precision/LR sessizce değişmez."
+  },
+  "metrics": {
+    "primary": [
+      {
+        "id": "absence_explicitness",
+        "contrast": "N-E",
+        "metric": "owner_absent doğruluk farkı = kişi uydurma oranındaki azalma",
+        "unit": "yüzde puan",
+        "n_questions": 128
+      },
+      {
+        "id": "correct_binding",
+        "contrast": "N-X",
+        "metric": "owner_present, owner_absent, subject doğruluklarının eşit ağırlıklı makro ortalama farkı",
+        "unit": "yüzde puan",
+        "n_questions": 512
+      }
+    ],
+    "secondary": [
+      "N-P makro doğruluk ve üç alt küme",
+      "N-E açık sahiplik gerilemesi",
+      "Sahiplik karşıt çiftinde iki cevabın da doğru olması: 128 çift",
+      "Sıra değişiminde iki cevabın da doğru olması: her rol için 128 çift; salt aynı cevabı verme ayrıca",
+      "Başka olayın kişisine yönelen yanlış kararlar; dahili routing ispatı diye adlandırılmaz",
+      "Dört seçenek NLL, düzeltme/bozulma, kapsama ve belirsiz native çıktılar",
+      "Native analiz + kanıt üretimi + model dahil toplam/ortanca/p95 gecikme; aktif ve padded token, tepe VRAM; önbellek maliyetini ayrı ver"
+    ],
+    "bootstrap": {
+      "unit": "family_id; dört varyant ve iki soru birlikte",
+      "clusters": 64,
+      "samples": 10000,
+      "seed": 13120261126,
+      "confidence_per_primary": 0.975,
+      "multiplicity": "İki birincil karşılaştırma için Bonferroni; ikincil ölçüler betimsel.",
+      "seed_scope": "Tek sabit seed'e koşullu; model-tohum popülasyonu veya doğal Türkçe belirsizliği değil."
+    }
+  },
+  "decision": {
+    "status": "Önerilen pilot karar kuralı; başarı tahmini veya P21 kabul kotası değil.",
+    "advance_to_separate_validation_if_all": [
+      "N-E owner_absent kazanımı en az +5 yüzde puan ve %97,5 alt sınır >0",
+      "N-X makro kazanımı en az +5 yüzde puan ve %97,5 alt sınır >0",
+      "N-P makro kazanımı en az +5 yüzde puan",
+      "N açık-sahip doğruluğu P ve E'nin her birinden en fazla 2 puan düşük; N özne doğruluğu P'den en fazla 2 puan düşük"
+    ],
+    "interpretation": "64 bağımsız aile, tek seed: küçük veya değişken etkileri dışlamak için güç garantisi yok. Geçmezse ön kayıtlı pilotta ilerleme sinyali yok/yetersiz; yöntem imkânsız denmez. Nokta farkları eşiği geçip aralık geçmezse belirsiz olarak raporla. Tavana yakın P için +5 olanaksızsa tavan teşhisi koy; mevcut eşiği sonradan düşürme.",
+    "followup": "Yalnız kullanıcı yeni çalışma isterse ayrı değerlendirme + üç önceden belirlenmiş seed. Bu planda otomatik eğitim veya devam yok."
+  },
+  "implementation_deliverables_later": [
+    "Sürüm kontrollü veri üreticisi ve aile ayrımı",
+    "Soru/etiketi almayan native-to-evidence dönüştürücü",
+    "Dört koşul renderer'ı ve sızıntı/korunum kontrolleri",
+    "İlk kaynak/veri/model hash dondurması",
+    "Sonlu eğitim/değerlendirme çalıştırıcısı ve raporlayıcı"
+  ],
+  "currently_created": "Yalnız plan, protokol, tasarım örnekleri ve kaynak makbuzu. Eğitim kodu/başlatıcı/veri seti/model çıktısı üretilmedi.",
+  "tokenizer_design_check": {
+    "executed": true,
+    "model_loaded": false,
+    "native_executed": false,
+    "training": false,
+    "fixtures": "4 illustrative contexts × 2 questions × 4 arms = 32 prompts",
+    "max_tokens": 340,
+    "per_arm": {
+      "P": {
+        "min": 116,
+        "max": 126
+      },
+      "E": {
+        "min": 318,
+        "max": 340
+      },
+      "N": {
+        "min": 326,
+        "max": 340
+      },
+      "X": {
+        "min": 326,
+        "max": 340
+      }
+    },
+    "limitation": "Yalnız tasarım örnekleri; üretilecek 1152 sorunun uzunluğu ayrıca denetlenmeli."
+  },
+  "implementation": {
+    "version": 1,
+    "date": "2026-11-25",
+    "training_start": "Only explicit CLI --train",
+    "frozen_plan_sha256": "2b8ac6d7b42cae0e446a998378aff436340ebe9f11377e4cf07c19f753d5f02b",
+    "current_user_request": "Prepare dataset and executable package; perform data/code checks; do not start training",
+    "technical_optimizer_steps": 0,
+    "nominal_forms_source": "P129 frozen dataset.py literal PEOPLE/OBJECTS/PAST tables",
+    "family_grouping": "Sorted person set + sorted verb/object multiset, ignoring order and role assignments",
+    "assessment_scope": "New synthetic pilot assessment, not the existing closed TEST"
+  }
+}

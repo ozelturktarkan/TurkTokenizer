@@ -1,0 +1,95 @@
+{
+  "phase": "P584",
+  "source_run": "20261224T055619062847Z",
+  "tie_run": "20261224T054402023572Z",
+  "pool_run": "20261224T042554030031Z",
+  "base": "baglam",
+  "review": "6b7f7fb70326d5725e4b3b460c1780ce2b49eaf9b3813a3ecd0a67a357546839",
+  "arms": [
+    "dar",
+    "genis"
+  ],
+  "primary": "dar",
+  "comparison": "genis",
+  "scope": {
+    "dev": 1985,
+    "p225": 512,
+    "sentences": 2497,
+    "positions": 28450,
+    "slots": 28065,
+    "ties": 13374,
+    "pairs": 6299,
+    "focus": 52,
+    "focus_sentences": 50,
+    "focus_dev": 18,
+    "focus_p225": 34,
+    "comparison": 92,
+    "eligible": 49,
+    "locked": 2,
+    "shared": 1,
+    "base_correct": 22112,
+    "base_wrong": 297,
+    "base_bpe": 4634
+  },
+  "groups": {
+    "kök": 23,
+    "kök türü": 16,
+    "ek zinciri": 12,
+    "son tür": 1
+  },
+  "protections": {
+    "correct": 22112,
+    "blocks": 27,
+    "history": 489,
+    "prior91": 91,
+    "last12": 12,
+    "spared15": 15,
+    "comparison": 92,
+    "locked": 2,
+    "shared": 1,
+    "behind": 46,
+    "same2": 2,
+    "prior": 7,
+    "gaps": 98,
+    "repeats": 10
+  },
+  "a1_contract_id": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "models": {
+    "P185": {
+      "a1": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+      "a3": "P181C:P21:66f32acc629b41b43dbc90b20c92fa09c587fcff06f368c90c9bbebe6173112b:90af1a6da18ec6e570263106f5c5e0d17b7d6bbbd2474511266991d1c76f71c6:294cac0e56c43242fbd0f9faf446f0a87a74d5300ac05a12d2fe540cd6649e81:0fbc653fe42f2689968f9694a69ed149caca489f18bd375d2351c61f749b9ae8:ce380cab054137985c3ec75ba67c2cf0d253d1c162379ee057ce1c12ec7d79b8:540ec3b4348f9fceaeb3e1f7f738ac2974da6d9527da5f017edefa4b77427f41:isaret",
+      "a2": "P185:68e221038b5d1375b4b2670d79c2df849fe80a632a2a53e0f7685546869f76ea:P184:09fcd83d85a181643c27c6c306255d66dd1e88560d93d842b28789e6a20490ee"
+    },
+    "A": {
+      "a1": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+      "a2": "P562:A:6e485f6da29417a2b6a7723e028e778368ff116091962ccc578b9f85ac5c45f5",
+      "a3": "P561:A:b568bc0e3f67e06058f10c74c9edacf512f62567a2d1f97e4111013a028d6a4b"
+    },
+    "B": {
+      "a1": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+      "a2": "P562:B:c8648665fad073fb2926bf347896daef8e68e39baf62124a3351111f87f8f4e4",
+      "a3": "P561:B:036479fdce368fc44681e0723fc5fc70269019c200affad47f92f816a56aa4e8"
+    }
+  },
+  "package": {
+    "__init__.py": "10dc60e26cb9bc325b57a61317a09e39e84b078f896eae11b0d29a775549fe3a",
+    "hazirla.py": "f751eba14cde598307d84ddbb7bd80413125daf61c12f843589501ba9a43d729",
+    "izler.py": "0f89a2e597e7dcac8ebbcc199f7fb079ebfbce3f003a6faaf48888ca588b3ad7",
+    "kontrol.py": "c251d2e3a9824b168d8e2b4160c91716847b4bb05842c5dc7c7c2b5b2e1512d0",
+    "kural.py": "25c9b7f94bfe712690975f761fd2fe44fbbfbdd4268208c2ba2a95bc18316b58",
+    "olcum.py": "670bc40df2113f020e2b6af4e4c8609b00ab03e758b3c41db62a706906d91d2c",
+    "rapor.py": "e15162c9a9f0a9f5c4f1632f96c79fd9edf56a5529f03c61c8b0c20ec8d56ce3",
+    "run.py": "b7d8c44b45ac52d81469d2a8c39ce98382d128c4ea7482e6713b4287e80719c9",
+    "BASLAT.cmd": "dbf6c2b43ff5218e64c5056c4f6f5f153a984f15c30b406db2ee50f900ce8ea6",
+    "README.md": "ad3c8d82804c9ac50bf3759676b394e0355bc32f2523c9165084f72a25a901d2"
+  },
+  "runner": "BASLAT.cmd",
+  "experiment_started": false,
+  "training_applied": false,
+  "calibration_applied": false,
+  "production_changed": false,
+  "labels_changed": false,
+  "sealed_test_used": false,
+  "independent_result": false,
+  "shadow_only": true
+}

@@ -1,0 +1,282 @@
+{
+  "phase": "P482",
+  "preparation": "ace48cbda4ac724ea50381da23a6282a174f398bc0aff34eaee3cda850d8e5db",
+  "a1_contract_id": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "split": "P482 · Kök türü, çatı, emir ve ek sırası · 11 çoklu soru, 346 tek yol · TRAIN",
+  "agent_draft": true,
+  "sealed_test_used": false,
+  "applied": false,
+  "production_changed": false,
+  "training_applied": false,
+  "calibration_applied": false,
+  "source_run": "20261220T183017548704Z",
+  "checkpoint": "2cb9acb978d72d433f38a441a890f9a9bd443306f65fd455757ba0be09928dd5",
+  "split_counts": {
+    "study": {
+      "warnings": 5,
+      "command": 1,
+      "conflicts": [
+        {
+          "package": 470,
+          "position": "1.1.380/2",
+          "raw": "alma",
+          "source": "[\"al\",\"VERB\",[[\"VN_MA\",\"NOUN\"]],\"NOUN\"]",
+          "choice": [
+            "[\"al\",\"VERB\",[[\"POLARITY_NEG\",\"-\"],[\"TAM_IMP\",\"-\"],[\"AGR_2_SING\",\"-\"]],\"VERB\"]"
+          ]
+        }
+      ],
+      "lemmas": [
+        {
+          "position": "3.307.157/1",
+          "source": [
+            "baba",
+            "NOUN"
+          ],
+          "old": true,
+          "shape": true,
+          "full": true
+        },
+        {
+          "position": "1.6.66/3",
+          "source": [
+            "çocuk",
+            "NOUN"
+          ],
+          "old": true,
+          "shape": true,
+          "full": true
+        },
+        {
+          "position": "1.6.79/0",
+          "source": [
+            "küçük",
+            "ADJ"
+          ],
+          "old": true,
+          "shape": true,
+          "full": true
+        },
+        {
+          "position": "3.134.20/0",
+          "source": [
+            "çocuk",
+            "NOUN"
+          ],
+          "old": true,
+          "shape": true,
+          "full": true
+        },
+        {
+          "position": "3.134.77/0",
+          "source": [
+            "çocuk",
+            "NOUN"
+          ],
+          "old": true,
+          "shape": true,
+          "full": true
+        },
+        {
+          "position": "2.1.4266/4",
+          "source": [
+            "kapa",
+            "VERB"
+          ],
+          "old": true,
+          "shape": true,
+          "full": true
+        },
+        {
+          "position": "2.1.6734/6",
+          "source": [
+            "kapa",
+            "VERB"
+          ],
+          "old": true,
+          "shape": true,
+          "full": true
+        },
+        {
+          "position": "3.273.2/2",
+          "source": [
+            "bulun",
+            "VERB"
+          ],
+          "old": true,
+          "shape": true,
+          "full": true
+        },
+        {
+          "position": "1.1.380/2",
+          "source": [
+            "al",
+            "VERB"
+          ],
+          "old": true,
+          "shape": true,
+          "full": true
+        },
+        {
+          "position": "3.368.43/6",
+          "source": [
+            "sağla",
+            "VERB"
+          ],
+          "old": true,
+          "shape": true,
+          "full": true
+        },
+        {
+          "position": "1.7.72/3",
+          "source": [
+            "al",
+            "VERB"
+          ],
+          "old": true,
+          "shape": true,
+          "full": true
+        }
+      ],
+      "groups": {
+        "kök türü": 5,
+        "çatı": 4,
+        "emir": 1,
+        "ek sırası": 1
+      },
+      "aligned": 5
+    },
+    "all_rows": {
+      "questions": 389,
+      "old": {
+        "one": 346,
+        "multi": 11,
+        "preferred": 348,
+        "source": 122,
+        "preferred_loss": [],
+        "source_loss": [],
+        "one_loss": [],
+        "changed": 0,
+        "multi_addresses": 11
+      },
+      "shape": {
+        "one": 347,
+        "multi": 10,
+        "preferred": 348,
+        "source": 122,
+        "preferred_loss": [],
+        "source_loss": [],
+        "one_loss": [],
+        "changed": 1,
+        "multi_addresses": 10
+      },
+      "full": {
+        "one": 347,
+        "multi": 10,
+        "preferred": 348,
+        "source": 122,
+        "preferred_loss": [],
+        "source_loss": [],
+        "one_loss": [],
+        "changed": 2,
+        "multi_addresses": 10
+      }
+    },
+    "main": {
+      "questions": 11,
+      "old": {
+        "one": 0,
+        "multi": 11,
+        "preferred": 6,
+        "source": 4,
+        "preferred_loss": [],
+        "source_loss": [],
+        "one_loss": [],
+        "changed": 0,
+        "multi_addresses": 11
+      },
+      "shape": {
+        "one": 1,
+        "multi": 10,
+        "preferred": 6,
+        "source": 4,
+        "preferred_loss": [],
+        "source_loss": [],
+        "one_loss": [],
+        "changed": 1,
+        "multi_addresses": 10
+      },
+      "full": {
+        "one": 1,
+        "multi": 10,
+        "preferred": 6,
+        "source": 4,
+        "preferred_loss": [],
+        "source_loss": [],
+        "one_loss": [],
+        "changed": 2,
+        "multi_addresses": 10
+      }
+    },
+    "controls": {
+      "questions": 346,
+      "old": {
+        "one": 346,
+        "multi": 0,
+        "preferred": 342,
+        "source": 118,
+        "preferred_loss": [],
+        "source_loss": [],
+        "one_loss": [],
+        "changed": 0,
+        "multi_addresses": 0
+      },
+      "shape": {
+        "one": 346,
+        "multi": 0,
+        "preferred": 342,
+        "source": 118,
+        "preferred_loss": [],
+        "source_loss": [],
+        "one_loss": [],
+        "changed": 0,
+        "multi_addresses": 0
+      },
+      "full": {
+        "one": 346,
+        "multi": 0,
+        "preferred": 342,
+        "source": 118,
+        "preferred_loss": [],
+        "source_loss": [],
+        "one_loss": [],
+        "changed": 0,
+        "multi_addresses": 0
+      }
+    },
+    "addresses": 365,
+    "paired": 24,
+    "divergent": 0,
+    "extra_changed": 0,
+    "unresolved": 6,
+    "traces": 6834,
+    "units": 5913
+  },
+  "finished_utc": "2026-12-20T18:42:16.141325+00:00",
+  "checks": 41,
+  "outputs": {
+    "izler.jsonl": "e3d731443563f1669a4e6d888af401d3ab6c739f9eeaaa6ce7f2f4cfaa4e65ee",
+    "inceleme.tsv": "f6e2e7f1b2207f6d7110824daf5bda5e619d60c4505718ecf174d6b18310356b",
+    "kontroller.tsv": "666b8bbe3db5cdf6587d3a18e258ac8eb1d6a0ef287b097e95555f189376aa1e",
+    "coklu.tsv": "dea7e1f12e217e2baa294194ebdd832f4c4a9438d82314a74b471c651b9856d6",
+    "yan_etkiler.tsv": "65490a300e2522421cc0315200b0de3a1020fde13f98759f5e728ba862ecb4e9",
+    "rakipler.tsv": "e56a17b16c95b06ef641f75bde176a5895467aa3cb246673554cb900e5334e5f",
+    "kanit.tsv": "be2023497ce801836b63880853fd4ac4edb02c923e4fcf605f27491d62e075ca",
+    "birimler.jsonl": "209b82e50fd5d79fd3e3e8199bda274ca1924673a546994b8a581cc66c72535a",
+    "acik.tsv": "a8e8771e6cee31264ac22798c2a2aade1bd20a5a8272f39e83a923bbfd7ab624",
+    "karsilastirma.json": "19fe38b3ef6cad80eb8a0935b685ebe49d43c22609aa641576ab2097ed518b88",
+    "kontroller.json": "ce0d578d6c29e012b184cfda1e48afaa80c9c17ae20b4e03f37bb9a608545b48",
+    "result.json": "77000703da3565c8cb523fbbed13ecca97fae9a76a96c06575123bccc619b0d7",
+    "SONUC.md": "2b57c50a8dd438366b1fa694eb003334b3b8ed01ebf9a9cd55284a87e0ed09ab"
+  }
+}

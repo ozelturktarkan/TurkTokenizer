@@ -1,0 +1,2597 @@
+{
+  "phase": "P466",
+  "run": "20261220T144738732506Z",
+  "trace_run": "20261220T144738732506Z",
+  "source_run": "20261220T143606166957Z",
+  "trace_sha256": "0681e26383b522b3bb5cc1e595bef270a071255dc5da4a1960bdb0b9d38d8d44",
+  "agent_draft": true,
+  "independent_evaluation": false,
+  "relation_gold": false,
+  "rerun": false,
+  "applied": false,
+  "training_applied": false,
+  "calibration_applied": false,
+  "production_changed": false,
+  "sealed_test_used": false,
+  "totals": {
+    "targets": 14,
+    "traces": 187,
+    "main": {
+      "total": 14,
+      "deferred": 1,
+      "proposed": 13,
+      "match": 12,
+      "conflict": 1,
+      "supported": 6,
+      "missing": 7,
+      "eligible": 5,
+      "original_eligible": 4,
+      "original_pair": 4,
+      "preferred_pair": 5,
+      "unique": 6,
+      "same_candidates": 14
+    },
+    "branches": {
+      "K07.1": {
+        "total": 5,
+        "deferred": 0,
+        "proposed": 5,
+        "match": 5,
+        "conflict": 0,
+        "supported": 2,
+        "missing": 3,
+        "eligible": 2,
+        "original_eligible": 2,
+        "original_pair": 2,
+        "preferred_pair": 2,
+        "unique": 2,
+        "same_candidates": 5
+      },
+      "K07.2": {
+        "total": 3,
+        "deferred": 1,
+        "proposed": 2,
+        "match": 2,
+        "conflict": 0,
+        "supported": 0,
+        "missing": 3,
+        "eligible": 0,
+        "original_eligible": 0,
+        "original_pair": 0,
+        "preferred_pair": 0,
+        "unique": 0,
+        "same_candidates": 3
+      },
+      "K07.3": {
+        "total": 3,
+        "deferred": 0,
+        "proposed": 3,
+        "match": 2,
+        "conflict": 1,
+        "supported": 1,
+        "missing": 1,
+        "eligible": 0,
+        "original_eligible": 0,
+        "original_pair": 0,
+        "preferred_pair": 0,
+        "unique": 1,
+        "same_candidates": 3
+      },
+      "K07.4": {
+        "total": 3,
+        "deferred": 0,
+        "proposed": 3,
+        "match": 3,
+        "conflict": 0,
+        "supported": 3,
+        "missing": 0,
+        "eligible": 3,
+        "original_eligible": 2,
+        "original_pair": 2,
+        "preferred_pair": 3,
+        "unique": 3,
+        "same_candidates": 3
+      }
+    },
+    "distinct": {
+      "total": 12,
+      "deferred": 1,
+      "proposed": 11,
+      "match": 10,
+      "conflict": 1,
+      "supported": 4,
+      "missing": 7,
+      "eligible": 3,
+      "original_eligible": 2,
+      "original_pair": 2,
+      "preferred_pair": 3,
+      "unique": 4,
+      "same_candidates": 12
+    },
+    "distinct_branches": {
+      "K07.1": {
+        "total": 4,
+        "deferred": 0,
+        "proposed": 4,
+        "match": 4,
+        "conflict": 0,
+        "supported": 1,
+        "missing": 3,
+        "eligible": 1,
+        "original_eligible": 1,
+        "original_pair": 1,
+        "preferred_pair": 1,
+        "unique": 1,
+        "same_candidates": 4
+      },
+      "K07.2": {
+        "total": 3,
+        "deferred": 1,
+        "proposed": 2,
+        "match": 2,
+        "conflict": 0,
+        "supported": 0,
+        "missing": 3,
+        "eligible": 0,
+        "original_eligible": 0,
+        "original_pair": 0,
+        "preferred_pair": 0,
+        "unique": 0,
+        "same_candidates": 3
+      },
+      "K07.3": {
+        "total": 3,
+        "deferred": 0,
+        "proposed": 3,
+        "match": 2,
+        "conflict": 1,
+        "supported": 1,
+        "missing": 1,
+        "eligible": 0,
+        "original_eligible": 0,
+        "original_pair": 0,
+        "preferred_pair": 0,
+        "unique": 1,
+        "same_candidates": 3
+      },
+      "K07.4": {
+        "total": 2,
+        "deferred": 0,
+        "proposed": 2,
+        "match": 2,
+        "conflict": 0,
+        "supported": 2,
+        "missing": 0,
+        "eligible": 2,
+        "original_eligible": 1,
+        "original_pair": 1,
+        "preferred_pair": 2,
+        "unique": 2,
+        "same_candidates": 2
+      }
+    },
+    "negative": 5,
+    "false_clicks": 0,
+    "other_control_links": 0,
+    "transfer": {
+      "total": 1,
+      "deferred": 0,
+      "proposed": 1,
+      "match": 1,
+      "conflict": 0,
+      "supported": 1,
+      "missing": 0,
+      "eligible": 0,
+      "original_eligible": 0,
+      "original_pair": 0,
+      "preferred_pair": 0,
+      "unique": 0,
+      "same_candidates": 1
+    },
+    "additional": 4
+  },
+  "branch_hits": {
+    "K07.1": 5,
+    "K07.2": 2,
+    "K07.3": 2,
+    "K07.4": 3
+  },
+  "check_counts": {
+    "K07.1": 7,
+    "K07.2": 7,
+    "K07.3": 7,
+    "K07.4": 8
+  },
+  "matches": [
+    "2.1.1209/1",
+    "2.1.3828/1",
+    "2.1.4062/10",
+    "2.1.4064/17",
+    "2.1.3045/0",
+    "2.1.3049/0",
+    "2.1.658/4",
+    "2.1.660/4",
+    "2.1.6010/4",
+    "2.1.2273/3",
+    "2.1.6011/3",
+    "2.1.5387/1"
+  ],
+  "conflicts": [
+    "2.1.5323/1"
+  ],
+  "deferred": [
+    "2.1.3827/1"
+  ],
+  "physical_paths_unchanged": 187,
+  "extra_review": {
+    "2.1.4062/11": {
+      "relation": {
+        "branch": "K07.4",
+        "anchor": "2.1.4062/10",
+        "anchor_keys": [],
+        "reason": "adın dışında ikinci çoğul emir",
+        "span": [
+          54,
+          61
+        ],
+        "members": [
+          "2.1.4062/10"
+        ]
+      },
+      "supported": [
+        "[\"tıkla\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_IMP\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+        "[\"tıklat\",\"VERB\",[[\"TAM_IMP\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]"
+      ],
+      "counted_in_main": false
+    },
+    "2.1.4064/18": {
+      "relation": {
+        "branch": "K07.4",
+        "anchor": "2.1.4064/17",
+        "anchor_keys": [],
+        "reason": "adın dışında ikinci çoğul emir",
+        "span": [
+          115,
+          122
+        ],
+        "members": [
+          "2.1.4064/17"
+        ]
+      },
+      "supported": [
+        "[\"tıkla\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_IMP\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+        "[\"tıklat\",\"VERB\",[[\"TAM_IMP\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]"
+      ],
+      "counted_in_main": false
+    },
+    "2.1.3045/1": {
+      "relation": {
+        "branch": "K07.4",
+        "anchor": "2.1.3045/0",
+        "anchor_keys": [
+          "[\"aç\",\"PROPN\",[[\"CASE_ACC\",\"-\"]],\"PROPN\"]"
+        ],
+        "reason": "adın dışında ikinci çoğul emir",
+        "span": [
+          0,
+          2
+        ],
+        "members": [
+          "2.1.3045/0"
+        ]
+      },
+      "supported": [
+        "[\"tıkla\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_IMP\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+        "[\"tıklat\",\"VERB\",[[\"TAM_IMP\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]"
+      ],
+      "counted_in_main": false
+    },
+    "2.1.3049/1": {
+      "relation": {
+        "branch": "K07.4",
+        "anchor": "2.1.3049/0",
+        "anchor_keys": [
+          "[\"aç\",\"PROPN\",[[\"CASE_ACC\",\"-\"]],\"PROPN\"]"
+        ],
+        "reason": "adın dışında ikinci çoğul emir",
+        "span": [
+          0,
+          2
+        ],
+        "members": [
+          "2.1.3049/0"
+        ]
+      },
+      "supported": [
+        "[\"tıkla\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_IMP\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+        "[\"tıklat\",\"VERB\",[[\"TAM_IMP\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]"
+      ],
+      "counted_in_main": false
+    }
+  },
+  "position_inventory": {
+    "2.1.1209/1": {
+      "position": "2.1.1209/1",
+      "sid": "2.1.1209",
+      "phase": "P406",
+      "raw": "Tanıma'yı",
+      "group": "ana",
+      "branch": "K07.1",
+      "anchor": "2.1.1209/2",
+      "anchor_raw": "tıklatıp",
+      "span": [
+        0,
+        14
+      ],
+      "name": "Konuşma Tanıma",
+      "members": [
+        "2.1.1209/0",
+        "2.1.1209/1"
+      ],
+      "source": "[\"tanı\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "preferred": "[\"tanı\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+      "source_available": false,
+      "preferred_available": false,
+      "candidate_count": 0,
+      "text_sha256": "508d4a20813d12774f3dde9ba250bfce721d49c984a23af08d7f51a02d5f3a83",
+      "archived_keys": [],
+      "relation": {
+        "branch": "K07.1",
+        "anchor": "2.1.1209/2",
+        "anchor_keys": [
+          "[\"tıkla\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"CONV_IP\",\"ADV\"]],\"ADV\"]",
+          "[\"tıklat\",\"VERB\",[[\"CONV_IP\",\"ADV\"]],\"ADV\"]"
+        ],
+        "reason": "etikete yönelen seçim",
+        "span": [
+          0,
+          14
+        ],
+        "members": [
+          "2.1.1209/0",
+          "2.1.1209/1"
+        ]
+      },
+      "found": "K07.1",
+      "status": "no_candidates",
+      "paths": [],
+      "proposed": true,
+      "match": true,
+      "conflict": false,
+      "supported": false,
+      "missing": true,
+      "complete": true,
+      "same_candidates": true,
+      "eligible": false,
+      "original_eligible": false,
+      "original_pair": null,
+      "preferred_pair": null,
+      "unique": false,
+      "applied": false
+    },
+    "2.1.3827/1": {
+      "position": "2.1.3827/1",
+      "sid": "2.1.3827",
+      "phase": "P406",
+      "raw": "Tanıma'da",
+      "group": "ana",
+      "branch": "K07.2",
+      "anchor": "2.1.3827/2",
+      "anchor_raw": "kullanılmak",
+      "span": [
+        0,
+        14
+      ],
+      "name": "Konuşma Tanıma",
+      "members": [
+        "2.1.3827/0",
+        "2.1.3827/1"
+      ],
+      "source": "[\"tanı\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+      "preferred": "[\"tanı\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+      "source_available": false,
+      "preferred_available": false,
+      "candidate_count": 0,
+      "text_sha256": "bcf75f25198f82a1b6c17c5165aa33fad77f26ab25659b4a7a2ebae9547e2a10",
+      "archived_keys": [],
+      "relation": null,
+      "found": null,
+      "status": "defer",
+      "paths": [],
+      "proposed": false,
+      "match": false,
+      "conflict": false,
+      "supported": false,
+      "missing": true,
+      "complete": true,
+      "same_candidates": true,
+      "eligible": false,
+      "original_eligible": false,
+      "original_pair": null,
+      "preferred_pair": null,
+      "unique": false,
+      "applied": false
+    },
+    "2.1.3828/1": {
+      "position": "2.1.3828/1",
+      "sid": "2.1.3828",
+      "phase": "P406",
+      "raw": "Tanıma'nın",
+      "group": "ana",
+      "branch": "K07.3",
+      "anchor": "2.1.3828/2",
+      "anchor_raw": "tanıdığı",
+      "span": [
+        0,
+        14
+      ],
+      "name": "Konuşma Tanıma",
+      "members": [
+        "2.1.3828/0",
+        "2.1.3828/1"
+      ],
+      "source": "[\"tanı\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+      "preferred": "[\"tanı\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+      "source_available": false,
+      "preferred_available": false,
+      "candidate_count": 0,
+      "text_sha256": "438f1246786fef3917faa5710389d9c385f31689b2de0dd50a8fdb020ff2f031",
+      "archived_keys": [],
+      "relation": {
+        "branch": "K07.3",
+        "anchor": "2.1.3828/2",
+        "anchor_keys": [
+          "[\"tanı\",\"VERB\",[[\"PART_DIK\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+          "[\"tanı\",\"VERB\",[[\"PART_DIK\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+          "[\"tanı\",\"VERB\",[[\"PART_DIK\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ],
+        "reason": "iyelikli yan cümle",
+        "span": [
+          0,
+          14
+        ],
+        "members": [
+          "2.1.3828/0",
+          "2.1.3828/1"
+        ]
+      },
+      "found": "K07.3",
+      "status": "no_candidates",
+      "paths": [],
+      "proposed": true,
+      "match": true,
+      "conflict": false,
+      "supported": false,
+      "missing": true,
+      "complete": true,
+      "same_candidates": true,
+      "eligible": false,
+      "original_eligible": false,
+      "original_pair": null,
+      "preferred_pair": null,
+      "unique": false,
+      "applied": false
+    },
+    "2.1.4062/10": {
+      "position": "2.1.4062/10",
+      "sid": "2.1.4062",
+      "phase": "P406",
+      "raw": "Tanımla'yı",
+      "group": "ana",
+      "branch": "K07.1",
+      "anchor": "2.1.4062/11",
+      "anchor_raw": "tıklatın",
+      "span": [
+        54,
+        61
+      ],
+      "name": "Tanımla",
+      "members": [
+        "2.1.4062/10"
+      ],
+      "source": "[\"tanımla\",\"PROPN\",[[\"CASE_ACC\",\"-\"]],\"PROPN\"]",
+      "preferred": "[\"tanımla\",\"PROPN\",[[\"CASE_ACC\",\"-\"]],\"PROPN\"]",
+      "source_available": false,
+      "preferred_available": false,
+      "candidate_count": 0,
+      "text_sha256": "22e46da52168273a5418e8b5849d292b016d748c221f302f9c92e3fa93cc2ad9",
+      "archived_keys": [],
+      "relation": {
+        "branch": "K07.1",
+        "anchor": "2.1.4062/11",
+        "anchor_keys": [
+          "[\"tıkla\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_IMP\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+          "[\"tıklat\",\"VERB\",[[\"TAM_IMP\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]"
+        ],
+        "reason": "etikete yönelen seçim",
+        "span": [
+          54,
+          61
+        ],
+        "members": [
+          "2.1.4062/10"
+        ]
+      },
+      "found": "K07.1",
+      "status": "no_candidates",
+      "paths": [],
+      "proposed": true,
+      "match": true,
+      "conflict": false,
+      "supported": false,
+      "missing": true,
+      "complete": true,
+      "same_candidates": true,
+      "eligible": false,
+      "original_eligible": false,
+      "original_pair": null,
+      "preferred_pair": null,
+      "unique": false,
+      "applied": false
+    },
+    "2.1.4064/17": {
+      "position": "2.1.4064/17",
+      "sid": "2.1.4064",
+      "phase": "P406",
+      "raw": "Tanımla'yı",
+      "group": "ana",
+      "branch": "K07.1",
+      "anchor": "2.1.4064/18",
+      "anchor_raw": "tıklatın",
+      "span": [
+        115,
+        122
+      ],
+      "name": "Tanımla",
+      "members": [
+        "2.1.4064/17"
+      ],
+      "source": "[\"tanımla\",\"PROPN\",[[\"CASE_ACC\",\"-\"]],\"PROPN\"]",
+      "preferred": "[\"tanımla\",\"PROPN\",[[\"CASE_ACC\",\"-\"]],\"PROPN\"]",
+      "source_available": false,
+      "preferred_available": false,
+      "candidate_count": 0,
+      "text_sha256": "0a4e8c26d861bb5397633eb2dd146f9be77e9beb1bc832894496be8b13d3bd4b",
+      "archived_keys": [],
+      "relation": {
+        "branch": "K07.1",
+        "anchor": "2.1.4064/18",
+        "anchor_keys": [
+          "[\"tıkla\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_IMP\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+          "[\"tıklat\",\"VERB\",[[\"TAM_IMP\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]"
+        ],
+        "reason": "etikete yönelen seçim",
+        "span": [
+          115,
+          122
+        ],
+        "members": [
+          "2.1.4064/17"
+        ]
+      },
+      "found": "K07.1",
+      "status": "no_candidates",
+      "paths": [],
+      "proposed": true,
+      "match": true,
+      "conflict": false,
+      "supported": false,
+      "missing": true,
+      "complete": true,
+      "same_candidates": true,
+      "eligible": false,
+      "original_eligible": false,
+      "original_pair": null,
+      "preferred_pair": null,
+      "unique": false,
+      "applied": false
+    },
+    "2.1.3045/0": {
+      "position": "2.1.3045/0",
+      "sid": "2.1.3045",
+      "phase": "P407",
+      "raw": "Aç'ı",
+      "group": "ana",
+      "branch": "K07.1",
+      "anchor": "2.1.3045/1",
+      "anchor_raw": "tıklatın",
+      "span": [
+        0,
+        2
+      ],
+      "name": "Aç",
+      "members": [
+        "2.1.3045/0"
+      ],
+      "source": "[\"aç\",\"PROPN\",[[\"CASE_ACC\",\"-\"]],\"PROPN\"]",
+      "preferred": "[\"aç\",\"PROPN\",[[\"CASE_ACC\",\"-\"]],\"PROPN\"]",
+      "source_available": true,
+      "preferred_available": true,
+      "candidate_count": 2,
+      "text_sha256": "7924ce0b1f417e0df6e4c4c0a425c896f64d43036989848e6a11a82ab3c051e5",
+      "archived_keys": [
+        "[\"aç\",\"PROPN\",[[\"CASE_ACC\",\"-\"]],\"PROPN\"]",
+        "[\"aç\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+      ],
+      "relation": {
+        "branch": "K07.1",
+        "anchor": "2.1.3045/1",
+        "anchor_keys": [
+          "[\"tıkla\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_IMP\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+          "[\"tıklat\",\"VERB\",[[\"TAM_IMP\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]"
+        ],
+        "reason": "etikete yönelen seçim",
+        "span": [
+          0,
+          2
+        ],
+        "members": [
+          "2.1.3045/0"
+        ]
+      },
+      "found": "K07.1",
+      "status": "supported",
+      "paths": [
+        "[\"aç\",\"PROPN\",[[\"CASE_ACC\",\"-\"]],\"PROPN\"]"
+      ],
+      "proposed": true,
+      "match": true,
+      "conflict": false,
+      "supported": true,
+      "missing": false,
+      "complete": true,
+      "same_candidates": true,
+      "eligible": true,
+      "original_eligible": true,
+      "original_pair": true,
+      "preferred_pair": true,
+      "unique": true,
+      "applied": false
+    },
+    "2.1.3049/0": {
+      "position": "2.1.3049/0",
+      "sid": "2.1.3049",
+      "phase": "P407",
+      "raw": "Aç'ı",
+      "group": "ana",
+      "branch": "K07.1",
+      "anchor": "2.1.3049/1",
+      "anchor_raw": "tıklatın",
+      "span": [
+        0,
+        2
+      ],
+      "name": "Aç",
+      "members": [
+        "2.1.3049/0"
+      ],
+      "source": "[\"aç\",\"PROPN\",[[\"CASE_ACC\",\"-\"]],\"PROPN\"]",
+      "preferred": "[\"aç\",\"PROPN\",[[\"CASE_ACC\",\"-\"]],\"PROPN\"]",
+      "source_available": true,
+      "preferred_available": true,
+      "candidate_count": 2,
+      "text_sha256": "7924ce0b1f417e0df6e4c4c0a425c896f64d43036989848e6a11a82ab3c051e5",
+      "archived_keys": [
+        "[\"aç\",\"PROPN\",[[\"CASE_ACC\",\"-\"]],\"PROPN\"]",
+        "[\"aç\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+      ],
+      "relation": {
+        "branch": "K07.1",
+        "anchor": "2.1.3049/1",
+        "anchor_keys": [
+          "[\"tıkla\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_IMP\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+          "[\"tıklat\",\"VERB\",[[\"TAM_IMP\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]"
+        ],
+        "reason": "etikete yönelen seçim",
+        "span": [
+          0,
+          2
+        ],
+        "members": [
+          "2.1.3049/0"
+        ]
+      },
+      "found": "K07.1",
+      "status": "supported",
+      "paths": [
+        "[\"aç\",\"PROPN\",[[\"CASE_ACC\",\"-\"]],\"PROPN\"]"
+      ],
+      "proposed": true,
+      "match": true,
+      "conflict": false,
+      "supported": true,
+      "missing": false,
+      "complete": true,
+      "same_candidates": true,
+      "eligible": true,
+      "original_eligible": true,
+      "original_pair": true,
+      "preferred_pair": true,
+      "unique": true,
+      "applied": false
+    },
+    "2.1.658/4": {
+      "position": "2.1.658/4",
+      "sid": "2.1.658",
+      "phase": "P408",
+      "raw": "Açın",
+      "group": "ana",
+      "branch": "K07.4",
+      "anchor": "2.1.658/3",
+      "anchor_raw": "Düzenleyicisi'ni",
+      "span": [
+        0,
+        31
+      ],
+      "name": "Grup İlkesi Nesne Düzenleyicisi",
+      "members": [
+        "2.1.658/0",
+        "2.1.658/1",
+        "2.1.658/2",
+        "2.1.658/3"
+      ],
+      "source": "[\"açın\",\"PROPN\",[],\"PROPN\"]",
+      "preferred": "[\"aç\",\"VERB\",[[\"TAM_IMP\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+      "source_available": false,
+      "preferred_available": true,
+      "candidate_count": 5,
+      "text_sha256": "2681064979c89eb8b3befec70b578721160eff9e4a914aaeb87742ea86a06c53",
+      "archived_keys": [
+        "[\"aç\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"aç\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"]],\"NOUN\"]",
+        "[\"aç\",\"VERB\",[[\"TAM_IMP\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+        "[\"açı\",\"NOUN\",[[\"POSS_2_SING\",\"-\"]],\"NOUN\"]",
+        "[\"açın\",\"VERB\",[[\"TAM_IMP\",\"-\"],[\"AGR_2_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "relation": {
+        "branch": "K07.4",
+        "anchor": "2.1.658/3",
+        "anchor_keys": [],
+        "reason": "adın dışında ikinci çoğul emir",
+        "span": [
+          0,
+          31
+        ],
+        "members": [
+          "2.1.658/0",
+          "2.1.658/1",
+          "2.1.658/2",
+          "2.1.658/3"
+        ]
+      },
+      "found": "K07.4",
+      "status": "supported",
+      "paths": [
+        "[\"aç\",\"VERB\",[[\"TAM_IMP\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]"
+      ],
+      "proposed": true,
+      "match": true,
+      "conflict": false,
+      "supported": true,
+      "missing": false,
+      "complete": true,
+      "same_candidates": true,
+      "eligible": true,
+      "original_eligible": false,
+      "original_pair": null,
+      "preferred_pair": true,
+      "unique": true,
+      "applied": false
+    },
+    "2.1.660/4": {
+      "position": "2.1.660/4",
+      "sid": "2.1.660",
+      "phase": "P408",
+      "raw": "açın",
+      "group": "ana",
+      "branch": "K07.4",
+      "anchor": "2.1.660/3",
+      "anchor_raw": "Düzenleyicisi'ni",
+      "span": [
+        0,
+        31
+      ],
+      "name": "Grup İlkesi Nesne Düzenleyicisi",
+      "members": [
+        "2.1.660/0",
+        "2.1.660/1",
+        "2.1.660/2",
+        "2.1.660/3"
+      ],
+      "source": "[\"aç\",\"VERB\",[[\"TAM_IMP\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+      "preferred": "[\"aç\",\"VERB\",[[\"TAM_IMP\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+      "source_available": true,
+      "preferred_available": true,
+      "candidate_count": 5,
+      "text_sha256": "2461cd85a0099abf58a46222d049b81857eb1fc8debf4b96cb5f3d01e42bfe22",
+      "archived_keys": [
+        "[\"aç\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"aç\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"]],\"NOUN\"]",
+        "[\"aç\",\"VERB\",[[\"TAM_IMP\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+        "[\"açı\",\"NOUN\",[[\"POSS_2_SING\",\"-\"]],\"NOUN\"]",
+        "[\"açın\",\"VERB\",[[\"TAM_IMP\",\"-\"],[\"AGR_2_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "relation": {
+        "branch": "K07.4",
+        "anchor": "2.1.660/3",
+        "anchor_keys": [],
+        "reason": "adın dışında ikinci çoğul emir",
+        "span": [
+          0,
+          31
+        ],
+        "members": [
+          "2.1.660/0",
+          "2.1.660/1",
+          "2.1.660/2",
+          "2.1.660/3"
+        ]
+      },
+      "found": "K07.4",
+      "status": "supported",
+      "paths": [
+        "[\"aç\",\"VERB\",[[\"TAM_IMP\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]"
+      ],
+      "proposed": true,
+      "match": true,
+      "conflict": false,
+      "supported": true,
+      "missing": false,
+      "complete": true,
+      "same_candidates": true,
+      "eligible": true,
+      "original_eligible": true,
+      "original_pair": true,
+      "preferred_pair": true,
+      "unique": true,
+      "applied": false
+    },
+    "2.1.6010/4": {
+      "position": "2.1.6010/4",
+      "sid": "2.1.6010",
+      "phase": "P408",
+      "raw": "açın",
+      "group": "ana",
+      "branch": "K07.4",
+      "anchor": "2.1.6010/3",
+      "anchor_raw": "Düzenleyicisi'ni",
+      "span": [
+        0,
+        31
+      ],
+      "name": "Grup İlkesi Nesne Düzenleyicisi",
+      "members": [
+        "2.1.6010/0",
+        "2.1.6010/1",
+        "2.1.6010/2",
+        "2.1.6010/3"
+      ],
+      "source": "[\"aç\",\"VERB\",[[\"TAM_IMP\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+      "preferred": "[\"aç\",\"VERB\",[[\"TAM_IMP\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+      "source_available": true,
+      "preferred_available": true,
+      "candidate_count": 5,
+      "text_sha256": "2461cd85a0099abf58a46222d049b81857eb1fc8debf4b96cb5f3d01e42bfe22",
+      "archived_keys": [
+        "[\"aç\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"aç\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"]],\"NOUN\"]",
+        "[\"aç\",\"VERB\",[[\"TAM_IMP\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]",
+        "[\"açı\",\"NOUN\",[[\"POSS_2_SING\",\"-\"]],\"NOUN\"]",
+        "[\"açın\",\"VERB\",[[\"TAM_IMP\",\"-\"],[\"AGR_2_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "relation": {
+        "branch": "K07.4",
+        "anchor": "2.1.6010/3",
+        "anchor_keys": [],
+        "reason": "adın dışında ikinci çoğul emir",
+        "span": [
+          0,
+          31
+        ],
+        "members": [
+          "2.1.6010/0",
+          "2.1.6010/1",
+          "2.1.6010/2",
+          "2.1.6010/3"
+        ]
+      },
+      "found": "K07.4",
+      "status": "supported",
+      "paths": [
+        "[\"aç\",\"VERB\",[[\"TAM_IMP\",\"-\"],[\"AGR_2_PLUR\",\"-\"]],\"VERB\"]"
+      ],
+      "proposed": true,
+      "match": true,
+      "conflict": false,
+      "supported": true,
+      "missing": false,
+      "complete": true,
+      "same_candidates": true,
+      "eligible": true,
+      "original_eligible": true,
+      "original_pair": true,
+      "preferred_pair": true,
+      "unique": true,
+      "applied": false
+    },
+    "2.1.2273/3": {
+      "position": "2.1.2273/3",
+      "sid": "2.1.2273",
+      "phase": "P409",
+      "raw": "Düzenleyicisi'nde",
+      "group": "ana",
+      "branch": "K07.2",
+      "anchor": "2.1.2273/12",
+      "anchor_raw": "olduğunda",
+      "span": [
+        0,
+        31
+      ],
+      "name": "Grup İlkesi Nesne Düzenleyicisi",
+      "members": [
+        "2.1.2273/0",
+        "2.1.2273/1",
+        "2.1.2273/2",
+        "2.1.2273/3"
+      ],
+      "source": "[\"düzenle\",\"VERB\",[[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+      "preferred": "[\"düzenle\",\"VERB\",[[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+      "source_available": false,
+      "preferred_available": false,
+      "candidate_count": 0,
+      "text_sha256": "9db7830e14a9e381f3eef98fa111355e49f80f2e675c67d11cf77be3dcb3e9d1",
+      "archived_keys": [],
+      "relation": {
+        "branch": "K07.2",
+        "anchor": "2.1.2273/12",
+        "anchor_keys": [
+          "[\"ol\",\"VERB\",[[\"PART_DIK\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+          "[\"ol\",\"VERB\",[[\"PART_DIK\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+          "[\"ol\",\"VERB\",[[\"PART_DIK\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+          "[\"ol\",\"VERB\",[[\"PART_DIK\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]"
+        ],
+        "reason": "araç içinde kullanım veya bulunma",
+        "span": [
+          0,
+          31
+        ],
+        "members": [
+          "2.1.2273/0",
+          "2.1.2273/1",
+          "2.1.2273/2",
+          "2.1.2273/3"
+        ]
+      },
+      "found": "K07.2",
+      "status": "no_candidates",
+      "paths": [],
+      "proposed": true,
+      "match": true,
+      "conflict": false,
+      "supported": false,
+      "missing": true,
+      "complete": true,
+      "same_candidates": true,
+      "eligible": false,
+      "original_eligible": false,
+      "original_pair": null,
+      "preferred_pair": null,
+      "unique": false,
+      "applied": false
+    },
+    "2.1.6011/3": {
+      "position": "2.1.6011/3",
+      "sid": "2.1.6011",
+      "phase": "P409",
+      "raw": "Düzenleyicisi'nde",
+      "group": "ana",
+      "branch": "K07.2",
+      "anchor": "2.1.6011/9",
+      "anchor_raw": "vardır",
+      "span": [
+        0,
+        31
+      ],
+      "name": "Grup İlkesi Nesne Düzenleyicisi",
+      "members": [
+        "2.1.6011/0",
+        "2.1.6011/1",
+        "2.1.6011/2",
+        "2.1.6011/3"
+      ],
+      "source": "[\"düzenle\",\"VERB\",[[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+      "preferred": "[\"düzenle\",\"VERB\",[[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+      "source_available": false,
+      "preferred_available": false,
+      "candidate_count": 0,
+      "text_sha256": "a7a950a76814ad8e44e48244852f890b803d00558fa257f2b60d188d63e44c26",
+      "archived_keys": [],
+      "relation": {
+        "branch": "K07.2",
+        "anchor": "2.1.6011/9",
+        "anchor_keys": [
+          "[\"var\",\"ADJ\",[[\"COP_GENERAL\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]",
+          "[\"var\",\"NOUN\",[[\"COP_GENERAL\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "reason": "araç içinde kullanım veya bulunma",
+        "span": [
+          0,
+          31
+        ],
+        "members": [
+          "2.1.6011/0",
+          "2.1.6011/1",
+          "2.1.6011/2",
+          "2.1.6011/3"
+        ]
+      },
+      "found": "K07.2",
+      "status": "no_candidates",
+      "paths": [],
+      "proposed": true,
+      "match": true,
+      "conflict": false,
+      "supported": false,
+      "missing": true,
+      "complete": true,
+      "same_candidates": true,
+      "eligible": false,
+      "original_eligible": false,
+      "original_pair": null,
+      "preferred_pair": null,
+      "unique": false,
+      "applied": false
+    },
+    "2.1.5323/1": {
+      "position": "2.1.5323/1",
+      "sid": "2.1.5323",
+      "phase": "P412",
+      "raw": "Okuyucusu'nun",
+      "group": "ana",
+      "branch": "K07.3",
+      "anchor": "2.1.5323/4",
+      "anchor_raw": "okumasını",
+      "span": [
+        0,
+        15
+      ],
+      "name": "Ekran Okuyucusu",
+      "members": [
+        "2.1.5323/0",
+        "2.1.5323/1"
+      ],
+      "source": "[\"oku\",\"VERB\",[[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+      "preferred": "[\"oku\",\"VERB\",[[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+      "source_available": false,
+      "preferred_available": false,
+      "candidate_count": 1,
+      "text_sha256": "30f760d3809bc6b8d6909a3a7ec89de1a16d113eae23705933e6528084110235",
+      "archived_keys": [
+        "[\"okuyucu\",\"PROPN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"PROPN\"]"
+      ],
+      "relation": {
+        "branch": "K07.3",
+        "anchor": "2.1.5323/3",
+        "anchor_keys": [
+          "[\"bil\",\"VERB\",[[\"VN_GI\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+          "[\"bil\",\"VERB\",[[\"VN_GI\",\"NOUN\"],[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+          "[\"bil\",\"VERB\",[[\"VN_GI\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]",
+          "[\"bil\",\"VERB\",[[\"VN_GI\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+          "[\"bil\",\"VERB\",[[\"VN_GI\",\"NOUN\"],[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]",
+          "[\"bilgi\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+          "[\"bilgi\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ],
+        "reason": "iyelikli yan cümle",
+        "span": [
+          0,
+          15
+        ],
+        "members": [
+          "2.1.5323/0",
+          "2.1.5323/1"
+        ]
+      },
+      "found": "K07.3",
+      "status": "supported",
+      "paths": [
+        "[\"okuyucu\",\"PROPN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"PROPN\"]"
+      ],
+      "proposed": true,
+      "match": false,
+      "conflict": true,
+      "supported": false,
+      "missing": false,
+      "complete": true,
+      "same_candidates": true,
+      "eligible": false,
+      "original_eligible": false,
+      "original_pair": null,
+      "preferred_pair": null,
+      "unique": false,
+      "applied": false
+    },
+    "2.1.5387/1": {
+      "position": "2.1.5387/1",
+      "sid": "2.1.5387",
+      "phase": "P412",
+      "raw": "Okuyucusu'nun",
+      "group": "ana",
+      "branch": "K07.3",
+      "anchor": "2.1.5387/2",
+      "anchor_raw": "kullandığı",
+      "span": [
+        0,
+        15
+      ],
+      "name": "Ekran Okuyucusu",
+      "members": [
+        "2.1.5387/0",
+        "2.1.5387/1"
+      ],
+      "source": "[\"oku\",\"VERB\",[[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+      "preferred": "[\"oku\",\"VERB\",[[\"V_AGENT\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+      "source_available": false,
+      "preferred_available": false,
+      "candidate_count": 1,
+      "text_sha256": "01a324644c51a745a7833e78be799251e394594eab32424f4ab589271f993334",
+      "archived_keys": [
+        "[\"okuyucu\",\"PROPN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"PROPN\"]"
+      ],
+      "relation": {
+        "branch": "K07.3",
+        "anchor": "2.1.5387/2",
+        "anchor_keys": [
+          "[\"kul\",\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"PART_DIK\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+          "[\"kul\",\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"PART_DIK\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+          "[\"kul\",\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"PART_DIK\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+          "[\"kul\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_DIK\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+          "[\"kul\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_DIK\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+          "[\"kul\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"PART_DIK\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+          "[\"kullan\",\"VERB\",[[\"PART_DIK\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+          "[\"kullan\",\"VERB\",[[\"PART_DIK\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+          "[\"kullan\",\"VERB\",[[\"PART_DIK\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ],
+        "reason": "iyelikli yan cümle",
+        "span": [
+          0,
+          15
+        ],
+        "members": [
+          "2.1.5387/0",
+          "2.1.5387/1"
+        ]
+      },
+      "found": "K07.3",
+      "status": "supported",
+      "paths": [
+        "[\"okuyucu\",\"PROPN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"PROPN\"]"
+      ],
+      "proposed": true,
+      "match": true,
+      "conflict": false,
+      "supported": true,
+      "missing": false,
+      "complete": true,
+      "same_candidates": true,
+      "eligible": false,
+      "original_eligible": false,
+      "original_pair": null,
+      "preferred_pair": null,
+      "unique": true,
+      "applied": false
+    }
+  },
+  "controls": {
+    "rows": [
+      {
+        "position": "2.1.3819/1",
+        "sid": "2.1.3819",
+        "phase": "P406",
+        "raw": "Tanıma'yı",
+        "group": "karsit",
+        "branch": "K07.1",
+        "anchor": "2.1.3819/2",
+        "anchor_raw": "kullanarak",
+        "span": [
+          0,
+          14
+        ],
+        "name": "Konuşma Tanıma",
+        "members": [
+          "2.1.3819/0",
+          "2.1.3819/1"
+        ],
+        "source": "[\"tanı\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "preferred": "[\"tanı\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "source_available": false,
+        "preferred_available": false,
+        "candidate_count": 0,
+        "text_sha256": "b2e824865a208a82aa6f53fdac502a9eb5db44751f0273007b9606ae0269a216",
+        "archived_keys": [],
+        "relation": null,
+        "found": null,
+        "status": "defer",
+        "paths": [],
+        "proposed": false,
+        "match": false,
+        "conflict": false,
+        "supported": false,
+        "missing": true,
+        "complete": true,
+        "same_candidates": true,
+        "eligible": false,
+        "original_eligible": false,
+        "original_pair": null,
+        "preferred_pair": null,
+        "unique": false,
+        "applied": false
+      },
+      {
+        "position": "2.1.3830/1",
+        "sid": "2.1.3830",
+        "phase": "P406",
+        "raw": "Tanıma'yı",
+        "group": "karsit",
+        "branch": "K07.1",
+        "anchor": "2.1.3830/3",
+        "anchor_raw": "kullanabilirim",
+        "span": [
+          0,
+          14
+        ],
+        "name": "Konuşma Tanıma",
+        "members": [
+          "2.1.3830/0",
+          "2.1.3830/1"
+        ],
+        "source": "[\"tanı\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "preferred": "[\"tanı\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "source_available": false,
+        "preferred_available": false,
+        "candidate_count": 0,
+        "text_sha256": "32a8e378274aa92e183ef019fb26c1aa9cf2ba7d91a2292e75ded60053716d9c",
+        "archived_keys": [],
+        "relation": null,
+        "found": null,
+        "status": "defer",
+        "paths": [],
+        "proposed": false,
+        "match": false,
+        "conflict": false,
+        "supported": false,
+        "missing": true,
+        "complete": true,
+        "same_candidates": true,
+        "eligible": false,
+        "original_eligible": false,
+        "original_pair": null,
+        "preferred_pair": null,
+        "unique": false,
+        "applied": false
+      },
+      {
+        "position": "2.1.3831/8",
+        "sid": "2.1.3831",
+        "phase": "P406",
+        "raw": "Tanıma'yı",
+        "group": "karsit",
+        "branch": "K07.1",
+        "anchor": "2.1.3831/9",
+        "anchor_raw": "kullanma",
+        "span": [
+          49,
+          63
+        ],
+        "name": "Konuşma Tanıma",
+        "members": [
+          "2.1.3831/7",
+          "2.1.3831/8"
+        ],
+        "source": "[\"tanı\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "preferred": "[\"tanı\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "source_available": false,
+        "preferred_available": false,
+        "candidate_count": 0,
+        "text_sha256": "4edd186464478ffe64a3822006daf88cb692c54f6584950a026e75fd879bd04e",
+        "archived_keys": [],
+        "relation": null,
+        "found": null,
+        "status": "defer",
+        "paths": [],
+        "proposed": false,
+        "match": false,
+        "conflict": false,
+        "supported": false,
+        "missing": true,
+        "complete": true,
+        "same_candidates": true,
+        "eligible": false,
+        "original_eligible": false,
+        "original_pair": null,
+        "preferred_pair": null,
+        "unique": false,
+        "applied": false
+      },
+      {
+        "position": "2.1.3833/5",
+        "sid": "2.1.3833",
+        "phase": "P406",
+        "raw": "Tanıma'yı",
+        "group": "karsit",
+        "branch": "K07.1",
+        "anchor": "2.1.3833/6",
+        "anchor_raw": "kullanma",
+        "span": [
+          29,
+          43
+        ],
+        "name": "Konuşma Tanıma",
+        "members": [
+          "2.1.3833/4",
+          "2.1.3833/5"
+        ],
+        "source": "[\"tanı\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "preferred": "[\"tanı\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "source_available": false,
+        "preferred_available": false,
+        "candidate_count": 0,
+        "text_sha256": "376798d01d94f25d2381ab55002b49227afd41fca0d439cfb8d29c63cfdbe6dd",
+        "archived_keys": [],
+        "relation": null,
+        "found": null,
+        "status": "defer",
+        "paths": [],
+        "proposed": false,
+        "match": false,
+        "conflict": false,
+        "supported": false,
+        "missing": true,
+        "complete": true,
+        "same_candidates": true,
+        "eligible": false,
+        "original_eligible": false,
+        "original_pair": null,
+        "preferred_pair": null,
+        "unique": false,
+        "applied": false
+      },
+      {
+        "position": "2.1.5749/2",
+        "sid": "2.1.5749",
+        "phase": "P407",
+        "raw": "Açma'nın",
+        "group": "ek",
+        "branch": "K07.3",
+        "anchor": "2.1.5749/9",
+        "anchor_raw": "etkinleştirilmesini",
+        "span": [
+          0,
+          15
+        ],
+        "name": "Tek Oturum Açma",
+        "members": [
+          "2.1.5749/0",
+          "2.1.5749/1",
+          "2.1.5749/2"
+        ],
+        "source": "[\"aç\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "preferred": "[\"aç\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "source_available": false,
+        "preferred_available": false,
+        "candidate_count": 2,
+        "text_sha256": "ff20c03e0bb15fbab8e31a147e65acefe8721ca4a9f399c4b13f61ca1881f6ee",
+        "archived_keys": [
+          "[\"açma\",\"PROPN\",[[\"CASE_GEN\",\"-\"]],\"PROPN\"]",
+          "[\"açma\",\"PROPN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"PROPN\"]"
+        ],
+        "relation": {
+          "branch": "K07.3",
+          "anchor": "2.1.5749/9",
+          "anchor_keys": [
+            "[\"etkin\",\"ADJ\",[[\"A_BECOME\",\"VERB\"],[\"VOICE_CAUS\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"VN_MA\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          "reason": "iyelikli yan cümle",
+          "span": [
+            0,
+            15
+          ],
+          "members": [
+            "2.1.5749/0",
+            "2.1.5749/1",
+            "2.1.5749/2"
+          ]
+        },
+        "found": "K07.3",
+        "status": "supported",
+        "paths": [
+          "[\"açma\",\"PROPN\",[[\"CASE_GEN\",\"-\"]],\"PROPN\"]",
+          "[\"açma\",\"PROPN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"PROPN\"]"
+        ],
+        "proposed": true,
+        "match": true,
+        "conflict": false,
+        "supported": true,
+        "missing": false,
+        "complete": true,
+        "same_candidates": true,
+        "eligible": false,
+        "original_eligible": false,
+        "original_pair": null,
+        "preferred_pair": null,
+        "unique": false,
+        "applied": false
+      },
+      {
+        "position": "2.1.6683/5",
+        "sid": "2.1.6683",
+        "phase": "P407",
+        "raw": "Açma'yı",
+        "group": "karsit",
+        "branch": "K07.1",
+        "anchor": "2.1.6683/6",
+        "anchor_raw": "içermez",
+        "span": [
+          19,
+          36
+        ],
+        "name": "Adsız Oturum Açma",
+        "members": [
+          "2.1.6683/3",
+          "2.1.6683/4",
+          "2.1.6683/5"
+        ],
+        "source": "[\"aç\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "preferred": "[\"aç\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "source_available": false,
+        "preferred_available": false,
+        "candidate_count": 1,
+        "text_sha256": "bc4868d8b53c5c32234af88a6da69c1536381c4b9d42e06b07c11570fd5fa99d",
+        "archived_keys": [
+          "[\"açma\",\"PROPN\",[[\"CASE_ACC\",\"-\"]],\"PROPN\"]"
+        ],
+        "relation": null,
+        "found": null,
+        "status": "defer",
+        "paths": [],
+        "proposed": false,
+        "match": false,
+        "conflict": false,
+        "supported": false,
+        "missing": false,
+        "complete": true,
+        "same_candidates": true,
+        "eligible": false,
+        "original_eligible": false,
+        "original_pair": null,
+        "preferred_pair": null,
+        "unique": false,
+        "applied": false
+      }
+    ],
+    "checks": [
+      "K07.1 · etiket",
+      "K07.1 · sınır",
+      "K07.1 · belirtme",
+      "K07.1 · tıklanmayan nesne",
+      "K07.1 · kesmesiz",
+      "K07.1 · sınır geçilmez",
+      "K07.1 · aday yok",
+      "K07.2 · araçta bulunma",
+      "K07.2 · bulunma yolu",
+      "K07.2 · aralık",
+      "K07.2 · fiziksel yer",
+      "K07.2 · bağ yok",
+      "K07.2 · nokta",
+      "K07.2 · aday eksik",
+      "K07.3 · araçtan fiilimsiye",
+      "K07.3 · ilgi",
+      "K07.3 · eksiz ad",
+      "K07.3 · rakip kişi",
+      "K07.3 · sözcükler arası aktarım",
+      "K07.3 · ilişki var yol yok",
+      "K07.3 · bağlaç",
+      "K07.4 · yönerge",
+      "K07.4 · çift yön",
+      "K07.4 · küçük harf",
+      "K07.4 · nesnede aday eksik",
+      "K07.4 · soruda emir yok",
+      "K07.4 · tekil emir ayrı",
+      "K07.4 · emir tek başına",
+      "K07.4 · olumsuzluk"
+    ],
+    "applied": false
+  },
+  "comparison": {
+    "totals": {
+      "targets": 14,
+      "traces": 187,
+      "main": {
+        "total": 14,
+        "deferred": 1,
+        "proposed": 13,
+        "match": 12,
+        "conflict": 1,
+        "supported": 6,
+        "missing": 7,
+        "eligible": 5,
+        "original_eligible": 4,
+        "original_pair": 4,
+        "preferred_pair": 5,
+        "unique": 6,
+        "same_candidates": 14
+      },
+      "branches": {
+        "K07.1": {
+          "total": 5,
+          "deferred": 0,
+          "proposed": 5,
+          "match": 5,
+          "conflict": 0,
+          "supported": 2,
+          "missing": 3,
+          "eligible": 2,
+          "original_eligible": 2,
+          "original_pair": 2,
+          "preferred_pair": 2,
+          "unique": 2,
+          "same_candidates": 5
+        },
+        "K07.2": {
+          "total": 3,
+          "deferred": 1,
+          "proposed": 2,
+          "match": 2,
+          "conflict": 0,
+          "supported": 0,
+          "missing": 3,
+          "eligible": 0,
+          "original_eligible": 0,
+          "original_pair": 0,
+          "preferred_pair": 0,
+          "unique": 0,
+          "same_candidates": 3
+        },
+        "K07.3": {
+          "total": 3,
+          "deferred": 0,
+          "proposed": 3,
+          "match": 2,
+          "conflict": 1,
+          "supported": 1,
+          "missing": 1,
+          "eligible": 0,
+          "original_eligible": 0,
+          "original_pair": 0,
+          "preferred_pair": 0,
+          "unique": 1,
+          "same_candidates": 3
+        },
+        "K07.4": {
+          "total": 3,
+          "deferred": 0,
+          "proposed": 3,
+          "match": 3,
+          "conflict": 0,
+          "supported": 3,
+          "missing": 0,
+          "eligible": 3,
+          "original_eligible": 2,
+          "original_pair": 2,
+          "preferred_pair": 3,
+          "unique": 3,
+          "same_candidates": 3
+        }
+      },
+      "distinct": {
+        "total": 12,
+        "deferred": 1,
+        "proposed": 11,
+        "match": 10,
+        "conflict": 1,
+        "supported": 4,
+        "missing": 7,
+        "eligible": 3,
+        "original_eligible": 2,
+        "original_pair": 2,
+        "preferred_pair": 3,
+        "unique": 4,
+        "same_candidates": 12
+      },
+      "distinct_branches": {
+        "K07.1": {
+          "total": 4,
+          "deferred": 0,
+          "proposed": 4,
+          "match": 4,
+          "conflict": 0,
+          "supported": 1,
+          "missing": 3,
+          "eligible": 1,
+          "original_eligible": 1,
+          "original_pair": 1,
+          "preferred_pair": 1,
+          "unique": 1,
+          "same_candidates": 4
+        },
+        "K07.2": {
+          "total": 3,
+          "deferred": 1,
+          "proposed": 2,
+          "match": 2,
+          "conflict": 0,
+          "supported": 0,
+          "missing": 3,
+          "eligible": 0,
+          "original_eligible": 0,
+          "original_pair": 0,
+          "preferred_pair": 0,
+          "unique": 0,
+          "same_candidates": 3
+        },
+        "K07.3": {
+          "total": 3,
+          "deferred": 0,
+          "proposed": 3,
+          "match": 2,
+          "conflict": 1,
+          "supported": 1,
+          "missing": 1,
+          "eligible": 0,
+          "original_eligible": 0,
+          "original_pair": 0,
+          "preferred_pair": 0,
+          "unique": 1,
+          "same_candidates": 3
+        },
+        "K07.4": {
+          "total": 2,
+          "deferred": 0,
+          "proposed": 2,
+          "match": 2,
+          "conflict": 0,
+          "supported": 2,
+          "missing": 0,
+          "eligible": 2,
+          "original_eligible": 1,
+          "original_pair": 1,
+          "preferred_pair": 2,
+          "unique": 2,
+          "same_candidates": 2
+        }
+      },
+      "negative": 5,
+      "false_clicks": 0,
+      "other_control_links": 0,
+      "transfer": {
+        "total": 1,
+        "deferred": 0,
+        "proposed": 1,
+        "match": 1,
+        "conflict": 0,
+        "supported": 1,
+        "missing": 0,
+        "eligible": 0,
+        "original_eligible": 0,
+        "original_pair": 0,
+        "preferred_pair": 0,
+        "unique": 0,
+        "same_candidates": 1
+      },
+      "additional": 4
+    },
+    "changed_candidates": [],
+    "source_difference": [
+      "2.1.658/4"
+    ],
+    "additional": {
+      "2.1.4062/11": {
+        "branch": "K07.4",
+        "anchor": "2.1.4062/10",
+        "anchor_keys": [],
+        "reason": "adın dışında ikinci çoğul emir",
+        "span": [
+          54,
+          61
+        ],
+        "members": [
+          "2.1.4062/10"
+        ]
+      },
+      "2.1.4064/18": {
+        "branch": "K07.4",
+        "anchor": "2.1.4064/17",
+        "anchor_keys": [],
+        "reason": "adın dışında ikinci çoğul emir",
+        "span": [
+          115,
+          122
+        ],
+        "members": [
+          "2.1.4064/17"
+        ]
+      },
+      "2.1.3045/1": {
+        "branch": "K07.4",
+        "anchor": "2.1.3045/0",
+        "anchor_keys": [
+          "[\"aç\",\"PROPN\",[[\"CASE_ACC\",\"-\"]],\"PROPN\"]"
+        ],
+        "reason": "adın dışında ikinci çoğul emir",
+        "span": [
+          0,
+          2
+        ],
+        "members": [
+          "2.1.3045/0"
+        ]
+      },
+      "2.1.3049/1": {
+        "branch": "K07.4",
+        "anchor": "2.1.3049/0",
+        "anchor_keys": [
+          "[\"aç\",\"PROPN\",[[\"CASE_ACC\",\"-\"]],\"PROPN\"]"
+        ],
+        "reason": "adın dışında ikinci çoğul emir",
+        "span": [
+          0,
+          2
+        ],
+        "members": [
+          "2.1.3049/0"
+        ]
+      }
+    },
+    "applied": false
+  },
+  "include_controls_in_main": false,
+  "progress": {
+    "through": "P466",
+    "previous": "P465",
+    "branches": 62,
+    "partial": [
+      "K01.1",
+      "K03.1",
+      "K03.2",
+      "K03.3",
+      "K04.1",
+      "K04.2",
+      "K04.3",
+      "K05.1",
+      "K05.2",
+      "K05.3",
+      "K05.4",
+      "K07.1",
+      "K07.2",
+      "K07.3",
+      "K07.4",
+      "K08.1",
+      "K08.2",
+      "K08.3",
+      "K08.4",
+      "K11.1",
+      "K11.2",
+      "K13.6",
+      "K15.2",
+      "K15.3",
+      "K16.2",
+      "K18.1",
+      "K18.2",
+      "K19.1",
+      "K19.2",
+      "K19.3"
+    ],
+    "new_partial": [
+      "K07.1",
+      "K07.2",
+      "K07.3",
+      "K07.4"
+    ],
+    "awaiting_direct_test": 32,
+    "counts": {
+      "verified": 0,
+      "partial": 30,
+      "open": 7,
+      "semantic": 25
+    },
+    "breakdown": {
+      "both": 17,
+      "semantics_only": 8,
+      "syntax_two": 7,
+      "syntax_one": 0
+    }
+  },
+  "next_proposal": {
+    "phase": "P467",
+    "packet": {
+      "proposed": "P467",
+      "title": "Kişi, konuşan ve sahip",
+      "shared": "Özne, açık tamlayan, kişi ve kip ekleri.",
+      "safeguards": "Ben ve benim ile sen ve senin karşıtlığını koru. Örtük sahibi açık zamirle aynı güven düzeyinde puanlama.",
+      "items": [
+        {
+          "branch": "K05.5",
+          "reading": "İkinci kişi iyeliği",
+          "signals": [
+            "ikinci_tekil_sahip",
+            "hedef_tamlanan"
+          ],
+          "relation_only": false,
+          "syntax": "hedef_tamlanan",
+          "semantics": "ikinci_tekil_sahip",
+          "check": "Açık ikinci tekil sahibi ve örtük muhatabı ayır. Üçüncü kişi ve ilgi okumasını karşılaştır.",
+          "family_cards": [
+            "D03",
+            "D160",
+            "D162",
+            "D163",
+            "D164",
+            "D165",
+            "D166",
+            "D170",
+            "D174",
+            "D175",
+            "D178",
+            "D180",
+            "D185",
+            "D322",
+            "D324",
+            "D330",
+            "D331",
+            "D332",
+            "D333",
+            "D336",
+            "D338",
+            "D350",
+            "D351",
+            "D360",
+            "D366",
+            "D368",
+            "D660",
+            "D661",
+            "D662",
+            "D663",
+            "D664",
+            "D665",
+            "D666",
+            "D667",
+            "D668",
+            "D753",
+            "D874",
+            "D1005",
+            "D1015",
+            "D1056",
+            "D1117",
+            "D1160",
+            "D1161",
+            "D1162",
+            "D1170",
+            "D1177",
+            "D1178",
+            "D1180",
+            "D1187",
+            "D1196",
+            "D1302"
+          ],
+          "status": "planned"
+        },
+        {
+          "branch": "K09.1",
+          "reading": "Birinci tekil istek",
+          "signals": [
+            "konusan_eyleyici",
+            "istek_kipi_bagi"
+          ],
+          "relation_only": false,
+          "syntax": "istek_kipi_bagi",
+          "semantics": "konusan_eyleyici",
+          "check": "Konuşan eyleyiciyi istek yüklemine bağla. Ad yüklemi rakibini koru.",
+          "family_cards": [
+            "D97",
+            "D99",
+            "D100",
+            "D101",
+            "D102",
+            "D103",
+            "D109",
+            "D110",
+            "D112",
+            "D115",
+            "D121",
+            "D123",
+            "D127",
+            "D130",
+            "D135",
+            "D140",
+            "D141",
+            "D142",
+            "D143",
+            "D144",
+            "D145",
+            "D195",
+            "D196",
+            "D216",
+            "D240",
+            "D242",
+            "D370",
+            "D373",
+            "D376",
+            "D378",
+            "D674",
+            "D751",
+            "D754",
+            "D821",
+            "D887",
+            "D1163",
+            "D1176",
+            "D1194",
+            "D1195",
+            "D1240",
+            "D1247",
+            "D1252"
+          ],
+          "status": "planned"
+        },
+        {
+          "branch": "K09.2",
+          "reading": "Ad yüklemi",
+          "signals": [
+            "ad_yuklemi",
+            "ozne_birinci_tekil"
+          ],
+          "relation_only": false,
+          "syntax": "ad_yuklemi · ozne_birinci_tekil",
+          "semantics": "",
+          "check": "Özne ile ek fiili aynı tümcede eşleştir. Birinci tekil iyelikle karşılaştır.",
+          "family_cards": [
+            "D97",
+            "D99",
+            "D100",
+            "D101",
+            "D102",
+            "D103",
+            "D109",
+            "D110",
+            "D112",
+            "D115",
+            "D121",
+            "D123",
+            "D127",
+            "D130",
+            "D135",
+            "D140",
+            "D141",
+            "D142",
+            "D143",
+            "D144",
+            "D145",
+            "D195",
+            "D196",
+            "D216",
+            "D240",
+            "D242",
+            "D370",
+            "D373",
+            "D376",
+            "D378",
+            "D674",
+            "D751",
+            "D754",
+            "D821",
+            "D887",
+            "D1163",
+            "D1176",
+            "D1194",
+            "D1195",
+            "D1240",
+            "D1247",
+            "D1252"
+          ],
+          "status": "planned"
+        },
+        {
+          "branch": "K09.5",
+          "reading": "Birinci tekil iyelik",
+          "signals": [
+            "hedef_tamlanan",
+            "konusan_sahip"
+          ],
+          "relation_only": false,
+          "syntax": "hedef_tamlanan",
+          "semantics": "konusan_sahip",
+          "check": "Konuşanı sahip olarak bağla. “Benim” ile “ben” ayrımını kişi ve yüklem düzeyinde denetle.",
+          "family_cards": [
+            "D97",
+            "D99",
+            "D100",
+            "D101",
+            "D102",
+            "D103",
+            "D109",
+            "D110",
+            "D112",
+            "D115",
+            "D121",
+            "D123",
+            "D127",
+            "D130",
+            "D135",
+            "D140",
+            "D141",
+            "D142",
+            "D143",
+            "D144",
+            "D145",
+            "D195",
+            "D196",
+            "D216",
+            "D240",
+            "D242",
+            "D370",
+            "D373",
+            "D376",
+            "D378",
+            "D674",
+            "D751",
+            "D754",
+            "D821",
+            "D887",
+            "D1163",
+            "D1176",
+            "D1194",
+            "D1195",
+            "D1240",
+            "D1247",
+            "D1252"
+          ],
+          "status": "planned"
+        }
+      ]
+    },
+    "branches": [
+      "K05.5",
+      "K09.1",
+      "K09.2",
+      "K09.5"
+    ],
+    "total": 30,
+    "items": [
+      {
+        "position": "1.2.307/2",
+        "code": "1.2.307",
+        "index": 2,
+        "raw": "çalayım",
+        "phase": "P296",
+        "group": "ana",
+        "branch": "K09.1",
+        "preferred": [
+          "[\"çal\",\"VERB\",[[\"TAM_OPT\",\"-\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "source": "[\"çal\",\"NOUN\",[[\"CASE_DAT\",\"-\"],[\"COP_PRESENT\",\"VERB\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]",
+        "anchor": null
+      },
+      {
+        "position": "1.2.335/2",
+        "code": "1.2.335",
+        "index": 2,
+        "raw": "çalayım",
+        "phase": "P296",
+        "group": "ana",
+        "branch": "K09.1",
+        "preferred": [
+          "[\"çal\",\"VERB\",[[\"TAM_OPT\",\"-\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "source": "[\"çal\",\"NOUN\",[[\"CASE_DAT\",\"-\"],[\"COP_PRESENT\",\"VERB\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]",
+        "anchor": null
+      },
+      {
+        "position": "1.2.520/2",
+        "code": "1.2.520",
+        "index": 2,
+        "raw": "tüketmeyeyim",
+        "phase": "P296",
+        "group": "ana",
+        "branch": "K09.1",
+        "preferred": [
+          "[\"tüket\",\"VERB\",[[\"POLARITY_NEG\",\"-\"],[\"TAM_OPT\",\"-\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "source": "[\"tüket\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"CASE_DAT\",\"-\"],[\"COP_PRESENT\",\"VERB\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]",
+        "anchor": null
+      },
+      {
+        "position": "1.6.329/1",
+        "code": "1.6.329",
+        "index": 1,
+        "raw": "olayım",
+        "phase": "P296",
+        "group": "ana",
+        "branch": "K09.1",
+        "preferred": [
+          "[\"ol\",\"VERB\",[[\"TAM_OPT\",\"-\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "source": "[\"olay\",\"NOUN\",[[\"COP_PRESENT\",\"VERB\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]",
+        "anchor": null
+      },
+      {
+        "position": "1.10.56/7",
+        "code": "1.10.56",
+        "index": 7,
+        "raw": "çalayım",
+        "phase": "P296",
+        "group": "ana",
+        "branch": "K09.1",
+        "preferred": [
+          "[\"çal\",\"VERB\",[[\"TAM_OPT\",\"-\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "source": "[\"çal\",\"NOUN\",[[\"CASE_DAT\",\"-\"],[\"COP_PRESENT\",\"VERB\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]",
+        "anchor": null
+      },
+      {
+        "position": "1.14.142/13",
+        "code": "1.14.142",
+        "index": 13,
+        "raw": "uyanayım",
+        "phase": "P296",
+        "group": "ana",
+        "branch": "K09.1",
+        "preferred": [
+          "[\"uyan\",\"VERB\",[[\"TAM_OPT\",\"-\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "source": "[\"uy\",\"VERB\",[[\"PART_AN\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_DAT\",\"-\"],[\"COP_PRESENT\",\"VERB\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]",
+        "anchor": null
+      },
+      {
+        "position": "3.5.38/9",
+        "code": "3.5.38",
+        "index": 9,
+        "raw": "deneyeyim",
+        "phase": "P296",
+        "group": "ana",
+        "branch": "K09.1",
+        "preferred": [
+          "[\"dene\",\"VERB\",[[\"TAM_OPT\",\"-\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "source": "[\"deney\",\"NOUN\",[[\"CASE_DAT\",\"-\"],[\"COP_PRESENT\",\"VERB\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]",
+        "anchor": null
+      },
+      {
+        "position": "3.79.33/3",
+        "code": "3.79.33",
+        "index": 3,
+        "raw": "inmeyeyim",
+        "phase": "P296",
+        "group": "ana",
+        "branch": "K09.1",
+        "preferred": [
+          "[\"in\",\"VERB\",[[\"POLARITY_NEG\",\"-\"],[\"TAM_OPT\",\"-\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "source": "[\"in\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"CASE_DAT\",\"-\"],[\"COP_PRESENT\",\"VERB\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]",
+        "anchor": null
+      },
+      {
+        "position": "3.131.121/5",
+        "code": "3.131.121",
+        "index": 5,
+        "raw": "ekeyim",
+        "phase": "P296",
+        "group": "ana",
+        "branch": "K09.1",
+        "preferred": [
+          "[\"ek\",\"VERB\",[[\"TAM_OPT\",\"-\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "source": "[\"ek\",\"NOUN\",[[\"CASE_DAT\",\"-\"],[\"COP_PRESENT\",\"VERB\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]",
+        "anchor": null
+      },
+      {
+        "position": "3.133.32/5",
+        "code": "3.133.32",
+        "index": 5,
+        "raw": "gezeyim",
+        "phase": "P296",
+        "group": "ana",
+        "branch": "K09.1",
+        "preferred": [
+          "[\"gez\",\"VERB\",[[\"TAM_OPT\",\"-\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "source": "[\"gez\",\"NOUN\",[[\"CASE_DAT\",\"-\"],[\"COP_PRESENT\",\"VERB\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]",
+        "anchor": null
+      },
+      {
+        "position": "3.133.32/7",
+        "code": "3.133.32",
+        "index": 7,
+        "raw": "tozayım",
+        "phase": "P296",
+        "group": "ana",
+        "branch": "K09.1",
+        "preferred": [
+          "[\"toz\",\"VERB\",[[\"TAM_OPT\",\"-\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "source": "[\"toz\",\"NOUN\",[[\"CASE_DAT\",\"-\"],[\"COP_PRESENT\",\"VERB\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]",
+        "anchor": null
+      },
+      {
+        "position": "3.182.19/7",
+        "code": "3.182.19",
+        "index": 7,
+        "raw": "kalayım",
+        "phase": "P296",
+        "group": "ana",
+        "branch": "K09.1",
+        "preferred": [
+          "[\"kal\",\"VERB\",[[\"TAM_OPT\",\"-\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "source": "[\"kala\",\"NOUN\",[[\"COP_PRESENT\",\"VERB\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]",
+        "anchor": null
+      },
+      {
+        "position": "3.204.17/1",
+        "code": "3.204.17",
+        "index": 1,
+        "raw": "vermeyeyim",
+        "phase": "P296",
+        "group": "ana",
+        "branch": "K09.1",
+        "preferred": [
+          "[\"ver\",\"VERB\",[[\"POLARITY_NEG\",\"-\"],[\"TAM_OPT\",\"-\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "source": "[\"ver\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"CASE_DAT\",\"-\"],[\"COP_PRESENT\",\"VERB\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]",
+        "anchor": null
+      },
+      {
+        "position": "3.298.89/8",
+        "code": "3.298.89",
+        "index": 8,
+        "raw": "olayım",
+        "phase": "P296",
+        "group": "ana",
+        "branch": "K09.1",
+        "preferred": [
+          "[\"ol\",\"VERB\",[[\"TAM_OPT\",\"-\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "source": "[\"olay\",\"NOUN\",[[\"COP_PRESENT\",\"VERB\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]",
+        "anchor": null
+      },
+      {
+        "position": "3.307.14/12",
+        "code": "3.307.14",
+        "index": 12,
+        "raw": "getirmeyeyim",
+        "phase": "P296",
+        "group": "ana",
+        "branch": "K09.1",
+        "preferred": [
+          "[\"getir\",\"VERB\",[[\"POLARITY_NEG\",\"-\"],[\"TAM_OPT\",\"-\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "source": "[\"getir\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"CASE_DAT\",\"-\"],[\"COP_PRESENT\",\"VERB\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]",
+        "anchor": null
+      },
+      {
+        "position": "3.307.91/1",
+        "code": "3.307.91",
+        "index": 1,
+        "raw": "kalayım",
+        "phase": "P296",
+        "group": "ana",
+        "branch": "K09.1",
+        "preferred": [
+          "[\"kal\",\"VERB\",[[\"TAM_OPT\",\"-\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "source": "[\"kala\",\"NOUN\",[[\"COP_PRESENT\",\"VERB\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]",
+        "anchor": null
+      },
+      {
+        "position": "3.307.91/4",
+        "code": "3.307.91",
+        "index": 4,
+        "raw": "kazanayım",
+        "phase": "P296",
+        "group": "ana",
+        "branch": "K09.1",
+        "preferred": [
+          "[\"kazan\",\"VERB\",[[\"TAM_OPT\",\"-\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "source": "[\"kazan\",\"NOUN\",[[\"CASE_DAT\",\"-\"],[\"COP_PRESENT\",\"VERB\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]",
+        "anchor": null
+      },
+      {
+        "position": "1.1.2/4",
+        "code": "1.1.2",
+        "index": 4,
+        "raw": "yaşındayım",
+        "phase": "P296",
+        "group": "ana",
+        "branch": "K09.2",
+        "preferred": [
+          "[\"yaş\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"],[\"COP_PRESENT\",\"VERB\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "source": "[\"yaş\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"],[\"COP_PRESENT\",\"VERB\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]",
+        "anchor": 1
+      },
+      {
+        "position": "3.5.172/3",
+        "code": "3.5.172",
+        "index": 3,
+        "raw": "başındayım",
+        "phase": "P296",
+        "group": "ana",
+        "branch": "K09.2",
+        "preferred": [
+          "[\"baş\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"],[\"COP_PRESENT\",\"VERB\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "source": "[\"baş\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"],[\"COP_PRESENT\",\"VERB\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]",
+        "anchor": 0
+      },
+      {
+        "position": "3.307.146/10",
+        "code": "3.307.146",
+        "index": 10,
+        "raw": "yanındayım",
+        "phase": "P296",
+        "group": "ana",
+        "branch": "K09.2",
+        "preferred": [
+          "[\"yan\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"],[\"COP_PRESENT\",\"VERB\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "source": "[\"yan\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"],[\"COP_PRESENT\",\"VERB\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]",
+        "anchor": 7
+      },
+      {
+        "position": "3.307.157/1",
+        "code": "3.307.157",
+        "index": 1,
+        "raw": "babayım",
+        "phase": "P296",
+        "group": "ana",
+        "branch": "K09.2",
+        "preferred": [
+          "[\"baba\",\"NOUN\",[[\"COP_PRESENT\",\"VERB\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "source": "[\"baba\",\"NOUN\",[[\"COP_PRESENT\",\"VERB\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]",
+        "anchor": 0
+      },
+      {
+        "position": "3.148.27/9",
+        "code": "3.148.27",
+        "index": 9,
+        "raw": "bayanım",
+        "phase": "P403",
+        "group": "ana",
+        "branch": "K09.2",
+        "preferred": [
+          "[\"bayan\",\"NOUN\",[[\"COP_PRESENT\",\"VERB\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "source": "[\"bayan\",\"NOUN\",[[\"POSS_1_SING\",\"-\"]],\"NOUN\"]",
+        "anchor": 4
+      },
+      {
+        "position": "3.224.13/6",
+        "code": "3.224.13",
+        "index": 6,
+        "raw": "olayım",
+        "phase": "P296",
+        "group": "ortuk",
+        "branch": "K09.5",
+        "preferred": [
+          "[\"olay\",\"NOUN\",[[\"POSS_1_SING\",\"-\"]],\"NOUN\"]"
+        ],
+        "source": "[\"olay\",\"NOUN\",[[\"COP_PRESENT\",\"VERB\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]",
+        "anchor": null
+      },
+      {
+        "position": "1.1.162/5",
+        "code": "1.1.162",
+        "index": 5,
+        "raw": "deneyim",
+        "phase": "P296",
+        "group": "karsit",
+        "branch": null,
+        "preferred": [
+          "[\"deneyim\",\"NOUN\",[],\"NOUN\"]"
+        ],
+        "source": "[\"deneyim\",\"NOUN\",[],\"NOUN\"]",
+        "anchor": null
+      },
+      {
+        "position": "1.3.274/2",
+        "code": "1.3.274",
+        "index": 2,
+        "raw": "deneyim",
+        "phase": "P296",
+        "group": "karsit",
+        "branch": null,
+        "preferred": [
+          "[\"deneyim\",\"NOUN\",[],\"NOUN\"]"
+        ],
+        "source": "[\"deneyim\",\"NOUN\",[],\"NOUN\"]",
+        "anchor": null
+      },
+      {
+        "position": "3.308.132/3",
+        "code": "3.308.132",
+        "index": 3,
+        "raw": "deneyim",
+        "phase": "P296",
+        "group": "karsit",
+        "branch": null,
+        "preferred": [
+          "[\"deneyim\",\"NOUN\",[],\"NOUN\"]"
+        ],
+        "source": "[\"deneyim\",\"NOUN\",[],\"NOUN\"]",
+        "anchor": null
+      },
+      {
+        "position": "1.10.54/5",
+        "code": "1.10.54",
+        "index": 5,
+        "raw": "bayanı",
+        "phase": "P403",
+        "group": "karsit",
+        "branch": null,
+        "preferred": [
+          "[\"bayan\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+        ],
+        "source": "[\"bayan\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "anchor": null
+      },
+      {
+        "position": "P444/N1/2",
+        "code": "N1",
+        "index": 2,
+        "raw": "çizdiğin",
+        "phase": "P444",
+        "group": "ana",
+        "branch": "K05.5",
+        "preferred": [
+          "[\"çiz\",\"VERB\",[[\"PART_DIK\",\"ADJ\"],[\"POSS_2_SING\",\"-\"]],\"ADJ\"]",
+          "[\"çiz\",\"VERB\",[[\"PART_DIK\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"]],\"NOUN\"]",
+          "[\"çiz\",\"VERB\",[[\"PART_DIK\",\"NOUN\"],[\"POSS_2_SING\",\"-\"]],\"NOUN\"]"
+        ],
+        "source": null,
+        "anchor": 0,
+        "prior_source": true
+      },
+      {
+        "position": "P444/N2/4",
+        "code": "N2",
+        "index": 4,
+        "raw": "beni",
+        "phase": "P444",
+        "group": "karsit",
+        "branch": null,
+        "preferred": [],
+        "source": null,
+        "anchor": 0,
+        "prior_source": null
+      },
+      {
+        "position": "P444/N3/3",
+        "code": "N3",
+        "index": 3,
+        "raw": "niyetin",
+        "phase": "P444",
+        "group": "ana",
+        "branch": "K05.5",
+        "preferred": [
+          "[\"niyet\",\"NOUN\",[[\"POSS_2_SING\",\"-\"]],\"NOUN\"]"
+        ],
+        "source": null,
+        "anchor": 0,
+        "prior_source": false
+      },
+      {
+        "position": "P444/K1/1",
+        "code": "K1",
+        "index": 1,
+        "raw": "elimi",
+        "phase": "P444",
+        "group": "ana",
+        "branch": "K09.5",
+        "preferred": [
+          "[\"el\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+        ],
+        "source": null,
+        "anchor": 0,
+        "prior_source": true
+      },
+      {
+        "position": "P444/K2/1",
+        "code": "K2",
+        "index": 1,
+        "raw": "ismini",
+        "phase": "P444",
+        "group": "ana",
+        "branch": "K05.5",
+        "preferred": [
+          "[\"isim\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+        ],
+        "source": null,
+        "anchor": 0,
+        "prior_source": true
+      },
+      {
+        "position": "P444/K3/1",
+        "code": "K3",
+        "index": 1,
+        "raw": "ışığını",
+        "phase": "P444",
+        "group": "ana",
+        "branch": "K05.5",
+        "preferred": [
+          "[\"ışık\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+        ],
+        "source": null,
+        "anchor": 0,
+        "prior_source": true
+      },
+      {
+        "position": "P444/K4/1",
+        "code": "K4",
+        "index": 1,
+        "raw": "başına",
+        "phase": "P444",
+        "group": "ana",
+        "branch": "K05.5",
+        "preferred": [
+          "[\"baş\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]"
+        ],
+        "source": null,
+        "anchor": 0,
+        "prior_source": true
+      },
+      {
+        "position": "P444/K5/1",
+        "code": "K5",
+        "index": 1,
+        "raw": "yaşında",
+        "phase": "P444",
+        "group": "ana",
+        "branch": "K05.5",
+        "preferred": [
+          "[\"yaş\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+          "[\"yaş\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]"
+        ],
+        "source": null,
+        "anchor": 0,
+        "prior_source": true
+      },
+      {
+        "position": "P444/K4/5",
+        "code": "K4",
+        "index": 5,
+        "raw": "başıma",
+        "phase": "P444",
+        "group": "ana",
+        "branch": "K09.5",
+        "preferred": [
+          "[\"baş\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]"
+        ],
+        "source": null,
+        "anchor": 4,
+        "prior_source": null
+      }
+    ],
+    "contrast": 5,
+    "implicit": 1,
+    "recheck_466": [
+      "2.1.3827/1",
+      "2.1.5323/1"
+    ],
+    "preserve_466": [
+      "2.1.1209/1",
+      "2.1.3828/1",
+      "2.1.4062/10",
+      "2.1.4064/17",
+      "2.1.3045/0",
+      "2.1.3049/0",
+      "2.1.658/4",
+      "2.1.660/4",
+      "2.1.6010/4",
+      "2.1.2273/3",
+      "2.1.6011/3",
+      "2.1.5387/1"
+    ],
+    "experiment_started": false,
+    "independent_evaluation": false,
+    "applied": false
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "stage": "P70",
+  "purpose": "Reduce total worker RSS towards <10 MiB while preserving frozen P21 outputs.",
+  "order": [
+    [
+      "p68",
+      "p70"
+    ],
+    [
+      "p70",
+      "p68"
+    ],
+    [
+      "p68",
+      "p70"
+    ]
+  ],
+  "timed_documents": 142,
+  "timed_passes": 3,
+  "timed_input_sha256": "a7e971e4ba355b32d05ee573bb8b4a63c5ee95034ca91be83ec7a828c59199cb",
+  "regression_documents": 2084,
+  "regression_candidate_calls": 67594,
+  "long_stream_passes": 3,
+  "long_stream_documents": 2084,
+  "image_manifest_sha256": "4a3f1077ff3410e1de754f4fa61bfd6cc13161e88a6d033012cfb85d86edd63b",
+  "experiment_sources_sha256": {
+    "scripts/build_image.py": "c180f89f4673d6efb8117ae8a60f844903133abbcc744029772fe4ff46b79b3c",
+    "scripts/experiment.py": "5c08b42fc255b493f5269dbd04bed27df9ee61b43f38e060b7f5fb5bb0c7c68d",
+    "scripts/memory_probe.py": "7573352034680ff64a980d4850c15ee5fd41d4ec231cbb7a84f32afd707837c3",
+    "scripts/optimized_p70.py": "3daf0e4083a395bb5b263e9879d189ae595983554298278eadb0711c29ad477a",
+    "scripts/p70_common.py": "9cd4219ecd9edac5e6e7265b48d24511a03ede32c2bec9c1550e782b7613678d",
+    "scripts/pilot.py": "a0ab08d15e90a3b1138dc61124d240641ca3085db7ded1820e1da583a6680171"
+  },
+  "input_sources_sha256": {
+    "results_architecture_p68/selection.json": "d101db5b4d7301d7523b061462b1de806ba59c2adc7a69ed497a30237d25ec80",
+    "results_architecture_p68/runtime-environment.json": "2818bf31cda1e38079b0dfd9ace9f57ae638b1e2e3536656b3d07d19ca181c63",
+    "results_architecture_p56/p55-inputs.json": "24212fe5ad0e5d5024b74a9c72fcf801a02519861e519727c4f3cae1db2acdfa",
+    "results_architecture_p56/task-inputs.json": "d474314bdf00b40f8da0f53a8803cff3e9c116e1358f28e65118fb1a816eb0b4",
+    "training_controls/architecture_p59/p59_support.py": "7023c35a73f8884f9db6864641bbcd730af4eb8f678013b6c2ce4d5b72990195",
+    "training_controls/architecture_p60/p60_support.py": "70bdbf27d9771293a7450b139fd523993bc727e4bd6e0382bff12b88623cd813",
+    "results_architecture_p59/regression/all-baseline-0.jsonl": "576bcbdc8ceed61f2ea5d383ceefb0b92765b8a8ac049bf98c0995d785f68362",
+    "results_architecture_p59/regression/all-baseline-1.jsonl": "5be1f108c1c8e944fd5edd55ec5f1f6d16e470af2acc1fa40e52d64db963cfea",
+    "results_architecture_p59/regression/all-baseline-2.jsonl": "df3d53506e6ef87f241dc533c64915a2df4fa6823025b530a334feb96fc41f8e",
+    "results_architecture_p59/regression/all-baseline-3.jsonl": "e390459afd4f401aa57818aa54bf57f21aab07bc9e49c3fa353d4d7e6eae1ce4",
+    "results_architecture_p56/encoded/p21-0.jsonl": "73519bd2704ac2cec6bd4ef650940cf80dfafba875eb4226fcea9f9089a96e8e",
+    "results_architecture_p56/encoded/p21-1.jsonl": "2b746af268c09f89a942273857c8019b41de4ee24668447b5a117408d5ecbb71",
+    "results_architecture_p56/encoded/p21-2.jsonl": "735ff7bc472a915eb145ff34c7313fa024db101c0306c0fc73f2c048a04cba05",
+    "results_architecture_p56/encoded/p21-3.jsonl": "50d244728ee6710292ce223b6b6ea362a8849fd9cae0699f3e6ce08575d10304"
+  },
+  "candidate": {
+    "provider_entries": 128,
+    "candidate_bytes": 262144,
+    "raw_bytes": 65536,
+    "identity": 128,
+    "descriptors": 128,
+    "hash_feature": 0,
+    "sqlite_cache_kib": 512,
+    "sqlite_mmap": 0
+  },
+  "criteria": {
+    "functional": "All table values, candidates, every score bit, decisions, full results, IDs and UTF-8 exact; instance isolation and closure pass.",
+    "memory": "Report matched three-process median final RSS, clean full-stream end and peak working set. Ultimate target <10 MiB; do not call it achieved by subtracting runtime or force-trimming pages.",
+    "time": "Report all per-pass times and three-process median ratio. No user speed acceptance quota was supplied; do not hide tradeoffs.",
+    "plateau": "Report last-pass private memory delta as a finite observation only."
+  },
+  "no_working_set_trim": true,
+  "no_gc_during_benchmark": true,
+  "all_experiment_writes_on_v": true,
+  "closed_test_used": false,
+  "independent_accuracy_claim": false,
+  "stable_selection_changed": false
+}

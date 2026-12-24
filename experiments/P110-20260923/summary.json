@@ -1,0 +1,1079 @@
+{
+  "stage": "P110",
+  "status": "COMPLETE",
+  "engineering": "PASS",
+  "mode": "diagnostic_only",
+  "recovery_of": "P109-20260923",
+  "created_utc": "2026-09-23T05:34:25.692896+00:00",
+  "hypothesis": "Most of the native working-set increase from init to first84 texts is accounted for by resident virtual pages in memory-mapped P81 model files.",
+  "decision": "supported",
+  "validation": {
+    "input_receipt": "PASS",
+    "observer_fixture": "PASS",
+    "raw_reaggregation_snapshots": 19,
+    "wire_equal_passes": 9,
+    "roundtrip_documents": 84,
+    "all_18_snapshots_reliable": true,
+    "ex2_all_available": true,
+    "max_resident_residual_bytes": 32768.0,
+    "max_ws_drift_bytes": 0,
+    "max_private_ws_residual_bytes": 32768.0
+  },
+  "checkpoint_medians_bytes": {
+    "ready": {
+      "working_set": 6787072.0,
+      "private_commit": 3526656.0,
+      "private_working_set": 2936832.0,
+      "scanned_resident": 6754304,
+      "shared0_resident": 2904064,
+      "private_region_resident": 2736128,
+      "mapped_region_resident": 315392,
+      "image_region_resident": 3702784,
+      "mapped_model_resident": 4096,
+      "unresolved_mapped_resident": 229376
+    },
+    "init": {
+      "working_set": 11476992.0,
+      "private_commit": 7983104.0,
+      "private_working_set": 7196672.0,
+      "scanned_resident": 11444224,
+      "shared0_resident": 7163904,
+      "private_region_resident": 6995968,
+      "mapped_region_resident": 372736,
+      "image_region_resident": 4075520,
+      "mapped_model_resident": 61440,
+      "unresolved_mapped_resident": 229376
+    },
+    "first84": {
+      "working_set": 81301504.0,
+      "private_commit": 19419136.0,
+      "private_working_set": 17735680.0,
+      "scanned_resident": 81268736,
+      "shared0_resident": 17702912,
+      "private_region_resident": 17534976,
+      "mapped_region_resident": 58966016,
+      "image_region_resident": 4767744,
+      "mapped_model_resident": 58654720,
+      "unresolved_mapped_resident": 229376
+    },
+    "repeat84": {
+      "working_set": 81215488.0,
+      "private_commit": 19222528.0,
+      "private_working_set": 17649664.0,
+      "scanned_resident": 81182720,
+      "shared0_resident": 17616896,
+      "private_region_resident": 17448960,
+      "mapped_region_resident": 58966016,
+      "image_region_resident": 4767744,
+      "mapped_model_resident": 58654720,
+      "unresolved_mapped_resident": 229376
+    },
+    "clear_candidate_cache": {
+      "working_set": 73048064.0,
+      "private_commit": 10870784.0,
+      "private_working_set": 9482240.0,
+      "scanned_resident": 73015296,
+      "shared0_resident": 9449472,
+      "private_region_resident": 9281536,
+      "mapped_region_resident": 58966016,
+      "image_region_resident": 4767744,
+      "mapped_model_resident": 58654720,
+      "unresolved_mapped_resident": 229376
+    },
+    "replay84": {
+      "working_set": 80437248.0,
+      "private_commit": 18309120.0,
+      "private_working_set": 16871424.0,
+      "scanned_resident": 80404480,
+      "shared0_resident": 16838656,
+      "private_region_resident": 16670720,
+      "mapped_region_resident": 58966016,
+      "image_region_resident": 4767744,
+      "mapped_model_resident": 58654720,
+      "unresolved_mapped_resident": 229376
+    }
+  },
+  "reliability_by_checkpoint": {
+    "ready": [
+      true,
+      true,
+      true
+    ],
+    "init": [
+      true,
+      true,
+      true
+    ],
+    "first84": [
+      true,
+      true,
+      true
+    ],
+    "repeat84": [
+      true,
+      true,
+      true
+    ],
+    "clear_candidate_cache": [
+      true,
+      true,
+      true
+    ],
+    "replay84": [
+      true,
+      true,
+      true
+    ]
+  },
+  "primary_transitions": [
+    {
+      "run": 0,
+      "delta_bytes": {
+        "working_set": 69865472.0,
+        "private_commit": 11051008.0,
+        "private_working_set": 10579968.0,
+        "scanned_resident": 69865472,
+        "shared0_resident": 10579968,
+        "private_region_resident": 10579968,
+        "mapped_region_resident": 58593280,
+        "image_region_resident": 692224,
+        "mapped_model_resident": 58593280,
+        "unresolved_mapped_resident": 0
+      },
+      "error_budget_bytes": 2675343.3600000003,
+      "eligible": true,
+      "cancellation_ambiguity": false,
+      "mapped_model_fraction": 0.8386586152312834,
+      "support": true,
+      "contrary": false
+    },
+    {
+      "run": 1,
+      "delta_bytes": {
+        "working_set": 69693440.0,
+        "private_commit": 11440128.0,
+        "private_working_set": 10407936.0,
+        "scanned_resident": 69693440,
+        "shared0_resident": 10407936,
+        "private_region_resident": 10407936,
+        "mapped_region_resident": 58593280,
+        "image_region_resident": 692224,
+        "mapped_model_resident": 58593280,
+        "unresolved_mapped_resident": 0
+      },
+      "error_budget_bytes": 2671984.64,
+      "eligible": true,
+      "cancellation_ambiguity": false,
+      "mapped_model_fraction": 0.8407287687334705,
+      "support": true,
+      "contrary": false
+    },
+    {
+      "run": 2,
+      "delta_bytes": {
+        "working_set": 69824512.0,
+        "private_commit": 11489280.0,
+        "private_working_set": 10539008.0,
+        "scanned_resident": 69824512,
+        "shared0_resident": 10539008,
+        "private_region_resident": 10539008,
+        "mapped_region_resident": 58593280,
+        "image_region_resident": 692224,
+        "mapped_model_resident": 58593280,
+        "unresolved_mapped_resident": 0
+      },
+      "error_budget_bytes": 2674606.08,
+      "eligible": true,
+      "cancellation_ambiguity": false,
+      "mapped_model_fraction": 0.839150583680413,
+      "support": true,
+      "contrary": false
+    }
+  ],
+  "model_files": [
+    {
+      "path": "V:\\TurkTokenizer\\Deneyler\\P81-20260916\\data\\codec\\lookup.bin",
+      "checkpoints": {
+        "ready": {
+          "resident_virtual_bytes": 0,
+          "view_counts": [
+            0,
+            0,
+            0
+          ]
+        },
+        "init": {
+          "resident_virtual_bytes": 4096,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        },
+        "first84": {
+          "resident_virtual_bytes": 12414976,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        },
+        "repeat84": {
+          "resident_virtual_bytes": 12414976,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        },
+        "clear_candidate_cache": {
+          "resident_virtual_bytes": 12414976,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        },
+        "replay84": {
+          "resident_virtual_bytes": 12414976,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "path": "V:\\TurkTokenizer\\Deneyler\\P81-20260916\\data\\lex\\name_readings.bin",
+      "checkpoints": {
+        "ready": {
+          "resident_virtual_bytes": 0,
+          "view_counts": [
+            0,
+            0,
+            0
+          ]
+        },
+        "init": {
+          "resident_virtual_bytes": 4096,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        },
+        "first84": {
+          "resident_virtual_bytes": 9584640,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        },
+        "repeat84": {
+          "resident_virtual_bytes": 9584640,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        },
+        "clear_candidate_cache": {
+          "resident_virtual_bytes": 9584640,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        },
+        "replay84": {
+          "resident_virtual_bytes": 9584640,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "path": "V:\\TurkTokenizer\\Deneyler\\P81-20260916\\data\\lex\\lexemes.bin",
+      "checkpoints": {
+        "ready": {
+          "resident_virtual_bytes": 0,
+          "view_counts": [
+            0,
+            0,
+            0
+          ]
+        },
+        "init": {
+          "resident_virtual_bytes": 4096,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        },
+        "first84": {
+          "resident_virtual_bytes": 8695808,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        },
+        "repeat84": {
+          "resident_virtual_bytes": 8695808,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        },
+        "clear_candidate_cache": {
+          "resident_virtual_bytes": 8695808,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        },
+        "replay84": {
+          "resident_virtual_bytes": 8695808,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "path": "V:\\TurkTokenizer\\Deneyler\\P81-20260916\\data\\freq\\words.bin",
+      "checkpoints": {
+        "ready": {
+          "resident_virtual_bytes": 0,
+          "view_counts": [
+            0,
+            0,
+            0
+          ]
+        },
+        "init": {
+          "resident_virtual_bytes": 4096,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        },
+        "first84": {
+          "resident_virtual_bytes": 6430720,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        },
+        "repeat84": {
+          "resident_virtual_bytes": 6430720,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        },
+        "clear_candidate_cache": {
+          "resident_virtual_bytes": 6430720,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        },
+        "replay84": {
+          "resident_virtual_bytes": 6430720,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "path": "V:\\TurkTokenizer\\Deneyler\\P81-20260916\\data\\projection.bin",
+      "checkpoints": {
+        "ready": {
+          "resident_virtual_bytes": 0,
+          "view_counts": [
+            0,
+            0,
+            0
+          ]
+        },
+        "init": {
+          "resident_virtual_bytes": 4096,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        },
+        "first84": {
+          "resident_virtual_bytes": 5427200,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        },
+        "repeat84": {
+          "resident_virtual_bytes": 5427200,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        },
+        "clear_candidate_cache": {
+          "resident_virtual_bytes": 5427200,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        },
+        "replay84": {
+          "resident_virtual_bytes": 5427200,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "path": "V:\\TurkTokenizer\\Deneyler\\P81-20260916\\data\\freq\\paths.bin",
+      "checkpoints": {
+        "ready": {
+          "resident_virtual_bytes": 0,
+          "view_counts": [
+            0,
+            0,
+            0
+          ]
+        },
+        "init": {
+          "resident_virtual_bytes": 4096,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        },
+        "first84": {
+          "resident_virtual_bytes": 4853760,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        },
+        "repeat84": {
+          "resident_virtual_bytes": 4853760,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        },
+        "clear_candidate_cache": {
+          "resident_virtual_bytes": 4853760,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        },
+        "replay84": {
+          "resident_virtual_bytes": 4853760,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "path": "V:\\TurkTokenizer\\Deneyler\\P81-20260916\\data\\lex\\replay_lexemes.bin",
+      "checkpoints": {
+        "ready": {
+          "resident_virtual_bytes": 0,
+          "view_counts": [
+            0,
+            0,
+            0
+          ]
+        },
+        "init": {
+          "resident_virtual_bytes": 4096,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        },
+        "first84": {
+          "resident_virtual_bytes": 3809280,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        },
+        "repeat84": {
+          "resident_virtual_bytes": 3809280,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        },
+        "clear_candidate_cache": {
+          "resident_virtual_bytes": 3809280,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        },
+        "replay84": {
+          "resident_virtual_bytes": 3809280,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "path": "V:\\TurkTokenizer\\Deneyler\\P81-20260916\\data\\codec\\surfaces.bin",
+      "checkpoints": {
+        "ready": {
+          "resident_virtual_bytes": 4096,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        },
+        "init": {
+          "resident_virtual_bytes": 8192,
+          "view_counts": [
+            2,
+            2,
+            2
+          ]
+        },
+        "first84": {
+          "resident_virtual_bytes": 2785280,
+          "view_counts": [
+            2,
+            2,
+            2
+          ]
+        },
+        "repeat84": {
+          "resident_virtual_bytes": 2785280,
+          "view_counts": [
+            2,
+            2,
+            2
+          ]
+        },
+        "clear_candidate_cache": {
+          "resident_virtual_bytes": 2785280,
+          "view_counts": [
+            2,
+            2,
+            2
+          ]
+        },
+        "replay84": {
+          "resident_virtual_bytes": 2785280,
+          "view_counts": [
+            2,
+            2,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "path": "V:\\TurkTokenizer\\Deneyler\\P81-20260916\\data\\lex\\lex_seed_index.bin",
+      "checkpoints": {
+        "ready": {
+          "resident_virtual_bytes": 0,
+          "view_counts": [
+            0,
+            0,
+            0
+          ]
+        },
+        "init": {
+          "resident_virtual_bytes": 4096,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        },
+        "first84": {
+          "resident_virtual_bytes": 2433024,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        },
+        "repeat84": {
+          "resident_virtual_bytes": 2433024,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        },
+        "clear_candidate_cache": {
+          "resident_virtual_bytes": 2433024,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        },
+        "replay84": {
+          "resident_virtual_bytes": 2433024,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "path": "V:\\TurkTokenizer\\Deneyler\\P81-20260916\\data\\lex\\lex_by_stem.bin",
+      "checkpoints": {
+        "ready": {
+          "resident_virtual_bytes": 0,
+          "view_counts": [
+            0,
+            0,
+            0
+          ]
+        },
+        "init": {
+          "resident_virtual_bytes": 4096,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        },
+        "first84": {
+          "resident_virtual_bytes": 2150400,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        },
+        "repeat84": {
+          "resident_virtual_bytes": 2150400,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        },
+        "clear_candidate_cache": {
+          "resident_virtual_bytes": 2150400,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        },
+        "replay84": {
+          "resident_virtual_bytes": 2150400,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "path": "V:\\TurkTokenizer\\Deneyler\\P81-20260916\\data\\surface\\compound-ids.bin",
+      "checkpoints": {
+        "ready": {
+          "resident_virtual_bytes": 0,
+          "view_counts": [
+            0,
+            0,
+            0
+          ]
+        },
+        "init": {
+          "resident_virtual_bytes": 4096,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        },
+        "first84": {
+          "resident_virtual_bytes": 53248,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        },
+        "repeat84": {
+          "resident_virtual_bytes": 53248,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        },
+        "clear_candidate_cache": {
+          "resident_virtual_bytes": 53248,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        },
+        "replay84": {
+          "resident_virtual_bytes": 53248,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "path": "V:\\TurkTokenizer\\Deneyler\\P81-20260916\\data\\surface\\surface-licenses.bin",
+      "checkpoints": {
+        "ready": {
+          "resident_virtual_bytes": 0,
+          "view_counts": [
+            0,
+            0,
+            0
+          ]
+        },
+        "init": {
+          "resident_virtual_bytes": 4096,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        },
+        "first84": {
+          "resident_virtual_bytes": 8192,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        },
+        "repeat84": {
+          "resident_virtual_bytes": 8192,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        },
+        "clear_candidate_cache": {
+          "resident_virtual_bytes": 8192,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        },
+        "replay84": {
+          "resident_virtual_bytes": 8192,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "path": "V:\\TurkTokenizer\\Deneyler\\P81-20260916\\data\\lex\\bound_seeds.bin",
+      "checkpoints": {
+        "ready": {
+          "resident_virtual_bytes": 0,
+          "view_counts": [
+            0,
+            0,
+            0
+          ]
+        },
+        "init": {
+          "resident_virtual_bytes": 4096,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        },
+        "first84": {
+          "resident_virtual_bytes": 4096,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        },
+        "repeat84": {
+          "resident_virtual_bytes": 4096,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        },
+        "clear_candidate_cache": {
+          "resident_virtual_bytes": 4096,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        },
+        "replay84": {
+          "resident_virtual_bytes": 4096,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "path": "V:\\TurkTokenizer\\Deneyler\\P81-20260916\\data\\lex\\lex_entries.bin",
+      "checkpoints": {
+        "ready": {
+          "resident_virtual_bytes": 0,
+          "view_counts": [
+            0,
+            0,
+            0
+          ]
+        },
+        "init": {
+          "resident_virtual_bytes": 4096,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        },
+        "first84": {
+          "resident_virtual_bytes": 4096,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        },
+        "repeat84": {
+          "resident_virtual_bytes": 4096,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        },
+        "clear_candidate_cache": {
+          "resident_virtual_bytes": 4096,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        },
+        "replay84": {
+          "resident_virtual_bytes": 4096,
+          "view_counts": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    }
+  ],
+  "cache_clear_transitions": [
+    {
+      "run": 0,
+      "before_cache": {
+        "entries": 604,
+        "hits": 5483,
+        "misses": 11369,
+        "payload_bytes": 4137293,
+        "payload_limit": 4194304,
+        "prepared_entries": 604,
+        "prepared_hits": 5483,
+        "prepared_misses": 11369,
+        "prepared_payload_bytes": 1798119,
+        "serialized_bytes": 2300345
+      },
+      "after_cache": {
+        "entries": 0,
+        "hits": 5483,
+        "misses": 11369,
+        "payload_bytes": 0,
+        "payload_limit": 4194304,
+        "prepared_entries": 0,
+        "prepared_hits": 5483,
+        "prepared_misses": 11369,
+        "prepared_payload_bytes": 0,
+        "serialized_bytes": 0
+      },
+      "delta_bytes": {
+        "working_set": -7741440.0,
+        "private_commit": -8196096.0,
+        "private_working_set": -7741440.0,
+        "scanned_resident": -7741440,
+        "shared0_resident": -7741440,
+        "private_region_resident": -7741440,
+        "mapped_region_resident": 0,
+        "image_region_resident": 0,
+        "mapped_model_resident": 0,
+        "unresolved_mapped_resident": 0
+      }
+    },
+    {
+      "run": 1,
+      "before_cache": {
+        "entries": 604,
+        "hits": 5483,
+        "misses": 11369,
+        "payload_bytes": 4137293,
+        "payload_limit": 4194304,
+        "prepared_entries": 604,
+        "prepared_hits": 5483,
+        "prepared_misses": 11369,
+        "prepared_payload_bytes": 1798119,
+        "serialized_bytes": 2300345
+      },
+      "after_cache": {
+        "entries": 0,
+        "hits": 5483,
+        "misses": 11369,
+        "payload_bytes": 0,
+        "payload_limit": 4194304,
+        "prepared_entries": 0,
+        "prepared_hits": 5483,
+        "prepared_misses": 11369,
+        "prepared_payload_bytes": 0,
+        "serialized_bytes": 0
+      },
+      "delta_bytes": {
+        "working_set": -7794688.0,
+        "private_commit": -7995392.0,
+        "private_working_set": -7794688.0,
+        "scanned_resident": -7794688,
+        "shared0_resident": -7794688,
+        "private_region_resident": -7794688,
+        "mapped_region_resident": 0,
+        "image_region_resident": 0,
+        "mapped_model_resident": 0,
+        "unresolved_mapped_resident": 0
+      }
+    },
+    {
+      "run": 2,
+      "before_cache": {
+        "entries": 604,
+        "hits": 5483,
+        "misses": 11369,
+        "payload_bytes": 4137293,
+        "payload_limit": 4194304,
+        "prepared_entries": 604,
+        "prepared_hits": 5483,
+        "prepared_misses": 11369,
+        "prepared_payload_bytes": 1798119,
+        "serialized_bytes": 2300345
+      },
+      "after_cache": {
+        "entries": 0,
+        "hits": 5483,
+        "misses": 11369,
+        "payload_bytes": 0,
+        "payload_limit": 4194304,
+        "prepared_entries": 0,
+        "prepared_hits": 5483,
+        "prepared_misses": 11369,
+        "prepared_payload_bytes": 0,
+        "serialized_bytes": 0
+      },
+      "delta_bytes": {
+        "working_set": -9871360.0,
+        "private_commit": -10301440.0,
+        "private_working_set": -9871360.0,
+        "scanned_resident": -9871360,
+        "shared0_resident": -9871360,
+        "private_region_resident": -9871360,
+        "mapped_region_resident": 0,
+        "image_region_resident": 0,
+        "mapped_model_resident": 0,
+        "unresolved_mapped_resident": 0
+      }
+    }
+  ],
+  "diagnostic_rpc_seconds": {
+    "first84": 7.106892199954018,
+    "repeat84": 6.573320900090039,
+    "replay84": 6.615188600029796
+  },
+  "native_binary": "V:\\TurkTokenizer\\Deneyler\\P108-20260923\\bin\\fast.exe",
+  "native_binary_sha256": "6d359443061fc5bb9d2c719bb67285f42197ebd9e8881e96f6b496c3f363f704",
+  "limitations": [
+    "Virtual resident ranges are not unique physical RAM; multiple views may share physical pages.",
+    "Region MEM_PRIVATE is not identical to Shared=0 private resident pages; both dimensions reported.",
+    "Observer is external; scans are sequential, not an atomic snapshot, and may perturb scheduling.",
+    "Working set under these host/cache conditions is not a cold machine benchmark; no OS cache flush or trimming.",
+    "No allocator live-object attribution or causal mapped-file elimination intervention.",
+    "Python drives the separate Rust process but is excluded from the Rust PID counters; this is not the total application footprint.",
+    "No BPE arm or accuracy task in this diagnostic; no speed, independent quality or BPE superiority claim."
+  ],
+  "public_default_changed": false,
+  "all_f32_arithmetic_unchanged": true,
+  "closed_test_used": false,
+  "bpe_overall_superiority_demonstrated": false,
+  "new_independent_accuracy_claim": false,
+  "continuation_mode": "manual_single_experiment",
+  "next_action": "Review diagnostic with Muhalif and user. Keep automatic continuation disabled; no P111 without user direction."
+}

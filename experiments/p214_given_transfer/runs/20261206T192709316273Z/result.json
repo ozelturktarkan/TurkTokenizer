@@ -1,0 +1,331 @@
+{
+  "totals": {
+    "P213": {
+      "NOUN": 208,
+      "NOUN/abstain": 206,
+      "PROPN": 105,
+      "PROPN/abstain": 92,
+      "PROPN/PROPN": 13,
+      "single_correct": 13,
+      "one_physical_proper_correct": 12,
+      "NOUN/conflict": 1,
+      "multiple": 1,
+      "multiple_with_reference": 1,
+      "NOUN/NOUN": 1
+    },
+    "window_transfer": {
+      "NOUN": 208,
+      "NOUN/abstain": 206,
+      "PROPN": 105,
+      "PROPN/abstain": 90,
+      "PROPN/PROPN": 15,
+      "single_correct": 13,
+      "one_physical_proper_correct": 12,
+      "multiple": 3,
+      "multiple_with_reference": 3,
+      "NOUN/conflict": 1,
+      "NOUN/NOUN": 1
+    },
+    "P214": {
+      "NOUN": 208,
+      "NOUN/abstain": 206,
+      "PROPN": 105,
+      "PROPN/abstain": 91,
+      "PROPN/PROPN": 14,
+      "single_correct": 14,
+      "one_physical_proper_correct": 13,
+      "NOUN/conflict": 1,
+      "multiple": 1,
+      "multiple_with_reference": 1,
+      "NOUN/NOUN": 1
+    }
+  },
+  "counts": {
+    "rows": 313,
+    "using_transfer": 3,
+    "previous_physical_preserved": 12,
+    "active": 15,
+    "active_preserved": 15,
+    "common_preserved": 208,
+    "false_proper": 0,
+    "wrong_change": 0,
+    "gains": 1,
+    "other_preserved": 312,
+    "positive": 1,
+    "negative": 1,
+    "role_controls_preserved": 4
+  },
+  "focus": [
+    {
+      "name": "Şenol Güneş’in çalıştırdığı Trabzonspor",
+      "document": "3.65",
+      "sentence": "3.65.3",
+      "token": 13,
+      "word": "güneşin",
+      "text": "Önce F.Bahçe'nin 1 - 0 yenilgiden , 2 - 1 kazandığı , Şenol Güneş'in çalıştırdığı Trabzonspor maçına gidelim .",
+      "start": 60,
+      "end": 68,
+      "reference": "[\"güneş\",\"PROPN\",[[\"CASE_GEN\",\"-\"]],\"PROPN\"]",
+      "previous": [
+        "abstain",
+        []
+      ],
+      "window": [
+        "PROPN",
+        [
+          "[\"güneş\",\"PROPN\",[[\"CASE_GEN\",\"-\"]],\"PROPN\"]",
+          "[\"güneş\",\"PROPN\",[[\"POSS_2_SING\",\"-\"]],\"PROPN\"]"
+        ]
+      ],
+      "current": [
+        "PROPN",
+        [
+          "[\"güneş\",\"PROPN\",[[\"CASE_GEN\",\"-\"]],\"PROPN\"]"
+        ]
+      ],
+      "evidence": {
+        "first": "şenol",
+        "link": "genitive_relative",
+        "verb": "çalıştırdığı",
+        "nearby": "çalıştırdığı",
+        "reason": "ad, eylem ve tek fiziksel yol uyumlu",
+        "witnesses": [
+          {
+            "first": "şenol",
+            "surname": "peker",
+            "role": "hakim",
+            "line": 496306,
+            "phrase": "hákimi Şenol Peker'in",
+            "document": "3.322",
+            "sentence": "3.322.20"
+          },
+          {
+            "first": "şenol",
+            "surname": "peker",
+            "role": "hakim",
+            "line": 496580,
+            "phrase": "hákimi Şenol Peker'in",
+            "document": "3.322",
+            "sentence": "3.322.33"
+          }
+        ]
+      },
+      "proper_ids": {
+        "[\"güneş\",\"PROPN\",[[\"CASE_GEN\",\"-\"]],\"PROPN\"]": [
+          [
+            98996,
+            223534
+          ]
+        ]
+      },
+      "physical_correct": true
+    },
+    {
+      "name": "Şenol Güneş’in hatalarıyla oynadık",
+      "document": "3.65",
+      "sentence": "3.65.11",
+      "token": 8,
+      "word": "güneşin",
+      "text": "Aynı filmi Kosta Rika karşılaşmasında , yine Şenol Güneş'in hatalarıyla oynadık .",
+      "start": 51,
+      "end": 59,
+      "reference": "[\"güneş\",\"PROPN\",[[\"CASE_GEN\",\"-\"]],\"PROPN\"]",
+      "previous": [
+        "abstain",
+        []
+      ],
+      "window": [
+        "PROPN",
+        [
+          "[\"güneş\",\"PROPN\",[[\"CASE_GEN\",\"-\"]],\"PROPN\"]",
+          "[\"güneş\",\"PROPN\",[[\"POSS_2_SING\",\"-\"]],\"PROPN\"]"
+        ]
+      ],
+      "current": [
+        "abstain",
+        []
+      ],
+      "evidence": {
+        "first": "şenol",
+        "link": null,
+        "verb": null,
+        "nearby": "oynadık",
+        "reason": "yerel özne bağı yok",
+        "witnesses": [
+          {
+            "first": "şenol",
+            "surname": "peker",
+            "role": "hakim",
+            "line": 496306,
+            "phrase": "hákimi Şenol Peker'in",
+            "document": "3.322",
+            "sentence": "3.322.20"
+          },
+          {
+            "first": "şenol",
+            "surname": "peker",
+            "role": "hakim",
+            "line": 496580,
+            "phrase": "hákimi Şenol Peker'in",
+            "document": "3.322",
+            "sentence": "3.322.33"
+          }
+        ]
+      },
+      "proper_ids": {},
+      "physical_correct": false
+    },
+    {
+      "name": "Güneş’in Aslan burcuna geçmesiyle",
+      "document": "3.105",
+      "sentence": "3.105.4",
+      "token": 0,
+      "word": "güneşin",
+      "text": "Güneş'in Aslan burcuna geçmesiyle birlikte Aslanlar'ın dönemi başlamış oluyor .",
+      "start": 0,
+      "end": 8,
+      "reference": "[\"güneş\",\"PROPN\",[[\"CASE_GEN\",\"-\"]],\"PROPN\"]",
+      "previous": [
+        "abstain",
+        []
+      ],
+      "window": [
+        "abstain",
+        []
+      ],
+      "current": [
+        "abstain",
+        []
+      ],
+      "evidence": {
+        "first": null,
+        "link": null,
+        "verb": null,
+        "nearby": null,
+        "reason": "kapsam dışında",
+        "witnesses": []
+      },
+      "proper_ids": {},
+      "physical_correct": false
+    },
+    {
+      "name": "Yılmaz Güney’e bir film çektim",
+      "document": "3.138",
+      "sentence": "3.138.97",
+      "token": 5,
+      "word": "güneye",
+      "text": "Yılmaz Güney'in saygısızlığı - Yılmaz Güney'e bir film çektim , bir daha asla olmadı .",
+      "start": 38,
+      "end": 45,
+      "reference": "[\"güney\",\"PROPN\",[[\"CASE_DAT\",\"-\"]],\"PROPN\"]",
+      "previous": [
+        "abstain",
+        []
+      ],
+      "window": [
+        "abstain",
+        []
+      ],
+      "current": [
+        "abstain",
+        []
+      ],
+      "evidence": {
+        "first": "yılmaz",
+        "link": null,
+        "verb": null,
+        "nearby": "çektim",
+        "reason": "ön ad veya ad çifti tanığı yok",
+        "witnesses": []
+      },
+      "proper_ids": {},
+      "physical_correct": false
+    },
+    {
+      "name": "Gülden Kale’yi … ayrı tuttu",
+      "document": "3.140",
+      "sentence": "3.140.7",
+      "token": 18,
+      "word": "kaleyi",
+      "text": "[Kaynak metin yerel arşivde]",
+      "start": 110,
+      "end": 117,
+      "reference": "[\"kale\",\"PROPN\",[[\"CASE_ACC\",\"-\"]],\"PROPN\"]",
+      "previous": [
+        "abstain",
+        []
+      ],
+      "window": [
+        "abstain",
+        []
+      ],
+      "current": [
+        "abstain",
+        []
+      ],
+      "evidence": {
+        "first": "gülden",
+        "link": null,
+        "verb": null,
+        "nearby": null,
+        "reason": "ön ad veya ad çifti tanığı yok",
+        "witnesses": []
+      },
+      "proper_ids": {},
+      "physical_correct": false
+    }
+  ],
+  "changes": [
+    {
+      "sentence": "3.65.3",
+      "token": 13,
+      "correct": true,
+      "keys": [
+        "[\"güneş\",\"PROPN\",[[\"CASE_GEN\",\"-\"]],\"PROPN\"]"
+      ],
+      "ids": {
+        "[\"güneş\",\"PROPN\",[[\"CASE_GEN\",\"-\"]],\"PROPN\"]": [
+          [
+            98996,
+            223534
+          ]
+        ]
+      }
+    }
+  ],
+  "witness": {
+    "mentions": [
+      {
+        "first": "şenol",
+        "surname": "peker",
+        "role": "hakim",
+        "line": 496306,
+        "phrase": "hákimi Şenol Peker'in",
+        "document": "3.322",
+        "sentence": "3.322.20"
+      },
+      {
+        "first": "şenol",
+        "surname": "peker",
+        "role": "hakim",
+        "line": 496580,
+        "phrase": "hákimi Şenol Peker'in",
+        "document": "3.322",
+        "sentence": "3.322.33"
+      }
+    ],
+    "documents": [
+      "3.322"
+    ],
+    "shared_sentences": 0,
+    "rejected": {}
+  },
+  "controls_passed": true,
+  "success": true,
+  "p213_run": "20261206T184551115588Z",
+  "baseline": {
+    "a1": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+    "a3": "P181C:P21:66f32acc629b41b43dbc90b20c92fa09c587fcff06f368c90c9bbebe6173112b:90af1a6da18ec6e570263106f5c5e0d17b7d6bbbd2474511266991d1c76f71c6:294cac0e56c43242fbd0f9faf446f0a87a74d5300ac05a12d2fe540cd6649e81:0fbc653fe42f2689968f9694a69ed149caca489f18bd375d2351c61f749b9ae8:ce380cab054137985c3ec75ba67c2cf0d253d1c162379ee057ce1c12ec7d79b8:540ec3b4348f9fceaeb3e1f7f738ac2974da6d9527da5f017edefa4b77427f41:isaret",
+    "gate": "P185:68e221038b5d1375b4b2670d79c2df849fe80a632a2a53e0f7685546869f76ea:P184:09fcd83d85a181643c27c6c306255d66dd1e88560d93d842b28789e6a20490ee"
+  }
+}

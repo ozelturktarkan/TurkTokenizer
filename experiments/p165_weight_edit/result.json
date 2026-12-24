@@ -1,0 +1,144 @@
+{
+  "state": "COMPLETE",
+  "arms": {
+    "best_epoch4": {
+      "validation": {
+        "loss": 0.3308527389506124,
+        "correct": 428,
+        "units": 477,
+        "mode": "eval_no_grad_same_unregularized_CE"
+      },
+      "counts": {
+        "units": 23119,
+        "p21_selected_correct": 21073,
+        "p21_accepted_correct": 19295,
+        "p21_accepted_mismatch": 174,
+        "p21_accepted_unknown": 3,
+        "p21_accepted": 19472,
+        "p162_selected_correct": 19484,
+        "p162_accepted_correct": 17108,
+        "p162_accepted_mismatch": 178,
+        "p162_accepted_unknown": 3,
+        "p162_accepted": 17289,
+        "known_unreachable_reference": 1203,
+        "unknown_reference": 279,
+        "incomplete_search": 0,
+        "boundary_blocked": 199,
+        "reachable_known": 21637,
+        "selection_gains": 84,
+        "selection_losses": 1673,
+        "lost_old_correct_accepts": 2319,
+        "gained_correct_accepts": 132,
+        "lost_correct_accepts_with_unchanged_A3_scores": 158,
+        "removed_wrong_accepts": 66,
+        "added_wrong_accepts": 70,
+        "lost_correct_accept_wrong_new_path": 1423,
+        "lost_correct_accept_correct_but_rejected": 896
+      },
+      "calib_scope": {
+        "units": 27336,
+        "in_scope": 17221,
+        "unchanged_outside_scope": 10115,
+        "score_changed": 17221,
+        "path_changed": 2141
+      },
+      "dev_scope": {
+        "units": 23119,
+        "in_scope": 14778,
+        "unchanged_outside_scope": 8341,
+        "score_changed": 14778,
+        "path_changed": 1886
+      },
+      "threshold": 0.9043965455265017,
+      "a3_model_id": "P162:5c40f30e45fd5423947346168303f9fb95e88c48a060ced20cec9603a9c6c5dd",
+      "a2_model_id": "P162:44e40f2e76e4bb9c1c6b7c0ace9c1789a4cf34fa862f99a3e30b7a67d2adc0b0"
+    },
+    "edited_epoch4": {
+      "validation": {
+        "loss": 0.3302433648355602,
+        "correct": 429,
+        "units": 477,
+        "mode": "eval_no_grad_same_unregularized_CE"
+      },
+      "counts": {
+        "units": 23119,
+        "p21_selected_correct": 21073,
+        "p21_accepted_correct": 19295,
+        "p21_accepted_mismatch": 174,
+        "p21_accepted_unknown": 3,
+        "p21_accepted": 19472,
+        "p162_selected_correct": 19474,
+        "p162_accepted_correct": 17108,
+        "p162_accepted_mismatch": 179,
+        "p162_accepted_unknown": 3,
+        "p162_accepted": 17290,
+        "known_unreachable_reference": 1203,
+        "unknown_reference": 279,
+        "incomplete_search": 0,
+        "boundary_blocked": 199,
+        "reachable_known": 21637,
+        "selection_gains": 83,
+        "selection_losses": 1682,
+        "lost_old_correct_accepts": 2317,
+        "gained_correct_accepts": 130,
+        "lost_correct_accepts_with_unchanged_A3_scores": 156,
+        "removed_wrong_accepts": 66,
+        "added_wrong_accepts": 71,
+        "lost_correct_accept_wrong_new_path": 1429,
+        "lost_correct_accept_correct_but_rejected": 888
+      },
+      "calib_scope": {
+        "units": 27336,
+        "in_scope": 17221,
+        "unchanged_outside_scope": 10115,
+        "score_changed": 17221,
+        "path_changed": 2136
+      },
+      "dev_scope": {
+        "units": 23119,
+        "in_scope": 14778,
+        "unchanged_outside_scope": 8341,
+        "score_changed": 14778,
+        "path_changed": 1895
+      },
+      "threshold": 0.9041698399370596,
+      "a3_model_id": "P162:66db72d528a3de50c808c93d8d3fa58f8ec5bbe34dc74aca187f042149bc8dae",
+      "a2_model_id": "P162:511db2136560607fb19241b9ded1ff4d8c4a4be8e06ce172a27d358de5e43288"
+    }
+  },
+  "edited_minus_best_epoch4": {
+    "selected_correct": -10,
+    "accepted_correct": 0,
+    "accepted_mismatch": 1,
+    "accepted_unknown": 0,
+    "accepted": 1
+  },
+  "validation_by_unknown_context": {
+    "False": {
+      "units": 222,
+      "before_correct": 194,
+      "after_correct": 194,
+      "gains": 0,
+      "losses": 0
+    },
+    "True": {
+      "units": 255,
+      "before_correct": 234,
+      "after_correct": 235,
+      "gains": 1,
+      "losses": 0
+    }
+  },
+  "known_context_score_changes": 0,
+  "known_context_max_absolute_score_delta": 0.000152587890625,
+  "a3_training_steps": 0,
+  "A2_fitted_separately_for_both_arms": true,
+  "production_changed": false,
+  "sealed_test_read": false,
+  "scope": "REUSED_DEVELOPMENT_SOURCE_AGREEMENT_NOT_INDEPENDENT_TEST",
+  "cuda_peak_allocated_mib": 36.83984375,
+  "cuda_peak_reserved_mib": 110.0,
+  "next_action": "REVIEW_RESULTS_NO_AUTOMATIC_PROMOTION",
+  "run": "C:/TurkTokenizer\\experiments\\p165_weight_edit\\runs\\20261127T183205843593Z",
+  "elapsed_seconds": 485.64000000001397
+}

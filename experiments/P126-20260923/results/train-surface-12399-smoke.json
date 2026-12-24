@@ -1,0 +1,70 @@
+{
+  "status": "PASS",
+  "arm": "surface",
+  "seed": 12399,
+  "smoke": true,
+  "initial_state_sha256": "03dde2237fed246a9a6217d005f9661715ac436e462c6f552e6813158360f904",
+  "final_state_sha256": "c4f9dfe00c38ab62dc04a3955ef42ba77c2a3196521cea8a04300756fe0f0020",
+  "frozen_base_before_sha256": "dfae7ecf8a086b243bbbe42b3fccd0a9f2d449556b75410405d968cdf11aa2e9",
+  "frozen_base_after_sha256": "dfae7ecf8a086b243bbbe42b3fccd0a9f2d449556b75410405d968cdf11aa2e9",
+  "order_sha256": "f7b55c1e0d53fac9e1d899b698492a0e22ba97af7a3ee16556e35ce6592b33aa",
+  "auxiliary_labels_sha256": "b9365769c595a75748d8ddd9aef7dc33620992106c7a99d6125d2bd875cb2e7e",
+  "parameters": {
+    "frozen_base": 596049920,
+    "lora": 1146880,
+    "auxiliary": 89175,
+    "trainable": 1236055,
+    "total": 597285975
+  },
+  "steps": 4,
+  "total_target_tokens": 21296,
+  "auxiliary_computed_labels": 431607,
+  "auxiliary_supervised_labels": 431607,
+  "training_seconds": 7.7200814000098035,
+  "tokens_per_second": 2758.520136843759,
+  "peak_cuda_allocated_bytes": 2471619072,
+  "peak_cuda_reserved_bytes": 2606759936,
+  "history": [
+    {
+      "step": 1,
+      "ce_sum": 12943.30078125,
+      "target_tokens": 4644,
+      "aux_sum": 109145.640625,
+      "aux_labels": 79518,
+      "grad_norm": 7.317016124725342,
+      "lr": 0.0001
+    },
+    {
+      "step": 2,
+      "ce_sum": 16255.2236328125,
+      "target_tokens": 6277,
+      "aux_sum": 170530.390625,
+      "aux_labels": 129717,
+      "grad_norm": 7.1114821434021,
+      "lr": 7.75e-05
+    },
+    {
+      "step": 3,
+      "ce_sum": 12475.4609375,
+      "target_tokens": 4616,
+      "aux_sum": 126940.34375,
+      "aux_labels": 102486,
+      "grad_norm": 6.765515327453613,
+      "lr": 3.250000000000001e-05
+    },
+    {
+      "step": 4,
+      "ce_sum": 15915.416015625,
+      "target_tokens": 5759,
+      "aux_sum": 147536.125,
+      "aux_labels": 119886,
+      "grad_norm": 6.802739143371582,
+      "lr": 1e-05
+    }
+  ],
+  "checkpoint": null,
+  "checkpoint_sha256": null,
+  "eval_seen_during_training": false,
+  "teacher_used_as_input": false,
+  "precision": "BF16 base and arithmetic; FP32 LoRA/head/optimizer; CE and BCE reduction FP32; TF32 disabled"
+}

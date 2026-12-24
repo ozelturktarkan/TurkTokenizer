@@ -1,0 +1,212 @@
+[
+  {
+    "id": "D93",
+    "title": "İki nesne, iki ayrı inceleme",
+    "layer": "Lemma ve durum",
+    "phases": [
+      292,
+      293
+    ],
+    "positions": [
+      "ess_316@71",
+      "ess_316@86",
+      "ess_316@100",
+      "ess_316@63"
+    ],
+    "question": "“Becerme zorunluluğunu, sorumluluğunu duymaktan” kaydında hangi alanlar kuşkulu?",
+    "observation": "BOUN’da “zorunluluğunu” üçüncü tekil iyelikli, belirtmeli ve duymaktan sözcüğüne obj ile bağlı. Lemma “zorunlulık” yazılmış. “Sorumluluğunu” ilk ada conj ile bağlı, iyelikli ve Case=Nom işaretli.",
+    "limit": "İlk sözcükte lemma için “zorunluluk”, ikincide durum için Case=Acc inceleme önerisi. İkinci sözcüğün conj bağı korunabilir. Özgün satırlar ve D92 adresleri korundu.",
+    "transfer": "Yüzey, lemma, iyelik, durum ve bağımlılık bağını ayrı alanlarda denetle. Tek bir tutarsızlık için bütün çözümlemeyi değiştirme."
+  },
+  {
+    "id": "D94",
+    "title": "Zorunlu ve zorunluluk lemmaları",
+    "layer": "Dış TRAIN",
+    "phases": [
+      292,
+      293
+    ],
+    "positions": [
+      "ins_991@17",
+      "bio_384@14",
+      "bio_880@15",
+      "news_1529@21",
+      "ess_1383@112",
+      "pop_158@122",
+      "news_968@15",
+      "news_299@47",
+      "ess_579@9",
+      "news_158@104",
+      "ins_1186@21",
+      "ess_316@71",
+      "ins_1079@13",
+      "00032161_174@34",
+      "20200000_27@40"
+    ],
+    "question": "“Zorunlulık” yazımının kendi kaynağında karşılaştırması var mı?",
+    "observation": "BOUN’da dört adın tümü DerivedFrom=zorunlu taşıyor. Üçünde lemma zorunluluk, birinde zorunlulık. IMST’de “zorunluluktandı” yüzeyinin ilk parçası da zorunluluk adına bağlanıyor.",
+    "limit": "BOUN’daki dokuz sıfatın yedisinde DerivedFrom=zorun var. P21’in temel sözlüğünde “zorunlu” bir sıfat girdisi, “zorun” ayrı madde olarak bulunmadı. Dış türetim alanından kendiliğinden yeni kök çıkarılmadı.",
+    "transfer": "Aynı lemma ailesini karşılaştırırken ham yazımı koru. Çok parçalı kaynak satırında ana yüzeyi bir kez say. Türetim notunu kanonik yol yerine kullanma."
+  },
+  {
+    "id": "D95",
+    "title": "Hazır ad ve türetilmiş ad",
+    "layer": "Aday erişimi",
+    "phases": [
+      15,
+      21,
+      293
+    ],
+    "positions": [
+      "1.15.597/4",
+      "2.1.3383/24",
+      "2.1.6459/21",
+      "3.22.17/3",
+      "3.75.13/20",
+      "3.234.4/14",
+      "3.300.34/15",
+      "3.185.31/9"
+    ],
+    "question": "“Zorunluluk” için hazır kök ile sıfattan türetme birlikte bulunuyor mu?",
+    "observation": "Yedi TRAIN adının tamamında zorunlu/ADJ + A_NESS ve zorunluluk/NOUN başlangıçları aynı son çekimle P21 üstverisinde yer alıyor. Kaynak yedisinde de türetimi seçmiş. CALIB’de “bir zorunluluk haline” için A3 iki adaydan türetilmiş yolu seçmiş.",
+    "limit": "Yedi TRAIN kaydı kaynak ve aday karşılaştırması. Bunlara A3 seçimi atanmadı. Asıl BOUN örneği “zorunluluğunu” ana TRAIN, CALIB ve DEV’de yok.",
+    "transfer": "Sözlük gövdesi ile yapım yolunun aynı yüzeye ulaşmasını ve etiketin hangi yolu tercih ettiğini ayrı kaydet."
+  },
+  {
+    "id": "D96",
+    "title": "Eylem adı + zorunluluk",
+    "layer": "İyelik ve durum",
+    "phases": [
+      15,
+      21,
+      292,
+      293
+    ],
+    "positions": [
+      "1.15.597/4",
+      "2.1.3383/24",
+      "2.1.6459/21",
+      "3.22.17/3",
+      "3.234.4/14",
+      "3.300.34/15",
+      "1.15.597/3",
+      "2.1.3383/23",
+      "2.1.6459/20",
+      "3.22.17/2",
+      "3.234.4/13",
+      "3.300.34/14",
+      "ess_1383@101",
+      "ess_316@63",
+      "ess_316@71",
+      "ess_1383@112",
+      "3.65.39/2"
+    ],
+    "question": "“Girme zorunluluğunun” ve “aşmama zorunluluğu” örnekleri ne paylaşıyor?",
+    "observation": "İyelikli altı TRAIN adının hemen solunda Inf2 etiketli bir eylem adı var. “Zorunluluğu” üç kez, “zorunluluğunun” iki kez ve “zorunluluğuna” bir kez geçiyor. Tamlayan ve yönelme ekleri iyeliğin üstüne geliyor.",
+    "limit": "BOUN’da “becerme” ve “hesaplaşma” baş ada nmod:poss ile bağlı. P292’deki “bulma sorumluluğu” da benzer bir tamlama, fakat onda kaynak kökü P21’de eksik. Bu tanıkların sayısı evrensel kural kurmak için yeterli değil.",
+    "transfer": "Önce zorunluluğun hangi eyleme ait olduğunu ve tamlama bağını ara. Sonra baş adın cümle içindeki durumunu belirle. “Aşmama”da olumsuzluk ve adlaştırma iki ayrı işlem."
+  },
+  {
+    "id": "D97",
+    "title": "Zorunlu sıfatı ve yüklem",
+    "layer": "Sözcük türü",
+    "phases": [
+      15,
+      21,
+      55,
+      259,
+      293
+    ],
+    "positions": [
+      "2.1.784/0",
+      "2.1.862/11",
+      "2.1.1934/15",
+      "2.1.5671/8",
+      "2.1.6500/2",
+      "3.22.16/7",
+      "3.78.31/8",
+      "3.93.1/42",
+      "3.93.32/2",
+      "3.93.64/17",
+      "3.95.10/39",
+      "3.118.9/5",
+      "3.133.124/5",
+      "3.234.1/26",
+      "3.234.3/10",
+      "3.234.5/7",
+      "3.234.9/29",
+      "3.234.11/17",
+      "3.234.12/13",
+      "3.234.13/12",
+      "3.234.17/14",
+      "3.234.17/24",
+      "3.234.19/6",
+      "3.235.4/2",
+      "3.235.4/11",
+      "3.235.4/19",
+      "3.257.4/12",
+      "3.257.13/10",
+      "3.257.24/2",
+      "3.273.3/43",
+      "3.352.16/20",
+      "3.160.27/0",
+      "3.344.23/17",
+      "P55/68/u-232-239"
+    ],
+    "question": "“Zorunlu” her bağlamda ardından bir ad mı alıyor?",
+    "observation": "TRAIN’de 30 eksiz sıfat ve bir “zorunludur” var. “Zorunlu göç”, “zorunlu hale getirmek”, “zorunlu değildir” ve “bu zorunludur” farklı görevler gösteriyor. P259’daki beş iç kayıt tek adaylı ve yazılış iç eğitimde görülmüş.",
+    "limit": "Bu beş kayıt adaylar arasında tercih veya görülmemiş biçim başarısı ölçmüyor. İki CALIB sıfatı ve önceki P55 ajan taslağı ayrı tanıklar.",
+    "transfer": "Başlangıç türünü, ekli yüklemi ve sonraki sözcüklerle kurulan yüklem öbeğini ayır. Aday sayısını seçimle birlikte bildir."
+  },
+  {
+    "id": "D98",
+    "title": "Başlıkta ZORUNLU",
+    "layer": "A3 ve A2",
+    "phases": [
+      21,
+      147,
+      148,
+      185,
+      248,
+      249,
+      250,
+      251,
+      252,
+      253,
+      254,
+      255
+    ],
+    "positions": [
+      "3.13.9/1",
+      "3.13.9/20",
+      "2.1.784/0",
+      "3.160.27/0"
+    ],
+    "question": "Aynı cümlenin başlığında ve gövdesinde sıfat nasıl seçilmiş?",
+    "observation": "“AMERİKA ZORUNLU MARKA” başlığında sıfat yolu erişilebilir. P21 özel adı seçip kabul etmiş. Aynı cümlenin “zorunlu bir marka” bölümünde sıfatı seçip kabul etmiş. P148 incelemesi başlıktaki seçimi hata adayı olarak kaydediyor.",
+    "limit": "P148 karşılaştırmasında başlıkta özel ad kararı sürüyor. P250’deki P185, P248, P249 ve P251–P255 kayıtlarında da iki çıktı aynı ayrımı koruyor. Tek cümledeki iki konum ayrı belge sayılmadı.",
+    "transfer": "Büyük harf biçimini, sözcüğün adla kurduğu bağı, A3 seçimini ve kabulü ayrı izle. Başlık örneğini gelecekteki karşılaştırmaya sakla."
+  },
+  {
+    "id": "D99",
+    "title": "Zorundasın ve zorunludur",
+    "layer": "Aile sınırı",
+    "phases": [
+      15,
+      21,
+      259,
+      293
+    ],
+    "positions": [
+      "3.50.73/10",
+      "3.22.16/7",
+      "3.22.17/3",
+      "3.75.13/20",
+      "3.185.31/9"
+    ],
+    "question": "“Zorunda” ile başlayan biçimler neden ayrı sayıldı?",
+    "observation": "“Zorunludur” zorunlu sıfatına bildirme eki alıyor. “Uymak zorundasın” için kaynak zor/ADJ + ZERO_NOUN üzerinden iyelik ve bulunmaya gidiyor. P259 zor/NOUN başlangıcını seçmiş. Son çekim aynı.",
+    "limit": "Ana TRAIN’de zorunda ile başlayan 89 konum aile dışında kaldı. Yalnız “zorundasın” burada ayrıntılı karşılaştırıldı. Sözlükte bulunan “zorunluk” da “zorunluluk”tan ayrı bir madde.",
+    "transfer": "Ön ek eşleşmesini tarama için kullan. Aile sınırını kök, tür ve ek dizisiyle denetle. Sonraki incelemede adlaşma ile doğrudan ad başlangıcını karşılaştır."
+  }
+]

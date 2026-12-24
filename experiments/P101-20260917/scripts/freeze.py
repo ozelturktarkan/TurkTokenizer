@@ -1,0 +1,8 @@
+from common import *
+import datetime
+assert all(sha(p)==sha(P100/'src/engine'/p.name) for p in (BASE/'src/engine').glob('*.rs'))
+files={str(p.relative_to(BASE)).replace('\\','/'):sha(p) for folder in ['src','scripts','bin'] for p in sorted((BASE/folder).rglob('*')) if p.is_file()}
+for rel in ['effective-protocol.json','results/source-scope.json','results/previous-assessment.json']:files[rel]=sha(BASE/rel)
+paths=[P100/'release-receipt.json',P100/'bin/fast.exe',P94/'release-receipt.json',P82/'fixtures/corpus.json',P82/'fixtures/smoke.json',P84/'data/prepared.json.gz',DATA/'weights-f32.bin',ROOT/'releases/p21-stable/lock.json',ROOT/'releases/selected.json',ROOT/'P91-SCOPE-APPROVAL.md']
+write(BASE/'pre-validation-freeze.json',dict(created_utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),files_sha256=files,external_files_sha256={str(p):sha(p) for p in paths}))
+print('FROZEN',len(files),flush=True)

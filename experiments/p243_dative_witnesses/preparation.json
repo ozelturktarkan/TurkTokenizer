@@ -1,0 +1,34 @@
+{
+  "phase": "P243",
+  "baseline": "P185",
+  "frozen_scorer": "P242",
+  "frozen_gate_threshold": "P242",
+  "parent_run": "experiments/p242_dative_aorist/runs/20261212T021428755106Z",
+  "method": "One P241 regularized logit offset on three external TRAIN positives, one per document. P242 L2 and threshold fixed.",
+  "fit_titles": [
+    "Yakir Geron",
+    "Billy Elliot",
+    "Alberto Fujimori"
+  ],
+  "panel": {
+    "target": 4,
+    "income": 6,
+    "manner": 6,
+    "unlinked": 2
+  },
+  "inputs": {
+    "experiments/p177_document_train/prepare.py": "1a1ed3844eea34b80e697b67e49d9e34883650652d742b5af80238a2154c9e41",
+    "experiments/p177_document_train/sources.py": "eefd1cfa0d77fb4249e4a1df68caa9a9020b2d525708eacc3d822cc6d506b45f",
+    "experiments/p241_right_aorist/model.py": "3de06aae99282fbbe7f5f875bb8b346b60dc925107529e1d4a6a372305ceeca9",
+    "experiments/p241_right_aorist/pilot.py": "687fe646b97926c8b3f918354936ce409bbe4d5a80dfb293602ec801bb62ca0c",
+    "experiments/p242_dative_aorist/preparation.json": "e37ffe5082d1ec9fcdc33d92c5970f4587f812fa0d5bbff40b3a51abafac6421",
+    "experiments/p242_dative_aorist/runs/20261212T021428755106Z/receipt.json": "399d38e9d25259ea51aaf8a1cb5d2d1a435ca2bd333571316c43b1560eedfba8",
+    "experiments/p243_dative_witnesses/BASLAT.cmd": "3cb4b10fea89accc8341d839715793afb9423a29f566743f5f62553b3ca97ac1",
+    "experiments/p243_dative_witnesses/check.py": "f50776f9cd797452b088b47a4d46d150b3766c7ef919acbc01352f9b2aec8098",
+    "experiments/p243_dative_witnesses/material.py": "3d2567abe7ca489195c40fc550a464d34665fd9724df1d2debb1908899c37a0e",
+    "experiments/p243_dative_witnesses/pilot.py": "1f764d3a1f24155a399a4daf10e4f8f91e3c74e261af397c5d5fc33c1df907b2",
+    "experiments/p243_dative_witnesses/report.py": "d876560c775a70aeee8d4292e6681a42ef875c90a730155b69dd0bc81e762bbd",
+    "experiments/p243_dative_witnesses/run.py": "e6c0de47cc34456483265d6fe7786a4b4212bae885d31d550d49c966407cba73",
+    "research/p242-gelir-gelmez-dis-train-taniklari.json": "70dff6bf6627679f4326f929bbfdcc4c829dfc69dabff7c50032fe923878ab08"
+  }
+}

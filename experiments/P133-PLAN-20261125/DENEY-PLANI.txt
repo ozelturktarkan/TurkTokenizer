@@ -1,0 +1,192 @@
+P133 — ALAN GÖSTERİMİ VE RAKİP OLAY KONTROLÜ
+25 Kasım 2026 · PLAN_ONLY
+
+Kullanıcı isteği: Alanı açık gösterme ve rakip olayları kaldırma etkilerini ayrı ölçen küçük bir pilot.
+Mevcut P131 N modeli esas alınacak; P21 değişmeyecek. Bu görev yalnız plan hazırlığıdır.
+Pilot çalışma paketi/verisi, native çalıştırma, model çıkarımı ve eğitim başlatılmadı.
+Beş mevcut kaynak örneğinin sunumları yalnız tasarım ve CPU tokenizer kontrolü içindir; yeni model çıktısı değildir.
+
+AMAÇ VE ÖNCEKİ BULGU
+P132'deki 33 T hatasının tamamında dış soru rolü, olay ve kaynak alanı doğruydu.
+29 yanlış cevap başka olay kişisiyle eşleşti; 4 yanlış Belirtilmedi vardı.
+T'nin model içinde doğru alanı seçtiği gözlenmiş değildir: T rol+C numarası ve tam tabloyu görüyor.
+Bu pilot, kaynak alanını açık göstermenin ve rakip olayları kaldırmanın operasyonel etkilerini ayırır.
+İç dikkat nedeni veya saf anlamsal nedensellik iddiası değildir.
+
+1. TEK MODEL, DÖRT FAKTÖR KOŞULU
+Bütün koşullarda aynı Qwen3-0.6B-Base + P131 N LoRA ağırlıkları.
+Koşul adları farklı modeller değil, aynı modele verilen farklı görünümlerdir.
+
+                      Alan ayrıca gösterilmez       Alan ayrıca gösterilir
+Tam bağlam/tablo       T — mevcut P132 T             F — T + alan kanıtı
+Yalnız seçilen olay    S — tek olay görünümü          SF — S + alan kanıtı
+
+T: Mevcut P132 T girdisi byte/token düzeyinde korunur.
+F: T'ye, soru satırından hemen önce tek alan kanıtı satırı eklenir.
+S: Tam bağlamdan hesaplanmış tekil olayın orijinal ham cümlesi ve kanıt satırı gösterilir.
+   Diğer iki olay hem ham bağlamdan hem kanıt tablosundan çıkarılır.
+   Soru, seçenekler, seçenek sırası, eski temel yönerge ve rol/olay izi korunur.
+SF: S'ye F'dekiyle birebir aynı alan kanıtı satırı eklenir.
+
+Ek N referansı: Mevcut P132 N görünümü bütün 288 soruda aynı koşuda yeniden ölçülür.
+N faktöriyel karşılaştırmaya katılmaz; kategori kaybı ve güncel başlangıç denetimi içindir.
+D: Mevcut hesaplanmış CPU alan okuyucusu ayrı kontrol olarak korunur.
+D hiçbir model cevabını otomatik düzeltmez; çekimserliği ana paydadan düşmez.
+
+2. ALAN KANITININ SÖZLEŞMESİ
+Alan, seçeneklere ve referansa bakmadan:
+P132 select_field(query, routing, full_context_view) sonucundan türetilir.
+Soru ayrıştırıcı, olay eşleyici ve alan okuyucunun kuralları bu pilotta değiştirilmez.
+Kırpılmış bağlamda tekrar olay seçilmez; ilk hesaplama her zaman tam kaynak üzerinde yapılır.
+
+Kaynak alan varsa:
+Alan kanıtı: açık_sahip=işçinin (C2:6-13); durum=VAR; G0_kök=tek.
+Özne örneği:
+Alan kanıtı: özne=ressam (C3:6-12); durum=VAR; G0_kök=tek.
+Doğrulanmış açık sahip yoksa, yalnız sahip sorusunda:
+Alan kanıtı: açık_sahip=açık sahip belirtilmemiş (C2); durum=YOK; G0_kök=uygulanmaz.
+Olay/alan belirsizse:
+Alan kanıtı: açık_sahip=ÇÖZÜLEMEDİ; durum=BELİRSİZ; kaynak=—.
+
+- Doğru seçenek harfi, gold rol/olay, referans kök, aile veya üretici kimliği verilmez.
+- Ham işçinin değeri işçi doğru cevabına dönüştürülmez.
+- Yoklukta hayali token aralığı veya doğrudan Belirtilmedi seçenek cevabı yazılmaz.
+- G0_kök=tek yalnız sınırlı G0 karşılaştırma görünümündeki kök+POS+türetim kimliği içindir;
+  tam morfolojik aday tekliği anlamına gelmez.
+- Kadının gibi çoklu köklü kaynakta durum VAR kalır, G0_kök=çoklu gösterilir.
+  Bütün özgün aday anahtarları, dışlama nedenleri ve kaynak aralıkları denetim kaydında korunur.
+- SUBJECT alanı açıksa, aynı olayın sahip-yok bilgisi alan satırını YOK yapamaz.
+- OVERT_OWNER / NO_OVERT_OWNER / ANALYSIS_UNKNOWN bilgi ayrımı korunur.
+- Uzun yeni genel yönerge eklenmez; P132'nin eski temel yönergesi aynen kullanılır.
+
+3. BELİRSİZLİKTE GERİ DÖNÜŞ
+Kırpma için olay UNIQUE, alan SOURCE_FIELD veya EXPLICIT_ABSENCE ve kaynak aralıkları geçerli olmalı.
+AMBIGUOUS / NO_MATCH / ANALYSIS_UNKNOWN / bilinmeyen soru rolü / bozuk alan varsa:
+- S=T: tam bağlam ve tablo byte düzeyinde korunur.
+- SF=F: aynı tam bağlam ve belirsiz alan satırı korunur.
+Tek bir olası C numarası görünse bile garanti edilmemiş eşleşme tekil sayılmaz.
+İlk aday, yüksek puan veya referans hedef kullanılarak seçim yapılmaz.
+Belirsiz sorular elenmez, Belirtilmedi'ye dönüştürülmez ve kapsam paydasından düşmez.
+Model yine dört seçenek arasından yanıt verir; belirsiz yönlendirme ve D çekimserliği ayrıca raporlanır.
+
+4. KÜÇÜK GELİŞTİRME KÜMESİ: 288 SORU
+Stres bölümü: 33 T hatasını içeren 20 ailenin tüm karşıtları = 160 soru.
+Kontrol bölümü: Kalan ailelerden 8 yeni kaynaklı + 8 regresyon kaynaklı aile = 128 soru.
+Her aile: sahip var/yok × sıra A/B × sahip/özne = 8 soru.
+Toplam 36 aile: 72 sahip-var, 72 sahip-yok, 144 özne.
+Kaynağa göre 152 soru P132'nin artık görülmüş yeni bölümünden, 136 soru eski regresyondan.
+
+Kontroller:
+- Yeni kaynaklı 8 ailede iki bağlam deseni × iki seçenek panelinin her hücresinden 2 aile.
+- Her kaynak grubundaki kontrol sorularında üç kategorinin doğru harfleri dengeli.
+- Belirsiz yönlendirmeyi korumak için new_assessment:F013 ve assessment:F051 zorunlu sınır aileleri.
+- Diğer seçim SHA-256 sıralaması ve önceden yazılmış denge kurallarıyla sabit;
+  seed 13320261125. Kesin aile/soru listesi secim-listesi.json içindedir.
+- Stres dışındaki aileler geçmiş T koşusunda zaten tamamen doğruydu.
+  Bu nedenle kontrol kümesi başarı/sınır kontrolüdür; rastgele bağımsız değerlendirme diye sunulmaz.
+- Hiçbir gelecek F/S/SF cevabı seçim için kullanılmış değildir.
+
+288 soruda mevcut hesaplanan durumlar:
+284 UNIQUE, 4 AMBIGUOUS.
+D: 278 ANSWER, 6 OPTION_AMBIGUOUS, 4 ABSTAIN_ROUTE.
+Böylece çoklu kökler ve belirsiz olaylar gerçek pilot satırlarında da korunur.
+Ana soru sırası, P132'nin mevcut 768 soruluk sırasının seçilen ailelere filtrelenmiş halidir.
+
+5. ETKİLERİ NASIL AYIRACAĞIZ?
+Her soru için c(koşul)=doğruysa 1, değilse 0.
+
+Alanı göstermenin etkisi:
+- Tam bağlamda F−T.
+- Seçilmiş olayda SF−S.
+- Ortalama alan etkisi: ((F−T)+(SF−S))/2.
+
+Rakip olayları kaldırmanın etkisi:
+- Alan eki yokken S−T.
+- Alan eki varken SF−F.
+- Ortalama kaldırma etkisi: ((S−T)+(SF−F))/2.
+
+Etkileşim: SF−S−F+T.
+İki müdahalenin birleşik kazancını otomatik olarak tek müdahaleye yüklemeyiz.
+İki ortalama ana etki öncelikli tanısal ölçümlerdir; basit kontrastların tamamı birlikte gösterilir.
+
+Stres ve kontrol bölümleri ayrı; üç soru kategorisi ve eski/yeni kaynak ayrımı ayrıca raporlanır.
+288'in birleşik sayısı yalnız betimseldir; hata seçimiyle oluşan karışım temsilî başarı değildir.
+10.000 aile eşlenmiş bootstrap; seed 13320261126; %95 yüzdelik aralıklar.
+Aileler kohort × kaynak içinde örneklenir: stres 11 yeni/9 eski, kontrol 8/8 korunur.
+Aralıklar seçilmiş görülmüş ailelere duyarlılığı anlatır; bağımsız anlamlılık veya çoklu test onayı değildir.
+Birincil bağımsız doğrulama bu pilotun parçası değildir.
+
+6. KORUMA VE TANILAR
+Sahip-var, sahip-yok ve özne hataları ayrı; toplam kazanç kategori kaybını örtemez.
+F010 present A/B owner (işçi→Belirtilmedi) ve eski F007 present A owner (memur→kadın) ayrı takip edilir.
+Bütün 9 sahip-var T hatası, düzelen örnekler ve yeni kayıplar birlikte gösterilir.
+Özne açıkken Belirtilmedi ile açık sahip varken Belirtilmedi farklı hata türleridir.
+Doğru/yanlış/çekimser; kapsam; N/T'ye göre düzelen-bozulan-değişen yanlış;
+aile ortak doğruluğu; A/B sıra tutarlılığı; D uyuşmazlığı ve koşullu alan tanıları kaydedilir.
+Koşullu tanı paydaları uçtan uca paydayı değiştirmez.
+D belirsizse doğru referansla veya ilk kökle zorlanmaz; yeni birleşik D+SLM başarı yüzdesi üretilmez.
+
+Geliştirme aday seçimi — bağımsız kabul değil:
+- Teknik kontroller geçmeli.
+- Hem stres hem kontrol bölümünde, üç kategorinin hiçbirinde güncel N referansından fazla hata olmamalı.
+- Uygun F/S/SF arasından önce stres doğru sayısı, sonra kontrol doğru sayısı;
+  tam eşitlikte önceden sabit sıra F, S, SF.
+- Uygun aday yoksa sonuç “aday seçilmedi”; otomatik ek koşul, tekrar veya eğitim yok.
+- Üç özel sahip-var kaybı ve bütün yeni N/T kayıpları aday seçilse bile açıkça gösterilir.
+- P132'nin başarısız kategori koruma kararı, eski +5 kuralı ve genel kabul hükümleri değiştirilmez.
+
+7. SABİT ÇALIŞTIRMA DÜZENİ
+Tek mevcut N checkpoint: P131-20261125/models/N.pt.
+SHA-256: 3c522b3b9a37c11b29f68885f874daf3517e35473f73ac99e765faea95947ac5
+P21 kilidi: 99ebf5ca4de9cadbabf7e19ca9d0c74a8eed6f9e2091ffbeec96e958d808abda
+
+Her çağrı [1,512]; sağ dolgu 151643, etkin tokena bool maske, maskeden position,
+son etkin tokenın A/B/C/D logits'i. Dinamik dolgu, paketleme, KV yeniden kullanımı yok.
+BF16 taban / FP32 LoRA; eval + inference_mode; tüm gradients kapalı.
+SDPA, TF32 kapalı, CPU 4/inter-op 2; mevcut kütüphane sürümleri protocol.json'da.
+Etkin pad/EOS tokenı maske dışında bırakılmaz; logits eşitliklerinin tamamı kaydedilir.
+F010-B'deki eşit R logits'i gibi ilk maksimumla doğru sayılmalar kararlı başarı diye sunulmaz.
+1.440 ana prompt ve 80 farklı sentinel prompt model yüklenmeden <=512 olmalı.
+Taşmada kırpma, örnek eleme veya sessiz genişletme yok; yeni sürüm kaydı gerekir.
+
+16 sabit DEV sentinel, dört rol/sahiplik hücresinden dörder soru; A/B dengeli.
+Beş görünümde başta ve sonda: 80 çift, cevap/olasılık/logits birebir olmalı.
+Bu liste belirsiz olay örneği de içerir; kesin liste secim-listesi.json içindedir.
+N/T'nin 576 ana çıktısı aynı dolgu düzenindeki P132 arşiviyle ayrıca karşılaştırılır.
+Farkta teknik sapma kaydı; kısmi sonuç korunur, otomatik tekrar veya kazanç yorumu yok.
+Ağırlıklar ve kaynak/veri kimlikleri önce/sonra doğrulanır; GPU/driver/CUDA kaydedilir.
+
+Sıra: 16 sentinel × N,T,F,S,SF; 288 ana soru × aynı sıra; aynı sentinel bloğu.
+Model yüklenmeden çalışma paketi mühürlü ve bütün veri/kod kontrolleri geçmiş olmalı.
+48 CPU sözleşme vakası planlanıyor: eski 32 + yeni alan/kırpma/geri dönüş için 16.
+Bu 48 vaka şu anda ÇALIŞTIRILMADI; plan denetimiyle karıştırma.
+
+8. SONLU BÜTÇE — HENÜZ ÇALIŞTIRILMADI
+4 faktör koşulu × 288 = 1.152 ana model çağrısı.
+N referansı × 288 = 288.
+16 sentinel × 5 görünüm × 2 = 160.
+Toplam üst sınır: 1.600 model ileri hesabı; D 288 satırda ayrı CPU kontrolü.
+Yeni native çağrısı 0; mevcut P132 kanıtları yeniden kullanılır.
+Eğitim/optimizer adımı 0; yeni checkpoint 0; otomatik tekrar 0.
+Eş uzunlukta nötr ek satır, C-kimliği değiştirme veya seçenek permütasyon taraması bu bütçeye gizlice eklenmez.
+
+9. SONRAKİ BAĞIMSIZ DOĞRULAMA
+Bu pilotta görülen veriyle tek adayın biçimi seçilip dondurulur.
+Ardından P129/P131/P132 ve plan örnekleriyle aile/bağlam örtüşmesi denetlenmiş yeni aileler hazırlanır.
+Tek aday−N karşılaştırması ve kategori korumaları sonuç görülmeden ilan edilir.
+Kapalı TEST açılmaz; bu aşama mevcut pilot bütçesine veya yetkisine dahil değildir.
+
+10. YORUM SINIRI
+2×2 tasarım iki operasyonel müdahaleyi ayırır; salt anlam etkisini tek başına kanıtlamaz.
+F ek token ve konum getirir; S kaynak bilgi ve etkin uzunluğu azaltır.
+Sabit [1,512] fiziksel geometri bu farkları yok etmez.
+Saf anlamsal nedensellik için eş uzunlukta nötr satır ve kontrollü C/harf konumu ayrıca gerekir.
+Yeni iz/alan sunumu N'nin görev eğitiminden farklıdır; başarı peşinen varsayılmaz.
+Ajan sentetik referanslar insan gold değildir; genel Türkçe/P21 doğruluğu iddiası yok.
+
+BU GÖREVİN TESLİMİ
+Plan, makinece okunabilir sözleşme, kesin seçim listesi, beş tasarım örneği,
+yalnız plan/CPU tokenizer kontrolleri ve kaynak makbuzu.
+Tam çalışma verisi, çalıştırıcı, model çıkarımı ve eğitim yok.
+Bir sonraki uygulama adımı ancak veri/görünüm paketi ve kontrollerinin hazırlanmasıdır;
+planın varlığı çıkarım veya eğitim başlatma yetkisi değildir.

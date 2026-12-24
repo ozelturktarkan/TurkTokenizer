@@ -1,0 +1,2911 @@
+{
+  "phase": "P440",
+  "run": "20261218T162351519193Z",
+  "rerun": false,
+  "agent_draft": true,
+  "independent_evaluation": false,
+  "training_applied": false,
+  "calibration_applied": false,
+  "applied": false,
+  "production_changed": false,
+  "sealed_test_used": false,
+  "source_count": 616,
+  "package_count": 15,
+  "results": {
+    "phase": "P440",
+    "totals": {
+      "all": 18376,
+      "live": 3532,
+      "present": 3404,
+      "active": 184,
+      "multiple": 2605,
+      "empty": 0,
+      "base": 2778,
+      "after": 2779,
+      "lost": 0,
+      "recovered": 1,
+      "extra_nonref": 0,
+      "risk_links": 0,
+      "prior_ten": 10,
+      "gap": 117,
+      "changed": 1,
+      "added": 1,
+      "unscored_changes": 0,
+      "changed_multiple": 0,
+      "prior_heads": 22,
+      "outside": 11,
+      "unique_changed": 1
+    },
+    "states": {
+      "hypothesis": 3526,
+      "blocked": 14738,
+      "defer": 106,
+      "supported": 6
+    },
+    "checks": [
+      "ben / POSS_1_SING",
+      "ben / POSS_2_SING",
+      "ben / POSS_3_SING",
+      "ben / POSS_1_PLUR",
+      "ben / POSS_2_PLUR",
+      "ben / POSS_3_PLUR",
+      "sen / POSS_1_SING",
+      "sen / POSS_2_SING",
+      "sen / POSS_3_SING",
+      "sen / POSS_1_PLUR",
+      "sen / POSS_2_PLUR",
+      "sen / POSS_3_PLUR",
+      "o / POSS_1_SING",
+      "o / POSS_2_SING",
+      "o / POSS_3_SING",
+      "o / POSS_1_PLUR",
+      "o / POSS_2_PLUR",
+      "o / POSS_3_PLUR",
+      "biz / POSS_1_SING",
+      "biz / POSS_2_SING",
+      "biz / POSS_3_SING",
+      "biz / POSS_1_PLUR",
+      "biz / POSS_2_PLUR",
+      "biz / POSS_3_PLUR",
+      "siz / POSS_1_SING",
+      "siz / POSS_2_SING",
+      "siz / POSS_3_SING",
+      "siz / POSS_1_PLUR",
+      "siz / POSS_2_PLUR",
+      "siz / POSS_3_PLUR",
+      "ad çoğulu",
+      "CASE_ACC",
+      "CASE_GEN",
+      "CASE_DAT",
+      "CASE_LOC",
+      "CASE_ABL",
+      "CASE_INS",
+      "ortak ad",
+      "ad okuması",
+      "ilgi yok",
+      "başlangıç türü",
+      "son tür",
+      "başka olay",
+      "rakip korunur",
+      "dal kapalı",
+      "başka çiftten taşıma yok",
+      "ertelenmiş bağ",
+      "engellenmiş bağ"
+    ],
+    "changes": [
+      {
+        "addresses": [
+          "1.2.401/8",
+          "1.2.401/9"
+        ],
+        "source": [
+          "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"zina\",\"PROPN\",[[\"POSS_1_SING\",\"-\"]],\"PROPN\"]"
+        ],
+        "added": [
+          [
+            "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"zina\",\"PROPN\",[[\"POSS_1_SING\",\"-\"]],\"PROPN\"]"
+          ]
+        ],
+        "comparable": true
+      }
+    ],
+    "focus": [
+      {
+        "addresses": [
+          "1.2.401/8",
+          "1.2.401/9"
+        ],
+        "signature": "f67ac82d13858fcad7cdc16731ac51edf8946ad449f6e78764a1b49aeddeadc8",
+        "slot": [
+          8,
+          9
+        ],
+        "raw": [
+          "benim",
+          "Zina'm"
+        ],
+        "gate": "hypothesis",
+        "live": true,
+        "active": true,
+        "base": [],
+        "added": [
+          [
+            "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"zina\",\"PROPN\",[[\"POSS_1_SING\",\"-\"]],\"PROPN\"]"
+          ]
+        ],
+        "after": [
+          [
+            "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"zina\",\"PROPN\",[[\"POSS_1_SING\",\"-\"]],\"PROPN\"]"
+          ]
+        ],
+        "applied": false,
+        "source": [
+          "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"zina\",\"PROPN\",[[\"POSS_1_SING\",\"-\"]],\"PROPN\"]"
+        ],
+        "status": [
+          "multiple",
+          "unique"
+        ],
+        "context": "genç , benim Zina'm gibi güzel",
+        "pre": false,
+        "post": true
+      },
+      {
+        "addresses": [
+          "3.8.27/4",
+          "3.8.27/5"
+        ],
+        "signature": "eaaa700ee96a943a4a55a6fe0a37c70003d5187b11833c92475b4dc9bac0bee4",
+        "slot": [
+          4,
+          5
+        ],
+        "raw": [
+          "Turizmin",
+          "BM'si"
+        ],
+        "gate": "hypothesis",
+        "live": true,
+        "active": true,
+        "base": [
+          [
+            "[\"turizm\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"bm\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+          ]
+        ],
+        "added": [],
+        "after": [
+          [
+            "[\"turizm\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"bm\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+          ]
+        ],
+        "applied": false,
+        "source": [
+          "[\"turizm\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"bm\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+        ],
+        "status": [
+          "multiple",
+          "unique"
+        ],
+        "context": "BAŞARAN ULUSOY Turizmin BM'si olabiliriz Ulusoy",
+        "pre": true,
+        "post": true
+      },
+      {
+        "addresses": [
+          "3.274.1/1",
+          "3.274.1/3"
+        ],
+        "signature": "3c56881d060af37172638597cecda53c5bd74181458bd392172b9962999ba5ab",
+        "slot": [
+          1,
+          3
+        ],
+        "raw": [
+          "Ali'nin",
+          "Nadya'sı"
+        ],
+        "gate": "hypothesis",
+        "live": true,
+        "active": true,
+        "base": [
+          [
+            "[\"ali\",\"PROPN\",[[\"CASE_GEN\",\"-\"]],\"PROPN\"]",
+            "[\"nadya\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+          ],
+          [
+            "[\"ali\",\"PROPN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"PROPN\"]",
+            "[\"nadya\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+          ]
+        ],
+        "added": [],
+        "after": [
+          [
+            "[\"ali\",\"PROPN\",[[\"CASE_GEN\",\"-\"]],\"PROPN\"]",
+            "[\"nadya\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+          ],
+          [
+            "[\"ali\",\"PROPN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"PROPN\"]",
+            "[\"nadya\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+          ]
+        ],
+        "applied": false,
+        "source": [
+          "[\"ali\",\"PROPN\",[[\"CASE_GEN\",\"-\"]],\"PROPN\"]",
+          "[\"nadya\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+        ],
+        "status": [
+          "multiple",
+          "unique"
+        ],
+        "context": "Yandım Ali'nin güzel Nadya'sı Hürriyet Kelebek",
+        "pre": true,
+        "post": true
+      },
+      {
+        "addresses": [
+          "3.109.41/7",
+          "3.109.41/8"
+        ],
+        "signature": "16f61aa2cdb2f5e76d65b37e6c8065a78e77c9194e40e0657d050c21c1ca7f3e",
+        "slot": [
+          7,
+          8
+        ],
+        "raw": [
+          "dönemin",
+          "Cumhurbaşkanı"
+        ],
+        "gate": "hypothesis",
+        "live": true,
+        "active": true,
+        "base": [
+          [
+            "[\"dönem\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"cumhurbaşkanı\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"dönem\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"cumhurbaşkanı\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+          ]
+        ],
+        "added": [],
+        "after": [
+          [
+            "[\"dönem\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"cumhurbaşkanı\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"dönem\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"cumhurbaşkanı\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+          ]
+        ],
+        "applied": false,
+        "source": [
+          "[\"dönem\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"cumhurbaşkanı\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ],
+        "status": [
+          "multiple",
+          "multiple"
+        ],
+        "context": "Ilıcak , dönemin Cumhurbaşkanı Süleyman Demirel'den",
+        "pre": true,
+        "post": true
+      },
+      {
+        "addresses": [
+          "2.1.3042/4",
+          "2.1.3042/5"
+        ],
+        "signature": "8855a45b31288d8de605eec66b3ed48a4685114ebb7fd73c6aa966fc478d8eee",
+        "slot": [
+          4,
+          5
+        ],
+        "raw": [
+          "kişinin",
+          "Soyadı"
+        ],
+        "gate": "hypothesis",
+        "live": true,
+        "active": true,
+        "base": [
+          [
+            "[\"kişi\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"soyadı\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"kişi\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"soyadı\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+          ],
+          [
+            "[\"kişi\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"soyadı\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"kişi\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"soyadı\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+          ]
+        ],
+        "added": [],
+        "after": [
+          [
+            "[\"kişi\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"soyadı\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"kişi\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"soyadı\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+          ],
+          [
+            "[\"kişi\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"soyadı\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"kişi\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"soyadı\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+          ]
+        ],
+        "applied": false,
+        "source": [
+          "[\"kişi\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+          "[\"soyad\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ],
+        "status": [
+          "multiple",
+          "root_gap"
+        ],
+        "context": "vermek istediğiniz kişinin Soyadı hücresi yanındaki",
+        "pre": null,
+        "post": null
+      }
+    ],
+    "prior": {
+      "sentences": 44,
+      "expectations": 45,
+      "positives": 18,
+      "prior_risks": [
+        "G02",
+        "G07",
+        "G17"
+      ],
+      "changed_edges": 0
+    },
+    "design": [
+      {
+        "id": "T01",
+        "group": "matrix",
+        "positive": true,
+        "person": "POSS_1_SING",
+        "text": "Benim Zina'm",
+        "stage": "single",
+        "active": true,
+        "comparable": true,
+        "base": false,
+        "after": true,
+        "added": 1,
+        "extra_risk": 0,
+        "exact_added": 1,
+        "base_count": 0,
+        "after_count": 1
+      },
+      {
+        "id": "T02",
+        "group": "matrix",
+        "positive": false,
+        "person": "POSS_2_SING",
+        "text": "Benim Zina'n",
+        "stage": "no_link",
+        "active": false,
+        "comparable": true,
+        "base": false,
+        "after": false,
+        "added": 0,
+        "extra_risk": 0,
+        "exact_added": 0,
+        "base_count": 0,
+        "after_count": 0
+      },
+      {
+        "id": "T03",
+        "group": "matrix",
+        "positive": false,
+        "person": "POSS_3_SING",
+        "text": "Benim Zina'sı",
+        "stage": "negative_risk",
+        "active": true,
+        "comparable": true,
+        "base": true,
+        "after": true,
+        "added": 0,
+        "extra_risk": 0,
+        "exact_added": 0,
+        "base_count": 1,
+        "after_count": 1
+      },
+      {
+        "id": "T04",
+        "group": "matrix",
+        "positive": false,
+        "person": "POSS_1_PLUR",
+        "text": "Benim Zina'mız",
+        "stage": "no_link",
+        "active": false,
+        "comparable": true,
+        "base": false,
+        "after": false,
+        "added": 0,
+        "extra_risk": 0,
+        "exact_added": 0,
+        "base_count": 0,
+        "after_count": 0
+      },
+      {
+        "id": "T05",
+        "group": "matrix",
+        "positive": false,
+        "person": "POSS_2_PLUR",
+        "text": "Benim Zina'nız",
+        "stage": "no_link",
+        "active": false,
+        "comparable": true,
+        "base": false,
+        "after": false,
+        "added": 0,
+        "extra_risk": 0,
+        "exact_added": 0,
+        "base_count": 0,
+        "after_count": 0
+      },
+      {
+        "id": "T06",
+        "group": "matrix",
+        "positive": false,
+        "person": "POSS_1_SING",
+        "text": "Senin Zina'm",
+        "stage": "no_link",
+        "active": false,
+        "comparable": true,
+        "base": false,
+        "after": false,
+        "added": 0,
+        "extra_risk": 0,
+        "exact_added": 0,
+        "base_count": 0,
+        "after_count": 0
+      },
+      {
+        "id": "T07",
+        "group": "matrix",
+        "positive": true,
+        "person": "POSS_2_SING",
+        "text": "Senin Zina'n",
+        "stage": "single",
+        "active": true,
+        "comparable": true,
+        "base": false,
+        "after": true,
+        "added": 1,
+        "extra_risk": 0,
+        "exact_added": 1,
+        "base_count": 0,
+        "after_count": 1
+      },
+      {
+        "id": "T08",
+        "group": "matrix",
+        "positive": false,
+        "person": "POSS_3_SING",
+        "text": "Senin Zina'sı",
+        "stage": "negative_risk",
+        "active": true,
+        "comparable": true,
+        "base": true,
+        "after": true,
+        "added": 0,
+        "extra_risk": 0,
+        "exact_added": 0,
+        "base_count": 2,
+        "after_count": 2
+      },
+      {
+        "id": "T09",
+        "group": "matrix",
+        "positive": false,
+        "person": "POSS_1_PLUR",
+        "text": "Senin Zina'mız",
+        "stage": "no_link",
+        "active": false,
+        "comparable": true,
+        "base": false,
+        "after": false,
+        "added": 0,
+        "extra_risk": 0,
+        "exact_added": 0,
+        "base_count": 0,
+        "after_count": 0
+      },
+      {
+        "id": "T10",
+        "group": "matrix",
+        "positive": false,
+        "person": "POSS_2_PLUR",
+        "text": "Senin Zina'nız",
+        "stage": "no_link",
+        "active": false,
+        "comparable": true,
+        "base": false,
+        "after": false,
+        "added": 0,
+        "extra_risk": 0,
+        "exact_added": 0,
+        "base_count": 0,
+        "after_count": 0
+      },
+      {
+        "id": "T11",
+        "group": "matrix",
+        "positive": false,
+        "person": "POSS_1_SING",
+        "text": "Onun Zina'm",
+        "stage": "no_link",
+        "active": false,
+        "comparable": true,
+        "base": false,
+        "after": false,
+        "added": 0,
+        "extra_risk": 0,
+        "exact_added": 0,
+        "base_count": 0,
+        "after_count": 0
+      },
+      {
+        "id": "T12",
+        "group": "matrix",
+        "positive": false,
+        "person": "POSS_2_SING",
+        "text": "Onun Zina'n",
+        "stage": "no_link",
+        "active": false,
+        "comparable": true,
+        "base": false,
+        "after": false,
+        "added": 0,
+        "extra_risk": 0,
+        "exact_added": 0,
+        "base_count": 0,
+        "after_count": 0
+      },
+      {
+        "id": "T13",
+        "group": "matrix",
+        "positive": true,
+        "person": "POSS_3_SING",
+        "text": "Onun Zina'sı",
+        "stage": "multiple",
+        "active": true,
+        "comparable": true,
+        "base": true,
+        "after": true,
+        "added": 0,
+        "extra_risk": 0,
+        "exact_added": 0,
+        "base_count": 4,
+        "after_count": 4
+      },
+      {
+        "id": "T14",
+        "group": "matrix",
+        "positive": false,
+        "person": "POSS_1_PLUR",
+        "text": "Onun Zina'mız",
+        "stage": "no_link",
+        "active": false,
+        "comparable": true,
+        "base": false,
+        "after": false,
+        "added": 0,
+        "extra_risk": 0,
+        "exact_added": 0,
+        "base_count": 0,
+        "after_count": 0
+      },
+      {
+        "id": "T15",
+        "group": "matrix",
+        "positive": false,
+        "person": "POSS_2_PLUR",
+        "text": "Onun Zina'nız",
+        "stage": "no_link",
+        "active": false,
+        "comparable": true,
+        "base": false,
+        "after": false,
+        "added": 0,
+        "extra_risk": 0,
+        "exact_added": 0,
+        "base_count": 0,
+        "after_count": 0
+      },
+      {
+        "id": "T16",
+        "group": "matrix",
+        "positive": false,
+        "person": "POSS_1_SING",
+        "text": "Bizim Zina'm",
+        "stage": "no_link",
+        "active": false,
+        "comparable": true,
+        "base": false,
+        "after": false,
+        "added": 0,
+        "extra_risk": 0,
+        "exact_added": 0,
+        "base_count": 0,
+        "after_count": 0
+      },
+      {
+        "id": "T17",
+        "group": "matrix",
+        "positive": false,
+        "person": "POSS_2_SING",
+        "text": "Bizim Zina'n",
+        "stage": "no_link",
+        "active": false,
+        "comparable": true,
+        "base": false,
+        "after": false,
+        "added": 0,
+        "extra_risk": 0,
+        "exact_added": 0,
+        "base_count": 0,
+        "after_count": 0
+      },
+      {
+        "id": "T18",
+        "group": "matrix",
+        "positive": false,
+        "person": "POSS_3_SING",
+        "text": "Bizim Zina'sı",
+        "stage": "negative_risk",
+        "active": true,
+        "comparable": true,
+        "base": true,
+        "after": true,
+        "added": 0,
+        "extra_risk": 0,
+        "exact_added": 0,
+        "base_count": 1,
+        "after_count": 1
+      },
+      {
+        "id": "T19",
+        "group": "matrix",
+        "positive": true,
+        "person": "POSS_1_PLUR",
+        "text": "Bizim Zina'mız",
+        "stage": "single",
+        "active": false,
+        "comparable": true,
+        "base": true,
+        "after": true,
+        "added": 0,
+        "extra_risk": 0,
+        "exact_added": 0,
+        "base_count": 1,
+        "after_count": 1
+      },
+      {
+        "id": "T20",
+        "group": "matrix",
+        "positive": false,
+        "person": "POSS_2_PLUR",
+        "text": "Bizim Zina'nız",
+        "stage": "no_link",
+        "active": false,
+        "comparable": true,
+        "base": false,
+        "after": false,
+        "added": 0,
+        "extra_risk": 0,
+        "exact_added": 0,
+        "base_count": 0,
+        "after_count": 0
+      },
+      {
+        "id": "T21",
+        "group": "matrix",
+        "positive": false,
+        "person": "POSS_1_SING",
+        "text": "Sizin Zina'm",
+        "stage": "no_link",
+        "active": false,
+        "comparable": true,
+        "base": false,
+        "after": false,
+        "added": 0,
+        "extra_risk": 0,
+        "exact_added": 0,
+        "base_count": 0,
+        "after_count": 0
+      },
+      {
+        "id": "T22",
+        "group": "matrix",
+        "positive": false,
+        "person": "POSS_2_SING",
+        "text": "Sizin Zina'n",
+        "stage": "no_link",
+        "active": false,
+        "comparable": true,
+        "base": false,
+        "after": false,
+        "added": 0,
+        "extra_risk": 0,
+        "exact_added": 0,
+        "base_count": 0,
+        "after_count": 0
+      },
+      {
+        "id": "T23",
+        "group": "matrix",
+        "positive": false,
+        "person": "POSS_3_SING",
+        "text": "Sizin Zina'sı",
+        "stage": "no_link",
+        "active": false,
+        "comparable": true,
+        "base": false,
+        "after": false,
+        "added": 0,
+        "extra_risk": 0,
+        "exact_added": 0,
+        "base_count": 0,
+        "after_count": 0
+      },
+      {
+        "id": "T24",
+        "group": "matrix",
+        "positive": false,
+        "person": "POSS_1_PLUR",
+        "text": "Sizin Zina'mız",
+        "stage": "no_link",
+        "active": false,
+        "comparable": true,
+        "base": false,
+        "after": false,
+        "added": 0,
+        "extra_risk": 0,
+        "exact_added": 0,
+        "base_count": 0,
+        "after_count": 0
+      },
+      {
+        "id": "T25",
+        "group": "matrix",
+        "positive": true,
+        "person": "POSS_2_PLUR",
+        "text": "Sizin Zina'nız",
+        "stage": "single",
+        "active": false,
+        "comparable": true,
+        "base": true,
+        "after": true,
+        "added": 0,
+        "extra_risk": 0,
+        "exact_added": 0,
+        "base_count": 1,
+        "after_count": 1
+      },
+      {
+        "id": "T26",
+        "group": "matrix",
+        "positive": true,
+        "person": "POSS_1_SING",
+        "text": "Benim Nadya'm",
+        "stage": "single",
+        "active": true,
+        "comparable": true,
+        "base": false,
+        "after": true,
+        "added": 1,
+        "extra_risk": 0,
+        "exact_added": 1,
+        "base_count": 0,
+        "after_count": 1
+      },
+      {
+        "id": "T27",
+        "group": "matrix",
+        "positive": false,
+        "person": "POSS_2_SING",
+        "text": "Benim Nadya'n",
+        "stage": "no_link",
+        "active": false,
+        "comparable": true,
+        "base": false,
+        "after": false,
+        "added": 0,
+        "extra_risk": 0,
+        "exact_added": 0,
+        "base_count": 0,
+        "after_count": 0
+      },
+      {
+        "id": "T28",
+        "group": "matrix",
+        "positive": false,
+        "person": "POSS_3_SING",
+        "text": "Benim Nadya'sı",
+        "stage": "negative_risk",
+        "active": true,
+        "comparable": true,
+        "base": true,
+        "after": true,
+        "added": 0,
+        "extra_risk": 0,
+        "exact_added": 0,
+        "base_count": 1,
+        "after_count": 1
+      },
+      {
+        "id": "T29",
+        "group": "matrix",
+        "positive": false,
+        "person": "POSS_1_PLUR",
+        "text": "Benim Nadya'mız",
+        "stage": "no_link",
+        "active": false,
+        "comparable": true,
+        "base": false,
+        "after": false,
+        "added": 0,
+        "extra_risk": 0,
+        "exact_added": 0,
+        "base_count": 0,
+        "after_count": 0
+      },
+      {
+        "id": "T30",
+        "group": "matrix",
+        "positive": false,
+        "person": "POSS_2_PLUR",
+        "text": "Benim Nadya'nız",
+        "stage": "no_link",
+        "active": false,
+        "comparable": true,
+        "base": false,
+        "after": false,
+        "added": 0,
+        "extra_risk": 0,
+        "exact_added": 0,
+        "base_count": 0,
+        "after_count": 0
+      },
+      {
+        "id": "T31",
+        "group": "matrix",
+        "positive": false,
+        "person": "POSS_1_SING",
+        "text": "Senin Nadya'm",
+        "stage": "no_link",
+        "active": false,
+        "comparable": true,
+        "base": false,
+        "after": false,
+        "added": 0,
+        "extra_risk": 0,
+        "exact_added": 0,
+        "base_count": 0,
+        "after_count": 0
+      },
+      {
+        "id": "T32",
+        "group": "matrix",
+        "positive": true,
+        "person": "POSS_2_SING",
+        "text": "Senin Nadya'n",
+        "stage": "single",
+        "active": true,
+        "comparable": true,
+        "base": false,
+        "after": true,
+        "added": 1,
+        "extra_risk": 0,
+        "exact_added": 1,
+        "base_count": 0,
+        "after_count": 1
+      },
+      {
+        "id": "T33",
+        "group": "matrix",
+        "positive": false,
+        "person": "POSS_3_SING",
+        "text": "Senin Nadya'sı",
+        "stage": "negative_risk",
+        "active": true,
+        "comparable": true,
+        "base": true,
+        "after": true,
+        "added": 0,
+        "extra_risk": 0,
+        "exact_added": 0,
+        "base_count": 2,
+        "after_count": 2
+      },
+      {
+        "id": "T34",
+        "group": "matrix",
+        "positive": false,
+        "person": "POSS_1_PLUR",
+        "text": "Senin Nadya'mız",
+        "stage": "no_link",
+        "active": false,
+        "comparable": true,
+        "base": false,
+        "after": false,
+        "added": 0,
+        "extra_risk": 0,
+        "exact_added": 0,
+        "base_count": 0,
+        "after_count": 0
+      },
+      {
+        "id": "T35",
+        "group": "matrix",
+        "positive": false,
+        "person": "POSS_2_PLUR",
+        "text": "Senin Nadya'nız",
+        "stage": "no_link",
+        "active": false,
+        "comparable": true,
+        "base": false,
+        "after": false,
+        "added": 0,
+        "extra_risk": 0,
+        "exact_added": 0,
+        "base_count": 0,
+        "after_count": 0
+      },
+      {
+        "id": "T36",
+        "group": "matrix",
+        "positive": false,
+        "person": "POSS_1_SING",
+        "text": "Onun Nadya'm",
+        "stage": "no_link",
+        "active": false,
+        "comparable": true,
+        "base": false,
+        "after": false,
+        "added": 0,
+        "extra_risk": 0,
+        "exact_added": 0,
+        "base_count": 0,
+        "after_count": 0
+      },
+      {
+        "id": "T37",
+        "group": "matrix",
+        "positive": false,
+        "person": "POSS_2_SING",
+        "text": "Onun Nadya'n",
+        "stage": "no_link",
+        "active": false,
+        "comparable": true,
+        "base": false,
+        "after": false,
+        "added": 0,
+        "extra_risk": 0,
+        "exact_added": 0,
+        "base_count": 0,
+        "after_count": 0
+      },
+      {
+        "id": "T38",
+        "group": "matrix",
+        "positive": true,
+        "person": "POSS_3_SING",
+        "text": "Onun Nadya'sı",
+        "stage": "multiple",
+        "active": true,
+        "comparable": true,
+        "base": true,
+        "after": true,
+        "added": 0,
+        "extra_risk": 0,
+        "exact_added": 0,
+        "base_count": 4,
+        "after_count": 4
+      },
+      {
+        "id": "T39",
+        "group": "matrix",
+        "positive": false,
+        "person": "POSS_1_PLUR",
+        "text": "Onun Nadya'mız",
+        "stage": "no_link",
+        "active": false,
+        "comparable": true,
+        "base": false,
+        "after": false,
+        "added": 0,
+        "extra_risk": 0,
+        "exact_added": 0,
+        "base_count": 0,
+        "after_count": 0
+      },
+      {
+        "id": "T40",
+        "group": "matrix",
+        "positive": false,
+        "person": "POSS_2_PLUR",
+        "text": "Onun Nadya'nız",
+        "stage": "no_link",
+        "active": false,
+        "comparable": true,
+        "base": false,
+        "after": false,
+        "added": 0,
+        "extra_risk": 0,
+        "exact_added": 0,
+        "base_count": 0,
+        "after_count": 0
+      },
+      {
+        "id": "T41",
+        "group": "matrix",
+        "positive": false,
+        "person": "POSS_1_SING",
+        "text": "Bizim Nadya'm",
+        "stage": "no_link",
+        "active": false,
+        "comparable": true,
+        "base": false,
+        "after": false,
+        "added": 0,
+        "extra_risk": 0,
+        "exact_added": 0,
+        "base_count": 0,
+        "after_count": 0
+      },
+      {
+        "id": "T42",
+        "group": "matrix",
+        "positive": false,
+        "person": "POSS_2_SING",
+        "text": "Bizim Nadya'n",
+        "stage": "no_link",
+        "active": false,
+        "comparable": true,
+        "base": false,
+        "after": false,
+        "added": 0,
+        "extra_risk": 0,
+        "exact_added": 0,
+        "base_count": 0,
+        "after_count": 0
+      },
+      {
+        "id": "T43",
+        "group": "matrix",
+        "positive": false,
+        "person": "POSS_3_SING",
+        "text": "Bizim Nadya'sı",
+        "stage": "negative_risk",
+        "active": true,
+        "comparable": true,
+        "base": true,
+        "after": true,
+        "added": 0,
+        "extra_risk": 0,
+        "exact_added": 0,
+        "base_count": 1,
+        "after_count": 1
+      },
+      {
+        "id": "T44",
+        "group": "matrix",
+        "positive": true,
+        "person": "POSS_1_PLUR",
+        "text": "Bizim Nadya'mız",
+        "stage": "single",
+        "active": false,
+        "comparable": true,
+        "base": true,
+        "after": true,
+        "added": 0,
+        "extra_risk": 0,
+        "exact_added": 0,
+        "base_count": 1,
+        "after_count": 1
+      },
+      {
+        "id": "T45",
+        "group": "matrix",
+        "positive": false,
+        "person": "POSS_2_PLUR",
+        "text": "Bizim Nadya'nız",
+        "stage": "no_link",
+        "active": false,
+        "comparable": true,
+        "base": false,
+        "after": false,
+        "added": 0,
+        "extra_risk": 0,
+        "exact_added": 0,
+        "base_count": 0,
+        "after_count": 0
+      },
+      {
+        "id": "T46",
+        "group": "matrix",
+        "positive": false,
+        "person": "POSS_1_SING",
+        "text": "Sizin Nadya'm",
+        "stage": "no_link",
+        "active": false,
+        "comparable": true,
+        "base": false,
+        "after": false,
+        "added": 0,
+        "extra_risk": 0,
+        "exact_added": 0,
+        "base_count": 0,
+        "after_count": 0
+      },
+      {
+        "id": "T47",
+        "group": "matrix",
+        "positive": false,
+        "person": "POSS_2_SING",
+        "text": "Sizin Nadya'n",
+        "stage": "no_link",
+        "active": false,
+        "comparable": true,
+        "base": false,
+        "after": false,
+        "added": 0,
+        "extra_risk": 0,
+        "exact_added": 0,
+        "base_count": 0,
+        "after_count": 0
+      },
+      {
+        "id": "T48",
+        "group": "matrix",
+        "positive": false,
+        "person": "POSS_3_SING",
+        "text": "Sizin Nadya'sı",
+        "stage": "no_link",
+        "active": false,
+        "comparable": true,
+        "base": false,
+        "after": false,
+        "added": 0,
+        "extra_risk": 0,
+        "exact_added": 0,
+        "base_count": 0,
+        "after_count": 0
+      },
+      {
+        "id": "T49",
+        "group": "matrix",
+        "positive": false,
+        "person": "POSS_1_PLUR",
+        "text": "Sizin Nadya'mız",
+        "stage": "no_link",
+        "active": false,
+        "comparable": true,
+        "base": false,
+        "after": false,
+        "added": 0,
+        "extra_risk": 0,
+        "exact_added": 0,
+        "base_count": 0,
+        "after_count": 0
+      },
+      {
+        "id": "T50",
+        "group": "matrix",
+        "positive": true,
+        "person": "POSS_2_PLUR",
+        "text": "Sizin Nadya'nız",
+        "stage": "single",
+        "active": false,
+        "comparable": true,
+        "base": true,
+        "after": true,
+        "added": 0,
+        "extra_risk": 0,
+        "exact_added": 0,
+        "base_count": 1,
+        "after_count": 1
+      },
+      {
+        "id": "T51",
+        "group": "curly",
+        "positive": true,
+        "person": "POSS_1_SING",
+        "text": "Benim Zina’m",
+        "stage": "single",
+        "active": true,
+        "comparable": true,
+        "base": false,
+        "after": true,
+        "added": 1,
+        "extra_risk": 0,
+        "exact_added": 1,
+        "base_count": 0,
+        "after_count": 1
+      },
+      {
+        "id": "T52",
+        "group": "curly",
+        "positive": true,
+        "person": "POSS_2_SING",
+        "text": "Senin Zina’n",
+        "stage": "single",
+        "active": true,
+        "comparable": true,
+        "base": false,
+        "after": true,
+        "added": 1,
+        "extra_risk": 0,
+        "exact_added": 1,
+        "base_count": 0,
+        "after_count": 1
+      },
+      {
+        "id": "T53",
+        "group": "curly",
+        "positive": true,
+        "person": "POSS_3_SING",
+        "text": "Onun Zina’sı",
+        "stage": "multiple",
+        "active": true,
+        "comparable": true,
+        "base": true,
+        "after": true,
+        "added": 0,
+        "extra_risk": 0,
+        "exact_added": 0,
+        "base_count": 4,
+        "after_count": 4
+      },
+      {
+        "id": "T54",
+        "group": "curly",
+        "positive": true,
+        "person": "POSS_1_PLUR",
+        "text": "Bizim Zina’mız",
+        "stage": "single",
+        "active": false,
+        "comparable": true,
+        "base": true,
+        "after": true,
+        "added": 0,
+        "extra_risk": 0,
+        "exact_added": 0,
+        "base_count": 1,
+        "after_count": 1
+      },
+      {
+        "id": "T55",
+        "group": "curly",
+        "positive": true,
+        "person": "POSS_2_PLUR",
+        "text": "Sizin Zina’nız",
+        "stage": "single",
+        "active": false,
+        "comparable": true,
+        "base": true,
+        "after": true,
+        "added": 0,
+        "extra_risk": 0,
+        "exact_added": 0,
+        "base_count": 1,
+        "after_count": 1
+      },
+      {
+        "id": "T56",
+        "group": "outer",
+        "positive": true,
+        "person": "POSS_1_SING",
+        "text": "Benim Zina'mı",
+        "stage": "single",
+        "active": false,
+        "comparable": true,
+        "base": true,
+        "after": true,
+        "added": 0,
+        "extra_risk": 0,
+        "exact_added": 0,
+        "base_count": 1,
+        "after_count": 1
+      },
+      {
+        "id": "T57",
+        "group": "outer",
+        "positive": true,
+        "person": "POSS_2_SING",
+        "text": "Senin Zina'nı",
+        "stage": "single",
+        "active": false,
+        "comparable": true,
+        "base": true,
+        "after": true,
+        "added": 0,
+        "extra_risk": 0,
+        "exact_added": 0,
+        "base_count": 1,
+        "after_count": 1
+      },
+      {
+        "id": "T58",
+        "group": "outer",
+        "positive": true,
+        "person": "POSS_3_SING",
+        "text": "Onun Zina'sını",
+        "stage": "multiple",
+        "active": false,
+        "comparable": true,
+        "base": true,
+        "after": true,
+        "added": 0,
+        "extra_risk": 0,
+        "exact_added": 0,
+        "base_count": 4,
+        "after_count": 4
+      },
+      {
+        "id": "T59",
+        "group": "outer",
+        "positive": true,
+        "person": "POSS_1_PLUR",
+        "text": "Bizim Zina'mızı",
+        "stage": "single",
+        "active": false,
+        "comparable": true,
+        "base": true,
+        "after": true,
+        "added": 0,
+        "extra_risk": 0,
+        "exact_added": 0,
+        "base_count": 1,
+        "after_count": 1
+      },
+      {
+        "id": "T60",
+        "group": "outer",
+        "positive": true,
+        "person": "POSS_2_PLUR",
+        "text": "Sizin Zina'nızı",
+        "stage": "single",
+        "active": false,
+        "comparable": true,
+        "base": true,
+        "after": true,
+        "added": 0,
+        "extra_risk": 0,
+        "exact_added": 0,
+        "base_count": 1,
+        "after_count": 1
+      },
+      {
+        "id": "T61",
+        "group": "transfer",
+        "positive": true,
+        "person": "POSS_1_SING",
+        "text": "Benim İzmir'im",
+        "stage": "single",
+        "active": false,
+        "comparable": true,
+        "base": true,
+        "after": true,
+        "added": 0,
+        "extra_risk": 0,
+        "exact_added": 0,
+        "base_count": 1,
+        "after_count": 1
+      },
+      {
+        "id": "T62",
+        "group": "transfer",
+        "positive": true,
+        "person": "POSS_2_SING",
+        "text": "Senin İzmir'in",
+        "stage": "single",
+        "active": false,
+        "comparable": true,
+        "base": true,
+        "after": true,
+        "added": 0,
+        "extra_risk": 0,
+        "exact_added": 0,
+        "base_count": 1,
+        "after_count": 1
+      },
+      {
+        "id": "T63",
+        "group": "transfer",
+        "positive": true,
+        "person": "POSS_3_SING",
+        "text": "Onun İzmir'i",
+        "stage": "multiple",
+        "active": false,
+        "comparable": true,
+        "base": true,
+        "after": true,
+        "added": 0,
+        "extra_risk": 0,
+        "exact_added": 0,
+        "base_count": 4,
+        "after_count": 4
+      },
+      {
+        "id": "T64",
+        "group": "transfer",
+        "positive": true,
+        "person": "POSS_1_PLUR",
+        "text": "Bizim İzmir'imiz",
+        "stage": "single",
+        "active": false,
+        "comparable": true,
+        "base": true,
+        "after": true,
+        "added": 0,
+        "extra_risk": 0,
+        "exact_added": 0,
+        "base_count": 1,
+        "after_count": 1
+      },
+      {
+        "id": "T65",
+        "group": "transfer",
+        "positive": true,
+        "person": "POSS_2_PLUR",
+        "text": "Sizin İzmir'iniz",
+        "stage": "single",
+        "active": false,
+        "comparable": true,
+        "base": true,
+        "after": true,
+        "added": 0,
+        "extra_risk": 0,
+        "exact_added": 0,
+        "base_count": 1,
+        "after_count": 1
+      }
+    ],
+    "groups": {
+      "matrix": {
+        "positive": 10,
+        "positive_available": 10,
+        "positive_before": 6,
+        "positive_after": 10,
+        "active": 12,
+        "changed": 4,
+        "risk_pairs": 0,
+        "gained": 4,
+        "lost": 0,
+        "new_risk": 0,
+        "stage_single": 8,
+        "negative": 40,
+        "negative_available": 40,
+        "negative_before": 6,
+        "negative_after": 6,
+        "stage_no_link": 34,
+        "stage_negative_risk": 6,
+        "stage_multiple": 2
+      },
+      "curly": {
+        "positive": 5,
+        "positive_available": 5,
+        "positive_before": 3,
+        "positive_after": 5,
+        "active": 3,
+        "changed": 2,
+        "risk_pairs": 0,
+        "gained": 2,
+        "lost": 0,
+        "new_risk": 0,
+        "stage_single": 4,
+        "stage_multiple": 1
+      },
+      "outer": {
+        "positive": 5,
+        "positive_available": 5,
+        "positive_before": 5,
+        "positive_after": 5,
+        "active": 0,
+        "changed": 0,
+        "risk_pairs": 0,
+        "gained": 0,
+        "lost": 0,
+        "new_risk": 0,
+        "stage_single": 4,
+        "stage_multiple": 1
+      },
+      "transfer": {
+        "positive": 5,
+        "positive_available": 5,
+        "positive_before": 5,
+        "positive_after": 5,
+        "active": 0,
+        "changed": 0,
+        "risk_pairs": 0,
+        "gained": 0,
+        "lost": 0,
+        "new_risk": 0,
+        "stage_single": 4,
+        "stage_multiple": 1
+      }
+    },
+    "overall": {
+      "positive": 25,
+      "positive_available": 25,
+      "positive_before": 19,
+      "positive_after": 25,
+      "active": 15,
+      "changed": 6,
+      "risk_pairs": 0,
+      "gained": 6,
+      "lost": 0,
+      "new_risk": 0,
+      "stage_single": 20,
+      "negative": 40,
+      "negative_available": 40,
+      "negative_before": 6,
+      "negative_after": 6,
+      "stage_no_link": 34,
+      "stage_negative_risk": 6,
+      "stage_multiple": 5
+    },
+    "training_applied": false,
+    "calibration_applied": false,
+    "agent_draft": true,
+    "production_changed": false,
+    "sealed_test_used": false,
+    "independent_evaluation": false,
+    "applied": false
+  },
+  "branch": "K04.2",
+  "branch_status": "partial",
+  "conditional_pairs": {
+    "eligible": 161,
+    "before_439": 150,
+    "p439": 160,
+    "p440": 161
+  },
+  "new_positive_pairs": [
+    "T01",
+    "T07",
+    "T26",
+    "T32",
+    "T51",
+    "T52"
+  ],
+  "unchanged_risks": {
+    "T03": [
+      [
+        "[\"ben\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"zina\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+      ]
+    ],
+    "T08": [
+      [
+        "[\"se\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"zina\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+      ],
+      [
+        "[\"se\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"zina\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+      ]
+    ],
+    "T18": [
+      [
+        "[\"biz\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"zina\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+      ]
+    ],
+    "T28": [
+      [
+        "[\"ben\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"nadya\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+      ]
+    ],
+    "T33": [
+      [
+        "[\"se\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"nadya\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+      ],
+      [
+        "[\"se\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"nadya\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+      ]
+    ],
+    "T43": [
+      [
+        "[\"biz\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"nadya\",\"PROPN\",[[\"POSS_3_SING\",\"-\"]],\"PROPN\"]"
+      ]
+    ]
+  },
+  "earlier_risks": {
+    "G02": [
+      [
+        "[\"ben\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"duyuru\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ]
+    ],
+    "G07": [
+      [
+        "[\"se\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"duyuru\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      [
+        "[\"se\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"duyuru\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ]
+    ],
+    "G17": [
+      [
+        "[\"biz\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+        "[\"duyuru\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ]
+    ]
+  },
+  "plural_positive_count": 10,
+  "plural_active_count": 0,
+  "owner_review": {
+    "scope": "benim, senin, bizim, sizin",
+    "live": 126,
+    "addresses": 23,
+    "noun_pairs": 56,
+    "by_source": {
+      "source_outside": 17,
+      "source_retained": 5,
+      "unscored": 1
+    },
+    "only_noun_pairs": 12,
+    "active": 1,
+    "single": 5,
+    "rows": [
+      {
+        "addresses": [
+          "1.1.134/0",
+          "1.1.134/1"
+        ],
+        "signature": "cca04041f11f9acf5e804e3a6dfed913bccb0eb0bf845ea7781c36c81de2c466",
+        "slot": [
+          0,
+          1
+        ],
+        "context": "Senin kendisini çizdiğin portre ,",
+        "raw": [
+          "Senin",
+          "kendisini"
+        ],
+        "gate": "hypothesis",
+        "k04_2": false,
+        "source_status": [
+          "multiple",
+          "unique"
+        ],
+        "source": [
+          "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"kendi\",\"PRON\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"PRON\"]"
+        ],
+        "comparison": "source_outside",
+        "pairs": [
+          [
+            "[\"se\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"kendi\",\"PRON\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"PRON\"]"
+          ],
+          [
+            "[\"se\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"kendi\",\"PRON\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"PRON\"]"
+          ]
+        ],
+        "noun_pairs": [
+          [
+            "[\"se\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"kendi\",\"PRON\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"PRON\"]"
+          ],
+          [
+            "[\"se\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"kendi\",\"PRON\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"PRON\"]"
+          ]
+        ]
+      },
+      {
+        "addresses": [
+          "1.1.270/8",
+          "1.1.270/10"
+        ],
+        "signature": "c3625ac42e3c87ddec615157d6e5cfef74d4462a48bcaddd71cf3f695cbc1d88",
+        "slot": [
+          8,
+          10
+        ],
+        "context": ", senin bütün yanlışlarını , zehirleyici ,",
+        "raw": [
+          "senin",
+          "yanlışlarını"
+        ],
+        "gate": "hypothesis",
+        "k04_2": false,
+        "source_status": [
+          "multiple",
+          "multiple"
+        ],
+        "source": [
+          "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"yanlış\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+        ],
+        "comparison": "source_outside",
+        "pairs": [
+          [
+            "[\"se\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"yanlış\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"se\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"yanlış\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"se\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"yanlış\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"se\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"yanlış\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"se\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"yanlış\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"se\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"yanlış\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"se\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"yanlış\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"se\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"yanlış\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"se\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"yanlış\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"se\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"yanlış\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"se\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"yanlış\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"se\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"yanlış\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"yanlış\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"yanlış\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ]
+        ],
+        "noun_pairs": [
+          [
+            "[\"se\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"yanlış\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"se\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"yanlış\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"se\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"yanlış\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"se\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"yanlış\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"se\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"yanlış\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"se\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"yanlış\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"se\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"yanlış\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"se\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"yanlış\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"se\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"yanlış\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"se\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"yanlış\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"se\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"yanlış\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"se\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"yanlış\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ]
+        ]
+      },
+      {
+        "addresses": [
+          "1.1.340/0",
+          "1.1.340/4"
+        ],
+        "signature": "adb17064556cf02379b56ec4016faa041b81459ac52ebadb7b7a5bd9f56cada3",
+        "slot": [
+          0,
+          4
+        ],
+        "context": "Senin şu muhteşem kız beni heyecanlandırabilir .",
+        "raw": [
+          "Senin",
+          "beni"
+        ],
+        "gate": "hypothesis",
+        "k04_2": false,
+        "source_status": [
+          "multiple",
+          "multiple"
+        ],
+        "source": [
+          "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"ben\",\"PRON\",[[\"CASE_ACC\",\"-\"]],\"PRON\"]"
+        ],
+        "comparison": "source_outside",
+        "pairs": [
+          [
+            "[\"se\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"ben\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"se\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"ben\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+          ]
+        ],
+        "noun_pairs": [
+          [
+            "[\"se\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"ben\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"se\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"ben\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+          ]
+        ]
+      },
+      {
+        "addresses": [
+          "1.5.339/3",
+          "1.5.339/7"
+        ],
+        "signature": "b53f6916de3626bb71a7a57fa5bbe61350d017d9ddfce37720b04c68bc16769a",
+        "slot": [
+          3,
+          7
+        ],
+        "context": "şu bizim edepsiz köpek uzaktan kuyruğunu kısmış geliyor .",
+        "raw": [
+          "bizim",
+          "kuyruğunu"
+        ],
+        "gate": "hypothesis",
+        "k04_2": false,
+        "source_status": [
+          "multiple",
+          "multiple"
+        ],
+        "source": [
+          "[\"biz\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"kuyruk\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+        ],
+        "comparison": "source_outside",
+        "pairs": [
+          [
+            "[\"biz\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"kuyruk\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ]
+        ],
+        "noun_pairs": [
+          [
+            "[\"biz\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"kuyruk\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ]
+        ]
+      },
+      {
+        "addresses": [
+          "1.5.476/5",
+          "1.5.476/7"
+        ],
+        "signature": "df18d24eb364e67c30091e034477a7763e339593daac56c6758b10acafbbc030",
+        "slot": [
+          5,
+          7
+        ],
+        "context": ", benim kadar boyu var .",
+        "raw": [
+          "benim",
+          "boyu"
+        ],
+        "gate": "hypothesis",
+        "k04_2": false,
+        "source_status": [
+          "multiple",
+          "multiple"
+        ],
+        "source": [
+          "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"boy\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+        ],
+        "comparison": "source_outside",
+        "pairs": [
+          [
+            "[\"ben\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"boy\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+          ]
+        ],
+        "noun_pairs": [
+          [
+            "[\"ben\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"boy\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+          ]
+        ]
+      },
+      {
+        "addresses": [
+          "1.5.661/1",
+          "1.5.661/2"
+        ],
+        "signature": "1708abe8fca679587b01a7ee4b8b24a332d4d34f5d1362143519ac7a099d7946",
+        "slot": [
+          1,
+          2
+        ],
+        "context": "O benim atımı aldığı gibi ben",
+        "raw": [
+          "benim",
+          "atımı"
+        ],
+        "gate": "hypothesis",
+        "k04_2": false,
+        "source_status": [
+          "multiple",
+          "multiple"
+        ],
+        "source": [
+          "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"atım\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ],
+        "comparison": "source_outside",
+        "pairs": [
+          [
+            "[\"ben\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"atım\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"at\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ]
+        ],
+        "noun_pairs": [
+          [
+            "[\"ben\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"atım\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+          ]
+        ]
+      },
+      {
+        "addresses": [
+          "1.6.94/10",
+          "1.6.94/11"
+        ],
+        "signature": "259e9b0e14a8cc6bfc7135605f878fc986ecb5a900cb0ec72ba71bb0477c577c",
+        "slot": [
+          10,
+          11
+        ],
+        "context": "Joe benim elimi tutarak gitmek üzere",
+        "raw": [
+          "benim",
+          "elimi"
+        ],
+        "gate": "hypothesis",
+        "k04_2": false,
+        "source_status": [
+          "multiple",
+          "multiple"
+        ],
+        "source": [
+          "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"el\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+        ],
+        "comparison": "source_retained",
+        "pairs": [
+          [
+            "[\"ben\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"elim\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"el\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ]
+        ],
+        "noun_pairs": [
+          [
+            "[\"ben\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"elim\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+          ]
+        ]
+      },
+      {
+        "addresses": [
+          "1.6.607/8",
+          "1.6.607/10"
+        ],
+        "signature": "5d83b55996b96a9f487f2e67866f1dbfa4760a7371f4d4cbc903a471cd8eede3",
+        "slot": [
+          8,
+          10
+        ],
+        "context": "ablamla benim elimdeki fırsatları konuşurdu .",
+        "raw": [
+          "benim",
+          "fırsatları"
+        ],
+        "gate": "hypothesis",
+        "k04_2": false,
+        "source_status": [
+          "multiple",
+          "multiple"
+        ],
+        "source": [
+          "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"fırsat\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ],
+        "comparison": "source_outside",
+        "pairs": [
+          [
+            "[\"ben\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"fırsat\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"ben\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"fırsat\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"ben\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"fırsat\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]"
+          ]
+        ],
+        "noun_pairs": [
+          [
+            "[\"ben\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"fırsat\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"ben\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"fırsat\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"ben\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"fırsat\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]"
+          ]
+        ]
+      },
+      {
+        "addresses": [
+          "1.9.348/9",
+          "1.9.348/10"
+        ],
+        "signature": "8ddd56ec985cc9ce8627be6b49d1cdc5e15132d3e5f5305c17f21270f0a4a936",
+        "slot": [
+          9,
+          10
+        ],
+        "context": "geçenlere bizim köyü gösteren tabelanın ok",
+        "raw": [
+          "bizim",
+          "köyü"
+        ],
+        "gate": "hypothesis",
+        "k04_2": false,
+        "source_status": [
+          "multiple",
+          "multiple"
+        ],
+        "source": [
+          "[\"biz\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"köy\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ],
+        "comparison": "source_outside",
+        "pairs": [
+          [
+            "[\"biz\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"köy\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+          ]
+        ],
+        "noun_pairs": [
+          [
+            "[\"biz\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"köy\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+          ]
+        ]
+      },
+      {
+        "addresses": [
+          "3.28.110/6",
+          "3.28.110/7"
+        ],
+        "signature": "a7175abd6a87aafd59532d0e8388b20233fc46dc1658011d2433a57eeb32e3a1",
+        "slot": [
+          6,
+          7
+        ],
+        "context": "silip benim adımı yazdı .",
+        "raw": [
+          "benim",
+          "adımı"
+        ],
+        "gate": "hypothesis",
+        "k04_2": false,
+        "source_status": [
+          "multiple",
+          "multiple"
+        ],
+        "source": [
+          "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"adım\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ],
+        "comparison": "source_outside",
+        "pairs": [
+          [
+            "[\"ben\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"adım\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"ad\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ]
+        ],
+        "noun_pairs": [
+          [
+            "[\"ben\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"adım\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+          ]
+        ]
+      },
+      {
+        "addresses": [
+          "3.50.74/0",
+          "3.50.74/2"
+        ],
+        "signature": "2273ff23dd5a87057722c6c18970fb8169ed7df5aa0a05efda74868eb84d3195",
+        "slot": [
+          0,
+          2
+        ],
+        "context": "Senin iç talimatına kimse karışmaz .",
+        "raw": [
+          "Senin",
+          "talimatına"
+        ],
+        "gate": "hypothesis",
+        "k04_2": false,
+        "source_status": [
+          "multiple",
+          "multiple"
+        ],
+        "source": [
+          "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"talimat\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]"
+        ],
+        "comparison": "source_outside",
+        "pairs": [
+          [
+            "[\"se\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"talimat\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"se\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"talimat\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"talimat\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]"
+          ]
+        ],
+        "noun_pairs": [
+          [
+            "[\"se\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"talimat\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"se\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"talimat\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]"
+          ]
+        ]
+      },
+      {
+        "addresses": [
+          "3.92.46/0",
+          "3.92.46/2"
+        ],
+        "signature": "e8283e51ee3ff8904aee6c5d2828310cf4bb01ab279c82dab42f5a8893e142ef",
+        "slot": [
+          0,
+          2
+        ],
+        "context": "Benim Türkiye Büyükelçisi olarak duyduğum lafları",
+        "raw": [
+          "Benim",
+          "Büyükelçisi"
+        ],
+        "gate": "hypothesis",
+        "k04_2": true,
+        "source_status": [
+          "multiple",
+          "unique"
+        ],
+        "source": [
+          "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"büyükelçi\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ],
+        "comparison": "source_outside",
+        "pairs": [
+          [
+            "[\"ben\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"büyükelçi\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+          ]
+        ],
+        "noun_pairs": [
+          [
+            "[\"ben\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"büyükelçi\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+          ]
+        ]
+      },
+      {
+        "addresses": [
+          "3.110.15/11",
+          "3.110.15/12"
+        ],
+        "signature": "24f9155faa10c563986c3fee3023e8c07d8510d63f03dc30d54a0d5c9d21a03b",
+        "slot": [
+          11,
+          12
+        ],
+        "context": ", senin ismini vermem için bana",
+        "raw": [
+          "senin",
+          "ismini"
+        ],
+        "gate": "hypothesis",
+        "k04_2": false,
+        "source_status": [
+          "multiple",
+          "multiple"
+        ],
+        "source": [
+          "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"isim\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+        ],
+        "comparison": "source_retained",
+        "pairs": [
+          [
+            "[\"se\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"isim\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"se\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"isim\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"isim\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ]
+        ],
+        "noun_pairs": [
+          [
+            "[\"se\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"isim\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"se\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"isim\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ]
+        ]
+      },
+      {
+        "addresses": [
+          "3.110.41/4",
+          "3.110.41/5"
+        ],
+        "signature": "4048b9da5132dd0e8b6e14d13aa4535829b145db5dc7be05214fb3d24d6ae7d7",
+        "slot": [
+          4,
+          5
+        ],
+        "context": "zaten senin kendi iç niyetin önemli",
+        "raw": [
+          "senin",
+          "kendi"
+        ],
+        "gate": "hypothesis",
+        "k04_2": false,
+        "source_status": [
+          "multiple",
+          "multiple"
+        ],
+        "source": [
+          "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"kendi\",\"PRON\",[[\"POSS_3_SING\",\"-\"]],\"PRON\"]"
+        ],
+        "comparison": "source_outside",
+        "pairs": [
+          [
+            "[\"se\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"kendi\",\"PRON\",[[\"POSS_3_SING\",\"-\"]],\"PRON\"]"
+          ],
+          [
+            "[\"se\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"kendi\",\"PRON\",[[\"POSS_3_SING\",\"-\"]],\"PRON\"]"
+          ]
+        ],
+        "noun_pairs": [
+          [
+            "[\"se\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"kendi\",\"PRON\",[[\"POSS_3_SING\",\"-\"]],\"PRON\"]"
+          ],
+          [
+            "[\"se\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"kendi\",\"PRON\",[[\"POSS_3_SING\",\"-\"]],\"PRON\"]"
+          ]
+        ]
+      },
+      {
+        "addresses": [
+          "3.131.47/11",
+          "3.131.47/12"
+        ],
+        "signature": "078eff05f7897f27837f683d35f48babc142bab462385e28feff27a21d109d62",
+        "slot": [
+          11,
+          12
+        ],
+        "context": ", senin neyine buradan pantolon almak",
+        "raw": [
+          "senin",
+          "neyine"
+        ],
+        "gate": "hypothesis",
+        "k04_2": false,
+        "source_status": [
+          "multiple",
+          "no_label"
+        ],
+        "source": [
+          "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          null
+        ],
+        "comparison": "unscored",
+        "pairs": [
+          [
+            "[\"se\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"ney\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"se\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"ney\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"ne\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"ne\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"ne\",\"PRON\",[[\"POSS_2_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"PRON\"]"
+          ],
+          [
+            "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"ney\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]"
+          ]
+        ],
+        "noun_pairs": [
+          [
+            "[\"se\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"ney\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"se\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"ney\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]"
+          ]
+        ]
+      },
+      {
+        "addresses": [
+          "3.138.43/5",
+          "3.138.43/7"
+        ],
+        "signature": "965bf47fb2a84fdfab6d4059237dd76a446374f50d88b43738b153aa424efbe9",
+        "slot": [
+          5,
+          7
+        ],
+        "context": ", senin yaşam filminden çıkarılacak nice dersler",
+        "raw": [
+          "senin",
+          "filminden"
+        ],
+        "gate": "hypothesis",
+        "k04_2": false,
+        "source_status": [
+          "multiple",
+          "multiple"
+        ],
+        "source": [
+          "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"film\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]"
+        ],
+        "comparison": "source_outside",
+        "pairs": [
+          [
+            "[\"se\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"film\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"se\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"film\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"film\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]"
+          ]
+        ],
+        "noun_pairs": [
+          [
+            "[\"se\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"film\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"se\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"film\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]"
+          ]
+        ]
+      },
+      {
+        "addresses": [
+          "3.138.89/4",
+          "3.138.89/5"
+        ],
+        "signature": "7db808a74b62f468df0c1545bc0c6f60ce5b7b70f140abf202c12e59d8e1182b",
+        "slot": [
+          4,
+          5
+        ],
+        "context": "çekerken senin ışığını kapatır , kavga",
+        "raw": [
+          "senin",
+          "ışığını"
+        ],
+        "gate": "hypothesis",
+        "k04_2": false,
+        "source_status": [
+          "multiple",
+          "multiple"
+        ],
+        "source": [
+          "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"ışık\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+        ],
+        "comparison": "source_retained",
+        "pairs": [
+          [
+            "[\"se\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"ışık\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"se\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"ışık\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"ışık\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ]
+        ],
+        "noun_pairs": [
+          [
+            "[\"se\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"ışık\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"se\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"ışık\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ]
+        ]
+      },
+      {
+        "addresses": [
+          "3.198.99/5",
+          "3.198.99/6"
+        ],
+        "signature": "9b044dc030f07c13e9888758d7bccc5d6ce104a2b40345628454f13e0f022abd",
+        "slot": [
+          5,
+          6
+        ],
+        "context": "niye senin başına geliyor da benim",
+        "raw": [
+          "senin",
+          "başına"
+        ],
+        "gate": "hypothesis",
+        "k04_2": false,
+        "source_status": [
+          "multiple",
+          "multiple"
+        ],
+        "source": [
+          "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"baş\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]"
+        ],
+        "comparison": "source_retained",
+        "pairs": [
+          [
+            "[\"se\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"baş\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"se\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"baş\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"baş\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]"
+          ]
+        ],
+        "noun_pairs": [
+          [
+            "[\"se\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"baş\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"se\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"baş\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]"
+          ]
+        ]
+      },
+      {
+        "addresses": [
+          "3.218.31/0",
+          "3.218.31/1"
+        ],
+        "signature": "15e05c28a400967d2c06d3e9a329ccdfdc172db4eadc840700836b256bf97e6c",
+        "slot": [
+          0,
+          1
+        ],
+        "context": "Benim diğerlerinden farkım , ben",
+        "raw": [
+          "Benim",
+          "diğerlerinden"
+        ],
+        "gate": "hypothesis",
+        "k04_2": false,
+        "source_status": [
+          "multiple",
+          "multiple"
+        ],
+        "source": [
+          "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"diğer\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]"
+        ],
+        "comparison": "source_outside",
+        "pairs": [
+          [
+            "[\"ben\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"diğer\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"ben\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"diğer\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"ben\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"diğer\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]"
+          ]
+        ],
+        "noun_pairs": [
+          [
+            "[\"ben\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"diğer\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"ben\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"diğer\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"ben\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"diğer\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]"
+          ]
+        ]
+      },
+      {
+        "addresses": [
+          "3.307.104/3",
+          "3.307.104/4"
+        ],
+        "signature": "4e766a323ec8d3f076fdff27e2b3108450aedb8e5f44dc3b93f52846fa5332b0",
+        "slot": [
+          3,
+          4
+        ],
+        "context": "duygusu benim çocukları yaz - kış",
+        "raw": [
+          "benim",
+          "çocukları"
+        ],
+        "gate": "hypothesis",
+        "k04_2": false,
+        "source_status": [
+          "multiple",
+          "multiple"
+        ],
+        "source": [
+          "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"çocuk\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+        ],
+        "comparison": "source_outside",
+        "pairs": [
+          [
+            "[\"ben\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"çocuk\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"ben\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"çocuk\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"ben\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"çocuk\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"ben\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"çocuk\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"ben\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"çocuk\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"ben\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"çocuk\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]"
+          ]
+        ],
+        "noun_pairs": [
+          [
+            "[\"ben\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"çocuk\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"ben\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"çocuk\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"ben\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"çocuk\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"ben\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"çocuk\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"ben\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"çocuk\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"ben\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"çocuk\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"]],\"NOUN\"]"
+          ]
+        ]
+      },
+      {
+        "addresses": [
+          "3.308.6/1",
+          "3.308.6/3"
+        ],
+        "signature": "cefe4da6f2d47af63d3390c28bdb12b5b6c94481f0ffa72c755cd085ba20b3f9",
+        "slot": [
+          1,
+          3
+        ],
+        "context": "İşte benim dünya şekeri fırlama kızım artık",
+        "raw": [
+          "benim",
+          "şekeri"
+        ],
+        "gate": "hypothesis",
+        "k04_2": false,
+        "source_status": [
+          "multiple",
+          "multiple"
+        ],
+        "source": [
+          "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"şeker\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ],
+        "comparison": "source_outside",
+        "pairs": [
+          [
+            "[\"ben\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"şeker\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"ben\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"şeker\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+          ]
+        ],
+        "noun_pairs": [
+          [
+            "[\"ben\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"şeker\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"ben\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"şeker\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+          ]
+        ]
+      },
+      {
+        "addresses": [
+          "3.315.1/13",
+          "3.315.1/14"
+        ],
+        "signature": "009d7de52340f8712a28797677fd453b4b0dfa1d00407f4c42a1780b0bd31ec2",
+        "slot": [
+          13,
+          14
+        ],
+        "context": "patron benim yanıtı Kararı eli taşın",
+        "raw": [
+          "benim",
+          "yanıtı"
+        ],
+        "gate": "hypothesis",
+        "k04_2": false,
+        "source_status": [
+          "multiple",
+          "multiple"
+        ],
+        "source": [
+          "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"yanıt\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+        ],
+        "comparison": "source_outside",
+        "pairs": [
+          [
+            "[\"ben\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"yanıt\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+          ]
+        ],
+        "noun_pairs": [
+          [
+            "[\"ben\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"yanıt\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+          ]
+        ]
+      },
+      {
+        "addresses": [
+          "3.357.12/23",
+          "3.357.12/24"
+        ],
+        "signature": "c356036e03ccae8c527ec1f1e18f9f599473b7ad0f8bce058f351fbba16ba9a6",
+        "slot": [
+          23,
+          24
+        ],
+        "context": "olsaydı senin yaşında olurdu demişti .",
+        "raw": [
+          "senin",
+          "yaşında"
+        ],
+        "gate": "hypothesis",
+        "k04_2": false,
+        "source_status": [
+          "multiple",
+          "multiple"
+        ],
+        "source": [
+          "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"yaş\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]"
+        ],
+        "comparison": "source_retained",
+        "pairs": [
+          [
+            "[\"se\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"yaş\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"se\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"yaş\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"se\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"yaş\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"se\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"yaş\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"yaş\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"yaş\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]"
+          ]
+        ],
+        "noun_pairs": [
+          [
+            "[\"se\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"yaş\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"se\",\"NOUN\",[[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"yaş\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"se\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"yaş\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"se\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"NOUN\"]",
+            "[\"yaş\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]"
+          ]
+        ]
+      }
+    ]
+  },
+  "next_proposed": "P441"
+}

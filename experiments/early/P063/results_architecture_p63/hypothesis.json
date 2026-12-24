@@ -1,0 +1,19 @@
+{
+  "version": "P63",
+  "hypothesis": "Reconstruct exact P21 records and lookup keys from compact templates, interned byte values and a read-only binary image; never materialize the full codec during inference.",
+  "ids": "All 345127 existing IDs and exact original surface bytes remain unchanged. No new allocation, normalization, morphology or model training.",
+  "baseline": "The P61 early-loader execution used in P62, fresh installed payload process.",
+  "bpe_comparator": "Frozen P56 standard byte-BPE, 26930 tokens; no retraining.",
+  "measurement": "Three fresh serial processes per arm, balanced order; 14 fixed documents plus 28 repeats. Same direct in-process API for every arm, no profiler/audit or forced GC while timing. Actual worker RSS and peak RSS, private commit and initial load reported.",
+  "acceptance": {
+    "all_ids_records_lookup_order_surfaces_metadata_and_regression_exact": true,
+    "final_rss_reduction_min_percent": 15,
+    "cold_encode_regression_max_percent": 10,
+    "warm_encode_regression_max_percent": 20,
+    "load_regression_max_percent": 25,
+    "extra_decode_time_for_28_calls_max_seconds": 0.1
+  },
+  "bpe_memory_is_not_an_acceptance_quota": true,
+  "new_accuracy_claim": false,
+  "stable_release_and_packages_changed": false
+}

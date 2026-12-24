@@ -1,0 +1,326 @@
+{
+  "stage": "P83",
+  "status": "COMPLETE",
+  "engineering": "PASS",
+  "bpe_superiority_demonstrated": false,
+  "representation": {
+    "status": "PASS",
+    "groups": {
+      "panel": {
+        "documents": 84,
+        "old_positions": 33173,
+        "packed_positions": 30300,
+        "packed_wire_bytes": 95898,
+        "u32_bytes": 132692,
+        "varint_bytes": 63461,
+        "affix_blocks": 3471,
+        "affix_atoms": 6344,
+        "bpe_positions": 18310,
+        "packed_vs_original_ratio": 0.9133934223615591,
+        "packed_vs_bpe_ratio": 1.654833424358274
+      },
+      "train": {
+        "documents": 1600,
+        "old_positions": 158189,
+        "packed_positions": 144758,
+        "packed_wire_bytes": 480081,
+        "u32_bytes": 632756,
+        "varint_bytes": 314181,
+        "affix_blocks": 16891,
+        "affix_atoms": 30322,
+        "bpe_positions": 66241,
+        "packed_vs_original_ratio": 0.9150952341818963,
+        "packed_vs_bpe_ratio": 2.185323289201552
+      },
+      "evaluation": {
+        "documents": 400,
+        "old_positions": 37191,
+        "packed_positions": 34089,
+        "packed_wire_bytes": 112609,
+        "u32_bytes": 148764,
+        "varint_bytes": 73402,
+        "affix_blocks": 3878,
+        "affix_atoms": 6980,
+        "bpe_positions": 16957,
+        "packed_vs_original_ratio": 0.9165927240461402,
+        "packed_vs_bpe_ratio": 2.0103202217373357
+      }
+    },
+    "max_affix_chain": 6,
+    "semantic_atoms": 752,
+    "physical_affix_ids": 2243,
+    "train_physical_templates": 1769,
+    "train_semantic_templates": 1689,
+    "evaluation_template_coverage": {
+      "blocks": 3878,
+      "physical_unseen": 193,
+      "semantic_unseen": 172
+    },
+    "documents": 2084,
+    "roundtrip": 2084,
+    "new_independent_accuracy_claim": false
+  },
+  "classification": {
+    "fixed": {
+      "arms": {
+        "bpe": {
+          "mean_macro_f1": 0.7799586155381442,
+          "macro_f1_by_seed": [
+            0.77997799779978,
+            0.7824660103141117,
+            0.7774318385005408
+          ],
+          "mean_accuracy": 0.7799999999999999,
+          "mean_log_loss": 0.9433834474265739,
+          "steps_by_seed": [
+            1000,
+            1000,
+            1000
+          ],
+          "mean_train_seconds": 11.015260733567024,
+          "mean_tensor_prepare_seconds": 0.0898312665716124,
+          "mean_macs": 15098411520.0,
+          "parameters": 198937,
+          "weight_bytes": 795748,
+          "mean_forward_evaluation_seconds": 0.09861496670055203
+        },
+        "p82": {
+          "mean_macro_f1": 0.7963990656405086,
+          "macro_f1_by_seed": [
+            0.8045112781954887,
+            0.7873391752512837,
+            0.7973467434747528
+          ],
+          "mean_accuracy": 0.7966666666666667,
+          "mean_log_loss": 1.1752683908175179,
+          "steps_by_seed": [
+            1000,
+            1000,
+            1000
+          ],
+          "mean_train_seconds": 29.04095096695043,
+          "mean_tensor_prepare_seconds": 0.10101026629369396,
+          "mean_macs": 59367351552.0,
+          "parameters": 198937,
+          "weight_bytes": 795748,
+          "mean_forward_evaluation_seconds": 0.35863410005307134
+        },
+        "opaque": {
+          "mean_macro_f1": 0.799821462962171,
+          "macro_f1_by_seed": [
+            0.799754699506896,
+            0.799754699506896,
+            0.7999549898727214
+          ],
+          "mean_accuracy": 0.8000000000000002,
+          "mean_log_loss": 1.0204839862244386,
+          "steps_by_seed": [
+            1000,
+            1000,
+            1000
+          ],
+          "mean_train_seconds": 28.26543356658658,
+          "mean_tensor_prepare_seconds": 0.10108093355665915,
+          "mean_macs": 53961275136.0,
+          "parameters": 198937,
+          "weight_bytes": 795748,
+          "mean_forward_evaluation_seconds": 0.32175366661006893
+        },
+        "structured": {
+          "mean_macro_f1": 0.8015698411961457,
+          "macro_f1_by_seed": [
+            0.7949179671868748,
+            0.8074410288150746,
+            0.8023505275864873
+          ],
+          "mean_accuracy": 0.8016666666666667,
+          "mean_log_loss": 1.1029821088641922,
+          "steps_by_seed": [
+            1000,
+            1000,
+            1000
+          ],
+          "mean_train_seconds": 28.970854000013787,
+          "mean_tensor_prepare_seconds": 0.41294046605859575,
+          "mean_macs": 54485239296.0,
+          "parameters": 217609,
+          "weight_bytes": 870436,
+          "mean_forward_evaluation_seconds": 0.325530666654231
+        }
+      },
+      "structured_minus": {
+        "bpe": {
+          "point": 0.021611225658001554,
+          "low": -0.017292060554269163,
+          "high": 0.061809628661808495
+        },
+        "p82": {
+          "point": 0.005170775555637164,
+          "low": -0.01329842711808513,
+          "high": 0.024147948163227042
+        },
+        "opaque": {
+          "point": 0.0017483782339746679,
+          "low": -0.024336581915006008,
+          "high": 0.027321733547777054
+        }
+      },
+      "interval": "Paired movie-cluster percentile bootstrap, 2000 replicates, mean over three seeds; reused evaluation, not independent new accuracy evidence."
+    },
+    "matched": {
+      "arms": {
+        "bpe": {
+          "mean_macro_f1": 0.7832989092795968,
+          "macro_f1_by_seed": [
+            0.7849946248656217,
+            0.7849516141131755,
+            0.7799504888599935
+          ],
+          "mean_accuracy": 0.7833333333333333,
+          "mean_log_loss": 1.278262165576253,
+          "steps_by_seed": [
+            3940,
+            3925,
+            3936
+          ],
+          "mean_train_seconds": 41.21495173324365,
+          "mean_tensor_prepare_seconds": 0.35078483358180773,
+          "mean_macs": 59356115328.0,
+          "parameters": 198937,
+          "weight_bytes": 795748,
+          "mean_forward_evaluation_seconds": 0.10092323336478633
+        },
+        "p82": {
+          "mean_macro_f1": 0.7963990656405086,
+          "macro_f1_by_seed": [
+            0.8045112781954887,
+            0.7873391752512837,
+            0.7973467434747528
+          ],
+          "mean_accuracy": 0.7966666666666667,
+          "mean_log_loss": 1.1752683908175179,
+          "steps_by_seed": [
+            1000,
+            1000,
+            1000
+          ],
+          "mean_train_seconds": 29.04095096695043,
+          "mean_tensor_prepare_seconds": 0.10101026629369396,
+          "mean_macs": 59367351552.0,
+          "parameters": 198937,
+          "weight_bytes": 795748,
+          "mean_forward_evaluation_seconds": 0.3617043666696797
+        },
+        "opaque": {
+          "mean_macro_f1": 0.7989951497452465,
+          "macro_f1_by_seed": [
+            0.8046875,
+            0.7923429593630182,
+            0.7999549898727214
+          ],
+          "mean_accuracy": 0.7991666666666667,
+          "mean_log_loss": 1.041330492851532,
+          "steps_by_seed": [
+            1100,
+            1102,
+            1100
+          ],
+          "mean_train_seconds": 31.08730159989985,
+          "mean_tensor_prepare_seconds": 0.1112298335453185,
+          "mean_macs": 59325744384.0,
+          "parameters": 198937,
+          "weight_bytes": 795748,
+          "mean_forward_evaluation_seconds": 0.3207574666303117
+        },
+        "structured": {
+          "mean_macro_f1": 0.799899342411767,
+          "macro_f1_by_seed": [
+            0.7949179671868748,
+            0.8024888900000625,
+            0.8022911700483636
+          ],
+          "mean_accuracy": 0.8000000000000002,
+          "mean_log_loss": 1.1217718826958183,
+          "steps_by_seed": [
+            1083,
+            1091,
+            1092
+          ],
+          "mean_train_seconds": 31.596566066795884,
+          "mean_tensor_prepare_seconds": 0.44944776607250486,
+          "mean_macs": 59315321088.0,
+          "parameters": 217609,
+          "weight_bytes": 870436,
+          "mean_forward_evaluation_seconds": 0.3208139666627782
+        }
+      },
+      "structured_minus": {
+        "bpe": {
+          "point": 0.01660043313217019,
+          "low": -0.0268096477777548,
+          "high": 0.05976644312394836
+        },
+        "p82": {
+          "point": 0.003500276771258415,
+          "low": -0.014688207584720937,
+          "high": 0.022184186043515866
+        },
+        "opaque": {
+          "point": 0.0009041926665204203,
+          "low": -0.023874081523636275,
+          "high": 0.02578275330631844
+        }
+      },
+      "interval": "Paired movie-cluster percentile bootstrap, 2000 replicates, mean over three seeds; reused evaluation, not independent new accuracy evidence."
+    }
+  },
+  "tokenizer_benchmark": {
+    "bpe": {
+      "first14_seconds": 0.003919999988283962,
+      "warm14_seconds": 0.0021779499511467293,
+      "load_seconds": 0.10096579999662936,
+      "rss_first_mib": 24.9140625,
+      "packing_seconds": 0.0,
+      "positions": 798
+    },
+    "p83": {
+      "first14_seconds": 2.8310908999992535,
+      "warm14_seconds": 0.24375909996160772,
+      "load_seconds": 0.6838184999942314,
+      "rss_first_mib": 12.63671875,
+      "packing_seconds": 0.00011139999999999998,
+      "positions": 1649
+    }
+  },
+  "end_to_end_research_classifier": {
+    "bpe": {
+      "first14_seconds": 0.010082099994178861,
+      "warm14_seconds": 0.007807549991412088,
+      "rss_sum_first_mib": 43.2890625,
+      "feature_tensor_seconds": 0.0017243999463971704,
+      "model_seconds": 0.004494900000281632,
+      "encoding_seconds": 0.0038036000332795084
+    },
+    "structured": {
+      "first14_seconds": 2.8606508999946527,
+      "warm14_seconds": 0.2617113500018604,
+      "rss_sum_first_mib": 49.37109375,
+      "feature_tensor_seconds": 0.006484300043666735,
+      "model_seconds": 0.013448799989419058,
+      "encoding_seconds": 2.8401100000191946
+    }
+  },
+  "validation": {
+    "roundtrip_documents": 2084,
+    "malformed_rejected": 150,
+    "random_streams": 50,
+    "full_result_smoke": 12,
+    "fresh_evaluation_id_checks": 14,
+    "model_reloads": 12,
+    "numerical_gradient_max_error": 1.433539811568955e-11
+  },
+  "public_default_changed": false,
+  "closed_test_used": false,
+  "new_independent_accuracy_claim": false,
+  "not_generative_llm": true
+}

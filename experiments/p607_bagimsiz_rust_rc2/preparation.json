@@ -1,0 +1,265 @@
+{
+  "phase": "P607",
+  "runner": "user",
+  "scope": "RUST_PORTABLE_VS_P606_DEV_P225",
+  "version": "v0.2.0-rc.2",
+  "sources": {
+    "kaynaklar.json": "f048c275b4ce45b5ead5b352cba93b1460864083bf6b7303abeef15af68508dd",
+    "aktarim.json": "1fcad95001265f86dfc0865c0e4cb9b4f7e9f5d8f08b1fdcfa06e59735d887a7"
+  },
+  "upstream": "d885d1c4624af3a44574e7716017e564f04b9b55eb6e14b346ee80a10dba1d5f",
+  "source_tag": "34d12c670d3ba4cadeee2be0a5feb8aa742eaf33fdc370cd436dba8e320e9427",
+  "platform": "x86_64-pc-windows-msvc",
+  "archive": "TurkTokenizer-v0.2.0-rc.2-windows-x64-rust.zip",
+  "package": {
+    "__init__.py": "598a73e8ab659faff858628564d4a0610c064ec25d6ddc896984c955795ba829",
+    "BASLAT.cmd": "a9c3d597c70eff90ddb79be87bbfef076dabe3a1a117c1aa46f551c6907f8fc2",
+    "dagitim/DEMO.cmd": "c791200a82c5a02eb69e6e8982ef02fe672b02672cea51f1c741b702f65c9572",
+    "dagitim/README.md": "5494c3d07c7336c78bd426f573784f5432157edd321a5c2fc74fee093899e4b5",
+    "dagitim/RELEASE_NOTES.md": "17044201b003beec2f30825c3c2053fc46f792e83d88f27c4f7a1db2e6fee5ff",
+    "hazirla.py": "5464bfc7b3e52985a7dc515fa5c53b6453a2777892d5444d8b05ae6e826262b0",
+    "istemci.py": "f9d4d930006f28a6074663123f9818eee2cf2a861c8bba3649a233a61e8ca6ab",
+    "karsilastir.py": "ceecb6344e0e033a6226beefe6c4da10a9993d17daa100f930c67dbd9bda7786",
+    "paket.py": "2eace5acbd4b53bc859c779fee4b17dcaa44db9aa36adeb50fa15c180a4c08e1",
+    "rapor.py": "c4686f602afa05c2b011e3a0b0f9791f719fe8a48fa47b7e49551a69699d8d5d",
+    "README.md": "58051f884394c3aa1647f9505c61ee58f8e44788999c84cf2d083bb1c938fd64",
+    "run.py": "de61ca77de75961ae76b3380b81ab38833fe53d6d60e3707631cb6fc0a0b66d3",
+    "rust/app.rs": "bfcc18067fd97e558ba6648b7c2df64154fb024b0694ecf029eb5a68c1513e1c"
+  },
+  "assets": {
+    "data/bpe.bin": "ffe701e3142bfeeea2048e327681fd27ed238d53f3075cb5df0ae116b72ff883",
+    "data/codec/lookup-index.bin": "f142b4051e635f6f9f8f8fbf9b18f7db9a8a2ef99dbe4e8612be46c7da65f241",
+    "data/codec/lookup.bin": "a7300f60bfdf024d6fa74b7bcfedee1f2cf45d88abb68257d8bc23e373941d9b",
+    "data/codec/surfaces.bin": "9782544162206ee6053ab2f1ae0be94083ee848c89d2e98cf18454c22db776cd",
+    "data/frames.json": "ba872a923107d8142b77c15f00b06567459fc8f5bd9e5a37da35ed8ced6aecef",
+    "data/freq/paths.bin": "491e5c876ccba30956be6bce1161ce06fc5bed2835455e9aaa4fab9facf2a73c",
+    "data/freq/words.bin": "19f0880515463c628c4f26c5ee0e6aa809af0ee6b7c0fa1575ee64000d286374",
+    "data/lex/bound_seeds.bin": "dc0df2e984c8877401cc16ed26600d20a449306ff8edbf0432c4ff5585cb8888",
+    "data/lex/lex_by_stem.bin": "2a60110580663429e84ca26f2f22eda57e97ec2ed9bb9ef2f27acb98fd0c5a2d",
+    "data/lex/lex_entries.bin": "07c3d7006d963862b3a8c7effabc53af3e7c84b94f2c27a2aa26e72b923fba89",
+    "data/lex/lex_seed_index.bin": "2e13fbb1d63688903c483cb1f545e05a4304ee6f33dc8204be0f45fdd59fd2d8",
+    "data/lex/lexemes.bin": "aade8470f36ea013200a1d0ee45b8abe7d12457479dd4f28eaceb7fc096a5001",
+    "data/lex/name_readings.bin": "8147ec02cefc02422df3f747fb846f524fbc7586d8bbb9571d1c6506d85bfebc",
+    "data/lex/replay_lexemes.bin": "dd2bdb55269f48d25db95c0469dbe720a794cc215dfd8e7a160944b8149b93f6",
+    "data/projection.bin": "68e1bfdf1d2e566e82e14f8c27d98eaf316e3ecf7b7f9e8e341022cf7fa7bf48",
+    "data/surface/compound-ids.bin": "abe326a5ba40fd2a94dc7724c58271579e91c0a6a82e4b4acbab64fa1ac996b2",
+    "data/surface/surface-flags.bin": "687aa1cd4cfb35a0810a049fa49c31a32b11612cabe7cacee31162c1e885639f",
+    "data/surface/surface-licenses.bin": "609c987258ee1bfb357699bd1a9ccfe2c5682a8f30dab224e54e347145134cab",
+    "data/weights-f32.bin": "f8a433ac25c766b86690d36a244e44518cb71cb2cefed9ad70726be88ece8a5e",
+    "models/A.bin": "e924b8717e196a1e80bb9071af2933d7c1fc1cf4da7714c50f1bd4cb79934673",
+    "models/A.json": "3893414b2d7e3a0769008aa706eb054c489450e2b371689a59a156a17c13746f",
+    "models/B.bin": "352f023a0eae3e9eb38785595eeb2402572d08e94a3615f8e3c3ca07d42f9c52",
+    "models/B.json": "6b987728fb6c99ce444e76e41b5ceb3af54fead437961b7d77c3a0679430803b",
+    "models/models.json": "36852af83c0a03564075e73428c232463cefba479ea8c186da665a6183142467",
+    "models/p185.json": "0e7b632c94dd017feccada121f6338f394e3d50efd7cdfdc90183550df868cc1",
+    "models/paths.bin": "18becdfdb67c5e669e1933b025802558b12f9ee8224e888d7906d079c437e10a",
+    "models/words.bin": "1c0fcf634101bcaf8c7e4a1a7f802a564349ff4e68be057a39c3e4b5df2dc801"
+  },
+  "reference": "20261224T185546133228Z",
+  "models": {
+    "P185": {
+      "a1": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+      "a3": "P181C:P21:66f32acc629b41b43dbc90b20c92fa09c587fcff06f368c90c9bbebe6173112b:90af1a6da18ec6e570263106f5c5e0d17b7d6bbbd2474511266991d1c76f71c6:294cac0e56c43242fbd0f9faf446f0a87a74d5300ac05a12d2fe540cd6649e81:0fbc653fe42f2689968f9694a69ed149caca489f18bd375d2351c61f749b9ae8:ce380cab054137985c3ec75ba67c2cf0d253d1c162379ee057ce1c12ec7d79b8:540ec3b4348f9fceaeb3e1f7f738ac2974da6d9527da5f017edefa4b77427f41:isaret",
+      "a2": "P185:68e221038b5d1375b4b2670d79c2df849fe80a632a2a53e0f7685546869f76ea:P184:09fcd83d85a181643c27c6c306255d66dd1e88560d93d842b28789e6a20490ee"
+    },
+    "A": {
+      "a1": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+      "a2": "P562:A:6e485f6da29417a2b6a7723e028e778368ff116091962ccc578b9f85ac5c45f5",
+      "a3": "P561:A:b568bc0e3f67e06058f10c74c9edacf512f62567a2d1f97e4111013a028d6a4b"
+    },
+    "B": {
+      "a1": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+      "a2": "P562:B:c8648665fad073fb2926bf347896daef8e68e39baf62124a3351111f87f8f4e4",
+      "a3": "P561:B:036479fdce368fc44681e0723fc5fc70269019c200affad47f92f816a56aa4e8"
+    }
+  },
+  "thresholds": {
+    "A": 0.9606343680306926,
+    "B": 0.9630253023322626
+  },
+  "a1_contract_id": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "targets": {
+    "sentences": 2497,
+    "spans": 65129,
+    "positions": 28450,
+    "slots": 28065,
+    "candidates": 73014,
+    "paths": 75176,
+    "tokens": 99675,
+    "accepted": 23708,
+    "aligned": 23706,
+    "unaligned": 2,
+    "correct": 22259,
+    "wrong": 150,
+    "unknown": 1297,
+    "bpe": 4634,
+    "split": 110,
+    "applied": 238,
+    "veto": 0,
+    "same_positions": 28450,
+    "same_sequences": 2497,
+    "token_scored": 21781,
+    "token_ok": 21680,
+    "multi_scored": 586,
+    "multi_hit": 581,
+    "lost_correct": 0,
+    "lost_token": 0,
+    "new_wrong": 0
+  },
+  "guards": {
+    "original": 22021,
+    "original_token": 21458,
+    "gains": 238,
+    "token_gains": 222,
+    "same_ids": 12,
+    "prior4": 4,
+    "correct": 22259,
+    "token": 21680,
+    "remaining": 150,
+    "gaps": 98,
+    "suspect": 41,
+    "pending": 6,
+    "multiple": 5,
+    "blocks": 27,
+    "history": 489,
+    "panel": 515,
+    "unaligned": 2
+  },
+  "panels": {
+    "DEV": [
+      1985,
+      23478
+    ],
+    "P225": [
+      512,
+      4972
+    ]
+  },
+  "stages": [
+    {
+      "stage": "P574",
+      "arm": "iyelik",
+      "last_step_gains": 15
+    },
+    {
+      "stage": "P575",
+      "arm": "baglam",
+      "last_step_gains": 7
+    },
+    {
+      "stage": "P576",
+      "arm": "yapisal",
+      "last_step_gains": 6
+    },
+    {
+      "stage": "P577",
+      "arm": "ek",
+      "last_step_gains": 7
+    },
+    {
+      "stage": "P579",
+      "arm": "baglam",
+      "last_step_gains": 14
+    },
+    {
+      "stage": "P581",
+      "arm": "kosul",
+      "last_step_gains": 8
+    },
+    {
+      "stage": "P582",
+      "arm": "dar",
+      "last_step_gains": 22
+    },
+    {
+      "stage": "P583",
+      "arm": "baglam",
+      "last_step_gains": 12
+    },
+    {
+      "stage": "P584",
+      "arm": "genis",
+      "last_step_gains": 30
+    },
+    {
+      "stage": "P585",
+      "arm": "genis",
+      "last_step_gains": 19
+    },
+    {
+      "stage": "P586",
+      "arm": "baglam",
+      "last_step_gains": 3
+    },
+    {
+      "stage": "P587",
+      "arm": "ipucu",
+      "last_step_gains": 41
+    },
+    {
+      "stage": "P588",
+      "arm": "ad",
+      "last_step_gains": 0
+    },
+    {
+      "stage": "P589",
+      "arm": "genis",
+      "last_step_gains": 19
+    },
+    {
+      "stage": "P590",
+      "arm": "genis",
+      "last_step_gains": 2
+    },
+    {
+      "stage": "P591",
+      "arm": "genis",
+      "last_step_gains": 12
+    },
+    {
+      "stage": "P592",
+      "arm": "genis",
+      "last_step_gains": 9
+    },
+    {
+      "stage": "P593",
+      "arm": "genis",
+      "last_step_gains": 6
+    },
+    {
+      "stage": "P594",
+      "arm": "genis",
+      "last_step_gains": 2
+    },
+    {
+      "stage": "P596",
+      "arm": "genis",
+      "last_step_gains": 0
+    },
+    {
+      "stage": "P597",
+      "arm": "genis",
+      "last_step_gains": 4
+    }
+  ],
+  "checks": {
+    "python_syntax": true,
+    "imports": true,
+    "rust_metadata": true,
+    "rustfmt_app": true,
+    "rust_source_count": 61,
+    "runtime_files": 27,
+    "executable_built": false,
+    "zip_generated": false,
+    "clean_install_run": false
+  },
+  "experiment_started": false,
+  "training_applied": false,
+  "calibration_applied": false,
+  "thresholds_changed": false,
+  "sealed_test_used": false,
+  "independent_result": false,
+  "production_changed": false,
+  "development_only": true,
+  "published": false
+}

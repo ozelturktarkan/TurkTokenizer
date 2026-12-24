@@ -1,0 +1,120 @@
+{
+  "phase": "P459",
+  "preparation": "0cbbb6a7c3e96245a54b6b96a21c841f17d324b05d5b21e1ac24a9f4524937dd",
+  "a1_contract_id": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "split": "P459 · 19 TRAIN konumu · K01.1 ve K03.3",
+  "agent_draft": true,
+  "sealed_test_used": false,
+  "applied": false,
+  "production_changed": false,
+  "training_applied": false,
+  "calibration_applied": false,
+  "source_run": "20261220T111240358710Z",
+  "split_counts": {
+    "targets": 19,
+    "traces": 1220,
+    "stages": {
+      "sifat": {
+        "total": 19,
+        "proposals": 19,
+        "deferred": 0,
+        "wrong_type": 4,
+        "by_branch": {
+          "K01.1": 19,
+          "K03.3": 0
+        },
+        "typed": 15,
+        "left": 15,
+        "head": 17,
+        "pair": 15,
+        "single": 2
+      },
+      "ad": {
+        "total": 19,
+        "proposals": 19,
+        "deferred": 0,
+        "wrong_type": 15,
+        "by_branch": {
+          "K01.1": 0,
+          "K03.3": 19
+        },
+        "typed": 4,
+        "left": 4,
+        "head": 17,
+        "pair": 2,
+        "single": 2
+      },
+      "yerel": {
+        "total": 19,
+        "proposals": 1,
+        "deferred": 18,
+        "wrong_type": 0,
+        "by_branch": {
+          "K01.1": 1,
+          "K03.3": 0
+        },
+        "typed": 1,
+        "left": 1,
+        "head": 1,
+        "pair": 1,
+        "single": 1
+      },
+      "ortak": {
+        "total": 19,
+        "proposals": 6,
+        "deferred": 13,
+        "wrong_type": 0,
+        "by_branch": {
+          "K01.1": 3,
+          "K03.3": 3
+        },
+        "typed": 6,
+        "left": 6,
+        "head": 4,
+        "pair": 4,
+        "single": 2
+      },
+      "genis": {
+        "total": 19,
+        "proposals": 15,
+        "deferred": 4,
+        "wrong_type": 0,
+        "by_branch": {
+          "K01.1": 12,
+          "K03.3": 3
+        },
+        "typed": 15,
+        "left": 15,
+        "head": 13,
+        "pair": 13,
+        "single": 4
+      }
+    },
+    "head_differences": [
+      "2.1.6636/1",
+      "2.1.904/14"
+    ],
+    "reasons": {
+      "yalin_ad_ve_farkli_hal": 3,
+      "tur_acik": 10,
+      "olcu_rakibi": 2,
+      "kalip_rakibi": 1,
+      "esgudum_ve_zarf": 2,
+      "derece": 1
+    },
+    "sensitive": 4,
+    "prior_349": 3,
+    "kept": 3,
+    "outer": 2
+  },
+  "finished_utc": "2026-12-20T11:40:04.842608+00:00",
+  "checks": 45,
+  "outputs": {
+    "izler.jsonl": "da7ed89c993e39d118d979244dad52785dbd3d9521187959f3ae44efb557cac8",
+    "inceleme.tsv": "b8e83b39897cfa649bd02e1a19b6cb302c81f3b35b69cf262f9fe5e25132d89d",
+    "karsilastirma.json": "5610e167e0a21486e7abe5fe22a98407c2baf900b1c8f86b771214415f38a2bb",
+    "kontroller.json": "eb09f631a3eec3ab62ec7fb4c97e562e8c124fb96ea73be1b77e7e4c284332b9",
+    "result.json": "bdddcddc21514a52572f0f146ed4b0d4cf9df8bcdcb0585fdd7084adde8a44df",
+    "SONUC.md": "47b54170e364590d3ba338f2d0d5626959b81a107220e8d8d97919c2c91f4de4"
+  }
+}

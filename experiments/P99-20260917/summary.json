@@ -1,0 +1,14 @@
+{
+  "stage": "P99",
+  "status": "FAILED",
+  "engineering": "FAIL",
+  "phase": "build separate JSON oracle",
+  "production_library_and_executable_built": true,
+  "oracle_compilation_passed": false,
+  "validation_or_benchmark_ran": false,
+  "performance_gain_claimed": false,
+  "reason": "Oracle included frozen search_json plus complete rule_values module; rule_values also depends on rule_data and surface. Engine build passed; separate oracle failed E0433 before validation/freeze/timing.",
+  "recovery": "P100 repeats same isolated JSON hypothesis against P98. Extract exact frozen quote and float helpers only into oracle_primitives.rs; retain frozen full json.rs as reference. Do not import unrelated rule_values/wire dependency tree.",
+  "event_path": "V:\\TurkTokenizer\\Deneyler\\completion-controller-v1\\events\\P99-20260917.json",
+  "event_status": "failed"
+}

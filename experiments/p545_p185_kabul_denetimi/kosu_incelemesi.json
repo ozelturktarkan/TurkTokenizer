@@ -1,0 +1,339 @@
+{
+  "phase": "P545",
+  "run": "20261223T032739225059Z",
+  "panels": {
+    "DEV": {
+      "positions": 412,
+      "sentences": 332,
+      "mismatches": 24,
+      "protected": 388,
+      "absent": 12,
+      "reachable": 12,
+      "reachable_same_ids": 1,
+      "reachable_different_ids": 11,
+      "reference_rank": {
+        "2": 10,
+        "3": 1,
+        "5": 1
+      },
+      "choice_changes": 0,
+      "similar_controls": 22,
+      "review_priority": {
+        "Kanonik tür": 1,
+        "Önce kaynak ve bağlam": 10,
+        "Öncelikli bağlam": 1,
+        "A1 ve kaynak": 12
+      }
+    },
+    "P225": {
+      "positions": 103,
+      "sentences": 90,
+      "mismatches": 7,
+      "protected": 96,
+      "absent": 3,
+      "reachable": 4,
+      "reachable_same_ids": 2,
+      "reachable_different_ids": 2,
+      "reference_rank": {
+        "2": 4
+      },
+      "choice_changes": 0,
+      "similar_controls": 3,
+      "review_priority": {
+        "Kanonik tür": 2,
+        "Öncelikli bağlam": 2,
+        "A1 ve kaynak": 3
+      }
+    }
+  },
+  "groups": {
+    "A": {
+      "name": "Sıfat-fiilin sağındaki ad",
+      "count": 3,
+      "panels": {
+        "DEV": 1,
+        "P225": 2
+      },
+      "ids_match": 3,
+      "control_overlap": {
+        "DEV": 0,
+        "P225": 0
+      },
+      "addresses": [
+        "DEV/3.58.59/53:63",
+        "P225/tr-blog:00000449:S012/31:42",
+        "P225/tr-forum:00000150:S035/30:40"
+      ]
+    },
+    "B": {
+      "name": "Çoğul, kişi ve iyelik",
+      "count": 4,
+      "panels": {
+        "DEV": 4,
+        "P225": 0
+      },
+      "ids_match": 0,
+      "control_overlap": {
+        "DEV": 2,
+        "P225": 3
+      },
+      "addresses": [
+        "DEV/3.124.41/181:193",
+        "DEV/3.137.54/66:74",
+        "DEV/3.194.32/124:135",
+        "DEV/3.351.9/88:98"
+      ]
+    },
+    "C": {
+      "name": "Kök, tür ve türetme",
+      "count": 6,
+      "panels": {
+        "DEV": 5,
+        "P225": 1
+      },
+      "ids_match": 0,
+      "control_overlap": {
+        "DEV": 7,
+        "P225": 0
+      },
+      "addresses": [
+        "DEV/3.240.50/6:16",
+        "DEV/3.252.33/43:53",
+        "DEV/3.270.4/25:35",
+        "DEV/3.359.7/71:80",
+        "DEV/3.7.3/13:23",
+        "P225/tr-forum:00003285:S048/0:10"
+      ]
+    },
+    "D": {
+      "name": "Cümledeki görev",
+      "count": 3,
+      "panels": {
+        "DEV": 2,
+        "P225": 1
+      },
+      "ids_match": 0,
+      "control_overlap": {
+        "DEV": 13,
+        "P225": 0
+      },
+      "addresses": [
+        "DEV/3.137.18/31:32",
+        "DEV/3.359.28/413:420",
+        "P225/tr-guide:00000691:S038/24:29"
+      ]
+    },
+    "E": {
+      "name": "A1 · kök",
+      "count": 3,
+      "panels": {
+        "DEV": 2,
+        "P225": 1
+      },
+      "ids_match": 0,
+      "control_overlap": null,
+      "addresses": [
+        "DEV/3.172.36/9:13",
+        "DEV/3.172.45/18:22",
+        "P225/tr-blog:00000232:S023/44:57"
+      ]
+    },
+    "F": {
+      "name": "A1 · kök türü",
+      "count": 7,
+      "panels": {
+        "DEV": 6,
+        "P225": 1
+      },
+      "ids_match": 0,
+      "control_overlap": null,
+      "addresses": [
+        "DEV/3.248.23/93:96",
+        "DEV/3.248.25/56:59",
+        "DEV/3.248.3/85:88",
+        "DEV/3.248.49/18:21",
+        "DEV/3.248.6/129:132",
+        "DEV/3.34.25/31:38",
+        "P225/tr-forum:00002939:S016/36:40"
+      ]
+    },
+    "G": {
+      "name": "A1 · ek zinciri",
+      "count": 5,
+      "panels": {
+        "DEV": 4,
+        "P225": 1
+      },
+      "ids_match": 0,
+      "control_overlap": null,
+      "addresses": [
+        "DEV/3.248.76/66:81",
+        "DEV/3.270.41/110:117",
+        "DEV/3.291.6/89:100",
+        "DEV/3.76.11/0:5",
+        "P225/tr-blog:00000657:S028/14:22"
+      ]
+    }
+  },
+  "observations": {
+    "paired": {
+      "choice": {
+        "DEV": 11,
+        "P225": 4
+      },
+      "absent": {
+        "DEV": 12,
+        "P225": 3
+      },
+      "controls": {
+        "DEV": 376,
+        "P225": 96
+      }
+    },
+    "agree": {
+      "choice": {
+        "DEV": 12,
+        "P225": 4
+      },
+      "absent": {
+        "DEV": 12,
+        "P225": 3
+      },
+      "controls": {
+        "DEV": 388,
+        "P225": 96
+      }
+    },
+    "single": {
+      "choice": {
+        "DEV": 0,
+        "P225": 0
+      },
+      "absent": {
+        "DEV": 7,
+        "P225": 3
+      },
+      "controls": {
+        "DEV": 176,
+        "P225": 60
+      }
+    },
+    "same_ids_rival": {
+      "choice": {
+        "DEV": 4,
+        "P225": 3
+      },
+      "absent": {
+        "DEV": 2,
+        "P225": 0
+      },
+      "controls": {
+        "DEV": 30,
+        "P225": 4
+      }
+    },
+    "dik": {
+      "choice": {
+        "DEV": 4,
+        "P225": 2
+      },
+      "absent": {
+        "DEV": 0,
+        "P225": 0
+      },
+      "controls": {
+        "DEV": 10,
+        "P225": 0
+      }
+    },
+    "nominal_zero": {
+      "choice": {
+        "DEV": 4,
+        "P225": 0
+      },
+      "absent": {
+        "DEV": 0,
+        "P225": 0
+      },
+      "controls": {
+        "DEV": 38,
+        "P225": 8
+      }
+    },
+    "choice_changed": {
+      "choice": {
+        "DEV": 0,
+        "P225": 0
+      },
+      "absent": {
+        "DEV": 0,
+        "P225": 0
+      },
+      "controls": {
+        "DEV": 0,
+        "P225": 0
+      }
+    },
+    "multiroot": {
+      "choice": {
+        "DEV": 9,
+        "P225": 2
+      },
+      "absent": {
+        "DEV": 5,
+        "P225": 0
+      },
+      "controls": {
+        "DEV": 148,
+        "P225": 26
+      }
+    }
+  },
+  "review_author": "agent_draft",
+  "overlap_definition": "same ordered pair of (initial POS, ordered tag and transition sequence, final POS) with matching root equality relation, encodable competitor",
+  "ids_definition": {
+    "DEV": "selected sequence among encodings of the canonical reference path",
+    "P225": "selected sequence equal to the P225 full reference sequence"
+  },
+  "mismatches": {
+    "distinct_forms": 26,
+    "documents": 22,
+    "reachable_pair_shapes": 15
+  },
+  "comparison_addresses": [
+    "DEV/3.137.40/0:2",
+    "DEV/3.137.55/0:10",
+    "DEV/3.139.152/0:1",
+    "DEV/3.139.83/6:8",
+    "DEV/3.139.84/23:24",
+    "DEV/3.144.43/7:15",
+    "DEV/3.144.82/0:1",
+    "DEV/3.172.53/73:76",
+    "DEV/3.175.1/97:99",
+    "DEV/3.194.22/12:18",
+    "DEV/3.194.36/33:43",
+    "DEV/3.206.15/140:150",
+    "DEV/3.228.1/130:141",
+    "DEV/3.228.30/0:5",
+    "DEV/3.240.51/51:62",
+    "DEV/3.260.3/87:95",
+    "DEV/3.68.107/36:37",
+    "DEV/3.68.109/46:47",
+    "DEV/3.7.16/96:97",
+    "DEV/3.76.2/3:8",
+    "DEV/3.76.5/3:8",
+    "DEV/3.86.38/66:81",
+    "P225/tr-forum:00001073:S040/55:63",
+    "P225/tr-forum:00002357:S001/30:36",
+    "P225/tr-howto:00000060:S012/20:28"
+  ],
+  "rerun": false,
+  "training_applied": false,
+  "calibration_applied": false,
+  "threshold_search": false,
+  "production_changed": false,
+  "labels_changed": false,
+  "sealed_test_used": false,
+  "independent_result": false,
+  "applied": false
+}

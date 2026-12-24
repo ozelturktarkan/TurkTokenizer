@@ -1,0 +1,188 @@
+{
+  "phase": "P417",
+  "status": "STATIC_INVENTORY_COMPLETE",
+  "archive_only": true,
+  "agent_draft": true,
+  "development_only": true,
+  "independent_human_review": false,
+  "independent_evaluation": false,
+  "a1_contract_id": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "source_changes": 0,
+  "production_changed": false,
+  "training_applied": false,
+  "applied": false,
+  "experiment_started": false,
+  "sealed_test_used": false,
+  "model_training": false,
+  "score_replay": false,
+  "new_selector_errors_counted": 0,
+  "new_train_reviews": 0,
+  "remaining_total": 0,
+  "total": {
+    "branches": 62,
+    "signals": 98,
+    "uses": 131,
+    "signal_counts": {
+      "Y": 44,
+      "S": 42,
+      "A": 6,
+      "C": 3,
+      "B": 3
+    },
+    "use_counts": {
+      "Y": 68,
+      "S": 43,
+      "A": 9,
+      "C": 4,
+      "B": 7
+    }
+  },
+  "focus_families": [
+    "K03",
+    "K04",
+    "K05",
+    "K06",
+    "K18"
+  ],
+  "focus": {
+    "branches": 16,
+    "signals": 23,
+    "uses": 33,
+    "signal_counts": {
+      "Y": 14,
+      "S": 7,
+      "A": 2
+    },
+    "use_counts": {
+      "Y": 21,
+      "S": 8,
+      "A": 4
+    }
+  },
+  "levels": {
+    "B": "Yüzey",
+    "A": "Hedef adayları",
+    "C": "Komşu çifti",
+    "Y": "Sözdizimsel bağ",
+    "S": "Anlam ve gönderge"
+  },
+  "complete_by_inputs": {
+    "B": [],
+    "BA": [],
+    "BAC": []
+  },
+  "single_links": {
+    "hedef_tamlanan": [
+      "K04.2"
+    ],
+    "ilgi_bagi_hedeften_basliyor": [
+      "K05.4"
+    ],
+    "islem_adi_bagi": [
+      "K08.4"
+    ],
+    "ortak_zaman_siniri": [
+      "K11.1",
+      "K11.2"
+    ],
+    "eylem_bagi": [
+      "K13.6"
+    ],
+    "eylemin_tarzi": [
+      "K15.2"
+    ],
+    "nitelik_ada_bagli": [
+      "K15.3",
+      "K16.2"
+    ]
+  },
+  "branches_with_observable": 18,
+  "needs_semantics": 36,
+  "needs_only_syntax_after_BAC": 26,
+  "relation_only": [
+    "K01.3",
+    "K10.1",
+    "K18.1",
+    "K18.2",
+    "K18.3"
+  ],
+  "proposed_links": [
+    "tamlayan_cozuldu",
+    "hedef_tamlanan",
+    "tamlanan_bulundu",
+    "ilgi_bagi_hedeften_basliyor"
+  ],
+  "conditional_branches_with_links": [
+    "K03.1",
+    "K03.2",
+    "K04.2",
+    "K05.4"
+  ],
+  "controls": {
+    "spelling": [
+      "2.1.10/3",
+      "2.1.2607/0",
+      "2.1.6106/8"
+    ],
+    "no_native_path": [
+      "2.1.487/1",
+      "2.1.488/3",
+      "2.1.507/1",
+      "2.1.555/1",
+      "2.1.568/3",
+      "2.1.572/7",
+      "2.1.574/3",
+      "2.1.582/1",
+      "2.1.584/4",
+      "2.1.590/5",
+      "2.1.591/1",
+      "2.1.828/3",
+      "2.1.832/7",
+      "2.1.1655/10",
+      "2.1.1663/13",
+      "2.1.1679/1",
+      "2.1.1682/1",
+      "2.1.1691/1",
+      "2.1.1748/3",
+      "2.1.1934/8",
+      "2.1.1936/3",
+      "2.1.2166/1",
+      "2.1.2328/7",
+      "2.1.2942/1",
+      "2.1.2974/10",
+      "2.1.2979/14",
+      "2.1.2983/4",
+      "2.1.2994/4",
+      "2.1.3231/6",
+      "2.1.3233/1",
+      "2.1.3240/5",
+      "2.1.3257/4",
+      "2.1.3259/23",
+      "2.1.5341/9",
+      "2.1.6118/1",
+      "2.1.6134/1",
+      "2.1.6163/12",
+      "2.1.6164/20",
+      "2.1.6169/7",
+      "2.1.6172/4",
+      "2.1.6182/1",
+      "2.1.6213/9",
+      "2.1.6220/1",
+      "2.1.6243/1",
+      "2.1.6487/5",
+      "2.1.6496/3",
+      "2.1.6502/5",
+      "2.1.6527/3",
+      "2.1.6561/3",
+      "2.1.6578/5",
+      "2.1.6582/1",
+      "2.1.6584/1"
+    ]
+  },
+  "control_groups_disjoint": true,
+  "prior_card_count": 1315,
+  "measured_coverage": null,
+  "automatic_rule": false,
+  "training_ready": false,
+  "next_review": []
+}

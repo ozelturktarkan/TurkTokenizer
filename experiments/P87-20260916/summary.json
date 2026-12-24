@@ -1,0 +1,80 @@
+{
+  "stage": "P87",
+  "status": "COMPLETE",
+  "engineering": "PASS",
+  "created_utc": "2026-09-16T21:13:38.868321+00:00",
+  "feature_oracle": {
+    "status": "PASS",
+    "cases": 5037,
+    "error_cases": 7,
+    "exact_crc_features": 466439,
+    "cases_sha256": "447cb1ecfe08e4a3a849e5341bc749726b2cfc5d246092ed6995d8b3e2390fae",
+    "old_source_sha256": "3ce7a66ae0bd56355b8ab10b321dc5446081a6244fef0446e99b49dee4066c98",
+    "new_source_sha256": "f784a257dec9e6b550e0e57207a02cdab409ad061faa4b9c8eff3c855cf1278c"
+  },
+  "validation": {
+    "exact_full_audits": 484,
+    "exact_physical_id_documents": 2084,
+    "exact_wire_documents": 2084,
+    "utf8_roundtrips": 2084,
+    "exact_unfuse_documents": 2084,
+    "full_smoke_analysis_checks": 48,
+    "extra_cache_audits": 56
+  },
+  "benchmark": {
+    "baseline": {
+      "warm_total_seconds": 0.128781200008234,
+      "warm_encoding_seconds": 0.11849579997942783,
+      "warm_ranking_phase_seconds": 0.0833294,
+      "first_with_load_seconds": 3.5982015999616124,
+      "rss_mib": 41.08203125,
+      "private_commit_mib": 10.953125,
+      "warm_samples": 9,
+      "processes": 3,
+      "positions": 755,
+      "time_range_seconds": [
+        0.12813239998649806,
+        0.13201239999034442
+      ]
+    },
+    "fast": {
+      "warm_total_seconds": 0.09465959999943152,
+      "warm_encoding_seconds": 0.08469349992810749,
+      "warm_ranking_phase_seconds": 0.0491513,
+      "first_with_load_seconds": 3.577902199991513,
+      "rss_mib": 40.81640625,
+      "private_commit_mib": 10.890625,
+      "warm_samples": 9,
+      "processes": 3,
+      "positions": 755,
+      "time_range_seconds": [
+        0.09226209999178536,
+        0.10703429998829961
+      ]
+    },
+    "bpe": {
+      "warm_total_seconds": 0.00793250001152046,
+      "warm_encoding_seconds": 0.0022581999946851283,
+      "warm_ranking_phase_seconds": null,
+      "first_with_load_seconds": 0.13623190004727803,
+      "rss_mib": 40.72265625,
+      "private_commit_mib": 61.33203125,
+      "warm_samples": 9,
+      "processes": 3,
+      "positions": 798,
+      "time_range_seconds": [
+        0.0076778000220656395,
+        0.008322000008774921
+      ]
+    }
+  },
+  "warm_speedup_vs_p86": 1.360466344765955,
+  "warm_time_ratio_vs_bpe": 11.933135816193673,
+  "public_default_changed": false,
+  "all_f32_arithmetic_unchanged": true,
+  "accuracy_superiority_demonstrated": false,
+  "bpe_overall_superiority_demonstrated": false,
+  "new_independent_accuracy_claim": false,
+  "closed_test_used": false,
+  "next_hypothesis": "Profile and reduce per-transition allocation and repeated Unicode work in candidate generation; keep raw candidates and scores exact."
+}

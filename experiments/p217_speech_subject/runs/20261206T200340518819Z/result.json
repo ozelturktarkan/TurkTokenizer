@@ -1,0 +1,137 @@
+{
+  "witness": {
+    "first": "mehmet",
+    "surname": "can",
+    "role": "mühendis",
+    "line": 281667,
+    "phrase": "mühendisi Mehmet Can'ın",
+    "document": "3.78",
+    "sentence": "3.78.1"
+  },
+  "overlap": {
+    "3.78/panel": 0,
+    "IMST:20710000/panel": 0,
+    "tanık/hedef": 0
+  },
+  "focus": {
+    "document": "IMST:20710000",
+    "sentence": "20710000_30",
+    "text": "[Kaynak metin yerel arşivde]",
+    "start": 102,
+    "end": 111,
+    "reference": "[\"karamutlu\",\"PROPN\",[],\"PROPN\"]",
+    "predicate": "konuştu",
+    "offset": 2,
+    "arcs": [
+      [
+        "14",
+        "Karamutlu",
+        "Karamutlu",
+        "PROPN",
+        "Prop",
+        "Case=Nom|Number=Sing|Person=3",
+        "13",
+        "flat"
+      ],
+      [
+        "13",
+        "Mehmet",
+        "Mehmet",
+        "PROPN",
+        "Prop",
+        "Case=Nom|Number=Sing|Person=3",
+        "17",
+        "nsubj"
+      ],
+      [
+        "16",
+        "şöyle",
+        "şöyle",
+        "ADV",
+        "Adverb",
+        "_",
+        "17",
+        "advmod"
+      ],
+      [
+        "17",
+        "konuştu",
+        "konuş",
+        "VERB",
+        "Verb",
+        "Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Polarity=Pos|Tense=Past",
+        "0",
+        "root"
+      ]
+    ],
+    "word": "karamutlu",
+    "candidates": {},
+    "complete": true,
+    "original_complete": true,
+    "reference_ids": [],
+    "reference_in_pool": false,
+    "decision": {
+      "current": [
+        "abstain",
+        []
+      ],
+      "witness_used": true,
+      "speaker": {
+        "predicate": "konuştu",
+        "actor": "surname",
+        "offset": 2
+      },
+      "selected_ids": {},
+      "reason": "bağ bulundu, tek fiziksel yalın özel ad kökü yok"
+    },
+    "direct": {
+      "current": [
+        "abstain",
+        []
+      ],
+      "witness_used": true,
+      "speaker": null,
+      "selected_ids": {},
+      "reason": "ad-soyad ve çekimli konuşma eylemi arasında uygun bağ yok"
+    },
+    "without_witness": {
+      "current": [
+        "abstain",
+        []
+      ],
+      "witness_used": false,
+      "speaker": null,
+      "selected_ids": {},
+      "reason": "başka soyadından bağımsız ön ad tanığı yok"
+    },
+    "correct_actor": true,
+    "paired_controls": true,
+    "exact": false
+  },
+  "baseline": {
+    "a1": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+    "a3": "P181C:P21:66f32acc629b41b43dbc90b20c92fa09c587fcff06f368c90c9bbebe6173112b:90af1a6da18ec6e570263106f5c5e0d17b7d6bbbd2474511266991d1c76f71c6:294cac0e56c43242fbd0f9faf446f0a87a74d5300ac05a12d2fe540cd6649e81:0fbc653fe42f2689968f9694a69ed149caca489f18bd375d2351c61f749b9ae8:ce380cab054137985c3ec75ba67c2cf0d253d1c162379ee057ce1c12ec7d79b8:540ec3b4348f9fceaeb3e1f7f738ac2974da6d9527da5f017edefa4b77427f41:isaret",
+    "gate": "P185:68e221038b5d1375b4b2670d79c2df849fe80a632a2a53e0f7685546869f76ea:P184:09fcd83d85a181643c27c6c306255d66dd1e88560d93d842b28789e6a20490ee"
+  },
+  "counts": {
+    "P216_rows": 1,
+    "P216_unchanged": 1,
+    "new_links": 0,
+    "new_false_proper": 0,
+    "kanbur": 1,
+    "biz": 1,
+    "P215_rows": 2,
+    "P215_unchanged": 2,
+    "babaoglu": 1,
+    "durust": 1,
+    "P214_rows": 313,
+    "P214_unchanged": 313,
+    "common_preserved": 208,
+    "exact_preserved": 13,
+    "senol": 1,
+    "senol_negative": 1
+  },
+  "role_success": true,
+  "protected": true,
+  "full_success": false
+}

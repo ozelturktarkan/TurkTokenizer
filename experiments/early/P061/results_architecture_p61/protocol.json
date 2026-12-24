@@ -1,0 +1,90 @@
+{
+  "version": "P61",
+  "created_utc": "2026-09-11T07:09:14.337370+00:00",
+  "hypothesis": "Share equal built-in immutable string values in codec metadata and lookup only; preserve all values/types/order/IDs.",
+  "motivation": "P60 diagnostic: codec ~318.56 MiB reachable Python data; per-field duplicate metadata strings ~82.17 MiB. The lookup may also retain separate equal key strings. Do not confuse shared references with physical copies.",
+  "source_sha256": {
+    "optimized_p61.py": "1c71b40820eded041809c3eef4d66cbd4b0f9ee8ee967d21bd8ebd3c26acae0a",
+    "training_controls/architecture_p61/inspect_memory.py": "e1c5228247a7ea053477baf79684135aed3bd6c45bc920a00206d59ae1b45c25",
+    "training_controls/architecture_p61/p61_support.py": "aa20b647fefb90eca3ab67bbc0f643c14e8439bed886e77c8b7e302c874c3c82",
+    "training_controls/architecture_p61/preflight.py": "a0838fb9b1c7d961bf4d49a9dd0dffac51acf158be2e3bce7d89ad5f79410c61",
+    "training_controls/architecture_p61/run.py": "dbd79deea2e9e9bb15d0a59054e28cdf4183f74edc76e19cd3f1d7734f928d19",
+    "training_controls/architecture_p61/tests.py": "c7c2c39d15354e317c8025b458036b3c28d7d642cb39cac3279a116b9ece9fc0",
+    "training_controls/architecture_p61/worker.py": "ff1021455a22f31d1e3557edd816e7b7c2fcb23f0a0bcd43e7e1e7430f4d2899"
+  },
+  "reference_sha256": {
+    "results_architecture_p60/release-receipt.json": "265410a35cdcbffbcf57e5059db8660d1fbc5050f3fb476178bb9214e3759116",
+    "optimized_p60.py": "1952aaf1f66e352a8ed7a2a652baa34c359a7efc0e91ba9888d7605bf2276b18",
+    "optimized_p59.py": "fc9a6aa0e8aca604f14a404eeeb7be9ff3265c0994db5232bea9060e7d1c6736",
+    "releases/p21-stable/lock.json": "99ebf5ca4de9cadbabf7e19ca9d0c74a8eed6f9e2091ffbeec96e958d808abda",
+    "results_architecture_p61/memory-audit.json": "abddcdd21b9176423fa4d46ccd850d6307c5a5a0857c74f3421aeb19f7512d8c",
+    "results_architecture_p56/p55-inputs.json": "24212fe5ad0e5d5024b74a9c72fcf801a02519861e519727c4f3cae1db2acdfa",
+    "results_architecture_p56/task-inputs.json": "d474314bdf00b40f8da0f53a8803cff3e9c116e1358f28e65118fb1a816eb0b4",
+    "results_architecture_p59/regression/all-baseline-0.jsonl": "576bcbdc8ceed61f2ea5d383ceefb0b92765b8a8ac049bf98c0995d785f68362",
+    "results_architecture_p59/regression/all-baseline-1.jsonl": "5be1f108c1c8e944fd5edd55ec5f1f6d16e470af2acc1fa40e52d64db963cfea",
+    "results_architecture_p59/regression/all-baseline-2.jsonl": "df3d53506e6ef87f241dc533c64915a2df4fa6823025b530a334feb96fc41f8e",
+    "results_architecture_p59/regression/all-baseline-3.jsonl": "e390459afd4f401aa57818aa54bf57f21aab07bc9e49c3fa353d4d7e6eae1ce4",
+    "results_architecture_p56/encoded/p21-0.jsonl": "73519bd2704ac2cec6bd4ef650940cf80dfafba875eb4226fcea9f9089a96e8e",
+    "results_architecture_p56/encoded/p21-1.jsonl": "2b746af268c09f89a942273857c8019b41de4ee24668447b5a117408d5ecbb71",
+    "results_architecture_p56/encoded/p21-2.jsonl": "735ff7bc472a915eb145ff34c7313fa024db101c0306c0fc73f2c048a04cba05",
+    "results_architecture_p56/encoded/p21-3.jsonl": "50d244728ee6710292ce223b6b6ea362a8849fd9cae0699f3e6ce08575d10304"
+  },
+  "preserved_p60_files": 47,
+  "stable_files": 166,
+  "benchmark": {
+    "ordinals": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      7,
+      10,
+      11,
+      15,
+      19,
+      20,
+      24,
+      32,
+      41
+    ],
+    "trials": 3,
+    "serial_orders": [
+      [
+        "p60",
+        "p61"
+      ],
+      [
+        "p61",
+        "p60"
+      ],
+      [
+        "p60",
+        "p61"
+      ]
+    ],
+    "acceptance": "All exact checks pass; final RSS median falls >=5%; cold and warm medians regress <=10%; load median increases <=25%.",
+    "memory": "Actual worker RSS/private commit/peak, immediately after load and before/after identical GC. No graph profiler during these runs. First 14, then two repeats (28 calls).",
+    "peak": "Report peak explicitly: post-load compaction may not reduce initialization peak."
+  },
+  "regression": {
+    "documents": 2084,
+    "candidate_calls": 67594,
+    "tolerance": 0,
+    "reference": "Sealed fresh P21 baseline from P59; full float.hex and tuple/list-aware results/candidates/all A3 scores/A2 decisions."
+  },
+  "unchanged": [
+    "P21 sources/lock",
+    "345127 IDs",
+    "A1 rules/candidates/order/budgets",
+    "A3/A2",
+    "BPE",
+    "raw/protected boundaries",
+    "P59 cache sizes",
+    "selected P54 package"
+  ],
+  "previously_seen_regression": true,
+  "new_training": false,
+  "new_gold": false,
+  "closed_test": false
+}

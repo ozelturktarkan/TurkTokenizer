@@ -1,0 +1,1953 @@
+{
+  "phase": "P496",
+  "source_run": "20261220T215017393748Z",
+  "totals": {
+    "base": {
+      "addresses": {
+        "n": 5966,
+        "one": 281,
+        "multi": 12,
+        "proposed": 293,
+        "changed": 0
+      },
+      "traces": {
+        "n": 6887,
+        "one": 333,
+        "multi": 13,
+        "proposed": 346,
+        "changed": 0
+      },
+      "main": {
+        "n": 12,
+        "one": 0,
+        "multi": 12,
+        "proposed": 12,
+        "changed": 0,
+        "source": 7,
+        "source_lost": 0,
+        "prior": 11,
+        "prior_lost": 0,
+        "stem": 12,
+        "stem_lost": 0,
+        "exact": 3,
+        "exact_lost": 0
+      },
+      "questions_changed": 0
+    },
+    "context": {
+      "addresses": {
+        "n": 5966,
+        "one": 283,
+        "multi": 10,
+        "proposed": 293,
+        "changed": 7
+      },
+      "traces": {
+        "n": 6887,
+        "one": 335,
+        "multi": 11,
+        "proposed": 346,
+        "changed": 7
+      },
+      "main": {
+        "n": 12,
+        "one": 2,
+        "multi": 10,
+        "proposed": 12,
+        "changed": 7,
+        "source": 7,
+        "source_lost": 0,
+        "prior": 11,
+        "prior_lost": 0,
+        "stem": 12,
+        "stem_lost": 0,
+        "exact": 5,
+        "exact_lost": 0
+      },
+      "questions_changed": 7
+    },
+    "conv": {
+      "addresses": {
+        "n": 5966,
+        "one": 285,
+        "multi": 8,
+        "proposed": 293,
+        "changed": 7
+      },
+      "traces": {
+        "n": 6887,
+        "one": 337,
+        "multi": 9,
+        "proposed": 346,
+        "changed": 7
+      },
+      "main": {
+        "n": 12,
+        "one": 4,
+        "multi": 8,
+        "proposed": 12,
+        "changed": 7,
+        "source": 7,
+        "source_lost": 0,
+        "prior": 6,
+        "prior_lost": 5,
+        "stem": 12,
+        "stem_lost": 0,
+        "exact": 5,
+        "exact_lost": 0
+      },
+      "questions_changed": 7
+    },
+    "lexical": {
+      "addresses": {
+        "n": 5966,
+        "one": 288,
+        "multi": 5,
+        "proposed": 293,
+        "changed": 12
+      },
+      "traces": {
+        "n": 6887,
+        "one": 341,
+        "multi": 5,
+        "proposed": 346,
+        "changed": 13
+      },
+      "main": {
+        "n": 12,
+        "one": 7,
+        "multi": 5,
+        "proposed": 12,
+        "changed": 12,
+        "source": 5,
+        "source_lost": 2,
+        "prior": 11,
+        "prior_lost": 0,
+        "stem": 8,
+        "stem_lost": 4,
+        "exact": 3,
+        "exact_lost": 3
+      },
+      "questions_changed": 11
+    },
+    "derived": {
+      "addresses": {
+        "n": 5966,
+        "one": 288,
+        "multi": 5,
+        "proposed": 293,
+        "changed": 12
+      },
+      "traces": {
+        "n": 6887,
+        "one": 341,
+        "multi": 5,
+        "proposed": 346,
+        "changed": 13
+      },
+      "main": {
+        "n": 12,
+        "one": 7,
+        "multi": 5,
+        "proposed": 12,
+        "changed": 12,
+        "source": 7,
+        "source_lost": 0,
+        "prior": 9,
+        "prior_lost": 2,
+        "stem": 10,
+        "stem_lost": 2,
+        "exact": 1,
+        "exact_lost": 3
+      },
+      "questions_changed": 11
+    },
+    "unchanged": 60,
+    "groups": {
+      "gövde ve çatı": 5,
+      "adlaşma": 1,
+      "durum ve -ken": 5,
+      "sıfat-fiil": 1
+    },
+    "p15_differences": 0
+  },
+  "checks": [
+    "Başlangıç",
+    "Sıfat ve eşsiz özel ad",
+    "Son etiket ayrı",
+    "Tanık yok",
+    "Kayıt doğrulanmamış",
+    "Kısmi etiket",
+    "Sıra",
+    "Eksik arama",
+    "Tek belge",
+    "Tekrarlı belge",
+    "Farklı tür",
+    "Çatışan tanık",
+    "Üçüncü kişi",
+    "Yalnız sayı",
+    "Sağ iyelik yok",
+    "Öbek sınırı",
+    "İyelikte rakip",
+    "Kişi eşsiz",
+    "Hareket ve yön",
+    "Yön eksik",
+    "Doğru tek başına",
+    "Sınır aşılamaz",
+    "İkinci kişi",
+    "Ettirgen iki seçenek",
+    "Gövde tercihi",
+    "Çatı tercihi",
+    "Tek aday",
+    "Boş öneri",
+    "İki ad yolu",
+    "Doğrudan ad",
+    "Adlaşmış sıfat",
+    "Farklı ad",
+    "Ortak çoğul baş",
+    "Tamlayan yok",
+    "Baş yok",
+    "İkinci fiilimsi eksik",
+    "Bağlaç yok",
+    "Ek kök"
+  ],
+  "rows": [
+    {
+      "position": "3.79.33/3",
+      "raw": "inmeyeyim",
+      "group": "gövde ve çatı",
+      "reason": "yön ve birinci tekil istek",
+      "packages": [
+        467
+      ],
+      "source": "[\"in\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"CASE_DAT\",\"-\"],[\"COP_PRESENT\",\"VERB\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]",
+      "p15": "[\"in\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"CASE_DAT\",\"-\"],[\"COP_PRESENT\",\"VERB\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]",
+      "baseline": [
+        "[\"in\",\"VERB\",[[\"POLARITY_NEG\",\"-\"],[\"TAM_OPT\",\"-\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "scores": {
+        "base": {
+          "source": false,
+          "stem": true,
+          "prior": true,
+          "exact": false
+        },
+        "context": {
+          "source": false,
+          "stem": true,
+          "prior": true,
+          "exact": true
+        },
+        "conv": {
+          "source": false,
+          "stem": true,
+          "prior": true,
+          "exact": true
+        },
+        "lexical": {
+          "source": false,
+          "stem": true,
+          "prior": true,
+          "exact": true
+        },
+        "derived": {
+          "source": false,
+          "stem": false,
+          "prior": false,
+          "exact": false
+        }
+      },
+      "modes": {
+        "base": [
+          "[\"i\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"TAM_OPT\",\"-\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]",
+          "[\"in\",\"VERB\",[[\"POLARITY_NEG\",\"-\"],[\"TAM_OPT\",\"-\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "context": [
+          "[\"in\",\"VERB\",[[\"POLARITY_NEG\",\"-\"],[\"TAM_OPT\",\"-\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "conv": [
+          "[\"in\",\"VERB\",[[\"POLARITY_NEG\",\"-\"],[\"TAM_OPT\",\"-\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "lexical": [
+          "[\"in\",\"VERB\",[[\"POLARITY_NEG\",\"-\"],[\"TAM_OPT\",\"-\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "derived": [
+          "[\"i\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"TAM_OPT\",\"-\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]"
+        ]
+      }
+    },
+    {
+      "position": "1.15.561/8",
+      "raw": "kapatırken",
+      "group": "gövde ve çatı",
+      "reason": "aynı devam ekleriyle iki gövde",
+      "packages": [
+        468
+      ],
+      "source": "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+      "p15": "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+      "baseline": [],
+      "scores": {
+        "base": {
+          "source": true,
+          "stem": true,
+          "prior": false,
+          "exact": false
+        },
+        "context": {
+          "source": true,
+          "stem": true,
+          "prior": false,
+          "exact": false
+        },
+        "conv": {
+          "source": true,
+          "stem": true,
+          "prior": false,
+          "exact": false
+        },
+        "lexical": {
+          "source": false,
+          "stem": false,
+          "prior": false,
+          "exact": false
+        },
+        "derived": {
+          "source": true,
+          "stem": true,
+          "prior": false,
+          "exact": false
+        }
+      },
+      "modes": {
+        "base": [
+          "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+          "[\"kapat\",\"VERB\",[[\"TAM_AOR\",\"-\"],[\"CONV_KEN\",\"ADV\"]],\"ADV\"]"
+        ],
+        "context": [
+          "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+          "[\"kapat\",\"VERB\",[[\"TAM_AOR\",\"-\"],[\"CONV_KEN\",\"ADV\"]],\"ADV\"]"
+        ],
+        "conv": [
+          "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+          "[\"kapat\",\"VERB\",[[\"TAM_AOR\",\"-\"],[\"CONV_KEN\",\"ADV\"]],\"ADV\"]"
+        ],
+        "lexical": [
+          "[\"kapat\",\"VERB\",[[\"TAM_AOR\",\"-\"],[\"CONV_KEN\",\"ADV\"]],\"ADV\"]"
+        ],
+        "derived": [
+          "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"CONV_KEN\",\"ADV\"]],\"ADV\"]"
+        ]
+      }
+    },
+    {
+      "position": "3.337.45/7",
+      "raw": "kayıplarımız",
+      "group": "adlaşma",
+      "reason": "adlaşmış sıfat ve doğrudan ad birlikte",
+      "packages": [
+        468,
+        472
+      ],
+      "source": "[\"kayıp\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_1_PLUR\",\"-\"]],\"NOUN\"]",
+      "p15": "[\"kayıp\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_1_PLUR\",\"-\"]],\"NOUN\"]",
+      "baseline": [
+        "[\"kayıp\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_1_PLUR\",\"-\"]],\"NOUN\"]"
+      ],
+      "scores": {
+        "base": {
+          "source": true,
+          "stem": true,
+          "prior": true,
+          "exact": false
+        },
+        "context": {
+          "source": true,
+          "stem": true,
+          "prior": true,
+          "exact": false
+        },
+        "conv": {
+          "source": true,
+          "stem": true,
+          "prior": true,
+          "exact": false
+        },
+        "lexical": {
+          "source": false,
+          "stem": false,
+          "prior": true,
+          "exact": true
+        },
+        "derived": {
+          "source": true,
+          "stem": true,
+          "prior": false,
+          "exact": false
+        }
+      },
+      "modes": {
+        "base": [
+          "[\"kayıp\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_1_PLUR\",\"-\"]],\"NOUN\"]",
+          "[\"kayıp\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_1_PLUR\",\"-\"]],\"NOUN\"]"
+        ],
+        "context": [
+          "[\"kayıp\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_1_PLUR\",\"-\"]],\"NOUN\"]",
+          "[\"kayıp\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_1_PLUR\",\"-\"]],\"NOUN\"]"
+        ],
+        "conv": [
+          "[\"kayıp\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_1_PLUR\",\"-\"]],\"NOUN\"]",
+          "[\"kayıp\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_1_PLUR\",\"-\"]],\"NOUN\"]"
+        ],
+        "lexical": [
+          "[\"kayıp\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_1_PLUR\",\"-\"]],\"NOUN\"]"
+        ],
+        "derived": [
+          "[\"kayıp\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_1_PLUR\",\"-\"]],\"NOUN\"]"
+        ]
+      }
+    },
+    {
+      "position": "1.6.66/3",
+      "raw": "çocukken",
+      "group": "durum ve -ken",
+      "reason": "iki dış belge taraması aynı kök türünde birleşti",
+      "packages": [
+        468
+      ],
+      "source": "[\"çocuk\",\"NOUN\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+      "p15": "[\"çocuk\",\"NOUN\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+      "baseline": [
+        "[\"çocuk\",\"NOUN\",[[\"COP_WHILE\",\"ADV\"]],\"ADV\"]"
+      ],
+      "scores": {
+        "base": {
+          "source": true,
+          "stem": true,
+          "prior": true,
+          "exact": false
+        },
+        "context": {
+          "source": true,
+          "stem": true,
+          "prior": true,
+          "exact": false
+        },
+        "conv": {
+          "source": true,
+          "stem": true,
+          "prior": false,
+          "exact": false
+        },
+        "lexical": {
+          "source": true,
+          "stem": true,
+          "prior": true,
+          "exact": false
+        },
+        "derived": {
+          "source": true,
+          "stem": true,
+          "prior": true,
+          "exact": false
+        }
+      },
+      "modes": {
+        "base": [
+          "[\"çocuk\",\"ADJ\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+          "[\"çocuk\",\"ADJ\",[[\"COP_WHILE\",\"ADV\"]],\"ADV\"]",
+          "[\"çocuk\",\"NOUN\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+          "[\"çocuk\",\"NOUN\",[[\"COP_WHILE\",\"ADV\"]],\"ADV\"]"
+        ],
+        "context": [
+          "[\"çocuk\",\"NOUN\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+          "[\"çocuk\",\"NOUN\",[[\"COP_WHILE\",\"ADV\"]],\"ADV\"]"
+        ],
+        "conv": [
+          "[\"çocuk\",\"NOUN\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]"
+        ],
+        "lexical": [
+          "[\"çocuk\",\"NOUN\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+          "[\"çocuk\",\"NOUN\",[[\"COP_WHILE\",\"ADV\"]],\"ADV\"]"
+        ],
+        "derived": [
+          "[\"çocuk\",\"NOUN\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+          "[\"çocuk\",\"NOUN\",[[\"COP_WHILE\",\"ADV\"]],\"ADV\"]"
+        ]
+      }
+    },
+    {
+      "position": "1.6.79/0",
+      "raw": "Küçükken",
+      "group": "durum ve -ken",
+      "reason": "iki dış belge taraması aynı kök türünde birleşti",
+      "packages": [
+        468
+      ],
+      "source": "[\"küçük\",\"ADJ\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+      "p15": "[\"küçük\",\"ADJ\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+      "baseline": [
+        "[\"küçük\",\"ADJ\",[[\"COP_WHILE\",\"ADV\"]],\"ADV\"]"
+      ],
+      "scores": {
+        "base": {
+          "source": true,
+          "stem": true,
+          "prior": true,
+          "exact": false
+        },
+        "context": {
+          "source": true,
+          "stem": true,
+          "prior": true,
+          "exact": false
+        },
+        "conv": {
+          "source": true,
+          "stem": true,
+          "prior": false,
+          "exact": false
+        },
+        "lexical": {
+          "source": true,
+          "stem": true,
+          "prior": true,
+          "exact": false
+        },
+        "derived": {
+          "source": true,
+          "stem": true,
+          "prior": true,
+          "exact": false
+        }
+      },
+      "modes": {
+        "base": [
+          "[\"küçük\",\"ADJ\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+          "[\"küçük\",\"ADJ\",[[\"COP_WHILE\",\"ADV\"]],\"ADV\"]",
+          "[\"küçük\",\"NOUN\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+          "[\"küçük\",\"NOUN\",[[\"COP_WHILE\",\"ADV\"]],\"ADV\"]",
+          "[\"küçük\",\"PROPN\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]"
+        ],
+        "context": [
+          "[\"küçük\",\"ADJ\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+          "[\"küçük\",\"ADJ\",[[\"COP_WHILE\",\"ADV\"]],\"ADV\"]",
+          "[\"küçük\",\"PROPN\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]"
+        ],
+        "conv": [
+          "[\"küçük\",\"ADJ\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+          "[\"küçük\",\"PROPN\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]"
+        ],
+        "lexical": [
+          "[\"küçük\",\"ADJ\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+          "[\"küçük\",\"ADJ\",[[\"COP_WHILE\",\"ADV\"]],\"ADV\"]",
+          "[\"küçük\",\"PROPN\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]"
+        ],
+        "derived": [
+          "[\"küçük\",\"ADJ\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+          "[\"küçük\",\"ADJ\",[[\"COP_WHILE\",\"ADV\"]],\"ADV\"]",
+          "[\"küçük\",\"PROPN\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]"
+        ]
+      }
+    },
+    {
+      "position": "1.8.5/2",
+      "raw": "yaşındayken",
+      "group": "durum ve -ken",
+      "reason": "özel ad, sayı ve sağda üçüncü kişi iyeliği",
+      "packages": [
+        468
+      ],
+      "source": "[\"yaş\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"],[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+      "p15": "[\"yaş\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"],[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+      "baseline": [
+        "[\"yaş\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"],[\"COP_WHILE\",\"ADV\"]],\"ADV\"]"
+      ],
+      "scores": {
+        "base": {
+          "source": true,
+          "stem": true,
+          "prior": true,
+          "exact": false
+        },
+        "context": {
+          "source": true,
+          "stem": true,
+          "prior": true,
+          "exact": false
+        },
+        "conv": {
+          "source": true,
+          "stem": true,
+          "prior": false,
+          "exact": false
+        },
+        "lexical": {
+          "source": true,
+          "stem": true,
+          "prior": true,
+          "exact": false
+        },
+        "derived": {
+          "source": true,
+          "stem": true,
+          "prior": true,
+          "exact": false
+        }
+      },
+      "modes": {
+        "base": [
+          "[\"yaş\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_LOC\",\"-\"],[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+          "[\"yaş\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_LOC\",\"-\"],[\"COP_WHILE\",\"ADV\"]],\"ADV\"]",
+          "[\"yaş\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"],[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+          "[\"yaş\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"],[\"COP_WHILE\",\"ADV\"]],\"ADV\"]"
+        ],
+        "context": [
+          "[\"yaş\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"],[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+          "[\"yaş\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"],[\"COP_WHILE\",\"ADV\"]],\"ADV\"]"
+        ],
+        "conv": [
+          "[\"yaş\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"],[\"CONV_KEN\",\"ADV\"]],\"ADV\"]"
+        ],
+        "lexical": [
+          "[\"yaş\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"],[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+          "[\"yaş\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"],[\"COP_WHILE\",\"ADV\"]],\"ADV\"]"
+        ],
+        "derived": [
+          "[\"yaş\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"],[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+          "[\"yaş\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"],[\"COP_WHILE\",\"ADV\"]],\"ADV\"]"
+        ]
+      }
+    },
+    {
+      "position": "3.134.20/0",
+      "raw": "Çocukken",
+      "group": "durum ve -ken",
+      "reason": "iki dış belge taraması aynı kök türünde birleşti",
+      "packages": [
+        468
+      ],
+      "source": "[\"çocuk\",\"NOUN\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+      "p15": "[\"çocuk\",\"NOUN\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+      "baseline": [
+        "[\"çocuk\",\"NOUN\",[[\"COP_WHILE\",\"ADV\"]],\"ADV\"]"
+      ],
+      "scores": {
+        "base": {
+          "source": true,
+          "stem": true,
+          "prior": true,
+          "exact": false
+        },
+        "context": {
+          "source": true,
+          "stem": true,
+          "prior": true,
+          "exact": false
+        },
+        "conv": {
+          "source": true,
+          "stem": true,
+          "prior": false,
+          "exact": false
+        },
+        "lexical": {
+          "source": true,
+          "stem": true,
+          "prior": true,
+          "exact": false
+        },
+        "derived": {
+          "source": true,
+          "stem": true,
+          "prior": true,
+          "exact": false
+        }
+      },
+      "modes": {
+        "base": [
+          "[\"çocuk\",\"ADJ\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+          "[\"çocuk\",\"ADJ\",[[\"COP_WHILE\",\"ADV\"]],\"ADV\"]",
+          "[\"çocuk\",\"NOUN\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+          "[\"çocuk\",\"NOUN\",[[\"COP_WHILE\",\"ADV\"]],\"ADV\"]",
+          "[\"çocuk\",\"PROPN\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]"
+        ],
+        "context": [
+          "[\"çocuk\",\"NOUN\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+          "[\"çocuk\",\"NOUN\",[[\"COP_WHILE\",\"ADV\"]],\"ADV\"]",
+          "[\"çocuk\",\"PROPN\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]"
+        ],
+        "conv": [
+          "[\"çocuk\",\"NOUN\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+          "[\"çocuk\",\"PROPN\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]"
+        ],
+        "lexical": [
+          "[\"çocuk\",\"NOUN\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+          "[\"çocuk\",\"NOUN\",[[\"COP_WHILE\",\"ADV\"]],\"ADV\"]",
+          "[\"çocuk\",\"PROPN\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]"
+        ],
+        "derived": [
+          "[\"çocuk\",\"NOUN\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+          "[\"çocuk\",\"NOUN\",[[\"COP_WHILE\",\"ADV\"]],\"ADV\"]",
+          "[\"çocuk\",\"PROPN\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]"
+        ]
+      }
+    },
+    {
+      "position": "3.134.77/0",
+      "raw": "Çocukken",
+      "group": "durum ve -ken",
+      "reason": "iki dış belge taraması aynı kök türünde birleşti",
+      "packages": [
+        468
+      ],
+      "source": "[\"çocuk\",\"NOUN\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+      "p15": "[\"çocuk\",\"NOUN\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+      "baseline": [
+        "[\"çocuk\",\"NOUN\",[[\"COP_WHILE\",\"ADV\"]],\"ADV\"]"
+      ],
+      "scores": {
+        "base": {
+          "source": true,
+          "stem": true,
+          "prior": true,
+          "exact": false
+        },
+        "context": {
+          "source": true,
+          "stem": true,
+          "prior": true,
+          "exact": false
+        },
+        "conv": {
+          "source": true,
+          "stem": true,
+          "prior": false,
+          "exact": false
+        },
+        "lexical": {
+          "source": true,
+          "stem": true,
+          "prior": true,
+          "exact": false
+        },
+        "derived": {
+          "source": true,
+          "stem": true,
+          "prior": true,
+          "exact": false
+        }
+      },
+      "modes": {
+        "base": [
+          "[\"çocuk\",\"ADJ\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+          "[\"çocuk\",\"ADJ\",[[\"COP_WHILE\",\"ADV\"]],\"ADV\"]",
+          "[\"çocuk\",\"NOUN\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+          "[\"çocuk\",\"NOUN\",[[\"COP_WHILE\",\"ADV\"]],\"ADV\"]",
+          "[\"çocuk\",\"PROPN\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]"
+        ],
+        "context": [
+          "[\"çocuk\",\"NOUN\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+          "[\"çocuk\",\"NOUN\",[[\"COP_WHILE\",\"ADV\"]],\"ADV\"]",
+          "[\"çocuk\",\"PROPN\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]"
+        ],
+        "conv": [
+          "[\"çocuk\",\"NOUN\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+          "[\"çocuk\",\"PROPN\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]"
+        ],
+        "lexical": [
+          "[\"çocuk\",\"NOUN\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+          "[\"çocuk\",\"NOUN\",[[\"COP_WHILE\",\"ADV\"]],\"ADV\"]",
+          "[\"çocuk\",\"PROPN\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]"
+        ],
+        "derived": [
+          "[\"çocuk\",\"NOUN\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+          "[\"çocuk\",\"NOUN\",[[\"COP_WHILE\",\"ADV\"]],\"ADV\"]",
+          "[\"çocuk\",\"PROPN\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]"
+        ]
+      }
+    },
+    {
+      "position": "2.1.4266/4",
+      "raw": "kapatmadan",
+      "group": "gövde ve çatı",
+      "reason": "aynı devam ekleriyle iki gövde",
+      "packages": [
+        469
+      ],
+      "source": "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"CONV_MADAN\",\"ADV\"]],\"ADV\"]",
+      "p15": "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"CONV_MADAN\",\"ADV\"]],\"ADV\"]",
+      "baseline": [
+        "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"VN_MA\",\"NOUN\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+        "[\"kapat\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]"
+      ],
+      "scores": {
+        "base": {
+          "source": false,
+          "stem": true,
+          "prior": true,
+          "exact": true
+        },
+        "context": {
+          "source": false,
+          "stem": true,
+          "prior": true,
+          "exact": true
+        },
+        "conv": {
+          "source": false,
+          "stem": true,
+          "prior": true,
+          "exact": true
+        },
+        "lexical": {
+          "source": false,
+          "stem": false,
+          "prior": true,
+          "exact": false
+        },
+        "derived": {
+          "source": false,
+          "stem": true,
+          "prior": true,
+          "exact": false
+        }
+      },
+      "modes": {
+        "base": [
+          "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"VN_MA\",\"NOUN\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+          "[\"kapat\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]"
+        ],
+        "context": [
+          "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"VN_MA\",\"NOUN\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+          "[\"kapat\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]"
+        ],
+        "conv": [
+          "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"VN_MA\",\"NOUN\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+          "[\"kapat\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]"
+        ],
+        "lexical": [
+          "[\"kapat\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]"
+        ],
+        "derived": [
+          "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"VN_MA\",\"NOUN\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]"
+        ]
+      }
+    },
+    {
+      "position": "2.1.6734/6",
+      "raw": "kapatmadan",
+      "group": "gövde ve çatı",
+      "reason": "aynı devam ekleriyle iki gövde",
+      "packages": [
+        469
+      ],
+      "source": "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"CONV_MADAN\",\"ADV\"]],\"ADV\"]",
+      "p15": "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"CONV_MADAN\",\"ADV\"]],\"ADV\"]",
+      "baseline": [
+        "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"VN_MA\",\"NOUN\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+        "[\"kapat\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]"
+      ],
+      "scores": {
+        "base": {
+          "source": false,
+          "stem": true,
+          "prior": true,
+          "exact": true
+        },
+        "context": {
+          "source": false,
+          "stem": true,
+          "prior": true,
+          "exact": true
+        },
+        "conv": {
+          "source": false,
+          "stem": true,
+          "prior": true,
+          "exact": true
+        },
+        "lexical": {
+          "source": false,
+          "stem": false,
+          "prior": true,
+          "exact": false
+        },
+        "derived": {
+          "source": false,
+          "stem": true,
+          "prior": true,
+          "exact": false
+        }
+      },
+      "modes": {
+        "base": [
+          "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"VN_MA\",\"NOUN\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+          "[\"kapat\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]"
+        ],
+        "context": [
+          "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"VN_MA\",\"NOUN\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+          "[\"kapat\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]"
+        ],
+        "conv": [
+          "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"VN_MA\",\"NOUN\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+          "[\"kapat\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]"
+        ],
+        "lexical": [
+          "[\"kapat\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]"
+        ],
+        "derived": [
+          "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"VN_MA\",\"NOUN\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]"
+        ]
+      }
+    },
+    {
+      "position": "3.273.2/2",
+      "raw": "bulunmadan",
+      "group": "gövde ve çatı",
+      "reason": "aynı devam ekleriyle iki gövde",
+      "packages": [
+        469
+      ],
+      "source": "[\"bulun\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+      "p15": "[\"bulun\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+      "baseline": [
+        "[\"bul\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"CONV_MADAN\",\"ADV\"]],\"ADV\"]",
+        "[\"bulun\",\"VERB\",[[\"CONV_MADAN\",\"ADV\"]],\"ADV\"]"
+      ],
+      "scores": {
+        "base": {
+          "source": false,
+          "stem": true,
+          "prior": true,
+          "exact": true
+        },
+        "context": {
+          "source": false,
+          "stem": true,
+          "prior": true,
+          "exact": true
+        },
+        "conv": {
+          "source": false,
+          "stem": true,
+          "prior": true,
+          "exact": true
+        },
+        "lexical": {
+          "source": false,
+          "stem": true,
+          "prior": true,
+          "exact": false
+        },
+        "derived": {
+          "source": false,
+          "stem": false,
+          "prior": true,
+          "exact": false
+        }
+      },
+      "modes": {
+        "base": [
+          "[\"bul\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"CONV_MADAN\",\"ADV\"]],\"ADV\"]",
+          "[\"bulun\",\"VERB\",[[\"CONV_MADAN\",\"ADV\"]],\"ADV\"]"
+        ],
+        "context": [
+          "[\"bul\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"CONV_MADAN\",\"ADV\"]],\"ADV\"]",
+          "[\"bulun\",\"VERB\",[[\"CONV_MADAN\",\"ADV\"]],\"ADV\"]"
+        ],
+        "conv": [
+          "[\"bul\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"CONV_MADAN\",\"ADV\"]],\"ADV\"]",
+          "[\"bulun\",\"VERB\",[[\"CONV_MADAN\",\"ADV\"]],\"ADV\"]"
+        ],
+        "lexical": [
+          "[\"bulun\",\"VERB\",[[\"CONV_MADAN\",\"ADV\"]],\"ADV\"]"
+        ],
+        "derived": [
+          "[\"bul\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"CONV_MADAN\",\"ADV\"]],\"ADV\"]"
+        ]
+      }
+    },
+    {
+      "position": "3.303.17/5",
+      "raw": "karşılanmadığı",
+      "group": "sıfat-fiil",
+      "reason": "tamlayan, eşgüdümlü edilgen sıfat-fiiller ve ortak çoğul baş",
+      "packages": [
+        472
+      ],
+      "source": "[\"karşıla\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_DIK\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+      "p15": "[\"karşıla\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_DIK\",\"NOUN\"],[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+      "baseline": [
+        "[\"karşıla\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_DIK\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]"
+      ],
+      "scores": {
+        "base": {
+          "source": false,
+          "stem": true,
+          "prior": true,
+          "exact": false
+        },
+        "context": {
+          "source": false,
+          "stem": true,
+          "prior": true,
+          "exact": true
+        },
+        "conv": {
+          "source": false,
+          "stem": true,
+          "prior": true,
+          "exact": true
+        },
+        "lexical": {
+          "source": false,
+          "stem": true,
+          "prior": true,
+          "exact": true
+        },
+        "derived": {
+          "source": false,
+          "stem": true,
+          "prior": true,
+          "exact": true
+        }
+      },
+      "modes": {
+        "base": [
+          "[\"karşı\",\"ADJ\",[[\"A_ACQUIRE\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_DIK\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+          "[\"karşı\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_DIK\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+          "[\"karşı\",\"NOUN\",[[\"ACQUIRE\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_DIK\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+          "[\"karşı\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"VOICE_PASS\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_DIK\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]",
+          "[\"karşıla\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_DIK\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]"
+        ],
+        "context": [
+          "[\"karşıla\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_DIK\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]"
+        ],
+        "conv": [
+          "[\"karşıla\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_DIK\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]"
+        ],
+        "lexical": [
+          "[\"karşıla\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_DIK\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]"
+        ],
+        "derived": [
+          "[\"karşıla\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"PART_DIK\",\"ADJ\"],[\"POSS_3_SING\",\"-\"]],\"ADJ\"]"
+        ]
+      }
+    }
+  ],
+  "controls": [
+    {
+      "position": "1.15.395/2",
+      "raw": "varmıştı",
+      "kind": "hareket",
+      "paths": [
+        "[\"var\",\"VERB\",[[\"TAM_EVID\",\"-\"],[\"COP_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "unchanged": true
+    },
+    {
+      "position": "1.9.356/13",
+      "raw": "vardı",
+      "kind": "varlık",
+      "paths": [
+        "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "unchanged": true
+    },
+    {
+      "position": "1.9.390/2",
+      "raw": "varsa",
+      "kind": "varlık",
+      "paths": [
+        "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "unchanged": true
+    },
+    {
+      "position": "2.1.2783/4",
+      "raw": "varsa",
+      "kind": "varlık",
+      "paths": [
+        "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "unchanged": true
+    },
+    {
+      "position": "1.6.272/16",
+      "raw": "vardı",
+      "kind": "varlık",
+      "paths": [
+        "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "unchanged": true
+    },
+    {
+      "position": "1.7.72/5",
+      "raw": "vardı",
+      "kind": "varlık",
+      "paths": [
+        "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "unchanged": true
+    },
+    {
+      "position": "1.14.90/6",
+      "raw": "vardı",
+      "kind": "varlık",
+      "paths": [
+        "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "unchanged": true
+    },
+    {
+      "position": "3.16.21/14",
+      "raw": "varsa",
+      "kind": "varlık",
+      "paths": [
+        "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "unchanged": true
+    },
+    {
+      "position": "3.25.15/11",
+      "raw": "vardı",
+      "kind": "varlık",
+      "paths": [
+        "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "unchanged": true
+    },
+    {
+      "position": "3.25.52/6",
+      "raw": "vardı",
+      "kind": "varlık",
+      "paths": [
+        "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "unchanged": true
+    },
+    {
+      "position": "3.25.59/3",
+      "raw": "vardı",
+      "kind": "varlık",
+      "paths": [
+        "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "unchanged": true
+    },
+    {
+      "position": "3.33.2/8",
+      "raw": "vardı",
+      "kind": "varlık",
+      "paths": [
+        "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "unchanged": true
+    },
+    {
+      "position": "3.39.64/9",
+      "raw": "vardı",
+      "kind": "ertele",
+      "paths": [],
+      "unchanged": true
+    },
+    {
+      "position": "3.50.14/7",
+      "raw": "varsa",
+      "kind": "varlık",
+      "paths": [
+        "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "unchanged": true
+    },
+    {
+      "position": "3.50.31/2",
+      "raw": "vardı",
+      "kind": "ertele",
+      "paths": [],
+      "unchanged": true
+    },
+    {
+      "position": "3.53.2/16",
+      "raw": "vardı",
+      "kind": "varlık",
+      "paths": [
+        "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "unchanged": true
+    },
+    {
+      "position": "3.57.27/3",
+      "raw": "varsa",
+      "kind": "varlık",
+      "paths": [
+        "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "unchanged": true
+    },
+    {
+      "position": "3.69.24/13",
+      "raw": "varsa",
+      "kind": "ertele",
+      "paths": [],
+      "unchanged": true
+    },
+    {
+      "position": "3.75.9/5",
+      "raw": "vardı",
+      "kind": "varlık",
+      "paths": [
+        "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "unchanged": true
+    },
+    {
+      "position": "3.75.27/13",
+      "raw": "varsa",
+      "kind": "varlık",
+      "paths": [
+        "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "unchanged": true
+    },
+    {
+      "position": "3.84.90/4",
+      "raw": "vardı",
+      "kind": "varlık",
+      "paths": [
+        "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "unchanged": true
+    },
+    {
+      "position": "3.85.16/2",
+      "raw": "varsa",
+      "kind": "varlık",
+      "paths": [
+        "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "unchanged": true
+    },
+    {
+      "position": "3.87.11/7",
+      "raw": "vardı",
+      "kind": "varlık",
+      "paths": [
+        "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "unchanged": true
+    },
+    {
+      "position": "3.89.15/6",
+      "raw": "varsa",
+      "kind": "varlık",
+      "paths": [
+        "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "unchanged": true
+    },
+    {
+      "position": "3.95.41/15",
+      "raw": "varsa",
+      "kind": "varlık",
+      "paths": [
+        "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "unchanged": true
+    },
+    {
+      "position": "3.102.69/3",
+      "raw": "vardı",
+      "kind": "varlık",
+      "paths": [
+        "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "unchanged": true
+    },
+    {
+      "position": "3.102.72/3",
+      "raw": "vardı",
+      "kind": "ertele",
+      "paths": [],
+      "unchanged": true
+    },
+    {
+      "position": "3.104.24/7",
+      "raw": "varsa",
+      "kind": "varlık",
+      "paths": [
+        "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "unchanged": true
+    },
+    {
+      "position": "3.119.58/1",
+      "raw": "vardı",
+      "kind": "varlık",
+      "paths": [
+        "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "unchanged": true
+    },
+    {
+      "position": "3.135.12/6",
+      "raw": "vardı",
+      "kind": "varlık",
+      "paths": [
+        "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "unchanged": true
+    },
+    {
+      "position": "3.135.67/3",
+      "raw": "vardı",
+      "kind": "varlık",
+      "paths": [
+        "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "unchanged": true
+    },
+    {
+      "position": "3.135.85/6",
+      "raw": "varsa",
+      "kind": "varlık",
+      "paths": [
+        "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "unchanged": true
+    },
+    {
+      "position": "3.140.18/6",
+      "raw": "vardı",
+      "kind": "varlık",
+      "paths": [
+        "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "unchanged": true
+    },
+    {
+      "position": "3.140.27/7",
+      "raw": "vardı",
+      "kind": "varlık",
+      "paths": [
+        "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "unchanged": true
+    },
+    {
+      "position": "3.143.71/7",
+      "raw": "varsa",
+      "kind": "varlık",
+      "paths": [
+        "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "unchanged": true
+    },
+    {
+      "position": "3.152.85/16",
+      "raw": "varsa",
+      "kind": "varlık",
+      "paths": [
+        "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "unchanged": true
+    },
+    {
+      "position": "3.153.8/13",
+      "raw": "vardı",
+      "kind": "varlık",
+      "paths": [
+        "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "unchanged": true
+    },
+    {
+      "position": "3.153.21/13",
+      "raw": "vardı",
+      "kind": "varlık",
+      "paths": [
+        "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "unchanged": true
+    },
+    {
+      "position": "3.155.26/4",
+      "raw": "vardı",
+      "kind": "varlık",
+      "paths": [
+        "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "unchanged": true
+    },
+    {
+      "position": "3.164.5/33",
+      "raw": "vardı",
+      "kind": "ertele",
+      "paths": [],
+      "unchanged": true
+    },
+    {
+      "position": "3.169.5/48",
+      "raw": "vardı",
+      "kind": "varlık",
+      "paths": [
+        "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "unchanged": true
+    },
+    {
+      "position": "3.180.7/11",
+      "raw": "varsa",
+      "kind": "varlık",
+      "paths": [
+        "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "unchanged": true
+    },
+    {
+      "position": "3.190.42/6",
+      "raw": "vardı",
+      "kind": "varlık",
+      "paths": [
+        "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "unchanged": true
+    },
+    {
+      "position": "3.192.59/5",
+      "raw": "varsa",
+      "kind": "varlık",
+      "paths": [
+        "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "unchanged": true
+    },
+    {
+      "position": "3.200.9/7",
+      "raw": "varsa",
+      "kind": "varlık",
+      "paths": [
+        "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "unchanged": true
+    },
+    {
+      "position": "3.200.85/2",
+      "raw": "varmıştı",
+      "kind": "hareket",
+      "paths": [
+        "[\"var\",\"VERB\",[[\"TAM_EVID\",\"-\"],[\"COP_PAST\",\"-\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "unchanged": true
+    },
+    {
+      "position": "3.218.35/10",
+      "raw": "vardı",
+      "kind": "varlık",
+      "paths": [
+        "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "unchanged": true
+    },
+    {
+      "position": "3.223.1/10",
+      "raw": "vardı",
+      "kind": "varlık",
+      "paths": [
+        "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "unchanged": true
+    },
+    {
+      "position": "3.223.31/3",
+      "raw": "vardı",
+      "kind": "varlık",
+      "paths": [
+        "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "unchanged": true
+    },
+    {
+      "position": "3.232.10/12",
+      "raw": "vardı",
+      "kind": "varlık",
+      "paths": [
+        "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "unchanged": true
+    },
+    {
+      "position": "3.255.38/2",
+      "raw": "varsa",
+      "kind": "varlık",
+      "paths": [
+        "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "unchanged": true
+    },
+    {
+      "position": "3.283.11/14",
+      "raw": "vardı",
+      "kind": "varlık",
+      "paths": [
+        "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "unchanged": true
+    },
+    {
+      "position": "3.334.5/22",
+      "raw": "vardı",
+      "kind": "varlık",
+      "paths": [
+        "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "unchanged": true
+    },
+    {
+      "position": "3.334.21/2",
+      "raw": "varsa",
+      "kind": "varlık",
+      "paths": [
+        "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "unchanged": true
+    },
+    {
+      "position": "3.334.22/4",
+      "raw": "varsa",
+      "kind": "varlık",
+      "paths": [
+        "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "unchanged": true
+    },
+    {
+      "position": "3.355.21/2",
+      "raw": "VARDI",
+      "kind": "varlık",
+      "paths": [
+        "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "unchanged": true
+    },
+    {
+      "position": "3.357.28/10",
+      "raw": "vardı",
+      "kind": "varlık",
+      "paths": [
+        "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "unchanged": true
+    },
+    {
+      "position": "3.357.31/12",
+      "raw": "vardı",
+      "kind": "varlık",
+      "paths": [
+        "[\"var\",\"ADJ\",[[\"COP_PAST\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "unchanged": true
+    },
+    {
+      "position": "3.362.15/7",
+      "raw": "Varsa",
+      "kind": "varlık",
+      "paths": [
+        "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "unchanged": true
+    },
+    {
+      "position": "3.362.23/0",
+      "raw": "Varsa",
+      "kind": "varlık",
+      "paths": [
+        "[\"var\",\"ADJ\",[[\"COP_COND\",\"VERB\"],[\"AGR_3_SING\",\"-\"]],\"VERB\"]"
+      ],
+      "unchanged": true
+    }
+  ],
+  "comparison": {
+    "totals": {
+      "base": {
+        "addresses": {
+          "n": 5966,
+          "one": 281,
+          "multi": 12,
+          "proposed": 293,
+          "changed": 0
+        },
+        "traces": {
+          "n": 6887,
+          "one": 333,
+          "multi": 13,
+          "proposed": 346,
+          "changed": 0
+        },
+        "main": {
+          "n": 12,
+          "one": 0,
+          "multi": 12,
+          "proposed": 12,
+          "changed": 0,
+          "source": 7,
+          "source_lost": 0,
+          "prior": 11,
+          "prior_lost": 0,
+          "stem": 12,
+          "stem_lost": 0,
+          "exact": 3,
+          "exact_lost": 0
+        },
+        "questions_changed": 0
+      },
+      "context": {
+        "addresses": {
+          "n": 5966,
+          "one": 283,
+          "multi": 10,
+          "proposed": 293,
+          "changed": 7
+        },
+        "traces": {
+          "n": 6887,
+          "one": 335,
+          "multi": 11,
+          "proposed": 346,
+          "changed": 7
+        },
+        "main": {
+          "n": 12,
+          "one": 2,
+          "multi": 10,
+          "proposed": 12,
+          "changed": 7,
+          "source": 7,
+          "source_lost": 0,
+          "prior": 11,
+          "prior_lost": 0,
+          "stem": 12,
+          "stem_lost": 0,
+          "exact": 5,
+          "exact_lost": 0
+        },
+        "questions_changed": 7
+      },
+      "conv": {
+        "addresses": {
+          "n": 5966,
+          "one": 285,
+          "multi": 8,
+          "proposed": 293,
+          "changed": 7
+        },
+        "traces": {
+          "n": 6887,
+          "one": 337,
+          "multi": 9,
+          "proposed": 346,
+          "changed": 7
+        },
+        "main": {
+          "n": 12,
+          "one": 4,
+          "multi": 8,
+          "proposed": 12,
+          "changed": 7,
+          "source": 7,
+          "source_lost": 0,
+          "prior": 6,
+          "prior_lost": 5,
+          "stem": 12,
+          "stem_lost": 0,
+          "exact": 5,
+          "exact_lost": 0
+        },
+        "questions_changed": 7
+      },
+      "lexical": {
+        "addresses": {
+          "n": 5966,
+          "one": 288,
+          "multi": 5,
+          "proposed": 293,
+          "changed": 12
+        },
+        "traces": {
+          "n": 6887,
+          "one": 341,
+          "multi": 5,
+          "proposed": 346,
+          "changed": 13
+        },
+        "main": {
+          "n": 12,
+          "one": 7,
+          "multi": 5,
+          "proposed": 12,
+          "changed": 12,
+          "source": 5,
+          "source_lost": 2,
+          "prior": 11,
+          "prior_lost": 0,
+          "stem": 8,
+          "stem_lost": 4,
+          "exact": 3,
+          "exact_lost": 3
+        },
+        "questions_changed": 11
+      },
+      "derived": {
+        "addresses": {
+          "n": 5966,
+          "one": 288,
+          "multi": 5,
+          "proposed": 293,
+          "changed": 12
+        },
+        "traces": {
+          "n": 6887,
+          "one": 341,
+          "multi": 5,
+          "proposed": 346,
+          "changed": 13
+        },
+        "main": {
+          "n": 12,
+          "one": 7,
+          "multi": 5,
+          "proposed": 12,
+          "changed": 12,
+          "source": 7,
+          "source_lost": 0,
+          "prior": 9,
+          "prior_lost": 2,
+          "stem": 10,
+          "stem_lost": 2,
+          "exact": 1,
+          "exact_lost": 3
+        },
+        "questions_changed": 11
+      },
+      "unchanged": 60,
+      "groups": {
+        "gövde ve çatı": 5,
+        "adlaşma": 1,
+        "durum ve -ken": 5,
+        "sıfat-fiil": 1
+      },
+      "p15_differences": 0
+    },
+    "losses": [
+      {
+        "position": "3.79.33/3",
+        "raw": "inmeyeyim",
+        "mode": "derived",
+        "lost": [
+          "prior",
+          "stem"
+        ],
+        "before": [
+          "[\"i\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"TAM_OPT\",\"-\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]",
+          "[\"in\",\"VERB\",[[\"POLARITY_NEG\",\"-\"],[\"TAM_OPT\",\"-\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]"
+        ],
+        "after": [
+          "[\"i\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"POLARITY_NEG\",\"-\"],[\"TAM_OPT\",\"-\"],[\"AGR_1_SING\",\"-\"]],\"VERB\"]"
+        ]
+      },
+      {
+        "position": "1.15.561/8",
+        "raw": "kapatırken",
+        "mode": "lexical",
+        "lost": [
+          "source",
+          "stem"
+        ],
+        "before": [
+          "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"TAM_AOR\",\"-\"],[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+          "[\"kapat\",\"VERB\",[[\"TAM_AOR\",\"-\"],[\"CONV_KEN\",\"ADV\"]],\"ADV\"]"
+        ],
+        "after": [
+          "[\"kapat\",\"VERB\",[[\"TAM_AOR\",\"-\"],[\"CONV_KEN\",\"ADV\"]],\"ADV\"]"
+        ]
+      },
+      {
+        "position": "3.337.45/7",
+        "raw": "kayıplarımız",
+        "mode": "lexical",
+        "lost": [
+          "source",
+          "stem"
+        ],
+        "before": [
+          "[\"kayıp\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_1_PLUR\",\"-\"]],\"NOUN\"]",
+          "[\"kayıp\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_1_PLUR\",\"-\"]],\"NOUN\"]"
+        ],
+        "after": [
+          "[\"kayıp\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_1_PLUR\",\"-\"]],\"NOUN\"]"
+        ]
+      },
+      {
+        "position": "3.337.45/7",
+        "raw": "kayıplarımız",
+        "mode": "derived",
+        "lost": [
+          "prior"
+        ],
+        "before": [
+          "[\"kayıp\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_1_PLUR\",\"-\"]],\"NOUN\"]",
+          "[\"kayıp\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_1_PLUR\",\"-\"]],\"NOUN\"]"
+        ],
+        "after": [
+          "[\"kayıp\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_1_PLUR\",\"-\"]],\"NOUN\"]"
+        ]
+      },
+      {
+        "position": "1.6.66/3",
+        "raw": "çocukken",
+        "mode": "conv",
+        "lost": [
+          "prior"
+        ],
+        "before": [
+          "[\"çocuk\",\"ADJ\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+          "[\"çocuk\",\"ADJ\",[[\"COP_WHILE\",\"ADV\"]],\"ADV\"]",
+          "[\"çocuk\",\"NOUN\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+          "[\"çocuk\",\"NOUN\",[[\"COP_WHILE\",\"ADV\"]],\"ADV\"]"
+        ],
+        "after": [
+          "[\"çocuk\",\"NOUN\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]"
+        ]
+      },
+      {
+        "position": "1.6.79/0",
+        "raw": "Küçükken",
+        "mode": "conv",
+        "lost": [
+          "prior"
+        ],
+        "before": [
+          "[\"küçük\",\"ADJ\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+          "[\"küçük\",\"ADJ\",[[\"COP_WHILE\",\"ADV\"]],\"ADV\"]",
+          "[\"küçük\",\"NOUN\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+          "[\"küçük\",\"NOUN\",[[\"COP_WHILE\",\"ADV\"]],\"ADV\"]",
+          "[\"küçük\",\"PROPN\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]"
+        ],
+        "after": [
+          "[\"küçük\",\"ADJ\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+          "[\"küçük\",\"PROPN\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]"
+        ]
+      },
+      {
+        "position": "1.8.5/2",
+        "raw": "yaşındayken",
+        "mode": "conv",
+        "lost": [
+          "prior"
+        ],
+        "before": [
+          "[\"yaş\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_LOC\",\"-\"],[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+          "[\"yaş\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_LOC\",\"-\"],[\"COP_WHILE\",\"ADV\"]],\"ADV\"]",
+          "[\"yaş\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"],[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+          "[\"yaş\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"],[\"COP_WHILE\",\"ADV\"]],\"ADV\"]"
+        ],
+        "after": [
+          "[\"yaş\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"],[\"CONV_KEN\",\"ADV\"]],\"ADV\"]"
+        ]
+      },
+      {
+        "position": "3.134.20/0",
+        "raw": "Çocukken",
+        "mode": "conv",
+        "lost": [
+          "prior"
+        ],
+        "before": [
+          "[\"çocuk\",\"ADJ\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+          "[\"çocuk\",\"ADJ\",[[\"COP_WHILE\",\"ADV\"]],\"ADV\"]",
+          "[\"çocuk\",\"NOUN\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+          "[\"çocuk\",\"NOUN\",[[\"COP_WHILE\",\"ADV\"]],\"ADV\"]",
+          "[\"çocuk\",\"PROPN\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]"
+        ],
+        "after": [
+          "[\"çocuk\",\"NOUN\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+          "[\"çocuk\",\"PROPN\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]"
+        ]
+      },
+      {
+        "position": "3.134.77/0",
+        "raw": "Çocukken",
+        "mode": "conv",
+        "lost": [
+          "prior"
+        ],
+        "before": [
+          "[\"çocuk\",\"ADJ\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+          "[\"çocuk\",\"ADJ\",[[\"COP_WHILE\",\"ADV\"]],\"ADV\"]",
+          "[\"çocuk\",\"NOUN\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+          "[\"çocuk\",\"NOUN\",[[\"COP_WHILE\",\"ADV\"]],\"ADV\"]",
+          "[\"çocuk\",\"PROPN\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]"
+        ],
+        "after": [
+          "[\"çocuk\",\"NOUN\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]",
+          "[\"çocuk\",\"PROPN\",[[\"CONV_KEN\",\"ADV\"]],\"ADV\"]"
+        ]
+      },
+      {
+        "position": "2.1.4266/4",
+        "raw": "kapatmadan",
+        "mode": "lexical",
+        "lost": [
+          "stem"
+        ],
+        "before": [
+          "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"VN_MA\",\"NOUN\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+          "[\"kapat\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]"
+        ],
+        "after": [
+          "[\"kapat\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]"
+        ]
+      },
+      {
+        "position": "2.1.6734/6",
+        "raw": "kapatmadan",
+        "mode": "lexical",
+        "lost": [
+          "stem"
+        ],
+        "before": [
+          "[\"kapa\",\"VERB\",[[\"VOICE_CAUS\",\"VERB\"],[\"VN_MA\",\"NOUN\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+          "[\"kapat\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]"
+        ],
+        "after": [
+          "[\"kapat\",\"VERB\",[[\"VN_MA\",\"NOUN\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]"
+        ]
+      },
+      {
+        "position": "3.273.2/2",
+        "raw": "bulunmadan",
+        "mode": "derived",
+        "lost": [
+          "stem"
+        ],
+        "before": [
+          "[\"bul\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"CONV_MADAN\",\"ADV\"]],\"ADV\"]",
+          "[\"bulun\",\"VERB\",[[\"CONV_MADAN\",\"ADV\"]],\"ADV\"]"
+        ],
+        "after": [
+          "[\"bul\",\"VERB\",[[\"VOICE_PASS\",\"VERB\"],[\"CONV_MADAN\",\"ADV\"]],\"ADV\"]"
+        ]
+      }
+    ],
+    "applied": false
+  },
+  "agent_draft": true,
+  "relation_gold": false,
+  "independent_evaluation": false,
+  "applied": false,
+  "training_applied": false,
+  "calibration_applied": false,
+  "production_changed": false,
+  "sealed_test_used": false
+}

@@ -1,0 +1,758 @@
+{
+  "stage": "P101",
+  "status": "COMPLETE",
+  "engineering": "PASS",
+  "kind": "diagnostic_only",
+  "created_utc": "2026-09-17T00:14:58.342050+00:00",
+  "reference_stage": "P100",
+  "production_research_baseline": "P100",
+  "instrumented_inclusive_stages": {
+    "14_first": [
+      {
+        "name": "candidate_cache_parse",
+        "calls": 0,
+        "seconds": 0.0
+      },
+      {
+        "name": "candidate_provider",
+        "calls": 382,
+        "seconds": 0.4887336
+      },
+      {
+        "name": "candidate_serialization",
+        "calls": 382,
+        "seconds": 0.0165415
+      },
+      {
+        "name": "candidate_build",
+        "calls": 382,
+        "seconds": 0.0213855
+      },
+      {
+        "name": "codec_encodable",
+        "calls": 1124,
+        "seconds": 0.0113653
+      },
+      {
+        "name": "ranking",
+        "calls": 519,
+        "seconds": 0.0199167
+      },
+      {
+        "name": "context_prepare",
+        "calls": 519,
+        "seconds": 0.0041242
+      },
+      {
+        "name": "canonical_path_parse",
+        "calls": 2326,
+        "seconds": 0.0020507
+      },
+      {
+        "name": "feature_extract",
+        "calls": 1439,
+        "seconds": 0.0080299
+      },
+      {
+        "name": "signature_build",
+        "calls": 1439,
+        "seconds": 0.000753
+      },
+      {
+        "name": "local_crc",
+        "calls": 1439,
+        "seconds": 0.0013707
+      },
+      {
+        "name": "context_crc",
+        "calls": 1439,
+        "seconds": 0.0026448
+      },
+      {
+        "name": "feature_sort_unique",
+        "calls": 1439,
+        "seconds": 0.0027467
+      },
+      {
+        "name": "weight_lookup_sum",
+        "calls": 1439,
+        "seconds": 0.0012185
+      },
+      {
+        "name": "competition_evidence",
+        "calls": 449,
+        "seconds": 0.0029177
+      },
+      {
+        "name": "gate",
+        "calls": 519,
+        "seconds": 0.0147456
+      },
+      {
+        "name": "encode_path",
+        "calls": 356,
+        "seconds": 0.0029297
+      },
+      {
+        "name": "decode",
+        "calls": 370,
+        "seconds": 0.0012516
+      },
+      {
+        "name": "physical_bpe",
+        "calls": 793,
+        "seconds": 0.0011891
+      },
+      {
+        "name": "group_prepare",
+        "calls": 14,
+        "seconds": 0.0009064
+      },
+      {
+        "name": "search",
+        "calls": 382,
+        "seconds": 0.3250957
+      },
+      {
+        "name": "replay",
+        "calls": 1014,
+        "seconds": 0.0543375
+      },
+      {
+        "name": "native_paths",
+        "calls": 1014,
+        "seconds": 0.0303426
+      },
+      {
+        "name": "annotation",
+        "calls": 2356,
+        "seconds": 0.00583
+      },
+      {
+        "name": "provider_json_parse",
+        "calls": 382,
+        "seconds": 0.0484404
+      },
+      {
+        "name": "replay_json_parse",
+        "calls": 1014,
+        "seconds": 0.0013677
+      },
+      {
+        "name": "candidate_preference_dump",
+        "calls": 1124,
+        "seconds": 0.0065983
+      },
+      {
+        "name": "gate_frequency",
+        "calls": 898,
+        "seconds": 0.007272
+      },
+      {
+        "name": "search_expansion",
+        "calls": 8783,
+        "seconds": 0.1820449
+      },
+      {
+        "name": "search_analysis",
+        "calls": 1014,
+        "seconds": 0.024803
+      },
+      {
+        "name": "lexicon_seeds",
+        "calls": 382,
+        "seconds": 0.0199059
+      }
+    ],
+    "14_steady": [
+      {
+        "name": "candidate_cache_parse",
+        "calls": 0.0,
+        "seconds": 0.0
+      },
+      {
+        "name": "candidate_provider",
+        "calls": 0.0,
+        "seconds": 0.0
+      },
+      {
+        "name": "candidate_serialization",
+        "calls": 0.0,
+        "seconds": 0.0
+      },
+      {
+        "name": "candidate_build",
+        "calls": 0.0,
+        "seconds": 0.0
+      },
+      {
+        "name": "codec_encodable",
+        "calls": 0.0,
+        "seconds": 0.0
+      },
+      {
+        "name": "ranking",
+        "calls": 519.0,
+        "seconds": 0.01625675
+      },
+      {
+        "name": "context_prepare",
+        "calls": 519.0,
+        "seconds": 0.00317115
+      },
+      {
+        "name": "canonical_path_parse",
+        "calls": 2326.0,
+        "seconds": 0.00181595
+      },
+      {
+        "name": "feature_extract",
+        "calls": 1439.0,
+        "seconds": 0.007056349999999999
+      },
+      {
+        "name": "signature_build",
+        "calls": 1439.0,
+        "seconds": 0.00060585
+      },
+      {
+        "name": "local_crc",
+        "calls": 1439.0,
+        "seconds": 0.00110325
+      },
+      {
+        "name": "context_crc",
+        "calls": 1439.0,
+        "seconds": 0.00245655
+      },
+      {
+        "name": "feature_sort_unique",
+        "calls": 1439.0,
+        "seconds": 0.0023582000000000004
+      },
+      {
+        "name": "weight_lookup_sum",
+        "calls": 1439.0,
+        "seconds": 0.0008327
+      },
+      {
+        "name": "competition_evidence",
+        "calls": 449.0,
+        "seconds": 0.0021146999999999997
+      },
+      {
+        "name": "gate",
+        "calls": 519.0,
+        "seconds": 0.007719500000000001
+      },
+      {
+        "name": "encode_path",
+        "calls": 356.0,
+        "seconds": 0.00236435
+      },
+      {
+        "name": "decode",
+        "calls": 370.0,
+        "seconds": 0.00041359999999999997
+      },
+      {
+        "name": "physical_bpe",
+        "calls": 793.0,
+        "seconds": 0.0008689
+      },
+      {
+        "name": "group_prepare",
+        "calls": 14.0,
+        "seconds": 0.0009534
+      },
+      {
+        "name": "search",
+        "calls": 0.0,
+        "seconds": 0.0
+      },
+      {
+        "name": "replay",
+        "calls": 0.0,
+        "seconds": 0.0
+      },
+      {
+        "name": "native_paths",
+        "calls": 0.0,
+        "seconds": 0.0
+      },
+      {
+        "name": "annotation",
+        "calls": 0.0,
+        "seconds": 0.0
+      },
+      {
+        "name": "provider_json_parse",
+        "calls": 0.0,
+        "seconds": 0.0
+      },
+      {
+        "name": "replay_json_parse",
+        "calls": 0.0,
+        "seconds": 0.0
+      },
+      {
+        "name": "candidate_preference_dump",
+        "calls": 0.0,
+        "seconds": 0.0
+      },
+      {
+        "name": "gate_frequency",
+        "calls": 898.0,
+        "seconds": 0.00283465
+      },
+      {
+        "name": "search_expansion",
+        "calls": 0.0,
+        "seconds": 0.0
+      },
+      {
+        "name": "search_analysis",
+        "calls": 0.0,
+        "seconds": 0.0
+      },
+      {
+        "name": "lexicon_seeds",
+        "calls": 0.0,
+        "seconds": 0.0
+      }
+    ],
+    "panel_first": [
+      {
+        "name": "candidate_cache_parse",
+        "calls": 0,
+        "seconds": 0.0
+      },
+      {
+        "name": "candidate_provider",
+        "calls": 5704,
+        "seconds": 9.6114573
+      },
+      {
+        "name": "candidate_serialization",
+        "calls": 5704,
+        "seconds": 0.2816923
+      },
+      {
+        "name": "candidate_build",
+        "calls": 5704,
+        "seconds": 0.3607343
+      },
+      {
+        "name": "codec_encodable",
+        "calls": 19911,
+        "seconds": 0.1663201
+      },
+      {
+        "name": "ranking",
+        "calls": 8426,
+        "seconds": 0.3750385
+      },
+      {
+        "name": "context_prepare",
+        "calls": 8426,
+        "seconds": 0.0702148
+      },
+      {
+        "name": "canonical_path_parse",
+        "calls": 40426,
+        "seconds": 0.0412568
+      },
+      {
+        "name": "feature_extract",
+        "calls": 26321,
+        "seconds": 0.1620653
+      },
+      {
+        "name": "signature_build",
+        "calls": 26321,
+        "seconds": 0.0148257
+      },
+      {
+        "name": "local_crc",
+        "calls": 26321,
+        "seconds": 0.0286292
+      },
+      {
+        "name": "context_crc",
+        "calls": 26321,
+        "seconds": 0.0554732
+      },
+      {
+        "name": "feature_sort_unique",
+        "calls": 26321,
+        "seconds": 0.0530414
+      },
+      {
+        "name": "weight_lookup_sum",
+        "calls": 26321,
+        "seconds": 0.0214232
+      },
+      {
+        "name": "competition_evidence",
+        "calls": 7448,
+        "seconds": 0.049907
+      },
+      {
+        "name": "gate",
+        "calls": 8426,
+        "seconds": 0.1871464
+      },
+      {
+        "name": "encode_path",
+        "calls": 6209,
+        "seconds": 0.0463001
+      },
+      {
+        "name": "decode",
+        "calls": 6293,
+        "seconds": 0.0121823
+      },
+      {
+        "name": "physical_bpe",
+        "calls": 12967,
+        "seconds": 0.0180749
+      },
+      {
+        "name": "group_prepare",
+        "calls": 89,
+        "seconds": 0.0161764
+      },
+      {
+        "name": "search",
+        "calls": 5704,
+        "seconds": 6.6591065
+      },
+      {
+        "name": "replay",
+        "calls": 17345,
+        "seconds": 1.1047642
+      },
+      {
+        "name": "native_paths",
+        "calls": 17404,
+        "seconds": 0.5649403
+      },
+      {
+        "name": "annotation",
+        "calls": 36216,
+        "seconds": 0.0860823
+      },
+      {
+        "name": "provider_json_parse",
+        "calls": 5704,
+        "seconds": 0.7531268
+      },
+      {
+        "name": "replay_json_parse",
+        "calls": 17345,
+        "seconds": 0.0271923
+      },
+      {
+        "name": "candidate_preference_dump",
+        "calls": 19911,
+        "seconds": 0.1293757
+      },
+      {
+        "name": "gate_frequency",
+        "calls": 14880,
+        "seconds": 0.0654514
+      },
+      {
+        "name": "search_expansion",
+        "calls": 180031,
+        "seconds": 4.0636345
+      },
+      {
+        "name": "search_analysis",
+        "calls": 17404,
+        "seconds": 0.4611663
+      },
+      {
+        "name": "lexicon_seeds",
+        "calls": 5681,
+        "seconds": 0.2717331
+      }
+    ],
+    "panel_repeat": [
+      {
+        "name": "candidate_cache_parse",
+        "calls": 0,
+        "seconds": 0.0
+      },
+      {
+        "name": "candidate_provider",
+        "calls": 5665,
+        "seconds": 9.4710048
+      },
+      {
+        "name": "candidate_serialization",
+        "calls": 5665,
+        "seconds": 0.278321
+      },
+      {
+        "name": "candidate_build",
+        "calls": 5665,
+        "seconds": 0.3488273
+      },
+      {
+        "name": "codec_encodable",
+        "calls": 19795,
+        "seconds": 0.1560802
+      },
+      {
+        "name": "ranking",
+        "calls": 8426,
+        "seconds": 0.3716095
+      },
+      {
+        "name": "context_prepare",
+        "calls": 8426,
+        "seconds": 0.0696546
+      },
+      {
+        "name": "canonical_path_parse",
+        "calls": 40426,
+        "seconds": 0.0408879
+      },
+      {
+        "name": "feature_extract",
+        "calls": 26321,
+        "seconds": 0.161166
+      },
+      {
+        "name": "signature_build",
+        "calls": 26321,
+        "seconds": 0.0147598
+      },
+      {
+        "name": "local_crc",
+        "calls": 26321,
+        "seconds": 0.0284549
+      },
+      {
+        "name": "context_crc",
+        "calls": 26321,
+        "seconds": 0.0549359
+      },
+      {
+        "name": "feature_sort_unique",
+        "calls": 26321,
+        "seconds": 0.0527976
+      },
+      {
+        "name": "weight_lookup_sum",
+        "calls": 26321,
+        "seconds": 0.0212214
+      },
+      {
+        "name": "competition_evidence",
+        "calls": 7448,
+        "seconds": 0.0492671
+      },
+      {
+        "name": "gate",
+        "calls": 8426,
+        "seconds": 0.1767085
+      },
+      {
+        "name": "encode_path",
+        "calls": 6209,
+        "seconds": 0.0441316
+      },
+      {
+        "name": "decode",
+        "calls": 6293,
+        "seconds": 0.0101309
+      },
+      {
+        "name": "physical_bpe",
+        "calls": 12967,
+        "seconds": 0.0178861
+      },
+      {
+        "name": "group_prepare",
+        "calls": 89,
+        "seconds": 0.0162231
+      },
+      {
+        "name": "search",
+        "calls": 5665,
+        "seconds": 6.5708956
+      },
+      {
+        "name": "replay",
+        "calls": 17229,
+        "seconds": 1.0887197
+      },
+      {
+        "name": "native_paths",
+        "calls": 17288,
+        "seconds": 0.5569977
+      },
+      {
+        "name": "annotation",
+        "calls": 35836,
+        "seconds": 0.0813773
+      },
+      {
+        "name": "provider_json_parse",
+        "calls": 5665,
+        "seconds": 0.7412134
+      },
+      {
+        "name": "replay_json_parse",
+        "calls": 17229,
+        "seconds": 0.0269731
+      },
+      {
+        "name": "candidate_preference_dump",
+        "calls": 19795,
+        "seconds": 0.1279071
+      },
+      {
+        "name": "gate_frequency",
+        "calls": 14880,
+        "seconds": 0.0566857
+      },
+      {
+        "name": "search_expansion",
+        "calls": 179293,
+        "seconds": 4.0217416
+      },
+      {
+        "name": "search_analysis",
+        "calls": 17288,
+        "seconds": 0.4560128
+      },
+      {
+        "name": "lexicon_seeds",
+        "calls": 5642,
+        "seconds": 0.2569551
+      }
+    ]
+  },
+  "paired_wall_controls": {
+    "14": {
+      "baseline": {
+        "first": {
+          "seconds": 0.580832100007683,
+          "native_rss_mib": 39.2421875,
+          "native_private_commit_mib": 11.10546875,
+          "samples": 3
+        },
+        "steady": {
+          "seconds": 0.03929610000341199,
+          "native_rss_mib": 39.33984375,
+          "native_private_commit_mib": 11.11328125,
+          "samples": 18
+        }
+      },
+      "profile": {
+        "first": {
+          "seconds": 0.5862204000004567,
+          "native_rss_mib": 39.2734375,
+          "native_private_commit_mib": 10.984375,
+          "samples": 3
+        },
+        "steady": {
+          "seconds": 0.04104155000823084,
+          "native_rss_mib": 39.40625,
+          "native_private_commit_mib": 11.125,
+          "samples": 18
+        }
+      }
+    },
+    "panel": {
+      "baseline": {
+        "first": {
+          "seconds": 11.069621599977836,
+          "native_rss_mib": 76.62109375,
+          "native_private_commit_mib": 17.390625,
+          "samples": 3
+        },
+        "steady": {
+          "seconds": 11.08180430001812,
+          "native_rss_mib": 76.8203125,
+          "native_private_commit_mib": 17.765625,
+          "samples": 3
+        }
+      },
+      "profile": {
+        "first": {
+          "seconds": 11.21534240001347,
+          "native_rss_mib": 77.15625,
+          "native_private_commit_mib": 17.80859375,
+          "samples": 3
+        },
+        "steady": {
+          "seconds": 11.043597899988526,
+          "native_rss_mib": 77.2734375,
+          "native_private_commit_mib": 18.17578125,
+          "samples": 3
+        }
+      }
+    }
+  },
+  "validation": {
+    "full_audits": 26,
+    "exact_encoded_documents": 2772,
+    "cache_statistics_equal": true,
+    "send_sync": true,
+    "production_source_hash_identical": true
+  },
+  "uninstrumented_benchmark": {
+    "baseline": {
+      "early_warm_total_seconds": 0.04667630000039935,
+      "steady_warm_total_seconds": 0.047050699999090284,
+      "steady_encoding_seconds": 0.03606605000095442,
+      "first_encoding_seconds": 1.257738500018604,
+      "first_with_load_seconds": 1.7000112000096124,
+      "native_rss_mib": 39.4609375,
+      "native_private_commit_mib": 11.1953125,
+      "host_rss_mib": 34.1640625,
+      "host_private_commit_mib": 55.732421875,
+      "positions": 755,
+      "wire_bytes": 3850,
+      "processes": 3,
+      "steady_samples": 18,
+      "early_samples": 9,
+      "steady_range_seconds": [
+        0.04588390002027154,
+        0.05157759998110123
+      ]
+    },
+    "bpe": {
+      "early_warm_total_seconds": 0.00815909999073483,
+      "steady_warm_total_seconds": 0.00831244999426417,
+      "steady_encoding_seconds": 0.0023925999557832256,
+      "first_encoding_seconds": 0.003985099989222363,
+      "first_with_load_seconds": 0.14905059998272918,
+      "native_rss_mib": null,
+      "native_private_commit_mib": null,
+      "host_rss_mib": 40.908203125,
+      "host_private_commit_mib": 61.365234375,
+      "positions": 798,
+      "wire_bytes": 3192,
+      "processes": 3,
+      "steady_samples": 18,
+      "early_samples": 9,
+      "steady_range_seconds": [
+        0.007847100001526996,
+        0.010260899987770244
+      ]
+    }
+  },
+  "uninstrumented_p100_bpe_time_ratio": 5.660268636991094,
+  "profile_wall_not_production_benchmark": true,
+  "public_default_changed": false,
+  "bpe_overall_superiority_demonstrated": false,
+  "new_independent_accuracy_claim": false,
+  "closed_test_used": false,
+  "continuation_mode": "experiment_completion",
+  "next_action": "Use P100 as behavior-preserving production research baseline; P101 src/profile is diagnostic only. Inspect first/steady/panel inclusive stage timings and measured timer overhead, then choose one dominant remaining provider/search or warm feature/gate cost for P102. Preserve candidates/rules/scores/IDs/f32 and frozen receipts; compare uninstrumented BPE fairly. No closed TEST or independent-quality claim from reused data. Continue through completion controller."
+}

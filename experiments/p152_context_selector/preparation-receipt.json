@@ -1,0 +1,44 @@
+{
+  "version": "P152-PREPARATION-1",
+  "state": "READY_NOT_RUN",
+  "a1_contract_id": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "locked_files_verified": 166,
+  "checks": [
+    "AST syntax",
+    "config limits",
+    "pure byte/path checks",
+    "one cached TRAIN row schema",
+    "P21 lock",
+    "cache/export provenance"
+  ],
+  "not_run": [
+    "torch import",
+    "GPU model",
+    "training",
+    "profile",
+    "A2 calibration",
+    "evaluation"
+  ],
+  "sources_sha256": {
+    "experiments/p152_context_selector/data.py": "5eb273283e70b70efb53810d5d6bb5df16fe18ee95554d937d4204175b6b6d99",
+    "experiments/p152_context_selector/encoding.py": "72e395f67e785e8106b88c044ae185abca3b786f7250cb96cc0d9b896c0d557f",
+    "experiments/p152_context_selector/model.py": "ca287b019234eb0706744e9381321e02252609d66814df8c9546feb6059d20dd",
+    "experiments/p152_context_selector/run.py": "87a436ed6dab9e79f0cb01776c9585181e11d391469c01a045ef00fcad0cc558",
+    "experiments/p152_context_selector/config.json": "fbc62a99d1a1b213c3c46f4025e5ec3f372d74324a5c16ed2264d5b8544e02f3",
+    "experiments/p152_context_selector/BASLAT.cmd": "b7d8fa8fd272bdd1c0daef8de937c5479c4eb11a73461927fd0bd70e8c1b24d9",
+    "experiments/p152_context_selector/README.md": "cea25ff1f2f31cb35636907e639e8245abeb2924474a93fd984399eea745ad34",
+    "experiments/p152_context_selector/previous-root-BASLAT-P147.cmd": "d8b3bc706e91929633231cd9cdac6d641c6b51bac76989d312d518c1ed242ce0",
+    "a23/model_p152.py": "925d17c2dde24d4b46dd09dc5661bc7be561a4b26daecca1c0d2e74e066775b9",
+    "a23/runtime.py": "38ff6feb70b295237016dc305f20e9526a4e6b279b296323ee5d2cbdb6522cbf",
+    "BASLAT.cmd": "c7f114451350becedf14e84a0e4827209b0fbfb59a3bdb05d2d8a7e589d92391",
+    "DEVAM-NOKTASI-P152.md": "48c829ad563e03cac4ea9dc7c4239e090851fffa43b8199a4ecb51866cdaa251",
+    "releases/p21-stable/lock.json": "99ebf5ca4de9cadbabf7e19ca9d0c74a8eed6f9e2091ffbeec96e958d808abda",
+    "releases/selected.json": "7f607722a709d317274b6f01fcfced4c71c1c842b7c681013475d9809f1aec06",
+    "results_architecture_p21/experiment-freeze.json": "9c4c75c25d12648f11fc665e433364a445b127dba72ad893134d21e9a0ccb73e",
+    "results_architecture_p21/document-plan.json": "665c12a53fc95315c5b61d5e6ffd6e3e0647498cee2631d14acea510bb1d147f",
+    "results_architecture_p21/native-trained/example-metadata.jsonl.gz": "6979adb8d666ed981b3e43691050449655a1307e9b601436a48cbd3e51d2eac6",
+    "results_architecture_p15/repaired-train.jsonl.gz": "3d79e02c3ba86369bece9e94a921dc6d83f99754b6e96d8142786aae6ee8577a",
+    "results_architecture_p15/repaired-train-manifest.json": "0ac8e0ff4f7d411f857b258e70350adc5a502aa30b938860fb6c9772a18628a1",
+    "experiments/p145_ufakzeka/environment-lock.txt": "510679c46b467b32ddbf6002b99507739c8d182f4493bda10c9b9c57680464e0"
+  }
+}

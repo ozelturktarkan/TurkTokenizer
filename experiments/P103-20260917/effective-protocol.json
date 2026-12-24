@@ -1,0 +1,34 @@
+{
+  "stage": "P103",
+  "baseline": "P102",
+  "diagnostic_basis": "P101",
+  "created_utc": "2026-09-17T00:33:26.235941+00:00",
+  "hypothesis": "Reuse one owned Node scratch per search/replay call, replacing all twelve values from the current State while preserving string/vector capacities. Avoid per-visited-state outer allocations; no persistent cache or changed search ordering.",
+  "changed_sources": [
+    "lib.rs",
+    "search.rs",
+    "search_state.rs"
+  ],
+  "fixed": [
+    "rules/transition/context/candidate/ranker/gate/runtime/json/features/numeric source",
+    "all candidate scores and f32 operations/weights",
+    "physical IDs/wire/default P21",
+    "search limits and work counters",
+    "4MiB/1024 persistent cache budget"
+  ],
+  "validation": {
+    "node_oracle": "Separate cfg build compares every materialized Node field with unmodified State::node; records actual reuse/growth/shrink coverage. Production binary contains no oracle counters/checks.",
+    "documents": 2084,
+    "raws": 86,
+    "budgets": 288,
+    "candidates": 86,
+    "full_edge_analyses": 32,
+    "full_audits": 484,
+    "cache": true,
+    "send_sync": true,
+    "closed_test": false
+  },
+  "timing": "Same rotating serial 3 fresh processes/arm P102/P103/BPE, first+20warm classifier; early3/last6;84first/repeat3processes P102/P103; no OS cache flush.",
+  "memory_tradeoff": "Scratch owns at most one Node per active search/replay call. Outer capacities may retain maximum depth/string size within that call; drops at return. No per-token persistent memory. Measure RSS and private commit instead of inferring memory from allocation count.",
+  "continuation": "controller.py run; actual exit queues same-thread continuation once"
+}

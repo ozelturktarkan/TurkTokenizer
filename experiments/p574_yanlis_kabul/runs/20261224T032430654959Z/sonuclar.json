@@ -1,0 +1,101 @@
+{
+  "phase": "P574",
+  "preparation": "45877c40f3d4dbaef06ec6596df60c7a1dbe845ffe7fc6638b3af2d0dd4e6a44",
+  "source_run": "20261224T015500786974Z",
+  "checks": [
+    "kişi ve yönelme",
+    "araç hâlinde koru",
+    "belirleyici yok",
+    "yanlış kişi",
+    "tamlayan",
+    "edilgen",
+    "ters yön",
+    "eksik aday",
+    "aynı aday",
+    "soru",
+    "açık baş",
+    "sınır",
+    "iyelik ve açıklama",
+    "paralel",
+    "aralık yok",
+    "bağlam yok"
+  ],
+  "arms": {
+    "dar": {
+      "gains": 15,
+      "losses": 1,
+      "other_wrong": 0,
+      "other": 0,
+      "matched_alternatives": 15,
+      "kept": {
+        "correct": 22020,
+        "blocks": 27,
+        "history": 489,
+        "previous_gains": 46,
+        "previous_recovered": 42,
+        "gaps": 98
+      },
+      "totals": {
+        "correct": 22035,
+        "bpe": 4634,
+        "wrong": 374,
+        "split": 110,
+        "unknown": 1297
+      },
+      "preservation": false
+    },
+    "iyelik": {
+      "gains": 15,
+      "losses": 0,
+      "other_wrong": 0,
+      "other": 0,
+      "matched_alternatives": 15,
+      "kept": {
+        "correct": 22021,
+        "blocks": 27,
+        "history": 489,
+        "previous_gains": 46,
+        "previous_recovered": 42,
+        "gaps": 98
+      },
+      "totals": {
+        "correct": 22036,
+        "bpe": 4634,
+        "wrong": 373,
+        "split": 110,
+        "unknown": 1297
+      },
+      "preservation": true
+    },
+    "ortak": {
+      "gains": 22,
+      "losses": 5,
+      "other_wrong": 0,
+      "other": 0,
+      "matched_alternatives": 22,
+      "kept": {
+        "correct": 22016,
+        "blocks": 27,
+        "history": 489,
+        "previous_gains": 46,
+        "previous_recovered": 42,
+        "gaps": 98
+      },
+      "totals": {
+        "correct": 22038,
+        "bpe": 4634,
+        "wrong": 371,
+        "split": 110,
+        "unknown": 1297
+      },
+      "preservation": false
+    }
+  },
+  "training_applied": false,
+  "calibration_applied": false,
+  "production_changed": false,
+  "labels_changed": false,
+  "sealed_test_used": false,
+  "independent_result": false,
+  "shadow_only": true
+}

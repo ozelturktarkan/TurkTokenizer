@@ -1,0 +1,42 @@
+{
+  "stage": "P128",
+  "status": "COMPLETE",
+  "engineering": "PASS",
+  "started_utc": "2026-09-24T04:37:38.397607+00:00",
+  "finished_utc": "2026-09-24T04:38:02.222200+00:00",
+  "mechanism": "Exact candidate-bound conditional YONT role solver; production Rust; frozen P119 morphology",
+  "contract": {
+    "status": "PASS",
+    "cases": 128,
+    "independent_roles_first_oracle": true,
+    "human_gold": false
+  },
+  "native": {
+    "status": "PASS",
+    "texts": 24,
+    "p119_analysis_trace_score_id_parity": true,
+    "bpe_ids_and_raw_roundtrip": true,
+    "frozen_native_self_roundtrip": true,
+    "sidecar_failure_isolated": true,
+    "conditional_statuses": {
+      "G0_CONSENSUS": 11,
+      "G0_AMBIGUOUS": 1,
+      "NO_G0_PLAN": 6,
+      "OUT_OF_SCOPE": 6
+    },
+    "human_gold": false,
+    "SLM_gain_measured": false
+  },
+  "timing_medians_seconds": {
+    "morphology_audit_seconds": 0.013320900000000002,
+    "binding_seconds": 0.0023333,
+    "bpe_encode_seconds": 0.0006347
+  },
+  "scientific_gate": "NOT_TESTED",
+  "general_bpe_superiority_demonstrated": false,
+  "slm_gain_demonstrated": false,
+  "native_default_changed": false,
+  "closed_test_accessed": false,
+  "training_steps": 0,
+  "next_question": "Do token-bound role constraints expose useful, correct contrasts beyond morphology labels, before any SLM integration?"
+}

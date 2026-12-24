@@ -1,0 +1,1281 @@
+{
+  "phase": "P442",
+  "source_run": "20261218T164107372462Z",
+  "checks": [
+    "ben",
+    "sen",
+    "biz",
+    "siz",
+    "o",
+    "kendi",
+    "Ad zamir sayılmaz",
+    "Belirsiz kişi",
+    "İki okuma tek yola dönüşmez",
+    "Uydurma birleşim yok",
+    "Yan tümce başı ayrı",
+    "İç iyelik taşınmaz",
+    "İç hâl taşınmaz",
+    "Kök türü korunur",
+    "Yönelme",
+    "Ayrılma",
+    "Bulunma",
+    "Bitişik uç",
+    "Niteleyici",
+    "İç ad",
+    "Rakip yüklem",
+    "Boş aralık kaydı",
+    "İç iyelik",
+    "Öbek sınırı",
+    "Sınırsız karşılaştırma ayrı",
+    "Fiilimsi ve ad",
+    "Olası paralellik",
+    "Yüklem yok",
+    "Tek zarf-fiil okuması şart",
+    "Boş aday"
+  ],
+  "totals": {
+    "all": 10,
+    "review": {
+      "n": 5,
+      "source_person": 0,
+      "source_case": 3,
+      "same_p441": 5,
+      "person_only": 3,
+      "parallel": 1,
+      "case_reduces": 2,
+      "extra_case_reduces": 0
+    },
+    "control": {
+      "n": 5,
+      "source_person": 5,
+      "source_case": 5,
+      "same_p441": 5,
+      "person_only": 0,
+      "parallel": 0,
+      "case_reduces": 1,
+      "extra_case_reduces": 0
+    },
+    "modes": {
+      "direct": {
+        "held": 3,
+        "one": 6,
+        "many": 1,
+        "preserved": 5,
+        "conflicts": 2
+      },
+      "modifier": {
+        "held": 2,
+        "one": 6,
+        "many": 2,
+        "preserved": 5,
+        "conflicts": 3
+      },
+      "compound": {
+        "held": 1,
+        "one": 7,
+        "many": 2,
+        "preserved": 5,
+        "conflicts": 4
+      },
+      "person": {
+        "held": 0,
+        "one": 8,
+        "many": 2,
+        "preserved": 5,
+        "conflicts": 5
+      },
+      "joint": {
+        "held": 0,
+        "one": 8,
+        "many": 2,
+        "preserved": 5,
+        "conflicts": 5
+      }
+    }
+  },
+  "rows": [
+    {
+      "addresses": [
+        "1.1.270/8",
+        "1.1.270/10"
+      ],
+      "group": "review",
+      "phrase": "senin bütün yanlışlarını",
+      "sentence": "[Kaynak metin yerel arşivde]",
+      "note": {
+        "address": "1.1.270/10",
+        "phrase": "senin bütün yanlışlarını",
+        "slot": 16,
+        "word": "unutturdu",
+        "case": "CASE_ACC",
+        "note": "“Seni … yanlışlarını … teorilerini” sıralaması nesne okumasını destekliyor. Virgülün ötesindeki yüklem yalnız bağlam notunda. “Bütün” belirleyici olabilir. Ad ile adlaşmış sıfatı ayrı tut."
+      },
+      "reference": [
+        "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+        "[\"yanlış\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "ref_head": {
+        "key": "[\"yanlış\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "lemma": "yanlış",
+        "root": "NOUN",
+        "person": "POSS_3_SING",
+        "case": "CASE_ACC",
+        "embedded": false
+      },
+      "source_person_match": false,
+      "source_case_match": true,
+      "p441": [
+        [
+          "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"yanlış\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+        ],
+        [
+          "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"yanlış\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+        ]
+      ],
+      "p441_match": true,
+      "other_p424_heads": [],
+      "scope": "modifier",
+      "gaps": [
+        [
+          "compound",
+          "modifier"
+        ]
+      ],
+      "right": [],
+      "following": [],
+      "parallel": false,
+      "modes": {
+        "direct": [],
+        "modifier": [
+          [
+            "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"yanlış\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"yanlış\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ]
+        ],
+        "compound": [
+          [
+            "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"yanlış\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"yanlış\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ]
+        ],
+        "person": [
+          [
+            "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"yanlış\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"yanlış\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ]
+        ]
+      },
+      "alternatives": [
+        {
+          "pair": [
+            "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"yanlış\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          "delta": [
+            "root",
+            "person"
+          ],
+          "case_match": true,
+          "person_only": false
+        },
+        {
+          "pair": [
+            "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"yanlış\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          "delta": [
+            "person"
+          ],
+          "case_match": true,
+          "person_only": true
+        }
+      ],
+      "counts": {
+        "nouns": 20,
+        "case": 20,
+        "person": 2,
+        "joint": 2
+      },
+      "case_candidates": [
+        "[\"yanlış\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"yanlış\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"yanlış\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"yanlış\",\"ADJ\",[[\"A_MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"yanlış\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"yanlış\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"yanlış\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"yanlış\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"yanlış\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"yanlış\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"yanlış\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"yanlış\",\"NOUN\",[[\"MAKE\",\"VERB\"],[\"PART_AOR\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"yanlış\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"yanlış\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"yanlış\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"yanlış\",\"NOUN\",[[\"POSS_3_PLUR\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"yanlışla\",\"VERB\",[[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"yanlışla\",\"VERB\",[[\"PART_AOR\",\"ADJ\"],[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"yanlışla\",\"VERB\",[[\"PART_AOR\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"yanlışla\",\"VERB\",[[\"PART_AOR\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "joint": [
+        [
+          "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"yanlış\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+        ],
+        [
+          "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"yanlış\",\"NOUN\",[[\"NUMBER_PL\",\"-\"],[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+        ]
+      ],
+      "applied": false
+    },
+    {
+      "addresses": [
+        "1.5.661/1",
+        "1.5.661/2"
+      ],
+      "group": "review",
+      "phrase": "benim atımı",
+      "sentence": "O benim atımı aldığı gibi ben de onun malını alacağım .",
+      "note": {
+        "address": "1.5.661/2",
+        "phrase": "benim atımı",
+        "slot": 3,
+        "word": "aldığı",
+        "case": "CASE_ACC",
+        "note": "“O … aldığı gibi ben de onun malını alacağım” yapısında karşılıklı iki alma eylemi var. Belirli nesne ve birinci kişi birlikte “at” kökünü destekliyor. “Atım” adının belirtmeli yolu da kontrol edilsin."
+      },
+      "reference": [
+        "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+        "[\"atım\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "ref_head": {
+        "key": "[\"atım\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "lemma": "atım",
+        "root": "NOUN",
+        "person": "POSS_3_SING",
+        "case": "NONE",
+        "embedded": false
+      },
+      "source_person_match": false,
+      "source_case_match": false,
+      "p441": [
+        [
+          "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"at\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+        ]
+      ],
+      "p441_match": true,
+      "other_p424_heads": [
+        {
+          "index": 3,
+          "raw": "aldığı",
+          "state": "blocked",
+          "reasons": [
+            "clause",
+            "inner_role",
+            "multiple_heads",
+            "opaque_gap"
+          ]
+        }
+      ],
+      "scope": "direct",
+      "gaps": [],
+      "right": [
+        "aldığı",
+        "gibi"
+      ],
+      "following": [
+        [
+          "nonfinite"
+        ],
+        [
+          "other"
+        ]
+      ],
+      "parallel": false,
+      "modes": {
+        "direct": [
+          [
+            "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"at\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ]
+        ],
+        "modifier": [
+          [
+            "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"at\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ]
+        ],
+        "compound": [
+          [
+            "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"at\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ]
+        ],
+        "person": [
+          [
+            "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"at\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ]
+        ]
+      },
+      "alternatives": [
+        {
+          "pair": [
+            "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"at\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          "delta": [
+            "lemma",
+            "person",
+            "case"
+          ],
+          "case_match": true,
+          "person_only": false
+        }
+      ],
+      "counts": {
+        "nouns": 3,
+        "case": 2,
+        "person": 1,
+        "joint": 1
+      },
+      "case_candidates": [
+        "[\"at\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"atım\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "joint": [
+        [
+          "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"at\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+        ]
+      ],
+      "applied": false
+    },
+    {
+      "addresses": [
+        "1.6.94/10",
+        "1.6.94/11"
+      ],
+      "group": "control",
+      "phrase": "benim elimi",
+      "sentence": "O yarım saat ve Joe'nun sulu romu bitince , Joe benim elimi tutarak gitmek üzere ayağa kalktı . \"",
+      "note": {
+        "address": "1.6.94/11",
+        "phrase": "benim elimi",
+        "slot": 12,
+        "word": "tutarak",
+        "case": "CASE_ACC",
+        "note": "Joe’nun tuttuğu şey “benim elimi” öbeği. Belirtme hâli tek başına “el” ile “elim” köklerini ayırmayabilir."
+      },
+      "reference": [
+        "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+        "[\"el\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "ref_head": {
+        "key": "[\"el\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "lemma": "el",
+        "root": "NOUN",
+        "person": "POSS_1_SING",
+        "case": "CASE_ACC",
+        "embedded": false
+      },
+      "source_person_match": true,
+      "source_case_match": true,
+      "p441": [
+        [
+          "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"el\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+        ]
+      ],
+      "p441_match": true,
+      "other_p424_heads": [],
+      "scope": "direct",
+      "gaps": [],
+      "right": [
+        "tutarak",
+        "gitmek"
+      ],
+      "following": [
+        [
+          "nonfinite",
+          "other"
+        ],
+        [
+          "nonfinite"
+        ]
+      ],
+      "parallel": false,
+      "modes": {
+        "direct": [
+          [
+            "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"el\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ]
+        ],
+        "modifier": [
+          [
+            "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"el\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ]
+        ],
+        "compound": [
+          [
+            "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"el\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ]
+        ],
+        "person": [
+          [
+            "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"el\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ]
+        ]
+      },
+      "alternatives": [
+        {
+          "pair": [
+            "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"el\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          "delta": [],
+          "case_match": true,
+          "person_only": false
+        }
+      ],
+      "counts": {
+        "nouns": 3,
+        "case": 2,
+        "person": 1,
+        "joint": 1
+      },
+      "case_candidates": [
+        "[\"el\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"elim\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "joint": [
+        [
+          "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"el\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+        ]
+      ],
+      "applied": false
+    },
+    {
+      "addresses": [
+        "3.110.15/11",
+        "3.110.15/12"
+      ],
+      "group": "control",
+      "phrase": "senin ismini",
+      "sentence": "[Kaynak metin yerel arşivde]",
+      "note": {
+        "address": "3.110.15/12",
+        "phrase": "senin ismini",
+        "slot": 13,
+        "word": "vermem",
+        "case": "CASE_ACC",
+        "note": "“İsmini vermem için” öbeğinde nesne “ismini”. “Vermem” üzerindeki birinci kişi, ismin sahibini göstermez."
+      },
+      "reference": [
+        "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+        "[\"isim\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "ref_head": {
+        "key": "[\"isim\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "lemma": "isim",
+        "root": "NOUN",
+        "person": "POSS_2_SING",
+        "case": "CASE_ACC",
+        "embedded": false
+      },
+      "source_person_match": true,
+      "source_case_match": true,
+      "p441": [
+        [
+          "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"isim\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+        ]
+      ],
+      "p441_match": true,
+      "other_p424_heads": [
+        {
+          "index": 14,
+          "raw": "için",
+          "state": "blocked",
+          "reasons": [
+            "clause",
+            "inner_role",
+            "multiple_heads",
+            "opaque_gap"
+          ]
+        }
+      ],
+      "scope": "direct",
+      "gaps": [],
+      "right": [
+        "vermem",
+        "için"
+      ],
+      "following": [
+        [
+          "finite",
+          "nonfinite"
+        ],
+        [
+          "finite",
+          "other"
+        ]
+      ],
+      "parallel": false,
+      "modes": {
+        "direct": [
+          [
+            "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"isim\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ]
+        ],
+        "modifier": [
+          [
+            "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"isim\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ]
+        ],
+        "compound": [
+          [
+            "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"isim\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ]
+        ],
+        "person": [
+          [
+            "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"isim\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ]
+        ]
+      },
+      "alternatives": [
+        {
+          "pair": [
+            "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"isim\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          "delta": [],
+          "case_match": true,
+          "person_only": false
+        }
+      ],
+      "counts": {
+        "nouns": 2,
+        "case": 2,
+        "person": 1,
+        "joint": 1
+      },
+      "case_candidates": [
+        "[\"isim\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"isim\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "joint": [
+        [
+          "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"isim\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+        ]
+      ],
+      "applied": false
+    },
+    {
+      "addresses": [
+        "3.138.43/5",
+        "3.138.43/7"
+      ],
+      "group": "review",
+      "phrase": "senin yaşam filminden",
+      "sentence": "Ağzına sağlık Hüseyin Usta , senin yaşam filminden çıkarılacak nice dersler var .",
+      "note": {
+        "address": "3.138.43/7",
+        "phrase": "senin yaşam filminden",
+        "slot": 8,
+        "word": "çıkarılacak",
+        "case": "CASE_ABL",
+        "note": "“Nice dersler”in çıkarıldığı kaynak bir yaşam filmi. “Senin” bütün öbeği kapsayabilir. İç ad tamlamasındaki üçüncü kişi okumasını otomatik silme."
+      },
+      "reference": [
+        "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+        "[\"film\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]"
+      ],
+      "ref_head": {
+        "key": "[\"film\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+        "lemma": "film",
+        "root": "NOUN",
+        "person": "POSS_3_SING",
+        "case": "CASE_ABL",
+        "embedded": false
+      },
+      "source_person_match": false,
+      "source_case_match": true,
+      "p441": [
+        [
+          "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"film\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]"
+        ]
+      ],
+      "p441_match": true,
+      "other_p424_heads": [],
+      "scope": "compound",
+      "gaps": [
+        [
+          "compound"
+        ]
+      ],
+      "right": [
+        "çıkarılacak",
+        "nice"
+      ],
+      "following": [
+        [
+          "finite",
+          "nonfinite"
+        ],
+        [
+          "other"
+        ]
+      ],
+      "parallel": false,
+      "modes": {
+        "direct": [],
+        "modifier": [],
+        "compound": [
+          [
+            "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"film\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]"
+          ]
+        ],
+        "person": [
+          [
+            "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"film\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]"
+          ]
+        ]
+      },
+      "alternatives": [
+        {
+          "pair": [
+            "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"film\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]"
+          ],
+          "delta": [
+            "person"
+          ],
+          "case_match": true,
+          "person_only": true
+        }
+      ],
+      "counts": {
+        "nouns": 2,
+        "case": 2,
+        "person": 1,
+        "joint": 1
+      },
+      "case_candidates": [
+        "[\"film\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]",
+        "[\"film\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]"
+      ],
+      "joint": [
+        [
+          "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"film\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ABL\",\"-\"]],\"NOUN\"]"
+        ]
+      ],
+      "applied": false
+    },
+    {
+      "addresses": [
+        "3.138.89/4",
+        "3.138.89/5"
+      ],
+      "group": "control",
+      "phrase": "senin ışığını",
+      "sentence": "ÖLÇÜSÜZLER Kimisi film çekerken senin ışığını kapatır , kavga sahnelerinde gerçekten vurur .",
+      "note": {
+        "address": "3.138.89/5",
+        "phrase": "senin ışığını",
+        "slot": 6,
+        "word": "kapatır",
+        "case": "CASE_ACC",
+        "note": "“Kapatır” fiilinin belirli nesnesi “senin ışığını”. Yüklemin üçüncü kişisi ile nesnenin sahibini ayır."
+      },
+      "reference": [
+        "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+        "[\"ışık\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "ref_head": {
+        "key": "[\"ışık\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "lemma": "ışık",
+        "root": "NOUN",
+        "person": "POSS_2_SING",
+        "case": "CASE_ACC",
+        "embedded": false
+      },
+      "source_person_match": true,
+      "source_case_match": true,
+      "p441": [
+        [
+          "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"ışık\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+        ]
+      ],
+      "p441_match": true,
+      "other_p424_heads": [],
+      "scope": "direct",
+      "gaps": [],
+      "right": [
+        "kapatır"
+      ],
+      "following": [
+        [
+          "finite",
+          "nonfinite"
+        ]
+      ],
+      "parallel": false,
+      "modes": {
+        "direct": [
+          [
+            "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"ışık\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ]
+        ],
+        "modifier": [
+          [
+            "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"ışık\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ]
+        ],
+        "compound": [
+          [
+            "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"ışık\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ]
+        ],
+        "person": [
+          [
+            "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"ışık\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ]
+        ]
+      },
+      "alternatives": [
+        {
+          "pair": [
+            "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"ışık\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          "delta": [],
+          "case_match": true,
+          "person_only": false
+        }
+      ],
+      "counts": {
+        "nouns": 2,
+        "case": 2,
+        "person": 1,
+        "joint": 1
+      },
+      "case_candidates": [
+        "[\"ışık\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"ışık\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "joint": [
+        [
+          "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"ışık\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+        ]
+      ],
+      "applied": false
+    },
+    {
+      "addresses": [
+        "3.198.99/5",
+        "3.198.99/6"
+      ],
+      "group": "control",
+      "phrase": "senin başına",
+      "sentence": "Tüm kötü şeyler , niye senin başına geliyor da benim başıma gelmiyor ? \"",
+      "note": {
+        "address": "3.198.99/6",
+        "phrase": "senin başına",
+        "slot": 7,
+        "word": "geliyor",
+        "case": "CASE_DAT",
+        "note": "“Senin başına geliyor da benim başıma gelmiyor” paralelliğinde aynı yönelme hâli, farklı iyelik kişileriyle görülüyor."
+      },
+      "reference": [
+        "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+        "[\"baş\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]"
+      ],
+      "ref_head": {
+        "key": "[\"baş\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+        "lemma": "baş",
+        "root": "NOUN",
+        "person": "POSS_2_SING",
+        "case": "CASE_DAT",
+        "embedded": false
+      },
+      "source_person_match": true,
+      "source_case_match": true,
+      "p441": [
+        [
+          "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"baş\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]"
+        ]
+      ],
+      "p441_match": true,
+      "other_p424_heads": [],
+      "scope": "direct",
+      "gaps": [],
+      "right": [
+        "geliyor",
+        "da"
+      ],
+      "following": [
+        [
+          "finite"
+        ],
+        [
+          "other"
+        ]
+      ],
+      "parallel": false,
+      "modes": {
+        "direct": [
+          [
+            "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"baş\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]"
+          ]
+        ],
+        "modifier": [
+          [
+            "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"baş\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]"
+          ]
+        ],
+        "compound": [
+          [
+            "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"baş\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]"
+          ]
+        ],
+        "person": [
+          [
+            "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"baş\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]"
+          ]
+        ]
+      },
+      "alternatives": [
+        {
+          "pair": [
+            "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"baş\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]"
+          ],
+          "delta": [],
+          "case_match": true,
+          "person_only": false
+        }
+      ],
+      "counts": {
+        "nouns": 2,
+        "case": 2,
+        "person": 1,
+        "joint": 1
+      },
+      "case_candidates": [
+        "[\"baş\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+        "[\"baş\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]"
+      ],
+      "joint": [
+        [
+          "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"baş\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]"
+        ]
+      ],
+      "applied": false
+    },
+    {
+      "addresses": [
+        "3.28.110/6",
+        "3.28.110/7"
+      ],
+      "group": "review",
+      "phrase": "benim adımı",
+      "sentence": "Sonra elindeki listeden bir ismi silip benim adımı yazdı .",
+      "note": {
+        "address": "3.28.110/7",
+        "phrase": "benim adımı",
+        "slot": 8,
+        "word": "yazdı",
+        "case": "CASE_ACC",
+        "note": "“Listeden bir ismi silip … yazdı” paralelliği yazılanın ad olmasını destekliyor. “Adım” adının belirtmeli yolu da bulunduğundan tek kanıt olarak hâl yetmez."
+      },
+      "reference": [
+        "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+        "[\"adım\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]"
+      ],
+      "ref_head": {
+        "key": "[\"adım\",\"NOUN\",[[\"POSS_3_SING\",\"-\"]],\"NOUN\"]",
+        "lemma": "adım",
+        "root": "NOUN",
+        "person": "POSS_3_SING",
+        "case": "NONE",
+        "embedded": false
+      },
+      "source_person_match": false,
+      "source_case_match": false,
+      "p441": [
+        [
+          "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"ad\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+        ]
+      ],
+      "p441_match": true,
+      "other_p424_heads": [],
+      "scope": "direct",
+      "gaps": [],
+      "right": [
+        "yazdı"
+      ],
+      "following": [
+        [
+          "copula",
+          "finite"
+        ]
+      ],
+      "parallel": true,
+      "modes": {
+        "direct": [
+          [
+            "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"ad\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ]
+        ],
+        "modifier": [
+          [
+            "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"ad\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ]
+        ],
+        "compound": [
+          [
+            "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"ad\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ]
+        ],
+        "person": [
+          [
+            "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"ad\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ]
+        ]
+      },
+      "alternatives": [
+        {
+          "pair": [
+            "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"ad\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+          ],
+          "delta": [
+            "lemma",
+            "person",
+            "case"
+          ],
+          "case_match": true,
+          "person_only": false
+        }
+      ],
+      "counts": {
+        "nouns": 3,
+        "case": 2,
+        "person": 1,
+        "joint": 1
+      },
+      "case_candidates": [
+        "[\"ad\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]",
+        "[\"adım\",\"NOUN\",[[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+      ],
+      "joint": [
+        [
+          "[\"ben\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"ad\",\"NOUN\",[[\"POSS_1_SING\",\"-\"],[\"CASE_ACC\",\"-\"]],\"NOUN\"]"
+        ]
+      ],
+      "applied": false
+    },
+    {
+      "addresses": [
+        "3.357.12/23",
+        "3.357.12/24"
+      ],
+      "group": "control",
+      "phrase": "senin yaşında",
+      "sentence": "[Kaynak metin yerel arşivde]",
+      "note": {
+        "address": "3.357.12/24",
+        "phrase": "senin yaşında",
+        "slot": 25,
+        "word": "olurdu",
+        "case": "CASE_LOC",
+        "note": "“Çocuğum olsaydı senin yaşında olurdu” karşılaştırmasında yaş anlamı öne çıkıyor. Bulunma hâli ve kişi uyumu, kökün türünü tek başına belirlemez."
+      },
+      "reference": [
+        "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+        "[\"yaş\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]"
+      ],
+      "ref_head": {
+        "key": "[\"yaş\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+        "lemma": "yaş",
+        "root": "NOUN",
+        "person": "POSS_2_SING",
+        "case": "CASE_LOC",
+        "embedded": false
+      },
+      "source_person_match": true,
+      "source_case_match": true,
+      "p441": [
+        [
+          "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"yaş\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]"
+        ],
+        [
+          "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"yaş\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]"
+        ]
+      ],
+      "p441_match": true,
+      "other_p424_heads": [],
+      "scope": "direct",
+      "gaps": [],
+      "right": [
+        "olurdu",
+        "demişti"
+      ],
+      "following": [
+        [
+          "copula"
+        ],
+        [
+          "copula"
+        ]
+      ],
+      "parallel": false,
+      "modes": {
+        "direct": [
+          [
+            "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"yaş\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"yaş\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]"
+          ]
+        ],
+        "modifier": [
+          [
+            "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"yaş\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"yaş\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]"
+          ]
+        ],
+        "compound": [
+          [
+            "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"yaş\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"yaş\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]"
+          ]
+        ],
+        "person": [
+          [
+            "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"yaş\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]"
+          ],
+          [
+            "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"yaş\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]"
+          ]
+        ]
+      },
+      "alternatives": [
+        {
+          "pair": [
+            "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"yaş\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]"
+          ],
+          "delta": [
+            "root"
+          ],
+          "case_match": true,
+          "person_only": false
+        },
+        {
+          "pair": [
+            "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"yaş\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]"
+          ],
+          "delta": [],
+          "case_match": true,
+          "person_only": false
+        }
+      ],
+      "counts": {
+        "nouns": 4,
+        "case": 4,
+        "person": 2,
+        "joint": 2
+      },
+      "case_candidates": [
+        "[\"yaş\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+        "[\"yaş\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+        "[\"yaş\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]",
+        "[\"yaş\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]"
+      ],
+      "joint": [
+        [
+          "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"yaş\",\"ADJ\",[[\"ZERO_NOUN\",\"NOUN\"],[\"POSS_2_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]"
+        ],
+        [
+          "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"yaş\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_LOC\",\"-\"]],\"NOUN\"]"
+        ]
+      ],
+      "applied": false
+    },
+    {
+      "addresses": [
+        "3.50.74/0",
+        "3.50.74/2"
+      ],
+      "group": "review",
+      "phrase": "Senin iç talimatına",
+      "sentence": "Senin iç talimatına kimse karışmaz .",
+      "note": {
+        "address": "3.50.74/2",
+        "phrase": "Senin iç talimatına",
+        "slot": 4,
+        "word": "karışmaz",
+        "case": "CASE_DAT",
+        "note": "“Kimse karışmaz” ifadesinde yönelme beklenir. “İç” sözcüğünün sıfat, ad ve emir okumalarını ayır. Hâl, ikinci ve üçüncü kişide aynı kalabilir."
+      },
+      "reference": [
+        "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+        "[\"talimat\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]"
+      ],
+      "ref_head": {
+        "key": "[\"talimat\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+        "lemma": "talimat",
+        "root": "NOUN",
+        "person": "POSS_3_SING",
+        "case": "CASE_DAT",
+        "embedded": false
+      },
+      "source_person_match": false,
+      "source_case_match": true,
+      "p441": [
+        [
+          "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"talimat\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]"
+        ]
+      ],
+      "p441_match": true,
+      "other_p424_heads": [],
+      "scope": "uncertain",
+      "gaps": [
+        [
+          "boundary",
+          "compound",
+          "modifier"
+        ]
+      ],
+      "right": [
+        "kimse",
+        "karışmaz"
+      ],
+      "following": [
+        [
+          "copula",
+          "other"
+        ],
+        [
+          "finite",
+          "nonfinite"
+        ]
+      ],
+      "parallel": false,
+      "modes": {
+        "direct": [],
+        "modifier": [],
+        "compound": [],
+        "person": [
+          [
+            "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"talimat\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]"
+          ]
+        ]
+      },
+      "alternatives": [
+        {
+          "pair": [
+            "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+            "[\"talimat\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]"
+          ],
+          "delta": [
+            "person"
+          ],
+          "case_match": true,
+          "person_only": true
+        }
+      ],
+      "counts": {
+        "nouns": 2,
+        "case": 2,
+        "person": 1,
+        "joint": 1
+      },
+      "case_candidates": [
+        "[\"talimat\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]",
+        "[\"talimat\",\"NOUN\",[[\"POSS_3_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]"
+      ],
+      "joint": [
+        [
+          "[\"sen\",\"PRON\",[[\"CASE_GEN\",\"-\"]],\"PRON\"]",
+          "[\"talimat\",\"NOUN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_DAT\",\"-\"]],\"NOUN\"]"
+        ]
+      ],
+      "applied": false
+    }
+  ],
+  "independent_evaluation": false,
+  "agent_draft": true,
+  "applied": false
+}

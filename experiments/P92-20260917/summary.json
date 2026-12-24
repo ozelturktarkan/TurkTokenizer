@@ -1,0 +1,168 @@
+{
+  "stage": "P92",
+  "status": "COMPLETE",
+  "engineering": "PASS",
+  "created_utc": "2026-09-16T22:46:16.440822+00:00",
+  "validation": {
+    "encode_only_wire_checks": 2084,
+    "encode_only_id_checks": 2084,
+    "exact_full_audits": 484,
+    "exact_physical_id_documents": 2084,
+    "exact_wire_documents": 2084,
+    "utf8_roundtrips": 2084,
+    "exact_unfuse_documents": 2084,
+    "full_smoke_analysis_checks": 48,
+    "extra_cache_audits": 56
+  },
+  "cache_validation": {
+    "exact_cross_context_audits": 444,
+    "clear_then_audit": 6,
+    "entry_limit_id_checks": 1100
+  },
+  "source_changes": [
+    "runtime.rs"
+  ],
+  "benchmark": {
+    "baseline": {
+      "early_warm_total_seconds": 0.10000179999042302,
+      "steady_warm_total_seconds": 0.10018499998841435,
+      "steady_encoding_seconds": 0.08910929999547079,
+      "first_encoding_seconds": 1.3361462999891955,
+      "first_with_load_seconds": 1.7785755000077188,
+      "native_rss_mib": 40.068359375,
+      "native_private_commit_mib": 11.94140625,
+      "host_rss_mib": 33.9765625,
+      "host_private_commit_mib": 56.0625,
+      "early_samples": 9,
+      "steady_samples": 18,
+      "processes": 3,
+      "positions": 755,
+      "wire_bytes": 3850,
+      "steady_range_seconds": [
+        0.09884730001795106,
+        0.10266820000833832
+      ],
+      "final_cache": {
+        "entries": 382,
+        "hits": 10517,
+        "misses": 382,
+        "payload_bytes": 2288035,
+        "payload_limit": 4194304,
+        "prepared_entries": 382,
+        "prepared_hits": 10517,
+        "prepared_misses": 382,
+        "prepared_payload_bytes": 1123188,
+        "serialized_bytes": 1140790
+      }
+    },
+    "fast": {
+      "early_warm_total_seconds": 0.07457120000617579,
+      "steady_warm_total_seconds": 0.07551730000704993,
+      "steady_encoding_seconds": 0.06448190004448406,
+      "first_encoding_seconds": 1.3573798000288662,
+      "first_with_load_seconds": 1.808842399972491,
+      "native_rss_mib": 40.0234375,
+      "native_private_commit_mib": 11.71484375,
+      "host_rss_mib": 34.037109375,
+      "host_private_commit_mib": 56.17578125,
+      "early_samples": 9,
+      "steady_samples": 18,
+      "processes": 3,
+      "positions": 755,
+      "wire_bytes": 3850,
+      "steady_range_seconds": [
+        0.07291739998618141,
+        0.07916789999580942
+      ],
+      "final_cache": {
+        "entries": 382,
+        "hits": 10517,
+        "misses": 382,
+        "payload_bytes": 2291091,
+        "payload_limit": 4194304,
+        "prepared_entries": 382,
+        "prepared_hits": 10517,
+        "prepared_misses": 382,
+        "prepared_payload_bytes": 1126244,
+        "serialized_bytes": 1140790
+      }
+    },
+    "bpe": {
+      "early_warm_total_seconds": 0.00857850001193583,
+      "steady_warm_total_seconds": 0.008436799995251931,
+      "steady_encoding_seconds": 0.002463600001647137,
+      "first_encoding_seconds": 0.004121800040593371,
+      "first_with_load_seconds": 0.1419288000324741,
+      "native_rss_mib": null,
+      "native_private_commit_mib": null,
+      "host_rss_mib": 40.98046875,
+      "host_private_commit_mib": 61.564453125,
+      "early_samples": 9,
+      "steady_samples": 18,
+      "processes": 3,
+      "positions": 798,
+      "wire_bytes": 3192,
+      "steady_range_seconds": [
+        0.007842599996365607,
+        0.012748599983751774
+      ],
+      "final_cache": null
+    }
+  },
+  "panel": {
+    "baseline": {
+      "first_seconds": 12.60921860000235,
+      "repeat_seconds": 12.438611400022637,
+      "rss_mib": 76.94921875,
+      "private_commit_mib": 18.55859375,
+      "repeat_cache_misses": 5745,
+      "repeat_cache_hits": 2681,
+      "positions": 15940,
+      "wire_bytes": 77913,
+      "final_cache": {
+        "entries": 552,
+        "hits": 5330,
+        "misses": 11522,
+        "payload_bytes": 4143536,
+        "payload_limit": 4194304,
+        "prepared_entries": 552,
+        "prepared_hits": 5330,
+        "prepared_misses": 11522,
+        "prepared_payload_bytes": 2067206,
+        "serialized_bytes": 2040872
+      }
+    },
+    "fast": {
+      "first_seconds": 12.50884200001019,
+      "repeat_seconds": 12.404719700018177,
+      "rss_mib": 77.96484375,
+      "private_commit_mib": 19.0078125,
+      "repeat_cache_misses": 5745,
+      "repeat_cache_hits": 2681,
+      "positions": 15940,
+      "wire_bytes": 77913,
+      "final_cache": {
+        "entries": 552,
+        "hits": 5330,
+        "misses": 11522,
+        "payload_bytes": 4147952,
+        "payload_limit": 4194304,
+        "prepared_entries": 552,
+        "prepared_hits": 5330,
+        "prepared_misses": 11522,
+        "prepared_payload_bytes": 2071622,
+        "serialized_bytes": 2040872
+      }
+    }
+  },
+  "steady_speedup_vs_p91": 1.3266496548348732,
+  "panel_repeat_speedup_vs_p91": 1.0027321616952305,
+  "steady_time_ratio_vs_bpe": 8.95094112098777,
+  "public_default_changed": false,
+  "all_f32_arithmetic_unchanged": true,
+  "a1_ranker_gate_source_unchanged": true,
+  "bpe_overall_superiority_demonstrated": false,
+  "new_independent_accuracy_claim": false,
+  "closed_test_used": false,
+  "next_hypothesis": "Investigate reuse of lowercase/capitalization/context-prefix preparation within each raw text group. Prove identical feature CRCs and f32 scores; no persistent sentence decision cache and no A1/gate change."
+}

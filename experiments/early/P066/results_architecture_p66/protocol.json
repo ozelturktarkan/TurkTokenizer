@@ -1,0 +1,60 @@
+{
+  "stage": "p66",
+  "base": "p65",
+  "created_utc": "2026-09-11T09:46:32.376314+00:00",
+  "serial_orders": [
+    [
+      "p65",
+      "p66"
+    ],
+    [
+      "p66",
+      "p65"
+    ],
+    [
+      "p65",
+      "p66"
+    ]
+  ],
+  "hypothesis": {
+    "change": "Compile the eight verified morphotactic transition bodies to Cython C, preserving all conditions, Python value types and function order. No new linguistic rules.",
+    "acceptance": {
+      "cold_encode_seconds": -8,
+      "warm_encode_seconds": 15,
+      "warm_decode_seconds": 20,
+      "final_rss_mib": 5,
+      "load_seconds": 20
+    },
+    "criteria_semantics": "Maximum percentage changes versus new same-harness P65 baseline, requiring at least 8 percent shorter first-encounter encoding.",
+    "full_regression_required": true
+  },
+  "files_sha256": {
+    "training_controls/architecture_p64/experiment.py": "3838152b53a82091fbc5a73a5aa49bdf0a19f7731554f9bf86a40d0abc359812",
+    "optimized_p64.py": "303f56f8631dfa178dc63dae5b1ee89818543169a2e2e9cfca826cc2f8f1fbcb",
+    "models/surfaces-p64/manifest.json": "8728d077a6d0030a736deea7c634b7221ca5946f72ec8cc58a25a6a608fde6de",
+    "models/surfaces-p64/offsets.bin": "8a851abb8eb6515337ed0d37afdb4ce260fb7696712eff366deb0b1ec975e8a0",
+    "results_architecture_p66/hypothesis.json": "02654ea5ce2b7def68556176108630330940a819ba69acd9309414597f9d7cf6",
+    "results_architecture_p66/tests.json": "7f762850f49de8f595c3dc0751c28349ae4f3c670322694e7f76e9e6fb346acd",
+    "results_architecture_p65/release-receipt.json": "f7193bc966d35ac98874c5e53e2805ff40300df8f5269eafa3ffd54b5ed1c63c",
+    "releases/p21-stable/lock.json": "99ebf5ca4de9cadbabf7e19ca9d0c74a8eed6f9e2091ffbeec96e958d808abda",
+    "releases/selected.json": "7f607722a709d317274b6f01fcfced4c71c1c842b7c681013475d9809f1aec06",
+    "results_architecture_p56/p55-inputs.json": "24212fe5ad0e5d5024b74a9c72fcf801a02519861e519727c4f3cae1db2acdfa",
+    "results_architecture_p59/regression/all-baseline-0.jsonl": "576bcbdc8ceed61f2ea5d383ceefb0b92765b8a8ac049bf98c0995d785f68362",
+    "results_architecture_p59/regression/all-baseline-1.jsonl": "5be1f108c1c8e944fd5edd55ec5f1f6d16e470af2acc1fa40e52d64db963cfea",
+    "results_architecture_p59/regression/all-baseline-2.jsonl": "df3d53506e6ef87f241dc533c64915a2df4fa6823025b530a334feb96fc41f8e",
+    "results_architecture_p59/regression/all-baseline-3.jsonl": "e390459afd4f401aa57818aa54bf57f21aab07bc9e49c3fa353d4d7e6eae1ce4",
+    "compact_lexicon_p65.py": "84ae045aecbbcd334b45409ccf2808b03a23952eea2e47277df5e03ad5608b67",
+    "optimized_p65.py": "6b8d3feb558a1728cc373e5115489b02d44fa50e89b09d58b70025e9efa732d5",
+    "optimized_p66.py": "a59600fe8dc1a17d011bf9e5661968969f5f7d72522c5d01912594cb132bc1bd",
+    "models/native-p66/_p66_transitions.c": "4898118c825fd6bc21a4b8864a338e830c964a496c28ea452ad033db7cb43673",
+    "models/native-p66/_p66_transitions.cp311-win_amd64.pyd": "ba9ae6ebbc35f84daeebd1092ec99e597a7b5776b4f575ba255b333c96903de3",
+    "models/native-p66/_p66_transitions.pyx": "52c3fe42b2c20162234aa0cbb46cdcd57eecaf39a5b963f9ccd87f99907a4f20",
+    "models/native-p66/attempt1__p66_transitions.c": "93348bc573d9dd9681195a5824062684543d5291a3b58d15731ba814d70c3009",
+    "models/native-p66/attempt1__p66_transitions.cp311-win_amd64.pyd": "1479e123a632f11a4a1ec333bc202678b44b8201f5ff7c32c4afa4a6991fa5b0",
+    "models/native-p66/attempt1__p66_transitions.pyx": "d2181f7f29604cd14e206bf8a37794c7c6481e5c37555b2cb8266176c8f31207",
+    "models/native-p66/attempt1_manifest.json": "5faea7596fa56472411a5f05283cf6a9eef5672d1888744d4fc465889ea8f639",
+    "models/native-p66/failed-source-1.pyx": "125db1ad521d942d4198380b41257f0f039a66007e5b1cded48b63b704999298",
+    "models/native-p66/manifest.json": "9fd5d9d35bb2d67aa1783c247f8adff994104b680c2209dfc1da1b4c808d3b95"
+  },
+  "independent_accuracy_claim": false
+}

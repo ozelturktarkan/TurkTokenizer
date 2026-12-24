@@ -1,0 +1,1296 @@
+{
+  "phase": "P258",
+  "archive_only": true,
+  "no_new_model_run": true,
+  "training_labels_changed": false,
+  "role": "P21_INNER_A3_PROPOSALS_ONLY",
+  "agent_review_only": true,
+  "scope": {
+    "p257_rows": 1385,
+    "train_targets": 1225,
+    "held_out_targets": 160,
+    "natural_fit_documents": 220,
+    "inner_examples": 189155,
+    "inner_word_signatures_overlapping_fit": 0,
+    "full_training_includes_targets": true,
+    "train_documents_overlapping": 0,
+    "training_counts_by_spelling": {
+      "çok": 1133,
+      "Çok": 124,
+      "ÇOK": 4
+    },
+    "training_counts_by_source": {
+      "[\"çok\",\"ADV\",[],\"ADV\"]": 953,
+      "[\"çok\",\"ADJ\",[],\"ADJ\"]": 56,
+      "[\"çok\",\"DET\",[],\"DET\"]": 246,
+      "[\"çok\",\"PROPN\",[],\"PROPN\"]": 6
+    },
+    "raw_natural_cok": 1261,
+    "authored_cok": 192,
+    "authored_cok_followers": {
+      "eski": 192
+    }
+  },
+  "main": {
+    "total": {
+      "rows": 160,
+      "match": 141,
+      "docs": 39,
+      "signatures": 150,
+      "right_agree": 155,
+      "distinct_right_forms": 102,
+      "selected": {
+        "ADV": 139,
+        "DET": 21
+      },
+      "gold": {
+        "ADV": 123,
+        "ADJ": 7,
+        "DET": 27,
+        "PROPN": 3
+      }
+    },
+    "exposure": {
+      "form": {
+        "rows": 35,
+        "match": 27,
+        "docs": 22,
+        "signatures": 34,
+        "right_agree": 35,
+        "distinct_right_forms": 33,
+        "selected": {
+          "ADV": 30,
+          "DET": 5
+        },
+        "gold": {
+          "ADJ": 2,
+          "ADV": 24,
+          "DET": 7,
+          "PROPN": 2
+        }
+      },
+      "no_form": {
+        "rows": 15,
+        "match": 11,
+        "docs": 12,
+        "signatures": 15,
+        "right_agree": 11,
+        "distinct_right_forms": 15,
+        "selected": {
+          "ADV": 12,
+          "DET": 3
+        },
+        "gold": {
+          "ADV": 8,
+          "DET": 5,
+          "ADJ": 2
+        }
+      },
+      "pair": {
+        "rows": 110,
+        "match": 103,
+        "docs": 34,
+        "signatures": 102,
+        "right_agree": 109,
+        "distinct_right_forms": 54,
+        "selected": {
+          "ADV": 97,
+          "DET": 13
+        },
+        "gold": {
+          "ADV": 91,
+          "DET": 15,
+          "ADJ": 3,
+          "PROPN": 1
+        }
+      }
+    },
+    "by_gold": {
+      "ADJ": {
+        "rows": 7,
+        "match": 0,
+        "docs": 6,
+        "signatures": 7,
+        "right_agree": 6,
+        "distinct_right_forms": 6,
+        "selected": {
+          "ADV": 6,
+          "DET": 1
+        },
+        "gold": {
+          "ADJ": 7
+        }
+      },
+      "ADV": {
+        "rows": 123,
+        "match": 122,
+        "docs": 35,
+        "signatures": 117,
+        "right_agree": 122,
+        "distinct_right_forms": 74,
+        "selected": {
+          "ADV": 122,
+          "DET": 1
+        },
+        "gold": {
+          "ADV": 123
+        }
+      },
+      "DET": {
+        "rows": 27,
+        "match": 19,
+        "docs": 18,
+        "signatures": 26,
+        "right_agree": 25,
+        "distinct_right_forms": 22,
+        "selected": {
+          "DET": 19,
+          "ADV": 8
+        },
+        "gold": {
+          "DET": 27
+        }
+      },
+      "PROPN": {
+        "rows": 3,
+        "match": 0,
+        "docs": 3,
+        "signatures": 3,
+        "right_agree": 2,
+        "distinct_right_forms": 3,
+        "selected": {
+          "ADV": 3
+        },
+        "gold": {
+          "PROPN": 3
+        }
+      }
+    },
+    "by_scope": {
+      "A": {
+        "rows": 1,
+        "match": 0,
+        "docs": 1,
+        "signatures": 1,
+        "right_agree": 1,
+        "distinct_right_forms": 1,
+        "selected": {
+          "ADV": 1
+        },
+        "gold": {
+          "ADJ": 1
+        }
+      },
+      "B": {
+        "rows": 12,
+        "match": 11,
+        "docs": 9,
+        "signatures": 12,
+        "right_agree": 12,
+        "distinct_right_forms": 11,
+        "selected": {
+          "ADV": 10,
+          "DET": 2
+        },
+        "gold": {
+          "ADV": 9,
+          "PROPN": 1,
+          "DET": 2
+        }
+      },
+      "D": {
+        "rows": 101,
+        "match": 94,
+        "docs": 30,
+        "signatures": 93,
+        "right_agree": 98,
+        "distinct_right_forms": 53,
+        "selected": {
+          "ADV": 99,
+          "DET": 2
+        },
+        "gold": {
+          "ADV": 94,
+          "DET": 5,
+          "ADJ": 1,
+          "PROPN": 1
+        }
+      },
+      "E": {
+        "rows": 19,
+        "match": 17,
+        "docs": 8,
+        "signatures": 19,
+        "right_agree": 18,
+        "distinct_right_forms": 17,
+        "selected": {
+          "DET": 2,
+          "ADV": 17
+        },
+        "gold": {
+          "DET": 2,
+          "ADV": 15,
+          "ADJ": 2
+        }
+      },
+      "K": {
+        "rows": 5,
+        "match": 3,
+        "docs": 5,
+        "signatures": 5,
+        "right_agree": 4,
+        "distinct_right_forms": 5,
+        "selected": {
+          "ADV": 5
+        },
+        "gold": {
+          "ADV": 3,
+          "DET": 1,
+          "ADJ": 1
+        }
+      },
+      "M": {
+        "rows": 19,
+        "match": 14,
+        "docs": 12,
+        "signatures": 19,
+        "right_agree": 19,
+        "distinct_right_forms": 12,
+        "selected": {
+          "DET": 14,
+          "ADV": 5
+        },
+        "gold": {
+          "DET": 16,
+          "ADJ": 2,
+          "ADV": 1
+        }
+      },
+      "Y": {
+        "rows": 3,
+        "match": 2,
+        "docs": 3,
+        "signatures": 3,
+        "right_agree": 3,
+        "distinct_right_forms": 3,
+        "selected": {
+          "ADV": 2,
+          "DET": 1
+        },
+        "gold": {
+          "ADV": 1,
+          "PROPN": 1,
+          "DET": 1
+        }
+      }
+    },
+    "by_right_proposal": {
+      "ADJ": {
+        "rows": 85,
+        "match": 82,
+        "docs": 30,
+        "signatures": 80,
+        "right_agree": 85,
+        "distinct_right_forms": 43,
+        "selected": {
+          "ADV": 82,
+          "DET": 3
+        },
+        "gold": {
+          "ADV": 81,
+          "DET": 3,
+          "PROPN": 1
+        }
+      },
+      "ADV": {
+        "rows": 13,
+        "match": 10,
+        "docs": 8,
+        "signatures": 12,
+        "right_agree": 13,
+        "distinct_right_forms": 8,
+        "selected": {
+          "ADV": 13
+        },
+        "gold": {
+          "ADJ": 3,
+          "ADV": 10
+        }
+      },
+      "CONJ": {
+        "rows": 2,
+        "match": 2,
+        "docs": 2,
+        "signatures": 2,
+        "right_agree": 2,
+        "distinct_right_forms": 1,
+        "selected": {
+          "ADV": 2
+        },
+        "gold": {
+          "ADV": 2
+        }
+      },
+      "NOUN": {
+        "rows": 34,
+        "match": 23,
+        "docs": 19,
+        "signatures": 33,
+        "right_agree": 31,
+        "distinct_right_forms": 26,
+        "selected": {
+          "DET": 17,
+          "ADV": 17
+        },
+        "gold": {
+          "DET": 21,
+          "ADJ": 4,
+          "ADV": 7,
+          "PROPN": 2
+        }
+      },
+      "NUM": {
+        "rows": 1,
+        "match": 1,
+        "docs": 1,
+        "signatures": 1,
+        "right_agree": 1,
+        "distinct_right_forms": 1,
+        "selected": {
+          "ADV": 1
+        },
+        "gold": {
+          "ADV": 1
+        }
+      },
+      "PRON": {
+        "rows": 2,
+        "match": 1,
+        "docs": 2,
+        "signatures": 2,
+        "right_agree": 2,
+        "distinct_right_forms": 2,
+        "selected": {
+          "ADV": 2
+        },
+        "gold": {
+          "ADV": 1,
+          "DET": 1
+        }
+      },
+      "VERB": {
+        "rows": 23,
+        "match": 22,
+        "docs": 10,
+        "signatures": 23,
+        "right_agree": 21,
+        "distinct_right_forms": 21,
+        "selected": {
+          "ADV": 22,
+          "DET": 1
+        },
+        "gold": {
+          "ADV": 21,
+          "DET": 2
+        }
+      }
+    },
+    "by_role": {
+      "assessment": {
+        "rows": 49,
+        "match": 42,
+        "docs": 13,
+        "signatures": 48,
+        "right_agree": 47,
+        "distinct_right_forms": 41,
+        "selected": {
+          "ADV": 43,
+          "DET": 6
+        },
+        "gold": {
+          "ADV": 36,
+          "ADJ": 5,
+          "DET": 8
+        }
+      },
+      "fit": {
+        "rows": 57,
+        "match": 51,
+        "docs": 13,
+        "signatures": 55,
+        "right_agree": 56,
+        "distinct_right_forms": 46,
+        "selected": {
+          "ADV": 51,
+          "DET": 6
+        },
+        "gold": {
+          "ADV": 48,
+          "DET": 7,
+          "ADJ": 1,
+          "PROPN": 1
+        }
+      },
+      "threshold": {
+        "rows": 54,
+        "match": 48,
+        "docs": 13,
+        "signatures": 47,
+        "right_agree": 52,
+        "distinct_right_forms": 29,
+        "selected": {
+          "ADV": 45,
+          "DET": 9
+        },
+        "gold": {
+          "ADV": 39,
+          "DET": 12,
+          "PROPN": 2,
+          "ADJ": 1
+        }
+      }
+    },
+    "by_doc": {
+      "1.18": {
+        "rows": 2,
+        "match": 1,
+        "docs": 1,
+        "signatures": 2,
+        "right_agree": 2,
+        "distinct_right_forms": 2,
+        "selected": {
+          "ADV": 2
+        },
+        "gold": {
+          "ADV": 1,
+          "ADJ": 1
+        }
+      },
+      "3.103": {
+        "rows": 3,
+        "match": 2,
+        "docs": 1,
+        "signatures": 3,
+        "right_agree": 2,
+        "distinct_right_forms": 3,
+        "selected": {
+          "ADV": 3
+        },
+        "gold": {
+          "ADV": 2,
+          "DET": 1
+        }
+      },
+      "3.109": {
+        "rows": 2,
+        "match": 2,
+        "docs": 1,
+        "signatures": 2,
+        "right_agree": 2,
+        "distinct_right_forms": 2,
+        "selected": {
+          "DET": 1,
+          "ADV": 1
+        },
+        "gold": {
+          "DET": 1,
+          "ADV": 1
+        }
+      },
+      "3.11": {
+        "rows": 1,
+        "match": 1,
+        "docs": 1,
+        "signatures": 1,
+        "right_agree": 1,
+        "distinct_right_forms": 1,
+        "selected": {
+          "ADV": 1
+        },
+        "gold": {
+          "ADV": 1
+        }
+      },
+      "3.117": {
+        "rows": 1,
+        "match": 1,
+        "docs": 1,
+        "signatures": 1,
+        "right_agree": 1,
+        "distinct_right_forms": 1,
+        "selected": {
+          "ADV": 1
+        },
+        "gold": {
+          "ADV": 1
+        }
+      },
+      "3.118": {
+        "rows": 3,
+        "match": 2,
+        "docs": 1,
+        "signatures": 3,
+        "right_agree": 3,
+        "distinct_right_forms": 3,
+        "selected": {
+          "ADV": 2,
+          "DET": 1
+        },
+        "gold": {
+          "ADV": 2,
+          "ADJ": 1
+        }
+      },
+      "3.131": {
+        "rows": 16,
+        "match": 14,
+        "docs": 1,
+        "signatures": 16,
+        "right_agree": 15,
+        "distinct_right_forms": 14,
+        "selected": {
+          "ADV": 15,
+          "DET": 1
+        },
+        "gold": {
+          "ADV": 13,
+          "DET": 1,
+          "ADJ": 2
+        }
+      },
+      "3.138": {
+        "rows": 5,
+        "match": 5,
+        "docs": 1,
+        "signatures": 5,
+        "right_agree": 5,
+        "distinct_right_forms": 5,
+        "selected": {
+          "ADV": 5
+        },
+        "gold": {
+          "ADV": 5
+        }
+      },
+      "3.146": {
+        "rows": 2,
+        "match": 1,
+        "docs": 1,
+        "signatures": 2,
+        "right_agree": 2,
+        "distinct_right_forms": 2,
+        "selected": {
+          "DET": 1,
+          "ADV": 1
+        },
+        "gold": {
+          "DET": 2
+        }
+      },
+      "3.149": {
+        "rows": 4,
+        "match": 4,
+        "docs": 1,
+        "signatures": 4,
+        "right_agree": 4,
+        "distinct_right_forms": 4,
+        "selected": {
+          "ADV": 4
+        },
+        "gold": {
+          "ADV": 4
+        }
+      },
+      "3.152": {
+        "rows": 4,
+        "match": 4,
+        "docs": 1,
+        "signatures": 4,
+        "right_agree": 4,
+        "distinct_right_forms": 3,
+        "selected": {
+          "ADV": 4
+        },
+        "gold": {
+          "ADV": 4
+        }
+      },
+      "3.154": {
+        "rows": 1,
+        "match": 0,
+        "docs": 1,
+        "signatures": 1,
+        "right_agree": 0,
+        "distinct_right_forms": 1,
+        "selected": {
+          "ADV": 1
+        },
+        "gold": {
+          "DET": 1
+        }
+      },
+      "3.155": {
+        "rows": 1,
+        "match": 1,
+        "docs": 1,
+        "signatures": 1,
+        "right_agree": 1,
+        "distinct_right_forms": 1,
+        "selected": {
+          "ADV": 1
+        },
+        "gold": {
+          "ADV": 1
+        }
+      },
+      "3.156": {
+        "rows": 4,
+        "match": 4,
+        "docs": 1,
+        "signatures": 4,
+        "right_agree": 4,
+        "distinct_right_forms": 3,
+        "selected": {
+          "ADV": 4
+        },
+        "gold": {
+          "ADV": 4
+        }
+      },
+      "3.158": {
+        "rows": 1,
+        "match": 1,
+        "docs": 1,
+        "signatures": 1,
+        "right_agree": 1,
+        "distinct_right_forms": 1,
+        "selected": {
+          "ADV": 1
+        },
+        "gold": {
+          "ADV": 1
+        }
+      },
+      "3.174": {
+        "rows": 2,
+        "match": 2,
+        "docs": 1,
+        "signatures": 2,
+        "right_agree": 2,
+        "distinct_right_forms": 1,
+        "selected": {
+          "ADV": 2
+        },
+        "gold": {
+          "ADV": 2
+        }
+      },
+      "3.180": {
+        "rows": 4,
+        "match": 3,
+        "docs": 1,
+        "signatures": 3,
+        "right_agree": 4,
+        "distinct_right_forms": 4,
+        "selected": {
+          "ADV": 4
+        },
+        "gold": {
+          "ADV": 3,
+          "ADJ": 1
+        }
+      },
+      "3.189": {
+        "rows": 1,
+        "match": 0,
+        "docs": 1,
+        "signatures": 1,
+        "right_agree": 1,
+        "distinct_right_forms": 1,
+        "selected": {
+          "ADV": 1
+        },
+        "gold": {
+          "PROPN": 1
+        }
+      },
+      "3.214": {
+        "rows": 5,
+        "match": 3,
+        "docs": 1,
+        "signatures": 5,
+        "right_agree": 5,
+        "distinct_right_forms": 4,
+        "selected": {
+          "ADV": 4,
+          "DET": 1
+        },
+        "gold": {
+          "DET": 3,
+          "ADV": 2
+        }
+      },
+      "3.220": {
+        "rows": 2,
+        "match": 2,
+        "docs": 1,
+        "signatures": 2,
+        "right_agree": 2,
+        "distinct_right_forms": 2,
+        "selected": {
+          "ADV": 2
+        },
+        "gold": {
+          "ADV": 2
+        }
+      },
+      "3.230": {
+        "rows": 1,
+        "match": 1,
+        "docs": 1,
+        "signatures": 1,
+        "right_agree": 1,
+        "distinct_right_forms": 1,
+        "selected": {
+          "ADV": 1
+        },
+        "gold": {
+          "ADV": 1
+        }
+      },
+      "3.263": {
+        "rows": 13,
+        "match": 12,
+        "docs": 1,
+        "signatures": 7,
+        "right_agree": 12,
+        "distinct_right_forms": 6,
+        "selected": {
+          "ADV": 12,
+          "DET": 1
+        },
+        "gold": {
+          "ADV": 11,
+          "PROPN": 1,
+          "DET": 1
+        }
+      },
+      "3.268": {
+        "rows": 2,
+        "match": 2,
+        "docs": 1,
+        "signatures": 2,
+        "right_agree": 2,
+        "distinct_right_forms": 2,
+        "selected": {
+          "ADV": 2
+        },
+        "gold": {
+          "ADV": 2
+        }
+      },
+      "3.271": {
+        "rows": 3,
+        "match": 3,
+        "docs": 1,
+        "signatures": 3,
+        "right_agree": 3,
+        "distinct_right_forms": 3,
+        "selected": {
+          "ADV": 3
+        },
+        "gold": {
+          "ADV": 3
+        }
+      },
+      "3.274": {
+        "rows": 25,
+        "match": 23,
+        "docs": 1,
+        "signatures": 23,
+        "right_agree": 25,
+        "distinct_right_forms": 20,
+        "selected": {
+          "ADV": 24,
+          "DET": 1
+        },
+        "gold": {
+          "ADV": 24,
+          "DET": 1
+        }
+      },
+      "3.279": {
+        "rows": 5,
+        "match": 5,
+        "docs": 1,
+        "signatures": 5,
+        "right_agree": 5,
+        "distinct_right_forms": 4,
+        "selected": {
+          "ADV": 2,
+          "DET": 3
+        },
+        "gold": {
+          "ADV": 2,
+          "DET": 3
+        }
+      },
+      "3.303": {
+        "rows": 2,
+        "match": 2,
+        "docs": 1,
+        "signatures": 2,
+        "right_agree": 2,
+        "distinct_right_forms": 2,
+        "selected": {
+          "ADV": 1,
+          "DET": 1
+        },
+        "gold": {
+          "ADV": 1,
+          "DET": 1
+        }
+      },
+      "3.308": {
+        "rows": 10,
+        "match": 9,
+        "docs": 1,
+        "signatures": 10,
+        "right_agree": 10,
+        "distinct_right_forms": 8,
+        "selected": {
+          "ADV": 8,
+          "DET": 2
+        },
+        "gold": {
+          "ADV": 7,
+          "DET": 2,
+          "ADJ": 1
+        }
+      },
+      "3.312": {
+        "rows": 2,
+        "match": 1,
+        "docs": 1,
+        "signatures": 2,
+        "right_agree": 2,
+        "distinct_right_forms": 2,
+        "selected": {
+          "ADV": 2
+        },
+        "gold": {
+          "PROPN": 1,
+          "ADV": 1
+        }
+      },
+      "3.322": {
+        "rows": 1,
+        "match": 1,
+        "docs": 1,
+        "signatures": 1,
+        "right_agree": 1,
+        "distinct_right_forms": 1,
+        "selected": {
+          "DET": 1
+        },
+        "gold": {
+          "DET": 1
+        }
+      },
+      "3.328": {
+        "rows": 4,
+        "match": 4,
+        "docs": 1,
+        "signatures": 3,
+        "right_agree": 4,
+        "distinct_right_forms": 3,
+        "selected": {
+          "DET": 3,
+          "ADV": 1
+        },
+        "gold": {
+          "DET": 3,
+          "ADV": 1
+        }
+      },
+      "3.337": {
+        "rows": 4,
+        "match": 4,
+        "docs": 1,
+        "signatures": 4,
+        "right_agree": 4,
+        "distinct_right_forms": 3,
+        "selected": {
+          "ADV": 3,
+          "DET": 1
+        },
+        "gold": {
+          "ADV": 3,
+          "DET": 1
+        }
+      },
+      "3.346": {
+        "rows": 4,
+        "match": 4,
+        "docs": 1,
+        "signatures": 4,
+        "right_agree": 4,
+        "distinct_right_forms": 4,
+        "selected": {
+          "ADV": 4
+        },
+        "gold": {
+          "ADV": 4
+        }
+      },
+      "3.347": {
+        "rows": 6,
+        "match": 6,
+        "docs": 1,
+        "signatures": 6,
+        "right_agree": 6,
+        "distinct_right_forms": 6,
+        "selected": {
+          "ADV": 6
+        },
+        "gold": {
+          "ADV": 6
+        }
+      },
+      "3.353": {
+        "rows": 3,
+        "match": 2,
+        "docs": 1,
+        "signatures": 3,
+        "right_agree": 2,
+        "distinct_right_forms": 3,
+        "selected": {
+          "ADV": 2,
+          "DET": 1
+        },
+        "gold": {
+          "ADV": 1,
+          "ADJ": 1,
+          "DET": 1
+        }
+      },
+      "3.363": {
+        "rows": 2,
+        "match": 1,
+        "docs": 1,
+        "signatures": 2,
+        "right_agree": 2,
+        "distinct_right_forms": 2,
+        "selected": {
+          "ADV": 2
+        },
+        "gold": {
+          "DET": 1,
+          "ADV": 1
+        }
+      },
+      "3.40": {
+        "rows": 3,
+        "match": 3,
+        "docs": 1,
+        "signatures": 3,
+        "right_agree": 3,
+        "distinct_right_forms": 3,
+        "selected": {
+          "ADV": 1,
+          "DET": 2
+        },
+        "gold": {
+          "ADV": 1,
+          "DET": 2
+        }
+      },
+      "3.50": {
+        "rows": 4,
+        "match": 4,
+        "docs": 1,
+        "signatures": 4,
+        "right_agree": 4,
+        "distinct_right_forms": 4,
+        "selected": {
+          "ADV": 4
+        },
+        "gold": {
+          "ADV": 4
+        }
+      },
+      "3.78": {
+        "rows": 2,
+        "match": 1,
+        "docs": 1,
+        "signatures": 2,
+        "right_agree": 2,
+        "distinct_right_forms": 2,
+        "selected": {
+          "ADV": 2
+        },
+        "gold": {
+          "ADV": 1,
+          "DET": 1
+        }
+      }
+    }
+  },
+  "confusion": {
+    "ADV": {
+      "ADV": 122,
+      "DET": 1,
+      "ADJ": 0,
+      "PROPN": 0
+    },
+    "DET": {
+      "ADV": 8,
+      "DET": 19,
+      "ADJ": 0,
+      "PROPN": 0
+    },
+    "ADJ": {
+      "ADV": 6,
+      "DET": 1,
+      "ADJ": 0,
+      "PROPN": 0
+    },
+    "PROPN": {
+      "ADV": 3,
+      "DET": 0,
+      "ADJ": 0,
+      "PROPN": 0
+    }
+  },
+  "exact_locations": {
+    "rows": 159,
+    "match": 140,
+    "docs": 39,
+    "signatures": 150,
+    "right_agree": 154,
+    "distinct_right_forms": 102,
+    "selected": {
+      "ADV": 138,
+      "DET": 21
+    },
+    "gold": {
+      "ADV": 122,
+      "ADJ": 7,
+      "DET": 27,
+      "PROPN": 3
+    }
+  },
+  "dedup_passages": {
+    "rows": 155,
+    "match": 137,
+    "docs": 39,
+    "signatures": 148,
+    "right_agree": 150,
+    "distinct_right_forms": 102,
+    "selected": {
+      "ADV": 134,
+      "DET": 21
+    },
+    "gold": {
+      "ADV": 119,
+      "ADJ": 7,
+      "DET": 26,
+      "PROPN": 3
+    }
+  },
+  "dedup_exposure": {
+    "form": {
+      "rows": 35,
+      "match": 27,
+      "docs": 22,
+      "signatures": 34,
+      "right_agree": 35,
+      "distinct_right_forms": 33,
+      "selected": {
+        "ADV": 30,
+        "DET": 5
+      },
+      "gold": {
+        "ADJ": 2,
+        "ADV": 24,
+        "DET": 7,
+        "PROPN": 2
+      }
+    },
+    "no_form": {
+      "rows": 15,
+      "match": 11,
+      "docs": 12,
+      "signatures": 15,
+      "right_agree": 11,
+      "distinct_right_forms": 15,
+      "selected": {
+        "ADV": 12,
+        "DET": 3
+      },
+      "gold": {
+        "ADV": 8,
+        "DET": 5,
+        "ADJ": 2
+      }
+    },
+    "pair": {
+      "rows": 105,
+      "match": 99,
+      "docs": 34,
+      "signatures": 100,
+      "right_agree": 104,
+      "distinct_right_forms": 54,
+      "selected": {
+        "ADV": 92,
+        "DET": 13
+      },
+      "gold": {
+        "ADV": 87,
+        "DET": 14,
+        "ADJ": 3,
+        "PROPN": 1
+      }
+    }
+  },
+  "review_groups": {
+    "kalıp": {
+      "rows": 2,
+      "match": 0,
+      "docs": 2,
+      "signatures": 2,
+      "right_agree": 1,
+      "distinct_right_forms": 2,
+      "selected": {
+        "ADV": 2
+      },
+      "gold": {
+        "ADJ": 2
+      }
+    },
+    "kaynak": {
+      "rows": 9,
+      "match": 0,
+      "docs": 8,
+      "signatures": 9,
+      "right_agree": 6,
+      "distinct_right_forms": 9,
+      "selected": {
+        "ADV": 9
+      },
+      "gold": {
+        "DET": 5,
+        "ADJ": 3,
+        "PROPN": 1
+      }
+    },
+    "seçici": {
+      "rows": 4,
+      "match": 0,
+      "docs": 3,
+      "signatures": 4,
+      "right_agree": 4,
+      "distinct_right_forms": 3,
+      "selected": {
+        "ADV": 3,
+        "DET": 1
+      },
+      "gold": {
+        "DET": 3,
+        "ADV": 1
+      }
+    },
+    "sınır": {
+      "rows": 2,
+      "match": 0,
+      "docs": 2,
+      "signatures": 2,
+      "right_agree": 2,
+      "distinct_right_forms": 2,
+      "selected": {
+        "ADV": 2
+      },
+      "gold": {
+        "PROPN": 2
+      }
+    },
+    "tür ayrımı": {
+      "rows": 2,
+      "match": 0,
+      "docs": 2,
+      "signatures": 2,
+      "right_agree": 2,
+      "distinct_right_forms": 1,
+      "selected": {
+        "DET": 1,
+        "ADV": 1
+      },
+      "gold": {
+        "ADJ": 2
+      }
+    }
+  },
+  "mismatches": {
+    "rows": 19,
+    "match": 0,
+    "docs": 16,
+    "signatures": 19,
+    "right_agree": 15,
+    "distinct_right_forms": 17,
+    "selected": {
+      "ADV": 17,
+      "DET": 2
+    },
+    "gold": {
+      "ADJ": 7,
+      "DET": 8,
+      "PROPN": 3,
+      "ADV": 1
+    }
+  },
+  "new_forms_by_target_and_right": {
+    "True/True": 10,
+    "True/False": 1,
+    "False/True": 1,
+    "False/False": 3
+  },
+  "unknown_word_ids": [
+    10,
+    15,
+    16,
+    28,
+    31,
+    34,
+    39,
+    47,
+    53,
+    93,
+    106,
+    123,
+    129,
+    137,
+    157
+  ],
+  "repeated_passages": {
+    "akıllı": [
+      105,
+      117
+    ],
+    "kredi-analiz": [
+      78,
+      80
+    ],
+    "kredi-başlık": [
+      75,
+      76
+    ],
+    "kredi-izleme": [
+      77,
+      79
+    ],
+    "yemek": [
+      67,
+      68
+    ]
+  }
+}

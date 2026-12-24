@@ -1,0 +1,384 @@
+{
+  "phase": "P512",
+  "run": "20261221T215019654806Z",
+  "source_run": "20261221T210602884809Z",
+  "a1_contract_id": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "agent_draft": true,
+  "independent_evaluation": false,
+  "rerun": false,
+  "applied": false,
+  "training_applied": false,
+  "production_changed": false,
+  "calibration_applied": false,
+  "model_scored": false,
+  "labels_changed": false,
+  "sealed_test_used": false,
+  "new_queries": 0,
+  "checks": 58,
+  "totals": {
+    "positions": 807,
+    "pairs": 231,
+    "main": 46,
+    "comparison": 185,
+    "retained": 89,
+    "correct": 69,
+    "correct_kept": 69,
+    "overlap": {
+      "ana": 6,
+      "dışarıda": 44,
+      "karşılaştırma": 19
+    },
+    "previous": 21,
+    "current": 63,
+    "changed": 44,
+    "lost_agreement": 0,
+    "guard_conflicts": 0,
+    "guard_unlinked": 0,
+    "neighbors": 3213,
+    "cached": 3198
+  },
+  "metadata": {
+    "sources": 3473,
+    "package": 17,
+    "outputs": 12,
+    "contexts_checked": 807,
+    "sentences": 752
+  },
+  "groups": {
+    "main": {
+      "n": 46,
+      "protected": 6,
+      "previous": {
+        "öneri yok": 45,
+        "dayanak yok": 1
+      },
+      "near": {
+        "uyum": 34,
+        "dayanak yok": 4,
+        "öneri yok": 8
+      },
+      "current": {
+        "uyum": 25,
+        "öneri yok": 20,
+        "dayanak yok": 1
+      },
+      "links": {
+        "yakın ad": 24,
+        "ertelendi": 18,
+        "ilerideki fiilimsi": 2,
+        "zincir": 2
+      },
+      "transitions": {
+        "yeni": 26,
+        "çekimser kaldı": 19,
+        "geri çekildi": 1
+      }
+    },
+    "comparison": {
+      "n": 185,
+      "protected": 19,
+      "previous": {
+        "öneri yok": 165,
+        "uyum": 10,
+        "incele": 10
+      },
+      "near": {
+        "öneri yok": 144,
+        "uyum": 29,
+        "incele": 11,
+        "dayanak yok": 1
+      },
+      "current": {
+        "öneri yok": 148,
+        "uyum": 26,
+        "incele": 10,
+        "dayanak yok": 1
+      },
+      "links": {
+        "ertelendi": 148,
+        "önceki": 20,
+        "yakın ad": 17
+      },
+      "transitions": {
+        "çekimser kaldı": 148,
+        "sürdü": 20,
+        "yeni": 17
+      }
+    },
+    "pairs": {
+      "n": 231,
+      "protected": 25,
+      "previous": {
+        "öneri yok": 210,
+        "uyum": 10,
+        "incele": 10,
+        "dayanak yok": 1
+      },
+      "near": {
+        "öneri yok": 152,
+        "uyum": 63,
+        "incele": 11,
+        "dayanak yok": 5
+      },
+      "current": {
+        "öneri yok": 168,
+        "uyum": 51,
+        "incele": 10,
+        "dayanak yok": 2
+      },
+      "links": {
+        "ertelendi": 166,
+        "önceki": 20,
+        "yakın ad": 41,
+        "ilerideki fiilimsi": 2,
+        "zincir": 2
+      },
+      "transitions": {
+        "çekimser kaldı": 167,
+        "sürdü": 20,
+        "yeni": 43,
+        "geri çekildi": 1
+      }
+    },
+    "rival": {
+      "n": 37,
+      "protected": 5,
+      "previous": {
+        "öneri yok": 37
+      },
+      "near": {
+        "uyum": 34,
+        "dayanak yok": 3
+      },
+      "current": {
+        "uyum": 25,
+        "öneri yok": 11,
+        "dayanak yok": 1
+      },
+      "links": {
+        "yakın ad": 24,
+        "ertelendi": 10,
+        "ilerideki fiilimsi": 1,
+        "zincir": 2
+      },
+      "transitions": {
+        "yeni": 26,
+        "çekimser kaldı": 11
+      }
+    },
+    "adverb": {
+      "n": 10,
+      "protected": 1,
+      "previous": {
+        "öneri yok": 9,
+        "dayanak yok": 1
+      },
+      "near": {
+        "öneri yok": 8,
+        "dayanak yok": 2
+      },
+      "current": {
+        "öneri yok": 10
+      },
+      "links": {
+        "ertelendi": 8,
+        "ilerideki fiilimsi": 2
+      },
+      "transitions": {
+        "çekimser kaldı": 9,
+        "geri çekildi": 1
+      }
+    },
+    "guards": {
+      "n": 69,
+      "protected": 69,
+      "previous": {
+        "öneri yok": 67,
+        "uyum": 2
+      },
+      "near": {
+        "uyum": 9,
+        "öneri yok": 60
+      },
+      "current": {
+        "öneri yok": 64,
+        "uyum": 5
+      },
+      "links": {
+        "ertelendi": 20,
+        "çift dışı": 44,
+        "yakın ad": 2,
+        "önceki": 2,
+        "zincir": 1
+      },
+      "transitions": {
+        "çekimser kaldı": 64,
+        "yeni": 3,
+        "sürdü": 2
+      }
+    },
+    "new": {
+      "n": 43,
+      "protected": 3,
+      "previous": {
+        "öneri yok": 43
+      },
+      "near": {
+        "uyum": 41,
+        "dayanak yok": 2
+      },
+      "current": {
+        "uyum": 41,
+        "dayanak yok": 2
+      },
+      "links": {
+        "yakın ad": 41,
+        "zincir": 2
+      },
+      "transitions": {
+        "yeni": 43
+      }
+    },
+    "distance_only": {
+      "n": 16,
+      "protected": 4,
+      "previous": {
+        "öneri yok": 15,
+        "dayanak yok": 1
+      },
+      "near": {
+        "incele": 1,
+        "uyum": 12,
+        "dayanak yok": 3
+      },
+      "current": {
+        "öneri yok": 16
+      },
+      "links": {
+        "ertelendi": 14,
+        "ilerideki fiilimsi": 2
+      },
+      "transitions": {
+        "çekimser kaldı": 15,
+        "geri çekildi": 1
+      }
+    },
+    "unlinked": {
+      "n": 2,
+      "protected": 0,
+      "previous": {
+        "öneri yok": 2
+      },
+      "near": {
+        "dayanak yok": 2
+      },
+      "current": {
+        "dayanak yok": 2
+      },
+      "links": {
+        "yakın ad": 2
+      },
+      "transitions": {
+        "yeni": 2
+      }
+    },
+    "focus": {
+      "n": 18,
+      "protected": 4,
+      "previous": {
+        "öneri yok": 17,
+        "dayanak yok": 1
+      },
+      "near": {
+        "incele": 1,
+        "uyum": 12,
+        "dayanak yok": 5
+      },
+      "current": {
+        "öneri yok": 16,
+        "dayanak yok": 2
+      },
+      "links": {
+        "ertelendi": 14,
+        "ilerideki fiilimsi": 2,
+        "yakın ad": 2
+      },
+      "transitions": {
+        "çekimser kaldı": 15,
+        "yeni": 2,
+        "geri çekildi": 1
+      }
+    },
+    "remainder": {
+      "n": 213,
+      "protected": 21,
+      "previous": {
+        "öneri yok": 193,
+        "uyum": 10,
+        "incele": 10
+      },
+      "near": {
+        "öneri yok": 152,
+        "uyum": 51,
+        "incele": 10
+      },
+      "current": {
+        "öneri yok": 152,
+        "uyum": 51,
+        "incele": 10
+      },
+      "links": {
+        "ertelendi": 152,
+        "önceki": 20,
+        "yakın ad": 39,
+        "zincir": 2
+      },
+      "transitions": {
+        "çekimser kaldı": 152,
+        "sürdü": 20,
+        "yeni": 41
+      }
+    }
+  },
+  "shared": [
+    "2.1.4264/10"
+  ],
+  "disagreements_retained": [
+    "2.1.470/19",
+    "3.16.40/13",
+    "3.35.1/25",
+    "3.97.1/10",
+    "3.122.5/2",
+    "3.174.4/8",
+    "3.250.1/17",
+    "3.266.6/7",
+    "3.315.18/12",
+    "3.368.32/8"
+  ],
+  "head_candidates": {
+    "2.1.4264/10": "kapanmasını",
+    "2.1.6645/3": "alınmasını",
+    "3.230.26/6": "olması",
+    "3.336.22/49": "erdiği"
+  },
+  "focus_reasons": {
+    "zamir ve öbek sınırı": 1,
+    "yakınlık uyumu ertelendi": 12,
+    "zarf veya ilgeç": 3,
+    "ayrı türetme yolu": 2
+  },
+  "unlinked_roots": {
+    "2.1.5655/6": {
+      "source": "güven",
+      "paths": [
+        "güvenilir"
+      ]
+    },
+    "3.148.8/14": {
+      "source": "kaçın",
+      "paths": [
+        "kaçınılmaz"
+      ]
+    }
+  }
+}

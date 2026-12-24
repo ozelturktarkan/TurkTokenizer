@@ -1,0 +1,28 @@
+{
+  "stage": "P89",
+  "created_utc": "2026-09-16T21:31:30.659495+00:00",
+  "status": "HYPOTHESIS_BEFORE_TIMING",
+  "baseline": "V:\\TurkTokenizer\\Deneyler\\P88-20260917\\src\\engine_fast",
+  "hypothesis": "Necessary suffix occurrence rejects only impossible prefix transitions before allocation",
+  "proof": [
+    "Normal target.starts_with(stem+suffix) implies target.contains(suffix)",
+    "Allow empty suffix and all TAM_IMP/COP_PRESENT rows for root variants",
+    "VERB surface ending a/e can match changed suffix prefix + one of 4 high vowels + yor; allow all four"
+  ],
+  "unchanged": [
+    "Rules/weights/IDs",
+    "Order of successful children, seen states, search budgets, search_complete",
+    "Replay original checks",
+    "Accepted path, score, gate and full wire"
+  ],
+  "diagnostic_difference": "rules.apply work counters decrease; do not compare these as semantic outputs. Oracle executes every pruned old apply and asserts None, including error propagation.",
+  "scope": "Verified frozen data. Static MID shapes checked. Corrupt models rejected at load. No promise about unreachable malformed synthetic engine-internal structures.",
+  "checks": [
+    "Actual surface::prefix implication across every frozen row and synthetic stems",
+    "Oracle on frozen corpus and edge/budget fixtures",
+    "2084 exact IDs/wires; 484 full audits; cache on/off",
+    "3-process 14-comments plus 84-text panel comparison"
+  ],
+  "no_closed_test": true,
+  "not_new_independent_quality": true
+}

@@ -1,0 +1,212 @@
+{
+  "witness": {
+    "first": "ali",
+    "surname": "acar",
+    "role": "başkan",
+    "line": 529034,
+    "phrase": "Başkanı Ali Acar",
+    "document": "3.365",
+    "sentence": "3.365.22",
+    "text": "[Kaynak metin yerel arşivde]"
+  },
+  "overlap": {
+    "IMST:00095233/panel": 0,
+    "3.365/panel": 0,
+    "3.52/panel": 0,
+    "3.365/3.52": 0,
+    "3.365/IMST:00095233": 0,
+    "3.52/IMST:00095233": 0
+  },
+  "focus": [
+    {
+      "document": "IMST:00095233",
+      "sentence": "00095233_153",
+      "text": "Evet, Ali Babaoğlu'nun dediği gibi ben de bu zeka pırıltılarından etkilendim.",
+      "start": 10,
+      "end": 22,
+      "reference": "[\"babaoğlu\",\"PROPN\",[[\"CASE_GEN\",\"-\"]],\"PROPN\"]",
+      "expected_actor": "dediği",
+      "arcs": [
+        [
+          "4",
+          "Babaoğlu'nun",
+          "Babaoğlu",
+          "PROPN",
+          "Prop",
+          "Case=Gen|Number=Sing|Person=3",
+          "3",
+          "flat"
+        ],
+        [
+          "3",
+          "Ali",
+          "Ali",
+          "PROPN",
+          "Prop",
+          "Case=Nom|Number=Sing|Person=3",
+          "5",
+          "nsubj"
+        ],
+        [
+          "5",
+          "dediği",
+          "de",
+          "VERB",
+          "Verb",
+          "Aspect=Perf|Mood=Ind|Number[psor]=Sing|Person[psor]=3|Polarity=Pos|Tense=Past|VerbForm=Part",
+          "12",
+          "advcl"
+        ]
+      ],
+      "word": "babaoğlunun",
+      "raw": "Babaoğlu'nun",
+      "decision": {
+        "current": [
+          "PROPN",
+          [
+            "[\"babaoğlu\",\"PROPN\",[[\"CASE_GEN\",\"-\"]],\"PROPN\"]"
+          ]
+        ],
+        "witness_used": true,
+        "actor": "genitive_report",
+        "predicate": "dediği",
+        "reason": "tamlayan, dediği gibi ve tek fiziksel yol"
+      },
+      "without_witness": {
+        "current": [
+          "abstain",
+          []
+        ],
+        "witness_used": false,
+        "actor": null,
+        "predicate": null,
+        "reason": "başka soyadından bağımsız ön ad tanığı yok"
+      },
+      "normalized_forms": [
+        "B'abaoğlunun",
+        "Ba'baoğlunun",
+        "Bab'aoğlunun",
+        "Baba'oğlunun",
+        "Babao'ğlunun",
+        "Babaoğ'lunun",
+        "Babaoğl'unun",
+        "Babaoğlu'nun",
+        "Babaoğlun'un",
+        "Babaoğlunu'n",
+        "Babaoğlunun",
+        "babaoğlunun"
+      ],
+      "proper": {
+        "[\"babaoğlu\",\"PROPN\",[[\"CASE_GEN\",\"-\"]],\"PROPN\"]": [
+          [
+            110459,
+            223551
+          ]
+        ],
+        "[\"babaoğlu\",\"PROPN\",[[\"POSS_2_SING\",\"-\"],[\"CASE_GEN\",\"-\"]],\"PROPN\"]": [
+          [
+            110459,
+            224052,
+            223539
+          ]
+        ]
+      },
+      "complete": true,
+      "selected_ids": {
+        "[\"babaoğlu\",\"PROPN\",[[\"CASE_GEN\",\"-\"]],\"PROPN\"]": [
+          [
+            110459,
+            223551
+          ]
+        ]
+      },
+      "reference_ids": [
+        [
+          110459,
+          223551
+        ]
+      ],
+      "original_complete": true,
+      "reference_in_pool": true,
+      "exact_physical": true
+    },
+    {
+      "document": "3.52",
+      "sentence": "3.52.89",
+      "text": "Ben Ali Dürüst ve hoca ile konuştum .",
+      "start": 8,
+      "end": 14,
+      "reference": "[\"dürüst\",\"PROPN\",[],\"PROPN\"]",
+      "expected_actor": null,
+      "word": "dürüst",
+      "raw": "Dürüst",
+      "decision": {
+        "current": [
+          "abstain",
+          []
+        ],
+        "witness_used": true,
+        "actor": null,
+        "predicate": null,
+        "reason": "ile öbeği muhatabı gösteriyor, konuşan birinci tekil kişi"
+      },
+      "without_witness": {
+        "current": [
+          "abstain",
+          []
+        ],
+        "witness_used": false,
+        "actor": null,
+        "predicate": null,
+        "reason": "başka soyadından bağımsız ön ad tanığı yok"
+      },
+      "normalized_forms": [
+        "D'ürüst",
+        "Dü'rüst",
+        "Dür'üst",
+        "Dürü'st",
+        "Dürüs't",
+        "Dürüst",
+        "dürüst"
+      ],
+      "proper": {
+        "[\"dürüst\",\"PROPN\",[],\"PROPN\"]": [
+          [
+            197592
+          ]
+        ]
+      },
+      "complete": true,
+      "selected_ids": {},
+      "reference_ids": [
+        [
+          197592
+        ]
+      ],
+      "original_complete": true,
+      "reference_in_pool": true,
+      "exact_physical": false
+    }
+  ],
+  "counts": {
+    "unchanged": 313,
+    "common_preserved": 208,
+    "new_false_proper": 0,
+    "new_actor_links": 0,
+    "exact_preserved": 13,
+    "senol": 1,
+    "senol_negative": 1,
+    "rows": 313
+  },
+  "baseline": {
+    "a1": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+    "a3": "P181C:P21:66f32acc629b41b43dbc90b20c92fa09c587fcff06f368c90c9bbebe6173112b:90af1a6da18ec6e570263106f5c5e0d17b7d6bbbd2474511266991d1c76f71c6:294cac0e56c43242fbd0f9faf446f0a87a74d5300ac05a12d2fe540cd6649e81:0fbc653fe42f2689968f9694a69ed149caca489f18bd375d2351c61f749b9ae8:ce380cab054137985c3ec75ba67c2cf0d253d1c162379ee057ce1c12ec7d79b8:540ec3b4348f9fceaeb3e1f7f738ac2974da6d9527da5f017edefa4b77427f41:isaret",
+    "gate": "P185:68e221038b5d1375b4b2670d79c2df849fe80a632a2a53e0f7685546869f76ea:P184:09fcd83d85a181643c27c6c306255d66dd1e88560d93d842b28789e6a20490ee"
+  },
+  "actor_ok": true,
+  "negative_ok": true,
+  "same_witness_control": true,
+  "role_success": true,
+  "protected": true,
+  "full_success": true
+}

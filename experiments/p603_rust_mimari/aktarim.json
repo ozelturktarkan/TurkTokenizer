@@ -1,0 +1,255 @@
+{
+  "phase": "P603",
+  "mode": "static_architecture_review",
+  "rust_commit": "8e5ffc8affffe284e6a4f23a4d64ad797692b304",
+  "rust_release": "v0.1.0-rc.1",
+  "rust_engine": "P119",
+  "target": "P601",
+  "a1_contract_id": "5b91c209c17834816a2c8a07ab70e3a0880ed6e6c1f612c9e2534e4fde2e10b6",
+  "vocabulary_size": 345127,
+  "shared_data": {
+    "p81_assets_verified": 16,
+    "bpe_merges_equal": 2048,
+    "bpe_chunk_bytes": 256,
+    "p21_weights": {
+      "dtype": "<f4",
+      "size": 1048576,
+      "sha256": "66f32acc629b41b43dbc90b20c92fa09c587fcff06f368c90c9bbebe6173112b",
+      "body_sha256": "f8a433ac25c766b86690d36a244e44518cb71cb2cefed9ad70726be88ece8a5e"
+    },
+    "rust_gate_evidence": 26,
+    "rust_gate_anchor": 48,
+    "p21_gate_f64_bits_equal": true,
+    "p21_threshold": 0.8818065520447349,
+    "p21_frequency_tables_equal": true,
+    "p21_frequency_counts": {
+      "words": 64417,
+      "paths": 58250
+    }
+  },
+  "required": {
+    "arms": [
+      "P185",
+      "A",
+      "B"
+    ],
+    "p185_support_files": [
+      "experiments/p180_bulk_admission/results/model.json",
+      "experiments/p181_path_support/birlesik/gate.json",
+      "experiments/p181_path_support/context-support.json",
+      "experiments/p181_path_support/gate.json",
+      "experiments/p181_path_support/islev/gate.json",
+      "experiments/p181_path_support/islev/train.json",
+      "experiments/p181_path_support/train-support.json",
+      "experiments/p184_compound_gate/runs/20261201T133902430807Z/gate.json",
+      "experiments/p184_compound_gate/runs/20261201T133902430807Z/train-pairs.json"
+    ],
+    "p562_frequency_counts": {
+      "words": 37343,
+      "paths": 34385
+    },
+    "p562_frequency_path": "experiments/p562_iki_a2_kalibrasyon/runs/20261223T201742946363Z/siklik.json.gz",
+    "trained": {
+      "A": {
+        "weights": "experiments/p561_iki_a3_9_3/runs/20261223T190330250198Z/A/weights.npy",
+        "dtype": "<f4",
+        "size": 1048576,
+        "sha256": "1b53a0eb1e1a8646a121f58ccc92f7a00ed30a82879ca32fa8e86b7a863b3521",
+        "body_sha256": "e924b8717e196a1e80bb9071af2933d7c1fc1cf4da7714c50f1bd4cb79934673",
+        "threshold": 0.9606343680306926,
+        "calibration": {
+          "a": 1.0698912129351923,
+          "b": -0.05175109504658838
+        },
+        "evidence": 26,
+        "anchor": 48,
+        "keys_same_as_p21": true
+      },
+      "B": {
+        "weights": "experiments/p561_iki_a3_9_3/runs/20261223T190330250198Z/B/weights.npy",
+        "dtype": "<f4",
+        "size": 1048628,
+        "sha256": "e4eb2bbc4ba822c816fb2bf423a1270bbac73f3dff35a4f7957d015f31bdee7a",
+        "body_sha256": "352f023a0eae3e9eb38785595eeb2402572d08e94a3615f8e3c3ca07d42f9c52",
+        "threshold": 0.9630253023322626,
+        "calibration": {
+          "a": 1.0722066635694576,
+          "b": -0.0540042269540007
+        },
+        "evidence": 26,
+        "anchor": 48,
+        "keys_same_as_p21": true
+      }
+    },
+    "p561_b_columns": {
+      "VN_MA": [
+        0,
+        15
+      ],
+      "POSS_ACC": [
+        15,
+        27
+      ],
+      "PART_DIK": [
+        27,
+        37
+      ],
+      "PASSIVE_FUT": [
+        37,
+        52
+      ]
+    },
+    "p561_b_ranges": "zero_based_half_open",
+    "coordinator": [
+      "P564",
+      "P565",
+      "P566",
+      "P567",
+      "P568"
+    ],
+    "stages": [
+      {
+        "stage": "P574",
+        "arm": "iyelik",
+        "last_step_gains": 15
+      },
+      {
+        "stage": "P575",
+        "arm": "baglam",
+        "last_step_gains": 7
+      },
+      {
+        "stage": "P576",
+        "arm": "yapisal",
+        "last_step_gains": 6
+      },
+      {
+        "stage": "P577",
+        "arm": "ek",
+        "last_step_gains": 7
+      },
+      {
+        "stage": "P579",
+        "arm": "baglam",
+        "last_step_gains": 14
+      },
+      {
+        "stage": "P581",
+        "arm": "kosul",
+        "last_step_gains": 8
+      },
+      {
+        "stage": "P582",
+        "arm": "dar",
+        "last_step_gains": 22
+      },
+      {
+        "stage": "P583",
+        "arm": "baglam",
+        "last_step_gains": 12
+      },
+      {
+        "stage": "P584",
+        "arm": "genis",
+        "last_step_gains": 30
+      },
+      {
+        "stage": "P585",
+        "arm": "genis",
+        "last_step_gains": 19
+      },
+      {
+        "stage": "P586",
+        "arm": "baglam",
+        "last_step_gains": 3
+      },
+      {
+        "stage": "P587",
+        "arm": "ipucu",
+        "last_step_gains": 41
+      },
+      {
+        "stage": "P588",
+        "arm": "ad",
+        "last_step_gains": 0
+      },
+      {
+        "stage": "P589",
+        "arm": "genis",
+        "last_step_gains": 19
+      },
+      {
+        "stage": "P590",
+        "arm": "genis",
+        "last_step_gains": 2
+      },
+      {
+        "stage": "P591",
+        "arm": "genis",
+        "last_step_gains": 12
+      },
+      {
+        "stage": "P592",
+        "arm": "genis",
+        "last_step_gains": 9
+      },
+      {
+        "stage": "P593",
+        "arm": "genis",
+        "last_step_gains": 6
+      },
+      {
+        "stage": "P594",
+        "arm": "genis",
+        "last_step_gains": 2
+      },
+      {
+        "stage": "P596",
+        "arm": "genis",
+        "last_step_gains": 0
+      },
+      {
+        "stage": "P597",
+        "arm": "genis",
+        "last_step_gains": 4
+      }
+    ],
+    "helpers": [
+      "P578",
+      "P580",
+      "P595"
+    ]
+  },
+  "targets": {
+    "panels": {
+      "DEV": 1985,
+      "P225": 512
+    },
+    "sentences": 2497,
+    "positions": 28450,
+    "tokens": 99675,
+    "spans": 65129,
+    "correct": 22259,
+    "wrong": 150,
+    "correct_token": 21680,
+    "accepted": 23708,
+    "aligned": 23706,
+    "unaligned": 2,
+    "candidates": 73014,
+    "paths": 75176,
+    "bpe": 4634,
+    "split": 110,
+    "unknown": 1297,
+    "blocks": 27,
+    "history": 489,
+    "gains": 238,
+    "new_token": 222,
+    "same_ids": 12,
+    "multiple_paths": 4
+  },
+  "rust_runtime_parity_verified": false,
+  "transfer_complete": false,
+  "release": "v0.2.0-rc.2",
+  "release_status": "HOLD_UNTIL_RUST_PORT",
+  "published": false
+}

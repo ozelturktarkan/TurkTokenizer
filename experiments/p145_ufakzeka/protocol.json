@@ -1,0 +1,51 @@
+{
+  "experiment": "P145-UFAKZEKA-FOUR-ARMS-v1",
+  "date": "2026-11-26",
+  "purpose": "Local feasibility and synthetic development experiment, not independent accuracy evidence",
+  "base_model": "ufakai/ufakzeka-1",
+  "model_revision": "5c27a9a435eed8f90fe01367a3c4d60afd56900a",
+  "arms": ["C0", "C1", "C2", "C3"],
+  "arm_definitions": {
+    "C0": "Original text + question, native UfakZeka BPE",
+    "C1": "C0 + surface segmentations of existing encodable P21 candidates, no functional tags",
+    "C2": "C1 + roots, parts of speech and functional tags on the SAME candidates",
+    "C3": "C2 + question-blind, reference-blind external P143 role resolver output from the SAME candidates"
+  },
+  "hybrid": "Serialize observed P21 information through unchanged UfakZeka BPE; no vocabulary resize or new token IDs",
+  "p21": "Verify selected release and all locked files before preparation and after training; never mutate candidates, scorer, gate, IDs, dictionary or physical output",
+  "candidate_policy": "Observe all existing encodable canonical candidates, retain ambiguity; no oracle selection or insertion. Unaccepted alternatives are explicitly candidates, not accepted physical paths. C1-C3 share the same inventory.",
+  "role_policy": "Snapshot P143 anlam.py byte-for-byte. Its limited transfer/break/missing frames are an experimental external interpreter, not a general Turkish parser or a changed A3.",
+  "data": {
+    "source": "Agent-authored synthetic diagnostic families; answers derive from declared template semantics separately from feature extraction",
+    "splits": "Group all questions and contrasts for a noun-recipient family. Separate lexical families for train and dev; audit normalized text and family overlap.",
+    "status": "Synthetic development data, no independent human gold claim; no access to existing sealed TEST or changes to the 84 texts",
+    "future_assessment": "New document/content-overlap-checked natural text with independent review; freeze training and thresholds before opening it",
+    "limit": "Narrow ownership, giver, recipient and event reading pilot; no claim of general syntax or reasoning"
+  },
+  "training": {
+    "method": "LoRA",
+    "rank": 16,
+    "alpha": 32,
+    "dropout": 0.0,
+    "target_modules": ["q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"],
+    "precision": "BF16 frozen base, FP32 adapter weights/optimizer, no quantization",
+    "learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "max_grad_norm": 1.0,
+    "max_length": 512,
+    "micro_batch": 2,
+    "gradient_accumulation": 4,
+    "pilot_steps": 128,
+    "seeds": [145, 146, 147],
+    "loss": "Assistant answer and end-of-turn tokens only. Prompt and padding labels are -100. Equal answer weighting within each microbatch.",
+    "matching": "Fresh identical checkpoint and LoRA initialization per arm/seed; identical example order, answers, optimizer steps, fixed padded tensor shape. Report actual active tokens, padded tokens, time and VRAM; padding is not a claim of identical measured FLOPs.",
+    "checkpoint_selection": "Fixed final step, no best-arm/best-seed selection; smoke is functionality only"
+  },
+  "evaluation": {
+    "primary": ["greedy exact answer accuracy by question type", "all-questions-correct family rate", "owner-recipient confusions", "ambiguity preservation"],
+    "diagnostics": ["same trained arm with evidence removed", "same trained arm with evidence deterministically rotated across distinct contexts", "question-blind role resolver coverage and oracle-free field agreement", "answer-token loss", "input length and truncation audit", "CUDA peak memory and wall time"],
+    "leakage_boundary": "Features are computed only from context, before seeing question or answer. Complete input context is allowed for QA; sentence-level features must not be used as future-looking features in causal text pretraining.",
+    "interpretation": "C3 may teach reading a symbolic answer. Compare to resolver alone; improvement is system utility, not proof of new reasoning. Removing/shuffling evidence is a reliance diagnostic, not a standalone causal proof.",
+    "no_silent_truncation": true
+  }
+}
