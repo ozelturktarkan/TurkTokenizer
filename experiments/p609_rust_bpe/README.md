@@ -1,8 +1,31 @@
 # P609 · TürkTokenizer RC2 ile iki BPE karşılaştırması
 
-> P609 yürütülüyor. Bu dizin deney kodunu ve önceden belirlenen yöntemi içerir. Sayısal sonuçlar henüz yayımlanmadı. Aşağıdaki yollar yerel araştırma düzenine aittir.
+**Tamamlandı** · [Koşu raporu](SONUC.md) · [Sayısal sonuçlar (JSON)](olcumler.json) · [Proje](../../README.md)
 
-[BAŞLAT](BASLAT.cmd) · Durum (yerel kayıt) · Sonuç (yerel kayıt)
+## Bulgular
+
+512 haberde RC2, düz BPE’ye göre **%0,7875 daha düşük bit/bayt kaybı** verdi. P185’in aynı ölçümdeki göreli kazancı %0,7525 idi. BPE’ye göre kazanç 0,0350 yüzde puan arttı. RC2 ile P185’i doğrudan karşılaştırdığımızda RC2 üç tohumun ikisinde önde. Bit/bayt farkının %95 aralığı [−0,0027, +0,0001] sıfırı içerdiği için bu ölçümde iki sürümü güvenle sıralayamıyoruz.
+
+512 haber başlangıcının yalnızca altısında P185 ile RC2 farklı token dizileri üretti. Modelin öğrenme aşamasında da 3.072 girişin 41’i değişti. Tahmin kaybı farkını yalnızca bu altı habere bağlayamayız.
+
+## Qwen3 sorularında fark nerede?
+
+Dağılım dışı 3.600 soru üç tohumda tekrarlandı. Aşağıdaki sayılar aynı sorudaki iki tahmini eşleyerek elde edildi. Her soru türü için 3.600 karar var. Son sütunda yalnız RC2’nin doğru olduğu karar sayısından yalnız BPE’nin doğru olduğu karar sayısı çıkarılıyor.
+
+| Soru türü | RC2 destekli doğru | Sade BPE doğru | Yalnız RC2 doğru | Yalnız BPE doğru | Net fark |
+|---|---:|---:|---:|---:|---:|
+| Özne | 3.574 | 3.591 | 9 | 26 | −17 |
+| Nesne | 3.560 | 3.600 | 0 | 40 | −40 |
+| İyelik sahibi | 3.546 | 3.565 | 29 | 48 | −19 |
+| **Toplam** | **10.680** | **10.756** | **38** | **114** | **−76** |
+
+76 net kaybın 40’ı nesne sorularında görüldü. İki kol altı kararda birlikte yanıldı. **−0,7037 yüzde puanlık** farkın %98,33 bağlam aralığı [−1,0155, −0,3889]. Burada Qwen’in giriş dizisi sabit kaldı. Eklenen morfoloji ve ilişki bilgilerinin toplam etkisini ölçtük.
+
+P129’un önceki ilişki modeline göre fark −0,0185 yüzde puan. Bu karşılaştırmanın aralığı [−0,3241, +0,3056] sıfırı içeriyor.
+
+## Deney ortamı
+
+Aşağıdaki yöntem ve [başlatıcı](BASLAT.cmd) özgün yerel araştırma ortamına aittir. Arşivde ham derlemler ve eğitim ağırlıkları yer almıyor.
 
 Windows x64 üzerinde `BASLAT.cmd` dosyasını açın. İnternet veya indirme gerekmez. P200 için projedeki P145 Python ortamını, P129 için V sürücüsündeki eski Qwen GPU ortamını kullanır. İki çalışma sırayla yapılır. Yayımlanmış RC2 Rust ZIP'i, P21 ve bütün tokenizer modelleri sabittir. Dil modeli karşılaştırmaları yerel CUDA ekran kartını kullanır. Kapalı TEST açılmaz.
 

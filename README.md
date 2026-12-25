@@ -65,20 +65,30 @@ DEV ve P225 geliştirme sırasında tekrar kullanıldı. Bu tablo aynı verideki
 
 ## BPE ile karşılaştırmalar
 
-Soru deneyinde **yüksek doğruluk**, metnin devamını tahmin ederken **düşük bit/bayt** daha iyidir. Tablodaki iki görev farklı BPE tabanları kullanır.
+**P609** · RC2, 512 haberin devamını tahmin ederken üç eğitim tohumunda da düz BPE’den daha düşük kayıp verdi. Dağılım dışı sorularda ise sade Qwen BPE kullanan model üç tohumda da daha yüksek doğruluğa ulaştı.
 
-<!-- P609 comparison results pending -->
+| Ölçüm | RC2 ile | BPE ile | RC2’nin farkı |
+|---|---:|---:|---:|
+| Haber devamı · bit/bayt ↓ | **3,7918** | 3,8219 | %0,7875 daha düşük kayıp |
+| Haber başlangıçları · token sayısı ↓ | **10.463** | 11.527 | %9,2305 daha az token |
+| Qwen3 · soru doğruluğu ↑ | %98,8889 | **%99,5926** | −0,7037 yüzde puan |
+
+**Haberlerde** aynı metin başlangıçlarını RC2 ve düz BPE ile ayrı ayrı kodladık. Tahmin kaybındaki fark −0,0301 bit/bayt oldu. %95 belge aralığı −0,0378 ile −0,0227 arasında kaldı. RC2’nin 1.064 daha az token kullanması giriş uzunluğundaki değişimi gösterir. Token sayısından tek başına çalışma hızı çıkarılamaz.
+
+**Sorularda** iki kol da aynı Qwen BPE kimliklerini kullandı. Bir kola RC2’nin seçtiği morfolojik özellikler ve sabit ilişkiler eklendi. 3.600 sentetik soruyu üç tohumda karşılaştırdık. 10.800 kararın 38’inde yalnızca RC2 destekli kol, 114’ünde yalnızca sade kol doğru yanıt verdi.
+
+Her iki veri kümesi de önceki deneylerde kullanıldı. Sonuçlar bu iki görevle sınırlıdır.
+
+[**P609 koşu raporu**](experiments/p609_rust_bpe/SONUC.md) · [Göreve göre hata dağılımı ve yöntem](experiments/p609_rust_bpe/README.md) · [Ölçümler (JSON)](experiments/p609_rust_bpe/olcumler.json)
+
+### Önceki ölçümlerle karşılaştırma
+
 | Deney | Ölçüm | TürkTokenizer katkılı kol | Sade BPE | Fark |
 |---|---|---:|---:|---:|
+| [P200](experiments/p200_fresh_docs/SONUC.md) | P185, 512 haberde bit/bayt | 3,7931 | 3,8219 | %0,7525 daha düşük kayıp |
 | [P129](experiments/P129-20260924/SONUC_OZETI.md) | Qwen3, dağılım dışı soru doğruluğu | %98,9074 | %99,5926 | −0,6852 yüzde puan |
-| [P200](experiments/p200_fresh_docs/SONUC.md) | P185, 512 haberde bit/bayt | 3,7931 | 3,8219 | %0,753 daha düşük kayıp |
-| [P609](experiments/p609_rust_bpe/README.md) | RC2 destekli Qwen3, soru doğruluğu | Devam ediyor | — | — |
-| [P609](experiments/p609_rust_bpe/README.md) | RC2 token dizileri, 512 haberde bit/bayt | Devam ediyor | — | — |
-<!-- End P609 comparison -->
 
-P129’da iki kol aynı Qwen BPE girdilerini kullandı. Morfoloji ve YÖNT ilişkileri eklenen kol, üç tohumda da sade kolun gerisinde kaldı. 3.600 sentetik soru üç tohumda değerlendirildi. [P129 değerlendirmesi](docs/DEGERLENDIRME-P129.md)
-
-P200’de aynı metin başlangıçlarının P185 ve düz BPE dizileri karşılaştırıldı. Üç tohumdaki bit/bayt farkının %95 belge aralığı −0,0362 ile −0,0212 arasındaydı. %0,753 bu deneydeki **göreli kayıp azalmasıdır**. P609 tamamlandığında RC2 sonuçları aynı iki görev için ayrı raporlanacak.
+Haberlerde BPE’ye göre kazanç P185’ten RC2’ye **0,0350 yüzde puan** arttı. RC2 ile P185 arasındaki bit/bayt farkının %95 aralığı [−0,0027, +0,0001] sıfırı içeriyor. İki sürüm arasındaki küçük farkın tekrarlanacağı henüz belirsiz. [P129 değerlendirmesi](docs/DEGERLENDIRME-P129.md)
 
 ## Deney arşivi
 

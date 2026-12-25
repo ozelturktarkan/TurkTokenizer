@@ -1,6 +1,6 @@
 # Deney arşivi · P1–P609
 
-[Proje](../README.md) · [Dosya dizini (JSON)](index.json) · [P609 yöntemi](p609_rust_bpe/README.md) · [RC2 kaynakları](p607_bagimsiz_rust_rc2/rc2/native/)
+[Proje](../README.md) · [Dosya dizini (JSON)](index.json) · [P609 sonuçları](p609_rust_bpe/SONUC.md) · [RC2 kaynakları](p607_bagimsiz_rust_rc2/rc2/native/)
 
 Bir aşamanın raporuna gitmek için **P numarasını**, kaynaklarına ve ölçüm dosyalarına ulaşmak için **başlığını** seçin. Tüm aşamalar bu sayfada. Tarayıcının arama işleviyle sözcük veya numara arayabilirsiniz.
 
@@ -754,6 +754,6 @@ Deney klasörlerindeki makbuzlar özgün koşulara aittir. Bu depodaki kopyalar�
 | [P606](p606_rust_baglam/SONUC.md) | [Rust ve P601 karşılaştırması](p606_rust_baglam/) | Rapor | — |
 | [P607](p607_bagimsiz_rust_rc2/SONUC.md) | [TürkTokenizer v0.2.0-rc.2 · Windows x64 Rust](p607_bagimsiz_rust_rc2/) | Rapor | — |
 | [P608](p608_github_rust_rc2/SONUC.md) | [RC2 ön sürümünün GitHub yayını](p608_github_rust_rc2/) | RC2 | [Sürüm notları](p608_github_rust_rc2/SURUM-NOTLARI.md) |
-| [P609](p609_rust_bpe/README.md) | [Rust RC2 ile iki BPE karşılaştırması](p609_rust_bpe/) | Devam ediyor | — |
+| [P609](p609_rust_bpe/SONUC.md) | [Rust RC2 ile iki BPE karşılaştırması](p609_rust_bpe/) | Sonuç | [İnceleme ve yöntem](p609_rust_bpe/README.md) · [Ölçümler](p609_rust_bpe/olcumler.json) |
 
 [Dönemlere dön](#donemler)
